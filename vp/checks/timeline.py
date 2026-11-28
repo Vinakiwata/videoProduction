@@ -109,3 +109,37 @@ def timeline_in_sync(project: Path, params: dict) -> CheckResult:
     if man["hash"] != input_hash(project, man["params"]):
         return CheckResult("fail", "Timeline đã cũ so với kịch bản/storyboard/giọng/brief. Chạy lại: python -m vp timeline build <dự án>")
     return CheckResult("pass", "Timeline khớp đầu vào hiện tại.")
+
+
+@register("timeline_ai_label")
+def timeline_ai_label(project: Path, params: dict) -> CheckResult:
+    """Nhãn AI kiểm lại bằng mốc thật (spec Tool 10): từ cue 'enter' của phần tử nhãn ở khung hình cuối tới khi nó rời
+    màn hình (cue 'exit') hoặc hết khung hình ≥ min_s giây."""
+    from vp.checks.design import ai_disclosure, norm_text
+    brief = load_yaml(project, params.get("brief", "00_brief/brief.yaml")) or {}
+    ai, err = ai_disclosure(brief)
+    if err:
+        return CheckResult("fail", err)
+    if not ai:
+        return CheckResult("pass", "Kênh không khai báo nội dung AI — không cần nhãn.")
+    tl = load_yaml(project, params["path"]) or {}
+    sb = load_yaml(project, params.get("storyboard", "02_design/storyboard.yaml")) or {}
+    fps, min_s, want = float(tl["fps"]), float(params.get("min_s", 2)), norm_text(ai["text"])
+    shots = sorted(tl.get("shots") or [], key=lambda s: s["start_frame"])
+    if not shots:
+        return CheckResult("fail", "Timeline chưa có khung hình.")
+    last = shots[-1]
+    sbs = {s["id"]: s for s in sb.get("shots") or []}
+    ids = [e["id"] for e in (sbs.get(last["id"]) or {}).get("elements") or [] if "text" in e and norm_text(e["text"]) == want]
+    if not ids:
+        return CheckResult("fail", f"Khung hình cuối {last['id']} chưa có nhãn AI \"{want}\".")
+    best = 0.0
+    for eid in ids:
+        cues = [c for c in tl.get("cues") or [] if c["shot"] == last["id"] and c["element"] == eid]
+        a = next((c["frame"] for c in cues if c["event"] == "enter"), last["start_frame"])
+        b = next((c["frame"] for c in cues if c["event"] == "exit"), last["end_frame"])
+        best = max(best, (b - a) / fps)
+    if best < min_s:
+        return CheckResult("fail", f"Nhãn AI \"{want}\" ở {last['id']} chỉ hiện {best:.1f} giây theo mốc thật (cần ≥ {min_s:g} giây) "
+                                   f"— cho nhãn vào sớm hơn trong khung hoặc tăng đuôi video (--tail).")
+    return CheckResult("pass", f"Nhãn AI \"{want}\" ở {last['id']} hiện {best:.1f} giây theo mốc thật của timeline (≥ {min_s:g}).")

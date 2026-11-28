@@ -90,7 +90,7 @@ def test_build_outputs(fproj):
     m = json.loads((d / "qc" / "qc_manifest.json").read_text(encoding="utf-8"))
     assert m["master_sha256"] == ft.sha256(d / "video.mp4") and m["script_diff_ok"] is True
     assert m["longest_dead_s"] == pytest.approx(7.0, abs=0.3)    # tĩnh 3–12 giây, lời S01-02 bắt đầu ở 5,0 giây cắt thành 2 + 7 giây
-    assert m["mobile_shots"] == ["S01-01-a"]
+    assert m["mobile_shots"] == ["S01-01-a", "khung cuối"]
     assert "loudness" in m and -30 < m["loudness"]["lufs"] < 0
 
 

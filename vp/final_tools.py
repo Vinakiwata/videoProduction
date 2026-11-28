@@ -38,6 +38,18 @@ def sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def video_duration(video: Path) -> tuple[float, float]:
+    """(thời lượng LUỒNG HÌNH, fps). Thời lượng định dạng có thể dài hơn vì luồng tiếng — không dùng để lấy khung."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets",
+                        "-show_entries", "stream=nb_read_packets,r_frame_rate", "-of", "json", str(video)], capture_output=True, text=True)
+    if r.returncode != 0 or not json.loads(r.stdout or "{}").get("streams"):
+        raise FinalError(f"Không đọc được luồng hình của {video.name}")
+    st = json.loads(r.stdout)["streams"][0]
+    num, den = st["r_frame_rate"].split("/")
+    fps = float(num) / float(den)
+    return int(st["nb_read_packets"]) / fps, fps
+
+
 def _probe_size(video: Path) -> tuple[int, int, float]:
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:format=duration",
                         "-of", "json", str(video)], capture_output=True, text=True)
@@ -102,7 +114,8 @@ def _srt(path: Path) -> list[tuple[float, float, str]]:
 
 
 def _norm(s: str) -> str:
-    return re.sub(r"\s+", " ", str(s)).strip()
+    import unicodedata
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", str(s))).strip()
 
 
 def script_diff(project: Path, srt_rel: str) -> list[dict]:
@@ -151,16 +164,21 @@ def _sheet(images: list[Image.Image], labels: list[str], cols: int, path: Path) 
 
 
 def _grab_fast(video: Path, times: list[float], width: int) -> list[Image.Image]:
-    """Lấy nhiều khung bằng -ss từng mốc (nhanh hơn select trên cả video)."""
+    """Lấy khung gần nhất với từng mốc: giải mã một đoạn ngắn quanh mốc rồi chọn khung (không hụt ở khung cuối
+    như khi chỉ dùng -ss)."""
     W, H, _ = _probe_size(video)
     h = round(width * H / W / 2) * 2
+    _, fps = video_duration(video)
     out = []
     for t in times:
-        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.3f}", "-i", str(video), "-frames:v", "1",
+        start = max(0.0, t - 0.5)
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start:.3f}", "-i", str(video), "-t", "1.0",
                             "-vf", f"scale={width}:{h}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True)
-        if r.returncode != 0 or len(r.stdout) < width * h * 3:
+        n = len(r.stdout) // (width * h * 3)
+        if r.returncode != 0 or n == 0:
             raise FinalError(f"Không lấy được khung ở {t:.2f} giây")
-        out.append(Image.fromarray(np.frombuffer(r.stdout[: width * h * 3], np.uint8).reshape(h, width, 3)))
+        k = min(n - 1, max(0, round((t - start) * fps)))
+        out.append(Image.fromarray(np.frombuffer(r.stdout[k * width * h * 3:(k + 1) * width * h * 3], np.uint8).reshape(h, width, 3)))
     return out
 
 
@@ -218,20 +236,20 @@ def build(project: Path, check_gate: bool = True) -> Path:
     tl = load_yaml(project, "05_timeline/timeline.yaml") or {}
     fps = float(tl["fps"])
     W, H, dur = _probe_size(master)
+    vdur, vfps = video_duration(master)
+    last_t = round(vdur - 1 / vfps, 3)                            # khung hình cuối thật (không dùng độ dài có tiếng)
 
-    times = [t for t in np.arange(0, dur, CONTACT_EVERY_S)]
+    times = [round(float(t), 3) for t in np.arange(0, vdur, CONTACT_EVERY_S) if t < last_t - 0.25]
+    times.append(last_t)                                          # luôn có khung cuối (nơi đặt nhãn AI)
     imgs = _grab_fast(master, times, 216)
-    _sheet(imgs, [f"{t:.0f}s" for t in times], 7, qc / "contact.png")
+    _sheet(imgs, [f"{t:.0f}s" if t != last_t else f"{t:.2f}s · cuối" for t in times], 7, qc / "contact.png")
 
     sb = load_yaml(project, "02_design/storyboard.yaml") or {}
     has_text = {s["id"] for s in sb.get("shots") or [] if any("text" in e for e in s.get("elements") or [])}
     shots = [s for s in tl.get("shots") or [] if s["id"] in has_text]
-    mids = [((s["start_frame"] + s["end_frame"]) / 2) / fps for s in shots]
-    if mids:
-        _sheet(_grab_fast(master, mids, MOBILE_W), [f"{s['id']} · {t:.1f}s" for s, t in zip(shots, mids)],
-               min(4, len(mids)), qc / "mobile.png")
-    else:
-        Image.new("RGB", (MOBILE_W, 40), "white").save(qc / "mobile.png")
+    mids = [min(((s["start_frame"] + s["end_frame"]) / 2) / fps, last_t) for s in shots] + [last_t]
+    names = [s["id"] for s in shots] + ["khung cuối"]
+    _sheet(_grab_fast(master, mids, MOBILE_W), [f"{n} · {t:.1f}s" for n, t in zip(names, mids)], min(4, len(mids)), qc / "mobile.png")
 
     scores = activity(master)
     voice_starts = [v["start_frame"] / fps for v in tl.get("voice") or []]
@@ -256,7 +274,8 @@ def build(project: Path, check_gate: bool = True) -> Path:
         "duration_s": round(dur, 3), "size": [W, H], "loudness": _loudness(master),
         "dead_threshold": DEAD_THRESHOLD, "longest_dead_s": round(longest, 2),
         "dead_segments_over_4s": [[round(a, 2), round(b, 2)] for a, b in dead if b - a >= 4],
-        "script_diff_ok": ok, "script_diff": diff, "mobile_shots": [s["id"] for s in shots], "contact_every_s": CONTACT_EVERY_S,
+        "script_diff_ok": ok, "script_diff": diff, "mobile_shots": names, "contact_every_s": CONTACT_EVERY_S,
+        "contact_times_s": times, "video_duration_s": round(vdur, 3),
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     return master
 
