@@ -36,8 +36,8 @@ def pproj(tmp_path):
                     str(p / "10_final" / "video.mp4")], check=True)
     _w(p, "10_final/subtitles.srt", SRT)
     (p / "08_render").mkdir(parents=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p / "10_final" / "video.mp4"), "-frames:v", "1",
-                    str(p / "08_render" / "thumbnail.png")], check=True)
+    from vp.checks.render import _decode_frame          # như dây chuyền thật: ảnh bìa = khung 0 (BT.709)
+    Image.fromarray(_decode_frame(p / "10_final" / "video.mp4", 0, 216, 384)).save(p / "08_render" / "thumbnail.png")
     return p
 
 
