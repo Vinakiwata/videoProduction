@@ -41,7 +41,7 @@ def test_voice_track_and_breaths(tproj):
     gap = segs["S02-02"]["start_frame"] - segs["S02-01"]["speech_end_frame"]
     assert gap == round(0.60 * fps)
     assert segs["S02-03"]["breath_s"] == pytest.approx(0.90)
-    expected = sum(dur.values()) + 1 + 0.60 * 2 + 0.90      # 1 giây im lặng S01-02
+    expected = sum(dur.values()) + 1 + 0.60 * 2 + 0.90 + 1.0  # 1 giây im lặng S01-02 + 1 giây đuôi sau lời cuối
     assert t["total_frames"] == pytest.approx(expected * fps, abs=2)
 
 
@@ -121,3 +121,16 @@ def test_consistency_detects_voice_mismatch(tproj):
 def test_build_requires_voice_gate(project):
     with pytest.raises(tl.TimelineError, match="voice"):
         tl.build(project)
+
+
+def test_tail_after_last_voice(tproj):
+    """Đuôi video: lời cuối dứt rồi màn kết giữ thêm `tail` giây im lặng (chủ dự án chọn 1 giây, 28/11/2026)."""
+    tl.build(tproj, check_gate=False)
+    t = load(tproj)
+    last = t["segments"][-1]
+    assert last["kind"] == "voice" and last["breath_s"] == pytest.approx(1.0)
+    assert t["total_frames"] - t["voice"][-1]["end_frame"] == 30
+    assert t["shots"][-1]["end_frame"] == t["total_frames"] and t["params"]["tail_s"] == 1.0
+    tl.build(tproj, check_gate=False, tail=0.5)
+    t2 = load(tproj)
+    assert t2["total_frames"] == t["total_frames"] - 15

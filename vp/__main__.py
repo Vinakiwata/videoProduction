@@ -152,7 +152,7 @@ def cmd_voice(a):
 
 
 def cmd_timeline(a):
-    out = timeline.build(Path(a.project), breath=a.breath, breath_scene=a.breath_scene, question_extra=a.question_extra)
+    out = timeline.build(Path(a.project), breath=a.breath, breath_scene=a.breath_scene, question_extra=a.question_extra, tail=a.tail)
     import yaml as _y
     t = _y.safe_load(out.read_text(encoding="utf-8"))
     print(f"Đã khoá timeline {out}: {t['total_frames']} khung = {t['total_s']}s @ {t['fps']:g} fps, "
@@ -256,6 +256,7 @@ def main(argv=None):
     tlp.add_argument("--breath", type=float, default=0.60, help="ngắt giữa hai đoạn cùng cảnh (giây)")
     tlp.add_argument("--breath-scene", type=float, default=0.90, help="ngắt khi sang cảnh mới (giây)")
     tlp.add_argument("--question-extra", type=float, default=0.10, help="cộng thêm sau câu hỏi/cảm thán (giây)")
+    tlp.add_argument("--tail", type=float, default=1.0, help="màn kết giữ thêm sau lời cuối (giây)")
     tlp.set_defaults(fn=cmd_timeline)
     an = sub.add_parser("animation"); an.add_argument("action", choices=["init", "sync", "preview", "lint"])
     an.add_argument("project"); an.add_argument("--force", action="store_true"); an.set_defaults(fn=cmd_animation)
