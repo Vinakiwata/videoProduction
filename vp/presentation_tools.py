@@ -62,6 +62,8 @@ def compile_presentation(project: Path) -> dict:
     cues: dict = {}
     for c in tl.get("cues") or []:
         cues.setdefault((c["shot"], c["element"]), []).append(c)
+    from vp.checks.design import bottom_edge_label
+    is_ai = bottom_edge_label(project, {})          # nhãn AI 'sát mép dưới' (chủ dự án chọn 29/11/2026)
     shots = []
     for ts in tl["shots"]:
         s = sbs[ts["id"]]
@@ -74,6 +76,8 @@ def compile_presentation(project: Path) -> dict:
                 el.update(asset=e["asset"], file=a.get("file"), kind=a.get("kind"), layer_motion=bool(a.get("motion")))
             else:
                 el.update(text=str(e["text"]), style=e.get("style", "label"), font_px=int(e.get("font_px", 48)), color=e.get("color"))
+                if is_ai(e):
+                    el["safe_exempt"] = True        # vẫn đo tràn hộp; miễn đo vùng an toàn
             for c in cues.get((ts["id"], e["id"]), []):
                 if c["event"] == "loop":
                     el["loop"] = {"anim": c["anim"], "start": int(c["frame"]), "period": int(c.get("period_frames") or 45)}

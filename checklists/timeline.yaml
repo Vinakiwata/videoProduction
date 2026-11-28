@@ -1,8 +1,8 @@
 # Tool 5 — Timeline tổng (khoá). Xem docs/superpowers/specs/2026-11-27-tool-timeline-design.md
 stage: timeline
-version: 2
+version: 3
 title: Kiểm duyệt timeline tổng
-artifacts: [05_timeline, 04_voice/voice_manifest.yaml, 02_design/storyboard.yaml, 01_script/script.yaml]
+artifacts: [05_timeline, 04_voice/voice_manifest.yaml, 02_design/storyboard.yaml, 01_script/script.yaml, 00_brief/brief.yaml]
 items:
   - id: TML-A01
     group: Cấu trúc
@@ -25,6 +25,14 @@ items:
     method: auto
     check: subtitles_valid
     params: {path: 05_timeline/subtitles.srt, script: 01_script/script.yaml, max_chars: 42, max_lines: 2, min_s: 1.0}
+  - id: TML-A05
+    group: Pháp lý
+    title: Nhãn nội dung AI ở màn kết hiện ≥ 2 giây theo mốc thật
+    severity: chan
+    method: auto
+    check: timeline_ai_label
+    params: {path: 05_timeline/timeline.yaml, storyboard: 02_design/storyboard.yaml, brief: 00_brief/brief.yaml, min_s: 2}
+    notes: "Chủ dự án (Vinakiwata) DUYỆT ngày 29/11/2026 cùng thiết kế Tool 10: DSN-A12 ước theo thời lượng ước của kịch bản, timeline kiểm lại bằng mốc thật."
   - id: TML-A04
     group: Đồng bộ
     title: Timeline dựng từ đúng kịch bản, storyboard, giọng, brief hiện tại

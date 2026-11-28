@@ -1,8 +1,9 @@
 # Tool 10 — QC tổng trên bản master cuối cùng. Nhìn như người xem, đo như kỹ thuật viên.
+# Thiết kế: docs/superpowers/specs/2026-11-29-tool-qc-tong-design.md (v3 chủ dự án duyệt 29/11/2026)
 stage: final
-version: 2
+version: 3
 title: QC tổng bản master
-artifacts: [10_final/video.mp4, 10_final/subtitles.srt]
+artifacts: [10_final, 09_mix/manifest.json, 01_script/script.yaml]
 items:
   - id: FIN-A01
     group: Kỹ thuật
@@ -46,6 +47,31 @@ items:
     method: auto
     check: av_duration_match
     params: {path: 10_final/video.mp4, max_diff_s: 0.034}
+  - id: FIN-A07
+    group: Toàn vẹn
+    title: Master và phụ đề trùng byte với bản đã duyệt mix (09_mix)
+    severity: chan
+    method: auto
+    check: final_master_is_mix
+  - id: FIN-A08
+    group: Toàn vẹn
+    title: Phụ đề master khớp nguyên văn kịch bản (không câu thiếu, thừa, khác chữ)
+    severity: chan
+    method: auto
+    check: final_script_match
+  - id: FIN-A09
+    group: Người xem
+    title: Không đoạn > 8 giây vừa không thay đổi hình vừa không có lời mới
+    severity: nghiem_trong
+    method: auto
+    check: final_no_dead_segment
+    params: {max_s: 8}
+  - id: FIN-A10
+    group: Cấu trúc
+    title: Hồ sơ QC dựng từ đúng master hiện tại
+    severity: chan
+    method: auto
+    check: final_qc_current
   - id: FIN-C01
     group: Toàn vẹn
     title: Nội dung master đúng bản kịch bản đã duyệt (không thiếu/thừa câu nào)
@@ -79,6 +105,8 @@ items:
       Căn cứ: Luật Trí tuệ nhân tạo 134/2025/QH15 (hiệu lực 01/3/2026). Nội dung âm thanh, hình ảnh, video do AI tạo hoặc chỉnh sửa
       khi đưa ra công chúng phải được đánh dấu hoặc gắn nhãn. Giọng VieNeu-TTS là giọng AI.
       ĐẠT khi video có dòng ghi nhận trên hình (ví dụ ở màn kết) hoặc 11_package có nhãn trong mô tả và khai báo khi tải lên.
+      Nhãn trên hình: kiểm bằng khung cuối trong 10_final/qc/contact.png và mobile.png (cỡ điện thoại vẫn đọc được).
+      Nhãn trong mô tả và khai báo khi tải lên: kiểm ở cổng package.
   - id: FIN-C06
     group: Tổng thể
     title: Bảng điểm chất lượng tổng ≥ 85/100 theo cảm nhận chuyên môn

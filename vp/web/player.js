@@ -304,7 +304,7 @@
         const L = (r.left - sr.left) / k, T = (r.top - sr.top) / k, R = (r.right - sr.left) / k, B = (r.bottom - sr.top) / k;
         const hit = [['left', L < M.left - 1], ['top', T < M.top - 1], ['right', R > W - M.right + 1], ['bottom', B > H - M.bottom + 1]]
           .filter(x => x[1]).map(x => x[0]);
-        if (hit.length) {
+        if (hit.length && !it.e.safe_exempt) {          // nhãn AI 'sát mép dưới' — miễn vùng an toàn
           const who = [...new Set(hit.map(s_ => PNAME[(M.by || {})[s_]]).filter(Boolean))].join(', ');
           out.push(`${sh.s.id}/${it.e.id}: chữ ra ngoài vùng an toàn ở cạnh ${hit.join('/')}` + (who ? ` (${who} che)` : ''));
         }
