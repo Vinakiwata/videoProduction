@@ -18,6 +18,7 @@
   presentation build|check|preview|lint <dự án>  Tool 7: trang trình chiếu tất định, chụp kiểm bằng Chrome, tờ khung mốc
   render build|lint <dự án>                   Tool 8: chụp trang trình chiếu từng khung → video_silent.mp4 (+ bản xem nhanh có giọng)
   mix sfx|build|lint <dự án>                  Tool 9: SFX tự tổng hợp + giọng → −14 LUFS, ghép với video 08 → 09_mix/video.mp4
+  final build|lint <dự án>                    Tool 10: master (chép từ 09) + hồ sơ QC tổng (tờ khung, tờ điện thoại, hoạt động hình, so kịch bản)
   timeline build <dự án> [--breath 0.6 --breath-scene 0.9]        khoá thời gian theo khung + phụ đề
   animatic build <dự án> [--fps 15]            animatic: khung theo mốc thời gian + phụ đề + tiếng động nháp
 """
@@ -30,7 +31,7 @@ import yaml
 
 from vp import brief as brief_tool
 from vp import platforms
-from vp import animatic, animation_tools, design_tools, presentation_tools, render_tools, mix_tools, review, sfx, script_tools, stages, timeline, voice
+from vp import animatic, animation_tools, design_tools, presentation_tools, render_tools, mix_tools, final_tools, review, sfx, script_tools, stages, timeline, voice
 from vp.project import create_project
 from vp.checklist import ChecklistError
 
@@ -181,6 +182,17 @@ def cmd_mix(a):
         _print_lint(mix_tools.lint(p))
 
 
+def cmd_final(a):
+    p = Path(a.project)
+    if a.action == "build":
+        out = final_tools.build(p)
+        m = json.loads((p / final_tools.DIR / "qc" / "qc_manifest.json").read_text(encoding="utf-8"))
+        print(f"Đã dựng master {out} và hồ sơ QC — đoạn tĩnh dài nhất {m['longest_dead_s']} giây, "
+              f"phụ đề {'khớp' if m['script_diff_ok'] else 'CÓ CHÊNH LỆCH với'} kịch bản, độ to {m['loudness']['lufs']} LUFS")
+    else:
+        _print_lint(final_tools.lint(p))
+
+
 def cmd_presentation(a):
     p = Path(a.project)
     if a.action == "build":
@@ -266,6 +278,8 @@ def main(argv=None):
     rn.add_argument("project"); rn.set_defaults(fn=cmd_render)
     mx = sub.add_parser("mix"); mx.add_argument("action", choices=["sfx", "build", "lint"])
     mx.add_argument("project"); mx.set_defaults(fn=cmd_mix)
+    fn_ = sub.add_parser("final"); fn_.add_argument("action", choices=["build", "lint"])
+    fn_.add_argument("project"); fn_.set_defaults(fn=cmd_final)
     s = sub.add_parser("status"); s.add_argument("project"); s.set_defaults(fn=cmd_status)
     a = ap.parse_args(argv)
     try:
@@ -273,7 +287,7 @@ def main(argv=None):
     except (review.ReviewError, ChecklistError, brief_tool.BriefError, script_tools.ScriptToolError,
             design_tools.DesignToolError, animatic.AnimaticError, voice.VoiceError, timeline.TimelineError,
             animation_tools.AnimationToolError, presentation_tools.PresentationError, platforms.PlatformError,
-            render_tools.RenderError, mix_tools.MixError, sfx.SfxError) as e:
+            render_tools.RenderError, mix_tools.MixError, sfx.SfxError, final_tools.FinalError) as e:
         sys.exit(f"LỖI: {e}")
 
 
