@@ -134,3 +134,52 @@ def test_tail_after_last_voice(tproj):
     tl.build(tproj, check_gate=False, tail=0.5)
     t2 = load(tproj)
     assert t2["total_frames"] == t["total_frames"] - 15
+
+
+def test_split_lines_no_orphan_tail():
+    """Không cắt giữa cụm để lại đuôi mồ côi ('li / ti,', 'hàng triệu / năm,')."""
+    a = tl.split_lines("Nước mưa ấy chảy trên đá, bào mòn dần và hoà tan các khoáng chất li ti, trong đó có muối.", 42)
+    b = tl.split_lines("Mây lại đổ mưa, vòng tuần hoàn ấy lặp lại suốt hàng triệu năm, khiến muối trong biển tích tụ dần.", 42)
+    for ln in a + b:
+        assert len(ln) <= 42
+        assert not ln.startswith(("ti,", "năm,")), (a, b)
+    assert " ".join(a).split() == "Nước mưa ấy chảy trên đá, bào mòn dần và hoà tan các khoáng chất li ti, trong đó có muối.".split()
+
+
+def test_subtitle_boundary_snaps_to_real_pause(tmp_path):
+    """Ranh giới hai dòng trong một đoạn kéo về khoảng lặng thật của giọng (±0,4 giây)."""
+    import numpy as np
+    from test_mix import write_wav, speechlike
+    sr = 48000
+    x = np.concatenate([speechlike(1.3), np.zeros(int(0.25 * sr)), speechlike(1.2)])
+    write_wav(tmp_path / "s.wav", x)
+    pauses = tl.voice_pauses(tmp_path / "s.wav", start_frame=30, fps=30)
+    assert any(abs(p - (30 + 1.425 * 30)) <= 2 for p in pauses)
+    seg = {"text": "Một hai ba bốn năm sáu bảy tám chín mười, mười một mười hai mười ba", "start_frame": 30,
+           "speech_end_frame": 30 + round(2.75 * 30), "end_frame": 30 + round(2.75 * 30) + 18}
+    cues = tl._subtitle_cues(seg, 30, 42, 1, 30, pauses=pauses)
+    assert len(cues) == 2
+    assert abs(cues[0]["end"] - (30 + 1.425 * 30)) <= 2 and cues[1]["start"] == cues[0]["end"]
+
+
+def test_subtitle_groups_break_after_punctuation():
+    """Gom dòng thành cụm sao cho ranh giới cụm rơi sau dấu câu (chỗ người đọc ngắt hơi), không giữa câu."""
+    seg = {"text": "Nước mưa ấy chảy trên đá, bào mòn dần và hoà tan các khoáng chất li ti, trong đó có muối.",
+           "start_frame": 0, "speech_end_frame": 128, "end_frame": 146}
+    cues = tl._subtitle_cues(seg, 30, 42, 2, 30)
+    for c in cues[:-1]:
+        assert c["lines"][-1].rstrip().endswith((",", ".", "!", "?", ";", ":")), [c["lines"] for c in cues]
+    seg2 = {"text": "Mây lại đổ mưa, vòng tuần hoàn ấy lặp lại suốt hàng triệu năm, khiến muối trong biển tích tụ dần.",
+            "start_frame": 0, "speech_end_frame": 148, "end_frame": 166}
+    cues2 = tl._subtitle_cues(seg2, 30, 42, 2, 30)
+    for c in cues2[:-1]:
+        assert c["lines"][-1].rstrip().endswith((",", ".")), [c["lines"] for c in cues2]
+
+
+def test_subtitle_groups_avoid_too_short_cue():
+    """'Ngoài ra,' đọc chưa tới 1 giây: không tách thành cụm riêng (sẽ bị kéo dài lấn sang lời sau)."""
+    seg = {"text": "Ngoài ra, núi lửa và các khe nứt nóng dưới đáy biển cũng bổ sung thêm khoáng chất.",
+           "start_frame": 0, "speech_end_frame": 125, "end_frame": 152}
+    cues = tl._subtitle_cues(seg, 30, 42, 2, 30)
+    assert cues[0]["lines"] != ["Ngoài ra,"], [c["lines"] for c in cues]
+    assert all(c["end"] - c["start"] >= 30 for c in cues)
