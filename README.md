@@ -15,7 +15,7 @@ Giữa hai công đoạn luôn có một **cổng kiểm duyệt theo checklist*
 | 7 | Web trình chiếu theo khung của brief (1080×1920) | `07_presentation` | checklist ✅ · tool ✅ (`vp presentation build/check/preview/lint`, skill `vp-trinh-chieu`) |
 | 8 | Render khung hình | `08_render` | checklist ✅ · tool ✅ (`vp render build/lint`, skill `vp-render`) |
 | 9 | Mix âm thanh & ghép | `09_mix` | checklist ✅ · tool ✅ (`vp mix sfx/build/lint`, skill `vp-mix`) |
-| 10 | QC tổng | `10_final` | checklist ✅ · tool ⏳ |
+| 10 | QC tổng | `10_final` | checklist ✅ · tool ✅ (`vp final build/lint`, skill `vp-qc-tong`) |
 | 11 | Đóng gói xuất bản | `11_package` | checklist ✅ · tool ⏳ |
 
 ## Xem lại kết quả duyệt
