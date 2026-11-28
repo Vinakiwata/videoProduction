@@ -17,6 +17,7 @@
   animation init|sync|preview|lint <dự án>     Tool 6: danh mục hình (SVG + linh vật PNG), tờ xem trước, kiểm nhanh
   presentation build|check|preview|lint <dự án>  Tool 7: trang trình chiếu tất định, chụp kiểm bằng Chrome, tờ khung mốc
   render build|lint <dự án>                   Tool 8: chụp trang trình chiếu từng khung → video_silent.mp4 (+ bản xem nhanh có giọng)
+  mix sfx|build|lint <dự án>                  Tool 9: SFX tự tổng hợp + giọng → −14 LUFS, ghép với video 08 → 09_mix/video.mp4
   timeline build <dự án> [--breath 0.6 --breath-scene 0.9]        khoá thời gian theo khung + phụ đề
   animatic build <dự án> [--fps 15]            animatic: khung theo mốc thời gian + phụ đề + tiếng động nháp
 """
@@ -29,7 +30,7 @@ import yaml
 
 from vp import brief as brief_tool
 from vp import platforms
-from vp import animatic, animation_tools, design_tools, presentation_tools, render_tools, review, script_tools, stages, timeline, voice
+from vp import animatic, animation_tools, design_tools, presentation_tools, render_tools, mix_tools, review, sfx, script_tools, stages, timeline, voice
 from vp.project import create_project
 from vp.checklist import ChecklistError
 
@@ -151,7 +152,7 @@ def cmd_voice(a):
 
 
 def cmd_timeline(a):
-    out = timeline.build(Path(a.project), breath=a.breath, breath_scene=a.breath_scene, question_extra=a.question_extra)
+    out = timeline.build(Path(a.project), breath=a.breath, breath_scene=a.breath_scene, question_extra=a.question_extra, tail=a.tail)
     import yaml as _y
     t = _y.safe_load(out.read_text(encoding="utf-8"))
     print(f"Đã khoá timeline {out}: {t['total_frames']} khung = {t['total_s']}s @ {t['fps']:g} fps, "
@@ -165,6 +166,19 @@ def cmd_render(a):
         print(f"Đã render {out} — {json.loads((p / render_tools.DIR / 'manifest.json').read_text(encoding='utf-8'))['seconds']} giây")
     else:
         _print_lint(render_tools.lint(p))
+
+
+def cmd_mix(a):
+    p = Path(a.project)
+    if a.action == "sfx":
+        d = mix_tools.build_sfx(p)
+        print(f"Đã dựng tiếng động vào {d / 'sfx'} — nghe thử {d / 'sfx_preview.wav'}")
+    elif a.action == "build":
+        out = mix_tools.build(p)
+        m = json.loads((p / mix_tools.DIR / "manifest.json").read_text(encoding="utf-8"))
+        print(f"Đã mix {out} — {len(m['sfx'])} SFX, độ to {m['loudnorm']['output_i']} LUFS ({m['loudnorm']['normalization_type']})")
+    else:
+        _print_lint(mix_tools.lint(p))
 
 
 def cmd_presentation(a):
@@ -242,6 +256,7 @@ def main(argv=None):
     tlp.add_argument("--breath", type=float, default=0.60, help="ngắt giữa hai đoạn cùng cảnh (giây)")
     tlp.add_argument("--breath-scene", type=float, default=0.90, help="ngắt khi sang cảnh mới (giây)")
     tlp.add_argument("--question-extra", type=float, default=0.10, help="cộng thêm sau câu hỏi/cảm thán (giây)")
+    tlp.add_argument("--tail", type=float, default=1.0, help="màn kết giữ thêm sau lời cuối (giây)")
     tlp.set_defaults(fn=cmd_timeline)
     an = sub.add_parser("animation"); an.add_argument("action", choices=["init", "sync", "preview", "lint"])
     an.add_argument("project"); an.add_argument("--force", action="store_true"); an.set_defaults(fn=cmd_animation)
@@ -249,6 +264,8 @@ def main(argv=None):
     pr.add_argument("project"); pr.set_defaults(fn=cmd_presentation)
     rn = sub.add_parser("render"); rn.add_argument("action", choices=["build", "lint"])
     rn.add_argument("project"); rn.set_defaults(fn=cmd_render)
+    mx = sub.add_parser("mix"); mx.add_argument("action", choices=["sfx", "build", "lint"])
+    mx.add_argument("project"); mx.set_defaults(fn=cmd_mix)
     s = sub.add_parser("status"); s.add_argument("project"); s.set_defaults(fn=cmd_status)
     a = ap.parse_args(argv)
     try:
@@ -256,7 +273,7 @@ def main(argv=None):
     except (review.ReviewError, ChecklistError, brief_tool.BriefError, script_tools.ScriptToolError,
             design_tools.DesignToolError, animatic.AnimaticError, voice.VoiceError, timeline.TimelineError,
             animation_tools.AnimationToolError, presentation_tools.PresentationError, platforms.PlatformError,
-            render_tools.RenderError) as e:
+            render_tools.RenderError, mix_tools.MixError, sfx.SfxError) as e:
         sys.exit(f"LỖI: {e}")
 
 

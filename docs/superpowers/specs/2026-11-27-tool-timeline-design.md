@@ -47,3 +47,7 @@ Checklist `timeline` v2: ba mục trên ở mức **chặn**. Bỏ TML-C01, C02,
 1. Nhịp thở mặc định 0,35 giây, sau câu hỏi hoặc cảm thán 0,45 giây.
 2. Phụ đề ≤ 42 ký tự mỗi dòng, ≤ 2 dòng, ≥ 1 giây (theo thói quen phụ đề phát sóng và gợi ý của YouTube).
 3. Khoảng thở thuộc về khung cuối của đoạn trước.
+
+## Bổ sung 28/11/2026 — đuôi video (chủ dự án duyệt)
+- Tham số `tail` (mặc định 1,0 giây, CLI `--tail`): nếu đoạn cuối là giọng thì cộng `tail` sau lời cuối làm khoảng thở; khung hình cuối (màn kết) kéo dài theo. Ghi vào `params.tail_s`.
+- Lý do: lời kêu gọi cuối từng dứt sát mép video, fade ra 250 ms của Tool 09 đè lên âm tiết cuối và màn "Cảm ơn bạn đã xem" không có nhịp đọng lại.

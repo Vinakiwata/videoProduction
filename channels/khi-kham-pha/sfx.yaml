@@ -1,0 +1,11 @@
+# Kho tiếng động của kênh Khỉ Khám Phá — mọi âm tự tổng hợp bằng code (vp/sfx.py), không dùng file tải về.
+# name: đúng tên dùng trong storyboard (không phân biệt hoa thường, khoảng trắng thừa).
+# gain_db: mức so với chuẩn của Tool mix (giọng − 8 LU). seed: hạt giống ngẫu nhiên → dựng lại ra y hệt.
+version: 1
+sounds:
+  - {name: pop, recipe: pop, gain_db: 0, seed: 1}
+  - {name: pop nhẹ, recipe: pop, gain_db: -4, seed: 2, params: {f0: 700}}
+  - {name: click, recipe: click, gain_db: -2, seed: 3}
+  - {name: whoosh nhẹ, recipe: whoosh, gain_db: -3, seed: 4}
+  - {name: lách tách nhẹ, recipe: crackle, gain_db: -3, seed: 5}
+  - {name: nước chảy róc rách, recipe: bubble, gain_db: -2, seed: 6}

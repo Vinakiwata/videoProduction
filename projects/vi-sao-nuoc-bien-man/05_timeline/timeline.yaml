@@ -1,10 +1,11 @@
 fps: 30.0
-total_frames: 1626
-total_s: 54.2
+total_frames: 1656
+total_s: 55.2
 params:
   breath_s: 0.6
   breath_scene_s: 0.9
   question_extra_s: 0.1
+  tail_s: 1.0
 segments:
 - id: S01-00
   kind: silent
@@ -102,8 +103,8 @@ segments:
   text: Đăng ký kênh để Khỉ khám phá cùng bạn thêm nhiều hiện tượng khoa học nhé!
   start_frame: 1529
   speech_end_frame: 1626
-  end_frame: 1626
-  breath_s: 0.0
+  end_frame: 1656
+  breath_s: 1.0
 voice:
 - segment: S01-01
   file: 04_voice/segments/S01-01.wav
@@ -302,7 +303,7 @@ shots:
 - id: S05-02-a
   segment: S05-02
   start_frame: 1529
-  end_frame: 1626
+  end_frame: 1656
   content_end_frame: 1626
   transition_in: crossfade
   camera:

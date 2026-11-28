@@ -21,6 +21,9 @@ class TimelineError(RuntimeError):
 
 # ---------- phụ đề ----------
 
+PUNCT_END = (",", ".", "!", "?", ";", ":", "…")
+
+
 def split_lines(text: str, max_chars: int = 42) -> list[str]:
     """Tách thành dòng ≤ max_chars: ưu tiên dấu câu, rồi trước từ nối, cuối cùng theo độ dài."""
     phrases = [p.strip() for p in re.split(r"(?<=[,.!?;:…])\s+", text.strip()) if p.strip()]
@@ -37,6 +40,8 @@ def split_lines(text: str, max_chars: int = 42) -> list[str]:
                 if len(left) > max_chars:
                     break
                 sc = (max_chars - len(left)) + (0 if words[i].lower() in BREAK_BEFORE else 8)
+                if len(" ".join(words[i:])) < 12:      # đuôi mồ côi ('li / ti,') — cắt giữa cụm, khó đọc
+                    sc += 30
                 if sc < score:
                     best, score = i, sc
             out.append(" ".join(words[:best]))
@@ -59,15 +64,71 @@ def _srt_time(frame: int, fps: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
-def _subtitle_cues(seg: dict, fps: float, max_chars: int, max_lines: int, min_frames: int) -> list[dict]:
+def voice_pauses(wav: Path, start_frame: int, fps: float, min_gap_s: float = 0.05) -> list[int]:
+    """Khung (tuyệt đối) ở giữa các khoảng lặng thật trong một đoạn giọng — để đặt ranh giới phụ đề."""
+    import numpy as np
+    from vp.mix import SR, read_mono
+    x = read_mono(Path(wav))
+    hop = SR // 100
+    if len(x) < hop * 3:
+        return []
+    env = np.array([np.sqrt(np.mean(x[i:i + hop] ** 2)) for i in range(0, len(x) - hop + 1, hop)])
+    db = 20 * np.log10(np.convolve(env, np.ones(5) / 5, "same") + 1e-9)
+    quiet = db < np.percentile(db, 90) - 25
+    out, i = [], 0
+    while i < len(quiet):
+        if quiet[i]:
+            j = i
+            while j < len(quiet) and quiet[j]:
+                j += 1
+            if (j - i) / 100 >= min_gap_s and i > 0 and j < len(quiet):      # bỏ lặng đầu/cuối đoạn
+                out.append(start_frame + round((i + j) / 2 / 100 * fps))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def _group_lines(lines: list[str], max_lines: int, too_short=None) -> list[list[str]]:
+    """Gom dòng thành cụm ≤ max_lines; ranh giới cụm ưu tiên rơi sau dấu câu (chỗ ngắt hơi), rồi ít cụm nhất."""
+    n = len(lines)
+    best: list[tuple[int, list[int]] | None] = [None] * (n + 1)
+    best[0] = (0, [])
+    for i in range(n):
+        if best[i] is None:
+            continue
+        for k in range(1, max_lines + 1):
+            j = i + k
+            if j > n:
+                break
+            cost = best[i][0] + 1 + (0 if j == n or lines[j - 1].rstrip().endswith(PUNCT_END) else 10)
+            if too_short and too_short(lines[i:j]):      # cụm ngắn hơn tối thiểu sẽ bị kéo lấn sang lời sau
+                cost += 20
+            if best[j] is None or cost < best[j][0]:
+                best[j] = (cost, best[i][1] + [j])
+    cuts, prev, out = best[n][1], 0, []
+    for c in cuts:
+        out.append(lines[prev:c]); prev = c
+    return out
+
+
+def _subtitle_cues(seg: dict, fps: float, max_chars: int, max_lines: int, min_frames: int,
+                   pauses: list[int] | None = None, snap_s: float = 0.4) -> list[dict]:
     lines = split_lines(seg["text"], max_chars)
-    groups = [lines[i:i + max_lines] for i in range(0, len(lines), max_lines)]
-    total_syl = max(1, sum(syllables(" ".join(g)) for g in groups))
     span = seg["speech_end_frame"] - seg["start_frame"]
+    all_syl = max(1, syllables(" ".join(lines)))
+    # ước theo âm tiết hụt với cụm ngắn có dấu phẩy (ngắt hơi kéo dài) → chỉ phạt khi dưới 75% tối thiểu
+    groups = _group_lines(lines, max_lines, lambda g: span * syllables(" ".join(g)) / all_syl < 0.75 * min_frames)
+    total_syl = max(1, sum(syllables(" ".join(g)) for g in groups))
     cues, f = [], seg["start_frame"]
     for i, g in enumerate(groups):
         n = round(span * syllables(" ".join(g)) / total_syl)
         end = seg["speech_end_frame"] if i == len(groups) - 1 else f + n
+        if pauses and i < len(groups) - 1:
+            # ranh giới ước theo âm tiết → kéo về khoảng lặng thật gần nhất (±snap_s)
+            near = [p for p in pauses if abs(p - end) <= snap_s * fps and f < p < seg["speech_end_frame"]]
+            if near:
+                end = min(near, key=lambda p: abs(p - end))
         cues.append({"start": f, "end": end, "lines": g})
         f = end
     # cụm quá ngắn: gộp với cụm trước nếu còn chỗ dòng
@@ -106,7 +167,7 @@ def input_hash(project: Path, params: dict) -> str:
 
 
 def build(project: Path, breath: float = 0.60, breath_scene: float = 0.90, question_extra: float = 0.10,
-          max_chars: int = 42,
+          tail: float = 1.0, max_chars: int = 42,
           max_lines: int = 2, min_sub_s: float = 1.0, check_gate: bool = True) -> Path:
     project = Path(project)
     if check_gate:
@@ -135,6 +196,8 @@ def build(project: Path, breath: float = 0.60, breath_scene: float = 0.90, quest
                 b = (breath if same_scene else breath_scene)
                 if s["text"].rstrip().endswith(("?", "!")):
                     b += question_extra
+            elif nxt is None:
+                b = tail      # đuôi: màn kết giữ thêm sau lời cuối, chữ cuối không bị fade/cắt
         else:
             n = round(float(s.get("est_duration_s") or 0) * fps)
             b = 0.0
@@ -184,19 +247,21 @@ def build(project: Path, breath: float = 0.60, breath_scene: float = 0.90, quest
     out = project / DIR
     out.mkdir(parents=True, exist_ok=True)
     tl = {"fps": fps, "total_frames": total, "total_s": round(total / fps, 3),
-          "params": {"breath_s": breath, "breath_scene_s": breath_scene, "question_extra_s": question_extra},
+          "params": {"breath_s": breath, "breath_scene_s": breath_scene, "question_extra_s": question_extra, "tail_s": tail},
           "segments": segs, "voice": voice_track, "shots": shots, "cues": cues, "sfx": sfx, "music": []}
     dump_yaml(out / "timeline.yaml", tl)
 
     srt, k = [], 1
+    vfile = {v["segment"]: v["file"] for v in voice_track}
     for sg in segs:
         if sg["kind"] != "voice":
             continue
-        for c in _subtitle_cues(sg, fps, max_chars, max_lines, round(min_sub_s * fps)):
+        pz = voice_pauses(project / vfile[sg["id"]], sg["start_frame"], fps) if sg["id"] in vfile else None
+        for c in _subtitle_cues(sg, fps, max_chars, max_lines, round(min_sub_s * fps), pauses=pz):
             srt += [str(k), f"{_srt_time(c['start'], fps)} --> {_srt_time(c['end'], fps)}", *c["lines"], ""]
             k += 1
     (out / "subtitles.srt").write_text("\n".join(srt), encoding="utf-8")
-    params = {"breath": breath, "breath_scene": breath_scene, "question_extra": question_extra, "max_chars": max_chars, "max_lines": max_lines,
+    params = {"breath": breath, "breath_scene": breath_scene, "question_extra": question_extra, "tail": tail, "max_chars": max_chars, "max_lines": max_lines,
               "min_sub_s": min_sub_s}
     (out / "manifest.json").write_text(json.dumps({"hash": input_hash(project, params), "params": params},
                                                   ensure_ascii=False, indent=2), encoding="utf-8")
