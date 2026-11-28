@@ -167,6 +167,30 @@
           "minimum": -6,
           "maximum": 6,
           "description": "Nâng/hạ tông giọng sau khi tạo (nửa cung, giữ độ dài). Khỉ Khám Phá: +2,5 để giọng giống bạn ~15 tuổi"
+        },
+        "ai_disclosure": {
+          "type": "object",
+          "description": "Nhãn nội dung AI bắt buộc (Luật Trí tuệ nhân tạo 134/2025/QH15) — dòng chữ ở màn kết",
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 5
+            },
+            "font_px": {
+              "type": "integer",
+              "minimum": 24
+            },
+            "where": {
+              "type": "string",
+              "enum": [
+                "end_card"
+              ]
+            }
+          }
         }
       }
     },

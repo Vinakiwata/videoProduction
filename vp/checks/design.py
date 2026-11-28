@@ -425,3 +425,50 @@ def mascot(project: Path, params: dict) -> CheckResult:
         return _fmt(bad, "Linh vật chưa đúng luật:")
     where = ", ".join(f"{s}:{masc[a].get('expression')}" for s, a in uses)
     return CheckResult("pass", f"{m['name']} phản ứng {len(uses)} lần ({where}) và có mặt ở cảnh kết {shots[-1]['id']}.")
+
+
+@register("storyboard_ai_label")
+def ai_label(project: Path, params: dict) -> CheckResult:
+    """Nhãn nội dung AI (Luật Trí tuệ nhân tạo 134/2025/QH15): kênh khai báo brand.ai_disclosure thì khung hình cuối
+    phải có đúng dòng chữ đó, đủ cỡ, trong vùng an toàn, hiện ≥ min_s giây (ước theo est_duration_s của đoạn).
+    Chủ dự án duyệt 29/11/2026."""
+    import re
+    from vp import platforms as pf
+    from vp.checks.script import segments as script_segments
+    brief = load_yaml(project, params.get("brief", "00_brief/brief.yaml")) or {}
+    ai = (brief.get("brand") or {}).get("ai_disclosure")
+    if not ai:
+        return CheckResult("pass", "Kênh không khai báo nội dung AI (brand.ai_disclosure) — không cần nhãn.")
+    norm = lambda s: re.sub(r"\s+", " ", str(s)).strip()
+    want, min_px, min_s = norm(ai["text"]), int(ai.get("font_px", 48)), float(params.get("min_s", 2))
+    sb = load_yaml(project, params["path"]) or {}
+    shots = sb.get("shots") or []
+    if not shots:
+        return CheckResult("fail", "Storyboard chưa có khung hình.")
+    last = shots[-1]
+    els = [e for e in last.get("elements") or [] if "text" in e and norm(e["text"]) == want]
+    if not els:
+        return CheckResult("fail", f"Khung hình cuối {last['id']} chưa có nhãn AI \"{want}\" (brand.ai_disclosure). "
+                                   f"Thêm một phần tử chữ đúng dòng đó, ≥ {min_px} px, trong vùng an toàn.")
+    e = els[0]
+    cv = (sb.get("meta") or {}).get("canvas") or {"width": 1080, "height": 1920}
+    W, H = cv["width"], cv["height"]
+    m = pf.safe_margins(brief)
+    bx = e["box"]
+    x0, y0, x1, y1 = W * bx["x"] / 100, H * bx["y"] / 100, W * (bx["x"] + bx["w"]) / 100, H * (bx["y"] + bx["h"]) / 100
+    bad = []
+    if int(e.get("font_px", 0)) < min_px:
+        bad.append(f"cỡ chữ {e.get('font_px')} px < {min_px} px")
+    if x0 < m["left"] - 0.5 or y0 < m["top"] - 0.5 or x1 > W - m["right"] + 0.5 or y1 > H - m["bottom"] + 0.5:
+        bad.append(f"hộp {x0:.0f},{y0:.0f} → {x1:.0f},{y1:.0f} px ra ngoài vùng an toàn")
+    script = load_yaml(project, params.get("script", "01_script/script.yaml")) or {}
+    est = {s["id"]: float(s.get("est_duration_s") or 0) for _, s in script_segments(script)}
+    a, b = last.get("span", [0, 1])
+    dur = est.get(last.get("segment"), 0) * (b - a)
+    shown = dur * (1 - float((e.get("enter") or {}).get("at", 0)))
+    if shown < min_s:
+        bad.append(f"chỉ hiện khoảng {shown:.1f} giây (cần ≥ {min_s:g} giây) — cho nhãn vào sớm hơn")
+    if bad:
+        return _fmt(bad, f"Nhãn AI \"{want}\" ở {last['id']}/{e['id']} chưa đạt:")
+    return CheckResult("pass", f"Khung cuối {last['id']}/{e['id']} có nhãn AI \"{want}\" {e.get('font_px')} px, trong vùng an toàn, "
+                               f"hiện khoảng {shown:.1f} giây (ước).")

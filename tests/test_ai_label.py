@@ -1,0 +1,82 @@
+"""Nhãn nội dung AI bắt buộc ở màn kết (Luật Trí tuệ nhân tạo 134/2025/QH15) — DSN-A12."""
+import pytest
+import yaml
+
+from vp.channel import load_channel
+from vp.checklist import load_checklist
+from vp.checks import run_check
+
+LABEL = "Giọng đọc tạo bằng AI"
+P = {"path": "02_design/storyboard.yaml", "brief": "00_brief/brief.yaml", "script": "01_script/script.yaml", "min_s": 2}
+
+
+def _w(p, rel, data):
+    f = p / rel
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
+
+
+@pytest.fixture
+def lp(tmp_path):
+    p = tmp_path / "pr"
+    _w(p, "00_brief/brief.yaml", {"format": {"width": 1080, "height": 1920, "fps": 30}, "platforms": ["youtube_shorts"],
+                                  "brand": {"ai_disclosure": {"text": LABEL, "font_px": 48, "where": "end_card"}}})
+    _w(p, "01_script/script.yaml", {"scenes": [{"id": "S01", "segments": [
+        {"id": "S01-01", "kind": "voice", "text": "a", "est_duration_s": 2.0},
+        {"id": "S01-02", "kind": "voice", "text": "b", "est_duration_s": 4.0}]}]})
+    _w(p, "02_design/storyboard.yaml", {"meta": {"canvas": {"width": 1080, "height": 1920, "fps": 30}}, "shots": [
+        {"id": "S01-01-a", "segment": "S01-01", "span": [0, 1], "elements": []},
+        {"id": "S01-02-a", "segment": "S01-02", "span": [0, 1], "elements": [
+            {"id": "e5", "text": LABEL, "style": "label", "font_px": 48, "color": "#FFFFFF",
+             "box": {"x": 7, "y": 70, "w": 76, "h": 4.5}, "enter": {"anim": "fade", "at": 0.1}}]}]})
+    return p
+
+
+def _edit(p, fn):
+    f = p / "02_design" / "storyboard.yaml"
+    sb = yaml.safe_load(f.read_text(encoding="utf-8"))
+    fn(sb["shots"][-1]["elements"][0], sb)
+    f.write_text(yaml.safe_dump(sb, allow_unicode=True), encoding="utf-8")
+
+
+def test_ai_label_passes(lp):
+    r = run_check("storyboard_ai_label", lp, P)
+    assert r.status == "pass", r.evidence
+    assert LABEL in r.evidence
+
+
+@pytest.mark.parametrize("change,why", [
+    (lambda e, sb: e.update(text="Giọng AI"), "chưa có"),
+    (lambda e, sb: e.update(font_px=40), "48"),
+    (lambda e, sb: e["box"].update(y=74), "vùng an toàn"),
+    (lambda e, sb: e["enter"].update(at=0.6), "giây"),
+    (lambda e, sb: sb["shots"].reverse(), "chưa có"),
+])
+def test_ai_label_rules(lp, change, why):
+    _edit(lp, change)
+    r = run_check("storyboard_ai_label", lp, P)
+    assert r.status == "fail" and why in r.evidence, r.evidence
+
+
+def test_ai_label_whitespace_tolerant(lp):
+    _edit(lp, lambda e, sb: e.update(text="Giọng đọc  tạo\nbằng AI"))
+    assert run_check("storyboard_ai_label", lp, P).status == "pass"
+
+
+def test_ai_label_not_required(lp):
+    _w(lp, "00_brief/brief.yaml", {"format": {"width": 1080, "height": 1920, "fps": 30}, "brand": {}})
+    _edit(lp, lambda e, sb: e.update(text="khác"))
+    r = run_check("storyboard_ai_label", lp, P)
+    assert r.status == "pass" and "không khai báo" in r.evidence
+
+
+def test_channel_has_ai_disclosure():
+    ch = load_channel("khi-kham-pha")
+    assert ch["brand"]["ai_disclosure"] == {"text": LABEL, "font_px": 48, "where": "end_card"}
+
+
+def test_design_checklist_v7():
+    cl = load_checklist("design")
+    assert cl["version"] == 7
+    it = [i for i in cl["items"] if i["id"] == "DSN-A12"][0]
+    assert it["severity"] == "chan" and it["check"] == "storyboard_ai_label" and it["method"] == "auto"
