@@ -16,7 +16,7 @@ Giữa hai công đoạn luôn có một **cổng kiểm duyệt theo checklist*
 | 8 | Render khung hình | `08_render` | checklist ✅ · tool ✅ (`vp render build/lint`, skill `vp-render`) |
 | 9 | Mix âm thanh & ghép | `09_mix` | checklist ✅ · tool ✅ (`vp mix sfx/build/lint`, skill `vp-mix`) |
 | 10 | QC tổng | `10_final` | checklist ✅ · tool ✅ (`vp final build/lint`, skill `vp-qc-tong`) |
-| 11 | Đóng gói xuất bản | `11_package` | checklist ✅ · tool ⏳ |
+| 11 | Đóng gói xuất bản | `11_package` | checklist ✅ · tool ✅ (`vp package init/build/lint`, skill `vp-dong-goi`) |
 
 ## Xem lại kết quả duyệt
 - Nhật ký mọi lần duyệt của một dự án: `projects/<dự án>/reviews/LOG.md`
