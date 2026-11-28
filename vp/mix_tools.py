@@ -29,6 +29,26 @@ def sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def library_path(channel: str, channels_dir: Path | None = None) -> Path:
+    from vp.channel import CHANNELS_DIR
+    return Path(channels_dir or CHANNELS_DIR) / channel / "sfx.yaml"
+
+
+def _ref(path: Path) -> str:
+    """'@channels/…' khi nằm trong repo (như artifact của cổng), đường dẫn tuyệt đối khi ở ngoài (test)."""
+    p = path.resolve()
+    try:
+        return "@" + p.relative_to(review.REPO_ROOT.resolve()).as_posix()
+    except ValueError:
+        return str(p)
+
+
+def resolve_ref(project: Path, rel: str) -> Path:
+    if rel.startswith("@"):
+        return review.REPO_ROOT / rel[1:]
+    return Path(rel) if Path(rel).is_absolute() else Path(project) / rel
+
+
 def _channel(project: Path) -> str:
     ref = (load_yaml(project, "00_brief/brief.yaml") or {}).get("channel_ref")
     if not ref:
@@ -106,6 +126,10 @@ def build(project: Path, check_gate: bool = True, channels_dir: Path | None = No
             raise MixError(f"Thiếu {f.relative_to(project)}")
     out = project / DIR
     out.mkdir(parents=True, exist_ok=True)
+    final = out / "video.mp4"
+    # Bản cũ bị gỡ trước khi đụng vào stems: dựng hỏng giữa chừng thì mọi mục kiểm trượt, không chấm đạt nhầm trên bản cũ
+    for f in (out / "manifest.json", final):
+        f.unlink(missing_ok=True)
 
     voice = mix.voice_stem(project, tl)
     vl = mix.integrated_lufs(voice)
@@ -118,7 +142,6 @@ def build(project: Path, check_gate: bool = True, channels_dir: Path | None = No
     build_sfx(project, channels_dir)
 
     tmp_mp4 = out / "video.tmp.mp4"
-    final = out / "video.mp4"
     total_s = mix.n_samples(tl) / mix.SR
     try:
         with tempfile.TemporaryDirectory() as tmp:
@@ -143,6 +166,8 @@ def build(project: Path, check_gate: bool = True, channels_dir: Path | None = No
     ver = subprocess.run(["ffmpeg", "-version"], capture_output=True, text=True).stdout.splitlines()[0]
     (out / "manifest.json").write_text(json.dumps({
         "video_sha256": sha256(video), "timeline_sha256": sha256(project / "05_timeline" / "timeline.yaml"),
+        "inputs": {**{v["file"]: sha256(project / v["file"]) for v in tl.get("voice") or []},
+                   _ref(library_path(_channel(project), channels_dir)): sha256(library_path(_channel(project), channels_dir))},
         "channel": _channel(project), "voice_lufs": round(vl, 2), "sfx": placed,
         "loudnorm": {"target_i": TARGET_I, "target_tp": TARGET_TP, "input_i": float(m1["input_i"]),
                      "input_tp": float(m1["input_tp"]), "output_i": float(m2["output_i"]),

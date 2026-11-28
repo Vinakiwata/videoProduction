@@ -75,3 +75,42 @@ def test_mix_checklist_v3_loads():
     assert autos == [f"MIX-A0{i}" for i in range(1, 9)]
     assert "@channels/khi-kham-pha/sfx.yaml" in cl["artifacts"]
     assert "05_timeline/timeline.yaml" in cl["artifacts"] and "08_render/manifest.json" in cl["artifacts"]
+
+
+@NEED
+def test_sfx_placed_counts_duplicates(built):
+    """Final review I1: cùng tên + cùng khung xuất hiện 2 lần trong timeline mà bản mix chỉ có 1 → phải trượt."""
+    tlp = built / "05_timeline" / "timeline.yaml"
+    tl = yaml.safe_load(tlp.read_text(encoding="utf-8"))
+    tl["sfx"].append(dict(tl["sfx"][0]))
+    tlp.write_text(yaml.safe_dump(tl, allow_unicode=True), encoding="utf-8")
+    r = run_check("mix_sfx_placed", built, {})
+    assert r.status == "fail" and "thiếu" in r.evidence
+
+
+@NEED
+def test_failed_rebuild_leaves_no_stale_pass(built, bproj):
+    """Final review I2: dựng lại hỏng giữa chừng → không còn video/manifest cũ để các mục kiểm chấm đạt sai."""
+    from vp import mix_tools as mt
+    (built / "08_render" / "video_silent.mp4").write_bytes(b"")
+    with pytest.raises(mt.MixError):
+        _build(bproj)
+    assert not (built / "09_mix" / "manifest.json").exists() and not (built / "09_mix" / "video.mp4").exists()
+    for c in ("mix_sfx_placed", "mix_from_current", "mix_sfx_below_voice"):
+        assert run_check(c, built, {}).status == "fail", c
+
+
+@NEED
+def test_from_current_tracks_voice_and_library(built, bproj):
+    """Final review (nâng từ minor 3): đọc lại một câu cùng độ dài, hoặc sửa sfx.yaml → bản mix cũ phải trượt A07."""
+    seg = built / "04_voice" / "segments" / "S01-01.wav"
+    data = bytearray(seg.read_bytes())
+    data[-2:] = b"\x01\x02"
+    seg.write_bytes(bytes(data))
+    r = run_check("mix_from_current", built, {})
+    assert r.status == "fail" and "S01-01.wav" in r.evidence
+    _build(bproj)
+    lib = bproj[1] / "kenh" / "sfx.yaml"
+    lib.write_text(lib.read_text(encoding="utf-8").replace("gain_db: 0", "gain_db: -1"), encoding="utf-8")
+    r = run_check("mix_from_current", built, {})
+    assert r.status == "fail" and "sfx.yaml" in r.evidence

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -30,8 +31,8 @@ def sfx_placed(project: Path, params: dict) -> CheckResult:
     fps, sr = float(tl["fps"]), int(m.get("audio", {}).get("sample_rate", 48000))
     want = [(s["name"], int(s["frame"])) for s in tl.get("sfx") or []]
     have = [(s["name"], int(s["frame"])) for s in m.get("sfx") or []]
-    missing = [w for w in want if w not in have]
-    extra = [h for h in have if h not in want]
+    missing = list((Counter(want) - Counter(have)).elements())     # đếm cả trùng lặp
+    extra = list((Counter(have) - Counter(want)).elements())
     off = [s for s in m.get("sfx") or [] if abs(s["sample"] - s["frame"] / fps * sr) > sr / fps]
     if missing or extra or off:
         why = []
@@ -59,12 +60,18 @@ def subtitles_match(project: Path, params: dict) -> CheckResult:
 
 @register("mix_from_current")
 def from_current(project: Path, params: dict) -> CheckResult:
-    from vp.mix_tools import sha256
+    from vp.mix_tools import resolve_ref, sha256
     m = _manifest(project)
     if m is None:
         return _no_manifest()
     bad = [rel for rel, key in (("08_render/video_silent.mp4", "video_sha256"), ("05_timeline/timeline.yaml", "timeline_sha256"))
            if not (project / rel).is_file() or sha256(project / rel) != m.get(key)]
+    for rel, h in (m.get("inputs") or {}).items():            # từng file giọng + kho sfx.yaml thật sự đã dùng
+        f = resolve_ref(project, rel)
+        if not f.is_file() or sha256(f) != h:
+            bad.append(f"{f.parent.name}/sfx.yaml" if f.name == "sfx.yaml" else rel)
+    if not m.get("inputs"):
+        bad.append("(manifest cũ chưa ghi hash file giọng/kho SFX)")
     if bad:
         return CheckResult("fail", "Bản mix dựng từ bản cũ của: " + ", ".join(bad) + ". Dựng lại mix.")
     return CheckResult("pass", "Bản mix dựng từ đúng video_silent.mp4 và timeline hiện tại.")
