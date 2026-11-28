@@ -109,3 +109,11 @@
 | 2026-11-28T22:54:06+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261128-225406/report.md](animation/20261128-225406/report.md) |
 | 2026-11-28T22:58:16+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261128-225816/report.md](presentation/20261128-225816/report.md) |
 | 2026-11-28T23:07:52+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261128-230715/report.md](render/20261128-230715/report.md) |
+| 2026-11-28T23:50:37+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261128-235036/report.md](timeline/20261128-235036/report.md) |
+| 2026-11-28T23:50:40+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261128-235038/report.md](animation/20261128-235038/report.md) |
+| 2026-11-28T23:51:19+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261128-235118/report.md](presentation/20261128-235118/report.md) |
+| 2026-11-28T23:56:37+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261128-235602/report.md](render/20261128-235602/report.md) |
+| 2026-11-28T23:57:18+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261128-235644/report.md](render/20261128-235644/report.md) |
+| 2026-11-29T00:05:32+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261129-000531/report.md](timeline/20261129-000531/report.md) |
+| 2026-11-29T00:05:55+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261129-000554/report.md](timeline/20261129-000554/report.md) |
+| 2026-11-29T00:06:25+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261129-000622/report.md](mix/20261129-000622/report.md) |
