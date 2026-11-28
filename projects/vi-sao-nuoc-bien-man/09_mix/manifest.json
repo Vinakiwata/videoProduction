@@ -1,0 +1,96 @@
+{
+ "video_sha256": "49c16283f97b657ac2b28207cdc020b7498561ecc6a82a1be0f2485aa61c3a0d",
+ "timeline_sha256": "27b490dddfb4049204d31b45d56c682ca3293a2bc2e5bb99725ef200b8d6301d",
+ "channel": "khi-kham-pha",
+ "voice_lufs": -16.3,
+ "sfx": [
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-01-b",
+   "event": "enter",
+   "frame": 140,
+   "sample": 224000,
+   "target_lufs": -28.3,
+   "gain_db": -10.682,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "lách tách nhẹ",
+   "recipe": "crackle",
+   "shot": "S02-02-b",
+   "event": "enter",
+   "frame": 457,
+   "sample": 731200,
+   "target_lufs": -31.3,
+   "gain_db": 2.133,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "nước chảy róc rách",
+   "recipe": "bubble",
+   "shot": "S02-03-a",
+   "event": "enter",
+   "frame": 528,
+   "sample": 844800,
+   "target_lufs": -30.3,
+   "gain_db": -7.763,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop nhẹ",
+   "recipe": "pop",
+   "shot": "S04-01-a",
+   "event": "enter",
+   "frame": 954,
+   "sample": 1526400,
+   "target_lufs": -28.3,
+   "gain_db": -10.808,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "whoosh nhẹ",
+   "recipe": "whoosh",
+   "shot": "S04-02-a",
+   "event": "exit",
+   "frame": 1035,
+   "sample": 1656000,
+   "target_lufs": -27.3,
+   "gain_db": -8.048,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "click",
+   "recipe": "click",
+   "shot": "S05-02-a",
+   "event": "enter",
+   "frame": 1563,
+   "sample": 2500800,
+   "target_lufs": -30.3,
+   "gain_db": -11.41,
+   "ducked": true,
+   "truncated": false
+  }
+ ],
+ "loudnorm": {
+  "target_i": -14.0,
+  "target_tp": -1.5,
+  "input_i": -13.4,
+  "input_tp": -1.5,
+  "output_i": -13.96,
+  "output_tp": -2.1,
+  "normalization_type": "linear"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "channels": 2
+ },
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+}
