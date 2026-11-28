@@ -319,8 +319,8 @@ shots:
     elements:
       - {id: e4, asset: A-KHI-LOGO, box: {x: 17, y: 13, w: 50, h: 28.1}, enter: {anim: scale_in, at: 0, dur_s: 0.4, ease: back_out}}
       - {id: e3, text: "Cảm ơn bạn\nđã xem!", style: title, font_px: 96, color: '#FFC907', box: {x: 7, y: 44, w: 76, h: 14.5}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
-      - {id: e1, asset: A-NUT-DANG-KY, box: {x: 19, y: 60.5, w: 46, h: 9}, enter: {anim: pop, at: 0.35, dur_s: 0.4, ease: back_out}, loop: {anim: pulse, period_s: 1.2}}
-      # Nhãn nội dung AI (Luật Trí tuệ nhân tạo 134/2025/QH15, chủ dự án duyệt 29/11/2026): hiện cùng lời cảm ơn, đứng tới hết video
-      - {id: e5, text: Giọng đọc tạo bằng AI, style: label, font_px: 48, color: '#FFFFFF', box: {x: 7, y: 71, w: 76, h: 4.5}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e1, asset: A-NUT-DANG-KY, box: {x: 19, y: 62, w: 46, h: 9}, enter: {anim: pop, at: 0.35, dur_s: 0.4, ease: back_out}, loop: {anim: pulse, period_s: 1.2}}
+      # Nhãn nội dung AI (Luật Trí tuệ nhân tạo 134/2025/QH15): chủ dự án chọn 29/11/2026 — dòng nhỏ, không nổi bật, sát mép dưới khung
+      - {id: e5, text: Giọng đọc tạo bằng AI, style: label, font_px: 30, color: '#FFFFFF', box: {x: 7, y: 96, w: 76, h: 2.6}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
     sfx:
       - {name: click, target: e1, event: enter}
