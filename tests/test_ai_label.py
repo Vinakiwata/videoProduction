@@ -124,3 +124,12 @@ def test_bottom_edge_label_exempt_from_text_size_and_safe_area(bp):
 
 def test_channel_label_bottom_edge():
     assert load_channel("khi-kham-pha")["brand"]["ai_disclosure"] == {"text": LABEL, "font_px": 30, "where": "bottom_edge"}
+
+
+def test_presentation_marks_bottom_edge_label_safe_exempt():
+    """Trình chiếu: dòng nhãn AI 'sát mép dưới' được miễn đo vùng an toàn (PRS-A06), chữ khác thì không."""
+    from pathlib import Path
+    from vp.presentation_tools import compile_presentation
+    d = compile_presentation(Path(__file__).resolve().parents[1] / "projects" / "vi-sao-nuoc-bien-man")
+    ex = [(s["id"], e["id"]) for s in d["shots"] for e in s["elements"] if e.get("safe_exempt")]
+    assert ex == [("S05-02-a", "e5")]
