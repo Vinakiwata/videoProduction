@@ -40,22 +40,18 @@ def files(project: Path, params: dict) -> CheckResult:
 
 @register("package_metadata")
 def metadata(project: Path, params: dict) -> CheckResult:
-    from vp.package_tools import todo_keys
-    m = _meta(project)
-    if m is None:
+    from vp.package_tools import PackageError, load_meta, todo_keys, validate_meta
+    if not (project / D / "metadata.yaml").is_file():
         return CheckResult("fail", "Chưa có 11_package/metadata.yaml — chạy `python -m vp package init`.")
-    bad = [f"{k} phải là true/false" for k in ("made_for_kids", "ai_disclosure", "paid_promotion") if not isinstance(m.get(k), bool)]
-    if m.get("made_for_kids") is not None and not str(m.get("made_for_kids_reason") or "").strip():
-        bad.append("thiếu made_for_kids_reason")
-    bad += [f"{k} còn TODO/trống" for k in todo_keys(m)]
-    for k in ("youtube", "tiktok", "reels"):
-        tags = (m.get(k) or {}).get("hashtags") or []
-        if any(not str(t).startswith("#") or " " in str(t) for t in tags):
-            bad.append(f"{k}.hashtags phải dạng #tu_khoa, không dấu cách")
+    try:
+        m = load_meta(project)
+    except PackageError as e:
+        return CheckResult("fail", str(e))
+    bad = validate_meta(m) + [f"{k} còn TODO/trống" for k in todo_keys(m)]
     if bad:
         return CheckResult("fail", "metadata.yaml chưa đúng: " + "; ".join(bad) + ".")
     return CheckResult("pass", f"metadata.yaml đủ khoá: dành cho trẻ em = {m['made_for_kids']}, khai báo AI = {m['ai_disclosure']}, "
-                               f"quảng cáo = {m['paid_promotion']}; không còn TODO.")
+                               f"quảng cáo = {m['paid_promotion']}; không còn TODO; hashtag Reels ≤ 5.")
 
 
 @register("package_text_limits")

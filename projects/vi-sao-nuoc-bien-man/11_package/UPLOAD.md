@@ -15,13 +15,13 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 ## TikTok
 1. Tải video.mp4 lên, dán chú thích từ tiktok.txt.
 2. Ảnh bìa: chọn khung đầu video (ảnh bìa có sẵn trong 1 giây đầu).
-3. Cài đặt khác → bật **"Nội dung do AI tạo"** (AI-generated content) (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15).
+3. Cài đặt khác → "Nội dung do AI tạo" (AI-generated content): **bật** (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15).
 4. Phụ đề: bật phụ đề tự động hoặc chỉnh lại theo subtitles.vi.srt.
 
 ## Instagram Reels
 1. Tải video.mp4 lên, dán chú thích từ reels.txt.
 2. Ảnh bìa: chọn khung đầu video hoặc tải thumbnail.jpg.
-3. Cài đặt nâng cao → bật **nhãn AI** ("AI info") (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15).
+3. Cài đặt nâng cao → nhãn AI ("AI info"): **bật** (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15).
 4. Phụ đề: bật phụ đề tự động.
 
 ## Trước khi bấm Đăng

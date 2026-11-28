@@ -30,6 +30,7 @@ def pproj(tmp_path):
     _w(p, "01_script/script.yaml", {"sources": [{"id": "SRC1", "title": "USGS - Why is the ocean salty?", "url": URLS[0]},
                                                 {"id": "SRC2", "title": "NOAA - Why is the ocean salty?", "url": URLS[1]}],
                                     "scenes": []})
+    _w(p, "04_voice/voice_manifest.yaml", {"engine": "vieneu-v3turbo (Mac, theo câu)"})
     (p / "10_final").mkdir(parents=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc=size=216x384:rate=30:duration=2",
                     "-f", "lavfi", "-i", "sine=duration=2", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac",

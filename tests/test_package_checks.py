@@ -115,3 +115,75 @@ def test_package_checklist_v2():
     assert "PKG-C06" not in ids and {"PKG-C01", "PKG-C02", "PKG-C03", "PKG-C04", "PKG-C05", "PKG-C07"} <= set(ids)
     assert set(cl["artifacts"]) == {"11_package", "10_final/video.mp4", "01_script/script.yaml", "00_brief/brief.yaml"}
     assert "chapters" not in [i for i in cl["items"] if i["id"] == "PKG-C03"][0]["title"].lower()
+
+
+# ---- Sửa theo review cuối nhánh Tool 11 (29/11/2026) ----
+from test_package import _fill as _fill2  # noqa: E402
+
+
+def _meta_edit(p, fn):
+    f = p / "11_package" / "metadata.yaml"
+    m = yaml.safe_load(f.read_text(encoding="utf-8"))
+    fn(m)
+    f.write_text(yaml.safe_dump(m, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+@NEED
+def test_upload_md_follows_metadata(pproj):
+    """I1: UPLOAD.md theo đúng metadata (dành cho trẻ em, khai báo AI), không ghi cứng."""
+    pk.init(pproj)
+    _fill2(pproj)
+    _meta_edit(pproj, lambda m: m.update(made_for_kids=True, made_for_kids_reason="Kênh thiếu nhi"))
+    pk.build(pproj, check_gate=False)
+    up = (pproj / "11_package" / "UPLOAD.md").read_text(encoding="utf-8")
+    assert "Có, nội dung này dành cho trẻ em" in up and "Không, nội dung này không dành cho trẻ em" not in up
+
+
+def test_title_newline_rejected(pproj):
+    """I2: tiêu đề YouTube có xuống dòng → metadata sai (không lọt đếm ký tự)."""
+    pk.init(pproj)
+    _fill2(pproj)
+    _meta_edit(pproj, lambda m: m["youtube"].update(title="Dòng một ngắn\n" + "x" * 120))
+    with pytest.raises(pk.PackageError, match="youtube.title"):
+        pk.build(pproj, check_gate=False)
+    r = run_check("package_metadata", pproj, {})
+    assert r.status == "fail" and "youtube.title" in r.evidence
+
+
+@pytest.mark.parametrize("bad", [
+    lambda m: m.update(youtube="abc"),
+    lambda m: m["youtube"].update(title=2025),
+    lambda m: m["tiktok"].update(hashtags="#khoahoc"),
+])
+def test_bad_metadata_shape_gives_package_error(pproj, bad):
+    """I3: metadata sai kiểu → PackageError tiếng Việt, không traceback."""
+    pk.init(pproj)
+    _fill2(pproj)
+    _meta_edit(pproj, bad)
+    with pytest.raises(pk.PackageError):
+        pk.build(pproj, check_gate=False)
+    assert run_check("package_metadata", pproj, {}).status == "fail"
+
+
+def test_invalid_yaml_gives_package_error(pproj):
+    pk.init(pproj)
+    (pproj / "11_package" / "metadata.yaml").write_text("youtube: [chưa đóng\n", encoding="utf-8")
+    with pytest.raises(pk.PackageError, match="metadata.yaml"):
+        pk.build(pproj, check_gate=False)
+
+
+def test_ai_line_follows_voice_engine(pproj):
+    """I4: dòng nhãn AI lấy tên công cụ từ voice_manifest; giọng người thu → không ghi nhãn TTS sai sự thật."""
+    _w(pproj, "04_voice/voice_manifest.yaml", {"engine": "vieneu-v3turbo (Mac, theo câu)"})
+    assert pk.ai_line(pproj) == f"{LABEL} (VieNeu-TTS)."
+    _w(pproj, "04_voice/voice_manifest.yaml", {"engine": "recording"})
+    assert pk.ai_line(pproj) is None
+
+
+def test_reels_hashtag_cap(pproj):
+    """I6: Instagram giới hạn 5 hashtag mỗi Reels (12/2025) — đếm cả hashtag trong chú thích."""
+    pk.init(pproj)
+    _fill2(pproj)
+    _meta_edit(pproj, lambda m: m["reels"].update(caption="Hay lắm #a #b", hashtags=["#c", "#d", "#e", "#f"]))
+    r = run_check("package_metadata", pproj, {})
+    assert r.status == "fail" and "Reels" in r.evidence and "6" in r.evidence

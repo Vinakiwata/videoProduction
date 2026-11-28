@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import re
 import json
 import shutil
 from pathlib import Path
@@ -62,20 +63,69 @@ def init(project: Path) -> Path:
     return f
 
 
+def load_meta(project: Path) -> dict:
+    f = Path(project) / DIR / "metadata.yaml"
+    try:
+        m = yaml.safe_load(f.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        raise PackageError(f"metadata.yaml không đọc được (YAML sai): {str(e).splitlines()[0]}") from e
+    if not isinstance(m, dict):
+        raise PackageError("metadata.yaml phải là một bảng khoá: giá trị")
+    return m
+
+
+def validate_meta(meta: dict) -> list[str]:
+    """Lỗi khung metadata (kiểu dữ liệu, xuống dòng trong tiêu đề, hashtag, giới hạn 5 hashtag của Reels)."""
+    bad = [f"{k} phải là true/false" for k in ("made_for_kids", "ai_disclosure", "paid_promotion") if not isinstance(meta.get(k), bool)]
+    if isinstance(meta.get("made_for_kids"), bool) and not str(meta.get("made_for_kids_reason") or "").strip():
+        bad.append("thiếu made_for_kids_reason")
+    for k in PLATFORMS:
+        d = meta.get(k)
+        if not isinstance(d, dict):
+            bad.append(f"{k} phải là bảng khoá (title/description/caption, hashtags)")
+            continue
+        for f in REQUIRED[k]:
+            if not isinstance(d.get(f), str):
+                bad.append(f"{k}.{f} phải là chữ")
+        tags = d.get("hashtags", [])
+        if not isinstance(tags, list):
+            bad.append(f"{k}.hashtags phải là danh sách")
+        elif any(not re.fullmatch(r"#[^\s#,;]+", str(t)) for t in tags):
+            bad.append(f"{k}.hashtags phải dạng #tu_khoa (một dấu #, không dấu cách/phẩy)")
+    yt = meta.get("youtube")
+    if isinstance(yt, dict) and isinstance(yt.get("title"), str) and "\n" in yt["title"].strip():
+        bad.append("youtube.title phải nằm trên một dòng")
+    rl = meta.get("reels")
+    if isinstance(rl, dict) and isinstance(rl.get("hashtags", []), list):
+        n = len(rl.get("hashtags") or []) + len(re.findall(r"#\w", str(rl.get("caption") or "")))
+        if n > 5:
+            bad.append(f"Reels có {n} hashtag > 5 (Instagram giới hạn 5 hashtag mỗi Reels từ 12/2025)")
+    return bad
+
+
 def todo_keys(meta: dict) -> list[str]:
     out = []
     for k in PLATFORMS:
         for f in REQUIRED[k]:
-            v = (meta.get(k) or {}).get(f)
-            if not v or "TODO" in str(v):
+            d = meta.get(k) if isinstance(meta.get(k), dict) else {}
+            v = d.get(f)
+            if not v or "TODO" in str(v).upper():
                 out.append(f"{k}.{f}")
     return out
 
 
 def ai_line(project: Path) -> str | None:
+    """Dòng nhãn AI cho chữ đăng. Tên công cụ lấy từ 04_voice/voice_manifest.yaml; giọng người thu (recording)
+    thì không có giọng AI → không ghi nhãn giọng AI (tránh ghi sai sự thật)."""
     from vp.checks.design import ai_disclosure
     ai, _ = ai_disclosure(_brief(project))
-    return f"{ai['text']} (VieNeu-TTS)." if ai else None
+    if not ai:
+        return None
+    engine = str((load_yaml(project, "04_voice/voice_manifest.yaml") or {}).get("engine") or "").lower()
+    if engine.startswith("recording"):
+        return None
+    tool = " (VieNeu-TTS)" if "vieneu" in engine else ""
+    return f"{ai['text']}{tool}."
 
 
 def texts(project: Path, meta: dict) -> dict[str, str]:
@@ -129,27 +179,27 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 1. Tải video.mp4 lên (dọc 9:16, {dur} giây → tự nhận là Shorts).
 2. Tiêu đề và mô tả: dán từ youtube.txt (dòng TIÊU ĐỀ và phần MÔ TẢ).
 3. Thumbnail: tải thumbnail.jpg (cần tài khoản đã xác minh; nếu chưa có quyền, chọn khung đầu video — đã là ảnh bìa).
-4. Đối tượng: "Không, nội dung này không dành cho trẻ em" — {kids}
-5. Chi tiết khác → Thuộc tính → "AI use"/"Nội dung thay đổi hoặc tổng hợp": chọn **Có**{ai_note}.
+4. Đối tượng: "{kids_choice}" — {kids}
+5. Chi tiết khác → Thuộc tính → "AI use"/"Nội dung thay đổi hoặc tổng hợp": {ai_choice}.
 6. Quảng cáo trả phí: {paid}.
-7. Phụ đề: Phụ đề → Thêm ngôn ngữ Tiếng Việt → Tải tệp lên → subtitles.vi.srt (có thời gian).
-8. Danh mục: Giáo dục. Ngôn ngữ video: Tiếng Việt.
+7. Phụ đề: Phụ đề → Thêm ngôn ngữ {lang} → Tải tệp lên → subtitles.vi.srt (có thời gian).
+8. Danh mục: {cat}. Ngôn ngữ video: {lang}.
 
 ## TikTok
 1. Tải video.mp4 lên, dán chú thích từ tiktok.txt.
 2. Ảnh bìa: chọn khung đầu video (ảnh bìa có sẵn trong 1 giây đầu).
-3. Cài đặt khác → bật **"Nội dung do AI tạo"** (AI-generated content){ai_note}.
+3. Cài đặt khác → "Nội dung do AI tạo" (AI-generated content): {ai_toggle}.
 4. Phụ đề: bật phụ đề tự động hoặc chỉnh lại theo subtitles.vi.srt.
 
 ## Instagram Reels
 1. Tải video.mp4 lên, dán chú thích từ reels.txt.
 2. Ảnh bìa: chọn khung đầu video hoặc tải thumbnail.jpg.
-3. Cài đặt nâng cao → bật **nhãn AI** ("AI info"){ai_note}.
+3. Cài đặt nâng cao → nhãn AI ("AI info"): {ai_toggle}.
 4. Phụ đề: bật phụ đề tự động.
 
 ## Trước khi bấm Đăng
 - Xem lại video trên điện thoại một lần.
-- Kiểm tra nhãn AI đã bật trên cả 3 nền tảng và dòng "{ai_text}" có trong phần chữ.
+{ai_final}
 """
 
 
@@ -163,7 +213,10 @@ def build(project: Path, check_gate: bool = True) -> Path:
     meta_f = out / "metadata.yaml"
     if not meta_f.is_file():
         raise PackageError("Chưa có 11_package/metadata.yaml — chạy `python -m vp package init` rồi viết chữ đăng.")
-    meta = yaml.safe_load(meta_f.read_text(encoding="utf-8")) or {}
+    meta = load_meta(project)
+    bad = validate_meta(meta)
+    if bad:
+        raise PackageError("metadata.yaml chưa đúng: " + "; ".join(bad))
     todo = todo_keys(meta)
     if todo:
         raise PackageError("metadata.yaml còn chỗ chưa viết: " + ", ".join(todo))
@@ -181,11 +234,19 @@ def build(project: Path, check_gate: bool = True) -> Path:
     from vp.final_tools import video_duration
     dur, _ = video_duration(out / "video.mp4")
     ai = ai_line(project)
+    on = bool(meta.get("ai_disclosure"))
+    law = " (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15)" if ai else ""
     (out / "UPLOAD.md").write_text(UPLOAD.format(
-        title=meta["youtube"]["title"], dur=f"{dur:.1f}".replace(".", ","),
-        kids=meta.get("made_for_kids_reason", ""), paid="Có — đánh dấu 'Có quảng cáo trả phí'" if meta.get("paid_promotion") else "Không",
-        ai_note=" (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15)" if ai else "",
-        ai_text=ai or "—"), encoding="utf-8")
+        title=meta["youtube"]["title"].strip(), dur=f"{dur:.1f}".replace(".", ","),
+        kids_choice="Có, nội dung này dành cho trẻ em" if meta["made_for_kids"] else "Không, nội dung này không dành cho trẻ em",
+        kids=meta.get("made_for_kids_reason", ""),
+        paid="Có — đánh dấu 'Có quảng cáo trả phí'" if meta.get("paid_promotion") else "Không",
+        ai_choice=("chọn **Có**" + law) if on else "chọn Không",
+        ai_toggle=("**bật**" + law) if on else "để tắt",
+        ai_final=(f'- Kiểm tra nhãn AI đã bật trên cả 3 nền tảng và dòng "{ai}" có trong phần chữ.' if on and ai
+                  else "- Kiểm tra lựa chọn nhãn AI đúng như trên."),
+        cat={"Education": "Giáo dục"}.get(meta["youtube"].get("category"), meta["youtube"].get("category") or "Giáo dục"),
+        lang={"vi": "Tiếng Việt"}.get(meta.get("language"), meta.get("language") or "Tiếng Việt")), encoding="utf-8")
     files = ["video.mp4", "subtitles.vi.srt", "thumbnail.jpg", "youtube.txt", "tiktok.txt", "reels.txt", "UPLOAD.md", "metadata.yaml"]
     (out / "package_manifest.json").write_text(json.dumps({
         "master_sha256": sha256(master), "srt_sha256": sha256(srt), "thumbnail_src_sha256": sha256(thumb),
