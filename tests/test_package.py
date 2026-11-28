@@ -107,3 +107,14 @@ def test_gate_required(pproj):
     _fill(pproj)
     with pytest.raises(pk.PackageError, match="final"):
         pk.build(pproj, check_gate=True)
+
+
+def test_short_sources_deduplicated(pproj):
+    """Hai nguồn cùng tổ chức chỉ ghi tên một lần trong chú thích TikTok/Reels."""
+    _w(pproj, "01_script/script.yaml", {"sources": [{"id": "A", "title": "NOAA - x", "url": "u1"}, {"id": "B", "title": "USGS - y", "url": "u2"},
+                                                    {"id": "C", "title": "NOAA - z", "url": "u3"}], "scenes": []})
+    pk.init(pproj)
+    _fill(pproj)
+    import yaml as _y
+    t = pk.texts(pproj, _y.safe_load((pproj / "11_package" / "metadata.yaml").read_text(encoding="utf-8")))
+    assert "Nguồn: NOAA, USGS." in t["tiktok"]

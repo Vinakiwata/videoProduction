@@ -94,7 +94,8 @@ def texts(project: Path, meta: dict) -> dict[str, str]:
         yt_body += ["", tags(yt)]
     out = {"youtube": f"TIÊU ĐỀ: {yt['title'].strip()}\n\nMÔ TẢ:\n" + "\n".join(yt_body).strip() + "\n"}
 
-    short_src = "Nguồn: " + ", ".join(s["title"].split(" - ")[0] for s in src) + "." if src else ""
+    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip() for s in src))      # mỗi tổ chức một lần
+    short_src = "Nguồn: " + ", ".join(orgs) + "." if orgs else ""
     for k, d in (("tiktok", tk), ("reels", rl)):
         body = [d["caption"].strip(), ""]
         if ai:
