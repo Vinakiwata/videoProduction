@@ -204,6 +204,7 @@ def text(project: Path, params: dict) -> CheckResult:
     spw, base = float(params.get("s_per_word", 0.3)), float(params.get("base_s", 1.0))
     order = sorted(c.sb.get("shots") or [], key=c.shot_start)
     thumbs, thumb_bad = thumbnail_ids(c.sb)
+    is_ai = bottom_edge_label(project, params)
 
     def text_el(sh, txt):
         return next((e for e in sh.get("elements") or [] if e.get("text") == txt), None)
@@ -216,7 +217,7 @@ def text(project: Path, params: dict) -> CheckResult:
             n += 1
             where = f"{sh['id']}/{e['id']}"
             need_px = min_title if e["style"] == "title" else min_px
-            if e["font_px"] < need_px:
+            if e["font_px"] < need_px and not is_ai(e):
                 bad.append(f"{where}: cỡ chữ {e['font_px']}px < {need_px}px ({e['style']})")
             lines = e["text"].split("\n")
             for ln in lines:
@@ -332,9 +333,12 @@ def safe_area(project: Path, params: dict) -> CheckResult:
         m = {"top": H * pct, "bottom": H * pct, "left": W * pct, "right": W * pct, "by": {}}
         label = f"vùng an toàn {pct * 100:g}%"
     lim = {"left": m["left"], "top": m["top"], "right": W - m["right"], "bottom": H - m["bottom"]}
+    is_ai = bottom_edge_label(project, params)
     bad = []
     for sh in sb.get("shots") or []:
         for e in sh.get("elements") or []:
+            if is_ai(e):
+                continue        # nhãn AI 'sát mép dưới' — DSN-A12 kiểm vị trí riêng
             bx = e["box"]
             x0, y0 = W * bx["x"] / 100, H * bx["y"] / 100
             x1, y1 = W * (bx["x"] + bx["w"]) / 100, H * (bx["y"] + bx["h"]) / 100
@@ -444,6 +448,17 @@ def ai_disclosure(brief: dict) -> tuple[dict | None, str | None]:
     return ai, None
 
 
+def bottom_edge_label(project: Path, params: dict):
+    """Hàm nhận diện dòng nhãn AI kiểu 'sát mép dưới' (chủ dự án chọn 29/11/2026) — miễn luật cỡ chữ 48 px (DSN-A07)
+    và vùng an toàn (DSN-A08) cho riêng dòng này; DSN-A12 kiểm luật riêng của nó."""
+    brief = load_yaml(project, params.get("brief", "00_brief/brief.yaml")) or {}
+    ai = (brief.get("brand") or {}).get("ai_disclosure") or {}
+    if ai.get("where") != "bottom_edge":
+        return lambda e: False
+    want = norm_text(ai["text"])
+    return lambda e: "text" in e and norm_text(e["text"]) == want
+
+
 def norm_text(s) -> str:
     import re
     import unicodedata
@@ -487,7 +502,13 @@ def ai_label(project: Path, params: dict) -> CheckResult:
         bad = []
         if int(e.get("font_px", 0)) < min_px:
             bad.append(f"cỡ chữ {e.get('font_px')} px < {min_px} px")
-        if x0 < m["left"] - 0.5 or y0 < m["top"] - 0.5 or x1 > W - m["right"] + 0.5 or y1 > H - m["bottom"] + 0.5:
+        if ai.get("where") == "bottom_edge":
+            # chủ dự án chọn 29/11/2026: dòng nhỏ, không nổi bật, sát mép dưới (dưới vùng an toàn, trong khung)
+            if x0 < -0.5 or y0 < -0.5 or x1 > W + 0.5 or y1 > H + 0.5:
+                bad.append(f"hộp {x0:.0f},{y0:.0f} → {x1:.0f},{y1:.0f} px ra ngoài khung {W}×{H}")
+            elif y1 < 0.90 * H:
+                bad.append(f"đáy hộp ở {100 * y1 / H:.1f}% chiều cao — kiểu 'sát mép dưới' cần ≥ 90%")
+        elif x0 < m["left"] - 0.5 or y0 < m["top"] - 0.5 or x1 > W - m["right"] + 0.5 or y1 > H - m["bottom"] + 0.5:
             bad.append(f"hộp {x0:.0f},{y0:.0f} → {x1:.0f},{y1:.0f} px ra ngoài vùng an toàn")
         t_in = float((e.get("enter") or {}).get("at", 0))
         t_out = float((e.get("exit") or {}).get("at", 1))
@@ -495,7 +516,8 @@ def ai_label(project: Path, params: dict) -> CheckResult:
         if shown < min_s:
             bad.append(f"chỉ hiện khoảng {shown:.1f} giây (cần ≥ {min_s:g} giây) — cho nhãn vào sớm hơn / ra muộn hơn")
         if not bad:
+            pos = (f"sát mép dưới (đáy {100 * y1 / H:.1f}% chiều cao)" if ai.get("where") == "bottom_edge" else "trong vùng an toàn")
             return CheckResult("pass", f"Khung cuối {last['id']}/{e['id']} có nhãn AI \"{want}\" {e.get('font_px')} px, "
-                                       f"trong vùng an toàn, hiện khoảng {shown:.1f} giây (ước; timeline kiểm lại bằng mốc thật).")
+                                       f"{pos}, hiện khoảng {shown:.1f} giây (ước; timeline kiểm lại bằng mốc thật).")
         tried += [f"{e['id']}: {x}" for x in bad]
     return _fmt(tried, f"Nhãn AI \"{want}\" ở {last['id']} chưa đạt:")

@@ -72,7 +72,7 @@ def test_ai_label_not_required(lp):
 
 def test_channel_has_ai_disclosure():
     ch = load_channel("khi-kham-pha")
-    assert ch["brand"]["ai_disclosure"] == {"text": LABEL, "font_px": 48, "where": "end_card"}
+    assert ch["brand"]["ai_disclosure"]["text"] == LABEL
 
 
 def test_design_checklist_v7():
@@ -80,3 +80,47 @@ def test_design_checklist_v7():
     assert cl["version"] == 7
     it = [i for i in cl["items"] if i["id"] == "DSN-A12"][0]
     assert it["severity"] == "chan" and it["check"] == "storyboard_ai_label" and it["method"] == "auto"
+
+
+@pytest.fixture
+def bp(lp):
+    """Nhãn kiểu 'sát mép dưới' (chủ dự án chọn 29/11/2026): nhỏ, không nổi bật, dưới vùng an toàn."""
+    _w(lp, "00_brief/brief.yaml", {"format": {"width": 1080, "height": 1920, "fps": 30}, "platforms": ["youtube_shorts"],
+                                   "brand": {"ai_disclosure": {"text": LABEL, "font_px": 30, "where": "bottom_edge"}}})
+    _edit(lp, lambda e, sb: (e.update(font_px=30), e["box"].update(y=96, h=2.6)))
+    return lp
+
+
+def test_ai_label_bottom_edge_passes(bp):
+    r = run_check("storyboard_ai_label", bp, P)
+    assert r.status == "pass" and "mép dưới" in r.evidence, r.evidence
+
+
+@pytest.mark.parametrize("change,why", [
+    (lambda e, sb: e["box"].update(y=70), "mép dưới"),          # nằm giữa khung, không sát mép
+    (lambda e, sb: e["box"].update(y=98.5), "ra ngoài khung"),  # tràn khỏi khung
+    (lambda e, sb: e.update(font_px=24), "30"),
+])
+def test_ai_label_bottom_edge_rules(bp, change, why):
+    _edit(bp, change)
+    r = run_check("storyboard_ai_label", bp, P)
+    assert r.status == "fail" and why in r.evidence, r.evidence
+
+
+def test_bottom_edge_label_exempt_from_text_size_and_safe_area(bp):
+    """Dòng nhãn AI sát mép dưới được miễn luật 48 px (DSN-A07) và vùng an toàn (DSN-A08) — chỉ riêng dòng đó."""
+    t = {"path": "02_design/storyboard.yaml", "script": "01_script/script.yaml", "min_px": 48}
+    r = run_check("storyboard_text", bp, t)
+    assert "e5" not in r.evidence or r.status == "pass", r.evidence
+    s = run_check("storyboard_safe_area", bp, {"path": "02_design/storyboard.yaml", "brief": "00_brief/brief.yaml",
+                                               "strict_kinds": ["mascot", "ui"]})
+    assert "e5" not in s.evidence, s.evidence
+    _edit(bp, lambda e, sb: sb["shots"][-1]["elements"].append(
+        {"id": "e6", "text": "Chữ khác", "style": "label", "font_px": 30, "color": "#FFFFFF",
+         "box": {"x": 7, "y": 92, "w": 76, "h": 2.6}, "enter": {"anim": "fade", "at": 0.1}}))
+    r = run_check("storyboard_text", bp, t)
+    assert r.status == "fail" and "e6" in r.evidence                     # chữ khác vẫn phải ≥ 48 px
+
+
+def test_channel_label_bottom_edge():
+    assert load_channel("khi-kham-pha")["brand"]["ai_disclosure"] == {"text": LABEL, "font_px": 30, "where": "bottom_edge"}

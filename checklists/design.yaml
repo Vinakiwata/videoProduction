@@ -156,9 +156,9 @@ items:
     notes: "Chủ dự án (Vinakiwata) DUYỆT ngày 28/11/2026: kênh Khỉ Khám Phá — Khỉ phản ứng ở điểm nhấn và có mặt ở cảnh kết; dùng PNG gốc của bộ nhận diện. Chủ dự án duyệt 28/11/2026: linh vật ở khung thumbnail (chỉ khung đầu tiên, thumbnail: true) không tính là một lần phản ứng — là ảnh bìa kênh như cảnh kết."
   - id: DSN-A12
     group: Pháp lý
-    title: Màn kết có nhãn nội dung AI của kênh (đúng chữ, ≥ cỡ quy định, trong vùng an toàn, hiện ≥ 2 giây)
+    title: Màn kết có nhãn nội dung AI của kênh (đúng chữ, ≥ cỡ quy định, đúng vị trí kênh chọn, hiện ≥ 2 giây)
     severity: chan
     method: auto
     check: storyboard_ai_label
     params: {path: 02_design/storyboard.yaml, brief: 00_brief/brief.yaml, script: 01_script/script.yaml, min_s: 2}
-    notes: "Chủ dự án (Vinakiwata) DUYỆT ngày 29/11/2026: Luật Trí tuệ nhân tạo 134/2025/QH15 (hiệu lực 01/3/2026) — nội dung do AI tạo phải được đánh dấu; kênh khai báo brand.ai_disclosure thì nhãn nằm trên hình ở màn kết (đi theo video khi bị chia sẻ lại), kèm nhãn trong mô tả ở cổng package."
+    notes: "Chủ dự án (Vinakiwata) DUYỆT ngày 29/11/2026: Luật Trí tuệ nhân tạo 134/2025/QH15 (hiệu lực 01/3/2026) — nội dung do AI tạo phải được đánh dấu; kênh khai báo brand.ai_disclosure thì nhãn nằm trên hình ở màn kết (đi theo video khi bị chia sẻ lại), kèm nhãn trong mô tả ở cổng package. 29/11/2026: chủ dự án chọn kiểu where: bottom_edge — dòng nhỏ (≥ font_px của kênh), không nổi bật, sát mép dưới khung (đáy hộp ≥ 90% chiều cao, trong khung); dòng nhãn này được miễn DSN-A07 (cỡ 48 px) và DSN-A08 (vùng an toàn), vẫn phải đạt tương phản DSN-A05."

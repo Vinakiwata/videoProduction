@@ -79,3 +79,8 @@ Ngày 29/11/2026. Chủ dự án duyệt thiết kế ngắn này (kể cả che
 - Cỡ lưới của tờ khung hình.
 - Cách vẽ biểu đồ thay đổi hình.
 - Ngưỡng "thay đổi đáng kể", miễn ghi vào `activity.json` và hiệu chỉnh trên dự án mẫu: cảnh mưa phải là động, màn kết đứng yên phải là tĩnh.
+
+## Bổ sung 29/11/2026 — vị trí nhãn AI (chủ dự án chọn)
+- Nhãn là một dòng nhỏ, không nổi bật, **sát mép dưới khung**: `brand.ai_disclosure: {font_px: 30, where: bottom_edge}`, đặt ở khoảng 96% chiều cao, có tấm nền của kênh (chữ trắng không nền trên #0078E0 chỉ đạt 4,41:1).
+- Nằm dưới vùng an toàn, nên khi xem trong ứng dụng có thể bị chú thích/nút che; nhãn trong mô tả và công tắc "nội dung AI" khi tải lên (Tool 11) là phần người xem trong app thấy. Chủ dự án đã được báo đánh đổi này và chọn.
+- DSN-A12 kiểu `bottom_edge`: đáy hộp ≥ 90% chiều cao, trong khung, cỡ ≥ font_px; dòng này miễn DSN-A07 và DSN-A08.
