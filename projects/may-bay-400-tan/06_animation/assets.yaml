@@ -2,12 +2,13 @@ assets:
 - id: A-DUONG-BANG
   file: assets/A-DUONG-BANG.svg
   kind: scene
-  description: 'Sân bay khung dọc nhìn ngang: trời xanh trong chiếm 64% phía trên (đậm ở đỉnh, nhạt dần xuống chân trời), vài đám mây trắng mỏng, dãy đồi xa xanh xám ở chân trời (64%), thảm cỏ xanh, đường
-    băng xám chạy ngang hết khung ở 66–72% chiều cao với vạch trắng đứt quãng ở giữa (lớp riêng để chạy), đèn biên đường băng vàng nhỏ, cỏ xanh đậm dưới cùng'
+  description: 'Sân bay khung dọc nhìn ngang: trời xanh trong (đậm ở đỉnh, nhạt dần về chân trời 64%), mây trắng mỏng; xa xa nhà ga có kính xanh và tháp điều khiển nhỏ, dãy đồi xanh xám; thảm cỏ, đường
+    băng xám chạy ngang ở 66–72% với vạch trắng giữa đường (lớp riêng trôi sang trái), đèn biên vàng, cỏ đậm dưới cùng'
   layers:
   - sky
   - clouds
   - hills
+  - terminal
   - grass
   - runway
   - dashes
@@ -27,7 +28,7 @@ assets:
 - id: A-BAU-TROI
   file: assets/A-BAU-TROI.svg
   kind: scene
-  description: 'Bầu trời cao khung dọc: xanh đậm ở đỉnh nhạt dần, nhiều đám mây trắng ở các độ cao khác nhau (mây xa nhỏ mờ, mây gần to), dải mây bông và đồi xa rất nhỏ ở 8% dưới cùng để gợi độ cao'
+  description: 'Bầu trời cao khung dọc: xanh đậm ở đỉnh nhạt dần, nhiều đám mây trắng ở các độ cao (mây xa nhỏ mờ, mây gần to, trôi chậm), biển mây và đồi rất xa ở 8% dưới cùng để gợi độ cao'
   layers:
   - sky
   - clouds_far
@@ -47,11 +48,60 @@ assets:
     amp: 1
     ax: 4
     period_s: 7
+- id: A-DUONG-PHO
+  file: assets/A-DUONG-PHO.svg
+  kind: scene
+  description: 'Con đường ngoại ô khung dọc nhìn ngang: trời xanh, mây, dãy nhà thấp và hàng cây xanh phía xa ở 40–58%, vỉa hè xám nhạt, mặt đường nhựa xám ở 60–74% với vạch trắng đứt quãng ở giữa (lớp
+    riêng trôi sang trái — ô tô đang chạy sang phải), cỏ và hàng rào thấp dưới cùng'
+  layers:
+  - sky
+  - clouds
+  - town
+  - trees
+  - sidewalk
+  - road
+  - dashes
+  - verge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dashes
+    recipe: dashflow
+    speed: 300
+  - layer: clouds
+    recipe: bob
+    amp: 2
+    ax: 6
+    period_s: 6
+- id: A-SONG-NUOC
+  file: assets/A-SONG-NUOC.svg
+  kind: scene
+  description: 'Hồ nước rộng khung dọc: trời xanh, bờ xa có hàng cây và đồi ở 40–50%, mặt nước xanh từ 50% xuống dưới, các gợn sóng trắng mảnh trôi chậm (lớp riêng), lau sậy xanh ở góc dưới'
+  layers:
+  - sky
+  - clouds
+  - bank
+  - water
+  - ripples
+  - reeds
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ripples
+    recipe: dashflow
+    speed: 40
+  - layer: clouds
+    recipe: bob
+    amp: 2
+    ax: 6
+    period_s: 6
 - id: A-MAY-BAY
   file: assets/A-MAY-BAY.svg
   kind: illustration
-  description: 'Máy bay chở khách thân rộng nhìn ngang, mũi quay sang phải, đứng ngang (bánh hạ): thân trắng dài, dãy cửa sổ xanh, cánh xuôi nhìn nghiêng, hai động cơ treo dưới cánh, đuôi đứng xanh dương
-    — không logo, không chữ hãng; bóng đổ nhẹ dưới bánh'
+  description: 'Máy bay chở khách thân rộng nhìn ngang, mũi quay sang phải, đứng trên bánh: thân trắng dài có viền xanh đậm mảnh, dãy cửa sổ xanh, 3 cửa ra vào có viền, buồng lái xanh đậm, cánh xuôi nhìn
+    nghiêng có cánh tà gấp gọn, hai động cơ treo dưới cánh (quạt xanh ở miệng), đuôi đứng xanh dương có sọc trắng, đèn đỏ/vàng nhỏ ở đuôi — không logo, không chữ hãng; bóng đổ dưới bánh'
   layers:
   - plane
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -60,18 +110,161 @@ assets:
 - id: A-MAY-BAY-NGOC
   file: assets/A-MAY-BAY-NGOC.svg
   kind: illustration
-  description: Cùng chiếc máy bay A-MAY-BAY nhưng ngóc mũi lên khoảng 12 độ, bánh vừa rời đất (đang cất cánh), có vệt gió trắng mảnh phía sau
+  description: Cùng chiếc máy bay A-MAY-BAY ngóc mũi lên khoảng 12 độ, bánh vừa rời đất, vệt gió trắng mảnh phía sau
   layers:
   - wind
   - plane
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+- id: A-BAI-O-TO
+  file: assets/A-BAI-O-TO.svg
+  kind: diagram
+  description: Khối hơn 300 chiếc ô tô con nhỏ nhìn ngang xếp thành 15 hàng × 20 cột (xanh dương, kính trắng), hiện dần từng hàng — để cảm được 400 tấn nặng thế nào
+  layers:
+  - cars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HIEU-LAM
+  file: assets/A-HIEU-LAM.svg
+  kind: diagram
+  description: 'Trên mặt cắt cánh: hai hạt khí (vàng đi đường trên dài hơn, trắng đi đường dưới) xuất phát cùng lúc ở mép trước, hai đường đứt chạy tới mép sau và chụm lại ở đó, có dấu hỏi trắng — minh
+    hoạ lời giải thích sai phổ biến; khớp hình cánh khi chồng cùng ô'
+  layers:
+  - paths
+  - dots
+  - mark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: paths
+    recipe: dashflow
+    speed: 60
+  - layer: mark
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 1.2
+- id: A-SAI-X
+  file: assets/A-SAI-X.svg
+  kind: diagram
+  description: Dấu X lớn màu cam viền trắng đặt đúng chỗ hai đường đứt chụm lại ở mép sau cánh — 'không gặp nhau'
+  layers:
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THUC-TE
+  file: assets/A-THUC-TE.svg
+  kind: diagram
+  description: 'Trên mặt cắt cánh: hạt vàng đã tới mép sau (vệt đi qua dài, chạy nhanh) trong khi hạt trắng dưới cánh mới đi được nửa đường; khớp hình cánh khi chồng cùng ô'
+  layers:
+  - trails
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 0.9
+- id: A-MAY-BAY-GIUA
+  file: assets/A-MAY-BAY-GIUA.svg
+  kind: illustration
+  description: Máy bay nhìn ngang mũi sang phải đang bay (bánh đã thu), cỡ vừa, để gắn mũi tên lực ở trên và dưới
+  layers:
+  - plane
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NANG-HOI
+  file: assets/A-NANG-HOI.svg
+  kind: diagram
+  description: Mũi tên vàng lớn chỉ thẳng lên, viền trắng, giữa thân có dấu hỏi trắng to (vẽ bằng nét, không chữ) — lực nâng cần tìm
+  layers:
+  - arrow
+  - mark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TRONG-LUONG
+  file: assets/A-TRONG-LUONG.svg
+  kind: diagram
+  description: Mũi tên nâu gỗ lớn chỉ thẳng xuống, viền trắng, dài bằng mũi tên A-NANG-HOI — sức nặng
+  layers:
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-O-TO
+  file: assets/A-O-TO.svg
+  kind: illustration
+  description: Ô tô con nhìn ngang mũi sang phải (xanh dương, không logo), kính xanh nhạt, bánh xe xám có vành; từ cửa sổ trước một cánh tay áo vàng chìa ra, bàn tay mở nghiêng lên; vệt gió trắng thổi ngược
+    qua bàn tay; bóng đổ dưới xe
+  layers:
+  - shadow
+  - body
+  - wheel1
+  - wheel2
+  - arm
+  - wind
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wheel1
+    recipe: rotate
+    period_s: 0.5
+  - layer: wheel2
+    recipe: rotate
+    period_s: 0.5
+  - layer: wind
+    recipe: along
+    path: flow
+    spacing: 90
+    period_s: 0.4
+    r: 6
+    fade: 0.5
+    opacity: 0.9
+- id: A-BAN-TAY
+  file: assets/A-BAN-TAY.svg
+  kind: illustration
+  description: Cận cảnh bàn tay mở (màu da vẽ bằng vàng nhạt bảng màu kênh, viền nâu) chìa từ tay áo vàng ở bên trái, lòng bàn tay nghiêng lên khoảng 15 độ; các đường gió trắng từ trái tới, đập vào lòng
+    bàn tay rồi lệch xuống phía sau (chấm sáng chạy dọc đường gió)
+  layers:
+  - lines
+  - hand
+  - wind
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wind
+    recipe: along
+    path: flow
+    spacing: 130
+    period_s: 0.9
+    r: 8
+    fade: 0.4
+    opacity: 0.95
+- id: A-DAY-TAY
+  file: assets/A-DAY-TAY.svg
+  kind: diagram
+  description: Mũi tên vàng chỉ thẳng lên, viền trắng — gió đẩy bàn tay lên
+  layers:
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
 - id: A-MAT-CAT-CANH
   file: assets/A-MAT-CAT-CANH.svg
   kind: diagram
-  description: 'Mặt cắt cánh máy bay (airfoil) lớn ở giữa: mép trước tròn dày, mép sau mỏng nhọn, mặt trên cong hơn mặt dưới, cả cánh chếch lên khoảng 6 độ; màu trắng có viền vàng; một vạch đứt trắng mờ
-    chỉ hướng dây cung; ba mũi tên gió trắng mảnh nằm ngang ở bên trái (luồng gió tới)'
+  description: 'Mặt cắt cánh máy bay (airfoil) lớn ở giữa: mép trước tròn dày, mép sau mỏng nhọn, mặt trên cong hơn mặt dưới, cả cánh chếch lên khoảng 6 độ; màu trắng có viền vàng; vạch đứt chỉ dây cung;
+    ba mũi tên gió trắng mảnh bên trái đẩy nhẹ qua lại theo chiều gió'
   layers:
   - wind
   - chord
@@ -88,8 +281,8 @@ assets:
 - id: A-DONG-KHI
   file: assets/A-DONG-KHI.svg
   kind: diagram
-  description: Các đường dòng khí xanh dương nhạt chạy từ trái sang, ôm sát mặt trên và mặt dưới cánh rồi cùng chúc xuống phía sau mép sau cánh (khí bị bẻ xuống); có chấm sáng chạy dọc đường để thấy khí
-    đang chảy; khớp đúng hình cánh A-MAT-CAT-CANH khi chồng cùng ô
+  description: Các đường dòng khí trắng mờ chạy từ trái sang, ôm sát mặt trên và mặt dưới cánh rồi cùng chúc xuống phía sau mép sau; chấm sáng chạy dọc đường; khớp đúng hình cánh A-MAT-CAT-CANH khi chồng
+    cùng ô
   layers:
   - lines
   - crest
@@ -117,7 +310,48 @@ assets:
 - id: A-LUC-NANG
   file: assets/A-LUC-NANG.svg
   kind: diagram
-  description: Mũi tên lớn màu vàng viền trắng chỉ thẳng lên — lực nâng (không chữ trong hình)
+  description: Mũi tên lớn màu vàng viền trắng chỉ thẳng lên, đáy chạm mặt trên cánh — lực nâng
+  layers:
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THUYEN
+  file: assets/A-THUYEN.svg
+  kind: illustration
+  description: Thuyền gỗ nhỏ nhìn ngang mũi sang phải nổi trên mặt nước, mái chèo dài nhúng xuống nước ở phía sau đuôi, mái chèo gạt qua lại; bọt nước trắng và gợn sóng phía sau mái chèo; không có người
+    (chỉ thuyền và mái chèo)
+  layers:
+  - splash
+  - hull
+  - oar
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oar
+    recipe: bob
+    amp: 4
+    ax: 18
+    period_s: 1.4
+  - layer: splash
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.7
+- id: A-NUOC-RA-SAU
+  file: assets/A-NUOC-RA-SAU.svg
+  kind: diagram
+  description: Mũi tên xanh dương ngang chỉ sang TRÁI (ra sau thuyền), viền trắng — nước bị đẩy ra sau
+  layers:
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THUYEN-TOI
+  file: assets/A-THUYEN-TOI.svg
+  kind: diagram
+  description: Mũi tên vàng ngang chỉ sang PHẢI (về phía trước), viền trắng — nước đẩy thuyền tiến tới
   layers:
   - arrow
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -126,7 +360,7 @@ assets:
 - id: A-AP-SUAT
   file: assets/A-AP-SUAT.svg
   kind: diagram
-  description: 'Các hạt khí quanh mặt cắt cánh: phía trên cánh là vệt dài mảnh chạy nhanh (thưa, kéo dài), phía dưới cánh là chấm ngắn chạy chậm; khớp hình cánh khi chồng cùng ô với A-MAT-CAT-CANH'
+  description: 'Các hạt khí quanh mặt cắt cánh: trên cánh hạt chạy nhanh, dưới cánh hạt chạy chậm (cùng khoảng cách hạt) trên các đường dẫn mờ; khớp hình cánh khi chồng cùng ô'
   layers:
   - guides
   - top
@@ -151,50 +385,20 @@ assets:
     r: 7
     fade: 0.4
     opacity: 0.75
-- id: A-MUI-TEN-EP
-  file: assets/A-MUI-TEN-EP.svg
+- id: A-THANH-AP-SUAT
+  file: assets/A-THANH-AP-SUAT.svg
   kind: diagram
-  description: Hàng 7 mũi tên vàng nhỏ cùng chỉ lên, xếp dưới mặt cánh — chênh áp suất ép cánh đi lên
+  description: Cột đo áp suất không khí cao (100%), thân xanh dương nhạt dần có vạch chia trắng, đỉnh có một lát mỏng tô vàng bằng 7% chiều cao với dấu ngoặc trắng chỉ vào lát đó
   layers:
-  - arrows
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-- id: A-NANG-1X
-  file: assets/A-NANG-1X.svg
-  kind: diagram
-  description: 'Cột so sánh trái: máy bay nhỏ nhìn ngang ở đáy, phía trên là mũi tên vàng chỉ lên NGẮN (1 phần) — tốc độ thường'
-  layers:
-  - plane
-  - arrow
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-- id: A-NANG-4X
-  file: assets/A-NANG-4X.svg
-  kind: diagram
-  description: 'Cột so sánh phải: máy bay nhỏ giống A-NANG-1X có vệt gió phía sau (nhanh gấp đôi), phía trên là mũi tên vàng chỉ lên dài GẤP BỐN mũi tên bên trái, có 4 vạch chia'
-  layers:
-  - plane
-  - arrow
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-- id: A-DONG-HO
-  file: assets/A-DONG-HO.svg
-  kind: icon
-  description: 'Đồng hồ tốc độ tròn: mặt xanh đậm, cung vạch chia trắng, phần cung cuối màu cam, kim vàng chỉ gần cuối cung (rất nhanh); không số trong hình'
-  layers:
-  - dial
-  - needle
+  - bar
+  - slice
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
 - id: A-MAY-BAY-TREN
   file: assets/A-MAY-BAY-TREN.svg
   kind: illustration
-  description: 'Máy bay nhìn từ trên xuống, mũi hướng lên trên: thân trắng, hai cánh xuôi lớn tô vàng trong suốt để nhấn diện tích cánh, bốn động cơ, đuôi ngang nhỏ; một ô vuông nhỏ viền trắng đánh dấu
-    trên cánh phải'
+  description: 'Máy bay nhìn từ trên xuống, mũi hướng lên: thân trắng, hai cánh xuôi lớn tô vàng đặc để nhấn diện tích cánh, bốn động cơ, đuôi ngang; một ô vuông nhỏ viền trắng đánh dấu trên cánh phải'
   layers:
   - wings
   - tail
@@ -207,17 +411,124 @@ assets:
 - id: A-O-TA
   file: assets/A-O-TA.svg
   kind: icon
-  description: Ô vuông viền vàng (một mét vuông cánh) phóng to, bên trong là quả tạ khối nâu gỗ có quai — gánh nặng của mỗi mét vuông; không chữ trong hình
+  description: Ô vuông viền vàng (một mét vuông cánh) phóng to, bên trong là quả tạ khối nâu gỗ có quai, dưới ô có mũi tên vàng nhỏ chỉ lên (được đẩy lên); không chữ trong hình
   layers:
   - tile
   - weight
+  - push
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-CAN-BANG
+  file: assets/A-CAN-BANG.svg
+  kind: diagram
+  description: Máy bay nhìn ngang giữa trời với mũi tên vàng lên (lực nâng) và mũi tên nâu xuống (sức nặng) DÀI BẰNG NHAU, dấu bằng trắng ở giữa hai mũi — cân bằng lực
+  layers:
+  - plane
+  - lift
+  - weight
+  - equal
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-PANEL-DONG
+  file: assets/A-PANEL-DONG.svg
+  kind: diagram
+  description: 'Ô nhỏ bo góc viền trắng: mặt cắt cánh nhỏ với 3 đường dòng chúc xuống sau cánh — cách nhìn ''bẻ dòng khí'''
+  layers:
+  - frame
+  - flow
+  - wing
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-PANEL-AP
+  file: assets/A-PANEL-AP.svg
+  kind: diagram
+  description: 'Ô nhỏ bo góc viền trắng: mặt cắt cánh nhỏ, phía trên dấu trừ (áp suất thấp) phía dưới dấu cộng (áp suất cao) — cách nhìn ''chênh áp suất'''
+  layers:
+  - frame
+  - wing
+  - signs
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HOP-NHAT
+  file: assets/A-HOP-NHAT.svg
+  kind: diagram
+  description: Hai đường trắng từ hai ô bên dưới chụm vào giữa, rồi thành một mũi tên vàng lớn chỉ lên — hai cách nhìn, một lực nâng
+  layers:
+  - lines
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NANG-30
+  file: assets/A-NANG-30.svg
+  kind: diagram
+  description: 'Cột so sánh trái: ô tô nhỏ nhìn ngang có bàn tay chìa ra, phía trên bàn tay mũi tên vàng NGẮN (1 phần) chỉ lên'
+  layers:
+  - car
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NANG-90
+  file: assets/A-NANG-90.svg
+  kind: diagram
+  description: 'Cột so sánh phải: cùng ô tô nhỏ có vệt gió (nhanh hơn), mũi tên vàng chỉ lên dài GẤP CHÍN mũi tên trái, có 8 vạch chia thành 9 phần bằng nhau'
+  layers:
+  - car
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DO-THI
+  file: assets/A-DO-THI.svg
+  kind: diagram
+  description: 'Đồ thị đơn giản: trục ngang tốc độ, trục dọc lực nâng (mũi tên trắng), đường cong vàng dốc dần lên kiểu parabol, ba chấm trên đường cong ở tốc độ 1-2-3 với vạch chiếu cao 1-4-9'
+  layers:
+  - axes
+  - curve
+  - marks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DONG-HO
+  file: assets/A-DONG-HO.svg
+  kind: icon
+  description: 'Đồng hồ tốc độ tròn: mặt xanh đậm, cung vạch chia trắng, phần cung cuối màu cam, kim vàng chỉ gần cuối cung; không số trong hình'
+  layers:
+  - dial
+  - needle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-CANH-TA
+  file: assets/A-CANH-TA.svg
+  kind: diagram
+  description: 'Phần cánh tà: một mảnh cánh nhỏ trắng viền vàng nằm sau và hơi thấp hơn mép sau của mặt cắt cánh, chúc xuống khoảng 20 độ — khi trượt ra làm cánh dài và cong hơn; khớp vị trí mép sau của
+    A-MAT-CAT-CANH'
+  layers:
+  - flap
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THANH-LUC
+  file: assets/A-THANH-LUC.svg
+  kind: diagram
+  description: 'Hai thanh đứng cạnh nhau: thanh nâu cao (sức nặng, 100%) và thanh cam thấp (lực đẩy 4 động cơ ≈ 29%), vạch đứt trắng ngang ở mức 1/3 chiều cao để thấy thanh cam chưa tới'
+  layers:
+  - weight
+  - thrust
+  - third
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
 - id: A-DONG-CO
   file: assets/A-DONG-CO.svg
   kind: diagram
-  description: Động cơ phản lực nhìn ngang treo dưới một đoạn cánh, miệng hút gió bên phải, luồng khí phụt trắng chạy ra phía sau (sang trái) thành các vệt; quạt xoắn nhìn thấy ở miệng
+  description: Động cơ phản lực nhìn ngang treo dưới một đoạn cánh, miệng hút gió bên phải có quạt xoắn, khí phụt trắng chạy ra phía sau (sang trái)
   layers:
   - wing
   - exhaust
@@ -241,7 +552,7 @@ assets:
 - id: A-LUC-DAY
   file: assets/A-LUC-DAY.svg
   kind: diagram
-  description: Mũi tên ngang lớn màu cam viền trắng chỉ sang phải (về phía trước) — lực đẩy của động cơ
+  description: Mũi tên ngang lớn màu cam viền trắng chỉ sang phải — lực đẩy của động cơ
   layers:
   - arrow
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -250,8 +561,8 @@ assets:
 - id: A-BON-LUC
   file: assets/A-BON-LUC.svg
   kind: diagram
-  description: 'Máy bay nhỏ nhìn ngang mũi sang phải ở giữa, bốn mũi tên lực: vàng dài chỉ lên (nâng), nâu chỉ xuống ngắn hơn (trọng lượng), cam chỉ sang phải (đẩy), trắng mảnh chỉ sang trái (cản) — mũi
-    tên nâng dài hơn mũi tên trọng lượng'
+  description: 'Máy bay nhìn ngang mũi sang phải ở giữa (to, rõ cửa sổ và động cơ), bốn mũi tên lực: vàng dài chỉ lên (nâng), nâu chỉ xuống ngắn hơn (sức nặng), cam chỉ sang phải (đẩy), trắng mảnh chỉ sang
+    trái (cản)'
   layers:
   - plane
   - lift
@@ -282,7 +593,7 @@ assets:
 - id: A-KHI-NGAC-NHIEN
   file: assets/A-KHI-NGAC-NHIEN.png
   kind: mascot
-  description: Khỉ ôm má ngạc nhiên, dấu chấm than cam — lúc biết động cơ không nâng máy bay
+  description: Khỉ ôm má ngạc nhiên, dấu chấm than cam — lúc biết động cơ không nhấc được máy bay
   layers: []
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
@@ -290,7 +601,7 @@ assets:
 - id: A-KHI-VUI
   file: assets/A-KHI-VUI.png
   kind: mascot
-  description: Khỉ reo vui giơ tay — lúc tóm lại "nhấc bổng bốn trăm tấn"
+  description: Khỉ reo vui giơ tay — lúc tóm lại
   layers: []
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)

@@ -15,6 +15,8 @@ style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh ho�
 # Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
 # Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
 # Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
+# Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
+# Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
 # Mặt cắt cánh A-MAT-CAT-CANH, dòng khí A-DONG-KHI và hạt áp suất A-AP-SUAT dùng CHUNG ô x 6, y 36, w 78, h 22 để chồng khít nhau.
 # Trong ô đó (viewBox 800×400) mép trước cánh ở (130, 190), mép sau ở (687, 249) → khung: mép trước x 18,7 % y 47,5 %, mép sau x 73 % y 49,7 %;
 # mặt trên cánh tại x 34 % khung ở y ≈ 44 % → mũi tên lực nâng (ô y 16–44 %) chạm mặt cánh; mũi tên khí xuống ngay dưới mép sau; hàng mũi tên ép sát mặt dưới.
@@ -482,7 +484,7 @@ shots:
       h: 10
     enter:
       anim: pop
-      at: 0.5
+      at: 0.43
       dur_s: 0.4
       ease: back_out
   - id: e3
@@ -494,7 +496,7 @@ shots:
       h: 19
     enter:
       anim: grow
-      at: 0.5
+      at: 0.48
       dur_s: 0.8
       ease: ease_out
   - id: e5
@@ -509,7 +511,7 @@ shots:
       h: 6
     enter:
       anim: fade
-      at: 0.52
+      at: 0.5
       dur_s: 0.3
   sfx:
   - name: pop
@@ -1482,7 +1484,7 @@ shots:
   segment: S05-03
   span:
   - 0
-  - 0.45
+  - 0.48
   purpose: 'Quy luật: lực nâng tăng theo bình phương tốc độ'
   background: '#0B3D91'
   focal: e2
@@ -1520,7 +1522,7 @@ shots:
 - id: S05-03-b
   segment: S05-03
   span:
-  - 0.45
+  - 0.48
   - 1
   purpose: Vì thế máy bay phải chạy đà tới gần 300 km/h
   background: '#0B3D91'
@@ -1570,7 +1572,7 @@ shots:
       h: 6
     enter:
       anim: pop
-      at: 0.35
+      at: 0.28
       dur_s: 0.4
       ease: back_out
   sfx:

@@ -324,7 +324,7 @@ A["A-TRONG-LUONG"] = svg("0 0 160 468", g("arrow", arrow_v(80, 6, 462, 70, 150, 
 def wheel(cx, cy, r):
     spokes = "".join(f'<line x1="{cx}" y1="{cy}" x2="{cx + math.cos(math.radians(a)) * r * 0.62:.1f}" y2="{cy + math.sin(math.radians(a)) * r * 0.62:.1f}" '
                      f'stroke="{W}" stroke-width="7" stroke-linecap="round"/>' for a in range(0, 360, 72))
-    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{NAVY}"/><circle cx="{cx}" cy="{cy}" r="{r * 0.62:.1f}" fill="{N}"/>'
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{D}"/><circle cx="{cx}" cy="{cy}" r="{r * 0.62:.1f}" fill="{N}"/>'
             + spokes + f'<circle cx="{cx}" cy="{cy}" r="{r * 0.16:.1f}" fill="{W}"/>')
 
 
@@ -347,10 +347,10 @@ A["A-O-TO"] = svg("0 0 800 450",
               f'L700 262 C736 268 748 292 744 330 L740 366 C738 380 726 388 712 388 L110 388 C94 388 84 378 82 364Z" fill="{N}"/>',
       f'<path d="M318 194 C330 182 342 180 360 180 L436 180 L436 252 L262 252Z" fill="{W}" fill-opacity="0.75"/>',
       f'<path d="M452 180 L520 180 C540 180 552 186 566 200 L612 252 L452 252Z" fill="{W}" fill-opacity="0.75"/>',
-      f'<line x1="444" y1="180" x2="444" y2="380" stroke="{NAVY}" stroke-width="5"/>',
+      f'<line x1="444" y1="180" x2="444" y2="380" stroke="{D}" stroke-opacity="0.45" stroke-width="5"/>',
       f'<rect x="700" y="290" width="40" height="22" rx="8" fill="{Y}"/>',
       f'<rect x="84" y="292" width="30" height="20" rx="6" fill="{W}" fill-opacity="0.8"/>',
-      f'<path d="M150 318 L700 318" stroke="{NAVY}" stroke-opacity="0.35" stroke-width="4"/>'),
+      f'<path d="M150 318 L700 318" stroke="{D}" stroke-opacity="0.3" stroke-width="4"/>'),
     g("wheel1", wheel(210, 384, 52)), g("wheel2", wheel(610, 384, 52)),
     g("arm", hand(600, 228, 1.0, -15)),
     g("wind", *[f'<path data-flow="1" d="M800 {y} L520 {y}" fill="none" stroke="none"/>' for y in (130, 170, 210)],
@@ -403,7 +403,7 @@ A["A-THANH-AP-SUAT"] = svg("0 0 300 800",
 
 # ---------- cân bằng lực: nâng = sức nặng (540×640) ----------
 A["A-CAN-BANG"] = svg("0 0 540 640",
-    g("plane", f'<g transform="translate(14 236) scale(0.66)">' + plane_side(gear=False, shadow=False) + "</g>"),
+    g("plane", f'<g transform="translate(14 236) scale(0.66)">' + plane_side(gear=False, shadow=False, mono=True) + "</g>"),
     g("lift", arrow_v(270, 300, 8, 54, 130, 76, Y)),
     g("weight", arrow_v(270, 360, 632, 54, 130, 76, D)),
     g("equal", f'<rect x="420" y="296" width="80" height="14" rx="7" fill="{W}"/><rect x="420" y="330" width="80" height="14" rx="7" fill="{W}"/>'))
@@ -487,7 +487,7 @@ for r in range(15):
         _cars.append(f'<rect x="{x:.1f}" y="{y + 7:.1f}" width="33" height="13" rx="5" fill="{N}"/>'
                      f'<path d="M{x + 8:.1f} {y + 8:.1f} L{x + 12:.1f} {y + 2:.1f} L{x + 23:.1f} {y + 2:.1f} L{x + 27:.1f} {y + 8:.1f}Z" fill="{W}" fill-opacity="0.85"/>'
                      f'<circle cx="{x + 8:.1f}" cy="{y + 21:.1f}" r="3.6" fill="{NAVY}"/><circle cx="{x + 25:.1f}" cy="{y + 21:.1f}" r="3.6" fill="{NAVY}"/>')
-A["A-BAI-O-TO"] = svg("0 0 760 402", g("cars", *_cars))
+A["A-BAI-O-TO"] = svg("0 0 760 402", g("cars", f'<rect x="0" y="0" width="760" height="402" rx="22" fill="{NAVY}" fill-opacity="0.9"/>', *_cars))
 
 
 # ---------- hiểu lầm "gặp nhau ở mép sau" và thực tế (chung viewBox 800×400 với cánh) ----------
@@ -544,6 +544,10 @@ MOTION = {
     # khí phụt ra sau động cơ
     "A-DONG-CO": [{"layer": "exhaust", "recipe": "along", "path": "flow", "spacing": 70, "period_s": 0.5, "r": 8, "fade": 0.5, "opacity": 0.9},
                   {"layer": "trails", "recipe": "dashflow", "speed": 260}],
+    # hiểu lầm: hai luồng nét đứt trôi về mép sau; dấu hỏi nhấp nháy nhẹ
+    "A-HIEU-LAM": [{"layer": "paths", "recipe": "dashflow", "speed": 60}, {"layer": "mark", "recipe": "twinkle", "lo": 0.55, "hi": 1, "period_s": 1.2}],
+    # thực tế: hai chấm khí nhấp nháy để mắt dừng ở vị trí của chúng
+    "A-THUC-TE": [{"layer": "dots", "recipe": "twinkle", "lo": 0.6, "hi": 1, "period_s": 0.9}],
 }
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))

@@ -71,6 +71,10 @@ Mỗi công đoạn:
 - **Khung chỉ có hình tĩnh ≥ 4 s** (vd. mặt cắt cánh trước khi dòng khí vào) bị RND-A04 chặn: cho một lớp chuyển động nhẹ (gió bob ngang) ngay từ 06.
 - **`voice calibrate --apply` ghi lại channel.yaml và làm mất chú thích** (ghi chú duyệt): sau khi chạy, khôi phục các dòng `#` bằng `git diff`.
 - **Kiểm giọng khi không nghe được**: đếm đỉnh âm tiết từng câu × 3 lượt so với số âm tiết kịch bản (0,86–1,07 là bình thường) + mép đầu/cuối ≥ 30 dB dưới mức đoạn; ghi rõ cách kiểm, chủ dự án nghe lại ở bản cuối.
+- **Làm lại theo video mẫu** (máy bay 400 tấn): mở bằng so sánh quy mô đời thường (400 tấn = 300 ô tô), mỗi ý một ví dụ cầm nắm được (tay ngoài cửa xe, mái chèo), có một phép tính khép lại bài toán đã mở, và gỡ một hiểu lầm phổ biến có nguồn. Không nêu tên hãng dù video mẫu có.
+- **Tốc độ đọc thật nhanh hơn ước tính** thì khung ngắn lại: chạy `script estimate` sau `voice calibrate` rồi `design lint` ngay, DSN-A07 hay trượt ở nhãn dài.
+- **Khung chỉ có nét đứt mảnh trôi** vẫn bị QC đo là tĩnh (4,4 s ở khung hiểu lầm): chuyển động mang nghĩa phải đủ lớn — chấm chạy dọc đường, vật đổi chỗ.
+- **Lưới vật nhỏ trên cảnh** (khối 300 ô tô): đặt tấm nền dưới lưới, kẻo mây/cảnh lộ qua khe trông như lỗi.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 ## 4. Khi cổng trượt hoặc phải sửa ngược

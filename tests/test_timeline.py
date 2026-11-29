@@ -210,3 +210,12 @@ def test_subtitle_boundary_after_comma_snaps_to_farther_pause():
     # không có khoảng lặng gần → giữ ước tính (không nhảy xa hơn 0,8 giây)
     far = tl._subtitle_cues(seg, 30, 42, 2, 30, pauses=[1447, 1540])
     assert far[0]["end"] == 1503
+
+
+def test_split_lines_keeps_common_two_syllable_words():
+    """'sức / nặng', 'không / phải' là một từ: phụ đề không ngắt giữa (lỗi thấy ở video máy bay 400 tấn)."""
+    for t in ("Muốn bay, máy bay cần một lực đẩy lên mạnh bằng sức nặng của nó, gần bốn triệu niu tơn.",
+              "Cộng lại, chúng đẩy chưa tới một phần ba sức nặng máy bay.",
+              "Bẻ dòng khí và chênh áp suất không phải hai lực, mà là hai cách nhìn cùng một lực nâng."):
+        j = " | ".join(tl.split_lines(t, 42))
+        assert "sức | nặng" not in j and "không | phải" not in j, j

@@ -15,7 +15,8 @@ BREAK_BEFORE = {"và", "thì", "là", "như", "khi", "nếu", "để", "của", 
                 "mà", "vì", "nên", "đang", "vẫn", "đã", "các", "những", "một", "trong", "trên", "dưới", "còn", "khoảng"}
 # Đơn vị đọc rời âm tiết: không bao giờ ngắt dòng giữa chúng ('ki / lô mét' đọc ra vô nghĩa)
 NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), ("phần", "trăm"), ("mét", "khối"),
-            ("độ", "c"), ("giờ", "đồng"), ("so", "với"), ("không", "khí"), ("áp", "suất"), ("tốc", "độ"), ("máy", "bay")}
+            ("độ", "c"), ("giờ", "đồng"), ("so", "với"), ("không", "khí"), ("áp", "suất"), ("tốc", "độ"), ("máy", "bay"),
+            ("sức", "nặng"), ("không", "phải"), ("lực", "nâng"), ("lực", "đẩy"), ("động", "cơ")}
 NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ"}
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam"}
 

@@ -3,7 +3,7 @@
 Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong youtube.txt, tiktok.txt, reels.txt.
 
 ## YouTube Shorts (YouTube Studio trên máy tính)
-1. Tải video.mp4 lên (dọc 9:16, 57,4 giây → tự nhận là Shorts).
+1. Tải video.mp4 lên (dọc 9:16, 117,4 giây → tự nhận là Shorts).
 2. Tiêu đề và mô tả: dán từ youtube.txt (dòng TIÊU ĐỀ và phần MÔ TẢ).
 3. Thumbnail: tải thumbnail.jpg (cần tài khoản đã xác minh; nếu chưa có quyền, chọn khung đầu video — đã là ảnh bìa).
 4. Đối tượng: "Không, nội dung này không dành cho trẻ em" — Khán giả theo brief: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính — không nhắm trẻ dưới 13 tuổi.
