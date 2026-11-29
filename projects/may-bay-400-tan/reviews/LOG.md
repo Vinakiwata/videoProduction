@@ -8,3 +8,5 @@
 | 2026-11-29T10:29:45+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-102920/report.md](animatic/20261129-102920/report.md) |
 | 2026-11-29T12:25:12+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261129-122501/report.md](design/20261129-122501/report.md) |
 | 2026-11-29T12:25:30+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-122522/report.md](animatic/20261129-122522/report.md) |
+| 2026-11-29T12:40:33+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-123955/report.md](animatic/20261129-123955/report.md) |
+| 2026-11-29T12:41:58+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261129-124034/report.md](voice/20261129-124034/report.md) |
