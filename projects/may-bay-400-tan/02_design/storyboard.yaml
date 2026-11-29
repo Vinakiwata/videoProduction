@@ -13,6 +13,8 @@ style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh ho�
 # Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
 # Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
 # Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
+# Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
+# Bản 110 giây (29/11/2026, sau góp ý chủ dự án): mỗi ví dụ có cảnh riêng (đường phố, hồ nước), sơ đồ có chuyển động lớp.
 # Mặt cắt cánh A-MAT-CAT-CANH, dòng khí A-DONG-KHI và hạt áp suất A-AP-SUAT dùng CHUNG ô x 6, y 36, w 78, h 22 để chồng khít nhau.
 # Trong ô đó (viewBox 800×400) mép trước cánh ở (130, 190), mép sau ở (687, 249) → khung: mép trước x 18,7 % y 47,5 %, mép sau x 73 % y 49,7 %;
 # mặt trên cánh tại x 34 % khung ở y ≈ 44 % → mũi tên lực nâng (ô y 16–44 %) chạm mặt cánh; mũi tên khí xuống ngay dưới mép sau; hàng mũi tên ép sát mặt dưới.
@@ -84,13 +86,6 @@ assets:
   - '#0A2A66'
   - '#FFFFFF'
   - '#E3BC78'
-- id: A-HON-DA
-  kind: illustration
-  description: Hòn đá xám nâu tròn méo có vân, vệt rơi trắng mảnh phía trên, bóng đổ khi chạm đất
-  colors:
-  - '#5E270E'
-  - '#FFFFFF'
-  - '#0078E0'
 - id: A-MAY-BAY
   kind: illustration
   description: 'Máy bay chở khách thân rộng nhìn ngang, mũi quay sang phải, đứng trên bánh: thân trắng dài có viền xanh đậm mảnh, dãy cửa sổ xanh, 3 cửa ra vào có viền, buồng lái xanh
@@ -108,6 +103,34 @@ assets:
   - '#FFFFFF'
   - '#0078E0'
   - '#0B3D91'
+- id: A-BAI-O-TO
+  kind: diagram
+  description: Khối hơn 300 chiếc ô tô con nhỏ nhìn ngang xếp thành 15 hàng × 20 cột (xanh dương, kính trắng), hiện dần từng hàng — để cảm được 400 tấn nặng thế nào
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-HIEU-LAM
+  kind: diagram
+  description: 'Trên mặt cắt cánh: hai hạt khí (vàng đi đường trên dài hơn, trắng đi đường dưới) xuất phát cùng lúc ở mép trước, hai đường đứt chạy tới mép sau và chụm lại ở đó, có dấu
+    hỏi trắng — minh hoạ lời giải thích sai phổ biến; khớp hình cánh khi chồng cùng ô'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0078E0'
+- id: A-SAI-X
+  kind: diagram
+  description: Dấu X lớn màu cam viền trắng đặt đúng chỗ hai đường đứt chụm lại ở mép sau cánh — 'không gặp nhau'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-THUC-TE
+  kind: diagram
+  description: 'Trên mặt cắt cánh: hạt vàng đã tới mép sau (vệt đi qua dài, chạy nhanh) trong khi hạt trắng dưới cánh mới đi được nửa đường; khớp hình cánh khi chồng cùng ô'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0078E0'
 - id: A-MAY-BAY-GIUA
   kind: illustration
   description: Máy bay nhìn ngang mũi sang phải đang bay (bánh đã thu), cỡ vừa, để gắn mũi tên lực ở trên và dưới
@@ -317,19 +340,6 @@ assets:
   colors:
   - '#FD8305'
   - '#FFFFFF'
-- id: A-DAY-NHO
-  kind: diagram
-  description: Mũi tên ngang cam ngắn chỉ sang phải — lực đẩy (dùng để so với mũi tên lực nâng lớn)
-  colors:
-  - '#FD8305'
-  - '#FFFFFF'
-- id: A-NANG-LON
-  kind: diagram
-  description: Mũi tên vàng thẳng đứng rất dài chỉ lên, có 3 vạch chia bằng độ dài mũi tên cam A-DAY-NHO và thêm một đoạn — lực nâng gấp hơn ba lần lực đẩy
-  colors:
-  - '#FFC907'
-  - '#FFFFFF'
-  - '#FD8305'
 - id: A-BON-LUC
   kind: diagram
   description: 'Máy bay nhìn ngang mũi sang phải ở giữa (to, rõ cửa sổ và động cơ), bốn mũi tên lực: vàng dài chỉ lên (nâng), nâu chỉ xuống ngắn hơn (sức nặng), cam chỉ sang phải (đẩy),
@@ -415,14 +425,14 @@ shots:
       h: 21
   - id: e4
     asset: A-MAY-BAY-NGOC
-    box: &id002
+    box: &id001
       x: 6
       y: 34
       w: 70
       h: 22
   - id: e3
     asset: A-KHI-THAC-MAC
-    box: &id003
+    box: &id002
       x: 56
       y: 57
       w: 28
@@ -436,8 +446,8 @@ shots:
   segment: S01-01
   span:
   - 0
-  - 0.35
-  purpose: 'Đối lập quen thuộc: thả hòn đá là nó rơi ngay'
+  - 0.72
+  purpose: 'Cho thấy 400 tấn nặng thế nào: bằng hơn 300 chiếc ô tô con'
   background: '#0B3D91'
   focal: e3
   camera:
@@ -455,34 +465,63 @@ shots:
       anim: shimmer
   - id: e2
     asset: A-MAY-BAY
-    box: &id001
+    box: &id005
       x: 6
       y: 51
       w: 70
       h: 15.5
-  - id: e3
-    asset: A-HON-DA
+  - id: e4
+    text: 400 tấn
+    style: number
+    font_px: 120
+    color: '#FFC907'
     box:
-      x: 78
-      y: 58
-      w: 8
-      h: 4.5
+      x: 9
+      y: 13
+      w: 66
+      h: 10
     enter:
-      anim: drop
-      at: 0.2
-      dur_s: 0.5
-      ease: ease_in
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-BAI-O-TO
+    box:
+      x: 12
+      y: 24
+      w: 64
+      h: 19
+    enter:
+      anim: grow
+      at: 0.5
+      dur_s: 0.8
+      ease: ease_out
+  - id: e5
+    text: bằng hơn 300 ô tô
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.52
+      dur_s: 0.3
   sfx:
-  - name: pop nhẹ
-    target: e3
+  - name: pop
+    target: e4
     event: enter
-  notes: Máy bay đứng yên trên đường băng; hòn đá rơi thẳng từ trên xuống đất cạnh mũi máy bay (đúng 'rơi ngay xuống đất'), chạm đất có bóng.
+  notes: Máy bay đứng trên đường băng; số '400 tấn' bật đúng 'bốn trăm tấn'; khối 300 ô tô nhỏ mọc lên từng hàng phía trên máy bay ngay trước 'hơn ba trăm chiếc ô tô con'.
 - id: S01-01-b
   segment: S01-01
   span:
-  - 0.35
+  - 0.72
   - 1
-  purpose: 'Nghịch lý: máy bay nặng 400 tấn mà vẫn bay lên được'
+  purpose: 'Nghịch lý: nặng như vậy mà vẫn bay được'
   background: '#0B3D91'
   focal: e5
   camera:
@@ -498,41 +537,12 @@ shots:
       h: 100
     loop:
       anim: shimmer
-  - id: e2
-    asset: A-MAY-BAY
-    box: *id001
-    exit:
-      anim: fade
-      at: 0.62
-      dur_s: 0.3
-  - id: e3
-    asset: A-HON-DA
-    box:
-      x: 78
-      y: 58
-      w: 8
-      h: 4.5
-  - id: e4
-    text: 400 tấn
-    style: number
-    font_px: 120
-    color: '#FFC907'
-    box:
-      x: 9
-      y: 21
-      w: 66
-      h: 10
-    enter:
-      anim: pop
-      at: 0.45
-      dur_s: 0.4
-      ease: back_out
   - id: e5
     asset: A-MAY-BAY-NGOC
-    box: *id002
+    box: *id001
     enter:
       anim: slide_up
-      at: 0.65
+      at: 0
       dur_s: 0.8
       ease: ease_out
   - id: e6
@@ -547,21 +557,17 @@ shots:
       h: 6.5
     enter:
       anim: fade
-      at: 0.58
+      at: 0.05
       dur_s: 0.3
   - id: e7
     asset: A-KHI-THAC-MAC
-    box: *id003
+    box: *id002
     enter:
       anim: pop
-      at: 0.65
+      at: 0.55
       dur_s: 0.4
       ease: back_out
-  sfx:
-  - name: pop
-    target: e4
-    event: enter
-  notes: Số '400 tấn' bật lên đúng 'bốn trăm tấn'; máy bay đứng biến mất và máy bay ngóc mũi bay lên đúng 'lại bay được'; Khỉ thắc mắc + 'Vì sao vậy?' (lần phản ứng 1).
+  notes: Máy bay ngóc mũi rời đường băng đúng 'Vậy mà nó vẫn bay được'; Khỉ thắc mắc bật đúng 'Vì sao vậy?' (lần phản ứng 1).
 - id: S01-02-a
   segment: S01-02
   span:
@@ -738,7 +744,7 @@ shots:
   elements:
   - id: e2
     asset: A-MAT-CAT-CANH
-    box: &id004
+    box: &id003
       x: 6
       y: 36
       w: 78
@@ -760,7 +766,7 @@ shots:
       h: 6
     enter:
       anim: fade
-      at: 0.55
+      at: 0.3
       dur_s: 0.3
   notes: Bàn tay mờ dần thành mặt cắt cánh ở cùng chỗ (cùng hướng nghiêng) để thấy 'đúng việc đó'; camera tiến nhẹ; mũi tên gió đẩy qua lại.
 - id: S03-01-a
@@ -777,10 +783,10 @@ shots:
   elements:
   - id: e2
     asset: A-MAT-CAT-CANH
-    box: *id004
+    box: *id003
   - id: e3
     asset: A-DONG-KHI
-    box: *id004
+    box: *id003
     enter:
       anim: draw
       at: 0.25
@@ -788,7 +794,7 @@ shots:
       ease: ease_in_out
   - id: e4
     asset: A-KHI-XUONG
-    box: &id005
+    box: &id004
       x: 62
       y: 51
       w: 14
@@ -889,13 +895,13 @@ shots:
   elements:
   - id: e2
     asset: A-MAT-CAT-CANH
-    box: *id004
+    box: *id003
   - id: e3
     asset: A-DONG-KHI
-    box: *id004
+    box: *id003
   - id: e4
     asset: A-KHI-XUONG
-    box: *id005
+    box: *id004
     loop:
       anim: bob
       period_s: 1.6
@@ -945,10 +951,10 @@ shots:
   elements:
   - id: e2
     asset: A-MAT-CAT-CANH
-    box: *id004
+    box: *id003
   - id: e3
     asset: A-AP-SUAT
-    box: *id004
+    box: *id003
     enter:
       anim: fade
       at: 0.08
@@ -970,6 +976,101 @@ shots:
   notes: Hạt trên cánh chạy nhanh, dưới chậm (cùng khoảng cách) đúng 'chạy nhanh hơn'; nhãn hiện đúng 'áp suất ở mặt trên thấp hơn'.
 - id: S04-02-a
   segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Nêu hiểu lầm phổ biến: hai luồng khí phải gặp lại nhau ở mép sau'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-MAT-CAT-CANH
+    box: *id003
+  - id: e3
+    asset: A-HIEU-LAM
+    box: *id003
+    enter:
+      anim: draw
+      at: 0.1
+      dur_s: 0.9
+      ease: ease_in_out
+  - id: e4
+    text: 'hiểu lầm:
+
+      gặp nhau ở mép sau?'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 10
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  notes: Hai hạt khí xuất phát ở mép trước, hai đường đứt vẽ dần tới mép sau và chụm lại có dấu hỏi — đúng lời giải thích sai 'gặp lại khí dưới cánh ở mép sau'.
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Thực tế: hai luồng không gặp lại, khí trên tới mép sau trước'
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-MAT-CAT-CANH
+    box: *id003
+  - id: e3
+    asset: A-SAI-X
+    box:
+      x: 66
+      y: 43
+      w: 14
+      h: 12
+    enter:
+      anim: pop
+      at: 0.08
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-THUC-TE
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  - id: e5
+    text: 'khí trên tới
+
+      mép sau trước'
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 64
+      w: 76
+      h: 10
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  sfx:
+  - name: pop nhẹ
+    target: e3
+    event: enter
+  notes: Dấu X cam gạch chỗ chụm ở mép sau đúng 'không hề gặp lại'; hạt vàng đã tới mép sau khi hạt trắng mới nửa đường đúng 'tới mép sau sớm hơn hẳn'.
+- id: S04-04-a
+  segment: S04-04
   span:
   - 0
   - 1
@@ -1021,8 +1122,8 @@ shots:
       at: 0.45
       dur_s: 0.3
   notes: Cột áp suất không khí cao 100%, lát vàng mỏng 7% ở đỉnh có ngoặc chỉ vào, đúng 'bảy phần trăm'.
-- id: S04-03-a
-  segment: S04-03
+- id: S04-05-a
+  segment: S04-05
   span:
   - 0
   - 1
@@ -1086,8 +1187,8 @@ shots:
       at: 0.4
       dur_s: 0.3
   notes: Máy bay nhìn trên, cánh tô vàng; ô 1 m² với quả tạ và mũi tên đẩy lên rơi xuống đúng 'mỗi mét vuông được đẩy lên'.
-- id: S04-04-a
-  segment: S04-04
+- id: S04-06-a
+  segment: S04-06
   span:
   - 0
   - 1
@@ -1140,8 +1241,8 @@ shots:
       dur_s: 0.5
       ease: back_out
   notes: Phép tính hiện từng dòng; rồi hình cân bằng lực (lên = xuống) hiện đúng 'vừa bằng sức nặng'. Nối lại bài toán ở S01-02.
-- id: S04-05-a
-  segment: S04-05
+- id: S04-07-a
+  segment: S04-07
   span:
   - 0
   - 1
@@ -1203,8 +1304,8 @@ shots:
       at: 0.5
       dur_s: 0.3
   notes: Hai ô nhỏ hiện lần lượt đúng 'bẻ dòng khí' và 'chênh áp suất'; hai đường từ hai ô chụm thành một mũi tên lực nâng đúng 'cùng một lực nâng'.
-- id: S04-06-a
-  segment: S04-06
+- id: S04-08-a
+  segment: S04-08
   span:
   - 0
   - 1
@@ -1439,7 +1540,7 @@ shots:
       anim: shimmer
   - id: e2
     asset: A-MAY-BAY
-    box: *id001
+    box: *id005
     enter:
       anim: slide_right
       at: 0
@@ -1491,7 +1592,7 @@ shots:
   elements:
   - id: e2
     asset: A-MAT-CAT-CANH
-    box: *id004
+    box: *id003
     enter:
       anim: scale_in
       at: 0
@@ -1604,7 +1705,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Động cơ không nhấc được máy bay, chỉ đẩy nó lao tới
+  purpose: Động cơ không nhấc được máy bay, chỉ đẩy nó lao tới; việc nâng là của cánh
   background: '#0B3D91'
   focal: e2
   camera:
@@ -1615,7 +1716,7 @@ shots:
     asset: A-DONG-CO
     box:
       x: 6
-      y: 25
+      y: 28
       w: 54
       h: 20
     enter:
@@ -1627,92 +1728,54 @@ shots:
     asset: A-LUC-DAY
     box:
       x: 60
-      y: 30
+      y: 33
       w: 24
       h: 10.1
     enter:
       anim: slide_right
-      at: 0.62
+      at: 0.45
       dur_s: 0.4
       ease: ease_out
   - id: e4
     asset: A-KHI-NGAC-NHIEN
     box:
-      x: 30
+      x: 46
       y: 50
-      w: 36
-      h: 20.3
+      w: 34
+      h: 19.1
     enter:
       anim: pop
-      at: 0.25
+      at: 0.2
       dur_s: 0.4
+      ease: back_out
+  - id: e5
+    asset: A-LUC-NANG
+    box:
+      x: 22
+      y: 12
+      w: 12
+      h: 17
+    enter:
+      anim: grow
+      at: 0.7
+      dur_s: 0.5
       ease: back_out
   - id: e1
     text: động cơ chỉ đẩy tới
     style: label
-    font_px: 64
+    font_px: 56
     color: '#FFC907'
     box:
       x: 7
-      y: 12
+      y: 70
       w: 76
-      h: 6
+      h: 5.5
     enter:
       anim: fade
-      at: 0.35
+      at: 0.3
       dur_s: 0.3
-  notes: Động cơ phụt khí ra sau; Khỉ ngạc nhiên đúng 'không thể nhấc máy bay lên' (lần phản ứng 2); mũi tên cam ngang về trước đúng 'chỉ đẩy'.
-- id: S06-03-a
-  segment: S06-03
-  span:
-  - 0
-  - 1
-  purpose: Cánh biến tốc độ thành lực nâng gấp hơn ba lần lực đẩy
-  background: '#0B3D91'
-  focal: e3
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e2
-    asset: A-DAY-NHO
-    box:
-      x: 10
-      y: 58
-      w: 26
-      h: 8
-    enter:
-      anim: slide_right
-      at: 0
-      dur_s: 0.4
-      ease: ease_out
-  - id: e3
-    asset: A-NANG-LON
-    box:
-      x: 50
-      y: 20
-      w: 18
-      h: 46
-    enter:
-      anim: grow
-      at: 0.4
-      dur_s: 0.7
-      ease: back_out
-  - id: e1
-    text: nâng hơn 3 lần đẩy
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 6
-    enter:
-      anim: fade
-      at: 0.35
-      dur_s: 0.3
-  notes: Mũi tên cam ngắn nằm ngang (lực đẩy) cạnh mũi tên vàng thẳng đứng dài gấp hơn 3 lần (có vạch chia bằng mũi cam) mọc đúng 'thành lực nâng'.
+  notes: Động cơ phụt khí ra sau; Khỉ ngạc nhiên đúng 'không thể nhấc máy bay lên' (lần phản ứng 2); mũi tên cam ngang về trước đúng 'chỉ đẩy máy bay lao tới'; mũi tên vàng mọc từ đoạn
+    cánh phía trên động cơ đúng 'việc nâng là của đôi cánh'.
 - id: S07-01-a
   segment: S07-01
   span:

@@ -303,14 +303,6 @@ A["A-O-TA"] = svg("0 0 300 240",
       f'<rect x="120" y="104" width="60" height="7" rx="3.5" fill="{W}" fill-opacity="0.35"/>'),
     g("push", arrow_v(150, 236, 178, 20, 54, 28, Y, sw=4)))
 
-# ---------- hòn đá rơi (200×200) ----------
-A["A-HON-DA"] = svg("0 0 200 200",
-    g("trail", *[f'<line x1="{x}" y1="10" x2="{x}" y2="{y2}" stroke="{W}" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round"/>' for x, y2 in ((70, 70), (100, 50), (130, 70))]),
-    g("stone", f'<ellipse cx="100" cy="188" rx="62" ry="9" {SHADOW}/>',
-      f'<path d="M42 140 C34 104 70 82 104 86 C140 88 170 108 162 146 C156 176 120 184 92 182 C64 180 46 166 42 140Z" fill="{D}"/>',
-      f'<path d="M70 112 C88 100 112 102 126 112" stroke="{W}" stroke-opacity="0.35" stroke-width="7" fill="none" stroke-linecap="round"/>',
-      f'<path d="M96 150 l18 -8 M120 160 l14 4" stroke="{N}" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>'))
-
 # ---------- máy bay đang bay (bánh thu) cho bài toán lực (760×338) ----------
 A["A-MAY-BAY-GIUA"] = svg("0 0 760 338", g("plane", f'<g transform="translate(0 20)">' + plane_side(gear=False, shadow=False) + "</g>"))
 
@@ -487,23 +479,49 @@ A["A-THANH-LUC"] = svg("0 0 450 622",
     g("third", f'<line x1="30" y1="{_b0 - _H / 3:.0f}" x2="420" y2="{_b0 - _H / 3:.0f}" stroke="{W}" stroke-width="6" stroke-dasharray="18 14" stroke-linecap="round"/>',
       f'<line x1="30" y1="{_b0}" x2="420" y2="{_b0}" stroke="{W}" stroke-width="8" stroke-linecap="round"/>'))
 
-# ---------- lực đẩy nhỏ (320×175) và lực nâng gấp 3,4 lần (160×728; 1 phần = 198) ----------
-A["A-DAY-NHO"] = svg("0 0 320 175", g("arrow", arrow_h(88, 30, 290, 46, 112, 66, O)))
-_unit = 198
-A["A-NANG-LON"] = svg("0 0 160 728",
-    g("arrow", arrow_v(80, 716, 716 - 3.4 * _unit, 46, 120, 70, Y)),
-    g("ticks", *[f'<line x1="36" y1="{716 - _unit * k}" x2="124" y2="{716 - _unit * k}" stroke="{O}" stroke-width="7" stroke-linecap="round"/>' for k in (1, 2, 3)]))
+# ---------- khối hơn 300 ô tô con (760×402): 15 hàng × 20 cột ----------
+_cars = []
+for r in range(15):
+    for c in range(20):
+        x, y = 4 + c * 37.8, 4 + r * 26.6
+        _cars.append(f'<rect x="{x:.1f}" y="{y + 7:.1f}" width="33" height="13" rx="5" fill="{N}"/>'
+                     f'<path d="M{x + 8:.1f} {y + 8:.1f} L{x + 12:.1f} {y + 2:.1f} L{x + 23:.1f} {y + 2:.1f} L{x + 27:.1f} {y + 8:.1f}Z" fill="{W}" fill-opacity="0.85"/>'
+                     f'<circle cx="{x + 8:.1f}" cy="{y + 21:.1f}" r="3.6" fill="{NAVY}"/><circle cx="{x + 25:.1f}" cy="{y + 21:.1f}" r="3.6" fill="{NAVY}"/>')
+A["A-BAI-O-TO"] = svg("0 0 760 402", g("cars", *_cars))
+
+
+# ---------- hiểu lầm "gặp nhau ở mép sau" và thực tế (chung viewBox 800×400 với cánh) ----------
+def _offset(pts, gap, sgn):
+    return [(x, y + sgn * gap) for x, y in pts]
+
+
+_up_path = _offset(UPPER, 20, -1)
+_lo_path = _offset(LOWER, 20, 1)
+A["A-HIEU-LAM"] = svg("0 0 800 400",
+    g("paths", f'<path d="{line(_up_path + [TE])}" stroke="{Y}" stroke-width="6" stroke-dasharray="14 12" fill="none" stroke-linecap="round"/>',
+      f'<path d="{line(_lo_path + [TE])}" stroke="{W}" stroke-width="6" stroke-dasharray="14 12" fill="none" stroke-linecap="round"/>'),
+    g("dots", f'<circle cx="{_up_path[0][0]:.0f}" cy="{_up_path[0][1] - 4:.0f}" r="16" fill="{Y}" stroke="{W}" stroke-width="4"/>',
+      f'<circle cx="{_lo_path[0][0]:.0f}" cy="{_lo_path[0][1] + 4:.0f}" r="16" fill="{W}" stroke="{N}" stroke-width="4"/>'),
+    g("mark", qmark(TE[0] + 46, TE[1] - 60, 70, W)))
+A["A-SAI-X"] = svg("0 0 160 243", g("x", *[f'<line x1="{80 + dx}" y1="{136 + dy}" x2="{80 - dx}" y2="{136 - dy}" stroke="{W}" stroke-width="30" stroke-linecap="round"/>'
+                                         f'<line x1="{80 + dx}" y1="{136 + dy}" x2="{80 - dx}" y2="{136 - dy}" stroke="{O}" stroke-width="18" stroke-linecap="round"/>'
+                                         for dx, dy in ((52, 52), (52, -52))]))
+_half = [p for p in _lo_path if p[0] <= LE[0] + 0.5 * (TE[0] - LE[0])]
+A["A-THUC-TE"] = svg("0 0 800 400",
+    g("trails", f'<path d="{line(_up_path + [TE])}" stroke="{Y}" stroke-width="10" stroke-opacity="0.8" fill="none" stroke-linecap="round"/>',
+      f'<path d="{line(_half)}" stroke="{W}" stroke-width="10" stroke-opacity="0.8" fill="none" stroke-linecap="round"/>'),
+    g("dots", f'<circle cx="{TE[0] + 6:.0f}" cy="{TE[1] - 10:.0f}" r="18" fill="{Y}" stroke="{W}" stroke-width="4"/>',
+      f'<circle cx="{_half[-1][0]:.0f}" cy="{_half[-1][1]:.0f}" r="18" fill="{W}" stroke="{N}" stroke-width="4"/>'))
 
 LAYERS = {
     "A-MAY-BAY": ["plane"], "A-MAY-BAY-NGOC": ["wind", "plane"], "A-MAT-CAT-CANH": ["wind", "chord", "wing"],
     "A-DONG-KHI": ["lines", "crest"], "A-AP-SUAT": ["guides", "top", "bottom"], "A-KHI-XUONG": ["arrow"], "A-LUC-NANG": ["arrow"],
-    "A-LUC-DAY": ["arrow"], "A-HON-DA": ["trail", "stone"], "A-MAY-BAY-GIUA": ["plane"], "A-NANG-HOI": ["arrow", "mark"],
+    "A-LUC-DAY": ["arrow"], "A-BAI-O-TO": ["cars"], "A-HIEU-LAM": ["paths", "dots", "mark"], "A-SAI-X": ["x"], "A-THUC-TE": ["trails", "dots"], "A-MAY-BAY-GIUA": ["plane"], "A-NANG-HOI": ["arrow", "mark"],
     "A-TRONG-LUONG": ["arrow"], "A-O-TO": ["shadow", "body", "wheel1", "wheel2", "arm", "wind"], "A-BAN-TAY": ["lines", "hand", "wind"],
     "A-DAY-TAY": ["arrow"], "A-THUYEN": ["splash", "hull", "oar"], "A-NUOC-RA-SAU": ["arrow"], "A-THUYEN-TOI": ["arrow"],
     "A-THANH-AP-SUAT": ["bar", "slice"], "A-CAN-BANG": ["plane", "lift", "weight", "equal"], "A-PANEL-DONG": ["frame", "flow", "wing"],
     "A-PANEL-AP": ["frame", "wing", "signs"], "A-HOP-NHAT": ["lines", "arrow"], "A-NANG-30": ["car", "arrow"], "A-NANG-90": ["car", "arrow"],
-    "A-DO-THI": ["axes", "curve", "marks"], "A-CANH-TA": ["flap"], "A-THANH-LUC": ["weight", "thrust", "third"], "A-DAY-NHO": ["arrow"],
-    "A-NANG-LON": ["arrow", "ticks"],
+    "A-DO-THI": ["axes", "curve", "marks"], "A-CANH-TA": ["flap"], "A-THANH-LUC": ["weight", "thrust", "third"],
     "A-DONG-HO": ["dial", "needle"], "A-MAY-BAY-TREN": ["wings", "tail", "body", "engines", "marker"], "A-O-TA": ["tile", "weight", "push"],
     "A-DONG-CO": ["wing", "exhaust", "trails", "nacelle"], "A-BON-LUC": ["plane", "lift", "weight", "thrust", "drag"],
     "A-NUT-DANG-KY": ["button", "label"],

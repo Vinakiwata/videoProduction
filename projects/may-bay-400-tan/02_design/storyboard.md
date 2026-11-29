@@ -14,9 +14,12 @@
 | A-BAU-TROI | scene | Bầu trời cao khung dọc: xanh đậm ở đỉnh nhạt dần, nhiều đám mây trắng ở các độ cao (mây xa nhỏ mờ, mây gần to, trôi chậm), biển mây và đồi rất xa ở 8% dưới cùng để gợi độ cao | #1F7FC4, #3FA7E0, #4A98D6, #8AA6CF, #FFFFFF, #5B7DB1 |
 | A-DUONG-PHO | scene | Con đường ngoại ô khung dọc nhìn ngang: trời xanh, mây, dãy nhà thấp và hàng cây xanh phía xa ở 40–58%, vỉa hè xám nhạt, mặt đường nhựa xám ở 60–74% với vạch trắng đứt quãng ở giữa (lớp riêng trôi sang trái — ô tô đang chạy sang phải), cỏ và hàng rào thấp dưới cùng | #1F7FC4, #3FA7E0, #4A98D6, #8AA6CF, #5B7DB1, #7CC36A, #5AA84C, #3E9B4F, #2F7A3A, #8A5A2B, #8C8C94, #5E5E66, #B4B4BC, #E3BC78, #FFFFFF |
 | A-SONG-NUOC | scene | Hồ nước rộng khung dọc: trời xanh, bờ xa có hàng cây và đồi ở 40–50%, mặt nước xanh từ 50% xuống dưới, các gợn sóng trắng mảnh trôi chậm (lớp riêng), lau sậy xanh ở góc dưới | #1F7FC4, #3FA7E0, #4A98D6, #8AA6CF, #5B7DB1, #7CC36A, #5AA84C, #3E9B4F, #2F7A3A, #145A9E, #0A2A66, #FFFFFF, #E3BC78 |
-| A-HON-DA | illustration | Hòn đá xám nâu tròn méo có vân, vệt rơi trắng mảnh phía trên, bóng đổ khi chạm đất | #5E270E, #FFFFFF, #0078E0 |
 | A-MAY-BAY | illustration | Máy bay chở khách thân rộng nhìn ngang, mũi quay sang phải, đứng trên bánh: thân trắng dài có viền xanh đậm mảnh, dãy cửa sổ xanh, 3 cửa ra vào có viền, buồng lái xanh đậm, cánh xuôi nhìn nghiêng có cánh tà gấp gọn, hai động cơ treo dưới cánh (quạt xanh ở miệng), đuôi đứng xanh dương có sọc trắng, đèn đỏ/vàng nhỏ ở đuôi — không logo, không chữ hãng; bóng đổ dưới bánh | #FFFFFF, #0078E0, #0B3D91, #5E270E |
 | A-MAY-BAY-NGOC | illustration | Cùng chiếc máy bay A-MAY-BAY ngóc mũi lên khoảng 12 độ, bánh vừa rời đất, vệt gió trắng mảnh phía sau | #FFFFFF, #0078E0, #0B3D91 |
+| A-BAI-O-TO | diagram | Khối hơn 300 chiếc ô tô con nhỏ nhìn ngang xếp thành 15 hàng × 20 cột (xanh dương, kính trắng), hiện dần từng hàng — để cảm được 400 tấn nặng thế nào | #0078E0, #FFFFFF, #0B3D91 |
+| A-HIEU-LAM | diagram | Trên mặt cắt cánh: hai hạt khí (vàng đi đường trên dài hơn, trắng đi đường dưới) xuất phát cùng lúc ở mép trước, hai đường đứt chạy tới mép sau và chụm lại ở đó, có dấu hỏi trắng — minh hoạ lời giải thích sai phổ biến; khớp hình cánh khi chồng cùng ô | #FFC907, #FFFFFF, #0078E0 |
+| A-SAI-X | diagram | Dấu X lớn màu cam viền trắng đặt đúng chỗ hai đường đứt chụm lại ở mép sau cánh — 'không gặp nhau' | #FD8305, #FFFFFF |
+| A-THUC-TE | diagram | Trên mặt cắt cánh: hạt vàng đã tới mép sau (vệt đi qua dài, chạy nhanh) trong khi hạt trắng dưới cánh mới đi được nửa đường; khớp hình cánh khi chồng cùng ô | #FFC907, #FFFFFF, #0078E0 |
 | A-MAY-BAY-GIUA | illustration | Máy bay nhìn ngang mũi sang phải đang bay (bánh đã thu), cỡ vừa, để gắn mũi tên lực ở trên và dưới | #FFFFFF, #0078E0, #0B3D91 |
 | A-NANG-HOI | diagram | Mũi tên vàng lớn chỉ thẳng lên, viền trắng, giữa thân có dấu hỏi trắng to (vẽ bằng nét, không chữ) — lực nâng cần tìm | #FFC907, #FFFFFF |
 | A-TRONG-LUONG | diagram | Mũi tên nâu gỗ lớn chỉ thẳng xuống, viền trắng, dài bằng mũi tên A-NANG-HOI — sức nặng | #5E270E, #FFFFFF |
@@ -46,8 +49,6 @@
 | A-THANH-LUC | diagram | Hai thanh đứng cạnh nhau: thanh nâu cao (sức nặng, 100%) và thanh cam thấp (lực đẩy 4 động cơ ≈ 29%), vạch đứt trắng ngang ở mức 1/3 chiều cao để thấy thanh cam chưa tới | #5E270E, #FD8305, #FFFFFF |
 | A-DONG-CO | diagram | Động cơ phản lực nhìn ngang treo dưới một đoạn cánh, miệng hút gió bên phải có quạt xoắn, khí phụt trắng chạy ra phía sau (sang trái) | #FFFFFF, #0078E0, #0B3D91, #5E270E |
 | A-LUC-DAY | diagram | Mũi tên ngang lớn màu cam viền trắng chỉ sang phải — lực đẩy của động cơ | #FD8305, #FFFFFF |
-| A-DAY-NHO | diagram | Mũi tên ngang cam ngắn chỉ sang phải — lực đẩy (dùng để so với mũi tên lực nâng lớn) | #FD8305, #FFFFFF |
-| A-NANG-LON | diagram | Mũi tên vàng thẳng đứng rất dài chỉ lên, có 3 vạch chia bằng độ dài mũi tên cam A-DAY-NHO và thêm một đoạn — lực nâng gấp hơn ba lần lực đẩy | #FFC907, #FFFFFF, #FD8305 |
 | A-BON-LUC | diagram | Máy bay nhìn ngang mũi sang phải ở giữa (to, rõ cửa sổ và động cơ), bốn mũi tên lực: vàng dài chỉ lên (nâng), nâu chỉ xuống ngắn hơn (sức nặng), cam chỉ sang phải (đẩy), trắng mảnh chỉ sang trái (cản) | #FFFFFF, #FFC907, #5E270E, #FD8305 |
 | A-NUT-DANG-KY | ui | Nút bo tròn lớn màu vàng, chữ "ĐĂNG KÝ" màu tối đậm ở giữa, tự thiết kế — không dùng logo YouTube | #FFC907, #5E270E |
 | A-KHI-THAC-MAC | mascot | Khỉ chống cằm thắc mắc, có dấu hỏi xanh — nêu câu hỏi mở đầu | #FFC907, #5E270E, #0078E0 |
@@ -73,37 +74,34 @@
 
 *Ghi chú:* Khung tĩnh, mọi phần tử hiện đủ ngay khung 0 để làm ảnh bìa; whoosh nhẹ ở khung 0.
 
-### S01-01 — Thả một hòn đá, nó rơi ngay xuống đất. Vậy mà một chiếc máy bay nặng tới bốn trăm tấn lại bay được. Vì sao vậy?
+### S01-01 — Một chiếc máy bay chở khách cỡ lớn cất cánh nặng gần bốn trăm tấn, bằng hơn ba trăm chiếc ô tô con. Vậy mà nó vẫn bay được. Vì sao vậy?
 
-**S01-01-a** · span [0, 0.35] · vào: `crossfade` · camera: `static` · nền #0B3D91
-*Mục đích:* Đối lập quen thuộc: thả hòn đá là nó rơi ngay
+**S01-01-a** · span [0, 0.72] · vào: `crossfade` · camera: `static` · nền #0B3D91
+*Mục đích:* Cho thấy 400 tấn nặng thế nào: bằng hơn 300 chiếc ô tô con
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e1 | A-DUONG-BANG | 0,0,100,100 |  | shimmer |  |
 | e2 | A-MAY-BAY | 6,51,70,15.5 |  |  |  |
-| ⭐ e3 | A-HON-DA | 78,58,8,4.5 | drop @0.2 0.5s |  |  |
+| e4 | chữ "400 tấn" (number, 120px, #FFC907) | 9,13,66,10 | pop @0.5 0.4s |  |  |
+| ⭐ e3 | A-BAI-O-TO | 12,24,64,19 | grow @0.5 0.8s |  |  |
+| e5 | chữ "bằng hơn 300 ô tô" (label, 64px, #FFFFFF) | 7,44,76,6 | fade @0.52 0.3s |  |  |
 
-🔊 pop nhẹ ← e3.enter
+🔊 pop ← e4.enter
 
-*Ghi chú:* Máy bay đứng yên trên đường băng; hòn đá rơi thẳng từ trên xuống đất cạnh mũi máy bay (đúng 'rơi ngay xuống đất'), chạm đất có bóng.
+*Ghi chú:* Máy bay đứng trên đường băng; số '400 tấn' bật đúng 'bốn trăm tấn'; khối 300 ô tô nhỏ mọc lên từng hàng phía trên máy bay ngay trước 'hơn ba trăm chiếc ô tô con'.
 
-**S01-01-b** · span [0.35, 1] · vào: `cut` · camera: `static` · nền #0B3D91
-*Mục đích:* Nghịch lý: máy bay nặng 400 tấn mà vẫn bay lên được
+**S01-01-b** · span [0.72, 1] · vào: `cut` · camera: `static` · nền #0B3D91
+*Mục đích:* Nghịch lý: nặng như vậy mà vẫn bay được
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e1 | A-DUONG-BANG | 0,0,100,100 |  | shimmer |  |
-| e2 | A-MAY-BAY | 6,51,70,15.5 |  |  | fade @0.62 0.3s |
-| e3 | A-HON-DA | 78,58,8,4.5 |  |  |  |
-| e4 | chữ "400 tấn" (number, 120px, #FFC907) | 9,21,66,10 | pop @0.45 0.4s |  |  |
-| ⭐ e5 | A-MAY-BAY-NGOC | 6,34,70,22 | slide_up @0.65 0.8s |  |  |
-| e6 | chữ "Vì sao?" (label, 72px, #FFC907) | 7,12,60,6.5 | fade @0.58 0.3s |  |  |
-| e7 | A-KHI-THAC-MAC | 56,57,28,15.75 | pop @0.65 0.4s |  |  |
+| ⭐ e5 | A-MAY-BAY-NGOC | 6,34,70,22 | slide_up @0 0.8s |  |  |
+| e6 | chữ "Vì sao?" (label, 72px, #FFC907) | 7,12,60,6.5 | fade @0.05 0.3s |  |  |
+| e7 | A-KHI-THAC-MAC | 56,57,28,15.75 | pop @0.55 0.4s |  |  |
 
-🔊 pop ← e4.enter
-
-*Ghi chú:* Số '400 tấn' bật lên đúng 'bốn trăm tấn'; máy bay đứng biến mất và máy bay ngóc mũi bay lên đúng 'lại bay được'; Khỉ thắc mắc + 'Vì sao vậy?' (lần phản ứng 1).
+*Ghi chú:* Máy bay ngóc mũi rời đường băng đúng 'Vậy mà nó vẫn bay được'; Khỉ thắc mắc bật đúng 'Vì sao vậy?' (lần phản ứng 1).
 
 ### S01-02 — Muốn bay, máy bay cần một lực đẩy lên mạnh bằng sức nặng của nó, gần bốn triệu niu tơn.
 
@@ -149,7 +147,7 @@
 
 *Ghi chú:* Phóng xuyên vào bàn tay. Gió từ trái đập vào lòng bàn tay nghiêng rồi lệch xuống phía sau (chấm sáng chạy); mũi tên vàng đẩy tay lên đúng 'đẩy bật lên'.
 
-### S02-03 — Cánh máy bay làm đúng việc đó, nhưng với hình dáng tốt hơn nhiều: hơi cong, và chếch lên so với luồng gió.
+### S02-03 — Cánh máy bay làm đúng việc đó: hơi cong, và chếch lên so với luồng gió.
 
 **S02-03-a** · span [0, 1] · vào: `crossfade` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Cánh máy bay làm đúng việc của bàn tay: hơi cong, chếch lên so với gió
@@ -157,7 +155,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e2 | A-MAT-CAT-CANH | 6,36,78,22 | scale_in @0 0.6s |  |  |
-| e3 | chữ "cánh cong, chếch lên" (label, 64px, #FFC907) | 7,12,76,6 | fade @0.55 0.3s |  |  |
+| e3 | chữ "cánh cong, chếch lên" (label, 64px, #FFC907) | 7,12,76,6 | fade @0.3 0.3s |  |  |
 
 *Ghi chú:* Bàn tay mờ dần thành mặt cắt cánh ở cùng chỗ (cùng hướng nghiêng) để thấy 'đúng việc đó'; camera tiến nhẹ; mũi tên gió đẩy qua lại.
 
@@ -225,9 +223,38 @@
 
 *Ghi chú:* Hạt trên cánh chạy nhanh, dưới chậm (cùng khoảng cách) đúng 'chạy nhanh hơn'; nhãn hiện đúng 'áp suất ở mặt trên thấp hơn'.
 
-### S04-02 — Chênh lệch này thật ra rất nhỏ, chỉ khoảng bảy phần trăm áp suất không khí quanh ta.
+### S04-02 — Nhiều người được dạy rằng: khí trên cánh đi đường dài hơn, nên phải chạy nhanh để gặp lại khí dưới cánh ở mép sau.
 
-**S04-02-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
+**S04-02-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
+*Mục đích:* Nêu hiểu lầm phổ biến: hai luồng khí phải gặp lại nhau ở mép sau
+
+| Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
+|---|---|---|---|---|---|
+| e2 | A-MAT-CAT-CANH | 6,36,78,22 |  |  |  |
+| ⭐ e3 | A-HIEU-LAM | 6,36,78,22 | draw @0.1 0.9s |  |  |
+| e4 | chữ "hiểu lầm: / gặp nhau ở mép sau?" (label, 56px, #FFC907) | 7,12,76,10 | fade @0.3 0.3s |  |  |
+
+*Ghi chú:* Hai hạt khí xuất phát ở mép trước, hai đường đứt vẽ dần tới mép sau và chụm lại có dấu hỏi — đúng lời giải thích sai 'gặp lại khí dưới cánh ở mép sau'.
+
+### S04-03 — Thật ra hai luồng không hề gặp lại nhau. Khí trên cánh chạy nhanh hơn thế nhiều, và tới mép sau sớm hơn hẳn.
+
+**S04-03-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
+*Mục đích:* Thực tế: hai luồng không gặp lại, khí trên tới mép sau trước
+
+| Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
+|---|---|---|---|---|---|
+| e2 | A-MAT-CAT-CANH | 6,36,78,22 |  |  |  |
+| e3 | A-SAI-X | 66,43,14,12 | pop @0.08 0.4s |  |  |
+| ⭐ e4 | A-THUC-TE | 6,36,78,22 | fade @0.5 0.3s |  |  |
+| e5 | chữ "khí trên tới / mép sau trước" (label, 56px, #FFFFFF) | 7,64,76,10 | fade @0.4 0.3s |  |  |
+
+🔊 pop nhẹ ← e3.enter
+
+*Ghi chú:* Dấu X cam gạch chỗ chụm ở mép sau đúng 'không hề gặp lại'; hạt vàng đã tới mép sau khi hạt trắng mới nửa đường đúng 'tới mép sau sớm hơn hẳn'.
+
+### S04-04 — Chênh lệch này thật ra rất nhỏ, chỉ khoảng bảy phần trăm áp suất không khí quanh ta.
+
+**S04-04-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Chênh áp rất nhỏ: chỉ khoảng 7% áp suất không khí
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -238,9 +265,9 @@
 
 *Ghi chú:* Cột áp suất không khí cao 100%, lát vàng mỏng 7% ở đỉnh có ngoặc chỉ vào, đúng 'bảy phần trăm'.
 
-### S04-03 — Nhưng cánh rộng hơn năm trăm mét vuông, mỗi mét vuông được đẩy lên hơn bảy trăm ki lô gam.
+### S04-05 — Nhưng cánh rộng hơn năm trăm mét vuông, mỗi mét vuông được đẩy lên hơn bảy trăm ki lô gam.
 
-**S04-03-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
+**S04-05-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Nhưng cánh rất rộng: mỗi mét vuông được đẩy lên hơn 700 kg
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -252,9 +279,9 @@
 
 *Ghi chú:* Máy bay nhìn trên, cánh tô vàng; ô 1 m² với quả tạ và mũi tên đẩy lên rơi xuống đúng 'mỗi mét vuông được đẩy lên'.
 
-### S04-04 — Cộng cả đôi cánh là gần bốn triệu niu tơn, vừa bằng sức nặng bốn trăm tấn.
+### S04-06 — Cộng cả đôi cánh là gần bốn triệu niu tơn, vừa bằng sức nặng bốn trăm tấn.
 
-**S04-04-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
+**S04-06-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Phép tính: chênh áp nhỏ × diện tích lớn = gần 4 triệu N, vừa bằng sức nặng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -265,9 +292,9 @@
 
 *Ghi chú:* Phép tính hiện từng dòng; rồi hình cân bằng lực (lên = xuống) hiện đúng 'vừa bằng sức nặng'. Nối lại bài toán ở S01-02.
 
-### S04-05 — Bẻ dòng khí và chênh áp suất không phải hai lực, mà là hai cách nhìn cùng một lực nâng.
+### S04-07 — Bẻ dòng khí và chênh áp suất không phải hai lực, mà là hai cách nhìn cùng một lực nâng.
 
-**S04-05-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
+**S04-07-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Bẻ dòng khí và chênh áp suất là hai cách nhìn cùng một lực nâng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -279,9 +306,9 @@
 
 *Ghi chú:* Hai ô nhỏ hiện lần lượt đúng 'bẻ dòng khí' và 'chênh áp suất'; hai đường từ hai ô chụm thành một mũi tên lực nâng đúng 'cùng một lực nâng'.
 
-### S04-06 — *(im lặng)*
+### S04-08 — *(im lặng)*
 
-**S04-06-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S04-08-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Giữ hình hai cách nhìn một lực để ý kịp ngấm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -293,7 +320,7 @@
 
 ## S05 · Tốc độ và cánh tà
 
-### S05-01 — Còn tốc độ thì sao? Quay lại bàn tay ngoài cửa xe.
+### S05-01 — Còn tốc độ? Quay lại bàn tay ngoài cửa xe.
 
 **S05-01-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Chuyển sang tốc độ: quay lại ví dụ bàn tay ngoài cửa xe
@@ -377,32 +404,20 @@
 
 *Ghi chú:* Hai thanh mọc lên đúng 'Cộng lại': thanh cam (lực đẩy 4 động cơ) chưa tới vạch 1/3 của thanh nâu (sức nặng).
 
-### S06-02 — Tức là động cơ không thể nhấc máy bay lên. Chúng chỉ đẩy máy bay lao tới thật nhanh.
+### S06-02 — Tức là động cơ không thể nhấc máy bay lên. Chúng chỉ đẩy máy bay lao tới, còn việc nâng là của đôi cánh.
 
 **S06-02-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
-*Mục đích:* Động cơ không nhấc được máy bay, chỉ đẩy nó lao tới
+*Mục đích:* Động cơ không nhấc được máy bay, chỉ đẩy nó lao tới; việc nâng là của cánh
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
-| ⭐ e2 | A-DONG-CO | 6,25,54,20 | scale_in @0 0.5s |  |  |
-| e3 | A-LUC-DAY | 60,30,24,10.1 | slide_right @0.62 0.4s |  |  |
-| e4 | A-KHI-NGAC-NHIEN | 30,50,36,20.3 | pop @0.25 0.4s |  |  |
-| e1 | chữ "động cơ chỉ đẩy tới" (label, 64px, #FFC907) | 7,12,76,6 | fade @0.35 0.3s |  |  |
+| ⭐ e2 | A-DONG-CO | 6,28,54,20 | scale_in @0 0.5s |  |  |
+| e3 | A-LUC-DAY | 60,33,24,10.1 | slide_right @0.45 0.4s |  |  |
+| e4 | A-KHI-NGAC-NHIEN | 46,50,34,19.1 | pop @0.2 0.4s |  |  |
+| e5 | A-LUC-NANG | 22,12,12,17 | grow @0.7 0.5s |  |  |
+| e1 | chữ "động cơ chỉ đẩy tới" (label, 56px, #FFC907) | 7,70,76,5.5 | fade @0.3 0.3s |  |  |
 
-*Ghi chú:* Động cơ phụt khí ra sau; Khỉ ngạc nhiên đúng 'không thể nhấc máy bay lên' (lần phản ứng 2); mũi tên cam ngang về trước đúng 'chỉ đẩy'.
-
-### S06-03 — Chính đôi cánh biến tốc độ ấy thành lực nâng lớn gấp hơn ba lần lực đẩy.
-
-**S06-03-a** · span [0, 1] · vào: `crossfade` · camera: `static` · nền #0B3D91
-*Mục đích:* Cánh biến tốc độ thành lực nâng gấp hơn ba lần lực đẩy
-
-| Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
-|---|---|---|---|---|---|
-| e2 | A-DAY-NHO | 10,58,26,8 | slide_right @0 0.4s |  |  |
-| ⭐ e3 | A-NANG-LON | 50,20,18,46 | grow @0.4 0.7s |  |  |
-| e1 | chữ "nâng hơn 3 lần đẩy" (label, 64px, #FFC907) | 7,12,76,6 | fade @0.35 0.3s |  |  |
-
-*Ghi chú:* Mũi tên cam ngắn nằm ngang (lực đẩy) cạnh mũi tên vàng thẳng đứng dài gấp hơn 3 lần (có vạch chia bằng mũi cam) mọc đúng 'thành lực nâng'.
+*Ghi chú:* Động cơ phụt khí ra sau; Khỉ ngạc nhiên đúng 'không thể nhấc máy bay lên' (lần phản ứng 2); mũi tên cam ngang về trước đúng 'chỉ đẩy máy bay lao tới'; mũi tên vàng mọc từ đoạn cánh phía trên động cơ đúng 'việc nâng là của đôi cánh'.
 
 ## S07 · Tóm lại
 

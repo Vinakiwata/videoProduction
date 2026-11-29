@@ -31,3 +31,12 @@ Ghi chú biên tập: không nêu tên hãng hay loại máy bay trong lời và
 | Thả cánh tà làm cánh rộng và cong hơn để thêm lực nâng khi cất cánh (S05-04) | SRC9 NASA Glenn – Flaps and Slats | Khi cất/hạ cánh tốc độ thấp; cánh tà trượt ra sau làm tăng diện tích, chúc xuống làm tăng độ cong → tăng lực nâng; cất cánh dùng mức vừa. |
 | Bốn động cơ cộng lại đẩy chưa tới 1/3 sức nặng (S06-01) | SRC11 Aviation Week + SRC5 | Động cơ 747-400: PW4062 63.300 lb, CF6-80C2B5F 62.100 lb, RB211 59.500 lb. Mạnh nhất 4 × 63.300 lb = 253.200 lbf ≈ 1,13 triệu N ≈ 29% của 3,89 triệu N → "chưa tới một phần ba". |
 | Lực nâng gấp hơn ba lần lực đẩy (S06-03) | phép tính từ trên | 3,89 ÷ 1,13 ≈ 3,4 (lúc bay bằng, lực nâng ≈ trọng lượng). |
+
+## Bổ sung theo dàn ý video mẫu chủ dự án gửi (29/11/2026 13:46)
+
+| Khẳng định | Nguồn | Ý trong nguồn / phép tính |
+|---|---|---|
+| Gần 400 tấn bằng hơn ba trăm chiếc ô tô con (S01-01) | SRC5 + SRC14 | Ô tô con hạng B nặng khoảng 1,0–1,1 tấn không tải (Toyota Brunei: 1.025 kg; tới 1,3 tấn khi chở người): 396,9 t ÷ 1,0–1,3 t ≈ 300–390 xe → "hơn ba trăm chiếc". Lời và hình không nêu tên hãng xe. |
+| Hiểu lầm "khí trên đi đường dài hơn nên phải chạy nhanh để gặp lại khí dưới ở mép sau" (S04-02) | SRC13 NASA Glenn – Incorrect Lift Theory (Equal Transit) | NASA gọi đây là một trong những giải thích sai phổ biến nhất ("Longer Path"/"Equal Transit"). |
+| Hai luồng không gặp lại; khí trên chạy nhanh hơn nhiều và tới mép sau trước (S04-03) | SRC13 | Vận tốc thật trên cánh lớn hơn nhiều so với thuyết đường dài dự đoán; hạt đi trên cánh tới mép sau trước hạt đi dưới cánh. |
+| Động cơ chỉ đẩy tới, việc nâng là của cánh (S06-02) | SRC4 + SRC1 | Lực đẩy đưa máy bay đi qua không khí; phần lớn lực nâng do cánh. (Bỏ câu "nâng gấp hơn 3 lần lực đẩy" để giữ ~120 giây.) |
