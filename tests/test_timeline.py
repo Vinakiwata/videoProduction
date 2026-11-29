@@ -235,3 +235,16 @@ def test_split_lines_black_friday_phrases():
         for bad in ("mươi | mốt", "nước | Mỹ", "cái | tên", "màu | đen", "cảnh | sát", "tháng | chín"):
             assert bad not in j, j
         assert all(len(ln.split()) > 1 for ln in lines), j
+
+
+def test_split_lines_spacex_phrases():
+    """Lỗi thấy ở video SpaceX: 'mỗi / khi', 'ranh giới / ngày và đêm', 'hai nghìn không / trăm', 'hết hạn ở / trên', đuôi 'cũng'."""
+    cases = ["Trung tâm dữ liệu là những nhà kho đầy máy tính, nơi trí tuệ nhân tạo chạy mỗi khi bạn đặt câu hỏi.",
+             "Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng, không mây, không ban đêm.",
+             "Vệ tinh đầu tiên phải lên quỹ đạo trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi.",
+             "Kế hoạch xử lý vệ tinh hết hạn ở trên sáu trăm ki lô mét cũng chưa được duyệt."]
+    for t in cases:
+        lines = tl.split_lines(t, 42)
+        j = " | ".join(lines)
+        for bad in ("mỗi | khi", "ranh | giới", "giới | ngày", "không | trăm", "ở | trên", "mét cũng |"):
+            assert bad not in j, j
