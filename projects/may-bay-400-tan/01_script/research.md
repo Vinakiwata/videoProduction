@@ -17,3 +17,17 @@ Tra ngày 29/11/2026. Mỗi khẳng định → nguồn → ý trong nguồn (di
 | Động cơ không nâng máy bay mà đẩy nó lao tới (S05-01) | SRC4 NASA Glenn – Gas Turbine Propulsion; SRC1 | Lực đẩy là lực đưa máy bay đi qua không khí, do hệ thống động lực tạo ra; lực nâng giữ máy bay trên không chủ yếu do cánh. |
 
 Ghi chú biên tập: không nêu tên hãng hay loại máy bay trong lời và hình (brief, assumptions); máy bay vẽ chung chung, không logo.
+
+## Bản làm lại 110 giây (29/11/2026, sau góp ý của chủ dự án)
+
+| Khẳng định trong lời đọc | Nguồn | Ý trong nguồn / phép tính |
+|---|---|---|
+| Cần lực đẩy lên gần bốn triệu niu tơn (S01-02, S04-04) | SRC5 + phép tính | 396.893 kg × 9,81 m/s² ≈ 3,89 triệu N → "gần bốn triệu niu tơn". |
+| Bàn tay nghiêng ngoài cửa xe bị gió đẩy lên; giống tăng góc tấn của cánh (S02-01..03) | SRC8 NASA Glenn – Angle of Attack | Đưa tay ra cửa xe đang chạy nhanh và nghiêng nhẹ lên thì tay bị nâng lên; đó cùng khái niệm với tăng góc tấn của máy bay. |
+| Mái chèo đẩy nước ra sau thì nước đẩy thuyền tới (S03-02) | SRC12 NASA Glenn – Newton's laws | Định luật 3: mọi lực tác dụng đều có phản lực bằng và ngược chiều. |
+| Chênh áp suất chỉ khoảng 7% áp suất không khí (S04-02) | SRC10 + SRC5 + SRC6, phép tính | Áp suất mực nước biển chuẩn 101,3 kN/m² (SRC10). Chênh áp trung bình cần thiết = 3,89 triệu N ÷ 524,9 m² ≈ 7,4 kN/m² ≈ 7,3% → "khoảng bảy phần trăm" (trung bình trên cả cánh, ở khối lượng cất cánh tối đa). |
+| Mỗi mét vuông được đẩy lên hơn 700 kg (S04-03) | SRC5 + SRC6 | 396.893 ÷ 524,9 ≈ 756 kg/m². |
+| Nhanh gấp ba → lực nâng gấp chín (S05-02) | SRC3 NASA Lift Equation | L tỉ lệ V²: 3² = 9 (cùng góc nghiêng, cùng mật độ khí). |
+| Thả cánh tà làm cánh rộng và cong hơn để thêm lực nâng khi cất cánh (S05-04) | SRC9 NASA Glenn – Flaps and Slats | Khi cất/hạ cánh tốc độ thấp; cánh tà trượt ra sau làm tăng diện tích, chúc xuống làm tăng độ cong → tăng lực nâng; cất cánh dùng mức vừa. |
+| Bốn động cơ cộng lại đẩy chưa tới 1/3 sức nặng (S06-01) | SRC11 Aviation Week + SRC5 | Động cơ 747-400: PW4062 63.300 lb, CF6-80C2B5F 62.100 lb, RB211 59.500 lb. Mạnh nhất 4 × 63.300 lb = 253.200 lbf ≈ 1,13 triệu N ≈ 29% của 3,89 triệu N → "chưa tới một phần ba". |
+| Lực nâng gấp hơn ba lần lực đẩy (S06-03) | phép tính từ trên | 3,89 ÷ 1,13 ≈ 3,4 (lúc bay bằng, lực nâng ≈ trọng lượng). |

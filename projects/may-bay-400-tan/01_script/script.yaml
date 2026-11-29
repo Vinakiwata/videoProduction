@@ -1,9 +1,9 @@
 meta:
   title: Máy bay nặng 400 tấn sao bay được?
   language: vi
-  target_duration_s: 55
+  target_duration_s: 110
   audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
-  goal: Sau khoảng 55 giây, người xem giải thích lại được vì sao chiếc máy bay chở khách nặng khoảng 400 tấn vẫn bay được (cánh bẻ luồng không khí đi xuống nên không khí đẩy cánh lên; áp suất trên cánh thấp hơn dưới cánh; lực nâng tăng rất nhanh theo tốc độ và diện tích cánh; động cơ chỉ đẩy máy bay tiến lên cho đủ nhanh) — và bấm Đăng ký kênh.
+  goal: 'Sau khoảng 110 giây, người xem giải thích lại được vì sao chiếc máy bay chở khách nặng khoảng 400 tấn vẫn bay được, bằng một mạch khoa học có số liệu: cần lực nâng bằng sức nặng (~4 triệu newton) → cánh nghiêng bẻ dòng khí xuống nên không khí đẩy cánh lên (ví dụ bàn tay ngoài cửa xe, mái chèo) → cùng lực đó là chênh áp suất trên/dưới cánh, chỉ ~7% áp suất khí quyển nhưng nhân với hơn 500 m² cánh là đủ → lực nâng tăng theo bình phương tốc độ nên phải chạy đà gần 300 km/h, thả cánh tà khi cất cánh → động cơ chỉ đẩy tới, lực đẩy chưa tới 1/3 sức nặng — và bấm Đăng ký kênh.'
 pronunciation: {}
 sources:
 - id: SRC1
@@ -34,145 +34,260 @@ sources:
   title: FLYING Magazine - How Fast Do Airplanes Take Off?
   url: https://www.flyingmag.com/guides/how-fast-do-airplanes-take-off/
   accessed: '2026-11-29'
+- id: SRC8
+  title: NASA Glenn Research Center - Angle of Attack (hand out of a car window)
+  url: https://www.grc.nasa.gov/www/k-12/Aero2000/studweb/2-3-2i2.html
+  accessed: '2026-11-29'
+- id: SRC9
+  title: NASA Glenn Research Center - Flaps and Slats
+  url: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flaps-and-slats
+  accessed: '2026-11-29'
+- id: SRC10
+  title: NASA Glenn Research Center - Air Properties Definitions (áp suất mực nước biển 101,3 kN/m²)
+  url: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions
+  accessed: '2026-11-29'
+- id: SRC11
+  title: 'Aviation Week - Boeing 747 (lực đẩy động cơ 747-400: PW4062 63.300 lb, CF6-80C2B5F 62.100 lb)'
+  url: https://aviationweek.com/boeing-747-1
+  accessed: '2026-11-29'
+- id: SRC12
+  title: NASA Glenn Research Center - Newton's Third Law of Motion
+  url: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/
+  accessed: '2026-11-29'
 scenes:
 - id: S01
-  title: Móc
-  purpose: Nêu nghịch lý một vật nặng 400 tấn mà vẫn bay lên được để gợi tò mò
+  title: Đặt vấn đề
+  purpose: 'Nêu nghịch lý vật nặng 400 tấn mà bay được, rồi biến nó thành bài toán lực cụ thể: cần đẩy lên gần 4 triệu newton'
   segments:
   - id: S01-00
     kind: silent
     est_duration_s: 1.0
-    visual: Ảnh bìa mở đầu (khung riêng 1 giây) — máy bay chở khách lớn (vẽ chung chung, không logo hãng) đang cất cánh trên đường băng, trời xanh; câu hỏi lớn 'Máy bay 400 tấn sao bay được?' trên tấm nền; Khỉ thắc mắc góc dưới; tiếng whoosh ngay khung đầu
+    visual: Ảnh bìa (khung riêng 1 giây) — máy bay chở khách lớn (vẽ chung chung, không logo hãng) đang cất cánh trên đường băng, trời xanh; câu hỏi lớn 'Máy bay 400 tấn sao bay được?'; Khỉ thắc mắc; tiếng whoosh ở khung đầu
     on_screen_text: Máy bay 400 tấn sao bay được?
     sfx:
     - whoosh nhẹ
   - id: S01-01
     kind: voice
-    text: Một chiếc máy bay chở khách cỡ lớn nặng tới bốn trăm tấn. Vậy mà nó vẫn bay lên được. Vì sao vậy?
-    visual: Máy bay lớn đứng trên đường băng, con số '400 tấn' bật lên trên thân; rồi máy bay ngóc mũi rời mặt đất để người xem thấy cái nặng và cái bay cùng lúc; Khỉ thắc mắc
+    text: Thả một hòn đá, nó rơi ngay xuống đất. Vậy mà một chiếc máy bay nặng tới bốn trăm tấn lại bay được. Vì sao vậy?
+    visual: Hòn đá rơi thẳng xuống bên cạnh máy bay lớn trên đường băng; số '400 tấn' bật lên trên thân; rồi máy bay ngóc mũi bay lên; Khỉ thắc mắc
     on_screen_text: 400 tấn
     sfx:
     - pop
     source_ids:
     - SRC5
-    est_duration_s: 5.3
+    est_duration_s: 6.1
+  - id: S01-02
+    kind: voice
+    text: Muốn bay, máy bay cần một lực đẩy lên mạnh bằng sức nặng của nó, gần bốn triệu niu tơn.
+    visual: 'Máy bay giữa trời: mũi tên nâu ''trọng lượng'' chỉ xuống, mũi tên vàng ''lực nâng'' có dấu hỏi chỉ lên, hai mũi dài bằng nhau; nhãn ''cần 4 triệu N'''
+    on_screen_text: cần 4 triệu N
+    source_ids:
+    - SRC5
+    est_duration_s: 4.7
 - id: S02
-  title: Cánh bẻ dòng khí xuống
-  purpose: Cho thấy cánh cong, chếch lên, bẻ luồng không khí đi xuống nên không khí đẩy cánh lên (định luật 3 Newton)
+  title: Ví dụ bàn tay
+  purpose: 'Cho người xem cảm nhận lực nâng bằng trải nghiệm quen thuộc: bàn tay nghiêng ngoài cửa xe bị gió đẩy lên'
   segments:
   - id: S02-01
     kind: voice
-    text: Bí mật nằm ở đôi cánh. Cánh hơi cong và chếch lên một chút so với luồng gió.
-    visual: Phóng vào mặt cắt cánh máy bay; mặt cắt cong và nghiêng nhẹ lên, đường gió chạy từ trái sang để người xem thấy hình dáng cánh
+    text: Hãy thử thò tay ra cửa sổ ô tô đang chạy nhanh.
+    visual: Ô tô chạy trên đường, một bàn tay chìa ra cửa sổ, đường gió thổi ngược từ trước ra sau
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC8
+    est_duration_s: 2.8
+  - id: S02-02
+    kind: voice
+    text: Nghiêng lòng bàn tay lên một chút, bạn sẽ thấy tay bị gió đẩy bật lên.
+    visual: 'Phóng to bàn tay ngoài cửa xe: bàn tay nghiêng lên, gió đập vào lòng bàn tay rồi hướng xuống, mũi tên vàng đẩy bàn tay lên'
+    on_screen_text: tay nghiêng, bị đẩy lên
+    source_ids:
+    - SRC8
+    est_duration_s: 3.8
+  - id: S02-03
+    kind: voice
+    text: 'Cánh máy bay làm đúng việc đó, nhưng với hình dáng tốt hơn nhiều: hơi cong, và chếch lên so với luồng gió.'
+    visual: 'Bàn tay chuyển dần thành mặt cắt cánh máy bay: cánh cong, nghiêng nhẹ lên so với các mũi tên gió'
     on_screen_text: cánh cong, chếch lên
     source_ids:
     - SRC1
-    est_duration_s: 4.1
-  - id: S02-02
+    - SRC8
+    est_duration_s: 5.4
+- id: S03
+  title: Bẻ dòng khí
+  purpose: 'Giải thích lực nâng theo định luật 3 Newton: cánh đẩy không khí xuống nên không khí đẩy cánh lên, ví dụ mái chèo'
+  segments:
+  - id: S03-01
     kind: voice
-    text: Khi máy bay lao nhanh, cánh bẻ luồng không khí đi xuống.
-    visual: Các đường dòng khí ôm quanh mặt cắt cánh rồi chúc xuống phía sau cánh; mũi tên lớn chỉ xuống ở đuôi cánh để người xem thấy khí bị bẻ xuống
+    text: Khi lao tới, cánh bẻ luồng không khí chúc xuống phía sau.
+    visual: Đường dòng khí ôm quanh mặt cắt cánh rồi chúc xuống sau mép sau, chấm sáng chạy dọc đường dòng
     sfx:
     - whoosh nhẹ
     source_ids:
     - SRC1
-    - SRC2
     est_duration_s: 2.8
-  - id: S02-03
+  - id: S03-02
+    kind: voice
+    text: 'Giống như chèo thuyền: mái chèo đẩy nước ra sau, thì nước đẩy thuyền tiến tới.'
+    visual: 'Chiếc thuyền nhỏ nhìn ngang: mái chèo gạt nước ra sau (mũi tên xanh), thuyền tiến tới (mũi tên vàng)'
+    on_screen_text: đẩy ra sau, tiến tới
+    source_ids:
+    - SRC12
+    est_duration_s: 3.8
+  - id: S03-03
     kind: voice
     text: Cánh đẩy không khí xuống, thì không khí đẩy ngược cánh lên. Đó là lực nâng.
-    visual: Mũi tên vàng lớn hướng lên từ cánh với nhãn 'lực nâng', đối xứng với mũi tên khí đi xuống để người xem thấy cặp lực ngược chiều
+    visual: 'Quay lại mặt cắt cánh: mũi tên xanh khí đi xuống sau cánh, mũi tên vàng lớn ''lực nâng'' mọc lên từ cánh'
     on_screen_text: lực nâng
     sfx:
     - pop
     source_ids:
     - SRC1
-    - SRC2
-    est_duration_s: 3.7
-- id: S03
-  title: Chênh lệch áp suất
-  purpose: Cho thấy cùng lực nâng đó còn nhìn được là chênh lệch áp suất trên và dưới cánh
-  segments:
-  - id: S03-01
-    kind: voice
-    text: Cùng lúc đó, không khí trên cánh chạy nhanh hơn, áp suất thấp hơn phía dưới cánh.
-    visual: Trên mặt cắt cánh, các hạt khí phía trên chạy nhanh (vệt dài), phía dưới chậm (vệt ngắn); nhãn 'áp suất thấp' trên cánh, 'áp suất cao' dưới cánh
-    on_screen_text: thấp ở trên · cao ở dưới
-    source_ids:
-    - SRC2
-    est_duration_s: 3.9
-  - id: S03-02
-    kind: voice
-    text: Chênh lệch áp suất ấy ép cánh đi lên. Hai cách nhìn, cùng một lực nâng.
-    visual: Nhiều mũi tên nhỏ ép từ dưới lên mặt cánh dồn thành mũi tên 'lực nâng' quen thuộc ở cảnh trước để người xem thấy hai cách nhìn chỉ là một lực
-    on_screen_text: cùng một lực nâng
-    source_ids:
-    - SRC2
-    est_duration_s: 3.7
-  - id: S03-03
-    kind: silent
-    est_duration_s: 0.6
-    visual: Giữ hình mũi tên lực nâng để ý kịp ngấm
+    - SRC12
+    est_duration_s: 3.8
 - id: S04
-  title: Tốc độ và diện tích cánh
-  purpose: Cho thấy lực nâng tăng theo bình phương tốc độ và theo diện tích cánh, nên phải chạy đà nhanh và cánh phải rộng
+  title: Chênh áp suất và phép tính
+  purpose: 'Cho thấy cùng lực nâng là chênh áp suất, và làm phép tính: chênh nhỏ (7%) nhân diện tích lớn (525 m²) ra gần 4 triệu newton'
   segments:
   - id: S04-01
     kind: voice
-    text: Lực nâng tăng rất nhanh theo tốc độ. Nhanh gấp đôi, lực nâng gấp bốn.
-    visual: Hai cột so sánh — tốc độ 1 lần với mũi tên lực nâng nhỏ, tốc độ 2 lần với mũi tên lực nâng dài gấp bốn; nhãn 'x2' và 'x4'
-    on_screen_text: nhanh x2 · nâng x4
+    text: Nhìn kỹ hơn, không khí trên cánh chạy nhanh hơn, nên áp suất ở mặt trên thấp hơn mặt dưới.
+    visual: Hạt khí trên cánh chạy nhanh, dưới cánh chạy chậm; nhãn 'áp suất thấp' trên, 'áp suất cao' dưới
+    on_screen_text: thấp ở trên · cao ở dưới
     source_ids:
-    - SRC3
-    est_duration_s: 3.5
+    - SRC2
+    est_duration_s: 4.7
   - id: S04-02
     kind: voice
-    text: Vì thế, máy bay phải chạy đà tới khoảng ba trăm ki lô mét mỗi giờ mới cất cánh.
-    visual: Máy bay lao trên đường băng, vạch đường băng trôi nhanh, đồng hồ tốc độ quay tới khoảng 300 km/h rồi bánh rời mặt đất
-    on_screen_text: ~300 km/h
-    sfx:
-    - whoosh nhẹ
+    text: Chênh lệch này thật ra rất nhỏ, chỉ khoảng bảy phần trăm áp suất không khí quanh ta.
+    visual: Thanh đo áp suất không khí 100% với một lát mỏng 7% tô vàng ở đỉnh
+    on_screen_text: chỉ chênh 7%
     source_ids:
-    - SRC7
-    est_duration_s: 4.4
+    - SRC10
+    - SRC5
+    - SRC6
+    est_duration_s: 4.2
   - id: S04-03
     kind: voice
-    text: Cánh lại rộng hơn năm trăm mét vuông, mỗi mét vuông gánh hơn bảy trăm ki lô gam.
-    visual: Máy bay nhìn từ trên xuống, cánh được tô sáng; một ô vuông nhỏ trên cánh phóng ra với quả tạ ghi '700 kg' để người xem cảm được mỗi mét vuông gánh bao nhiêu
-    on_screen_text: 1 m² gánh 700 kg
+    text: Nhưng cánh rộng hơn năm trăm mét vuông, mỗi mét vuông được đẩy lên hơn bảy trăm ki lô gam.
+    visual: Máy bay nhìn từ trên, cánh tô vàng; một ô vuông 1 m² trên cánh phóng ra với quả tạ ghi 700 kg
+    on_screen_text: 1 m² × 700 kg
     source_ids:
     - SRC5
     - SRC6
-    est_duration_s: 4.1
+    est_duration_s: 4.7
+  - id: S04-04
+    kind: voice
+    text: Cộng cả đôi cánh là gần bốn triệu niu tơn, vừa bằng sức nặng bốn trăm tấn.
+    visual: 'Phép tính hiện lên: ''7% áp suất × 525 m² = gần 4 triệu N'' — mũi tên lực nâng dài bằng mũi tên trọng lượng của cảnh đầu'
+    on_screen_text: gần 4 triệu N
+    source_ids:
+    - SRC5
+    - SRC6
+    - SRC10
+    est_duration_s: 4.0
+  - id: S04-05
+    kind: voice
+    text: Bẻ dòng khí và chênh áp suất không phải hai lực, mà là hai cách nhìn cùng một lực nâng.
+    visual: Hai khung nhỏ cạnh nhau (dòng khí bị bẻ xuống | áp suất thấp/cao) cùng chỉ vào một mũi tên lực nâng
+    on_screen_text: hai cách nhìn, một lực
+    source_ids:
+    - SRC2
+    est_duration_s: 4.7
+  - id: S04-06
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ hình hai cách nhìn cùng mũi tên lực nâng
 - id: S05
-  title: Động cơ và tóm lại
-  purpose: Gỡ hiểu lầm động cơ nâng máy bay, rồi tóm lại và mời đăng ký
+  title: Tốc độ và cánh tà
+  purpose: Cho thấy lực nâng tăng theo bình phương tốc độ bằng ví dụ bàn tay ở 30 và 90 km/h, nên phải chạy đà gần 300 km/h và thả cánh tà khi cất cánh
   segments:
   - id: S05-01
     kind: voice
-    text: Còn động cơ? Chúng không nâng máy bay, mà đẩy nó lao tới cho đủ nhanh.
-    visual: Động cơ dưới cánh phụt khí ra phía sau, mũi tên lực đẩy nằm ngang hướng về phía trước; Khỉ ngạc nhiên vì động cơ không nâng
+    text: Còn tốc độ thì sao? Quay lại bàn tay ngoài cửa xe.
+    visual: Ô tô và bàn tay ngoài cửa sổ trở lại, đồng hồ tốc độ nhỏ trên ô tô
+    source_ids:
+    - SRC8
+    est_duration_s: 2.8
+  - id: S05-02
+    kind: voice
+    text: Xe chạy ba mươi ki lô mét mỗi giờ, tay chỉ hơi bị đẩy. Chạy chín mươi, nhanh gấp ba, lực đẩy mạnh gấp chín.
+    visual: 'Hai cột so sánh: 30 km/h mũi tên nhỏ; 90 km/h mũi tên dài gấp 9 có 9 vạch'
+    on_screen_text: nhanh x3, nâng x9
+    source_ids:
+    - SRC3
+    est_duration_s: 5.8
+  - id: S05-03
+    kind: voice
+    text: Lực nâng tăng theo bình phương tốc độ. Vì thế máy bay phải chạy đà tới gần ba trăm ki lô mét mỗi giờ.
+    visual: Máy bay lao trên đường băng, vạch đường băng trôi nhanh, đồng hồ tốc độ gần cuối cung
+    on_screen_text: gần 300 km/h
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC3
+    - SRC7
+    est_duration_s: 5.6
+  - id: S05-04
+    kind: voice
+    text: Lúc cất cánh còn chậm, phi công thả cánh tà ở mép sau cánh, cho cánh rộng và cong hơn để thêm lực nâng.
+    visual: 'Mặt cắt cánh: cánh tà trượt ra phía sau và chúc xuống, cánh dài và cong hơn, mũi tên lực nâng dài thêm'
+    on_screen_text: 'cánh tà: rộng + cong hơn'
+    source_ids:
+    - SRC9
+    est_duration_s: 5.6
+- id: S06
+  title: Động cơ
+  purpose: 'Gỡ hiểu lầm: động cơ không nâng máy bay; lực đẩy chưa tới 1/3 sức nặng, cánh biến tốc độ thành lực nâng gấp hơn 3 lần'
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Còn bốn động cơ? Cộng lại, chúng đẩy chưa tới một phần ba sức nặng máy bay.
+    visual: 'Bốn động cơ phụt khí; thanh so sánh: lực đẩy của 4 động cơ (cam) chưa tới 1/3 thanh trọng lượng (nâu)'
+    on_screen_text: lực đẩy chưa tới 1/3
+    source_ids:
+    - SRC11
+    - SRC5
+    est_duration_s: 4.0
+  - id: S06-02
+    kind: voice
+    text: Tức là động cơ không thể nhấc máy bay lên. Chúng chỉ đẩy máy bay lao tới thật nhanh.
+    visual: Động cơ dưới cánh phụt khí ra sau, mũi tên cam nằm ngang chỉ tới trước; Khỉ ngạc nhiên
     on_screen_text: động cơ chỉ đẩy tới
     source_ids:
     - SRC4
-    - SRC1
-    est_duration_s: 3.7
-  - id: S05-02
+    est_duration_s: 4.4
+  - id: S06-03
     kind: voice
-    text: Tóm lại, cánh bẻ dòng khí xuống; bay đủ nhanh, cánh đủ rộng là nhấc bổng được bốn trăm tấn!
-    visual: Máy bay bay lên giữa trời xanh, bốn mũi tên lực — nâng lên, trọng lượng xuống, đẩy tới, cản lùi — nâng thắng trọng lượng; Khỉ reo vui
-    on_screen_text: Cánh + tốc độ = bay!
+    text: Chính đôi cánh biến tốc độ ấy thành lực nâng lớn gấp hơn ba lần lực đẩy.
+    visual: Mũi tên cam ngắn nằm ngang biến thành mũi tên vàng dài thẳng đứng gấp hơn 3 lần
+    on_screen_text: nâng gấp hơn 3 lần đẩy
+    source_ids:
+    - SRC1
+    - SRC11
+    - SRC5
+    est_duration_s: 4.0
+- id: S07
+  title: Tóm lại
+  purpose: Nối toàn bộ chuỗi nhân quả trong một câu và mời đăng ký
+  segments:
+  - id: S07-01
+    kind: voice
+    text: Tóm lại, động cơ đẩy máy bay chạy nhanh, cánh bẻ dòng khí xuống, tạo lực nâng thắng sức nặng bốn trăm tấn.
+    visual: Máy bay giữa trời với bốn mũi tên lực — đẩy tới, cản lùi, nâng lên dài hơn trọng lượng xuống; Khỉ reo vui
+    on_screen_text: Tốc độ + cánh = bay!
     sfx:
     - pop
     source_ids:
     - SRC1
     - SRC3
-    est_duration_s: 4.6
-  - id: S05-03
+    est_duration_s: 5.4
+  - id: S07-02
     kind: voice
     text: Đăng ký kênh để Khỉ khám phá cùng bạn thêm nhiều hiện tượng khoa học nhé!
     visual: Màn kết — logo Khỉ Khám Phá, 'Cảm ơn bạn đã xem!', nút ĐĂNG KÝ; dòng nhỏ nhãn AI sát mép dưới
     on_screen_text: Cảm ơn bạn đã xem!
     sfx:
     - click
-    est_duration_s: 3.7
+    est_duration_s: 3.8
