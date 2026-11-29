@@ -9,6 +9,16 @@ description: Dùng khi cần tạo, nhập, sửa hoặc duyệt giọng đọc 
 2. **Chọn nguồn giọng:**
    - **VieNeu-TTS** (mặc định). Cần mạng ở lần đầu để chạy `pip install vieneu` và tải mô hình.
      `python -m vp voice synth projects/<dự án>`. Mặc định đọc 2 lượt mỗi đoạn và chọn lượt tốt hơn. Giọng lấy từ `brand.voice`.
+   - **VieNeu-TTS chạy trên máy chủ dự án (cách đang dùng, từ 29/11/2026):**
+     - `python -m vp voice kit projects/<dự án> --takes 3` tạo `04_voice/bo_giong/<dự án>_bo_giong.zip`:
+       - `doan_giong.json`: các câu đã áp phát âm, tách câu đúng như `voice synth`;
+       - `tao_giong.py`: chạy trên Mac, đọc mỗi câu 3 lượt, chạy tiếp được khi bị ngắt, có `--only`;
+       - `HUONG_DAN.md`: hướng dẫn cho chủ dự án.
+     - Gửi zip cho chủ dự án. Họ giải nén vào `~/Documents/DEV_WORK_SUB/VieNeu-TTS/videoproduction/`, chạy `tao_giong.py`, rồi gửi lại `<dự án>_giong.zip`.
+     - `python -m vp voice nhap projects/<dự án> <dự án>_giong.zip`:
+       - thiếu câu, hay kịch bản đổi sau khi gửi bộ → từ chối (gửi bộ mới);
+       - bản cũ được giữ ở `recordings_cu/`.
+     - Rồi chạy `python -m vp voice synth projects/<dự án> --engine recording --takes 3 --source-name vieneu-mac`.
    - **Người tự thu.** `python -m vp voice sheet projects/<dự án>` tạo `04_voice/recording_sheet.md`.
      Gửi phiếu này cho người đọc. Nhận lại file `<mã đoạn>.m4a/.wav/.mp3` vào `04_voice/recordings/`, rồi chạy
      `python -m vp voice synth projects/<dự án> --engine recording`.

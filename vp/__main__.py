@@ -13,6 +13,8 @@
   script lint <dự án>                          kiểm nhanh các mục tự động (không ghi nhật ký)
   design init|view|preview|lint <dự án>        Tool 3: storyboard, bản đọc, ảnh phác thảo, kiểm nhanh
   voice synth <dự án> [--engine vieneu|recording] [--takes N] [--only S01-01,..]   tạo/nhập giọng, đo, manifest
+  voice kit <dự án> [--takes 3]               bộ giọng mang về máy chủ dự án (VieNeu-TTS chạy trên Mac)
+  voice nhap <dự án> <dự án>_giong.zip        nhập giọng chủ dự án gửi lại vào 04_voice/recordings/
   voice calibrate <dự án> [--apply] · voice to-animatic <dự án>
   animation init|sync|preview|lint <dự án>     Tool 6: danh mục hình (SVG + linh vật PNG), tờ xem trước, kiểm nhanh
   presentation build|check|preview|lint <dự án>  Tool 7: trang trình chiếu tất định, chụp kiểm bằng Chrome, tờ khung mốc
@@ -152,6 +154,18 @@ def cmd_voice(a):
         print(f"Đã ghi phiếu thu âm {voice.recording_sheet(p)}")
     elif a.action == "to-animatic":
         print(f"Đã chép {voice.to_animatic(p)} đoạn giọng sang 03_animatic/scratch_voice — dựng lại animatic và duyệt lại nhịp.")
+    elif a.action == "kit":
+        from vp import voice_kit
+        z = voice_kit.make_kit(p, takes=a.takes or 3)
+        print(f"Bộ giọng mang về máy: {z} — gửi chủ dự án; giải nén vào {voice_kit.MAC_ROOT}/ và làm theo HUONG_DAN.md")
+    elif a.action == "nhap":
+        from vp import voice_kit
+        if not a.zip:
+            raise voice.VoiceError("Thiếu đường dẫn file zip: python -m vp voice nhap <dự án> <dự án>_giong.zip")
+        r = voice_kit.import_results(p, Path(a.zip))
+        print(f"Đã nhập {r['files']} file giọng ({r['sentences']} câu) vào {r['dir']}"
+              + (f"; bỏ qua {len(r['ignored'])} file lạ" if r["ignored"] else "")
+              + f" — tiếp: python -m vp voice synth {p} --engine recording --takes 3 --source-name vieneu-mac")
 
 
 def cmd_timeline(a):
@@ -273,7 +287,7 @@ def main(argv=None):
     dz.add_argument("project"); dz.add_argument("--force", action="store_true"); dz.set_defaults(fn=cmd_design)
     am = sub.add_parser("animatic"); am.add_argument("action", choices=["build"]); am.add_argument("project")
     am.add_argument("--fps", type=int, default=15); am.set_defaults(fn=cmd_animatic)
-    vo = sub.add_parser("voice"); vo.add_argument("action", choices=["synth", "calibrate", "to-animatic", "sheet"])
+    vo = sub.add_parser("voice"); vo.add_argument("action", choices=["synth", "calibrate", "to-animatic", "sheet", "kit", "nhap"])
     vo.add_argument("project"); vo.add_argument("--engine", choices=["vieneu", "recording"], default="vieneu")
     vo.add_argument("--takes", type=int); vo.add_argument("--only"); vo.add_argument("--apply", action="store_true")
     vo.add_argument("--tempo", type=float, default=1.0, help="<1 làm chậm giọng, giữ cao độ (vd. 0.9)")
@@ -282,6 +296,7 @@ def main(argv=None):
     vo.add_argument("--even-speed", type=float, default=0.12,
                     help="cân tốc độ: đoạn lệch quá ±tỉ lệ này so với trung vị được chỉnh nhẹ (tối đa ±10%%, giữ cao độ); 0 = tắt")
     vo.add_argument("--source-name", help="Tên nguồn ghi vào manifest khi dùng file có sẵn (vd. vieneu-mac)")
+    vo.add_argument("zip", nargs="?", help="voice nhap: file <dự án>_giong.zip chủ dự án gửi lại")
     vo.set_defaults(fn=cmd_voice)
     tlp = sub.add_parser("timeline"); tlp.add_argument("action", choices=["build"]); tlp.add_argument("project")
     tlp.add_argument("--breath", type=float, default=0.60, help="ngắt giữa hai đoạn cùng cảnh (giây)")
