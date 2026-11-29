@@ -1,0 +1,1817 @@
+meta:
+  title: Vì sao Black Friday lại là “Thứ Sáu Đen”?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91', '#1B1B1F', '#D32F2F']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh (kind scene) vẽ như phố thật bằng màu tự nhiên; icon, chữ, nút, sơ đồ dùng bảng màu Khỉ Khám Phá cộng đen #1B1B1F và đỏ mực #D32F2F riêng cho chủ đề (lịch đen, mực sổ sách); khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; cửa hàng, túi đồ, biển giảm giá vẽ chung chung, không tên hay logo thương hiệu; người vẽ giản lược, không chân dung người thật; linh vật Khỉ (PNG gốc) phản ứng 3 lần ở điểm nhấn và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+# Dòng thời gian vẽ DỌC (mốc cũ ở trên, mốc mới ở dưới) cho hợp khung dọc; số năm là phần tử chữ đặt cạnh chấm mốc.
+# Sổ sách A-SO-SACH, mực đỏ A-MUC-DO, mực đen A-MUC-DEN dùng CHUNG ô để chồng khít; thanh năm A-THANH-NAM và đoạn cuối A-NGAY-DEN cũng chung ô; đường giá A-GIA-LEN và A-GIA-SUP chung ô (đỉnh giá nối liền).
+assets:
+- id: A-PHO-MUA-SAM
+  kind: scene
+  description: 'Phố mua sắm hiện đại ban ngày khung dọc nhìn thẳng: trời xanh có mây trắng trôi chậm; dãy cửa hàng 2–3 tầng nhiều màu (kem, cát, cam đất) ở 30–64 %, mỗi cửa hàng có mái
+    hiên sọc, cửa kính lớn, biển treo hình nhãn phần trăm và dây cờ đuôi nheo nhiều màu (lớp riêng, lay nhẹ) — KHÔNG tên cửa hàng, không chữ; vỉa hè lát gạch sáng, cây xanh trong chậu,
+    mặt đường xám dưới cùng'
+  colors:
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-PHO-1960
+  kind: scene
+  description: 'Trung tâm thành phố Mỹ những năm 1960 khung dọc: trời xanh nhạt; nhà gạch nâu cao 5–8 tầng có cửa sổ ô vuông, bảng hiệu trống, cột đèn đường kiểu cổ; ngã tư rộng với
+    vạch qua đường trắng ở 62–74 %, đèn giao thông treo phía trên có đèn đỏ nhấp nháy (lớp riêng); vỉa hè xám hai bên'
+  colors:
+  - '#1F7FC4'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#3E9B4F'
+  - '#0A2A66'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-LICH-DEN
+  kind: illustration
+  description: 'Tờ lịch bàn lớn: khung trên có hai khoen trắng, trang lịch màu ĐEN đặc với viền trắng mảnh, góc dưới phải hơi quăn lên; không chữ trong hình (chữ đặt bằng phần tử chữ)'
+  colors:
+  - '#1B1B1F'
+  - '#FFFFFF'
+  - '#5E270E'
+- id: A-TUI-MUA-SAM
+  kind: illustration
+  description: Ba túi mua sắm giấy (vàng, cam, xanh dương) có quai dây, đứng chồng lên nhau hơi lệch, mỗi túi có nhãn phần trăm vẽ bằng hình (dấu % là hai chấm tròn và gạch chéo) — không
+    chữ, không logo
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#0078E0'
+  - '#FFFFFF'
+- id: A-NHAN-GIAM
+  kind: icon
+  description: Nhãn giá lớn hình thẻ treo có lỗ xỏ dây, màu đỏ mực, dấu % trắng to ở giữa vẽ bằng hình; đung đưa nhẹ
+  colors:
+  - '#D32F2F'
+  - '#FFFFFF'
+  - '#5E270E'
+- id: A-MAY-DEN
+  kind: illustration
+  description: Đám mây giông xám đen lớn, bụng mây đậm hơn, vài vệt mưa xiên trắng mảnh rơi phía dưới
+  colors:
+  - '#1B1B1F'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-SO-SACH
+  kind: illustration
+  description: 'Cuốn sổ kế toán to mở ra nhìn từ trên: hai trang giấy trắng ngà có kẻ dòng xanh nhạt, gáy nâu ở giữa, bìa nâu gỗ lộ quanh mép; trang trái đầu cột có vạch đỏ, trang phải
+    đầu cột có vạch đen; các dòng còn trống'
+  colors:
+  - '#FFFFFF'
+  - '#5E270E'
+  - '#0078E0'
+  - '#1B1B1F'
+- id: A-MUC-DO
+  kind: diagram
+  description: Các dòng số viết tay bằng mực đỏ trên trang trái của A-SO-SACH (vẽ bằng nét gạch số, không chữ thật); khớp đúng trang trái khi chồng cùng ô
+  colors:
+  - '#D32F2F'
+- id: A-MUC-DEN
+  kind: diagram
+  description: Các dòng số viết tay bằng mực đen trên trang phải của A-SO-SACH, kèm ngòi bút nâu đang viết; khớp đúng trang phải khi chồng cùng ô
+  colors:
+  - '#1B1B1F'
+  - '#5E270E'
+  - '#FFC907'
+- id: A-THANH-NAM
+  kind: diagram
+  description: Thanh tiến độ cả năm nằm ngang chia 12 ô tháng bằng vạch trắng, 11 ô đầu tô đỏ mực, ô cuối để trống viền trắng; mũi tên trắng nhỏ chạy dọc thanh từ trái sang
+  colors:
+  - '#D32F2F'
+  - '#FFFFFF'
+- id: A-NGAY-DEN
+  kind: diagram
+  description: Ô tháng cuối của A-THANH-NAM tô đen đặc, mũi tên vàng vọt lên từ ô đó — 'chuyển sang lãi'; khớp vị trí ô cuối khi chồng cùng ô
+  colors:
+  - '#1B1B1F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TRUC-DOC
+  kind: diagram
+  description: 'Dòng thời gian thẳng đứng: đường trắng dọc, chấm tròn vàng ở trên và chấm tròn vàng ở dưới (mốc), đoạn giữa hai chấm tô vàng mờ để nhấn khoảng cách; mũi tên nhỏ chỉ xuống
+    ở đầu dưới'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-MAY-SET
+  kind: illustration
+  description: Đám mây giông đen lớn với tia sét vàng chẻ xuống, tia sét nhấp nháy (lớp riêng) — hình ảnh 'tai hoạ'
+  colors:
+  - '#1B1B1F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SAN-GIAO-DICH
+  kind: illustration
+  description: 'Mặt tiền toà nhà giao dịch thế kỷ 19 kiểu cổ điển: bậc thềm, sáu cột tròn, mái tam giác, màu kem với bóng nâu nhạt, cửa lớn tối ở giữa; vẽ phẳng, không chữ'
+  colors:
+  - '#FFFFFF'
+  - '#5E270E'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-LICH-CO
+  kind: illustration
+  description: Tờ lịch giấy cũ màu vàng ngà, mép xé lởm chởm, góc quăn, có hai khoen; không chữ trong hình (ngày tháng là phần tử chữ)
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-VANG-CHONG
+  kind: illustration
+  description: Chồng thỏi vàng hình thang xếp tháp 4 tầng, mặt trên sáng, cạnh bên đậm, vài tia lấp lánh trắng nhấp nháy
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-GIA-LEN
+  kind: diagram
+  description: Trục toạ độ trắng (ngang và dọc, có mũi tên) và đường giá vàng màu vàng đi lên dốc từ góc trái dưới tới một đỉnh cao ở khoảng 60 % bề ngang; chấm tròn ở đỉnh
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-GIA-SUP
+  kind: diagram
+  description: Từ đỉnh của A-GIA-LEN, đường giá màu đỏ mực rơi gần như thẳng đứng xuống thấp rồi đi ngang; chấm tròn ở đáy; khớp đỉnh khi chồng cùng ô
+  colors:
+  - '#D32F2F'
+  - '#FFFFFF'
+- id: A-TUI-VANG
+  kind: illustration
+  description: Túi vải nâu buộc dây (túi vàng của chính phủ) nghiêng đổ, đồng vàng tròn tuôn ra thành dòng phía dưới
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-BAN-DO-MY
+  kind: illustration
+  description: Bản đồ nước Mỹ (lục địa) giản lược màu xanh lá phẳng viền trắng, không đường biên bang, không chữ; chấm vàng ở bờ đông (vị trí Philadelphia) có vòng sóng nhấp nháy (lớp
+    riêng)
+  colors:
+  - '#669F2D'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-CHAM-LAN
+  kind: diagram
+  description: Nhiều chấm vàng rải khắp bản đồ A-BAN-DO-MY, to dần từ bờ đông sang tây — cái tên lan ra cả nước; khớp bản đồ khi chồng cùng ô
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-QUA-DIA-CAU
+  kind: illustration
+  description: Quả địa cầu xanh dương có các lục địa xanh lá giản lược, nhiều chấm vàng rải trên các lục địa, vòng quỹ đạo trắng mảnh
+  colors:
+  - '#0078E0'
+  - '#669F2D'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LICH-THANG-11
+  kind: diagram
+  description: 'Tờ lịch tháng dạng lưới 7 cột × 5 hàng (ô trắng viền xanh nhạt, hàng tiêu đề xanh dương, không số, không chữ): ô thứ Năm của tuần thứ tư được khoanh tròn vàng (Lễ Tạ
+    ơn), ô thứ Sáu ngay bên phải tô ĐEN'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#1B1B1F'
+- id: A-DOAN-XE
+  kind: illustration
+  description: Hàng 5 chiếc ô tô kiểu thập niên 1960 nhìn ngang mũi sang phải, xếp sát nhau (xanh dương, vàng, cam, trắng), thân dài có vây đuôi, bánh xe tối; không logo
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+  - '#1B1B1F'
+- id: A-BONG-BAU-DUC
+  kind: icon
+  description: Quả bóng bầu dục nâu hình bầu dục nhọn hai đầu, đường khâu trắng, vệt gió phía sau
+  colors:
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-DAM-DONG
+  kind: illustration
+  description: Đám đông người đi mua sắm vẽ dáng giản lược (đầu tròn, thân hình thang, không mặt), nhiều màu áo, vài người cầm túi, đứng chen kín vỉa hè; lắc lư nhẹ
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+  - '#5E270E'
+- id: A-MU-CANH-SAT
+  kind: icon
+  description: Mũ kê-pi cảnh sát xanh đậm có lưỡi trai đen và huy hiệu vàng, bên cạnh chiếc còi vàng có dây
+  colors:
+  - '#0B3D91'
+  - '#1B1B1F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-ICON-TAC
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: ba ô tô nhỏ nối đuôi sát nhau nhìn ngang — tắc đường'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#1B1B1F'
+- id: A-ICON-VA-CHAM
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: hai ô tô nhỏ đâm vào nhau, ngôi sao va chạm cam ở giữa — tai nạn'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+- id: A-ICON-TROM
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: túi xách bị một bàn tay (bóng đen) giật, vệt chuyển động — trộm vặt'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#1B1B1F'
+- id: A-ICON-DONG
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: đám đông ba người giản lược chen sát nhau (người giữa cao hơn), một người cầm túi — chen lấn'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+  - '#5E270E'
+- id: A-DONG-HO-CA
+  kind: icon
+  description: Đồng hồ tròn mặt trắng viền xanh đậm, kim phút vàng quay rất nhanh (lớp riêng) — ca trực kéo dài
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-BIEN-TREO
+  kind: illustration
+  description: Băng rôn chữ nhật treo bằng hai sợi dây từ trên xuống, nền vàng viền nâu, để trống ở giữa (chữ 'Big Friday' đặt bằng phần tử chữ)
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-SAI-X
+  kind: diagram
+  description: Dấu X lớn màu đỏ mực viền trắng — gạch bỏ
+  colors:
+  - '#D32F2F'
+  - '#FFFFFF'
+- id: A-NO
+  kind: illustration
+  description: Chiếc nơ ruy băng vàng to buộc trên góc sổ, vài ngôi sao lấp lánh trắng nhấp nháy quanh — 'câu chuyện được gói đẹp'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-TIN-DON
+  kind: illustration
+  description: Điện thoại thông minh màn hình xanh đậm, phía trên bật lên bong bóng tin đồn trắng có dấu hỏi lớn màu cam (vẽ bằng hình), vài chấm '...' nhấp nháy
+  colors:
+  - '#1B1B1F'
+  - '#0B3D91'
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-NUT-DANG-KY
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "ĐĂNG KÝ" màu tối đậm ở giữa, tự thiết kế — không dùng logo YouTube
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc, có dấu hỏi xanh — nêu câu hỏi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — lúc biết Black Friday là tên cảnh sát đặt cho ngày tồi tệ
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH
+  kind: mascot
+  description: Khỉ giơ ngón cái 'thích lắm' — lúc tóm lại đúng nghĩa thật
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: thich-lam
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Ảnh bìa — câu hỏi 'Vì sao gọi là Thứ Sáu ĐEN?' trên phố mua sắm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHO-MUA-SAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Vì sao gọi là
+
+      Thứ Sáu ĐEN?'
+    style: title
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 14.5
+  - id: e3
+    asset: A-LICH-DEN
+    box:
+      x: 12
+      y: 32
+      w: 40
+      h: 24.75
+  - id: e4
+    asset: A-KHI-THAC-MAC
+    box: &id001
+      x: 56
+      y: 57
+      w: 28
+      h: 15.75
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Khung tĩnh, mọi phần tử hiện đủ ngay khung 0 để làm ảnh bìa; tờ lịch đen nổi trên phố sáng màu; whoosh nhẹ ở khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Black Friday là dịp giảm giá cuối tháng 11, dịch ra là Thứ Sáu Đen
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHO-MUA-SAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TUI-MUA-SAM
+    box:
+      x: 10
+      y: 50
+      w: 40
+      h: 18
+    enter:
+      anim: slide_up
+      at: 0.2
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    asset: A-NHAN-GIAM
+    box:
+      x: 56
+      y: 30
+      w: 22
+      h: 12.4
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.6
+  - id: e4
+    text: 'Black Friday
+
+      = Thứ Sáu Đen'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+  notes: Phố mua sắm rộn ràng; túi đồ trồi lên đúng 'rộn ràng giảm giá'; nhãn % đỏ bật đúng 'Black Friday'; chữ dịch nghĩa hiện đúng 'nghĩa là Thứ Sáu Đen'.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Nghịch lý: màu đen gắn với xui xẻo, sao ngày vui lại mang tên đó'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHO-MUA-SAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-MAY-DEN
+    box:
+      x: 10
+      y: 17
+      w: 70
+      h: 19.7
+    enter:
+      anim: slide_down
+      at: 0.05
+      dur_s: 0.6
+      ease: ease_out
+    loop:
+      anim: bob
+      period_s: 2.4
+  - id: e3
+    asset: A-LICH-DEN
+    box:
+      x: 25
+      y: 34
+      w: 40
+      h: 24.75
+    enter:
+      anim: pop
+      at: 0.12
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-KHI-THAC-MAC
+    box: *id001
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    text: Sao lại "đen"?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 62
+      w: 60
+      h: 6
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  notes: Mây đen kéo tới trên phố đúng 'màu đen thường gắn với xui xẻo'; tờ lịch đen bật giữa khung; Khỉ thắc mắc đúng 'Sao một ngày mua sắm vui vẻ…' (lần phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Mở lời giải thích quen thuộc nhất: chuyện sổ sách'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: zoom_through
+  elements:
+  - id: e2
+    asset: A-SO-SACH
+    box: &id002
+      x: 7
+      y: 26
+      w: 76
+      h: 27.8
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: chuyện sổ sách?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.08
+      dur_s: 0.3
+  notes: Phóng xuyên vào cuốn sổ kế toán mở trên nền xanh đậm.
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Lỗ ghi mực đỏ, lãi ghi mực đen
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-SO-SACH
+    box: *id002
+  - id: e3
+    asset: A-MUC-DO
+    box: *id002
+    enter:
+      anim: draw
+      at: 0.25
+      dur_s: 0.6
+      ease: ease_in_out
+  - id: e4
+    asset: A-MUC-DEN
+    box: *id002
+    enter:
+      anim: draw
+      at: 0.62
+      dur_s: 0.6
+      ease: ease_in_out
+  - id: e5
+    text: lỗ = đỏ, lãi = đen
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  notes: Số đỏ viết dần trên trang trái đúng 'tiền lỗ bằng mực đỏ'; số đen viết dần trên trang phải đúng 'tiền lãi bằng mực đen'.
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Cửa hàng lỗ cả năm, đến ngày ấy mới sang lãi — 'sang màu đen'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-THANH-NAM
+    box: &id004
+      x: 7
+      y: 32
+      w: 76
+      h: 21.4
+    enter:
+      anim: slide_right
+      at: 0.02
+      dur_s: 0.8
+      ease: ease_out
+  - id: e3
+    asset: A-NGAY-DEN
+    box: *id004
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: từ đỏ sang đen
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  notes: Thanh 11 tháng đỏ trượt vào đúng 'lỗ suốt cả năm'; ô tháng cuối hoá đen và mũi tên vàng vọt lên đúng 'chuyển sang có lãi'.
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Nhưng chuyện sổ sách ra đời sau cái tên hơn 20 năm
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-SO-SACH
+    box:
+      x: 44
+      y: 35
+      w: 40
+      h: 14.6
+  - id: e3
+    asset: A-TRUC-DOC
+    box: &id008
+      x: 14
+      y: 26
+      w: 12
+      h: 40.5
+    enter:
+      anim: draw
+      at: 0.28
+      dur_s: 0.8
+      ease: ease_in_out
+  - id: e4
+    text: '1961: đã có tên'
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 28
+      y: 25.5
+      w: 54
+      h: 5
+    enter:
+      anim: fade
+      at: 0.32
+      dur_s: 0.3
+  - id: e5
+    text: '1981: sổ sách'
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 28
+      y: 62
+      w: 54
+      h: 5
+    enter:
+      anim: fade
+      at: 0.6
+      dur_s: 0.3
+  - id: e6
+    text: sớm nhất khoảng 1981
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  sfx:
+  - name: pop nhẹ
+    target: e5
+    event: enter
+  notes: Cuốn sổ thu nhỏ lên góc phải trên; dòng thời gian dọc vẽ từ mốc trên (1961, tên gọi) xuống mốc dưới (1981, chuyện sổ sách) đúng 'được ghi lại sớm nhất…'; khoảng hơn 20 năm tô
+    sáng.
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Chữ 'đen' vốn nghĩa là tai hoạ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-MAY-SET
+    box:
+      x: 9
+      y: 22
+      w: 72
+      h: 33.75
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: đen = tai hoạ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Mây giông đen, tia sét vàng nhấp nháy đúng 'tai hoạ'.
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Black Friday đầu tiên của nước Mỹ: thứ Sáu 24/9/1869'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-SAN-GIAO-DICH
+    box:
+      x: 6
+      y: 44
+      w: 78
+      h: 27.4
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.3
+  - id: e3
+    asset: A-LICH-CO
+    box:
+      x: 25
+      y: 18
+      w: 40
+      h: 24.75
+    enter:
+      anim: drop
+      at: 0.12
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    text: Thứ Sáu 24/9/1869
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 29
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  notes: Toà nhà giao dịch thế kỷ 19 hiện dần; tờ lịch cũ rơi xuống đúng 'Black Friday đầu tiên của nước Mỹ'; ngày tháng hiện trên tờ lịch.
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Hai nhà đầu cơ gom vàng, đẩy giá lên cao
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-VANG-CHONG
+    box:
+      x: 8
+      y: 58
+      w: 34
+      h: 14.3
+    enter:
+      anim: grow
+      at: 0.05
+      dur_s: 0.6
+      ease: ease_out
+  - id: e3
+    asset: A-GIA-LEN
+    box: &id005
+      x: 7
+      y: 30
+      w: 76
+      h: 26.7
+    enter:
+      anim: draw
+      at: 0.3
+      dur_s: 0.8
+      ease: ease_in_out
+  - id: e4
+    text: gom vàng, đẩy giá
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  notes: Chồng vàng cao dần đúng 'gom thật nhiều vàng'; đường giá vẽ dốc lên đúng 'đẩy giá vàng lên cao'.
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Chính phủ bán vàng, giá sụp, thị trường hoảng loạn
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-GIA-LEN
+    box: *id005
+  - id: e3
+    asset: A-TUI-VANG
+    box:
+      x: 52
+      y: 58
+      w: 30
+      h: 15.2
+    enter:
+      anim: drop
+      at: 0.05
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    asset: A-GIA-SUP
+    box: *id005
+    enter:
+      anim: draw
+      at: 0.45
+      dur_s: 0.5
+      ease: ease_in
+  - id: e5
+    text: '163'
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 32
+      y: 31.8
+      w: 18
+      h: 5
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  - id: e6
+    text: '133'
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 60
+      y: 45
+      w: 16
+      h: 5
+    enter:
+      anim: fade
+      at: 0.55
+      dur_s: 0.3
+  - id: e7
+    text: giá vàng sụp
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e4
+    event: enter
+  notes: Túi vàng của chính phủ rơi xuống đổ đồng vàng đúng 'bán ra bốn triệu đô la vàng'; đường giá đỏ rơi thẳng từ đỉnh 163 xuống 133 đúng 'Giá sụp'.
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Black Friday mua sắm bắt đầu ở Philadelphia, giữa thế kỷ 20
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BAN-DO-MY
+    box: &id007
+      x: 7
+      y: 28
+      w: 76
+      h: 26.7
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: 'Philadelphia,
+
+      thập niên 1950–1960'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 58
+      w: 76
+      h: 11.5
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  notes: Bản đồ Mỹ hiện ra, chấm vàng ở bờ đông nhấp nháy đúng 'thành phố Philadelphia'.
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 0.5
+  purpose: Ngày sau Lễ Tạ ơn (thứ Năm thứ tư tháng 11)
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-LICH-THANG-11
+    box:
+      x: 7
+      y: 22
+      w: 76
+      h: 36.6
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: ngày sau Lễ Tạ ơn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  notes: 'Lịch tháng 11: vòng vàng khoanh thứ Năm tuần thứ tư đúng ''Lễ Tạ ơn'', ô thứ Sáu bên cạnh tô đen.'
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.5
+  - 1
+  purpose: Người ngoại ô đổ về trung tâm mua sắm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-PHO-1960
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-DOAN-XE
+    box: &id006
+      x: 6
+      y: 55
+      w: 78
+      h: 11
+    enter:
+      anim: slide_right
+      at: 0.05
+      dur_s: 1.0
+      ease: ease_out
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Phóng xuyên vào phố trung tâm thập niên 1960; đoàn xe chạy vào từ trái đúng 'đổ về trung tâm mua sắm'.
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Có cả trận bóng bầu dục lớn: phố kẹt cứng, vỉa hè chật ních'
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHO-1960
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-DOAN-XE
+    box: *id006
+  - id: e3
+    asset: A-BONG-BAU-DUC
+    box:
+      x: 60
+      y: 20
+      w: 16
+      h: 5.85
+    enter:
+      anim: slide_right
+      at: 0.12
+      dur_s: 0.6
+      ease: ease_out
+  - id: e4
+    asset: A-DAM-DONG
+    box:
+      x: 6
+      y: 66
+      w: 78
+      h: 13.2
+    enter:
+      anim: slide_up
+      at: 0.55
+      dur_s: 0.5
+      ease: ease_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e5
+    text: kẹt cứng, chật ních
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.52
+      dur_s: 0.3
+  notes: Bóng bầu dục bay ngang trời đúng 'trận bóng bầu dục'; xe đứng im nối đuôi; đám đông trồi lên kín vỉa hè đúng 'vỉa hè chật ních'.
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Cảnh sát không được nghỉ, làm ca dài lo tắc đường, tai nạn, trộm vặt
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-MU-CANH-SAT
+    box:
+      x: 8
+      y: 21
+      w: 40
+      h: 18
+    enter:
+      anim: pop
+      at: 0.03
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-DONG-HO-CA
+    box:
+      x: 56
+      y: 22
+      w: 26
+      h: 14.6
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-ICON-TAC
+    box:
+      x: 7
+      y: 44
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    asset: A-ICON-VA-CHAM
+    box:
+      x: 33
+      y: 44
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-ICON-TROM
+    box:
+      x: 59
+      y: 44
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.76
+      dur_s: 0.4
+      ease: back_out
+  - id: e7
+    text: 'tắc đường, tai nạn,
+
+      trộm vặt'
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 62
+      w: 76
+      h: 10
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  notes: Mũ và còi cảnh sát bật đúng 'Cảnh sát'; đồng hồ quay nhanh đúng 'làm ca dài'; ba biểu tượng bật lần lượt đúng 'tắc đường, tai nạn và trộm vặt'.
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Cảnh sát gọi ngày ấy là Black Friday — một ngày tồi tệ
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHO-1960
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-LICH-DEN
+    box:
+      x: 12
+      y: 30
+      w: 40
+      h: 24.75
+    enter:
+      anim: pop
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: Black Friday
+    style: title
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: = ngày tồi tệ
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 58
+      w: 50
+      h: 6
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e5
+    asset: A-KHI-NGAC-NHIEN
+    box: *id001
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+  notes: Tờ lịch đen bật giữa phố kẹt; chữ 'Black Friday' đúng 'Họ gọi ngày ấy là…'; Khỉ ngạc nhiên đúng 'một ngày tồi tệ' (lần phản ứng 2).
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: Giữ hình để người xem ngấm nghĩa thật của tên gọi
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHO-1960
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-LICH-DEN
+    box:
+      x: 12
+      y: 30
+      w: 40
+      h: 24.75
+  - id: e3
+    text: Black Friday
+    style: title
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7
+  - id: e4
+    text: = ngày tồi tệ
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 58
+      w: 50
+      h: 6
+  - id: e5
+    asset: A-KHI-NGAC-NHIEN
+    box: *id001
+  notes: 'Đoạn lặng 0,6 giây: giữ nguyên khung trước.'
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Chủ cửa hàng thử đổi tên thành 'Big Friday' nhưng không ai gọi theo
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHO-1960
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-BIEN-TREO
+    box:
+      x: 10
+      y: 22
+      w: 70
+      h: 20.25
+    enter:
+      anim: drop
+      at: 0.3
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: '"Big Friday":
+
+      thất bại'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 12
+      y: 26
+      w: 58
+      h: 10
+    enter:
+      anim: fade
+      at: 0.38
+      dur_s: 0.3
+  - id: e4
+    asset: A-SAI-X
+    box:
+      x: 68
+      y: 19
+      w: 16
+      h: 9
+    enter:
+      anim: pop
+      at: 0.76
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e4
+    event: enter
+  notes: Băng rôn vàng thả xuống đúng 'Họ thử đổi thành Big Friday'; dấu X đỏ đóng lên đúng 'chẳng ai gọi theo'.
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Vì vậy câu chuyện sổ sách 'sang màu đen' được kể ra cho đẹp
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-SO-SACH
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    asset: A-NO
+    box:
+      x: 54
+      y: 22
+      w: 30
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: 'một câu chuyện
+
+      đẹp hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 58
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  notes: Cuốn sổ quay lại (nối với cảnh 2); nơ vàng thắt lên góc sổ, sao lấp lánh đúng 'nghe tích cực hơn hẳn'.
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Cuối thập niên 1980 tên lan khắp nước Mỹ, rồi ra thế giới
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BAN-DO-MY
+    box: *id007
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.3
+  - id: e3
+    asset: A-CHAM-LAN
+    box: *id007
+    enter:
+      anim: scale_in
+      at: 0.08
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    asset: A-QUA-DIA-CAU
+    box:
+      x: 33
+      y: 57
+      w: 26
+      h: 14.6
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 2
+  - id: e5
+    text: 'lan khắp nước Mỹ,
+
+      rồi ra thế giới'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  notes: Từ chấm Philadelphia, chấm vàng lan khắp bản đồ đúng 'lan khắp nước Mỹ'; quả địa cầu bật đúng 'tới nhiều nước khác'.
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lời đồn: Black Friday gắn với buôn bán nô lệ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-TIN-DON
+    box:
+      x: 19
+      y: 20
+      w: 52
+      h: 35.1
+    enter:
+      anim: slide_up
+      at: 0.05
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: lời đồn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 56
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  notes: Điện thoại trồi lên, bong bóng tin đồn có dấu hỏi bật ra đúng 'lời đồn'.
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: 'Sai: tên gọi ra đời gần 100 năm sau khi Mỹ bỏ chế độ nô lệ'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-SAI-X
+    box:
+      x: 60
+      y: 36
+      w: 22
+      h: 12.4
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-TRUC-DOC
+    box: *id008
+    enter:
+      anim: draw
+      at: 0.3
+      dur_s: 0.8
+      ease: ease_in_out
+  - id: e4
+    text: '1865:
+
+      bỏ chế độ nô lệ'
+    style: label
+    font_px: 52
+    color: '#FFFFFF'
+    box:
+      x: 28
+      y: 24
+      w: 55
+      h: 8
+    enter:
+      anim: fade
+      at: 0.34
+      dur_s: 0.3
+  - id: e5
+    text: '1960:
+
+      tên Black Friday'
+    style: label
+    font_px: 52
+    color: '#FFFFFF'
+    box:
+      x: 28
+      y: 60.5
+      w: 55
+      h: 8
+    enter:
+      anim: fade
+      at: 0.55
+      dur_s: 0.3
+  - id: e6
+    text: cách nhau gần 100 năm
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 70
+      w: 76
+      h: 5.5
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  sfx:
+  - name: pop nhẹ
+    target: e2
+    event: enter
+  notes: Dấu X đỏ đóng ngay đúng 'Điều này cũng sai'; dòng thời gian dọc vẽ từ mốc 1865 xuống mốc 1960, khoảng gần 100 năm tô sáng.
+- id: S07-01-a
+  segment: S07-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chốt: chữ ''đen'' đến từ kẹt xe, chen lấn, cảnh sát mệt — không từ tiền lãi'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-LICH-DEN
+    box:
+      x: 25
+      y: 24
+      w: 30
+      h: 18.6
+    enter:
+      anim: pop
+      at: 0.02
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-ICON-TAC
+    box:
+      x: 8
+      y: 46
+      w: 22
+      h: 12.4
+    enter:
+      anim: pop
+      at: 0.42
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-ICON-DONG
+    box:
+      x: 33
+      y: 46
+      w: 22
+      h: 12.4
+    enter:
+      anim: pop
+      at: 0.52
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    asset: A-MU-CANH-SAT
+    box:
+      x: 60
+      y: 47
+      w: 22
+      h: 9.9
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-SO-SACH
+    box:
+      x: 60
+      y: 28
+      w: 22
+      h: 8.0
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e7
+    asset: A-SAI-X
+    box:
+      x: 64
+      y: 28
+      w: 14
+      h: 7.9
+    enter:
+      anim: pop
+      at: 0.22
+      dur_s: 0.4
+      ease: back_out
+  - id: e8
+    text: 'đen vì kẹt xe,
+
+      không vì tiền lãi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e9
+    asset: A-KHI-THICH
+    box: *id001
+    enter:
+      anim: pop
+      at: 0.8
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e9
+    event: enter
+  notes: Tờ lịch đen ở giữa trên; cuốn sổ nhỏ bị gạch X đúng 'không đến từ tiền lãi'; xe tắc, đám đông, mũ cảnh sát bật lần lượt đúng 'kẹt xe, chen lấn và những người cảnh sát mệt nhoài';
+    Khỉ thích lắm (lần phản ứng 3).
+- id: S07-02-a
+  segment: S07-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời đăng ký kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-DANG-KY
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
