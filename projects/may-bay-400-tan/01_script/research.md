@@ -1,0 +1,19 @@
+# Nghiên cứu — Máy bay nặng 400 tấn sao bay được?
+
+Tra ngày 29/11/2026. Mỗi khẳng định → nguồn → ý trong nguồn (diễn đạt lại).
+
+| Khẳng định trong lời đọc | Nguồn | Ý trong nguồn |
+|---|---|---|
+| Máy bay chở khách cỡ lớn nặng tới bốn trăm tấn (S01-01, S05-02) | SRC5 Boeing 747-400 Airport Planning, mục 2.1.1 | Khối lượng cất cánh tối đa thiết kế 396.893 kg (875.000 lb) → làm tròn "bốn trăm tấn". Lời đọc không nêu tên hãng/loại. |
+| Lực nâng sinh ra khi một vật rắn bẻ hướng dòng khí; khí bị bẻ một hướng thì lực sinh ra theo hướng ngược lại (định luật 3 Newton) (S02-02, S02-03) | SRC1 NASA Glenn – Lift | Lift xuất hiện khi dòng khí bị vật rắn làm đổi hướng; dòng bị bẻ một chiều, lực nâng theo chiều ngược lại; cả mặt trên và mặt dưới cánh đều góp phần bẻ dòng. Phần lớn lực nâng của máy bay do cánh tạo ra. |
+| Cánh hơi cong (camber) và chếch lên (góc tấn) (S02-01) | SRC1; NASA Glenn – Shape effects | Hình dáng và độ nghiêng của vật quyết định dòng bị bẻ bao nhiêu; cánh cong ở phía sau bẻ dòng nhiều hơn → lực nâng lớn hơn. |
+| Không khí trên cánh chạy nhanh hơn, áp suất thấp hơn phía dưới; chênh áp ép cánh lên (S03-01, S03-02) | SRC2 NASA Glenn – Bernoulli and Newton | Lực khí động là tổng áp suất × diện tích quanh bề mặt; dòng trên cánh nâng thực sự nhanh hơn dòng dưới. |
+| "Hai cách nhìn, cùng một lực nâng" (S03-02) | SRC2 | Cả cách giải thích theo chênh áp suất ("Bernoulli") và theo bẻ dòng ("Newton") đều đúng; tranh cãi chỉ do áp dụng sai hoặc đơn giản hoá quá. |
+| Không dùng thuyết "thời gian đi bằng nhau" | NASA Glenn – Incorrect Lift Theory (Equal Transit) | Thuyết "đường dài hơn/thời gian đi bằng nhau" là sai: dòng trên cánh nhanh hơn nhiều so với mức thuyết này tính, hai phân tử không gặp lại nhau ở mép sau. Kịch bản chỉ nói "chạy nhanh hơn", không nói vì sao bằng thuyết sai. |
+| Lực nâng tăng theo bình phương tốc độ: nhanh gấp đôi → nâng gấp bốn (S04-01) | SRC3 NASA Glenn – Lift Equation | L = Cl · ρ · V²/2 · A: lực nâng tỉ lệ với bình phương vận tốc và với diện tích cánh. 2² = 4. |
+| Máy bay phải chạy đà tới khoảng 300 km/h mới cất cánh (S04-02) | SRC7 FLYING Magazine | Tốc độ cất cánh/xoay mũi điển hình của 747-400 khoảng 160 knot ≈ 296 km/h → "khoảng ba trăm ki lô mét mỗi giờ". Tốc độ thực tế đổi theo khối lượng, cánh tà, gió. |
+| Cánh rộng hơn 500 m² (S04-03) | SRC6 Boeing Images | Cánh 747-400 rộng 524,9 m². |
+| Mỗi mét vuông cánh gánh hơn 700 kg (S04-03) | Tính từ SRC5 + SRC6 | 396.893 kg ÷ 524,9 m² ≈ 756 kg/m² → "hơn bảy trăm ki lô gam" (ở khối lượng cất cánh tối đa). |
+| Động cơ không nâng máy bay mà đẩy nó lao tới (S05-01) | SRC4 NASA Glenn – Gas Turbine Propulsion; SRC1 | Lực đẩy là lực đưa máy bay đi qua không khí, do hệ thống động lực tạo ra; lực nâng giữ máy bay trên không chủ yếu do cánh. |
+
+Ghi chú biên tập: không nêu tên hãng hay loại máy bay trong lời và hình (brief, assumptions); máy bay vẽ chung chung, không logo.
