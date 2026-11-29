@@ -100,3 +100,16 @@ SCR-V02:
   verdict: pass
   evidence: "Câu ngắn: dài nhất khoảng 21 âm tiết (S04-02 'Vì thế, máy bay phải chạy đà tới khoảng ba trăm ki lô mét mỗi giờ mới cất cánh'). Không ký hiệu: số viết bằng chữ ('bốn trăm', 'ba trăm', 'năm trăm', 'bảy trăm'), đơn vị đọc thành lời ('ki lô mét mỗi giờ', 'mét vuông', 'ki lô gam'). Đọc thầm thành tiếng không vấp. Không có từ tiếng Anh nên pronunciation để trống."
   fix: ""
+SCR-D01:
+  verdict: pass
+  evidence: "Mỗi visual có đủ đối tượng + chuyển động + điều cần nhận ra. Ví dụ:
+    - S02-02: các đường dòng khí ôm quanh mặt cắt cánh rồi chúc xuống phía sau; mũi tên lớn chỉ xuống ở đuôi cánh, để thấy khí bị bẻ xuống.
+    - S03-01: hạt khí trên chạy nhanh (vệt dài), dưới chậm (vệt ngắn); nhãn áp suất thấp/cao.
+    - S04-01: hai cột tốc độ 1 lần / 2 lần với mũi tên nâng dài gấp 4.
+    - S04-03: ô vuông phóng ra từ cánh với quả tạ 700 kg.
+    on_screen_text ≤ 7 từ; SFX gắn hành động (whoosh khi máy bay lao, pop khi mũi tên lực nâng bật)."
+  fix: ""
+SCR-D02:
+  verdict: pass
+  evidence: "Mọi hình vẽ được bằng SVG phẳng: máy bay chung chung nhìn nghiêng và nhìn từ trên, mặt cắt cánh, đường dòng (chuyển động lớp 'along' như sóng video trước), mũi tên lực, đồng hồ tốc độ, quả tạ, cảnh đường băng/trời (kind scene). Không cần quay thật, không người thật, không logo."
+  fix: ""
