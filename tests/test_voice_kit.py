@@ -58,6 +58,8 @@ def test_kit_contents(kproj):
                                                                       {"cacbonic": "các bô ních"}))[0]
     assert "các bô ních" in d["sentences"][0]["text"]
     assert "Documents/DEV_WORK_SUB/VieNeu-TTS/videoproduction" in guide and "thu_giong.zip" in guide
+    assert "python3 videoproduction/thu/tao_giong.py" in guide and "source .venv/bin/activate" in guide
+    assert "\n    python videoproduction" not in guide          # macOS không có lệnh `python`
 
 
 def test_mac_script_runs_and_zips_results(kproj, tmp_path):

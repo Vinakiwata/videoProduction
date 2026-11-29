@@ -48,7 +48,7 @@ Mỗi công đoạn:
 - VieNeu-TTS chạy trên Mac của chủ dự án, không chạy trong phiên.
 - **Gửi đi:** `vp voice kit projects/<slug> --takes 3` → gửi `04_voice/bo_giong/<slug>_bo_giong.zip`, nhắc 3 bước trong `HUONG_DAN.md`:
   - giải nén vào `~/Documents/DEV_WORK_SUB/VieNeu-TTS/videoproduction/`;
-  - chạy `python videoproduction/<slug>/tao_giong.py`;
+  - chạy `tao_giong.py` trong môi trường VieNeu (`.venv` → `source .venv/bin/activate` rồi `python3 …`; `uv.lock` → `uv run python …`). macOS không có lệnh `python`;
   - gửi lại `<slug>_giong.zip`.
 - **Trong lúc chờ** làm được việc không cần giọng thật: vẽ hoạt ảnh (06) theo storyboard đã duyệt. Không khoá timeline trước khi có giọng.
 - **Nhận về:** `vp voice nhap`. Thiếu câu hay kịch bản đã đổi thì gửi bộ mới. Đoạn nào lỗi thì gửi `tao_giong.py --only <mã>`.
