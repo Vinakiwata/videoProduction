@@ -1,0 +1,267 @@
+meta:
+  title: Máy bay nặng 400 tấn sao bay được?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh hoạ (kind scene) vẽ như phong cảnh thật bằng màu tự nhiên; icon, chữ, nút, sơ đồ dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; máy bay vẽ chung chung, không logo hãng; linh vật Khỉ (PNG gốc) phản ứng ở điểm nhấn và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+# Quy ước hướng: máy bay luôn quay mũi sang PHẢI (bay từ trái sang phải); gió/dòng khí đi từ trái sang phải quanh mặt cắt cánh.
+# Mặt cắt cánh A-MAT-CAT-CANH, dòng khí A-DONG-KHI và hạt áp suất A-AP-SUAT dùng CHUNG ô x 6, y 36, w 78, h 22 để chồng khít nhau.
+assets:
+  - {id: A-DUONG-BANG, kind: scene, description: 'Sân bay khung dọc nhìn ngang: trời xanh trong chiếm 64% phía trên (đậm ở đỉnh, nhạt dần xuống chân trời), vài đám mây trắng mỏng, dãy đồi xa xanh xám ở chân trời (64%), thảm cỏ xanh, đường băng xám chạy ngang hết khung ở 66–72% chiều cao với vạch trắng đứt quãng ở giữa (lớp riêng để chạy), đèn biên đường băng vàng nhỏ, cỏ xanh đậm dưới cùng', colors: ['#1F7FC4', '#3FA7E0', '#4A98D6', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#8C8C94', '#5E5E66', '#FFFFFF', '#FFC907']}
+  - {id: A-BAU-TROI, kind: scene, description: 'Bầu trời cao khung dọc: xanh đậm ở đỉnh nhạt dần, nhiều đám mây trắng ở các độ cao khác nhau (mây xa nhỏ mờ, mây gần to), dải mây bông và đồi xa rất nhỏ ở 8% dưới cùng để gợi độ cao', colors: ['#1F7FC4', '#3FA7E0', '#4A98D6', '#8AA6CF', '#FFFFFF', '#5B7DB1']}
+  - {id: A-MAY-BAY, kind: illustration, description: 'Máy bay chở khách thân rộng nhìn ngang, mũi quay sang phải, đứng ngang (bánh hạ): thân trắng dài, dãy cửa sổ xanh, cánh xuôi nhìn nghiêng, hai động cơ treo dưới cánh, đuôi đứng xanh dương — không logo, không chữ hãng; bóng đổ nhẹ dưới bánh', colors: ['#FFFFFF', '#0078E0', '#0B3D91', '#5E270E']}
+  - {id: A-MAY-BAY-NGOC, kind: illustration, description: 'Cùng chiếc máy bay A-MAY-BAY nhưng ngóc mũi lên khoảng 12 độ, bánh vừa rời đất (đang cất cánh), có vệt gió trắng mảnh phía sau', colors: ['#FFFFFF', '#0078E0', '#0B3D91']}
+  - {id: A-MAT-CAT-CANH, kind: diagram, description: 'Mặt cắt cánh máy bay (airfoil) lớn ở giữa: mép trước tròn dày, mép sau mỏng nhọn, mặt trên cong hơn mặt dưới, cả cánh chếch lên khoảng 6 độ; màu trắng có viền vàng; một vạch đứt trắng mờ chỉ hướng dây cung; ba mũi tên gió trắng mảnh nằm ngang ở bên trái (luồng gió tới)', colors: ['#FFFFFF', '#FFC907', '#5E270E']}
+  - {id: A-DONG-KHI, kind: diagram, description: 'Các đường dòng khí xanh dương nhạt chạy từ trái sang, ôm sát mặt trên và mặt dưới cánh rồi cùng chúc xuống phía sau mép sau cánh (khí bị bẻ xuống); có chấm sáng chạy dọc đường để thấy khí đang chảy; khớp đúng hình cánh A-MAT-CAT-CANH khi chồng cùng ô', colors: ['#0078E0', '#FFFFFF']}
+  - {id: A-KHI-XUONG, kind: diagram, description: 'Mũi tên lớn màu xanh dương viền trắng chỉ thẳng xuống — khối không khí bị cánh đẩy xuống', colors: ['#0078E0', '#FFFFFF']}
+  - {id: A-LUC-NANG, kind: diagram, description: 'Mũi tên lớn màu vàng viền trắng chỉ thẳng lên — lực nâng (không chữ trong hình)', colors: ['#FFC907', '#FFFFFF']}
+  - {id: A-AP-SUAT, kind: diagram, description: 'Các hạt khí quanh mặt cắt cánh: phía trên cánh là vệt dài mảnh chạy nhanh (thưa, kéo dài), phía dưới cánh là chấm ngắn chạy chậm; khớp hình cánh khi chồng cùng ô với A-MAT-CAT-CANH', colors: ['#FFFFFF', '#0078E0']}
+  - {id: A-MUI-TEN-EP, kind: diagram, description: 'Hàng 7 mũi tên vàng nhỏ cùng chỉ lên, xếp dưới mặt cánh — chênh áp suất ép cánh đi lên', colors: ['#FFC907']}
+  - {id: A-NANG-1X, kind: diagram, description: 'Cột so sánh trái: máy bay nhỏ nhìn ngang ở đáy, phía trên là mũi tên vàng chỉ lên NGẮN (1 phần) — tốc độ thường', colors: ['#FFFFFF', '#FFC907', '#0078E0']}
+  - {id: A-NANG-4X, kind: diagram, description: 'Cột so sánh phải: máy bay nhỏ giống A-NANG-1X có vệt gió phía sau (nhanh gấp đôi), phía trên là mũi tên vàng chỉ lên dài GẤP BỐN mũi tên bên trái, có 4 vạch chia', colors: ['#FFFFFF', '#FFC907', '#0078E0']}
+  - {id: A-DONG-HO, kind: icon, description: 'Đồng hồ tốc độ tròn: mặt xanh đậm, cung vạch chia trắng, phần cung cuối màu cam, kim vàng chỉ gần cuối cung (rất nhanh); không số trong hình', colors: ['#0B3D91', '#FFFFFF', '#FD8305', '#FFC907']}
+  - {id: A-MAY-BAY-TREN, kind: illustration, description: 'Máy bay nhìn từ trên xuống, mũi hướng lên trên: thân trắng, hai cánh xuôi lớn tô vàng trong suốt để nhấn diện tích cánh, bốn động cơ, đuôi ngang nhỏ; một ô vuông nhỏ viền trắng đánh dấu trên cánh phải', colors: ['#FFFFFF', '#FFC907', '#0078E0', '#5E270E']}
+  - {id: A-O-TA, kind: icon, description: 'Ô vuông viền vàng (một mét vuông cánh) phóng to, bên trong là quả tạ khối nâu gỗ có quai — gánh nặng của mỗi mét vuông; không chữ trong hình', colors: ['#FFC907', '#5E270E', '#FFFFFF']}
+  - {id: A-DONG-CO, kind: diagram, description: 'Động cơ phản lực nhìn ngang treo dưới một đoạn cánh, miệng hút gió bên phải, luồng khí phụt trắng chạy ra phía sau (sang trái) thành các vệt; quạt xoắn nhìn thấy ở miệng', colors: ['#FFFFFF', '#0078E0', '#0B3D91', '#5E270E']}
+  - {id: A-LUC-DAY, kind: diagram, description: 'Mũi tên ngang lớn màu cam viền trắng chỉ sang phải (về phía trước) — lực đẩy của động cơ', colors: ['#FD8305', '#FFFFFF']}
+  - {id: A-BON-LUC, kind: diagram, description: 'Máy bay nhỏ nhìn ngang mũi sang phải ở giữa, bốn mũi tên lực: vàng dài chỉ lên (nâng), nâu chỉ xuống ngắn hơn (trọng lượng), cam chỉ sang phải (đẩy), trắng mảnh chỉ sang trái (cản) — mũi tên nâng dài hơn mũi tên trọng lượng', colors: ['#FFFFFF', '#FFC907', '#5E270E', '#FD8305']}
+  - {id: A-NUT-DANG-KY, kind: ui, description: 'Nút bo tròn lớn màu vàng, chữ "ĐĂNG KÝ" màu tối đậm ở giữa, tự thiết kế — không dùng logo YouTube', colors: ['#FFC907', '#5E270E']}
+  - {id: A-KHI-THAC-MAC, kind: mascot, expression: tham-hoi, description: 'Khỉ chống cằm thắc mắc, có dấu hỏi xanh — nêu câu hỏi mở đầu', colors: ['#FFC907', '#5E270E', '#0078E0']}
+  - {id: A-KHI-NGAC-NHIEN, kind: mascot, expression: ngac-nhien, description: 'Khỉ ôm má ngạc nhiên, dấu chấm than cam — lúc biết động cơ không nâng máy bay', colors: ['#FFC907', '#5E270E', '#FD8305']}
+  - {id: A-KHI-VUI, kind: mascot, expression: vui-mung, description: 'Khỉ reo vui giơ tay — lúc tóm lại "nhấc bổng bốn trăm tấn"', colors: ['#FFC907', '#5E270E', '#FD8305']}
+  - {id: A-KHI-LOGO, kind: mascot, expression: logo, description: 'Logo tròn Khỉ Khám Phá có bảng tên gỗ — cảnh kết', colors: ['#FFC907', '#5E270E', '#0078E0', '#669F2D']}
+shots:
+  - id: S01-00-a
+    segment: S01-00
+    thumbnail: true
+    span: [0, 1]
+    purpose: 'Ảnh bìa — nêu thẳng câu hỏi trên cảnh máy bay đang cất cánh, cũng là ảnh bìa Shorts/TikTok'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, asset: A-DUONG-BANG, box: {x: 0, y: 0, w: 100, h: 100}}
+      - {id: e2, text: "Máy bay\n400 tấn\nsao bay được?", style: title, font_px: 84, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 21}}
+      - {id: e4, asset: A-MAY-BAY-NGOC, box: {x: 6, y: 34, w: 70, h: 22}}
+      - {id: e3, asset: A-KHI-THAC-MAC, box: {x: 56, y: 57, w: 28, h: 15.75}}
+    sfx:
+      - {name: whoosh nhẹ, target: e2, event: enter}
+    notes: 'Khung tĩnh, mọi phần tử hiện đủ ngay khung 0 để làm ảnh bìa. Máy bay ngóc mũi đang rời đường băng giữa trời xanh; Khỉ thắc mắc ở cỏ góc phải dưới, ngước nhìn máy bay. Tiếng whoosh nhẹ ở khung 0 để móc người lướt.'
+  - id: S01-01-a
+    segment: S01-01
+    span: [0, 0.57]
+    purpose: 'Cho thấy cái nặng — máy bay chở khách cỡ lớn nặng tới bốn trăm tấn'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-DUONG-BANG, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, asset: A-MAY-BAY, box: {x: 6, y: 51, w: 70, h: 15.5}, enter: {anim: slide_right, at: 0, dur_s: 0.6, ease: ease_out}}
+      - {id: e3, text: '400 tấn', style: number, font_px: 120, color: '#FFC907', box: {x: 9, y: 21, w: 66, h: 10}, enter: {anim: pop, at: 0.68, dur_s: 0.4, ease: back_out}}
+    sfx:
+      - {name: pop, target: e3, event: enter}
+    notes: 'Máy bay lăn vào từ trái, bánh chạm đường băng (đường băng ở 66–72% của cảnh). Con số "400 tấn" to, bật lên phía trên thân đúng lúc đọc "bốn trăm tấn".'
+  - id: S01-01-b
+    segment: S01-01
+    span: [0.57, 1]
+    purpose: 'Nghịch lý — nặng như vậy mà vẫn bay lên được'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, asset: A-DUONG-BANG, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, asset: A-MAY-BAY-NGOC, box: {x: 6, y: 34, w: 70, h: 22}, enter: {anim: slide_up, at: 0, dur_s: 0.8, ease: ease_out}}
+      - {id: e5, text: '400 tấn', style: number, font_px: 120, color: '#FFC907', box: {x: 9, y: 21, w: 66, h: 10}}
+      - {id: e3, text: 'Vì sao vậy?', style: label, font_px: 72, color: '#FFC907', box: {x: 7, y: 12, w: 60, h: 6.5}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e4, asset: A-KHI-THAC-MAC, box: {x: 56, y: 57, w: 28, h: 15.75}, enter: {anim: pop, at: 0.68, dur_s: 0.4, ease: back_out}}
+    notes: 'Cùng góc nhìn: máy bay ngóc mũi, bánh rời đường băng, bay lên. Khỉ thắc mắc bật ở góc phải dưới đúng "Vì sao vậy?" (lần phản ứng 1).'
+  - id: S02-01-a
+    segment: S02-01
+    span: [0, 1]
+    purpose: 'Bí mật ở đôi cánh — mặt cắt cánh hơi cong và chếch lên so với luồng gió'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: zoom_through
+    elements:
+      - {id: e1, text: 'cánh cong, chếch lên', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.33, dur_s: 0.3}}
+      - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}, enter: {anim: scale_in, at: 0, dur_s: 0.6, ease: back_out}}
+    notes: 'Phóng xuyên vào cánh máy bay rồi hiện mặt cắt cánh lớn giữa khung. Mép trước tròn ở trái, mép sau nhọn ở phải, cánh chếch lên ~6°; ba mũi tên gió mảnh từ trái tới.'
+  - id: S02-02-a
+    segment: S02-02
+    span: [0, 1]
+    purpose: 'Khi máy bay lao nhanh, cánh bẻ luồng không khí đi xuống'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, text: 'cánh cong, chếch lên', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}}
+      - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e3, asset: A-DONG-KHI, box: {x: 6, y: 36, w: 78, h: 22}, enter: {anim: draw, at: 0.3, dur_s: 0.8, ease: ease_in_out}}
+      - {id: e4, asset: A-KHI-XUONG, box: {x: 58, y: 57, w: 16, h: 17}, enter: {anim: slide_down, at: 0.72, dur_s: 0.4, ease: ease_out}}
+    sfx:
+      - {name: whoosh nhẹ, target: e3, event: enter}
+    notes: 'Đường dòng khí vẽ dần từ trái sang ôm quanh cánh rồi chúc xuống sau mép sau (đúng "cánh bẻ"); mũi tên xanh lớn chỉ xuống trượt vào dưới mép sau cánh đúng "đi xuống".'
+  - id: S02-03-a
+    segment: S02-03
+    span: [0, 1]
+    purpose: 'Cánh đẩy khí xuống thì khí đẩy cánh lên — đó là lực nâng'
+    background: '#0B3D91'
+    focal: e5
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e3, asset: A-DONG-KHI, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e4, asset: A-KHI-XUONG, box: {x: 58, y: 57, w: 16, h: 17}, loop: {anim: bob, period_s: 1.6}}
+      - {id: e5, asset: A-LUC-NANG, box: {x: 26, y: 13, w: 16, h: 22}, enter: {anim: grow, at: 0.5, dur_s: 0.5, ease: back_out}}
+      - {id: e6, text: 'lực nâng', style: label, font_px: 72, color: '#FFC907', box: {x: 45, y: 20, w: 38, h: 6.5}, enter: {anim: pop, at: 0.5, dur_s: 0.4, ease: back_out}}
+    sfx:
+      - {name: pop, target: e5, event: enter}
+    notes: 'Mũi tên vàng mọc lên từ giữa cánh đúng "đẩy ngược cánh lên", đối xứng với mũi tên xanh chỉ xuống sau cánh (cặp lực ngược chiều). Nhãn "lực nâng" bật bên phải mũi tên đúng "Đó là lực nâng". Bỏ nhãn trên cùng để mũi tên có chỗ.'
+  - id: S03-01-a
+    segment: S03-01
+    span: [0, 1]
+    purpose: 'Cùng lúc, khí trên cánh chạy nhanh hơn — áp suất trên thấp hơn dưới'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e3, asset: A-AP-SUAT, box: {x: 6, y: 36, w: 78, h: 22}, enter: {anim: fade, at: 0.1, dur_s: 0.5}}
+      - {id: e4, text: 'áp suất thấp', style: label, font_px: 56, color: '#FFC907', box: {x: 43, y: 28, w: 41, h: 6}, enter: {anim: fade, at: 0.58, dur_s: 0.3}}
+      - {id: e5, text: 'áp suất cao', style: label, font_px: 64, color: '#FFFFFF', box: {x: 18, y: 67, w: 54, h: 6}, enter: {anim: fade, at: 0.8, dur_s: 0.3}}
+    notes: 'Chuyển mờ sang cách nhìn thứ hai: cùng mặt cắt cánh, vệt khí trên chạy nhanh (dài), chấm dưới chạy chậm. Nhãn "áp suất thấp" trên cánh, "áp suất cao" dưới cánh theo đúng thứ tự lời.'
+  - id: S03-02-a
+    segment: S03-02
+    span: [0, 1]
+    purpose: 'Chênh áp suất ép cánh lên — hai cách nhìn, cùng một lực nâng'
+    background: '#0B3D91'
+    focal: e7
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e3, asset: A-AP-SUAT, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e4, text: 'áp suất thấp', style: label, font_px: 56, color: '#FFC907', box: {x: 43, y: 28, w: 41, h: 6}}
+      - {id: e5, text: 'áp suất cao', style: label, font_px: 64, color: '#FFFFFF', box: {x: 18, y: 67, w: 54, h: 6}}
+      - {id: e6, asset: A-MUI-TEN-EP, box: {x: 12, y: 58, w: 66, h: 8}, enter: {anim: grow, at: 0.08, dur_s: 0.5, ease: ease_out}}
+      - {id: e7, asset: A-LUC-NANG, box: {x: 26, y: 13, w: 16, h: 22}, enter: {anim: grow, at: 0.72, dur_s: 0.5, ease: back_out}}
+      - {id: e8, text: "cùng một\nlực nâng", style: label, font_px: 64, color: '#FFC907', box: {x: 45, y: 16, w: 38, h: 10}, enter: {anim: fade, at: 0.55, dur_s: 0.3}}
+    notes: 'Hàng mũi tên vàng nhỏ mọc từ dưới ép lên mặt cánh (thay nhãn "áp suất cao"); rồi mũi tên lực nâng quen thuộc của S02-03 mọc lại đúng chỗ cũ, cho thấy hai cách nhìn là một lực. Nhãn "áp suất thấp" chuyển trái để nhường chỗ cho mũi tên.'
+  - id: S03-03-a
+    segment: S03-03
+    span: [0, 1]
+    purpose: 'Giữ hình lực nâng để ý kịp ngấm'
+    background: '#0B3D91'
+    focal: e7
+    camera: {move: zoom_in, amount: 0.04}
+    transition_in: cut
+    elements:
+      - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e3, asset: A-AP-SUAT, box: {x: 6, y: 36, w: 78, h: 22}}
+      - {id: e4, text: 'áp suất thấp', style: label, font_px: 56, color: '#FFC907', box: {x: 43, y: 28, w: 41, h: 6}}
+      - {id: e5, text: 'áp suất cao', style: label, font_px: 64, color: '#FFFFFF', box: {x: 18, y: 67, w: 54, h: 6}}
+      - {id: e6, asset: A-MUI-TEN-EP, box: {x: 12, y: 58, w: 66, h: 8}}
+      - {id: e7, asset: A-LUC-NANG, box: {x: 26, y: 13, w: 16, h: 22}, loop: {anim: pulse, period_s: 1.2}}
+      - {id: e8, text: "cùng một\nlực nâng", style: label, font_px: 64, color: '#FFC907', box: {x: 45, y: 16, w: 38, h: 10}}
+    notes: 'Khoảng lặng 0,6 giây: camera tiến rất nhẹ, mũi tên lực nâng đập nhẹ.'
+  - id: S04-01-a
+    segment: S04-01
+    span: [0, 1]
+    purpose: 'Lực nâng tăng rất nhanh theo tốc độ — nhanh gấp đôi, nâng gấp bốn'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: 'nhanh x2, nâng x4', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.35, dur_s: 0.3}}
+      - {id: e2, asset: A-NANG-1X, box: {x: 10, y: 22, w: 30, h: 45}, enter: {anim: grow, at: 0.05, dur_s: 0.5, ease: ease_out}}
+      - {id: e3, asset: A-NANG-4X, box: {x: 48, y: 22, w: 30, h: 45}, enter: {anim: grow, at: 0.45, dur_s: 0.6, ease: back_out}}
+      - {id: e4, text: 'tốc độ x1', style: label, font_px: 48, color: '#FFFFFF', box: {x: 8, y: 68.5, w: 34, h: 5}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e5, text: 'tốc độ x2', style: label, font_px: 48, color: '#FFFFFF', box: {x: 46, y: 68.5, w: 34, h: 5}, enter: {anim: fade, at: 0.45, dur_s: 0.3}}
+    notes: 'Hai cột đứng cạnh nhau: trái máy bay nhỏ + mũi tên vàng ngắn, phải máy bay có vệt gió + mũi tên dài gấp bốn (có 4 vạch). Cột phải mọc lên đúng "Nhanh gấp đôi, lực nâng gấp bốn".'
+  - id: S04-02-a
+    segment: S04-02
+    span: [0, 1]
+    purpose: 'Vì thế máy bay phải chạy đà tới khoảng 300 km/h mới cất cánh'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-DUONG-BANG, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, asset: A-MAY-BAY, box: {x: 6, y: 51, w: 70, h: 15.5}, enter: {anim: slide_right, at: 0, dur_s: 0.7, ease: ease_out}}
+      - {id: e3, asset: A-DONG-HO, box: {x: 56, y: 13, w: 26, h: 14.6}, enter: {anim: pop, at: 0.3, dur_s: 0.4, ease: back_out}}
+      - {id: e4, text: '~300 km/h', style: number, font_px: 72, color: '#FFC907', box: {x: 38, y: 29, w: 46, h: 6.5}, enter: {anim: pop, at: 0.52, dur_s: 0.4, ease: back_out}}
+    sfx:
+      - {name: whoosh nhẹ, target: e2, event: enter}
+    notes: 'Máy bay lao vào từ trái trên đường băng; vạch giữa đường băng chạy liên tục sang trái (chuyển động lớp của cảnh) để thấy đang chạy đà. Đồng hồ tốc độ góc phải trên, kim gần cuối cung; số "~300 km/h" bật đúng "ba trăm".'
+  - id: S04-03-a
+    segment: S04-03
+    span: [0, 1]
+    purpose: 'Cánh rộng hơn 500 m² — mỗi mét vuông gánh hơn 700 kg'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: 'cánh hơn 500 m²', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.15, dur_s: 0.3}}
+      - {id: e2, asset: A-MAY-BAY-TREN, box: {x: 8, y: 19, w: 76, h: 34}, enter: {anim: scale_in, at: 0, dur_s: 0.5, ease: back_out}}
+      - {id: e3, asset: A-O-TA, box: {x: 31, y: 54, w: 26, h: 11.7}, enter: {anim: drop, at: 0.38, dur_s: 0.4, ease: ease_in}}
+      - {id: e4, text: '1 m² gánh 700 kg', style: label, font_px: 64, color: '#FFFFFF', box: {x: 7, y: 67, w: 76, h: 6}, enter: {anim: fade, at: 0.38, dur_s: 0.3}}
+    notes: 'Máy bay nhìn từ trên, cánh tô vàng nhấn diện tích. Ô một mét vuông với quả tạ rơi xuống dưới máy bay đúng "mỗi mét vuông gánh"; nhãn "1 m² gánh 700 kg" ngay sau.'
+  - id: S05-01-a
+    segment: S05-01
+    span: [0, 1]
+    purpose: 'Động cơ không nâng máy bay — chỉ đẩy nó lao tới cho đủ nhanh'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: 'động cơ chỉ đẩy tới', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.3, dur_s: 0.3}}
+      - {id: e2, asset: A-DONG-CO, box: {x: 6, y: 25, w: 54, h: 20}, enter: {anim: scale_in, at: 0, dur_s: 0.5, ease: back_out}}
+      - {id: e3, asset: A-LUC-DAY, box: {x: 60, y: 30, w: 24, h: 10.1}, enter: {anim: slide_left, at: 0.6, dur_s: 0.4, ease: ease_out}}
+      - {id: e4, asset: A-KHI-NGAC-NHIEN, box: {x: 30, y: 50, w: 36, h: 20.3}, enter: {anim: pop, at: 0.27, dur_s: 0.4, ease: back_out}}
+    notes: 'Động cơ dưới đoạn cánh, khí phụt chạy ra sau (trái). Khỉ ngạc nhiên bật ngay "Chúng không nâng máy bay" (lần phản ứng 2). Mũi tên cam nằm ngang chỉ về phía trước đúng "đẩy nó lao tới".'
+  - id: S05-02-a
+    segment: S05-02
+    span: [0, 1]
+    purpose: 'Tóm lại — cánh bẻ khí xuống, đủ nhanh và cánh đủ rộng thì nhấc được 400 tấn'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-BAU-TROI, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, asset: A-BON-LUC, box: {x: 10, y: 22, w: 64, h: 30}, enter: {anim: scale_in, at: 0.05, dur_s: 0.6, ease: back_out}}
+      - {id: e3, text: 'Cánh + tốc độ = bay!', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.3, dur_s: 0.3}}
+      - {id: e4, asset: A-KHI-VUI, box: {x: 44, y: 54, w: 38, h: 21.4}, enter: {anim: pop, at: 0.72, dur_s: 0.4, ease: back_out}, loop: {anim: bob, period_s: 1.2}}
+    sfx:
+      - {name: pop, target: e4, event: enter}
+    notes: 'Máy bay giữa trời với bốn mũi tên lực, mũi tên nâng dài hơn mũi tên trọng lượng. Khỉ reo vui bật đúng "nhấc bổng được bốn trăm tấn" (lần phản ứng 3).'
+  - id: S05-03-a
+    segment: S05-03
+    span: [0, 1]
+    purpose: 'Cảm ơn người xem và mời đăng ký kênh — logo kênh để nhớ tên'
+    background: '#0078E0'
+    focal: e1
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e4, asset: A-KHI-LOGO, box: {x: 17, y: 13, w: 50, h: 28.1}, enter: {anim: scale_in, at: 0, dur_s: 0.4, ease: back_out}}
+      - {id: e3, text: "Cảm ơn bạn\nđã xem!", style: title, font_px: 96, color: '#FFC907', box: {x: 7, y: 44, w: 76, h: 14.5}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e1, asset: A-NUT-DANG-KY, box: {x: 19, y: 62, w: 46, h: 9}, enter: {anim: pop, at: 0.35, dur_s: 0.4, ease: back_out}, loop: {anim: pulse, period_s: 1.2}}
+      # Nhãn nội dung AI (Luật Trí tuệ nhân tạo 134/2025/QH15): dòng nhỏ, không nổi bật, sát mép dưới khung (chủ dự án chọn 29/11/2026)
+      - {id: e5, text: 'Giọng đọc tạo bằng AI', style: label, font_px: 30, color: '#FFFFFF', box: {x: 7, y: 96, w: 76, h: 2.6}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+    sfx:
+      - {name: click, target: e1, event: enter}
