@@ -128,3 +128,41 @@ def test_import_rejects_kit_from_changed_script(kproj, tmp_path):
     z = _result_zip(tmp_path, ["S01-01_s1_t1.wav", "S01-01_s2_t1.wav", "S01-02_s1_t1.wav"])
     with pytest.raises(VoiceError, match="voice kit"):
         vk.import_results(kproj, z)
+
+
+def test_mac_script_discards_results_of_old_script(kproj, tmp_path):
+    """Giải nén bộ mới đè lên thư mục cũ: câu đã đổi lời phải đọc lại, câu giữ nguyên thì giữ; file của câu đã bỏ không vào zip."""
+    fake = tmp_path / "fake"
+    fake.mkdir()
+    (fake / "vieneu.py").write_text(FAKE_VIENEU, encoding="utf-8")
+    env = {"PYTHONPATH": str(fake), "PATH": "/usr/bin:/bin"}
+    work = tmp_path / "mac"
+    zipfile.ZipFile(vk.make_kit(kproj, takes=1)).extractall(work)
+    kq = work / "thu" / "ket_qua"
+    assert subprocess.run([sys.executable, str(work / "thu" / "tao_giong.py")], env=env).returncode == 0
+    keep = (kq / "S01-01_s1_t1.wav").stat().st_mtime_ns
+    old = (kq / "S01-02_s1_t1.wav").read_bytes()
+    s = kproj / "01_script" / "script.yaml"
+    s.write_text(s.read_text(encoding="utf-8").replace("Muối ở lại!", "Muối ở lại mãi mãi trong biển!")
+                 .replace("Vì sao vậy?", ""), encoding="utf-8")
+    zipfile.ZipFile(vk.make_kit(kproj, takes=1)).extractall(work)
+    assert subprocess.run([sys.executable, str(work / "thu" / "tao_giong.py")], env=env).returncode == 0
+    assert (kq / "S01-01_s1_t1.wav").stat().st_mtime_ns == keep          # lời không đổi → giữ
+    assert (kq / "S01-02_s1_t1.wav").read_bytes() != old                  # lời đổi → đọc lại
+    names = sorted(zipfile.ZipFile(work / "thu" / "thu_giong.zip").namelist())
+    assert names == ["ket_qua/S01-01_s1_t1.wav", "ket_qua/S01-02_s1_t1.wav"]   # S01-01_s2 đã bỏ
+
+
+def test_mac_script_without_marker_rereads_everything(kproj, tmp_path):
+    """Thư mục ket_qua từ bộ cũ (chưa có sổ ghi lời) → không tin file nào, đọc lại hết."""
+    fake = tmp_path / "fake"
+    fake.mkdir()
+    (fake / "vieneu.py").write_text(FAKE_VIENEU, encoding="utf-8")
+    env = {"PYTHONPATH": str(fake), "PATH": "/usr/bin:/bin"}
+    work = tmp_path / "mac"
+    zipfile.ZipFile(vk.make_kit(kproj, takes=1)).extractall(work)
+    kq = work / "thu" / "ket_qua"
+    kq.mkdir()
+    (kq / "S01-02_s1_t1.wav").write_bytes(b"x" * 5000)
+    assert subprocess.run([sys.executable, str(work / "thu" / "tao_giong.py")], env=env).returncode == 0
+    assert (kq / "S01-02_s1_t1.wav").read_bytes() != b"x" * 5000

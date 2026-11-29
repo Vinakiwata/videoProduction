@@ -60,10 +60,18 @@ def main():
     out.mkdir(exist_ok=True)
     only = {x.strip() for x in a.only.split(",")} if a.only else None
     sents = [s for s in d["sentences"] if not only or s["segment"] in only]
-    if only:
-        for s in sents:                                   # đọc lại: bỏ các lượt cũ của đoạn đó
-            for f in out.glob(f"{s['stem']}_t*.wav"):
+    # Sổ ghi lời đã đọc cho từng câu: giải nén bộ mới đè thư mục cũ thì câu đổi lời phải đọc lại.
+    # Không có sổ (thư mục từ bộ cũ) → không tin file nào.
+    so = out / "_loi_da_doc.json"
+    try:
+        da_doc = json.loads(so.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        da_doc = {}
+    for s in d["sentences"]:
+        if da_doc.get(s["stem"]) != s["text"] or (only and s["segment"] in only):
+            for f in out.glob(f"{s['stem']}_t*.wav"):     # lời đổi, hoặc đọc lại theo --only
                 f.unlink()
+            da_doc.pop(s["stem"], None)
     try:
         from vieneu import Vieneu
     except ImportError:
@@ -83,8 +91,11 @@ def main():
             tts.save(audio, str(tmp))
             tmp.replace(f)
             print(f"[{done}/{total}] {f.name}  {s['text'][:60]}", flush=True)
+        da_doc[s["stem"]] = s["text"]
+        so.write_text(json.dumps(da_doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    stems = {s["stem"] for s in d["sentences"]}
     files = sorted(out.glob("*_t*.wav"))
-    files = [f for f in files if not f.name.endswith(".tmp.wav")]
+    files = [f for f in files if not f.name.endswith(".tmp.wav") and f.name.rsplit("_t", 1)[0] in stems]
     res = HERE / f"{d['project']}_giong.zip"
     with zipfile.ZipFile(res, "w", zipfile.ZIP_DEFLATED) as z:
         for f in files:
@@ -127,6 +138,7 @@ Mở Terminal, vào thư mục VieNeu-TTS (macOS không có lệnh `python`, ch�
 
 - Mỗi câu đọc {takes} lượt; dây chuyền sẽ chọn lượt tốt nhất (tốc độ, cao độ đồng đều).
 - Bị ngắt giữa chừng thì chạy lại đúng lệnh trên — file đã có sẽ được bỏ qua.
+- Giải nén bộ mới đè lên thư mục cũ cũng được: câu nào đổi lời sẽ tự đọc lại, câu giữ nguyên thì giữ.
 - Chỉ đọc lại vài đoạn: thêm `--only S02-01,S04-03` vào cuối lệnh chạy.
 
 ## 3. Gửi lại
