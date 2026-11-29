@@ -18,6 +18,8 @@ Giữa hai công đoạn luôn có một **cổng kiểm duyệt theo checklist*
 | 10 | QC tổng | `10_final` | checklist ✅ · tool ✅ (`vp final build/lint`, skill `vp-qc-tong`) |
 | 11 | Đóng gói xuất bản | `11_package` | checklist ✅ · tool ✅ (`vp package init/build/lint`, skill `vp-dong-goi`) |
 
+**Sản phẩm hoàn chỉnh:** `python -m vp xuat projects/<dự án>` xuất gói đăng đã qua cổng `package` vào [`san_pham/`](san_pham/README.md) — mỗi video một file zip + ảnh bìa + info.json, kèm mục lục.
+
 ## Xem lại kết quả duyệt
 - Nhật ký mọi lần duyệt của một dự án: `projects/<dự án>/reviews/LOG.md`
 - Báo cáo chi tiết từng lần: `projects/<dự án>/reviews/<công đoạn>/<thời gian>/report.md`
