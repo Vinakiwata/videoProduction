@@ -18,6 +18,7 @@ brand:
     text: Giọng đọc tạo bằng AI
     font_px: 30
     where: bottom_edge
+  spectrum_colors: ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#3949AB', '#8E24AA']
   colors:
   - '#0078E0'
   - '#FFC907'
@@ -87,6 +88,7 @@ channel_ref: khi-kham-pha
 assumptions:
 - 'audience lấy theo hồ sơ kênh: "Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính"'
 - 'Chủ dự án chỉ đưa chủ đề (29/11/2026 08:05) → dùng mặc định kênh: Shorts dọc 9:16, ~55 giây (≤ 60 giây), YouTube Shorts + TikTok + Reels, không quảng cáo/tài trợ'
+- 'Bảng màu quang phổ của kênh (chủ dự án duyệt 29/11/2026) chép vào brand.spectrum_colors để vẽ lăng kính, sóng và tia màu'
 - '3 ý chính trong ~55 giây (≈ 15–20 giây mỗi ý, đúng nhịp Shorts): ánh nắng gồm nhiều màu → không khí tán xạ ánh xanh mạnh hơn (tán xạ Rayleigh) → vì sao không tím và vì sao hoàng hôn đỏ cam'
 constraints:
 - Chỉ dùng hình, nhạc, font tự tạo hoặc có giấy phép rõ ràng
