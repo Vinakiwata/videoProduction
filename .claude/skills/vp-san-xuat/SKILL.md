@@ -63,6 +63,10 @@ Mỗi công đoạn:
 - **Timeline** tự chừa đuôi 1 giây sau lời cuối. Phụ đề tự ngắt theo hơi đọc thật: ưu tiên sau dấu câu, không cắt giữa cụm.
 - **SFX** tự tổng hợp, mức giọng − 8 LU. Nếu chủ dự án thấy nhỏ trên loa điện thoại thì nâng `gain_db` trong `channels/khi-kham-pha/sfx.yaml`. Không nhạc nền trừ khi chủ dự án muốn.
 - **Cảnh thật** (`kind: scene`, màu tự nhiên) luôn là lớp dưới cùng. Khỉ phản ứng 2–3 lần ở điểm nhấn. Văn phong nghiêm túc vừa phải, thân thiện.
+- **Hình ánh sáng nhiều màu** (lăng kính, sóng, tia màu): đánh dấu `spectrum: true` trong storyboard → được dùng 7 màu quang phổ ở cả DSN-A06 và ANI-A03 (chủ dự án duyệt 29/11/2026).
+- **Vòng `flow` của storyboard trôi cả hình xuống**: sai với sóng ngang. Dùng chuyển động lớp `along` (chấm chạy dọc đường `data-flow`). Cảnh có `shimmer` phải khai motion theo lớp (mây bob, vệt nắng twinkle).
+- **Ghép thử bằng hình thật trước khi duyệt 06** (ảnh SVG đặt theo box storyboard, chụp bằng Chrome): bắt được hình bị viewBox cắt cạnh thẳng, dải màu bị dồn góc, chấm chìm trên nền tối.
+- **Sơ đồ nhiều tia** (tia trưa/chiều kết thúc ở một người quan sát): tính toạ độ điểm chung theo % khung rồi quy đổi vào từng ô để các hình khớp nhau.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 ## 4. Khi cổng trượt hoặc phải sửa ngược
