@@ -1,24 +1,26 @@
 # So phụ đề master với kịch bản
 
-Kết quả: **KHỚP** (18/18 mục khớp)
+Kết quả: **KHỚP** (20/20 mục khớp)
 
 | Đoạn | Kết quả | Kịch bản | Phụ đề |
 |---|---|---|---|
-| S01-01 | khớp | Ngày hai mươi lăm tháng mười một, nước Mỹ vừa cho phép SpaceX phóng tới một triệu vệ tinh lên quỹ đạo. | Ngày hai mươi lăm tháng mười một, nước Mỹ vừa cho phép SpaceX phóng tới một triệu vệ tinh lên quỹ đạo. |
-| S01-02 | khớp | Không phải để phát internet, mà để làm trung tâm dữ liệu cho trí tuệ nhân tạo. Nghe như phim viễn tưởng, đúng không? | Không phải để phát internet, mà để làm trung tâm dữ liệu cho trí tuệ nhân tạo. Nghe như phim viễn tưởng, đúng không? |
-| S02-01 | khớp | Một triệu nhiều cỡ nào? Hiện cả thế giới mới có khoảng mười bảy nghìn vệ tinh trên quỹ đạo. | Một triệu nhiều cỡ nào? Hiện cả thế giới mới có khoảng mười bảy nghìn vệ tinh trên quỹ đạo. |
-| S02-02 | khớp | Một triệu là gấp gần sáu mươi lần tất cả vệ tinh đang bay, cộng lại. | Một triệu là gấp gần sáu mươi lần tất cả vệ tinh đang bay, cộng lại. |
-| S02-04 | khớp | Chúng mang tên Starmind, bay ở độ cao từ năm trăm đến khoảng một nghìn ki lô mét. | Chúng mang tên Starmind, bay ở độ cao từ năm trăm đến khoảng một nghìn ki lô mét. |
-| S03-01 | khớp | Trung tâm dữ liệu là những nhà kho đầy máy tính, nơi trí tuệ nhân tạo chạy mỗi khi bạn đặt câu hỏi. | Trung tâm dữ liệu là những nhà kho đầy máy tính, nơi trí tuệ nhân tạo chạy mỗi khi bạn đặt câu hỏi. |
-| S03-02 | khớp | Chúng ngốn rất nhiều điện, và cần rất nhiều nước để làm mát. | Chúng ngốn rất nhiều điện, và cần rất nhiều nước để làm mát. |
-| S03-03 | khớp | Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng, không mây, không ban đêm. | Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng, không mây, không ban đêm. |
-| S03-04 | khớp | Mỗi vệ tinh mang khoảng một trăm bảy mươi lăm ki lô oát máy tính, và nói chuyện với nhau bằng tia la de. | Mỗi vệ tinh mang khoảng một trăm bảy mươi lăm ki lô oát máy tính, và nói chuyện với nhau bằng tia la de. |
-| S04-01 | khớp | Nhưng có một cái bẫy. Ngoài vũ trụ không hề lạnh như ta tưởng. | Nhưng có một cái bẫy. Ngoài vũ trụ không hề lạnh như ta tưởng. |
-| S04-02 | khớp | Chân không không có không khí hay nước để mang nhiệt đi. Máy tính chỉ có thể toả nhiệt thành bức xạ, qua những tấm tản nhiệt rất lớn. | Chân không không có không khí hay nước để mang nhiệt đi. Máy tính chỉ có thể toả nhiệt thành bức xạ, qua những tấm tản nhiệt rất lớn. |
-| S04-03 | khớp | Ước tính, chỉ một mê ga oát máy tính đã cần khoảng một nghìn sáu trăm mét vuông tản nhiệt, rộng gần bằng bốn sân bóng rổ. | Ước tính, chỉ một mê ga oát máy tính đã cần khoảng một nghìn sáu trăm mét vuông tản nhiệt, rộng gần bằng bốn sân bóng rổ. |
-| S04-04 | khớp | Rồi còn chuyện va chạm. Một nhà thiên văn ước tính số lần vệ tinh bay sát nhau có thể tăng tới mười nghìn lần. | Rồi còn chuyện va chạm. Một nhà thiên văn ước tính số lần vệ tinh bay sát nhau có thể tăng tới mười nghìn lần. |
-| S04-05 | khớp | Amazon, Viasat và Hội Thiên văn học Mỹ đã phản đối. Kế hoạch xử lý vệ tinh hết hạn ở trên sáu trăm ki lô mét cũng chưa được duyệt. | Amazon, Viasat và Hội Thiên văn học Mỹ đã phản đối. Kế hoạch xử lý vệ tinh hết hạn ở trên sáu trăm ki lô mét cũng chưa được duyệt. |
-| S05-01 | khớp | Giấy phép cũng có hạn. Vệ tinh đầu tiên phải lên quỹ đạo trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi. | Giấy phép cũng có hạn. Vệ tinh đầu tiên phải lên quỹ đạo trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi. |
-| S05-02 | khớp | Đây mới là giấy phép có điều kiện, chưa có nghĩa là làm được. Giá phóng, tiền mua chip và bài toán làm mát vẫn còn bỏ ngỏ. | Đây mới là giấy phép có điều kiện, chưa có nghĩa là làm được. Giá phóng, tiền mua chip và bài toán làm mát vẫn còn bỏ ngỏ. |
-| S06-01 | khớp | Một triệu máy tính bay quanh Trái Đất, chạy bằng nắng. Bạn nghĩ ý tưởng này sẽ thành công không? Bình luận cho Khỉ biết nhé! | Một triệu máy tính bay quanh Trái Đất, chạy bằng nắng. Bạn nghĩ ý tưởng này sẽ thành công không? Bình luận cho Khỉ biết nhé! |
+| S01-01 | khớp | Để trí tuệ nhân tạo thông minh hơn, có người định đưa cả trung tâm dữ liệu lên vũ trụ. | Để trí tuệ nhân tạo thông minh hơn, có người định đưa cả trung tâm dữ liệu lên vũ trụ. |
+| S01-02 | khớp | Và ngày hai mươi lăm tháng mười một, nước Mỹ đã bật đèn xanh. Ủy ban Truyền thông Liên bang cho phép SpaceX phóng tới một triệu vệ tinh. | Và ngày hai mươi lăm tháng mười một, nước Mỹ đã bật đèn xanh. Ủy ban Truyền thông Liên bang cho phép SpaceX phóng tới một triệu vệ tinh. |
+| S01-03 | khớp | Nhưng có một chuyện nghe thì dễ, mà lại là bài toán khó nhất. Khỉ để dành đến cuối nhé. | Nhưng có một chuyện nghe thì dễ, mà lại là bài toán khó nhất. Khỉ để dành đến cuối nhé. |
+| S02-01 | khớp | Một triệu lớn cỡ nào? Starlink, mạng internet vệ tinh lớn nhất hiện nay, có khoảng mười nghìn vệ tinh. | Một triệu lớn cỡ nào? Starlink, mạng internet vệ tinh lớn nhất hiện nay, có khoảng mười nghìn vệ tinh. |
+| S02-02 | khớp | Một triệu là gấp một trăm lần. | Một triệu là gấp một trăm lần. |
+| S02-04 | khớp | Mỗi vệ tinh dùng khoảng một trăm bảy mươi lăm ki lô oát điện. Nhân với một triệu, là gấp đôi tất cả nhà máy điện của Việt Nam cộng lại. | Mỗi vệ tinh dùng khoảng một trăm bảy mươi lăm ki lô oát điện. Nhân với một triệu, là gấp đôi tất cả nhà máy điện của Việt Nam cộng lại. |
+| S03-01 | khớp | Vì sao phải lên tận vũ trụ? Vì trí tuệ nhân tạo rất đói điện. | Vì sao phải lên tận vũ trụ? Vì trí tuệ nhân tạo rất đói điện. |
+| S03-02 | khớp | Một trung tâm dữ liệu cho trí tuệ nhân tạo dùng điện bằng cả trăm nghìn hộ gia đình, lại cần rất nhiều nước để làm mát. | Một trung tâm dữ liệu cho trí tuệ nhân tạo dùng điện bằng cả trăm nghìn hộ gia đình, lại cần rất nhiều nước để làm mát. |
+| S03-03 | khớp | Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng. | Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng. |
+| S03-04 | khớp | Nghe như viễn tưởng? Năm ngoái, một vệ tinh nhỏ đã chạy trí tuệ nhân tạo ngay trên quỹ đạo, và gửi về câu chào: Xin chào, người Trái Đất! | Nghe như viễn tưởng? Năm ngoái, một vệ tinh nhỏ đã chạy trí tuệ nhân tạo ngay trên quỹ đạo, và gửi về câu chào: Xin chào, người Trái Đất! |
+| S04-01 | khớp | Giờ là bài toán khó nhất. Vũ trụ lạnh lắm, chắc làm mát dễ lắm, đúng không? | Giờ là bài toán khó nhất. Vũ trụ lạnh lắm, chắc làm mát dễ lắm, đúng không? |
+| S04-02 | khớp | Sai! Ngoài đó là chân không, không có không khí hay nước để mang nhiệt đi. | Sai! Ngoài đó là chân không, không có không khí hay nước để mang nhiệt đi. |
+| S04-03 | khớp | Giống như cái phích giữ nước nóng cả ngày, nhờ lớp chân không bên trong. | Giống như cái phích giữ nước nóng cả ngày, nhờ lớp chân không bên trong. |
+| S04-04 | khớp | Máy tính chỉ còn cách toả nhiệt thành bức xạ, qua những tấm tản nhiệt rất lớn. Một mê ga oát cần khoảng một nghìn sáu trăm mét vuông, gần bằng bốn sân bóng rổ. | Máy tính chỉ còn cách toả nhiệt thành bức xạ, qua những tấm tản nhiệt rất lớn. Một mê ga oát cần khoảng một nghìn sáu trăm mét vuông, gần bằng bốn sân bóng rổ. |
+| S05-01 | khớp | Rồi còn va chạm. Một nhà thiên văn ước tính số lần vệ tinh bay sát nhau có thể tăng tới mười nghìn lần. | Rồi còn va chạm. Một nhà thiên văn ước tính số lần vệ tinh bay sát nhau có thể tăng tới mười nghìn lần. |
+| S05-02 | khớp | Amazon, Viasat và Hội Thiên văn học Mỹ đều phản đối. Amazon còn chê đây là tham vọng, chưa phải kế hoạch thật. | Amazon, Viasat và Hội Thiên văn học Mỹ đều phản đối. Amazon còn chê đây là tham vọng, chưa phải kế hoạch thật. |
+| S05-03 | khớp | Vì thế giấy phép có điều kiện. Vệ tinh đầu tiên phải bay trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi. | Vì thế giấy phép có điều kiện. Vệ tinh đầu tiên phải bay trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi. |
+| S05-04 | khớp | Kế hoạch xử lý vệ tinh hết hạn cũng chưa được duyệt. | Kế hoạch xử lý vệ tinh hết hạn cũng chưa được duyệt. |
+| S06-01 | khớp | Một triệu máy tính chạy bằng nắng, hay chỉ là giấc mơ quá lớn? Bạn đứng về phía SpaceX hay Amazon? Bình luận cho Khỉ biết nhé! | Một triệu máy tính chạy bằng nắng, hay chỉ là giấc mơ quá lớn? Bạn đứng về phía SpaceX hay Amazon? Bình luận cho Khỉ biết nhé! |
 | S06-02 | khớp | Theo dõi kênh để Khỉ cập nhật cùng bạn những tin vũ trụ nóng nhất nhé! | Theo dõi kênh để Khỉ cập nhật cùng bạn những tin vũ trụ nóng nhất nhé! |
