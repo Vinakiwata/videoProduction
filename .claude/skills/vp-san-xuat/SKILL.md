@@ -21,7 +21,7 @@ Trả lời tiếng Việt, ngắn gọn. Ở điểm cần chủ dự án, nói
 | # | Công đoạn | Skill | Lệnh chính | Điểm dừng chờ chủ dự án |
 |---|---|---|---|---|
 | 0 | Brief | `vp-brief` | `vp brief new projects/<slug> --channel khi-kham-pha --title "…"` | Duyệt brief (mục tiêu, khán giả, độ dài, nền tảng) |
-| 1 | Kịch bản | `vp-kich-ban` | `vp script import / estimate / view / lint` | **Duyệt lời đọc** (gửi `script.md`). Tra nguồn web, ghi `sources` |
+| 1 | Kịch bản | `vp-kich-ban` | `vp script import / estimate / view / lint` | — (chủ dự án dặn 29/11/2026: không cần hỏi; qua cổng `script` là đi tiếp, gửi `script.md` kèm báo cáo cuối). Tra nguồn web, ghi `sources` |
 | 2 | Storyboard | `vp-thiet-ke` | `vp design init / preview / lint` | Xem `storyboard.png`: bố cục, ảnh bìa 1 giây đầu, màn kết |
 | 3 | Animatic | `vp-animatic` | `vp animatic build` | — |
 | 4 | Giọng đọc | `vp-giong-doc` | `vp voice kit` → (Mac) → `vp voice nhap` → `vp voice synth --engine recording --takes 3 --source-name vieneu-mac` | **Gửi bộ giọng** zip; chờ chủ dự án gửi lại `<slug>_giong.zip`; **chủ dự án nghe** giọng đã xử lý |
