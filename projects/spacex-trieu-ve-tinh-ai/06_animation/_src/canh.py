@@ -51,7 +51,7 @@ MOTION = {"A-VU-TRU": [{"layer": "twinkle", "recipe": "twinkle", "lo": 0.35, "hi
 # Ảnh bìa (29/11/2026, làm lại theo góp ý 'thumbnail quá xấu'): một bức tranh hoàn chỉnh —
 # Trái Đất khổng lồ nhìn từ quỹ đạo ở nửa dưới, viền khí quyển sáng, Mặt Trời lóe ở mép;
 # những 'dòng sông ánh sáng' vệ tinh uốn theo đường chân trời; một vệ tinh lớn tiền cảnh;
-# chữ '1 TRIỆU' khổng lồ viền đậm + 'VỆ TINH AI?!' + nhãn TIN NÓNG (chữ vẽ trong hình, font nhận diện).
+# chữ '1 TRIỆU' khổng lồ viền đậm + 'VỆ TINH AI?!' (bỏ nhãn TIN NÓNG theo yêu cầu chủ dự án) (chữ vẽ trong hình, font nhận diện).
 # =====================================================================
 FONT = "Be Vietnam Pro, DejaVu Sans, sans-serif"
 OCEAN, OCEAN_D, SKYB, PALE = "#1F7FC4", "#145A9E", "#3FA7E0", "#8AA6CF"
@@ -118,10 +118,7 @@ S["A-ANH-BIA"] = svg("0 0 540 960",
     g("glints", *[f'<path d="M{x} {y - s} L{x + s * 0.2} {y - s * 0.2} L{x + s} {y} L{x + s * 0.2} {y + s * 0.2} L{x} {y + s} L{x - s * 0.2} {y + s * 0.2} L{x - s} {y} L{x - s * 0.2} {y - s * 0.2}Z" fill="{W}"/>'
                   for x, y, s in ((210, 470, 9), (430, 520, 7), (120, 430, 6), (330, 560, 8))]),
     g("title",
-      f'<text x="243" y="252" font-family="{FONT}" font-size="86" font-weight="800" text-anchor="middle" fill="{NIGHT}" fill-opacity="0.6" transform="translate(4 5)">1 TRIỆU</text>',
-      f'<text x="243" y="252" font-family="{FONT}" font-size="86" font-weight="800" text-anchor="middle" fill="{Y}" stroke="{NIGHT}" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1 TRIỆU</text>',
-      f'<text x="243" y="312" font-family="{FONT}" font-size="46" font-weight="800" text-anchor="middle" fill="{W}" stroke="{NIGHT}" stroke-width="7" paint-order="stroke" stroke-linejoin="round">VỆ TINH AI?!</text>'),
-    g("badge", f'<rect x="168" y="120" width="150" height="40" rx="20" fill="{ORANGE}" stroke="{W}" stroke-width="3"/>',
-      f'<circle cx="192" cy="140" r="7" fill="{W}"/>',
-      f'<text x="258" y="149" font-family="{FONT}" font-size="24" font-weight="800" text-anchor="middle" fill="{W}">TIN NÓNG</text>'))
-LAYERS["A-ANH-BIA"] = ["sky", "stars", "earth", "rim", "streams", "sun", "satellite", "glints", "title", "badge"]
+      f'<text x="243" y="226" font-family="{FONT}" font-size="86" font-weight="800" text-anchor="middle" fill="{NIGHT}" fill-opacity="0.6" transform="translate(4 5)">1 TRIỆU</text>',
+      f'<text x="243" y="226" font-family="{FONT}" font-size="86" font-weight="800" text-anchor="middle" fill="{Y}" stroke="{NIGHT}" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1 TRIỆU</text>',
+      f'<text x="243" y="288" font-family="{FONT}" font-size="46" font-weight="800" text-anchor="middle" fill="{W}" stroke="{NIGHT}" stroke-width="7" paint-order="stroke" stroke-linejoin="round">VỆ TINH AI?!</text>'))
+LAYERS["A-ANH-BIA"] = ["sky", "stars", "earth", "rim", "streams", "sun", "satellite", "glints", "title"]

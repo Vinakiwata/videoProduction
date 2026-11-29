@@ -12,7 +12,7 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:00.0 | S01-00 | 🔇 im lặng |  | Ảnh bìa (khung riêng 1 giây) — Trái Đất lớn trong đêm vũ trụ phủ một vành đai dày đặc chấm vệ tinh sáng, tên lửa đang phóng để lại vệt lửa; số khổng lồ '1 TRIỆU' và dòng 'VỆ TINH AI?!'; nhãn đỏ 'TIN NÓNG'; Khỉ ngạc nhiên; logo kênh ở góc; tiếng whoosh ở khung đầu | whoosh nhẹ | 1 |
+| 00:00.0 | S01-00 | 🔇 im lặng |  | Ảnh bìa (khung riêng 1 giây) — Trái Đất khổng lồ nhìn từ quỹ đạo, những dòng sông ánh sáng vệ tinh uốn theo chân trời, một vệ tinh lớn ở tiền cảnh; chữ khổng lồ '1 TRIỆU' và dòng 'VỆ TINH AI?!'; Khỉ ngạc nhiên; logo kênh ở góc; tiếng whoosh ở khung đầu | whoosh nhẹ | 1 |
 | 00:01.0 | S01-01 | 🎙️ giọng | Ngày hai mươi lăm tháng mười một, nước Mỹ vừa cho phép SpaceX phóng tới một triệu vệ tinh lên quỹ đạo. <sub>[SRC1, SRC3]</sub> | Con dấu 'ĐƯỢC PHÉP' đóng lên tờ giấy phép; ngày 25/11/2026; tên lửa (không logo) cất cánh, vệ tinh bung ra quanh Trái Đất | pop | 4.9 |
 | 00:05.9 | S01-02 | 🎙️ giọng | Không phải để phát internet, mà để làm trung tâm dữ liệu cho trí tuệ nhân tạo. Nghe như phim viễn tưởng, đúng không? <sub>[SRC1, SRC5]</sub> | Vệ tinh hiện biểu tượng sóng wifi bị gạch, đổi thành con chip AI phát sáng; Khỉ ngạc nhiên |  | 5.3 |
 

@@ -97,11 +97,6 @@ A["A-TEN-LUA"] = svg("0 0 200 400",
       f'<path d="M76 240 L48 300 L76 292Z" fill="{NV}"/><path d="M124 240 L152 300 L124 292Z" fill="{NV}"/>',
       f'<circle cx="100" cy="120" r="12" fill="{NV}"/><rect x="76" y="190" width="48" height="10" fill="{NV}" fill-opacity="0.4"/>'))
 
-# ---------- nhãn TIN NÓNG (420×200) ----------
-A["A-NHAN-NONG"] = svg("0 0 420 200",
-    g("ribbon", f'<path d="M0 30 L40 30 L40 170 L0 170 L22 100Z" fill="{O}" fill-opacity="0.75"/><path d="M420 30 L380 30 L380 170 L420 170 L398 100Z" fill="{O}" fill-opacity="0.75"/>',
-      f'<rect x="30" y="16" width="360" height="168" rx="16" fill="{O}" stroke="{W}" stroke-width="7"/>'))
-
 # ---------- giấy phép (400×500) và con dấu (200×200) ----------
 A["A-GIAY-PHEP"] = svg("0 0 400 500", shadow(206, 488, 170, 10, NV),
     g("paper", f'<rect x="40" y="20" width="320" height="460" rx="14" fill="{W}" stroke="{NV}" stroke-width="10"/>',
@@ -330,7 +325,7 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 180",
 
 LAYERS = {
     "A-TRAI-DAT": ["glow", "ocean", "land", "clouds", "night"], "A-VE-TINH-THUA": ["sats"], "A-VE-TINH-DAY": ["glow", "belt", "sparkle"],
-    "A-TEN-LUA": ["flame", "body"], "A-NHAN-NONG": ["ribbon"], "A-GIAY-PHEP": ["paper"], "A-DAU-PHEP": ["stamp"],
+    "A-TEN-LUA": ["flame", "body"], "A-GIAY-PHEP": ["paper"], "A-DAU-PHEP": ["stamp"],
     "A-VE-TINH": ["wings", "radiator", "box", "lights"], "A-WIFI-GACH": ["disc", "glyph"], "A-CHIP-AI": ["disc", "glyph"],
     "A-BINH-LUAN": ["bubble", "heart"], "A-KHOI-NHO": ["cube"], "A-LUOI-60": ["cubes"], "A-QUY-DAO": ["band", "sats", "earth", "ruler"],
     "A-NHA-KHO-MAY-CHU": ["shell", "racks", "leds", "fan"], "A-DIEN-THOAI-HOI": ["phone", "bubble"], "A-COT-DIEN": ["pylon", "bolt"],
