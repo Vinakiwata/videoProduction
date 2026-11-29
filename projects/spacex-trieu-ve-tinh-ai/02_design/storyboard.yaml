@@ -7,9 +7,27 @@ scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C'
 text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
 style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh vũ trụ (kind scene) bầu trời đêm sao bằng màu tự nhiên; Trái Đất, vệ tinh, sơ đồ, chữ, nút dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; tên lửa, vệ tinh vẽ chung chung, không logo hãng; không chân dung người thật; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
 # Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
-# Ảnh bìa (chủ dự án dặn 'thumbnail thật đặc biệt'): số 1 TRIỆU cực lớn + 'VỆ TINH AI?!', nhãn TIN NÓNG cam, Trái Đất phủ vành đai vệ tinh dày đặc, tên lửa đang phóng, Khỉ ngạc nhiên, logo kênh ở góc.
+# Ảnh bìa (chủ dự án dặn 'thumbnail thật đặc biệt'; làm lại sau góp ý 'thumbnail quá xấu'): một tranh A-ANH-BIA vẽ sẵn chữ viền đậm (chữ trong ảnh bìa được miễn luật phần tử chữ), Trái Đất nhìn từ quỹ đạo, dòng sông ánh sáng vệ tinh, vệ tinh lớn tiền cảnh; Khỉ ngạc nhiên + logo kênh.
 # Trái Đất A-TRAI-DAT và hai lớp vệ tinh A-VE-TINH-THUA / A-VE-TINH-DAY dùng CHUNG viewBox 500×500 để chồng khít; dòng thời gian dọc A-DONG-THOI-GIAN có 5 chấm ở y 60/330/600/870/1140 của viewBox 200×1200.
 assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: bầu trời sao đen xanh; Trái Đất khổng lồ nhìn từ quỹ đạo chiếm nửa dưới (đại dương xanh, lục địa xanh lá, mây trắng), viền khí quyển xanh sáng
+    và Mặt Trời lóe ở mép trái; bốn dòng sông ánh sáng do hàng nghìn chấm vệ tinh vàng–trắng uốn theo đường chân trời; một vệ tinh lớn (cánh pin xanh đậm, lõi chip vàng) nghiêng ở tiền
+    cảnh bên phải; chữ vẽ trong hình bằng font Be Vietnam Pro 800: ''1 TRIỆU'' vàng viền xanh đêm khổng lồ, ''VỆ TINH AI?!'' trắng viền đậm, nhãn cam ''TIN NÓNG'' — không logo hãng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#3E9B4F'
+  - '#5AA84C'
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+  - '#0B3D91'
 - id: A-VU-TRU
   kind: scene
   description: 'Bầu trời đêm vũ trụ khung dọc: nền xanh đêm thẫm nhạt dần thành xanh tím ở hai góc, dải Ngân Hà mờ chéo khung, hàng trăm ngôi sao trắng và vàng nhỏ nhấp nháy (lớp riêng),
@@ -283,96 +301,39 @@ shots:
   - 1
   purpose: Ảnh bìa đặc biệt — 1 TRIỆU vệ tinh AI quanh Trái Đất
   background: '#0B3D91'
-  focal: e2
+  focal: e0
   camera:
     move: static
   transition_in: cut
   elements:
   - id: e0
-    asset: A-VU-TRU
+    asset: A-ANH-BIA
     box:
       x: 0
       y: 0
       w: 100
       h: 100
-  - id: e6
-    asset: A-TRAI-DAT
-    box:
-      x: 10
-      y: 37
-      w: 70
-      h: 39.4
-  - id: e7
-    asset: A-VE-TINH-DAY
-    box:
-      x: 10
-      y: 37
-      w: 70
-      h: 39.4
-  - id: e8
-    asset: A-TEN-LUA
-    box:
-      x: 64
-      y: 33
-      w: 18
-      h: 20.25
-  - id: e2
-    text: 1 TRIỆU
-    style: number
-    font_px: 150
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 12
-  - id: e3
-    text: VỆ TINH AI?!
-    style: title
-    font_px: 88
-    color: '#FFFFFF'
-    box:
-      x: 7
-      y: 24.5
-      w: 76
-      h: 7.2
-  - id: e4
-    asset: A-NHAN-NONG
-    box:
-      x: 7
-      y: 32.5
-      w: 30
-      h: 8.0
-  - id: e5
-    text: TIN NÓNG
-    style: label
-    font_px: 48
-    color: '#FFFFFF'
-    box:
-      x: 8
-      y: 33.6
-      w: 28
-      h: 5.6
   - id: e9
     asset: A-KHI-NGAC-NHIEN
     box:
       x: 56
-      y: 58
+      y: 55
       w: 28
       h: 15.75
   - id: e10
     asset: A-KHI-LOGO
     box:
       x: 7
-      y: 63
-      w: 20
-      h: 11.25
+      y: 66
+      w: 16
+      h: 9
   sfx:
   - name: whoosh nhẹ
-    target: e2
+    target: e0
     event: enter
-  notes: 'Khung tĩnh, mọi phần tử hiện đủ ngay khung 0 để làm ảnh bìa: số ''1 TRIỆU'' vàng khổng lồ là điểm nhìn đầu tiên, Trái Đất phủ vành đai vệ tinh vàng ở nửa dưới, tên lửa phóng
-    chéo bên phải, nhãn TIN NÓNG cam, Khỉ ngạc nhiên góc phải dưới, logo kênh góc trái dưới; whoosh nhẹ ở khung 0.'
+  notes: 'Ảnh bìa làm lại (chủ dự án: ''thumbnail quá xấu''): một bức tranh hoàn chỉnh vẽ sẵn chữ — ''1 TRIỆU'' vàng viền đậm khổng lồ, ''VỆ TINH AI?!'', nhãn TIN NÓNG; Trái Đất khổng
+    lồ nhìn từ quỹ đạo, các dòng sông ánh sáng vệ tinh uốn theo chân trời, vệ tinh lớn tiền cảnh, Mặt Trời lóe ở mép; Khỉ ngạc nhiên trên chân trời bên phải, logo kênh góc trái dưới.
+    Tĩnh, đủ ngay khung 0.'
 - id: S01-01-a
   segment: S01-01
   span:
