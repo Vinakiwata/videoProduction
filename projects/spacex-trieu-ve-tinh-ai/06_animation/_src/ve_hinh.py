@@ -353,6 +353,127 @@ MOTION = {
     "A-KE-HOACH": [{"layer": "hourglass", "recipe": "bob", "amp": 4, "ax": 0, "period_s": 1.6}],
 }
 
+
+# ================= BẢN 2 (làm lại theo góp ý 29/11/2026) =================
+# ---------- ổ khoá bí mật (250×400) ----------
+A["A-O-KHOA"] = svg("0 0 250 400", shadow(125, 388, 100, 10, NV),
+    g("lock", f'<path d="M60 180 L60 110 A65 65 0 0 1 190 110 L190 180" stroke="{W}" stroke-width="26" fill="none" stroke-linecap="round"/>',
+      f'<rect x="20" y="170" width="210" height="200" rx="34" fill="{Y}"/>',
+      f'<rect x="20" y="170" width="210" height="40" rx="20" fill="{W}" fill-opacity="0.35"/>',
+      qmark(125, 270, 1.5, NV, 15)))
+
+# ---------- lưới 10 × 10 = 100 khối (500×500) ----------
+A["A-LUOI-100"] = svg("0 0 500 500",
+    g("cubes", *[cube(12 + c * 48, 6 + r * 48, 44, Y, W, 0.8) for r in range(10) for c in range(10)]),
+    g("sparkle", *[f'<path d="M{34 + c * 48} {14 + r * 48} l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4Z" fill="{W}"/>'
+                   for r in range(10) for c in range(10) if (r * 3 + c * 7) % 5 == 0]))
+
+# ---------- cụm nhà máy điện (400×300) ----------
+def tower(x):
+    return (f'<path d="M{x - 42} 250 Q{x - 22} 170 {x - 34} 100 L{x + 34} 100 Q{x + 22} 170 {x + 42} 250Z" fill="{W}"/>'
+            f'<path d="M{x - 34} 100 L{x + 34} 100" stroke="{NV}" stroke-opacity="0.4" stroke-width="6"/>')
+
+
+A["A-NHA-MAY-DIEN"] = svg("0 0 400 300", shadow(200, 284, 190, 10, NV),
+    g("ground", f'<rect x="10" y="250" width="380" height="20" rx="8" fill="{W}" fill-opacity="0.5"/>'),
+    g("plant", tower(80), tower(170), f'<rect x="215" y="170" width="110" height="80" rx="6" fill="{N}" stroke="{W}" stroke-width="5"/>',
+      *[f'<rect x="{230 + 30 * i}" y="190" width="18" height="18" rx="3" fill="{Y}"/>' for i in range(3)],
+      f'<rect x="296" y="116" width="20" height="54" fill="{N}" stroke="{W}" stroke-width="4"/>'),
+    g("pylon", f'<path d="M360 250 L345 140 M360 250 L375 140 M335 160 L385 160" stroke="{Y}" stroke-width="7" stroke-linecap="round" fill="none"/>',
+      f'<path d="M366 60 L344 108 L360 108 L348 150 L382 98 L366 98 L378 60Z" fill="{Y}"/>'),
+    g("steam", *[f'<circle cx="{x}" cy="{y}" r="{r}" fill="{W}" fill-opacity="0.75"/>' for x, y, r in
+                 ((70, 80, 20), (92, 60, 24), (78, 36, 18), (160, 80, 20), (182, 58, 24), (168, 34, 18))]))
+
+# ---------- đồng hồ điện quay tít (200×200) ----------
+A["A-DONG-HO-DIEN"] = icon(NV, f'<circle cx="100" cy="108" r="62" fill="{NV}"/>',
+    *[f'<line x1="{100 + 48 * math.cos(a):.1f}" y1="{108 + 48 * math.sin(a):.1f}" x2="{100 + 58 * math.cos(a):.1f}" y2="{108 + 58 * math.sin(a):.1f}" stroke="{W}" stroke-width="5" stroke-linecap="round"/>'
+      for a in [math.pi * (0.8 + 0.2 * i) for i in range(8)]],
+    f'<path d="M168 6 L150 38 L162 38 L154 60 L178 28 L166 28 L174 6Z" fill="{Y}" stroke="{NV}" stroke-width="3" stroke-linejoin="round"/>',
+    )
+A["A-DONG-HO-DIEN"] = A["A-DONG-HO-DIEN"].replace("</svg>",
+    g("needle", f'<path d="M100 108 L100 60" stroke="{Y}" stroke-width="9" stroke-linecap="round"/><circle cx="100" cy="108" r="11" fill="{Y}"/>') + "\n</svg>")
+
+# ---------- hai hàng nhà (600×400) ----------
+def house(x, y):
+    return (f'<rect x="{x}" y="{y + 40}" width="80" height="62" rx="4" fill="{W}"/>'
+            f'<path d="M{x - 8} {y + 44} L{x + 40} {y} L{x + 88} {y + 44}Z" fill="{O}" stroke-linejoin="round"/>'
+            f'<rect x="{x + 32}" y="{y + 70}" width="16" height="32" rx="3" fill="{NV}"/>')
+
+
+HS = [(30 + 92 * i, 140) for i in range(6)] + [(30 + 92 * i, 270) for i in range(6)]
+A["A-DAY-NHA"] = svg("0 0 600 400",
+    g("wires", f'<path d="M30 60 L570 60" stroke="{Y}" stroke-width="6" stroke-linecap="round"/>',
+      *[f'<path d="M{x + 40} 60 L{x + 40} {y}" stroke="{Y}" stroke-width="4"/>' for x, y in HS[:6]],
+      f'<path d="M300 60 L300 10" stroke="{Y}" stroke-width="8" stroke-linecap="round"/>'),
+    g("houses", *[house(x, y) for x, y in HS]),
+    g("windows", *[f'<rect x="{x + 10}" y="{y + 52}" width="16" height="14" rx="2" fill="{Y}"/><rect x="{x + 56}" y="{y + 52}" width="16" height="14" rx="2" fill="{Y}"/>' for x, y in HS]))
+
+# ---------- toả nhiệt: Trái Đất (trên) vs vũ trụ (dưới) (560×784) ----------
+def hot_chip(cx, cy):
+    return f'<rect x="{cx - 46}" y="{cy - 46}" width="92" height="92" rx="12" fill="{O}" stroke="{W}" stroke-width="6"/>'
+
+
+A["A-TOA-NHIET"] = svg("0 0 560 784",
+    g("panels", f'<rect x="10" y="10" width="540" height="370" rx="24" fill="{N}" fill-opacity="0.35" stroke="{W}" stroke-width="6"/>',
+      f'<rect x="10" y="404" width="540" height="370" rx="24" fill="{NV}" stroke="{W}" stroke-width="6"/>',
+      *[f'<circle cx="{x}" cy="{y}" r="3" fill="{W}"/>' for x, y in ((50, 450), (510, 470), (480, 740), (60, 730), (520, 600), (40, 600))]),
+    g("earthside", chip(170, 150),
+      f'<path d="M60 300 C110 270 150 330 200 300 C250 270 290 330 340 300 C390 270 430 330 470 300" stroke="{N}" stroke-width="18" fill="none" stroke-linecap="round"/>',
+      f'<path d="M478 278 L516 300 L478 322Z" fill="{N}"/>', f'<path d="M170 196 L170 270" stroke="{O}" stroke-width="8" stroke-dasharray="12 10"/>',
+      f'<path d="M230 150 L300 150" stroke="{O}" stroke-width="8" stroke-dasharray="12 10"/>'),
+    g("fan", f'<circle cx="390" cy="150" r="56" fill="none" stroke="{W}" stroke-width="6"/>',
+      *[f'<path d="M390 150 L{390 + 48 * math.cos(a):.1f} {150 + 48 * math.sin(a):.1f} A48 48 0 0 1 {390 + 48 * math.cos(a + 0.9):.1f} {150 + 48 * math.sin(a + 0.9):.1f}Z" fill="{W}"/>' for a in (0, 2.1, 4.2)]),
+    g("spaceside", hot_chip(280, 590)),
+    g("waves", *[f'<circle cx="280" cy="590" r="{r}" stroke="{O}" stroke-width="7" fill="none" stroke-dasharray="26 18" stroke-linecap="round"/>' for r in (90, 140)],
+      *[f'<g transform="translate(280 590) rotate({deg})"><path d="M175 0 L120 0" stroke="{O}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M136 -14 L116 0 L136 14" stroke="{O}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>'
+        for deg in (30, 90, 150, 210, 270, 330)]))
+
+# ---------- cái phích nước mặt cắt (300×600) ----------
+A["A-PHICH-NUOC"] = svg("0 0 320 600", shadow(150, 588, 120, 10, NV),
+    g("shell", f'<path d="M50 150 Q50 110 90 104 L210 104 Q250 110 250 150 L250 548 Q250 576 222 576 L78 576 Q50 576 50 548Z" fill="{N}"/>',
+      f'<rect x="96" y="70" width="108" height="40" rx="10" fill="{N}"/>',
+      f'<path d="M250 210 Q296 214 296 290 Q296 366 250 370" stroke="{N}" stroke-width="20" fill="none" stroke-linecap="round"/>'),
+    g("vacuum", f'<path d="M72 160 Q72 128 104 124 L196 124 Q228 128 228 160 L228 540 Q228 556 212 556 L88 556 Q72 556 72 540Z" fill="{NV}"/>',
+      *[f'<circle cx="{x}" cy="{y}" r="2.5" fill="{W}" fill-opacity="0.6"/>' for y in range(170, 545, 34) for x in (82, 218)]),
+    g("glass", f'<path d="M92 170 Q92 144 118 140 L182 140 Q208 144 208 170 L208 526 Q208 538 196 538 L104 538 Q92 538 92 526Z" fill="{W}"/>',
+      f'<rect x="118" y="80" width="64" height="64" rx="8" fill="{W}"/><rect x="104" y="96" width="92" height="16" rx="6" fill="{NV}"/>'),
+    g("water", f'<path d="M104 230 L196 230 L196 522 Q196 528 190 528 L110 528 Q104 528 104 522Z" fill="{O}"/>',
+      f'<path d="M104 230 Q127 220 150 230 Q173 240 196 230" stroke="{W}" stroke-width="5" fill="none"/>'),
+    g("arrows", *[f'<g transform="translate(150 {y}) scale({1 if k else -1} 1)"><path d="M0 0 L30 0 Q40 0 40 16 Q40 32 22 32" stroke="{W}" stroke-width="7" fill="none" stroke-linecap="round"/>'
+                  f'<path d="M32 22 L18 32 L32 42" stroke="{W}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>'
+                  for y in (290, 400) for k in (0, 1)]),
+    g("steam", *[f'<path d="M{x} 60 q-14 -16 0 -30 q14 -14 0 -28" stroke="{W}" stroke-width="7" fill="none" stroke-linecap="round" stroke-opacity="0.85"/>' for x in (130, 170)]))
+
+# ---------- dòng thời gian 3 mốc (200×1200) và chấm sáng (200×200) ----------
+A["A-DONG-THOI-GIAN"] = svg("0 0 200 1200",
+    g("axis", f'<path d="M100 60 L100 1140" stroke="{W}" stroke-width="12" stroke-linecap="round"/>'),
+    g("rings", *[f'<circle cx="100" cy="{y}" r="34" fill="{NV if False else W}" fill-opacity="0.15" stroke="{W}" stroke-width="8"/>' for y in (60, 600, 1140)]))
+A["A-CHAM-SANG"] = svg("0 0 200 200",
+    g("halo", f'<circle cx="100" cy="100" r="92" fill="{Y}" fill-opacity="0.35"/>'),
+    g("core", f'<circle cx="100" cy="100" r="46" fill="{Y}" stroke="{W}" stroke-width="10"/>'))
+
+LAYERS.update({
+    "A-O-KHOA": ["lock"], "A-LUOI-100": ["cubes", "sparkle"], "A-NHA-MAY-DIEN": ["ground", "plant", "pylon", "steam"],
+    "A-DONG-HO-DIEN": ["disc", "glyph", "needle"], "A-DAY-NHA": ["wires", "houses", "windows"],
+    "A-TOA-NHIET": ["panels", "earthside", "fan", "spaceside", "waves"], "A-PHICH-NUOC": ["shell", "vacuum", "glass", "water", "arrows", "steam"],
+    "A-DONG-THOI-GIAN": ["axis", "rings"], "A-CHAM-SANG": ["halo", "core"],
+})
+MOTION.update({
+    "A-O-KHOA": [{"layer": "lock", "recipe": "bob", "amp": 6, "ax": 6, "period_s": 1.2}],
+    "A-LUOI-100": [{"layer": "sparkle", "recipe": "twinkle", "lo": 0.1, "hi": 1, "period_s": 0.8}],
+    "A-NHA-MAY-DIEN": [{"layer": "steam", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 1.6},
+                       {"layer": "pylon", "recipe": "twinkle", "lo": 0.45, "hi": 1, "period_s": 0.6}],
+    "A-DONG-HO-DIEN": [{"layer": "needle", "recipe": "rotate", "center": [100, 108], "period_s": 0.6}],
+    "A-DAY-NHA": [{"layer": "windows", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 1.1}],
+    "A-TOA-NHIET": [{"layer": "fan", "recipe": "rotate", "center": [390, 150], "period_s": 0.8},
+                    {"layer": "waves", "recipe": "twinkle", "lo": 0.25, "hi": 1, "period_s": 0.8}],
+    "A-PHICH-NUOC": [{"layer": "steam", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 1.4},
+                     {"layer": "arrows", "recipe": "twinkle", "lo": 0.35, "hi": 1, "period_s": 0.9}],
+    "A-CHAM-SANG": [{"layer": "halo", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.9}],
+})
+MOTION.pop("A-QUY-DAO", None); MOTION.pop("A-COT-DIEN", None); MOTION.pop("A-LASER-NOI", None)
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import canh  # noqa: E402
 
@@ -364,6 +485,12 @@ if __name__ == "__main__":
     import yaml
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else OUT
     out.mkdir(parents=True, exist_ok=True)
+    sb = yaml.safe_load((Path(__file__).resolve().parents[2] / "02_design" / "storyboard.yaml").read_text(encoding="utf-8"))
+    used = {a["id"] for a in sb["assets"]}
+    for f in out.glob("*.svg"):
+        if f.stem not in used:
+            f.unlink()                                   # hình của bản cũ không còn trong storyboard
+    A = {k: v for k, v in A.items() if k in used}
     for k, v in A.items():
         (out / f"{k}.svg").write_text(v, encoding="utf-8")
     man_f = out.parent / "assets.yaml"
