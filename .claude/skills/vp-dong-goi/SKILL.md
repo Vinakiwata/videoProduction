@@ -34,3 +34,4 @@ Thiết kế: `docs/superpowers/specs/2026-11-29-tool-dong-goi-design.md`.
    - chỉ ghi vào `~/Documents/DEV_WORK_SUB/VieNeu-TTS/`;
    - so mã băm.
    Không tự tải lên nền tảng: đăng bài là hành động công khai, cần chủ dự án tự làm hoặc cho phép từng lần.
+9. **Xuất vào thư mục sản phẩm:** `python -m vp xuat projects/<dự án>` (cần cổng `package` mở, gói khớp bản hiện tại) → `san_pham/<dự án>/` (zip gói đăng, ảnh bìa, info.json) và mục lục `san_pham/README.md`. Zip dựng tất định: xuất lại không đổi byte nếu nội dung không đổi.
