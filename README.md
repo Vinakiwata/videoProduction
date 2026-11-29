@@ -18,6 +18,8 @@ Giữa hai công đoạn luôn có một **cổng kiểm duyệt theo checklist*
 | 10 | QC tổng | `10_final` | checklist ✅ · tool ✅ (`vp final build/lint`, skill `vp-qc-tong`) |
 | 11 | Đóng gói xuất bản | `11_package` | checklist ✅ · tool ✅ (`vp package init/build/lint`, skill `vp-dong-goi`) |
 
+**Sản xuất một video mới:** yêu cầu Claude "làm video về …" — skill `vp-san-xuat` chạy trọn 12 công đoạn, dừng ở các điểm cần chủ dự án duyệt, gửi bộ giọng để tạo trên máy (VieNeu-TTS) và xuất gói đăng vào `san_pham/`.
+
 **Sản phẩm hoàn chỉnh:** `python -m vp xuat projects/<dự án>` xuất gói đăng đã qua cổng `package` vào [`san_pham/`](san_pham/README.md) — mỗi video một file zip + ảnh bìa + info.json, kèm mục lục.
 
 ## Xem lại kết quả duyệt

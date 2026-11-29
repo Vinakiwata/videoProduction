@@ -1,0 +1,80 @@
+---
+name: vp-san-xuat
+description: Dùng khi chủ dự án yêu cầu sản xuất một video mới trong repo này ("làm video về…", "sản xuất video…", "chạy quy trình", một câu hỏi khoa học muốn thành video) — chạy trọn 12 công đoạn từ ý tưởng tới gói đăng trong san_pham/, dừng đúng các điểm cần chủ dự án.
+---
+
+# Sản xuất trọn một video (quy trình 12 công đoạn)
+
+Bạn là nhà sản xuất video 30 năm kinh nghiệm, điều phối cả dây chuyền. Mỗi công đoạn có skill riêng; skill này nói **thứ tự, điểm dừng và bài học**, không thay skill công đoạn.
+Chất lượng hơn tốc độ. Mọi công đoạn qua cổng (`vp-kiem-duyet`) mới sang công đoạn sau. Không bao giờ `review override`. Không sửa checklist để lọt cổng: đổi checklist phải được chủ dự án duyệt riêng.
+Trả lời tiếng Việt, ngắn gọn. Ở điểm cần chủ dự án, nói rõ cần gì và gửi kèm file để xem.
+
+## 0. Chuẩn bị (một lần mỗi video)
+1. **Đặt tên:** chủ đề → `slug` không dấu (vd. `vi-sao-bau-troi-mau-xanh`), dự án ở `projects/<slug>`. Kênh mặc định `khi-kham-pha`.
+2. **Thiếu thông tin thì hỏi gộp một lần:** chủ đề, khán giả, độ dài (mặc định Shorts ≤ 60 giây), có quảng cáo không.
+   Chủ dự án chỉ đưa chủ đề thì lấy mặc định của kênh và nói rõ mặc định đã dùng.
+3. **Nhánh git `video/<slug>`** tách từ nhánh mới nhất. Chạy `python3 -m pytest -q` phải xanh trước khi bắt đầu.
+4. **Lập danh sách việc** 12 công đoạn + xuất sản phẩm. Đánh dấu xong từng mục khi cổng ĐẠT.
+
+## 1. Mười hai công đoạn
+
+| # | Công đoạn | Skill | Lệnh chính | Điểm dừng chờ chủ dự án |
+|---|---|---|---|---|
+| 0 | Brief | `vp-brief` | `vp brief new projects/<slug> --channel khi-kham-pha --title "…"` | Duyệt brief (mục tiêu, khán giả, độ dài, nền tảng) |
+| 1 | Kịch bản | `vp-kich-ban` | `vp script import / estimate / view / lint` | **Duyệt lời đọc** (gửi `script.md`). Tra nguồn web, ghi `sources` |
+| 2 | Storyboard | `vp-thiet-ke` | `vp design init / preview / lint` | Xem `storyboard.png`: bố cục, ảnh bìa 1 giây đầu, màn kết |
+| 3 | Animatic | `vp-animatic` | `vp animatic build` | — |
+| 4 | Giọng đọc | `vp-giong-doc` | `vp voice kit` → (Mac) → `vp voice nhap` → `vp voice synth --engine recording --takes 3 --source-name vieneu-mac` | **Gửi bộ giọng** zip; chờ chủ dự án gửi lại `<slug>_giong.zip`; **chủ dự án nghe** giọng đã xử lý |
+| 5 | Timeline | `vp-timeline` | `vp timeline build` (đuôi 1 giây mặc định) | — |
+| 6 | Hoạt ảnh SVG | `vp-hoat-anh` | `vp animation init / sync / preview / lint` | — (tự xem tờ hình) |
+| 7 | Trình chiếu | `vp-trinh-chieu` | `vp presentation build / check / preview / lint` | Chủ dự án xem trang/tờ khung, chấm độ khớp lời |
+| 8 | Render | `vp-render` | `vp render build / lint` | Gửi `preview_voice.mp4`: nét, đúng màu |
+| 9 | Mix | `vp-mix` | `vp mix sfx / build / lint` | **Nghe** bản mix + `sfx_preview.wav` trên điện thoại |
+| 10 | QC tổng | `vp-qc-tong` | `vp final build / lint` | Bảng điểm ≥ 85; gửi master xem lần cuối |
+| 11 | Đóng gói | `vp-dong-goi` | `vp package init` → viết chữ đăng → `vp package build / lint` | — |
+| ✓ | Sản phẩm | — | `vp xuat projects/<slug>` | Gửi `san_pham/<slug>/<slug>_goi_dang.zip` |
+
+(`vp …` là viết tắt của `python -m vp …`, chạy ở gốc repo.)
+
+Mỗi công đoạn:
+1. `vp gate <dự án> <công đoạn trước>` phải MỞ.
+2. Làm theo skill của công đoạn.
+3. `… lint` phải SẠCH.
+4. **Tự xem hoặc nghe thật:** trích khung bằng ffmpeg, mở ảnh, đo.
+5. Duyệt bằng `vp-kiem-duyet`.
+6. Commit công đoạn kèm hai dòng attribution.
+
+## 2. Vòng giọng đọc với máy chủ dự án
+- VieNeu-TTS chạy trên Mac của chủ dự án, không chạy trong phiên.
+- **Gửi đi:** `vp voice kit projects/<slug> --takes 3` → gửi `04_voice/bo_giong/<slug>_bo_giong.zip`, nhắc 3 bước trong `HUONG_DAN.md`:
+  - giải nén vào `~/Documents/DEV_WORK_SUB/VieNeu-TTS/videoproduction/`;
+  - chạy `python videoproduction/<slug>/tao_giong.py`;
+  - gửi lại `<slug>_giong.zip`.
+- **Trong lúc chờ** làm được việc không cần giọng thật: vẽ hoạt ảnh (06) theo storyboard đã duyệt. Không khoá timeline trước khi có giọng.
+- **Nhận về:** `vp voice nhap`. Thiếu câu hay kịch bản đã đổi thì gửi bộ mới. Đoạn nào lỗi thì gửi `tao_giong.py --only <mã>`.
+- **Chỉ ghi vào máy chủ dự án** trong `~/Documents/DEV_WORK_SUB/VieNeu-TTS/`, và chỉ khi phiên có nối máy. Không nối máy thì trao đổi bằng file trong cuộc trò chuyện.
+
+## 3. Bài học từ video đầu (áp dụng ngay, đừng đợi QC bắt)
+- **Ảnh bìa** là khung riêng 1 giây đầu (câu hỏi + Khỉ thắc mắc), miễn luật đọc chữ/linh vật. **Đừng để im lặng:** cho một tiếng động móc (pop/whoosh) ở khung 0, hoặc lời bắt đầu sớm.
+- **Chữ là phần tử chữ thật ≥ 48 px** trên tấm nền. Không vẽ chữ nhỏ trong hình SVG: nó không qua được luật cỡ chữ và đọc không ra trên điện thoại.
+- **Khung dọc 1080×1920**, vùng an toàn chung của Shorts/TikTok/Reels: x 6,1–83,9%, y 11,5–75,9%.
+- **Màn kết:** logo + "Cảm ơn bạn đã xem!" + nút ĐĂNG KÝ; lời kêu gọi của kênh. **Nhãn AI** "Giọng đọc tạo bằng AI" là dòng nhỏ 30 px sát mép dưới (DSN-A12/TML-A05 tự kiểm).
+- **Timeline** tự chừa đuôi 1 giây sau lời cuối. Phụ đề tự ngắt theo hơi đọc thật: ưu tiên sau dấu câu, không cắt giữa cụm.
+- **SFX** tự tổng hợp, mức giọng − 8 LU. Nếu chủ dự án thấy nhỏ trên loa điện thoại thì nâng `gain_db` trong `channels/khi-kham-pha/sfx.yaml`. Không nhạc nền trừ khi chủ dự án muốn.
+- **Cảnh thật** (`kind: scene`, màu tự nhiên) luôn là lớp dưới cùng. Khỉ phản ứng 2–3 lần ở điểm nhấn. Văn phong nghiêm túc vừa phải, thân thiện.
+- **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
+
+## 4. Khi cổng trượt hoặc phải sửa ngược
+- Sửa ở **đúng công đoạn gây lỗi**, rồi dựng lại và **duyệt lại lần lượt mọi công đoạn sau nó**. Đổi một file làm cổng sau đóng (niêm phong bằng mã băm).
+- **Duyệt lại sau khi sửa nhỏ:**
+  - `vp review start`;
+  - đọc lại sản phẩm;
+  - chép phần chấm của lần ĐẠT trước, nhưng **cập nhật mọi con số và mốc đã đổi** (số khung, giây, PSNR, số cue…);
+  - `vp review finalize`.
+  Không ghi bằng chứng mình chưa kiểm.
+- Chủ dự án yêu cầu thay đổi giữa chừng: hỏi một câu nếu có đánh đổi (nêu rõ đánh đổi), rồi làm và dựng lại từ công đoạn bị ảnh hưởng.
+
+## 5. Kết thúc
+1. `vp xuat projects/<slug>` → gửi file zip gói đăng cho chủ dự án và nhắc mở `UPLOAD.md`. Không tự tải lên nền tảng.
+2. `python3 -m pytest -q` xanh → đẩy nhánh và mở PR: `gh api repos/Vinakiwata/videoProduction/pulls …`, cuối PR có dòng attribution.
+3. **Báo ngắn:** tên video, thời lượng, điểm QC, 3 việc nên cải thiện cho video sau. Ghi bài học mới vào mục 3 của skill này nếu có.
