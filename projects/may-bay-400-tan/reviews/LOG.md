@@ -34,3 +34,5 @@
 | 2026-11-29T13:08:41+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261129-130825/report.md](package/20261129-130825/report.md) |
 | 2026-11-29T13:30:08+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261129-133007/report.md](brief/20261129-133007/report.md) |
 | 2026-11-29T13:31:05+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261129-133104/report.md](script/20261129-133104/report.md) |
+| 2026-11-29T13:40:14+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261129-134012/report.md](design/20261129-134012/report.md) |
+| 2026-11-29T13:41:04+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-134102/report.md](animatic/20261129-134102/report.md) |

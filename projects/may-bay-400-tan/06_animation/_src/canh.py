@@ -39,6 +39,12 @@ S["A-DUONG-BANG"] = svg("0 0 540 960",
     g("sky", bands([SKY_TOP, SKY_TOP, SKY, SKY, SKY_L, SKY_PALE], 0, HZ + 6)),
     g("clouds", cloud(110, 150, 0.6, 0.85), cloud(430, 230, 0.75, 0.9), cloud(250, 330, 0.4, 0.6)),
     g("hills", f'<path d="M0 {HZ} C80 {HZ - 34} 170 {HZ - 40} 250 {HZ - 14} C330 {HZ - 44} 430 {HZ - 46} 540 {HZ - 16} L540 {HZ + 12} L0 {HZ + 12}Z" fill="{MTN}"/>'),
+    g("terminal", f'<rect x="300" y="{HZ - 46}" width="200" height="46" fill="#B4B4BC"/>',
+      f'<rect x="300" y="{HZ - 40}" width="200" height="14" fill="#145A9E"/>',
+      f'<rect x="300" y="{HZ - 50}" width="200" height="6" fill="#8C8C94"/>',
+      f'<rect x="250" y="{HZ - 120}" width="16" height="120" fill="#B4B4BC"/>',
+      f'<path d="M234 {HZ - 120} L282 {HZ - 120} L276 {HZ - 146} L240 {HZ - 146}Z" fill="#145A9E"/>',
+      f'<rect x="238" y="{HZ - 152}" width="40" height="6" fill="#8C8C94"/>'),
     g("grass", f'<rect x="0" y="{HZ + 4}" width="540" height="{RW0 - HZ}" fill="{HILL_L}"/>',
       f'<rect x="0" y="{RW1}" width="540" height="{960 - RW1}" fill="{HILL}"/>',
       f'<rect x="0" y="{RW1 + 70}" width="540" height="{960 - RW1 - 70}" fill="{HILL_L}" fill-opacity="0.35"/>'),
@@ -56,13 +62,57 @@ S["A-BAU-TROI"] = svg("0 0 540 960",
     g("ground", f'<path d="M0 900 C120 884 240 892 360 886 C440 882 500 888 540 884 L540 960 L0 960Z" fill="{MTN}" fill-opacity="0.8"/>',
       cloud(140, 905, 1.1, 0.95), cloud(400, 912, 1.2, 0.95)))
 
+# ---------- A-DUONG-PHO: đường ngoại ô, mặt đường 60–74 % (y 576–710) ----------
+R0, R1 = 576, 710
+
+
+def tree(x, y, s, c1="#3E9B4F", c2="#2F7A3A"):
+    return (f'<rect x="{x - 5 * s:.1f}" y="{y - 46 * s:.1f}" width="{10 * s:.1f}" height="{46 * s:.1f}" rx="{3 * s:.1f}" fill="#8A5A2B"/>'
+            f'<circle cx="{x:.1f}" cy="{y - 64 * s:.1f}" r="{30 * s:.1f}" fill="{c1}"/>'
+            f'<path d="M{x:.1f} {y - 94 * s:.1f} A{30 * s:.1f} {30 * s:.1f} 0 0 1 {x:.1f} {y - 34 * s:.1f}Z" fill="{c2}"/>')
+
+
+S["A-DUONG-PHO"] = svg("0 0 540 960",
+    g("sky", bands([SKY_TOP, SKY_TOP, SKY, SKY, SKY_L, SKY_PALE], 0, 560)),
+    g("clouds", cloud(120, 170, 0.6, 0.85), cloud(420, 260, 0.7, 0.9)),
+    g("town", *[f'<rect x="{x}" y="{y}" width="{w}" height="{560 - y}" fill="{c}"/>' + "".join(
+        f'<rect x="{x + 10 + 22 * i}" y="{y + 14 + 26 * j}" width="12" height="14" fill="#8AA6CF"/>' for i in range(max(1, (w - 14) // 22)) for j in range((560 - y - 20) // 26))
+        for x, y, w, c in ((10, 430, 90, "#B4B4BC"), (110, 470, 70, "#E3BC78"), (330, 450, 100, "#B4B4BC"), (440, 490, 90, "#E3BC78"))]),
+    g("trees", tree(205, 560, 1.2), tree(280, 560, 0.9), tree(60, 560, 0.8), tree(470, 560, 1.0)),
+    g("sidewalk", f'<rect x="0" y="550" width="540" height="{R0 - 550}" fill="#B4B4BC"/>', f'<rect x="0" y="{R0 - 6}" width="540" height="6" fill="#8C8C94"/>'),
+    g("road", f'<rect x="0" y="{R0}" width="540" height="{R1 - R0}" fill="#5E5E66"/>', f'<rect x="0" y="{R1 - 6}" width="540" height="6" fill="#8C8C94"/>'),
+    g("dashes", f'<path d="M580 {(R0 + R1) // 2 + 30} L-60 {(R0 + R1) // 2 + 30}" stroke="#FFFFFF" stroke-width="7" stroke-dasharray="52 40" stroke-linecap="round"/>'),
+    g("verge", f'<rect x="0" y="{R1}" width="540" height="{960 - R1}" fill="#5AA84C"/>', f'<rect x="0" y="{R1 + 60}" width="540" height="{960 - R1 - 60}" fill="#7CC36A" fill-opacity="0.5"/>',
+      *[f'<rect x="{x}" y="{R1 + 18}" width="8" height="40" fill="#8A5A2B"/>' for x in range(14, 540, 52)],
+      f'<rect x="0" y="{R1 + 26}" width="540" height="7" fill="#8A5A2B"/>'))
+
+# ---------- A-SONG-NUOC: hồ nước, mặt nước từ 50 % (y 480); thuyền nổi ở y ≈ 500 ----------
+WL = 480
+S["A-SONG-NUOC"] = svg("0 0 540 960",
+    g("sky", bands([SKY_TOP, SKY_TOP, SKY, SKY, SKY_L, SKY_PALE], 0, WL)),
+    g("clouds", cloud(110, 160, 0.6, 0.85), cloud(440, 240, 0.7, 0.9)),
+    g("bank", f'<path d="M0 {WL - 40} C90 {WL - 80} 180 {WL - 70} 270 {WL - 44} C360 {WL - 76} 460 {WL - 72} 540 {WL - 48} L540 {WL} L0 {WL}Z" fill="#5B7DB1"/>',
+      f'<rect x="0" y="{WL - 18}" width="540" height="18" fill="#5AA84C"/>', *[tree(x, WL - 14, sc) for x, sc in ((40, 0.6), (120, 0.7), (380, 0.65), (470, 0.75))]),
+    g("water", f'<rect x="0" y="{WL}" width="540" height="{960 - WL}" fill="#3FA7E0"/>', f'<rect x="0" y="{WL + 160}" width="540" height="{960 - WL - 160}" fill="#1F7FC4"/>',
+      f'<rect x="0" y="{WL + 340}" width="540" height="{960 - WL - 340}" fill="#145A9E"/>'),
+    g("ripples", *[f'<path d="M560 {y} L-40 {y}" stroke="#FFFFFF" stroke-opacity="{op}" stroke-width="4" stroke-dasharray="{d} {gp}" stroke-linecap="round"/>'
+                   for y, op, d, gp in ((WL + 40, 0.5, 40, 70), (WL + 110, 0.45, 60, 90), (WL + 200, 0.4, 50, 110), (WL + 300, 0.35, 70, 120), (WL + 410, 0.3, 60, 140))]),
+    g("reeds", *[f'<path d="M{x} 960 Q{x + 6} {900 - h // 2} {x + dx} {960 - h}" stroke="#3E9B4F" stroke-width="7" fill="none" stroke-linecap="round"/>'
+                 for x, h, dx in ((10, 150, 18), (30, 120, -6), (48, 170, 14), (500, 140, -10), (520, 110, 6))]))
+
 MOTION = {
     "A-DUONG-BANG": [{"layer": "dashes", "recipe": "dashflow", "speed": 240},
                      {"layer": "clouds", "recipe": "bob", "amp": 2, "ax": 6, "period_s": 6}],
+    "A-DUONG-PHO": [{"layer": "dashes", "recipe": "dashflow", "speed": 300},
+                    {"layer": "clouds", "recipe": "bob", "amp": 2, "ax": 6, "period_s": 6}],
+    "A-SONG-NUOC": [{"layer": "ripples", "recipe": "dashflow", "speed": 40},
+                    {"layer": "clouds", "recipe": "bob", "amp": 2, "ax": 6, "period_s": 6}],
     "A-BAU-TROI": [{"layer": "clouds", "recipe": "bob", "amp": 3, "ax": 10, "period_s": 5},
                    {"layer": "clouds_far", "recipe": "bob", "amp": 1, "ax": 4, "period_s": 7}],
 }
 LAYERS = {
-    "A-DUONG-BANG": ["sky", "clouds", "hills", "grass", "runway", "dashes", "lights"],
+    "A-DUONG-BANG": ["sky", "clouds", "hills", "terminal", "grass", "runway", "dashes", "lights"],
+    "A-DUONG-PHO": ["sky", "clouds", "town", "trees", "sidewalk", "road", "dashes", "verge"],
+    "A-SONG-NUOC": ["sky", "clouds", "bank", "water", "ripples", "reeds"],
     "A-BAU-TROI": ["sky", "clouds_far", "clouds", "ground"],
 }

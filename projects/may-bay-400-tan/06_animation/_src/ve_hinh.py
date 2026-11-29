@@ -88,6 +88,14 @@ def plane_side(gear=True, s=1.0, ox=0.0, oy=0.0, shadow=True, mono=False):
         out.append(f'<rect x="{wx:.1f}" y="{wy:.1f}" width="{9 * s:.1f}" height="{12 * s:.1f}" rx="{4 * s:.1f}" fill="{N_}"/>')
     # buồng lái
     out.append(f'<path d="{P([(682, 130), (712, 132), (724, 144), (690, 144)])}" fill="{NAVY_}"/>')
+    # sọc trắng trên đuôi đứng, đèn đuôi, 3 cửa ra vào có viền, đường chia mũi
+    out.append(f'<path d="{P([(58, 70), (66, 62), (128, 118), (112, 120)])}" fill="{W}" fill-opacity="0.85"/>')
+    lx, ly = T(44, 36)
+    out.append(f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="{5 * s:.1f}" fill="{W}"/>')
+    for dx in (200, 420, 640):
+        a, b = T(dx, 128)
+        out.append(f'<rect x="{a:.1f}" y="{b:.1f}" width="{14 * s:.1f}" height="{34 * s:.1f}" rx="{4 * s:.1f}" fill="none" stroke="{NAVY_}" stroke-opacity="0.55" stroke-width="{2.5 * s:.1f}"/>')
+    out.append(f'<path d="M{T(705, 120)[0]:.1f} {T(705, 120)[1]:.1f} L{T(700, 176)[0]:.1f} {T(700, 176)[1]:.1f}" stroke="{NAVY_}" stroke-opacity="0.3" stroke-width="{2 * s:.1f}"/>')
     # cánh nhìn nghiêng (xuôi về sau) + 2 động cơ
     out.append(f'<path d="{P([(300, 172), (470, 172), (380, 204), (260, 206)])}" fill="{W}" stroke="{NAVY_}" stroke-opacity="0.45" stroke-width="{3 * s:.1f}" stroke-linejoin="round"/>')
     for ex in (330, 432):
@@ -95,6 +103,12 @@ def plane_side(gear=True, s=1.0, ox=0.0, oy=0.0, shadow=True, mono=False):
         out.append(f'<rect x="{a:.1f}" y="{b:.1f}" width="{70 * s:.1f}" height="{30 * s:.1f}" rx="{14 * s:.1f}" fill="{W}" stroke="{NAVY_}" stroke-opacity="0.5" stroke-width="{3 * s:.1f}"/>')
         a2, b2 = T(ex + 58, 198)
         out.append(f'<rect x="{a2:.1f}" y="{b2:.1f}" width="{12 * s:.1f}" height="{26 * s:.1f}" rx="{6 * s:.1f}" fill="{NAVY_}"/>')
+        a3, b3 = T(ex + 64, 211)
+        out.append(f'<circle cx="{a3:.1f}" cy="{b3:.1f}" r="{5 * s:.1f}" fill="{N_}"/>')
+    # khớp cánh tà (gờ dưới cánh)
+    for fx in (300, 350, 400):
+        a, b = T(fx, 203)
+        out.append(f'<path d="M{a:.1f} {b:.1f} l{22 * s:.1f} {6 * s:.1f} l{8 * s:.1f} {-6 * s:.1f}Z" fill="{NAVY_}" fill-opacity="0.45"/>')
     if gear:
         for gx, gy in ((640, 182), (370, 182), (420, 182)):
             a, b = T(gx, gy)
@@ -203,7 +217,6 @@ A["A-AP-SUAT"] = svg("0 0 800 400",
 A["A-KHI-XUONG"] = svg("0 0 168 180", g("arrow", arrow_v(84, 10, 170, 46, 120, 62, N)))
 # ô 173×538 px → viewBox 160×498; đáy mũi tên chạm mặt trên cánh
 A["A-LUC-NANG"] = svg("0 0 160 498", g("arrow", arrow_v(80, 492, 8, 50, 136, 84, Y)))
-A["A-MUI-TEN-EP"] = svg("0 0 870 112", g("arrows", *[arrow_v(60 + i * 125, 104, 10, 18, 48, 32, Y, sw=4) for i in range(7)]))
 A["A-LUC-DAY"] = svg("0 0 320 240", g("arrow", arrow_h(120, 14, 306, 62, 168, 92, O)))
 
 
@@ -215,11 +228,6 @@ def mini_plane(cx, cy, s, streaks=False):
                            f'stroke="{W}" stroke-opacity="0.75" stroke-width="5" stroke-linecap="round"/>' for k in range(3)))
     return "".join(out)
 
-
-A["A-NANG-1X"] = svg("0 0 300 800", g("plane", mini_plane(150, 730, 0.4)), g("arrow", arrow_v(150, 690, 570, 56, 128, 66, Y)))
-A["A-NANG-4X"] = svg("0 0 300 800", g("plane", mini_plane(150, 730, 0.4, streaks=True)),
-    g("arrow", arrow_v(150, 690, 210, 56, 128, 66, Y),
-      *[f'<line x1="118" y1="{690 - 120 * k}" x2="182" y2="{690 - 120 * k}" stroke="{N}" stroke-width="6" stroke-linecap="round"/>' for k in (1, 2, 3)]))
 
 # ---------- đồng hồ tốc độ (300×300) ----------
 _ticks = []
@@ -255,13 +263,6 @@ A["A-MAY-BAY-TREN"] = svg("0 0 754 600",
     g("marker", f'<rect x="{_cx + 150}" y="316" width="34" height="34" rx="4" fill="none" stroke="{W}" stroke-width="5"/>'))
 
 # ---------- ô một mét vuông + quả tạ (300×240) ----------
-A["A-O-TA"] = svg("0 0 300 240",
-    g("tile", f'<rect x="60" y="12" width="180" height="180" rx="16" fill="{Y}" fill-opacity="0.25" stroke="{Y}" stroke-width="10"/>'),
-    g("weight", f'<ellipse cx="150" cy="222" rx="80" ry="10" {SHADOW}/>',
-      f'<path d="M122 92 C122 62 178 62 178 92" stroke="{D}" stroke-width="14" fill="none" stroke-linecap="round"/>',
-      f'<path d="M100 96 L200 96 L222 210 L78 210Z" fill="{D}" stroke="{D}" stroke-width="10" stroke-linejoin="round"/>',
-      f'<rect x="112" y="128" width="76" height="8" rx="4" fill="{W}" fill-opacity="0.35"/>'))
-
 # ---------- động cơ dưới cánh (608×400) ----------
 A["A-DONG-CO"] = svg("0 0 608 400",
     g("wing", f'<path d="M120 40 L600 70 L600 120 L130 96Z" fill="{W}" stroke="{NAVY}" stroke-opacity="0.4" stroke-width="4" stroke-linejoin="round"/>'),
@@ -277,12 +278,12 @@ A["A-DONG-CO"] = svg("0 0 608 400",
       f'<circle cx="580" cy="245" r="10" fill="{W}"/>'))
 
 # ---------- bốn lực (600×500) ----------
-A["A-BON-LUC"] = svg("0 0 600 500",
-    g("plane", f'<g transform="translate(110 186) scale(0.5)">' + plane_side(gear=False, shadow=False, mono=True) + "</g>"),
-    g("lift", arrow_v(300, 250, 10, 34, 96, 56, Y)),
-    g("weight", arrow_v(300, 270, 470, 34, 96, 56, D)),
-    g("thrust", arrow_h(262, 470, 594, 30, 86, 50, O)),
-    g("drag", arrow_h(262, 140, 14, 16, 54, 40, W, stroke=W, sw=3)))
+A["A-BON-LUC"] = svg("0 0 600 518",
+    g("plane", f'<g transform="translate(64 168) scale(0.62)">' + plane_side(gear=False, shadow=False, mono=True) + "</g>"),
+    g("lift", arrow_v(300, 238, 8, 40, 110, 62, Y)),
+    g("weight", arrow_v(300, 300, 510, 40, 110, 62, D)),
+    g("thrust", arrow_h(268, 520, 596, 30, 86, 46, O)),
+    g("drag", arrow_h(268, 70, 6, 16, 54, 34, W, stroke=W, sw=3)))
 
 # ---------- nút đăng ký (520×180) ----------
 A["A-NUT-DANG-KY"] = svg("0 0 520 180",
@@ -290,15 +291,231 @@ A["A-NUT-DANG-KY"] = svg("0 0 520 180",
     g("button", f'<rect x="10" y="14" width="490" height="140" rx="70" fill="{Y}"/>'),
     g("label", f'<text x="255" y="104" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">ĐĂNG KÝ</text>'))
 
+# =====================================================================
+# Bản 110 giây (29/11/2026): hình cho các ví dụ đời thường và phép tính
+# =====================================================================
+
+# ---------- ô một mét vuông + quả tạ + mũi tên được đẩy lên (300×240) ----------
+A["A-O-TA"] = svg("0 0 300 240",
+    g("tile", f'<rect x="70" y="8" width="160" height="160" rx="14" fill="{Y}" fill-opacity="0.22" stroke="{Y}" stroke-width="9"/>'),
+    g("weight", f'<path d="M128 72 C128 46 172 46 172 72" stroke="{D}" stroke-width="12" fill="none" stroke-linecap="round"/>',
+      f'<path d="M110 76 L190 76 L208 156 L92 156Z" fill="{D}" stroke="{D}" stroke-width="8" stroke-linejoin="round"/>',
+      f'<rect x="120" y="104" width="60" height="7" rx="3.5" fill="{W}" fill-opacity="0.35"/>'),
+    g("push", arrow_v(150, 236, 178, 20, 54, 28, Y, sw=4)))
+
+# ---------- hòn đá rơi (200×200) ----------
+A["A-HON-DA"] = svg("0 0 200 200",
+    g("trail", *[f'<line x1="{x}" y1="10" x2="{x}" y2="{y2}" stroke="{W}" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round"/>' for x, y2 in ((70, 70), (100, 50), (130, 70))]),
+    g("stone", f'<ellipse cx="100" cy="188" rx="62" ry="9" {SHADOW}/>',
+      f'<path d="M42 140 C34 104 70 82 104 86 C140 88 170 108 162 146 C156 176 120 184 92 182 C64 180 46 166 42 140Z" fill="{D}"/>',
+      f'<path d="M70 112 C88 100 112 102 126 112" stroke="{W}" stroke-opacity="0.35" stroke-width="7" fill="none" stroke-linecap="round"/>',
+      f'<path d="M96 150 l18 -8 M120 160 l14 4" stroke="{N}" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>'))
+
+# ---------- máy bay đang bay (bánh thu) cho bài toán lực (760×338) ----------
+A["A-MAY-BAY-GIUA"] = svg("0 0 760 338", g("plane", f'<g transform="translate(0 20)">' + plane_side(gear=False, shadow=False) + "</g>"))
+
+
+def qmark(cx, cy, sz, color):
+    """Dấu hỏi vẽ bằng nét (không dùng chữ)."""
+    k = sz / 100
+    d = (f"M{cx - 26 * k:.1f} {cy - 30 * k:.1f} C{cx - 26 * k:.1f} {cy - 62 * k:.1f} {cx + 30 * k:.1f} {cy - 64 * k:.1f} "
+         f"{cx + 30 * k:.1f} {cy - 30 * k:.1f} C{cx + 30 * k:.1f} {cy - 6 * k:.1f} {cx:.1f} {cy - 6 * k:.1f} {cx:.1f} {cy + 18 * k:.1f}")
+    return (f'<path d="{d}" stroke="{color}" stroke-width="{16 * k:.1f}" fill="none" stroke-linecap="round"/>'
+            f'<circle cx="{cx:.1f}" cy="{cy + 46 * k:.1f}" r="{10 * k:.1f}" fill="{color}"/>')
+
+
+A["A-NANG-HOI"] = svg("0 0 160 468", g("arrow", arrow_v(80, 462, 6, 70, 150, 90, Y)), g("mark", qmark(80, 270, 70, W)))
+A["A-TRONG-LUONG"] = svg("0 0 160 468", g("arrow", arrow_v(80, 6, 462, 70, 150, 90, D)))
+
+
+# ---------- ô tô có bàn tay chìa ra cửa sổ (800×450, mũi sang phải) ----------
+def wheel(cx, cy, r):
+    spokes = "".join(f'<line x1="{cx}" y1="{cy}" x2="{cx + math.cos(math.radians(a)) * r * 0.62:.1f}" y2="{cy + math.sin(math.radians(a)) * r * 0.62:.1f}" '
+                     f'stroke="{W}" stroke-width="7" stroke-linecap="round"/>' for a in range(0, 360, 72))
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{NAVY}"/><circle cx="{cx}" cy="{cy}" r="{r * 0.62:.1f}" fill="{N}"/>'
+            + spokes + f'<circle cx="{cx}" cy="{cy}" r="{r * 0.16:.1f}" fill="{W}"/>')
+
+
+def hand(x, y, s=1.0, tilt=-15):
+    """Cẳng tay áo vàng + bàn tay mở kiểu găng trắng viền nâu (nhìn chếch từ trên: thấy lòng bàn tay, 4 ngón khép, ngón cái),
+    nghiêng lên `tilt` độ. Gốc toạ độ ở cổ tay."""
+    fingers = "".join(f'<rect x="{78}" y="{-30 + 15 * i}" width="{70 - abs(i - 1.5) * 8:.0f}" height="13" rx="6.5" fill="{W}" stroke="{D}" stroke-width="3.5"/>' for i in range(4))
+    return (f'<g transform="translate({x} {y}) rotate({tilt}) scale({s})">'
+            f'<rect x="-130" y="-20" width="130" height="40" rx="16" fill="{Y}"/>'
+            f'<rect x="-14" y="-24" width="22" height="48" rx="9" fill="{Y}" stroke="{D}" stroke-opacity="0.45" stroke-width="3"/>'
+            + fingers +
+            f'<path d="M4 -26 C30 -34 70 -34 88 -28 L88 30 C70 36 30 36 4 28Z" fill="{W}" stroke="{D}" stroke-width="4" stroke-linejoin="round"/>'
+            f'<path d="M30 -30 C38 -52 62 -58 70 -44 C74 -36 66 -30 56 -28" fill="{W}" stroke="{D}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<path d="M40 8 C54 14 70 12 80 6" stroke="{D}" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/></g>')
+
+
+A["A-O-TO"] = svg("0 0 800 450",
+    g("shadow", f'<ellipse cx="400" cy="420" rx="330" ry="14" {SHADOW}/>'),
+    g("body", f'<path d="M80 330 C76 290 96 268 140 262 L230 252 L300 186 C318 170 336 164 360 164 L520 164 C548 164 566 172 584 190 L650 252 '
+              f'L700 262 C736 268 748 292 744 330 L740 366 C738 380 726 388 712 388 L110 388 C94 388 84 378 82 364Z" fill="{N}"/>',
+      f'<path d="M318 194 C330 182 342 180 360 180 L436 180 L436 252 L262 252Z" fill="{W}" fill-opacity="0.75"/>',
+      f'<path d="M452 180 L520 180 C540 180 552 186 566 200 L612 252 L452 252Z" fill="{W}" fill-opacity="0.75"/>',
+      f'<line x1="444" y1="180" x2="444" y2="380" stroke="{NAVY}" stroke-width="5"/>',
+      f'<rect x="700" y="290" width="40" height="22" rx="8" fill="{Y}"/>',
+      f'<rect x="84" y="292" width="30" height="20" rx="6" fill="{W}" fill-opacity="0.8"/>',
+      f'<path d="M150 318 L700 318" stroke="{NAVY}" stroke-opacity="0.35" stroke-width="4"/>'),
+    g("wheel1", wheel(210, 384, 52)), g("wheel2", wheel(610, 384, 52)),
+    g("arm", hand(600, 228, 1.0, -15)),
+    g("wind", *[f'<path data-flow="1" d="M800 {y} L520 {y}" fill="none" stroke="none"/>' for y in (130, 170, 210)],
+      *[f'<path d="M790 {y} L700 {y}" stroke="{W}" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round"/>' for y in (130, 170, 210)]))
+
+# ---------- cận cảnh bàn tay trong gió (800×547) ----------
+_palm_c = (430, 190)
+_hand_lines = []
+for yy, bend in ((90, 0.0), (150, 0.25), (210, 0.55), (300, 0.0), (360, 0.0)):
+    pts = []
+    for i in range(41):
+        x = 800 * i / 40
+        if yy < 260:   # đường gió gặp lòng tay: trước tay thẳng, chạm lòng tay thì lệch xuống
+            k = max(0.0, (x - 300) / 300)
+            y = yy + (70 * bend + 40) * _smooth(k) if bend else yy + 30 * _smooth(max(0.0, (x - 360) / 300))
+        else:
+            y = yy + 30 * _smooth(max(0.0, (x - 360) / 300))
+        pts.append((x, y))
+    _hand_lines.append(pts)
+A["A-BAN-TAY"] = svg("0 0 800 547",
+    g("lines", *[f'<path d="{line(p)}" stroke="{W}" stroke-opacity="0.45" stroke-width="5" fill="none" stroke-linecap="round"/>' for p in _hand_lines]),
+    g("hand", hand(300, 250, 2.3, -15)),
+    g("wind", *[f'<path data-flow="1" d="{line(p)}" fill="none" stroke="none"/>' for p in _hand_lines]))
+A["A-DAY-TAY"] = svg("0 0 160 446", g("arrow", arrow_v(80, 440, 8, 56, 140, 84, Y)))
+
+# ---------- thuyền và mái chèo (800×406), mặt nước ở y 244 ----------
+_wl = 244
+A["A-THUYEN"] = svg("0 0 800 406",
+    g("splash", *[f'<path d="M{x} {_wl + 6} q16 -22 32 0" stroke="{W}" stroke-width="6" fill="none" stroke-linecap="round"/>' for x in (40, 84, 128)],
+      *[f'<ellipse cx="{x}" cy="{_wl + 22}" rx="{r}" ry="6" fill="{W}" fill-opacity="0.6"/>' for x, r in ((70, 40), (130, 26))]),
+    g("hull", f'<path d="M170 {_wl - 70} L720 {_wl - 70} C740 {_wl - 70} 756 {_wl - 82} 770 {_wl - 104} C762 {_wl - 30} 730 {_wl + 26} 660 {_wl + 30} '
+              f'L240 {_wl + 30} C200 {_wl + 30} 176 {_wl - 10} 170 {_wl - 70}Z" fill="{D}"/>',
+      f'<path d="M186 {_wl - 52} L740 {_wl - 52}" stroke="{O}" stroke-width="10" stroke-linecap="round"/>',
+      f'<path d="M300 {_wl - 70} L300 {_wl + 20} M460 {_wl - 70} L460 {_wl + 24} M620 {_wl - 70} L620 {_wl + 22}" stroke="{W}" stroke-opacity="0.25" stroke-width="5"/>',
+      f'<rect x="170" y="{_wl - 6}" width="610" height="60" fill="{N}" fill-opacity="0.35"/>'),
+    g("oar", f'<g transform="rotate(0 230 {_wl - 110})"><line x1="290" y1="{_wl - 170}" x2="96" y2="{_wl + 40}" stroke="{O}" stroke-width="16" stroke-linecap="round"/>'
+             f'<path d="M110 {_wl + 10} L64 {_wl + 70} L96 {_wl + 92} L136 {_wl + 34}Z" fill="{O}" stroke="{O}" stroke-width="8" stroke-linejoin="round"/></g>'))
+A["A-NUOC-RA-SAU"] = svg("0 0 320 153", g("arrow", arrow_h(76, 310, 10, 48, 120, 76, N)))
+A["A-THUYEN-TOI"] = svg("0 0 320 153", g("arrow", arrow_h(76, 10, 310, 48, 120, 76, Y)))
+
+# ---------- cột áp suất 100% với lát 7% (300×800) ----------
+_top, _bot = 40, 760
+_h7 = (_bot - _top) * 0.07
+A["A-THANH-AP-SUAT"] = svg("0 0 300 800",
+    g("bar", f'<rect x="70" y="{_top}" width="130" height="{_bot - _top}" rx="20" fill="{N}"/>',
+      *[f'<line x1="70" y1="{_top + (_bot - _top) * k / 10:.0f}" x2="104" y2="{_top + (_bot - _top) * k / 10:.0f}" stroke="{W}" stroke-opacity="0.6" stroke-width="5"/>' for k in range(1, 10)]),
+    g("slice", f'<path d="M70 {_top + _h7:.0f} L200 {_top + _h7:.0f} L200 {_top + 20} Q200 {_top} 180 {_top} L90 {_top} Q70 {_top} 70 {_top + 20}Z" fill="{Y}"/>',
+      f'<path d="M214 {_top} L236 {_top} L236 {_top + _h7:.0f} L214 {_top + _h7:.0f}" stroke="{W}" stroke-width="6" fill="none" stroke-linejoin="round"/>',
+      f'<line x1="236" y1="{_top + _h7 / 2:.0f}" x2="262" y2="{_top + _h7 / 2:.0f}" stroke="{W}" stroke-width="6" stroke-linecap="round"/>'))
+
+# ---------- cân bằng lực: nâng = sức nặng (540×640) ----------
+A["A-CAN-BANG"] = svg("0 0 540 640",
+    g("plane", f'<g transform="translate(14 236) scale(0.66)">' + plane_side(gear=False, shadow=False) + "</g>"),
+    g("lift", arrow_v(270, 300, 8, 54, 130, 76, Y)),
+    g("weight", arrow_v(270, 360, 632, 54, 130, 76, D)),
+    g("equal", f'<rect x="420" y="296" width="80" height="14" rx="7" fill="{W}"/><rect x="420" y="330" width="80" height="14" rx="7" fill="{W}"/>'))
+
+
+# ---------- hai cách nhìn (400×281) và hợp nhất (600×568) ----------
+def mini_wing(ox, oy, s):
+    pts = [(ox + (x - LE[0]) * s, oy + (y - LE[1]) * s) for x, y in UPPER + LOWER[::-1][1:]]
+    return f'<path d="{poly(pts)}" fill="{W}" stroke="{Y}" stroke-width="5" stroke-linejoin="round"/>'
+
+
+def mini_stream(ox, oy, s, gap, up):
+    p = [(ox + (x - LE[0]) * s, oy + (y - LE[1]) * s) for x, y in streamline(gap, up)]
+    return f'<path d="{line(p)}" stroke="{N}" stroke-width="5" fill="none" stroke-linecap="round"/>'
+
+
+_frame = f'<rect x="6" y="6" width="388" height="269" rx="24" fill="{NAVY}" stroke="{W}" stroke-width="6"/>'
+A["A-PANEL-DONG"] = svg("0 0 400 281", g("frame", _frame),
+    g("flow", *[mini_stream(8, 140, 0.45, gp, up) for up in (True, False) for gp in (30, 80)]), g("wing", mini_wing(70, 140, 0.45)))
+A["A-PANEL-AP"] = svg("0 0 400 281", g("frame", _frame), g("wing", mini_wing(70, 140, 0.45)),
+    g("signs", f'<rect x="170" y="70" width="60" height="14" rx="7" fill="{N}"/>',
+      f'<rect x="170" y="206" width="60" height="14" rx="7" fill="{Y}"/><rect x="193" y="183" width="14" height="60" rx="7" fill="{Y}"/>'))
+A["A-HOP-NHAT"] = svg("0 0 600 568",
+    g("lines", f'<path d="M106 566 C106 440 300 460 300 330" stroke="{W}" stroke-width="8" fill="none" stroke-linecap="round"/>',
+      f'<path d="M494 566 C494 440 300 460 300 330" stroke="{W}" stroke-width="8" fill="none" stroke-linecap="round"/>'),
+    g("arrow", arrow_v(300, 340, 10, 60, 150, 90, Y)))
+
+
+# ---------- so sánh 30 / 90 km/h (300×690): mũi tên 1 phần và 9 phần (mỗi phần 55) ----------
+def mini_car(cx, cy, s, streaks=False):
+    out = [f'<g transform="translate({cx - 400 * s:.1f} {cy - 280 * s:.1f}) scale({s})">',
+           f'<path d="M80 330 C76 290 96 268 140 262 L230 252 L300 186 C318 170 336 164 360 164 L520 164 C548 164 566 172 584 190 L650 252 L700 262 C736 268 748 292 744 330 L740 366 C738 380 726 388 712 388 L110 388 C94 388 84 378 82 364Z" fill="{N}"/>',
+           f'<path d="M318 194 C330 182 342 180 360 180 L436 180 L436 252 L262 252Z" fill="{W}" fill-opacity="0.75"/>',
+           f'<path d="M452 180 L520 180 C540 180 552 186 566 200 L612 252 L452 252Z" fill="{W}" fill-opacity="0.75"/>',
+           f'<circle cx="210" cy="384" r="48" fill="{W}"/><circle cx="610" cy="384" r="48" fill="{W}"/>', hand(600, 228, 1.0, -15), "</g>"]
+    if streaks:
+        out += [f'<line x1="{6 + k * 6}" y1="{cy - 30 + k * 18}" x2="{44 + k * 4}" y2="{cy - 30 + k * 18}" stroke="{W}" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round"/>' for k in range(3)]
+    return "".join(out)
+
+
+_U = 55
+A["A-NANG-30"] = svg("0 0 300 690", g("car", mini_car(150, 640, 0.36)), g("arrow", arrow_v(185, 585, 585 - _U, 44, 100, 40, Y, sw=4)))
+A["A-NANG-90"] = svg("0 0 300 690", g("car", mini_car(150, 640, 0.36, streaks=True)),
+    g("arrow", arrow_v(185, 585, 585 - 9 * _U, 44, 100, 40, Y, sw=4),
+      *[f'<line x1="158" y1="{585 - _U * k}" x2="212" y2="{585 - _U * k}" stroke="{N}" stroke-width="5" stroke-linecap="round"/>' for k in range(1, 9)]))
+
+# ---------- đồ thị lực nâng theo tốc độ (600×610) ----------
+_ox, _oy, _sx, _sy = 80, 560, 150, 52      # gốc toạ độ; 1 đơn vị tốc độ = 150 px; 1 đơn vị lực nâng = 52 px
+_curve = [(_ox + _sx * v, _oy - _sy * v * v) for v in [i / 40 * 3.2 for i in range(41)]]
+A["A-DO-THI"] = svg("0 0 600 610",
+    g("axes", arrow_line(_ox, _oy, 580, _oy, W, 7), arrow_line(_ox, _oy, _ox, 20, W, 7)),
+    g("curve", f'<path d="{line(_curve)}" stroke="{Y}" stroke-width="12" fill="none" stroke-linecap="round"/>'),
+    g("marks", *[f'<line x1="{_ox + _sx * v}" y1="{_oy}" x2="{_ox + _sx * v}" y2="{_oy - _sy * v * v}" stroke="{N}" stroke-width="5" stroke-dasharray="10 10"/>'
+                 f'<line x1="{_ox}" y1="{_oy - _sy * v * v}" x2="{_ox + _sx * v}" y2="{_oy - _sy * v * v}" stroke="{N}" stroke-width="5" stroke-dasharray="10 10"/>'
+                 f'<circle cx="{_ox + _sx * v}" cy="{_oy - _sy * v * v}" r="13" fill="{W}" stroke="{Y}" stroke-width="6"/>' for v in (1, 2, 3)]))
+
+# ---------- cánh tà (180×200): bắt đầu ngay sau mép sau cánh (56, 54) ----------
+_ang = math.radians(24)
+_fx = [0.5 * (1 - math.cos(math.pi * i / 20)) for i in range(21)]
+_fu = [(x, 0.10 * (1 - x) * (x ** 0.5) * 2.2) for x in _fx]
+_fd = [(x, -0.03 * (1 - x) * (x ** 0.5) * 2.2) for x in _fx]
+_place_f = lambda x, y: (60 + 120 * (x * math.cos(_ang) + y * math.sin(_ang)), 57 + 120 * (x * math.sin(_ang) - y * math.cos(_ang)))
+_flap = [_place_f(x, y) for x, y in _fu] + [_place_f(x, y) for x, y in _fd[::-1][1:]]
+A["A-CANH-TA"] = svg("0 0 180 200",
+    g("flap", f'<path d="{poly(_flap)}" fill="{Y}" stroke="{W}" stroke-width="6" stroke-linejoin="round"/>',
+      f'<path d="M44 44 Q56 58 66 56" stroke="{W}" stroke-opacity="0.6" stroke-width="5" fill="none" stroke-linecap="round"/>'))
+
+# ---------- thanh so sánh lực đẩy và sức nặng (450×622) ----------
+_b0, _H = 590, 550
+A["A-THANH-LUC"] = svg("0 0 450 622",
+    g("weight", f'<rect x="60" y="{_b0 - _H}" width="140" height="{_H}" rx="18" fill="{D}"/>'),
+    g("thrust", f'<rect x="250" y="{_b0 - _H * 0.29:.0f}" width="140" height="{_H * 0.29:.0f}" rx="18" fill="{O}"/>'),
+    g("third", f'<line x1="30" y1="{_b0 - _H / 3:.0f}" x2="420" y2="{_b0 - _H / 3:.0f}" stroke="{W}" stroke-width="6" stroke-dasharray="18 14" stroke-linecap="round"/>',
+      f'<line x1="30" y1="{_b0}" x2="420" y2="{_b0}" stroke="{W}" stroke-width="8" stroke-linecap="round"/>'))
+
+# ---------- lực đẩy nhỏ (320×175) và lực nâng gấp 3,4 lần (160×728; 1 phần = 198) ----------
+A["A-DAY-NHO"] = svg("0 0 320 175", g("arrow", arrow_h(88, 30, 290, 46, 112, 66, O)))
+_unit = 198
+A["A-NANG-LON"] = svg("0 0 160 728",
+    g("arrow", arrow_v(80, 716, 716 - 3.4 * _unit, 46, 120, 70, Y)),
+    g("ticks", *[f'<line x1="36" y1="{716 - _unit * k}" x2="124" y2="{716 - _unit * k}" stroke="{O}" stroke-width="7" stroke-linecap="round"/>' for k in (1, 2, 3)]))
+
 LAYERS = {
     "A-MAY-BAY": ["plane"], "A-MAY-BAY-NGOC": ["wind", "plane"], "A-MAT-CAT-CANH": ["wind", "chord", "wing"],
     "A-DONG-KHI": ["lines", "crest"], "A-AP-SUAT": ["guides", "top", "bottom"], "A-KHI-XUONG": ["arrow"], "A-LUC-NANG": ["arrow"],
-    "A-MUI-TEN-EP": ["arrows"], "A-LUC-DAY": ["arrow"], "A-NANG-1X": ["plane", "arrow"], "A-NANG-4X": ["plane", "arrow"],
-    "A-DONG-HO": ["dial", "needle"], "A-MAY-BAY-TREN": ["wings", "tail", "body", "engines", "marker"], "A-O-TA": ["tile", "weight"],
+    "A-LUC-DAY": ["arrow"], "A-HON-DA": ["trail", "stone"], "A-MAY-BAY-GIUA": ["plane"], "A-NANG-HOI": ["arrow", "mark"],
+    "A-TRONG-LUONG": ["arrow"], "A-O-TO": ["shadow", "body", "wheel1", "wheel2", "arm", "wind"], "A-BAN-TAY": ["lines", "hand", "wind"],
+    "A-DAY-TAY": ["arrow"], "A-THUYEN": ["splash", "hull", "oar"], "A-NUOC-RA-SAU": ["arrow"], "A-THUYEN-TOI": ["arrow"],
+    "A-THANH-AP-SUAT": ["bar", "slice"], "A-CAN-BANG": ["plane", "lift", "weight", "equal"], "A-PANEL-DONG": ["frame", "flow", "wing"],
+    "A-PANEL-AP": ["frame", "wing", "signs"], "A-HOP-NHAT": ["lines", "arrow"], "A-NANG-30": ["car", "arrow"], "A-NANG-90": ["car", "arrow"],
+    "A-DO-THI": ["axes", "curve", "marks"], "A-CANH-TA": ["flap"], "A-THANH-LUC": ["weight", "thrust", "third"], "A-DAY-NHO": ["arrow"],
+    "A-NANG-LON": ["arrow", "ticks"],
+    "A-DONG-HO": ["dial", "needle"], "A-MAY-BAY-TREN": ["wings", "tail", "body", "engines", "marker"], "A-O-TA": ["tile", "weight", "push"],
     "A-DONG-CO": ["wing", "exhaust", "trails", "nacelle"], "A-BON-LUC": ["plane", "lift", "weight", "thrust", "drag"],
     "A-NUT-DANG-KY": ["button", "label"],
 }
 MOTION = {
+    # ô tô chạy: bánh quay, gió thổi ngược qua bàn tay
+    "A-O-TO": [{"layer": "wheel1", "recipe": "rotate", "period_s": 0.5}, {"layer": "wheel2", "recipe": "rotate", "period_s": 0.5},
+               {"layer": "wind", "recipe": "along", "path": "flow", "spacing": 90, "period_s": 0.4, "r": 6, "fade": 0.5, "opacity": 0.9}],
+    # gió đập vào lòng bàn tay rồi lệch xuống
+    "A-BAN-TAY": [{"layer": "wind", "recipe": "along", "path": "flow", "spacing": 130, "period_s": 0.9, "r": 8, "fade": 0.4, "opacity": 0.95}],
+    # mái chèo gạt qua lại, bọt nước nhấp nháy
+    "A-THUYEN": [{"layer": "oar", "recipe": "bob", "amp": 4, "ax": 18, "period_s": 1.4}, {"layer": "splash", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 0.7}],
     # mũi tên gió tới đẩy nhẹ qua lại theo chiều gió — khung S02-01 không đứng hình khi chưa có dòng khí
     "A-MAT-CAT-CANH": [{"layer": "wind", "recipe": "bob", "amp": 0, "ax": 12, "period_s": 1.0}],
     # khí chảy quanh cánh: chấm sáng chạy dọc đường dòng
