@@ -242,9 +242,11 @@ def test_split_lines_spacex_phrases():
     cases = ["Trung tâm dữ liệu là những nhà kho đầy máy tính, nơi trí tuệ nhân tạo chạy mỗi khi bạn đặt câu hỏi.",
              "Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng, không mây, không ban đêm.",
              "Vệ tinh đầu tiên phải lên quỹ đạo trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi.",
-             "Kế hoạch xử lý vệ tinh hết hạn ở trên sáu trăm ki lô mét cũng chưa được duyệt."]
+             "Kế hoạch xử lý vệ tinh hết hạn ở trên sáu trăm ki lô mét cũng chưa được duyệt.",
+             "Để trí tuệ nhân tạo thông minh hơn, có người định đưa cả trung tâm dữ liệu lên vũ trụ.",
+             "Nhân với một triệu, là gấp đôi tất cả nhà máy điện của Việt Nam cộng lại."]
     for t in cases:
         lines = tl.split_lines(t, 42)
         j = " | ".join(lines)
-        for bad in ("mỗi | khi", "ranh | giới", "giới | ngày", "không | trăm", "ở | trên", "mét cũng |"):
+        for bad in ("mỗi | khi", "ranh | giới", "giới | ngày", "không | trăm", "ở | trên", "mét cũng |", "dữ | liệu", "tâm | dữ", "Việt | Nam"):
             assert bad not in j, j
