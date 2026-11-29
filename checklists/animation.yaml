@@ -24,8 +24,8 @@ items:
     severity: nghiem_trong
     method: auto
     check: svg_palette
-    params: {path: 06_animation/assets.yaml, brief: 00_brief/brief.yaml, max_colors: 4, max_scene_colors: 16}
-    notes: "Chủ dự án (Vinakiwata) DUYỆT ngày 28/11/2026: cảnh minh hoạ (asset kind=scene) dùng màu tự nhiên theo brand.scene_colors; icon, chữ, nút vẫn chỉ dùng 4 màu nhận diện."
+    params: {path: 06_animation/assets.yaml, brief: 00_brief/brief.yaml, storyboard: 02_design/storyboard.yaml, max_colors: 4, max_scene_colors: 16}
+    notes: "Chủ dự án (Vinakiwata) DUYỆT ngày 28/11/2026: cảnh minh hoạ (asset kind=scene) dùng màu tự nhiên theo brand.scene_colors; icon, chữ, nút vẫn chỉ dùng 4 màu nhận diện. DUYỆT 29/11/2026 ('Duyệt sửa ANI-A03'): asset có spectrum: true trong storyboard được dùng thêm bảng màu quang phổ (brand.spectrum_colors); màu quang phổ không tính vào giới hạn 4 màu; chữ, nút và hình khác giữ luật cũ."
   - id: ANI-A04
     group: Kỹ thuật
     title: Có đủ các lớp tách để làm chuyển động
