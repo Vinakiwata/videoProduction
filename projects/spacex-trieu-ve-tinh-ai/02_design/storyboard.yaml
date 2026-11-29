@@ -8,7 +8,8 @@ text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
 style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh vũ trụ (kind scene) bầu trời đêm sao bằng màu tự nhiên; Trái Đất, vệ tinh, sơ đồ, chữ, nút dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; tên lửa, vệ tinh vẽ chung chung, không logo hãng; không chân dung người thật; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
 # Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
 # Ảnh bìa (chủ dự án dặn 'thumbnail thật đặc biệt'; làm lại sau góp ý 'thumbnail quá xấu'): một tranh A-ANH-BIA vẽ sẵn chữ viền đậm (chữ trong ảnh bìa được miễn luật phần tử chữ), Trái Đất nhìn từ quỹ đạo, dòng sông ánh sáng vệ tinh, vệ tinh lớn tiền cảnh; Khỉ ngạc nhiên + logo kênh.
-# Trái Đất A-TRAI-DAT và hai lớp vệ tinh A-VE-TINH-THUA / A-VE-TINH-DAY dùng CHUNG viewBox 500×500 để chồng khít; dòng thời gian dọc A-DONG-THOI-GIAN có 5 chấm ở y 60/330/600/870/1140 của viewBox 200×1200.
+# Bản 2 (làm lại theo góp ý 'nội dung tẻ nhạt'): mỗi khung có một chuyển động lớn mang nghĩa (nhà kho bay lên, lưới ×100 nở, nhà máy điện bật, chấm mốc nảy); dùng nền vũ trụ cho phần lớn khung để không trống nửa dưới.
+# Trái Đất A-TRAI-DAT và A-VE-TINH-DAY dùng CHUNG viewBox 500×500 để chồng khít; dòng thời gian dọc A-DONG-THOI-GIAN có 3 vòng ở y 60/600/1140 của viewBox 200×1200 (ô 14,22,12,40.5 → mốc ở y 24,0 / 41,0 / 58,0 %).
 assets:
 - id: A-ANH-BIA
   kind: scene
@@ -48,12 +49,6 @@ assets:
   - '#669F2D'
   - '#FFFFFF'
   - '#0B3D91'
-- id: A-VE-TINH-THUA
-  kind: diagram
-  description: Lớp chấm vệ tinh THƯA (khoảng vài chục chấm trắng nhỏ) rải trên vành quanh Trái Đất — tượng trưng 17.000 vệ tinh hiện có; khớp đúng Trái Đất khi chồng cùng ô
-  colors:
-  - '#FFFFFF'
-  - '#FFC907'
 - id: A-VE-TINH-DAY
   kind: diagram
   description: 'Vành đai vệ tinh DÀY ĐẶC quanh Trái Đất: hàng nghìn chấm vàng và trắng xếp thành nhiều vòng elip nghiêng, lấp lánh (lớp riêng) — tượng trưng 1 triệu vệ tinh; khớp đúng
@@ -85,73 +80,67 @@ assets:
   - '#FFFFFF'
 - id: A-VE-TINH
   kind: illustration
-  description: 'Vệ tinh Starmind vẽ chung chung nhìn chéo: khối máy tính hình hộp ở giữa (có đèn xanh nhấp nháy), hai cánh pin mặt trời xanh đậm kẻ ô trắng dang hai bên, một tấm tản
-    nhiệt trắng gấp nếp phía dưới; không logo'
+  description: 'Vệ tinh trung tâm dữ liệu vẽ chung chung nhìn chéo: khối máy tính hình hộp ở giữa (có đèn xanh nhấp nháy), hai cánh pin mặt trời xanh đậm kẻ ô trắng dang hai bên, một
+    tấm tản nhiệt trắng gấp nếp phía dưới; không logo'
   colors:
   - '#0B3D91'
   - '#0078E0'
   - '#FFFFFF'
   - '#FFC907'
-- id: A-WIFI-GACH
-  kind: icon
-  description: 'Biểu tượng tròn nền trắng: sóng wifi xanh bị gạch chéo cam — ''không phải để phát internet'''
-  colors:
-  - '#FFFFFF'
-  - '#0078E0'
-  - '#FD8305'
-- id: A-CHIP-AI
-  kind: icon
-  description: 'Biểu tượng tròn nền trắng: con chip vuông xanh đậm có chân hai bên, giữa có bộ não giản lược vàng phát sáng — trí tuệ nhân tạo'
-  colors:
-  - '#FFFFFF'
-  - '#0B3D91'
-  - '#FFC907'
-- id: A-KHOI-NHO
-  kind: diagram
-  description: Một khối lập phương nhỏ màu trắng viền vàng — 17.000 vệ tinh hiện có
-  colors:
-  - '#FFFFFF'
-  - '#FFC907'
-- id: A-LUOI-60
-  kind: diagram
-  description: Lưới 10 cột × 6 hàng = 60 khối lập phương vàng giống hệt khối nhỏ, hiện dần từng hàng — 1 triệu vệ tinh
-  colors:
-  - '#FFC907'
-  - '#FFFFFF'
-- id: A-QUY-DAO
-  kind: diagram
-  description: Mặt cắt một phần Trái Đất cong ở dưới khung (đại dương xanh), phía trên là dải quỹ đạo tô vàng mờ giữa hai đường cong đứt (500 km và 1.002 km), nhiều vệ tinh trắng nhỏ
-    chạy dọc dải; thước đo độ cao trắng bên trái có 3 vạch
-  colors:
-  - '#0078E0'
-  - '#669F2D'
-  - '#FFC907'
-  - '#FFFFFF'
 - id: A-NHA-KHO-MAY-CHU
   kind: illustration
-  description: 'Nhà kho trung tâm dữ liệu cắt ngang: mái xám, bên trong 3 dãy tủ máy chủ xanh đậm với đèn xanh và vàng nhấp nháy (lớp riêng), quạt làm mát trên mái'
+  description: 'Nhà kho trung tâm dữ liệu cắt ngang: mái xám, bên trong 3 dãy tủ máy chủ xanh đậm với đèn xanh và vàng nhấp nháy (lớp riêng), quạt làm mát trên mái quay (lớp riêng)'
   colors:
   - '#0B3D91'
   - '#0078E0'
   - '#FFC907'
   - '#FFFFFF'
-- id: A-DIEN-THOAI-HOI
+- id: A-O-KHOA
   kind: icon
-  description: Điện thoại xanh đậm, bong bóng câu hỏi trắng có dấu hỏi vàng bay ra phía trên
+  description: Ổ khoá lớn màu vàng, quai trắng, giữa thân khoá có dấu hỏi xanh đậm — 'bí mật để dành'; thân khoá lắc nhẹ (lớp riêng)
   colors:
+  - '#FFC907'
+  - '#FFFFFF'
   - '#0B3D91'
+- id: A-KHOI-NHO
+  kind: diagram
+  description: Một khối lập phương màu trắng viền vàng — Starlink, khoảng 10.000 vệ tinh
+  colors:
   - '#FFFFFF'
   - '#FFC907'
-- id: A-COT-DIEN
-  kind: icon
-  description: Cột điện cao thế trắng với tia sét vàng chạy dọc dây — tốn điện
+- id: A-LUOI-100
+  kind: diagram
+  description: Lưới vuông 10 × 10 = 100 khối lập phương vàng giống hệt khối Starlink — 1 triệu vệ tinh; các hàng lấp lánh lần lượt (lớp riêng)
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NHA-MAY-DIEN
+  kind: illustration
+  description: 'Một cụm nhà máy điện giản lược nhìn nghiêng: hai tháp làm mát trắng có hơi nước bốc lên (lớp riêng), nhà máy xanh đậm, cột điện vàng có tia sét — đại diện ''toàn bộ nhà
+    máy điện Việt Nam'''
   colors:
   - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#0078E0'
+- id: A-DONG-HO-DIEN
+  kind: icon
+  description: Đồng hồ điện tròn nền trắng, mặt số xanh đậm, kim vàng quay tít (lớp riêng) và tia sét vàng nhỏ
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-DAY-NHA
+  kind: illustration
+  description: Hai hàng nhà nhỏ mái cam tường trắng cửa sổ vàng sáng (lớp riêng nhấp nháy), dây điện vàng nối lên phía trên — 'cả trăm nghìn hộ gia đình'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
   - '#FFC907'
   - '#0B3D91'
 - id: A-GIOT-NUOC
   kind: icon
-  description: Ba giọt nước xanh dương lớn rơi vào ống làm mát trắng — tốn nước
+  description: Ba giọt nước xanh dương lớn rơi vào ống làm mát trắng — tốn nước (giọt rơi, lớp riêng)
   colors:
   - '#0078E0'
   - '#FFFFFF'
@@ -164,13 +153,6 @@ assets:
   - '#0B3D91'
   - '#FFC907'
   - '#FFFFFF'
-- id: A-LASER-NOI
-  kind: diagram
-  description: Ba vệ tinh nhỏ xếp ngang nối với nhau bằng tia laser vàng mảnh (vệt sáng chạy dọc tia)
-  colors:
-  - '#FFFFFF'
-  - '#FFC907'
-  - '#0B3D91'
 - id: A-NHIET-KE
   kind: icon
   description: Nhiệt kế trắng lớn, bầu xanh, vạch chia, cột chất lỏng xanh dương ở giữa; dấu hỏi vàng bên cạnh
@@ -180,11 +162,20 @@ assets:
   - '#FFC907'
 - id: A-TOA-NHIET
   kind: diagram
-  description: 'Hai ô so sánh: ô trái ''Trái Đất'' — chip với quạt quay và dòng nước xanh mang nhiệt đi (mũi tên); ô phải ''vũ trụ'' nền tối — chip nối tấm tản nhiệt trắng, nhiệt chỉ
-    toả ra thành các vòng sóng cam (sóng toả, lớp riêng)'
+  description: 'Hai ô so sánh xếp trên–dưới: ô trên ''Trái Đất'' — chip với quạt quay và dòng nước xanh mang nhiệt đi (mũi tên ra ngoài); ô dưới ''vũ trụ'' nền tối — chip đỏ cam nóng,
+    các vòng sóng nhiệt cam dội lại quanh chip vì không có gì mang đi (sóng đập, lớp riêng)'
   colors:
   - '#FFFFFF'
   - '#0078E0'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-PHICH-NUOC
+  kind: diagram
+  description: 'Mặt cắt cái phích nước: vỏ ngoài xanh, ruột thuỷ tinh trắng hai lớp, khe chân không giữa hai lớp (chấm mờ), nước nóng cam bên trong có hơi bốc lên ở miệng (lớp riêng),
+    mũi tên nhiệt cam dội ngược vào trong ở thành phích'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
   - '#FD8305'
   - '#0B3D91'
 - id: A-SO-SANH-TAN-NHIET
@@ -203,8 +194,8 @@ assets:
   - '#5E270E'
 - id: A-VA-CHAM
   kind: diagram
-  description: Nhiều quỹ đạo elip trắng mảnh giao nhau quanh một Trái Đất nhỏ ở giữa, vệ tinh vàng trên các quỹ đạo; vài cặp vệ tinh bay sát có vòng cảnh báo cam nhấp nháy (lớp riêng)
-    và vài mảnh rác nhỏ văng ra
+  description: Nhiều quỹ đạo elip trắng mảnh giao nhau quanh một Trái Đất nhỏ ở giữa, vệ tinh vàng trên các quỹ đạo chạy vòng (lớp riêng); vài cặp vệ tinh bay sát có vòng cảnh báo cam
+    nhấp nháy (lớp riêng)
   colors:
   - '#FFFFFF'
   - '#FFC907'
@@ -228,18 +219,16 @@ assets:
   - '#5E270E'
 - id: A-DONG-THOI-GIAN
   kind: diagram
-  description: 'Dòng thời gian thẳng đứng: đường trắng dọc với 5 chấm tròn vàng cách đều (mốc 2026, 2033, 2035, 2038, 2040), đoạn đã qua tô vàng; số năm đặt bằng phần tử chữ bên phải'
+  description: 'Dòng thời gian thẳng đứng: đường trắng dọc với 3 vòng tròn trắng rỗng cách đều (mốc 2026, 2033, 2040); số năm đặt bằng phần tử chữ bên phải'
   colors:
   - '#FFFFFF'
   - '#FFC907'
-- id: A-BA-CAU-HOI
-  kind: diagram
-  description: 'Ba ô vuông bo góc trắng xếp ngang, mỗi ô một biểu tượng: tên lửa (giá phóng), con chip (tiền mua chip), tấm tản nhiệt (làm mát), góc mỗi ô có dấu hỏi cam'
+- id: A-CHAM-SANG
+  kind: icon
+  description: Chấm tròn vàng sáng có quầng vàng mờ toả ra (lớp riêng đập nhẹ) — đánh dấu mốc đang được nhắc
   colors:
-  - '#FFFFFF'
-  - '#0B3D91'
-  - '#FD8305'
   - '#FFC907'
+  - '#FFFFFF'
 - id: A-BINH-LUAN
   kind: icon
   description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
@@ -255,7 +244,7 @@ assets:
   - '#5E270E'
 - id: A-KHI-NGAC-NHIEN
   kind: mascot
-  description: Khỉ ôm má ngạc nhiên — ảnh bìa và lúc nghe 'gấp gần 60 lần'
+  description: Khỉ ôm má ngạc nhiên — ảnh bìa và lúc nghe 'đưa cả trung tâm dữ liệu lên vũ trụ'
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -263,7 +252,7 @@ assets:
   expression: ngac-nhien
 - id: A-KHI-THAC-MAC
   kind: mascot
-  description: Khỉ chống cằm thắc mắc — 'vũ trụ không lạnh như ta tưởng?'
+  description: Khỉ chống cằm thắc mắc — 'vũ trụ lạnh, chắc làm mát dễ?'
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -325,15 +314,82 @@ shots:
   - name: whoosh nhẹ
     target: e0
     event: enter
-  notes: 'Ảnh bìa làm lại (chủ dự án: ''thumbnail quá xấu''): một bức tranh hoàn chỉnh vẽ sẵn chữ — ''1 TRIỆU'' vàng viền đậm khổng lồ, ''VỆ TINH AI?!''; Trái Đất khổng lồ nhìn từ quỹ
-    đạo, các dòng sông ánh sáng vệ tinh uốn theo chân trời, vệ tinh lớn tiền cảnh, Mặt Trời lóe ở mép; Khỉ ngạc nhiên trên chân trời bên phải, logo kênh góc trái dưới. Tĩnh, đủ ngay
-    khung 0.'
+  notes: 'Ảnh bìa: một bức tranh hoàn chỉnh vẽ sẵn chữ — ''1 TRIỆU'' vàng viền đậm khổng lồ, ''VỆ TINH AI?!''; Trái Đất khổng lồ nhìn từ quỹ đạo, các dòng sông ánh sáng vệ tinh, vệ tinh
+    lớn tiền cảnh; Khỉ ngạc nhiên, logo kênh góc trái dưới. Tĩnh, đủ ngay khung 0.'
 - id: S01-01-a
   segment: S01-01
   span:
   - 0
-  - 0.55
-  purpose: 'Tin: ngày 25/11 nước Mỹ cho phép'
+  - 1
+  purpose: 'Nghịch lý: đưa cả trung tâm dữ liệu lên vũ trụ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VU-TRU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-NHA-KHO-MAY-CHU
+    box:
+      x: 10
+      y: 30
+      w: 70
+      h: 24.6
+    enter:
+      anim: slide_up
+      at: 0.4
+      dur_s: 0.9
+      ease: ease_out
+    loop:
+      anim: bob
+      period_s: 2.2
+  - id: e3
+    text: máy tính… lên vũ trụ?!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box: &id003
+      x: 56
+      y: 57
+      w: 28
+      h: 15.75
+    enter:
+      anim: pop
+      at: 0.7
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Nhà kho máy chủ từ đáy khung bay vút lên giữa trời sao đúng 'đưa cả trung tâm dữ liệu lên vũ trụ', rồi dập dềnh như đang trôi; Khỉ ngạc nhiên (lần phản ứng 1).
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.42
+  purpose: Nước Mỹ bật đèn xanh
   background: '#0B3D91'
   focal: e3
   camera:
@@ -370,7 +426,7 @@ shots:
       h: 14.6
     enter:
       anim: pop
-      at: 0.6
+      at: 0.62
       dur_s: 0.4
       ease: back_out
   - id: e4
@@ -378,11 +434,7 @@ shots:
     style: label
     font_px: 52
     color: '#FFC907'
-    box: &id002
-      x: 7
-      y: 12
-      w: 76
-      h: 6
+    box: *id001
     enter:
       anim: fade
       at: 0.1
@@ -391,13 +443,13 @@ shots:
   - name: pop
     target: e3
     event: enter
-  notes: Tờ giấy phép trượt lên; con dấu tích xanh đóng đúng 'cho phép'.
-- id: S01-01-b
-  segment: S01-01
+  notes: Tờ giấy phép trượt lên; con dấu tích xanh đóng đúng 'bật đèn xanh'.
+- id: S01-02-b
+  segment: S01-02
   span:
-  - 0.55
+  - 0.42
   - 1
-  purpose: Phóng tới một triệu vệ tinh lên quỹ đạo
+  purpose: SpaceX được phóng tới một triệu vệ tinh
   background: '#0B3D91'
   focal: e3
   camera:
@@ -415,17 +467,17 @@ shots:
       anim: shimmer
   - id: e2
     asset: A-TRAI-DAT
-    box: &id001
+    box: &id002
       x: 13
       y: 28
       w: 64
       h: 36
   - id: e3
     asset: A-VE-TINH-DAY
-    box: *id001
+    box: *id002
     enter:
       anim: scale_in
-      at: 0.2
+      at: 0.45
       dur_s: 0.8
       ease: ease_out
   - id: e4
@@ -437,18 +489,228 @@ shots:
       h: 20.25
     enter:
       anim: slide_up
-      at: 0
+      at: 0.1
       dur_s: 0.6
       ease: ease_out
-  notes: Tên lửa phóng lên bên phải; vành đai vệ tinh bung ra quanh Trái Đất đúng 'một triệu vệ tinh lên quỹ đạo'.
-- id: S01-02-a
-  segment: S01-02
+  - id: e5
+    text: 'SpaceX: 1 triệu vệ tinh'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 67
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  notes: Tên lửa phóng lên bên phải; vành đai vệ tinh dày bung ra quanh Trái Đất đúng 'một triệu vệ tinh'; chữ SpaceX lớn để người xem đọc được tên.
+- id: S01-03-a
+  segment: S01-03
   span:
   - 0
   - 1
-  purpose: Không phải phát internet mà làm trung tâm dữ liệu AI
+  purpose: 'Mở bí mật: bài toán khó nhất, để dành đến cuối'
   background: '#0B3D91'
-  focal: e4
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.1
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VU-TRU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-O-KHOA
+    box:
+      x: 28
+      y: 26
+      w: 34
+      h: 30.6
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: bài toán khó nhất?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  notes: Ổ khoá có dấu hỏi lắc nhẹ giữa vũ trụ — vòng lặp mở, sẽ mở khoá ở S04-01.
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Starlink, mạng vệ tinh lớn nhất, có khoảng 10.000 vệ tinh
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VU-TRU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e4
+    text: 1 triệu lớn cỡ nào?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.02
+      dur_s: 0.3
+  - id: e2
+    asset: A-KHOI-NHO
+    box:
+      x: 35
+      y: 30
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Starlink: 10.000'
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 45
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  notes: Một khối trắng lớn ở giữa đại diện Starlink, hiện đúng 'Starlink'.
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Một triệu là gấp một trăm lần
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VU-TRU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-LUOI-100
+    box:
+      x: 13
+      y: 24
+      w: 64
+      h: 36
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.6
+      ease: back_out
+  - id: e4
+    text: × 100
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 62
+      w: 76
+      h: 8
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khối Starlink nhân thành lưới 10 × 10 khối vàng nở ra đúng 'gấp một trăm lần'; các hàng lấp lánh lần lượt.
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Giữ hình quy mô
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VU-TRU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-LUOI-100
+    box:
+      x: 13
+      y: 24
+      w: 64
+      h: 36
+  - id: e4
+    text: × 100
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 62
+      w: 76
+      h: 8
+  notes: 'Đoạn lặng 0,6 giây: giữ nguyên khung trước (lưới vẫn lấp lánh).'
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 0.45
+  purpose: Mỗi vệ tinh dùng khoảng 175 kW điện
+  background: '#0B3D91'
+  focal: e2
   camera:
     move: static
   transition_in: crossfade
@@ -464,7 +726,7 @@ shots:
       anim: shimmer
   - id: e2
     asset: A-VE-TINH
-    box: &id004
+    box:
       x: 8
       y: 25
       w: 76
@@ -478,287 +740,120 @@ shots:
       anim: bob
       period_s: 2.4
   - id: e3
-    asset: A-WIFI-GACH
-    box:
-      x: 12
-      y: 50
-      w: 24
-      h: 13.5
-    enter:
-      anim: pop
-      at: 0.08
-      dur_s: 0.4
-      ease: back_out
-  - id: e4
-    asset: A-CHIP-AI
-    box:
-      x: 52
-      y: 50
-      w: 24
-      h: 13.5
-    enter:
-      anim: pop
-      at: 0.4
-      dur_s: 0.4
-      ease: back_out
-  - id: e5
-    text: 'trung tâm dữ liệu AI
-
-      trên trời'
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box: &id005
-      x: 7
-      y: 12
-      w: 76
-      h: 10.5
-    enter:
-      anim: fade
-      at: 0.38
-      dur_s: 0.3
-  notes: Biểu tượng wifi bị gạch bật đúng 'Không phải để phát internet'; chip AI sáng bật đúng 'trung tâm dữ liệu cho trí tuệ nhân tạo'.
-- id: S02-01-a
-  segment: S02-01
-  span:
-  - 0
-  - 1
-  purpose: Hiện cả thế giới mới có khoảng 17.000 vệ tinh
-  background: '#0B3D91'
-  focal: e3
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e0
-    asset: A-VU-TRU
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-    loop:
-      anim: shimmer
-  - id: e2
-    asset: A-TRAI-DAT
-    box: *id001
-    enter:
-      anim: scale_in
-      at: 0
-      dur_s: 0.5
-      ease: ease_out
-  - id: e3
-    asset: A-VE-TINH-THUA
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.45
-      dur_s: 0.3
-  - id: e4
-    text: hiện có khoảng 17.000
+    text: '1 vệ tinh: 175 kW'
     style: label
     font_px: 64
     color: '#FFC907'
     box:
       x: 7
-      y: 67
+      y: 52
       w: 76
       h: 6
     enter:
       anim: fade
-      at: 0.45
-      dur_s: 0.3
-  notes: Trái Đất trống rồi lớp vệ tinh thưa hiện ra đúng 'khoảng mười bảy nghìn vệ tinh'.
-- id: S02-02-a
-  segment: S02-02
-  span:
-  - 0
-  - 1
-  purpose: Một triệu = gần 60 lần tất cả vệ tinh hiện có
-  background: '#0B3D91'
-  focal: e3
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e2
-    asset: A-KHOI-NHO
-    box:
-      x: 9
-      y: 30
-      w: 12
-      h: 6.75
-    enter:
-      anim: pop
-      at: 0.02
-      dur_s: 0.4
-      ease: back_out
-  - id: e6
-    text: '17.000'
-    style: label
-    font_px: 48
-    color: '#FFFFFF'
-    box:
-      x: 7
-      y: 38
-      w: 20
-      h: 4.5
-    enter:
-      anim: fade
-      at: 0.02
-      dur_s: 0.3
-  - id: e3
-    asset: A-LUOI-60
-    box:
-      x: 27
-      y: 24
-      w: 56
-      h: 21
-    enter:
-      anim: scale_in
-      at: 0.25
-      dur_s: 0.6
-      ease: ease_out
-  - id: e7
-    text: 1 triệu
-    style: label
-    font_px: 48
-    color: '#FFFFFF'
-    box:
-      x: 42
-      y: 46.5
-      w: 26
-      h: 4.5
-    enter:
-      anim: fade
-      at: 0.3
-      dur_s: 0.3
-  - id: e4
-    text: gấp gần 60 lần
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box: *id002
-    enter:
-      anim: fade
       at: 0.1
       dur_s: 0.3
-  - id: e5
-    asset: A-KHI-NGAC-NHIEN
-    box: &id003
-      x: 56
-      y: 57
-      w: 28
-      h: 15.75
-    enter:
-      anim: pop
-      at: 0.55
-      dur_s: 0.4
-      ease: back_out
-  sfx:
-  - name: pop
-    target: e5
-    event: enter
-  notes: Khối nhỏ 17.000 ở trái; lưới 60 khối bằng nó hiện ra đúng 'gấp gần sáu mươi lần'; Khỉ ngạc nhiên (lần phản ứng 1).
-- id: S02-03-a
-  segment: S02-03
-  span:
-  - 0
-  - 1
-  purpose: Giữ hình quy mô
-  background: '#0B3D91'
-  focal: e3
-  camera:
-    move: static
-  transition_in: cut
-  elements:
-  - id: e2
-    asset: A-KHOI-NHO
-    box:
-      x: 9
-      y: 30
-      w: 12
-      h: 6.75
-  - id: e6
-    text: '17.000'
-    style: label
-    font_px: 48
-    color: '#FFFFFF'
-    box:
-      x: 7
-      y: 38
-      w: 20
-      h: 4.5
-  - id: e3
-    asset: A-LUOI-60
-    box:
-      x: 27
-      y: 24
-      w: 56
-      h: 21
-  - id: e7
-    text: 1 triệu
-    style: label
-    font_px: 48
-    color: '#FFFFFF'
-    box:
-      x: 42
-      y: 46.5
-      w: 26
-      h: 4.5
-  - id: e4
-    text: gấp gần 60 lần
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box: *id002
-  - id: e5
-    asset: A-KHI-NGAC-NHIEN
-    box: *id003
-  notes: 'Đoạn lặng 0,6 giây: giữ nguyên khung trước.'
-- id: S02-04-a
+  notes: Cận cảnh một vệ tinh, đèn lõi nhấp nháy; nhãn công suất đúng 'một trăm bảy mươi lăm ki lô oát'.
+- id: S02-04-b
   segment: S02-04
   span:
-  - 0
+  - 0.45
   - 1
-  purpose: Tên Starmind, độ cao 500 đến khoảng 1.000 km
+  purpose: 'Nhân một triệu: gấp đôi toàn bộ nhà máy điện Việt Nam'
   background: '#0B3D91'
-  focal: e2
+  focal: e5
   camera:
     move: static
   transition_in: crossfade
   elements:
   - id: e2
-    asset: A-QUY-DAO
-    box:
-      x: 6
-      y: 26
-      w: 78
-      h: 32.9
+    text: 'cả Việt Nam: 87.600 MW'
+    style: label
+    font_px: 52
+    color: '#FFFFFF'
+    box: *id001
     enter:
-      anim: scale_in
-      at: 0
-      dur_s: 0.5
-      ease: ease_out
+      anim: fade
+      at: 0.02
+      dur_s: 0.3
   - id: e3
-    text: Starmind, 500–1.000 km
+    asset: A-NHA-MAY-DIEN
+    box:
+      x: 27
+      y: 19
+      w: 36
+      h: 15.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: '1 triệu vệ tinh: 175.000 MW'
     style: label
     font_px: 52
     color: '#FFC907'
-    box: *id002
+    box:
+      x: 7
+      y: 37
+      w: 76
+      h: 6
     enter:
       anim: fade
-      at: 0.1
+      at: 0.2
       dur_s: 0.3
-  notes: Mặt cắt Trái Đất, dải quỹ đạo 500–1.002 km tô vàng, vệ tinh chạy dọc dải.
+  - id: e5
+    asset: A-NHA-MAY-DIEN
+    box:
+      x: 8
+      y: 44
+      w: 36
+      h: 15.2
+    enter:
+      anim: pop
+      at: 0.28
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-NHA-MAY-DIEN
+    box:
+      x: 46
+      y: 44
+      w: 36
+      h: 15.2
+    enter:
+      anim: pop
+      at: 0.36
+      dur_s: 0.4
+      ease: back_out
+  - id: e7
+    text: gấp đôi!
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 62
+      w: 76
+      h: 8
+    enter:
+      anim: pop
+      at: 0.42
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e7
+    event: enter
+  notes: 'Trên: một cụm nhà máy điện = toàn bộ điện Việt Nam; dưới: hai cụm bật lần lượt = một triệu vệ tinh; ''gấp đôi!'' nảy đúng lời ''gấp đôi''.'
 - id: S03-01-a
   segment: S03-01
   span:
   - 0
   - 1
-  purpose: Trung tâm dữ liệu là nhà kho đầy máy tính chạy AI
+  purpose: Vì sao lên vũ trụ? Vì AI rất đói điện
   background: '#0B3D91'
-  focal: e2
+  focal: e3
   camera:
     move: static
   transition_in: crossfade
@@ -766,44 +861,48 @@ shots:
   - id: e2
     asset: A-NHA-KHO-MAY-CHU
     box:
-      x: 6
-      y: 24
-      w: 78
-      h: 27.4
+      x: 10
+      y: 22
+      w: 70
+      h: 24.6
     enter:
       anim: scale_in
       at: 0
       dur_s: 0.5
       ease: back_out
   - id: e3
-    asset: A-DIEN-THOAI-HOI
+    asset: A-DONG-HO-DIEN
     box:
-      x: 10
-      y: 54
-      w: 20
-      h: 16.9
+      x: 33
+      y: 49
+      w: 24
+      h: 13.5
     enter:
-      anim: slide_up
-      at: 0.55
-      dur_s: 0.5
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
       ease: back_out
   - id: e4
-    text: nhà kho đầy máy tính
+    text: AI rất đói điện
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box:
+      x: 7
+      y: 66
+      w: 76
+      h: 6
     enter:
       anim: fade
-      at: 0.15
+      at: 0.3
       dur_s: 0.3
-  notes: Nhà kho cắt ngang, đèn tủ máy nhấp nháy; điện thoại có câu hỏi trồi lên đúng 'mỗi khi bạn đặt câu hỏi'.
+  notes: Nhà kho máy chủ; đồng hồ điện bật ra, kim quay tít đúng 'rất đói điện'.
 - id: S03-02-a
   segment: S03-02
   span:
   - 0
   - 1
-  purpose: Ngốn rất nhiều điện và nước làm mát
+  purpose: Một trung tâm dữ liệu AI dùng điện bằng 100.000 hộ, lại tốn nước
   background: '#0B3D91'
   focal: e3
   camera:
@@ -813,45 +912,45 @@ shots:
   - id: e2
     asset: A-NHA-KHO-MAY-CHU
     box:
-      x: 6
-      y: 24
-      w: 78
-      h: 27.4
-  - id: e3
-    asset: A-COT-DIEN
-    box:
       x: 10
-      y: 54
-      w: 20
-      h: 16.9
+      y: 22
+      w: 70
+      h: 24.6
+  - id: e3
+    asset: A-DAY-NHA
+    box:
+      x: 8
+      y: 48
+      w: 52
+      h: 19.5
     enter:
-      anim: pop
-      at: 0.1
-      dur_s: 0.4
+      anim: slide_up
+      at: 0.25
+      dur_s: 0.6
       ease: back_out
   - id: e4
-    asset: A-GIOT-NUOC
-    box:
-      x: 58
-      y: 54
-      w: 20
-      h: 16.9
-    enter:
-      anim: pop
-      at: 0.5
-      dur_s: 0.4
-      ease: back_out
-  - id: e5
-    text: tốn điện, tốn nước
+    text: = 100.000 hộ gia đình
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id001
     enter:
       anim: fade
-      at: 0.05
+      at: 0.3
       dur_s: 0.3
-  notes: Cột điện có tia điện bật đúng 'ngốn rất nhiều điện'; giọt nước bật đúng 'nhiều nước để làm mát'.
+  - id: e5
+    asset: A-GIOT-NUOC
+    box:
+      x: 64
+      y: 48
+      w: 18
+      h: 15.2
+    enter:
+      anim: pop
+      at: 0.75
+      dur_s: 0.4
+      ease: back_out
+  notes: Hai hàng nhà nhỏ trồi lên, dây điện nối vào nhà kho đúng 'cả trăm nghìn hộ gia đình'; giọt nước bật đúng 'nhiều nước để làm mát'.
 - id: S03-03-a
   segment: S03-03
   span:
@@ -861,7 +960,8 @@ shots:
   background: '#0B3D91'
   focal: e2
   camera:
-    move: static
+    move: zoom_in
+    amount: 0.06
   transition_in: crossfade
   elements:
   - id: e0
@@ -905,9 +1005,9 @@ shots:
   span:
   - 0
   - 1
-  purpose: Mỗi vệ tinh khoảng 175 kW máy tính, nối nhau bằng laser
+  purpose: 'Đã có thật: vệ tinh nhỏ chạy AI trên quỹ đạo, gửi lời chào'
   background: '#0B3D91'
-  focal: e2
+  focal: e4
   camera:
     move: static
   transition_in: crossfade
@@ -922,42 +1022,58 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    asset: A-VE-TINH
-    box: *id004
-    enter:
-      anim: scale_in
-      at: 0
-      dur_s: 0.5
-      ease: back_out
-  - id: e3
-    asset: A-LASER-NOI
-    box:
-      x: 6
-      y: 50
-      w: 78
-      h: 16.45
-    enter:
-      anim: draw
-      at: 0.68
-      dur_s: 0.6
-      ease: ease_in_out
-  - id: e4
-    text: khoảng 175 kW mỗi vệ tinh
+    text: AI đã chạy trên quỹ đạo
     style: label
     font_px: 52
     color: '#FFC907'
-    box: *id002
+    box: *id001
     enter:
       anim: fade
       at: 0.2
       dur_s: 0.3
-  notes: 'Cận cảnh vệ tinh: khối máy tính, cánh pin, tản nhiệt; tia laser nối sang hai vệ tinh bên cạnh vẽ dần đúng ''nói chuyện với nhau bằng tia la de''.'
+  - id: e3
+    asset: A-VE-TINH
+    box:
+      x: 14
+      y: 24
+      w: 62
+      h: 17.4
+    enter:
+      anim: slide_left
+      at: 0.25
+      dur_s: 0.8
+      ease: ease_out
+    loop:
+      anim: bob
+      period_s: 2.0
+  - id: e4
+    text: '“Xin chào,
+
+      người Trái Đất!”'
+    style: label
+    font_px: 72
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 47
+      w: 76
+      h: 11
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Vệ tinh nhỏ bay vào từ phải đúng 'một vệ tinh nhỏ'; lời chào bật ra như bong bóng thoại đúng 'Xin chào, người Trái Đất!'.
 - id: S04-01-a
   segment: S04-01
   span:
   - 0
   - 1
-  purpose: 'Cái bẫy: vũ trụ không lạnh như ta tưởng'
+  purpose: 'Mở khoá bí mật: vũ trụ lạnh thì làm mát dễ?'
   background: '#0B3D91'
   focal: e2
   camera:
@@ -982,81 +1098,141 @@ shots:
       h: 27
     enter:
       anim: pop
-      at: 0.02
+      at: 0.3
       dur_s: 0.4
       ease: back_out
   - id: e3
-    text: vũ trụ không "lạnh"?
+    text: vũ trụ lạnh, dễ làm mát?
     style: label
-    font_px: 64
+    font_px: 52
     color: '#FFC907'
-    box: *id002
+    box: *id001
     enter:
       anim: fade
-      at: 0.05
+      at: 0.15
       dur_s: 0.3
   - id: e4
     asset: A-KHI-THAC-MAC
     box: *id003
     enter:
       anim: pop
-      at: 0.4
+      at: 0.55
       dur_s: 0.4
       ease: back_out
   sfx:
   - name: pop nhẹ
     target: e4
     event: enter
-  notes: Nhiệt kế giữa vũ trụ, dấu hỏi; Khỉ thắc mắc đúng 'không hề lạnh như ta tưởng' (lần phản ứng 2).
+  notes: 'Đóng vòng lặp ở S01-03: ''bài toán khó nhất'' là làm mát. Nhiệt kế giữa vũ trụ; Khỉ thắc mắc đúng ''đúng không?'' (lần phản ứng 2).'
 - id: S04-02-a
   segment: S04-02
   span:
   - 0
   - 1
-  purpose: Chân không không mang nhiệt đi, chỉ toả bằng bức xạ qua tấm tản nhiệt lớn
+  purpose: 'Sai: chân không không mang nhiệt đi'
   background: '#0B3D91'
   focal: e2
   camera:
     move: static
   transition_in: crossfade
   elements:
+  - id: e4
+    text: Sai!
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
   - id: e2
     asset: A-TOA-NHIET
     box:
-      x: 6
-      y: 24
-      w: 78
-      h: 30.7
+      x: 15
+      y: 22
+      w: 60
+      h: 47.2
     enter:
       anim: scale_in
-      at: 0
+      at: 0.15
       dur_s: 0.5
       ease: ease_out
   - id: e3
-    text: chỉ toả nhiệt bằng bức xạ
+    text: 'chân không: nhiệt bị kẹt'
     style: label
     font_px: 52
     color: '#FFC907'
     box:
       x: 7
-      y: 60
+      y: 70
       w: 76
-      h: 6
+      h: 5.4
     enter:
       anim: fade
-      at: 0.5
+      at: 0.25
       dur_s: 0.3
-  notes: Ô trái quạt quay, nước chảy mang nhiệt đi; ô phải chỉ có vòng sóng cam toả ra từ tấm tản nhiệt đúng 'toả nhiệt thành bức xạ'.
+  sfx:
+  - name: pop nhẹ
+    target: e4
+    event: enter
+  notes: '''Sai!'' cam nảy ngay đầu câu; ô trên quạt và nước mang nhiệt đi, ô dưới sóng nhiệt dội quanh chip nóng.'
 - id: S04-03-a
   segment: S04-03
   span:
   - 0
   - 1
-  purpose: 1 MW cần khoảng 1.600 m² tản nhiệt — gần bằng 4 sân bóng rổ
+  purpose: Giống cái phích nước giữ nóng nhờ lớp chân không
   background: '#0B3D91'
-  focal: e3
+  focal: e2
   camera:
-    move: static
+    move: zoom_in
+    amount: 0.08
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-PHICH-NUOC
+    box:
+      x: 25
+      y: 22
+      w: 40
+      h: 45
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: giống cái phích nước
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 69
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: 'Mặt cắt phích: hơi nước bốc ở miệng, mũi tên nhiệt dội ngược vào trong ở lớp chân không.'
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 0.5
+  purpose: Chỉ còn cách toả nhiệt bằng tấm tản nhiệt rất lớn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
   transition_in: crossfade
   elements:
   - id: e2
@@ -1072,6 +1248,40 @@ shots:
       dur_s: 0.5
       ease: ease_out
   - id: e3
+    text: toả nhiệt bằng tấm rất lớn
+    style: label
+    font_px: 52
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 64
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.12
+      dur_s: 0.3
+  notes: Tủ máy nhỏ cạnh tấm tản nhiệt khổng lồ.
+- id: S04-04-b
+  segment: S04-04
+  span:
+  - 0.5
+  - 1
+  purpose: 1 MW cần khoảng 1.600 m² — gần bằng 4 sân bóng rổ
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-SO-SANH-TAN-NHIET
+    box:
+      x: 6
+      y: 22
+      w: 78
+      h: 38.4
+  - id: e3
     asset: A-SAN-BONG-RO-4
     box:
       x: 6
@@ -1080,7 +1290,7 @@ shots:
       h: 38.4
     enter:
       anim: grow
-      at: 0.62
+      at: 0.45
       dur_s: 0.6
       ease: ease_out
   - id: e4
@@ -1088,14 +1298,28 @@ shots:
     style: label
     font_px: 52
     color: '#FFC907'
-    box: *id002
+    box: *id001
     enter:
       anim: fade
-      at: 0.25
+      at: 0.05
       dur_s: 0.3
-  notes: Tủ máy nhỏ cạnh tấm tản nhiệt khổng lồ; bốn sân bóng rổ mọc lên bên dưới đúng 'gần bằng bốn sân bóng rổ'.
-- id: S04-04-a
-  segment: S04-04
+  - id: e5
+    text: bằng 4 sân bóng rổ
+    style: label
+    font_px: 52
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 64
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  notes: Bốn sân bóng rổ mọc lên dưới tấm tản nhiệt đúng 'gần bằng bốn sân bóng rổ'.
+- id: S05-01-a
+  segment: S05-01
   span:
   - 0
   - 1
@@ -1134,18 +1358,22 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id005
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
     enter:
       anim: fade
       at: 0.4
       dur_s: 0.3
-  notes: Nhiều quỹ đạo giao nhau, vòng cảnh báo cam nhấp nháy ở các cặp vệ tinh bay sát, mảnh rác văng ra.
-- id: S04-05-a
-  segment: S04-05
+  notes: Nhiều quỹ đạo giao nhau, vệ tinh chạy vòng, vòng cảnh báo cam nhấp nháy ở các cặp bay sát.
+- id: S05-02-a
+  segment: S05-02
   span:
   - 0
   - 1
-  purpose: Có phản đối; kế hoạch xử lý vệ tinh hết hạn trên 600 km chưa được duyệt
+  purpose: Amazon, Viasat, Hội Thiên văn học Mỹ phản đối; Amazon chê chỉ là tham vọng
   background: '#0B3D91'
   focal: e3
   camera:
@@ -1156,57 +1384,67 @@ shots:
     asset: A-PHAN-DOI
     box:
       x: 8
-      y: 22
+      y: 24
       w: 74
-      h: 15.6
+      h: 27.75
     enter:
       anim: slide_up
       at: 0.05
       dur_s: 0.5
       ease: back_out
   - id: e3
-    asset: A-KE-HOACH
-    box:
-      x: 26
-      y: 41
-      w: 38
-      h: 21.4
-    enter:
-      anim: drop
-      at: 0.5
-      dur_s: 0.5
-      ease: back_out
-  - id: e4
-    text: 'kế hoạch rác: chưa duyệt'
+    text: 'Amazon: “chỉ là tham vọng”'
     style: label
     font_px: 52
     color: '#FFC907'
     box:
       x: 7
-      y: 66
+      y: 58
       w: 76
       h: 6
     enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: 3 bên phản đối
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box: *id001
+    enter:
       anim: fade
-      at: 0.58
+      at: 0.05
       dur_s: 0.3
   sfx:
   - name: pop nhẹ
     target: e3
     event: enter
-  notes: Ba biển phản đối giơ lên đúng 'đã phản đối'; tờ kế hoạch có đồng hồ cát rơi xuống đúng 'Kế hoạch xử lý vệ tinh hết hạn'.
-- id: S05-01-a
-  segment: S05-01
+  notes: Ba biển phản đối giơ lên đúng 'đều phản đối'; câu chê của Amazon bật đúng 'Amazon còn chê'.
+- id: S05-03-a
+  segment: S05-03
   span:
   - 0
   - 1
-  purpose: 'Mốc hạn: vệ tinh đầu trước 2033, đủ một triệu trước 2040'
+  purpose: 'Giấy phép có điều kiện: vệ tinh đầu trước 2033, đủ một triệu trước 2040'
   background: '#0B3D91'
-  focal: e2
+  focal: e6
   camera:
-    move: static
+    move: zoom_in
+    amount: 0.08
   transition_in: crossfade
   elements:
+  - id: e8
+    text: giấy phép có điều kiện
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.02
+      dur_s: 0.3
   - id: e2
     asset: A-DONG-THOI-GIAN
     box:
@@ -1217,8 +1455,20 @@ shots:
     enter:
       anim: draw
       at: 0.02
-      dur_s: 1.0
+      dur_s: 0.8
       ease: ease_in_out
+  - id: e5
+    asset: A-CHAM-SANG
+    box:
+      x: 15
+      y: 22.6
+      w: 10
+      h: 5.6
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
   - id: e3
     text: '2026: cấp phép'
     style: label
@@ -1226,123 +1476,111 @@ shots:
     color: '#FFFFFF'
     box:
       x: 28
-      y: 21.8
+      y: 23
       w: 54
       h: 4.5
     enter:
       anim: fade
-      at: 0.02
+      at: 0.05
       dur_s: 0.3
+  - id: e6
+    asset: A-CHAM-SANG
+    box:
+      x: 15
+      y: 39.6
+      w: 10
+      h: 5.6
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
   - id: e4
     text: '2033: vệ tinh đầu'
     style: label
     font_px: 52
-    color: '#FFFFFF'
+    color: '#FFC907'
     box:
       x: 28
-      y: 30.9
+      y: 40
       w: 54
       h: 4.5
     enter:
       anim: fade
-      at: 0.3
-      dur_s: 0.3
-  - id: e5
-    text: '2035: 10%'
-    style: label
-    font_px: 52
-    color: '#FFFFFF'
-    box:
-      x: 28
-      y: 40.1
-      w: 54
-      h: 4.5
-    enter:
-      anim: fade
-      at: 0.48
-      dur_s: 0.3
-  - id: e6
-    text: '2038: 50%'
-    style: label
-    font_px: 52
-    color: '#FFFFFF'
-    box:
-      x: 28
-      y: 49.2
-      w: 54
-      h: 4.5
-    enter:
-      anim: fade
-      at: 0.6
+      at: 0.45
       dur_s: 0.3
   - id: e7
-    text: '2040: đủ'
+    asset: A-CHAM-SANG
+    box:
+      x: 15
+      y: 56.6
+      w: 10
+      h: 5.6
+    enter:
+      anim: pop
+      at: 0.7
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: '2040: đủ 1 triệu'
     style: label
     font_px: 52
     color: '#FFC907'
     box:
       x: 28
-      y: 58.3
+      y: 57
       w: 54
       h: 4.5
     enter:
       anim: fade
-      at: 0.74
+      at: 0.7
       dur_s: 0.3
-  - id: e8
-    text: mốc hạn của giấy phép
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box: *id002
-    enter:
-      anim: fade
-      at: 0.02
-      dur_s: 0.3
-  notes: Dòng thời gian dọc vẽ dần; mốc 2033 hiện đúng 'trước năm hai nghìn không trăm ba mươi ba', mốc 2040 vàng đúng 'đủ một triệu trước năm hai nghìn không trăm bốn mươi'.
-- id: S05-02-a
-  segment: S05-02
+  notes: Dòng thời gian dọc 3 mốc; chấm sáng vàng nảy ở từng mốc đúng lúc lời nhắc năm (2033 rồi 2040), quầng sáng đập nhẹ; camera tiến chậm.
+- id: S05-04-a
+  segment: S05-04
   span:
   - 0
   - 1
-  purpose: 'Giấy phép có điều kiện, chưa chắc làm được: giá phóng, tiền chip, làm mát'
+  purpose: Kế hoạch xử lý vệ tinh hết hạn chưa được duyệt
   background: '#0B3D91'
-  focal: e3
+  focal: e2
   camera:
     move: static
   transition_in: crossfade
   elements:
   - id: e2
-    text: 'được phép,
-
-      chưa chắc làm được'
+    asset: A-KE-HOACH
+    box:
+      x: 24
+      y: 24
+      w: 42
+      h: 23.6
+    enter:
+      anim: drop
+      at: 0.05
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: 'kế hoạch rác: chưa duyệt'
     style: label
-    font_px: 64
+    font_px: 52
     color: '#FFC907'
-    box: *id005
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 6
     enter:
       anim: fade
       at: 0.05
       dur_s: 0.3
-  - id: e3
-    asset: A-BA-CAU-HOI
-    box:
-      x: 6
-      y: 32
-      w: 78
-      h: 16.45
-    enter:
-      anim: scale_in
-      at: 0.48
-      dur_s: 0.6
-      ease: back_out
-  notes: Ba ô câu hỏi bật đúng 'Giá phóng, tiền mua chip và bài toán làm mát'.
+  notes: Tờ kế hoạch có đồng hồ cát rơi xuống, cát chảy.
 - id: S06-01-a
   segment: S06-01
   span:
   - 0
   - 1
-  purpose: Một triệu máy tính bay quanh Trái Đất — bạn nghĩ sao?
+  purpose: Giấc mơ quá lớn? SpaceX hay Amazon — bình luận
   background: '#0B3D91'
   focal: e5
   camera:
@@ -1360,7 +1598,11 @@ shots:
       anim: shimmer
   - id: e2
     asset: A-TRAI-DAT
-    box: *id001
+    box:
+      x: 18
+      y: 24
+      w: 54
+      h: 30.4
     enter:
       anim: scale_in
       at: 0
@@ -1368,51 +1610,88 @@ shots:
       ease: ease_out
   - id: e3
     asset: A-VE-TINH-DAY
-    box: *id001
+    box:
+      x: 18
+      y: 24
+      w: 54
+      h: 30.4
     enter:
       anim: fade
       at: 0.05
       dur_s: 0.3
   - id: e4
+    text: giấc mơ quá lớn?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: SpaceX
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 56
+      w: 34
+      h: 5.4
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  - id: e7
+    text: Amazon
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 47
+      y: 56
+      w: 34
+      h: 5.4
+    enter:
+      anim: pop
+      at: 0.74
+      dur_s: 0.4
+      ease: back_out
+  - id: e8
     asset: A-BINH-LUAN
     box:
       x: 9
-      y: 62
-      w: 22
-      h: 12.4
+      y: 63
+      w: 20
+      h: 11.25
     enter:
       anim: pop
-      at: 0.55
+      at: 0.82
       dur_s: 0.4
       ease: back_out
     loop:
       anim: bob
       period_s: 1.4
-  - id: e5
-    text: 'Bạn nghĩ sao?
-
-      Bình luận nhé!'
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box: *id005
-    enter:
-      anim: fade
-      at: 0.48
-      dur_s: 0.3
   - id: e6
     asset: A-KHI-VUI
-    box: *id003
+    box:
+      x: 60
+      y: 62
+      w: 22
+      h: 12.4
     enter:
       anim: pop
-      at: 0.75
+      at: 0.85
       dur_s: 0.4
       ease: back_out
   sfx:
   - name: pop
     target: e6
     event: enter
-  notes: Trái Đất với vành đai vệ tinh lấp lánh; bong bóng bình luận nảy lên đúng 'Bình luận cho Khỉ biết'; Khỉ vui (lần phản ứng 3).
+  notes: Trái Đất với vành vệ tinh; hai nhãn SpaceX / Amazon bật đúng lúc được gọi tên như hai lựa chọn bình chọn; bong bóng bình luận và Khỉ vui đúng 'Bình luận cho Khỉ biết' (lần phản
+    ứng 3).
 - id: S06-02-a
   segment: S06-02
   span:

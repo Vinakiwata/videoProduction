@@ -33,6 +33,23 @@ def sentences(project: Path) -> list[dict]:
     return out
 
 
+def probes(project: Path) -> list[dict]:
+    """Câu thử phát âm (meta.pronunciation_probes: {từ: [cách đọc…]}): câu đầu tiên có từ đó, đọc theo từng cách.
+    Chủ dự án nghe rồi chọn; không thuộc kịch bản nên không vào mã băm."""
+    script = load_yaml(project, "01_script/script.yaml") or {}
+    meta = script.get("meta") or {}
+    pron = meta.get("pronunciation") or script.get("pronunciation") or {}
+    want = meta.get("pronunciation_probes") or script.get("pronunciation_probes") or {}
+    out = []
+    for word, ways in want.items():
+        sent = next((s for _, seg in script_segments(script) if seg.get("kind") == "voice"
+                     for s in split_sentences(seg["text"]) if word in s), word)
+        for k, way in enumerate(ways, 1):
+            out.append({"stem": f"thu_{word}_{k}", "word": word, "way": way,
+                        "text": prepare_text(sent, {**pron, word: way})})
+    return out
+
+
 def _digest(sents: list[dict]) -> str:
     return hashlib.sha256(json.dumps(sents, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
@@ -93,6 +110,13 @@ def main():
             print(f"[{done}/{total}] {f.name}  {s['text'][:60]}", flush=True)
         da_doc[s["stem"]] = s["text"]
         so.write_text(json.dumps(da_doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    thu = out / "thu"
+    for p in d.get("probes", []):                        # câu thử phát âm: mỗi cách đọc một file để nghe so
+        thu.mkdir(exist_ok=True)
+        f = thu / f"{p['stem']}.wav"
+        if not only:
+            tts.save(tts.infer(p["text"], voice=d["voice"]), str(f))
+            print(f"[thử] {f.name}  {p['text'][:60]}", flush=True)
     stems = {s["stem"] for s in d["sentences"]}
     files = sorted(out.glob("*_t*.wav"))
     files = [f for f in files if not f.name.endswith(".tmp.wav") and f.name.rsplit("_t", 1)[0] in stems]
@@ -100,6 +124,10 @@ def main():
     with zipfile.ZipFile(res, "w", zipfile.ZIP_DEFLATED) as z:
         for f in files:
             z.write(f, f"ket_qua/{f.name}")
+        for p in d.get("probes", []):
+            f = thu / f"{p['stem']}.wav"
+            if f.is_file():
+                z.write(f, f"ket_qua/thu/{f.name}")
     print(f"\nXONG: {len(files)} file giọng. Gửi lại file này cho Claude: {res}")
 
 
@@ -149,9 +177,29 @@ Khi Terminal báo **XONG**, gửi lại cho Claude file:
 (Claude sẽ kiểm đủ {n} câu, đúng kịch bản hiện tại, rồi đưa vào dự án. Nếu kịch bản đổi sau khi gửi bộ này,
 Claude sẽ gửi bộ mới.)
 
-## Danh sách câu
+{probes}## Danh sách câu
 {table}
 """
+
+PROBE_GUIDE = """## Nghe thử cách đọc
+Script đọc thêm vài câu thử, lưu ở `{mac_root}/{project}/ket_qua/thu/`. Nghe rồi báo Claude cách nào đúng nhất
+(file nằm sẵn trong gói gửi lại, không cần làm gì thêm). Kịch bản đang dùng cách đánh dấu ★.
+
+| File | Từ | Cách đọc | Câu thử |
+|---|---|---|---|
+{rows}
+
+"""
+
+
+def _probe_guide(project: Path, ps: list[dict], name: str) -> str:
+    if not ps:
+        return ""
+    script = load_yaml(project, "01_script/script.yaml") or {}
+    pron = (script.get("meta") or {}).get("pronunciation") or script.get("pronunciation") or {}
+    rows = "\n".join(f"| {p['stem']}.wav | {p['word']} | {p['way']}{' ★' if pron.get(p['word']) == p['way'] else ''} "
+                     f"| {p['text']} |" for p in ps)
+    return PROBE_GUIDE.format(mac_root=MAC_ROOT, project=name, rows=rows)
 
 
 def make_kit(project: Path, takes: int = 3, out_dir: Path | None = None) -> Path:
@@ -166,13 +214,14 @@ def make_kit(project: Path, takes: int = 3, out_dir: Path | None = None) -> Path
     name = project.name
     data = {"project": name, "mode": "v3turbo", "voice": voice_name(brand["voice"]), "takes": int(takes),
             "pitch_semitones_applied_later": float(brand.get("voice_pitch_semitones") or 0),
-            "script_digest": _digest(sents), "sentences": sents}
+            "script_digest": _digest(sents), "sentences": sents, "probes": probes(project)}
     d = Path(out_dir or project / DIR / KIT)
     d.mkdir(parents=True, exist_ok=True)
     (d / "doan_giong.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     table = "\n".join(f"| {s['stem']} | {s['text']} |" for s in sents)
     guide = GUIDE.format(project=name, n=len(sents), takes=takes, total=len(sents) * takes, voice=data["voice"],
                          pitch=f"{data['pitch_semitones_applied_later']:g}".replace(".", ","), mac_root=MAC_ROOT,
+                         probes=_probe_guide(project, data["probes"], name),
                          table="| Mã câu | Lời đọc |\n|---|---|\n" + table)
     z = d / f"{name}_bo_giong.zip"
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f:
@@ -196,12 +245,16 @@ def import_results(project: Path, zip_path: Path) -> dict:
         zf = zipfile.ZipFile(zip_path)
     except (OSError, zipfile.BadZipFile) as e:
         raise VoiceError(f"Không mở được {Path(zip_path).name}: {e}") from e
-    take, ignored = {}, []
+    take, ignored, probe = {}, [], {}
+    probe_names = {f"{p['stem']}.wav" for p in data.get("probes", [])}
     with zf:
         for n in zf.namelist():
             base = n.rsplit("/", 1)[-1]
             m = STEM.match(base)
             if n.endswith("/") or not base:
+                continue
+            if base in probe_names and ".." not in n.split("/") and not n.startswith("/"):
+                probe[base] = zf.read(n)
                 continue
             if not m or ".." in n.split("/") or n.startswith("/") or m.group(1) not in want:
                 ignored.append(n)
@@ -220,4 +273,8 @@ def import_results(project: Path, zip_path: Path) -> dict:
     rec.mkdir(parents=True)
     for b, data_ in sorted(take.items()):
         (rec / b).write_bytes(data_)
-    return {"sentences": len(want), "files": len(take), "ignored": ignored, "dir": str(rec)}
+    thu = project / DIR / "thu_phat_am"
+    for b, data_ in sorted(probe.items()):
+        thu.mkdir(exist_ok=True)
+        (thu / b).write_bytes(data_)
+    return {"sentences": len(want), "files": len(take), "ignored": ignored, "dir": str(rec), "probes": len(probe)}

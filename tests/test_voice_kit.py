@@ -166,3 +166,45 @@ def test_mac_script_without_marker_rereads_everything(kproj, tmp_path):
     (kq / "S01-02_s1_t1.wav").write_bytes(b"x" * 5000)
     assert subprocess.run([sys.executable, str(work / "thu" / "tao_giong.py")], env=env).returncode == 0
     assert (kq / "S01-02_s1_t1.wav").read_bytes() != b"x" * 5000
+
+
+def _probe_proj(kproj):
+    f = kproj / "01_script" / "script.yaml"
+    d = yaml.safe_load(f.read_text(encoding="utf-8"))
+    d["pronunciation"]["SpaceX"] = "xơ pây ích"
+    d["pronunciation_probes"] = {"SpaceX": ["xơ pây ích", "xơ pết ích", "xơ pây ếch"]}
+    d["scenes"][0]["segments"][1]["text"] = "SpaceX vừa được cấp phép. Vì sao vậy?"
+    f.write_text(yaml.safe_dump(d, allow_unicode=True), encoding="utf-8")
+    return kproj
+
+
+def test_kit_has_pronunciation_probes(kproj):
+    z = vk.make_kit(_probe_proj(kproj), takes=1)
+    with zipfile.ZipFile(z) as f:
+        d = json.loads(f.read("thu/doan_giong.json"))
+        guide = f.read("thu/HUONG_DAN.md").decode()
+    probes = d["probes"]
+    assert [p["stem"] for p in probes] == ["thu_SpaceX_1", "thu_SpaceX_2", "thu_SpaceX_3"]
+    # câu thử = câu đầu tiên có từ đó trong kịch bản, thay bằng từng cách đọc
+    assert [p["text"] for p in probes] == ["xơ pây ích vừa được cấp phép.", "xơ pết ích vừa được cấp phép.",
+                                           "xơ pây ếch vừa được cấp phép."]
+    assert "thu_SpaceX_2.wav" in guide and "xơ pết ích" in guide
+    assert d["script_digest"] == vk._digest(vk.sentences(kproj))   # câu thử không đổi mã băm kịch bản
+
+
+def test_mac_script_reads_probes_into_result_zip(kproj, tmp_path):
+    z = vk.make_kit(_probe_proj(kproj), takes=1)
+    work = tmp_path / "mac"
+    zipfile.ZipFile(z).extractall(work)
+    fake = tmp_path / "fake"
+    fake.mkdir()
+    (fake / "vieneu.py").write_text(FAKE_VIENEU, encoding="utf-8")
+    r = subprocess.run([sys.executable, str(work / "thu" / "tao_giong.py")], capture_output=True, text=True,
+                       env={"PYTHONPATH": str(fake), "PATH": "/usr/bin:/bin"})
+    assert r.returncode == 0, r.stderr
+    names = set(zipfile.ZipFile(work / "thu" / "thu_giong.zip").namelist())
+    assert {"ket_qua/thu/thu_SpaceX_1.wav", "ket_qua/thu/thu_SpaceX_3.wav"} <= names
+    rep = vk.import_results(kproj, work / "thu" / "thu_giong.zip")
+    got = sorted(p.name for p in (kproj / "04_voice" / "thu_phat_am").glob("*.wav"))
+    assert got == ["thu_SpaceX_1.wav", "thu_SpaceX_2.wav", "thu_SpaceX_3.wav"]
+    assert rep["probes"] == 3 and rep["sentences"] == 3
