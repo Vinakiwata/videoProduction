@@ -1,0 +1,39 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Chặn] Giọng khớp hình tại mọi điểm neo (lệch ≤ 2 khung)
+#   Kiểm tra từng cue neo trong timeline (đầu câu, từ khoá, SFX). Ghi mốc lệch.
+MIX-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Giọng luôn rõ hơn nhạc nền (nhạc thấp hơn giọng ≥ 12 dB khi có lời)
+#   Nghe toàn bộ video bằng tai nghe và loa điện thoại. Ghi đoạn bị nhạc lấn giọng. Khi timeline không có nhạc (music rỗng), chấm đạt với bằng chứng "không dùng nhạc nền" và xác nhận không có âm nền nào khác lấn giọng.
+MIX-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] SFX đúng lúc, đúng độ to, không giật tai
+#   SFX không được to hơn giọng. Không có tiếng click hay pop do cắt ghép sai. Nghe 09_mix/sfx_preview.wav (từng tiếng động riêng) rồi nghe từng mốc SFX trong video; tiếng phải nghe ra đúng tên (pop, lách tách, róc rách…).
+MIX-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Đầu/cuối video không có tiếng bị cắt cụt, có fade hợp lý
+#   Nghe 2 giây đầu và 2 giây cuối.
+MIX-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Phụ đề khớp tiếng (lệch ≤ 0,2 giây) và đúng chính tả
+#   Kiểm tra ngẫu nhiên ít nhất 10 dòng, cùng dòng đầu và dòng cuối.
+MIX-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""

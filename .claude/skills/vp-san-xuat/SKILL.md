@@ -75,6 +75,10 @@ Mỗi công đoạn:
 - **Tốc độ đọc thật nhanh hơn ước tính** thì khung ngắn lại: chạy `script estimate` sau `voice calibrate` rồi `design lint` ngay, DSN-A07 hay trượt ở nhãn dài.
 - **Khung chỉ có nét đứt mảnh trôi** vẫn bị QC đo là tĩnh (4,4 s ở khung hiểu lầm): chuyển động mang nghĩa phải đủ lớn — chấm chạy dọc đường, vật đổi chỗ.
 - **Lưới vật nhỏ trên cảnh** (khối 300 ô tô): đặt tấm nền dưới lưới, kẻo mây/cảnh lộ qua khe trông như lỗi.
+- **Chủ đề không có trong bảng màu kênh** (Black Friday cần đen và đỏ mực): thêm màu vào `brand.colors` của riêng brief, ghi giả định nêu rõ chỉ dùng cho vật nào; không sửa checklist.
+- **Chuyển động lớp `bob`:** `amp` là biên độ dọc, `ax` là biên độ NGANG bằng số px — không phải tên trục (`"ax": "x"` làm player ra `translate(NaN …)`).
+- **Khung giữ hình lâu (ngày tháng đọc dài, biểu đồ sau khi sụp):** cờ bay nhỏ hay đường mảnh không qua RND-A04/QC; dùng camera tiến chậm ngay ở storyboard, hoặc một vật lớn chuyển động có nghĩa.
+- **Mốc năm trên hình phải khớp nguồn đến từng năm** (1961 theo Snopes, không làm tròn thành 1960); hai dòng thời gian cùng nói về một tên gọi thì dùng cùng mốc.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 ## 4. Khi cổng trượt hoặc phải sửa ngược
