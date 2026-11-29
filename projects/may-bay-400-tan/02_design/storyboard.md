@@ -104,7 +104,7 @@
 | e1 | chữ "cánh cong, chếch lên" (label, 64px, #FFC907) | 7,12,76,6 |  |  |  |
 | e2 | A-MAT-CAT-CANH | 6,36,78,22 |  |  |  |
 | ⭐ e3 | A-DONG-KHI | 6,36,78,22 | draw @0.3 0.8s |  |  |
-| e4 | A-KHI-XUONG | 58,57,16,17 | slide_down @0.72 0.4s |  |  |
+| e4 | A-KHI-XUONG | 62,51,14,15 | slide_down @0.72 0.4s |  |  |
 
 🔊 whoosh nhẹ ← e3.enter
 
@@ -119,8 +119,8 @@
 |---|---|---|---|---|---|
 | e2 | A-MAT-CAT-CANH | 6,36,78,22 |  |  |  |
 | e3 | A-DONG-KHI | 6,36,78,22 |  |  |  |
-| e4 | A-KHI-XUONG | 58,57,16,17 |  | bob |  |
-| ⭐ e5 | A-LUC-NANG | 26,13,16,22 | grow @0.5 0.5s |  |  |
+| e4 | A-KHI-XUONG | 62,51,14,15 |  | bob |  |
+| ⭐ e5 | A-LUC-NANG | 26,16,16,28 | grow @0.5 0.5s |  |  |
 | e6 | chữ "lực nâng" (label, 72px, #FFC907) | 45,20,38,6.5 | pop @0.5 0.4s |  |  |
 
 🔊 pop ← e5.enter
@@ -154,8 +154,8 @@
 | e3 | A-AP-SUAT | 6,36,78,22 |  |  |  |
 | e4 | chữ "áp suất thấp" (label, 56px, #FFC907) | 43,28,41,6 |  |  |  |
 | e5 | chữ "áp suất cao" (label, 64px, #FFFFFF) | 18,67,54,6 |  |  |  |
-| e6 | A-MUI-TEN-EP | 12,58,66,8 | grow @0.08 0.5s |  |  |
-| ⭐ e7 | A-LUC-NANG | 26,13,16,22 | grow @0.72 0.5s |  |  |
+| e6 | A-MUI-TEN-EP | 18,51,54,7 | grow @0.08 0.5s |  |  |
+| ⭐ e7 | A-LUC-NANG | 26,16,16,28 | grow @0.72 0.5s |  |  |
 | e8 | chữ "cùng một / lực nâng" (label, 64px, #FFC907) | 45,16,38,10 | fade @0.55 0.3s |  |  |
 
 *Ghi chú:* Hàng mũi tên vàng nhỏ mọc từ dưới ép lên mặt cánh (thay nhãn "áp suất cao"); rồi mũi tên lực nâng quen thuộc của S02-03 mọc lại đúng chỗ cũ, cho thấy hai cách nhìn là một lực. Nhãn "áp suất thấp" chuyển trái để nhường chỗ cho mũi tên.
@@ -171,8 +171,8 @@
 | e3 | A-AP-SUAT | 6,36,78,22 |  |  |  |
 | e4 | chữ "áp suất thấp" (label, 56px, #FFC907) | 43,28,41,6 |  |  |  |
 | e5 | chữ "áp suất cao" (label, 64px, #FFFFFF) | 18,67,54,6 |  |  |  |
-| e6 | A-MUI-TEN-EP | 12,58,66,8 |  |  |  |
-| ⭐ e7 | A-LUC-NANG | 26,13,16,22 |  | pulse |  |
+| e6 | A-MUI-TEN-EP | 18,51,54,7 |  |  |  |
+| ⭐ e7 | A-LUC-NANG | 26,16,16,28 |  | pulse |  |
 | e8 | chữ "cùng một / lực nâng" (label, 64px, #FFC907) | 45,16,38,10 |  |  |  |
 
 *Ghi chú:* Khoảng lặng 0,6 giây: camera tiến rất nhẹ, mũi tên lực nâng đập nhẹ.

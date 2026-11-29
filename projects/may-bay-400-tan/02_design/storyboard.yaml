@@ -9,6 +9,8 @@ style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh ho�
 # Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
 # Quy ước hướng: máy bay luôn quay mũi sang PHẢI (bay từ trái sang phải); gió/dòng khí đi từ trái sang phải quanh mặt cắt cánh.
 # Mặt cắt cánh A-MAT-CAT-CANH, dòng khí A-DONG-KHI và hạt áp suất A-AP-SUAT dùng CHUNG ô x 6, y 36, w 78, h 22 để chồng khít nhau.
+# Trong ô đó (viewBox 800×400) mép trước cánh ở (130, 190), mép sau ở (687, 249) → khung: mép trước x 18,7 % y 47,5 %, mép sau x 73 % y 49,7 %;
+# mặt trên cánh tại x 34 % khung ở y ≈ 44 % → mũi tên lực nâng (ô y 16–44 %) chạm mặt cánh; mũi tên khí xuống ngay dưới mép sau; hàng mũi tên ép sát mặt dưới.
 assets:
   - {id: A-DUONG-BANG, kind: scene, description: 'Sân bay khung dọc nhìn ngang: trời xanh trong chiếm 64% phía trên (đậm ở đỉnh, nhạt dần xuống chân trời), vài đám mây trắng mỏng, dãy đồi xa xanh xám ở chân trời (64%), thảm cỏ xanh, đường băng xám chạy ngang hết khung ở 66–72% chiều cao với vạch trắng đứt quãng ở giữa (lớp riêng để chạy), đèn biên đường băng vàng nhỏ, cỏ xanh đậm dưới cùng', colors: ['#1F7FC4', '#3FA7E0', '#4A98D6', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#8C8C94', '#5E5E66', '#FFFFFF', '#FFC907']}
   - {id: A-BAU-TROI, kind: scene, description: 'Bầu trời cao khung dọc: xanh đậm ở đỉnh nhạt dần, nhiều đám mây trắng ở các độ cao khác nhau (mây xa nhỏ mờ, mây gần to), dải mây bông và đồi xa rất nhỏ ở 8% dưới cùng để gợi độ cao', colors: ['#1F7FC4', '#3FA7E0', '#4A98D6', '#8AA6CF', '#FFFFFF', '#5B7DB1']}
@@ -105,7 +107,7 @@ shots:
       - {id: e1, text: 'cánh cong, chếch lên', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}}
       - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
       - {id: e3, asset: A-DONG-KHI, box: {x: 6, y: 36, w: 78, h: 22}, enter: {anim: draw, at: 0.3, dur_s: 0.8, ease: ease_in_out}}
-      - {id: e4, asset: A-KHI-XUONG, box: {x: 58, y: 57, w: 16, h: 17}, enter: {anim: slide_down, at: 0.72, dur_s: 0.4, ease: ease_out}}
+      - {id: e4, asset: A-KHI-XUONG, box: {x: 62, y: 51, w: 14, h: 15}, enter: {anim: slide_down, at: 0.72, dur_s: 0.4, ease: ease_out}}
     sfx:
       - {name: whoosh nhẹ, target: e3, event: enter}
     notes: 'Đường dòng khí vẽ dần từ trái sang ôm quanh cánh rồi chúc xuống sau mép sau (đúng "cánh bẻ"); mũi tên xanh lớn chỉ xuống trượt vào dưới mép sau cánh đúng "đi xuống".'
@@ -120,8 +122,8 @@ shots:
     elements:
       - {id: e2, asset: A-MAT-CAT-CANH, box: {x: 6, y: 36, w: 78, h: 22}}
       - {id: e3, asset: A-DONG-KHI, box: {x: 6, y: 36, w: 78, h: 22}}
-      - {id: e4, asset: A-KHI-XUONG, box: {x: 58, y: 57, w: 16, h: 17}, loop: {anim: bob, period_s: 1.6}}
-      - {id: e5, asset: A-LUC-NANG, box: {x: 26, y: 13, w: 16, h: 22}, enter: {anim: grow, at: 0.5, dur_s: 0.5, ease: back_out}}
+      - {id: e4, asset: A-KHI-XUONG, box: {x: 62, y: 51, w: 14, h: 15}, loop: {anim: bob, period_s: 1.6}}
+      - {id: e5, asset: A-LUC-NANG, box: {x: 26, y: 16, w: 16, h: 28}, enter: {anim: grow, at: 0.5, dur_s: 0.5, ease: back_out}}
       - {id: e6, text: 'lực nâng', style: label, font_px: 72, color: '#FFC907', box: {x: 45, y: 20, w: 38, h: 6.5}, enter: {anim: pop, at: 0.5, dur_s: 0.4, ease: back_out}}
     sfx:
       - {name: pop, target: e5, event: enter}
@@ -153,8 +155,8 @@ shots:
       - {id: e3, asset: A-AP-SUAT, box: {x: 6, y: 36, w: 78, h: 22}}
       - {id: e4, text: 'áp suất thấp', style: label, font_px: 56, color: '#FFC907', box: {x: 43, y: 28, w: 41, h: 6}}
       - {id: e5, text: 'áp suất cao', style: label, font_px: 64, color: '#FFFFFF', box: {x: 18, y: 67, w: 54, h: 6}}
-      - {id: e6, asset: A-MUI-TEN-EP, box: {x: 12, y: 58, w: 66, h: 8}, enter: {anim: grow, at: 0.08, dur_s: 0.5, ease: ease_out}}
-      - {id: e7, asset: A-LUC-NANG, box: {x: 26, y: 13, w: 16, h: 22}, enter: {anim: grow, at: 0.72, dur_s: 0.5, ease: back_out}}
+      - {id: e6, asset: A-MUI-TEN-EP, box: {x: 18, y: 51, w: 54, h: 7}, enter: {anim: grow, at: 0.08, dur_s: 0.5, ease: ease_out}}
+      - {id: e7, asset: A-LUC-NANG, box: {x: 26, y: 16, w: 16, h: 28}, enter: {anim: grow, at: 0.72, dur_s: 0.5, ease: back_out}}
       - {id: e8, text: "cùng một\nlực nâng", style: label, font_px: 64, color: '#FFC907', box: {x: 45, y: 16, w: 38, h: 10}, enter: {anim: fade, at: 0.55, dur_s: 0.3}}
     notes: 'Hàng mũi tên vàng nhỏ mọc từ dưới ép lên mặt cánh (thay nhãn "áp suất cao"); rồi mũi tên lực nâng quen thuộc của S02-03 mọc lại đúng chỗ cũ, cho thấy hai cách nhìn là một lực. Nhãn "áp suất thấp" chuyển trái để nhường chỗ cho mũi tên.'
   - id: S03-03-a
@@ -170,8 +172,8 @@ shots:
       - {id: e3, asset: A-AP-SUAT, box: {x: 6, y: 36, w: 78, h: 22}}
       - {id: e4, text: 'áp suất thấp', style: label, font_px: 56, color: '#FFC907', box: {x: 43, y: 28, w: 41, h: 6}}
       - {id: e5, text: 'áp suất cao', style: label, font_px: 64, color: '#FFFFFF', box: {x: 18, y: 67, w: 54, h: 6}}
-      - {id: e6, asset: A-MUI-TEN-EP, box: {x: 12, y: 58, w: 66, h: 8}}
-      - {id: e7, asset: A-LUC-NANG, box: {x: 26, y: 13, w: 16, h: 22}, loop: {anim: pulse, period_s: 1.2}}
+      - {id: e6, asset: A-MUI-TEN-EP, box: {x: 18, y: 51, w: 54, h: 7}}
+      - {id: e7, asset: A-LUC-NANG, box: {x: 26, y: 16, w: 16, h: 28}, loop: {anim: pulse, period_s: 1.2}}
       - {id: e8, text: "cùng một\nlực nâng", style: label, font_px: 64, color: '#FFC907', box: {x: 45, y: 16, w: 38, h: 10}}
     notes: 'Khoảng lặng 0,6 giây: camera tiến rất nhẹ, mũi tên lực nâng đập nhẹ.'
   - id: S04-01-a
