@@ -81,6 +81,9 @@ Mỗi công đoạn:
 - **Mốc năm trên hình phải khớp nguồn đến từng năm** (1961 theo Snopes, không làm tròn thành 1960); hai dòng thời gian cùng nói về một tên gọi thì dùng cùng mốc.
 - **Dòng thời gian nhiều mốc nhỏ** (SpaceX 80–88 s) bị QC đo là tĩnh 7,4 s dù mốc hiện lần lượt: chấm và nhãn nhỏ dưới ngưỡng. Cho mỗi mốc một chuyển động lớn (chấm chạy dọc trục, mốc phóng to) hoặc camera trượt theo trục.
 - **Tin thời sự**: kể đúng khung pháp lý (giấy phép *có điều kiện*), nêu mốc hạn và bên phản đối; tên hãng chỉ là chủ thể tin, không logo. Xem lại phụ đề sau `timeline build`: cụm mới bị ngắt thì thêm vào `NO_BREAK` kèm test.
+- **Chống tẻ nhạt** (chủ dự án chê bản 1 SpaceX "tẻ nhạt, chưa chi tiết, không gây tò mò"): mở bằng nghịch lý, rồi tin thật, rồi **một bí mật để dành** ("Khỉ để dành đến cuối nhé") và trả đúng chỗ; mỗi con số đổi ra thứ người Việt cầm nắm được (điện cả Việt Nam theo EVN, số hộ gia đình, cái phích); thêm một chi tiết lạ có thật; kết bằng câu hỏi chọn phe để mời bình luận. Nêu đúng tên cơ quan (không chỉ "nước Mỹ").
+- **Tên nước ngoài khó đọc** (SpaceX): hỏi chủ dự án cách đọc khi họ đã chê, và khai `meta.pronunciation_probes: {từ: [cách 1, cách 2, cách 3]}` — bộ giọng tự đọc thêm câu thử vào `ket_qua/thu/`, `voice nhap` chép về `04_voice/thu_phat_am/`. Tránh thanh huyền nặng ("sờ") ở âm đầu cụm phụ âm; dùng "xơ".
+- **Viết lại kịch bản sau khi đã có giọng**: xoá `03_animatic/scratch_voice/` cũ trước khi dựng animatic theo ước tính, kẻo animatic lấy lời cũ ("nguồn lời: mixed"). Bộ giọng chỉ cần cổng `script`, nên gửi ngay rồi vẽ hình trong lúc chờ.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 ## 4. Khi cổng trượt hoặc phải sửa ngược
