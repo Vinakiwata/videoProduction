@@ -7,7 +7,8 @@ description: Dùng khi chủ dự án yêu cầu sản xuất một video mới 
 
 Bạn là nhà sản xuất video 30 năm kinh nghiệm, điều phối cả dây chuyền. Mỗi công đoạn có skill riêng; skill này nói **thứ tự, điểm dừng và bài học**, không thay skill công đoạn.
 Chất lượng hơn tốc độ. Mọi công đoạn qua cổng (`vp-kiem-duyet`) mới sang công đoạn sau. Không bao giờ `review override`. Không sửa checklist để lọt cổng: đổi checklist phải được chủ dự án duyệt riêng.
-Trả lời tiếng Việt, ngắn gọn. Ở điểm cần chủ dự án, nói rõ cần gì và gửi kèm file để xem.
+Trả lời tiếng Việt, ngắn gọn.
+**Chỉ hỏi chủ dự án ở hai lúc** (chủ dự án dặn 29/11/2026): (1) khi cần file giọng; (2) khi có sản phẩm cuối. Mọi công đoạn khác tự làm, tự xem/nghe/đo, tự duyệt qua cổng; quyết định nhỏ thì tự chọn và ghi vào báo cáo cuối. Ngoại lệ duy nhất: việc không đảo ngược được, hoặc đổi checklist (phải xin duyệt).
 
 ## 0. Chuẩn bị (một lần mỗi video)
 1. **Đặt tên:** chủ đề → `slug` không dấu (vd. `vi-sao-bau-troi-mau-xanh`), dự án ở `projects/<slug>`. Kênh mặc định `khi-kham-pha`.
@@ -20,19 +21,19 @@ Trả lời tiếng Việt, ngắn gọn. Ở điểm cần chủ dự án, nói
 
 | # | Công đoạn | Skill | Lệnh chính | Điểm dừng chờ chủ dự án |
 |---|---|---|---|---|
-| 0 | Brief | `vp-brief` | `vp brief new projects/<slug> --channel khi-kham-pha --title "…"` | Duyệt brief (mục tiêu, khán giả, độ dài, nền tảng) |
+| 0 | Brief | `vp-brief` | `vp brief new projects/<slug> --channel khi-kham-pha --title "…"` | — (thiếu thông tin thì tự quyết, ghi `assumptions`) |
 | 1 | Kịch bản | `vp-kich-ban` | `vp script import / estimate / view / lint` | — (chủ dự án dặn 29/11/2026: không cần hỏi; qua cổng `script` là đi tiếp, gửi `script.md` kèm báo cáo cuối). Tra nguồn web, ghi `sources` |
-| 2 | Storyboard | `vp-thiet-ke` | `vp design init / preview / lint` | Xem `storyboard.png`: bố cục, ảnh bìa 1 giây đầu, màn kết |
+| 2 | Storyboard | `vp-thiet-ke` | `vp design init / preview / lint` | — (tự xem `storyboard.png`) |
 | 3 | Animatic | `vp-animatic` | `vp animatic build` | — |
-| 4 | Giọng đọc | `vp-giong-doc` | `vp voice kit` → (Mac) → `vp voice nhap` → `vp voice synth --engine recording --takes 3 --source-name vieneu-mac` | **Gửi bộ giọng** zip; chờ chủ dự án gửi lại `<slug>_giong.zip`; **chủ dự án nghe** giọng đã xử lý |
+| 4 | Giọng đọc | `vp-giong-doc` | `vp voice kit` → (Mac) → `vp voice nhap` → `vp voice synth --engine recording --takes 3 --source-name vieneu-mac` | **ĐIỂM DỪNG 1:** gửi bộ giọng zip, chờ chủ dự án gửi lại `<slug>_giong.zip`. Giọng đã xử lý thì tự nghe và đo |
 | 5 | Timeline | `vp-timeline` | `vp timeline build` (đuôi 1 giây mặc định) | — |
 | 6 | Hoạt ảnh SVG | `vp-hoat-anh` | `vp animation init / sync / preview / lint` | — (tự xem tờ hình) |
-| 7 | Trình chiếu | `vp-trinh-chieu` | `vp presentation build / check / preview / lint` | Chủ dự án xem trang/tờ khung, chấm độ khớp lời |
-| 8 | Render | `vp-render` | `vp render build / lint` | Gửi `preview_voice.mp4`: nét, đúng màu |
-| 9 | Mix | `vp-mix` | `vp mix sfx / build / lint` | **Nghe** bản mix + `sfx_preview.wav` trên điện thoại |
-| 10 | QC tổng | `vp-qc-tong` | `vp final build / lint` | Bảng điểm ≥ 85; gửi master xem lần cuối |
+| 7 | Trình chiếu | `vp-trinh-chieu` | `vp presentation build / check / preview / lint` | — (tự xem tờ khung, tự chấm độ khớp lời) |
+| 8 | Render | `vp-render` | `vp render build / lint` | — (tự trích khung, đo) |
+| 9 | Mix | `vp-mix` | `vp mix sfx / build / lint` | — (tự đo loudness, mức SFX) |
+| 10 | QC tổng | `vp-qc-tong` | `vp final build / lint` | — (bảng điểm ≥ 85) |
 | 11 | Đóng gói | `vp-dong-goi` | `vp package init` → viết chữ đăng → `vp package build / lint` | — |
-| ✓ | Sản phẩm | — | `vp xuat projects/<slug>` | Gửi `san_pham/<slug>/<slug>_goi_dang.zip` |
+| ✓ | Sản phẩm | — | `vp xuat projects/<slug>` | **ĐIỂM DỪNG 2:** gửi `san_pham/<slug>/<slug>_goi_dang.zip` + `script.md` + báo cáo |
 
 (`vp …` là viết tắt của `python -m vp …`, chạy ở gốc repo.)
 

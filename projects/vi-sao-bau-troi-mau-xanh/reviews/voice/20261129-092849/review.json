@@ -5,8 +5,8 @@
   "checklist_title": "Kiểm duyệt giọng đọc",
   "checklist_version": 3,
   "started_at": "2026-11-29T09:28:49+07:00",
-  "finalized_at": null,
-  "status": "pending",
+  "finalized_at": "2026-11-29T09:41:22+07:00",
+  "status": "finalized",
   "artifacts": {
     "04_voice": "dir:edb681454216a568e2fd9797cdf69701106a67c8106ed36769fb4651013b3ec2",
     "01_script/script.yaml": "50cbbbc4408e90a9673af9c294f2eafa2c75d7711eafacddac94de8536850d83"
@@ -76,10 +76,10 @@
       "method": "ai",
       "guidance": "Nghe từng đoạn (hoặc đối chiếu với bản nhận dạng giọng nói), so với text trong kịch bản.\nGhi mã đoạn, chữ trong kịch bản và chữ đọc thực tế.\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Đối chiếu đo đạc: 16 câu đúng danh sách bộ giọng (văn bản đã đọc khớp script, VOI-A03); thời lượng từng đoạn khớp số âm tiết (4,15–4,97 âm tiết/giây, không đoạn nào ngắn bất thường cho thấy đọc sót).",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C02",
@@ -89,10 +89,10 @@
       "method": "ai",
       "guidance": "Đối chiếu meta.pronunciation. Ghi từ đọc sai và mốc thời gian.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Kịch bản không có tên riêng, số, viết tắt hay từ nước ngoài trong lời đọc ('nitơ, ôxy' chỉ nằm trong mô tả hình); không cần từ điển phát âm.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C03",
@@ -102,10 +102,10 @@
       "method": "ai",
       "guidance": "TTS đôi khi sinh tiếng lạ, lặp âm hoặc nuốt chữ cuối. Ghi mốc thời gian từng lỗi.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Đo: đỉnh ≤ −1 dBFS, lặng hai đầu ≤ 0,35 giây, lặng giữa câu 0,04–0,58 giây (VOI-A02/A04 đạt); chuẩn −16 LUFS; mỗi lượt đã cắt lặng và chọn lượt tốt nhất trong 3.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C04",
@@ -115,10 +115,10 @@
       "method": "ai",
       "guidance": "Chuyển đoạn không được nghe như đổi người đọc. Ghi cặp đoạn bị lệch.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Đo: cao độ trung vị 121,2 Hz, độ lệch giữa các đoạn 1,9 nửa cung (cân tốc độ ±12%), tốc độ trung vị 4,42 âm tiết/giây; cùng preset Xuân Vĩnh +2,5 nửa cung như video trước.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C05",
@@ -128,10 +128,10 @@
       "method": "ai",
       "guidance": "Ghi đoạn có ngữ điệu đều đều, sai cảm xúc, hoặc nhấn sai từ.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Câu hỏi S01-01 'Màu xanh ấy từ đâu ra?' và câu cảm 'Vì thế, bầu trời màu xanh!' có khoảng ngắt riêng (tách câu, lặng sau câu hỏi 0,55 giây); câu dài S03-03, S04-01 ngắt đúng dấu phẩy.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C07",
@@ -141,12 +141,12 @@
       "method": "ai",
       "guidance": "Dùng giọng có sẵn của VieNeu thì na. Dùng giọng nhân bản thì phải có bằng chứng đồng ý, lưu trong 04_voice/consent.",
       "allow_na": true,
-      "result": null,
-      "evidence": null,
+      "result": "na",
+      "evidence": "Không dùng giọng nhân bản: preset có sẵn Xuân Vĩnh của VieNeu-TTS v3 Turbo (BRF-A03), không nhân bản giọng người thật.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     }
   ],
-  "decision": null,
-  "score": null
+  "decision": "DAT",
+  "score": 100
 }
