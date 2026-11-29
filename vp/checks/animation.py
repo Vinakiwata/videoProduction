@@ -114,12 +114,21 @@ def svg_palette(project: Path, params: dict) -> CheckResult:
     scene_pal = pal | {c.upper() for c in brief["brand"].get("scene_colors") or []}
     mx_icon = int(params.get("max_colors", 4))
     mx_scene = int(params.get("max_scene_colors", 16))
+    # Bảng màu quang phổ (chủ dự án duyệt 29/11/2026, DSN-A06 và ANI-A03): chỉ asset có spectrum: true
+    # TRONG STORYBOARD (assets.yaml không tự khai được) mới được thêm 7 màu cầu vồng; màu quang phổ không tính vào giới hạn.
+    spec = {c.upper() for c in brief["brand"].get("spectrum_colors") or []}
+    sb_rel = params.get("storyboard", "02_design/storyboard.yaml")
+    sb = load_yaml(project, sb_rel) if (project / sb_rel).is_file() else {}
+    spectral = {a["id"] for a in (sb or {}).get("assets") or [] if a.get("spectrum")}
     bad, per = [], {}
     for a in man.get("assets") or []:
         if a.get("kind") == "mascot":
             continue
         is_scene = a.get("kind") == "scene"
         ok, mx = (scene_pal, mx_scene) if is_scene else (pal, mx_icon)
+        is_spec = a["id"] in spectral
+        if is_spec:
+            ok = ok | spec
         f = base / a["file"]
         if not f.is_file():
             continue
@@ -141,16 +150,20 @@ def svg_palette(project: Path, params: dict) -> CheckResult:
                 used.add(hx)
                 if hx not in ok:
                     where = "bảng màu cảnh (brand.colors + brand.scene_colors)" if is_scene else f"bảng màu nhận diện {sorted(pal)}"
-                    bad.append(f"{a['id']}: màu {v2} ngoài {where}")
-        per[a["id"]] = len(used)
-        if len(used) > mx:
-            bad.append(f"{a['id']}: dùng {len(used)} màu > {mx}" + (" (cảnh)" if is_scene else ""))
+                    bad.append(f"{a['id']}: màu {v2} ngoài {where}" + (" + màu quang phổ" if is_spec else ""))
+        counted = used - spec if is_spec else used
+        per[a["id"]] = len(counted)
+        if len(counted) > mx:
+            bad.append(f"{a['id']}: dùng {len(counted)} màu > {mx}" + (" (cảnh)" if is_scene else "")
+                       + (" (không tính màu quang phổ)" if is_spec else ""))
     if bad:
         return _fmt(bad, "Màu SVG không đạt:")
     scenes = [k for k, a in ((a["id"], a) for a in man.get("assets") or []) if a.get("kind") == "scene"]
     icons = [v for k, v in per.items() if k not in scenes]
     sc = [v for k, v in per.items() if k in scenes]
     msg = f"Icon/chữ/nút chỉ dùng màu nhận diện, nhiều nhất {max(icons or [0])} màu/hình (≤ {mx_icon})"
+    if spectral & set(per):
+        msg += f"; {len(spectral & set(per))} hình quang phổ dùng thêm màu cầu vồng đã duyệt"
     if sc:
         msg += f"; {len(sc)} cảnh dùng màu tự nhiên đã duyệt, nhiều nhất {max(sc)} màu/cảnh (≤ {mx_scene})"
     return CheckResult("pass", msg + ".")

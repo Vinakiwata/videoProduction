@@ -131,13 +131,19 @@ def palette(project: Path, params: dict) -> CheckResult:
     scene_brand = {c.upper() for c in brief["brand"].get("scene_colors") or []}
     pal = {c.upper() for c in sb.get("palette") or []}
     spal = {c.upper() for c in sb.get("scene_palette") or []}
+    spec_brand = {c.upper() for c in brief["brand"].get("spectrum_colors") or []}
+    spec = {c.upper() for c in sb.get("spectrum_palette") or []}
     bad = [f"palette có {c} không thuộc brand.colors của brief" for c in sorted(pal - brand)]
     bad += [f"scene_palette có {c} không thuộc brand.scene_colors của brief" for c in sorted(spal - scene_brand)]
+    bad += [f"spectrum_palette có {c} không thuộc brand.spectrum_colors của brief" for c in sorted(spec - spec_brand)]
     for a in sb.get("assets") or []:
         if a.get("kind") == "mascot":
             continue                      # linh vật là ảnh của bộ nhận diện, màu đã chốt ở brand.mascot
         ok = pal | spal if a.get("kind") == "scene" else pal
         where = "bảng màu cảnh" if a.get("kind") == "scene" else "màu nhận diện (chỉ asset kind=scene mới được dùng màu cảnh)"
+        if a.get("spectrum"):            # minh hoạ ánh sáng: thêm 7 màu quang phổ (chủ dự án duyệt 29/11/2026)
+            ok = ok | spec
+            where += " / màu quang phổ"
         bad += [f"asset {a['id']}: màu {c} ngoài {where}" for c in a.get("colors") or [] if c.upper() not in ok]
     tp = sb.get("text_plate")
     if tp and tp["color"].upper() not in pal:
@@ -151,6 +157,8 @@ def palette(project: Path, params: dict) -> CheckResult:
     if bad:
         return _fmt(bad, f"Màu ngoài bảng màu nhận diện {sorted(pal)} / bảng màu cảnh {sorted(spal)}:")
     extra = f", cảnh dùng thêm {len(spal)} màu tự nhiên" if spal else ""
+    if spec:
+        extra += f", minh hoạ ánh sáng dùng thêm {len(spec)} màu quang phổ"
     return CheckResult("pass", f"Mọi màu thuộc bảng màu nhận diện ({len(pal)} màu{extra}).")
 
 

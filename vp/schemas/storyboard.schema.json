@@ -333,6 +333,10 @@
           "expression": {
             "type": "string",
             "description": "Chỉ cho kind=mascot: id biểu cảm trong brand.mascot của brief"
+          },
+          "spectrum": {
+            "type": "boolean",
+            "description": "Hình minh hoạ ánh sáng (lăng kính, sóng, tia màu) — được dùng spectrum_palette"
           }
         }
       }
@@ -464,6 +468,13 @@
           }
         }
       }
+    },
+    "spectrum_palette": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/hex"
+      },
+      "description": "Màu quang phổ chỉ dành cho asset spectrum: true (minh hoạ ánh sáng); phải thuộc brand.spectrum_colors của brief"
     }
   }
 }

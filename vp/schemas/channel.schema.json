@@ -179,6 +179,14 @@
               ]
             }
           }
+        },
+        "spectrum_colors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "description": "Bảng màu quang phổ (7 màu cầu vồng) chỉ cho hình minh hoạ ánh sáng — asset có spectrum: true (chủ dự án duyệt 29/11/2026)"
         }
       }
     },

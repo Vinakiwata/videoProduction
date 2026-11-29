@@ -39,8 +39,8 @@ def _digest(sents: list[dict]) -> str:
 
 MAC_SCRIPT = r'''#!/usr/bin/env python3
 """Tạo giọng đọc bằng VieNeu-TTS trên máy của anh — sinh ra từ `python -m vp voice kit` (videoProduction).
-Chạy trong môi trường đã cài VieNeu-TTS:  python tao_giong.py        (đọc mọi câu)
-                                          python tao_giong.py --only S02-01,S04-03   (đọc lại riêng vài đoạn)
+Chạy trong môi trường đã cài VieNeu-TTS:  python3 tao_giong.py        (đọc mọi câu)
+                                          python3 tao_giong.py --only S02-01,S04-03   (đọc lại riêng vài đoạn)
 Kết quả: ket_qua/<mã câu>_t<lượt>.wav và file zip để gửi lại: <dự án>_giong.zip"""
 import argparse
 import json
@@ -109,14 +109,25 @@ Giải nén `{project}_bo_giong.zip` vào:
 Sau khi giải nén sẽ có thư mục `{mac_root}/{project}/` gồm `doan_giong.json`, `tao_giong.py`, `HUONG_DAN.md`.
 
 ## 2. Chạy
-Mở Terminal, vào thư mục VieNeu-TTS và kích hoạt môi trường đã cài VieNeu như lần trước, rồi chạy:
+Mở Terminal, vào thư mục VieNeu-TTS (macOS không có lệnh `python`, chỉ có `python3`; VieNeu chạy trong môi trường riêng của thư mục):
 
     cd ~/Documents/DEV_WORK_SUB/VieNeu-TTS
-    python videoproduction/{project}/tao_giong.py
+    ls -a | grep -E "venv|uv.lock"
+
+- Thấy `.venv`:
+
+      source .venv/bin/activate
+      python3 videoproduction/{project}/tao_giong.py
+
+- Thấy `uv.lock` (không có `.venv`):
+
+      uv run python videoproduction/{project}/tao_giong.py
+
+- Không thấy gì: `python3 videoproduction/{project}/tao_giong.py` (báo thiếu thư viện vieneu thì gửi lỗi cho Claude).
 
 - Mỗi câu đọc {takes} lượt; dây chuyền sẽ chọn lượt tốt nhất (tốc độ, cao độ đồng đều).
 - Bị ngắt giữa chừng thì chạy lại đúng lệnh trên — file đã có sẽ được bỏ qua.
-- Chỉ đọc lại vài đoạn: `python videoproduction/{project}/tao_giong.py --only S02-01,S04-03`
+- Chỉ đọc lại vài đoạn: thêm `--only S02-01,S04-03` vào cuối lệnh chạy.
 
 ## 3. Gửi lại
 Khi Terminal báo **XONG**, gửi lại cho Claude file:
