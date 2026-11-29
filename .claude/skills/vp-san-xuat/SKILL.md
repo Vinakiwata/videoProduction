@@ -67,6 +67,10 @@ Mỗi công đoạn:
 - **Vòng `flow` của storyboard trôi cả hình xuống**: sai với sóng ngang. Dùng chuyển động lớp `along` (chấm chạy dọc đường `data-flow`). Cảnh có `shimmer` phải khai motion theo lớp (mây bob, vệt nắng twinkle).
 - **Ghép thử bằng hình thật trước khi duyệt 06** (ảnh SVG đặt theo box storyboard, chụp bằng Chrome): bắt được hình bị viewBox cắt cạnh thẳng, dải màu bị dồn góc, chấm chìm trên nền tối.
 - **Sơ đồ nhiều tia** (tia trưa/chiều kết thúc ở một người quan sát): tính toạ độ điểm chung theo % khung rồi quy đổi vào từng ô để các hình khớp nhau.
+- **Không dùng dấu `~` trước số trên màn hình** (nhỏ, trên điện thoại đọc thành dấu trừ): viết "gần 300 km/h". Nhãn bật bằng `pop` nảy to ~10%: chừa lề với cạnh vùng an toàn.
+- **Khung chỉ có hình tĩnh ≥ 4 s** (vd. mặt cắt cánh trước khi dòng khí vào) bị RND-A04 chặn: cho một lớp chuyển động nhẹ (gió bob ngang) ngay từ 06.
+- **`voice calibrate --apply` ghi lại channel.yaml và làm mất chú thích** (ghi chú duyệt): sau khi chạy, khôi phục các dòng `#` bằng `git diff`.
+- **Kiểm giọng khi không nghe được**: đếm đỉnh âm tiết từng câu × 3 lượt so với số âm tiết kịch bản (0,86–1,07 là bình thường) + mép đầu/cuối ≥ 30 dB dưới mức đoạn; ghi rõ cách kiểm, chủ dự án nghe lại ở bản cuối.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 ## 4. Khi cổng trượt hoặc phải sửa ngược
