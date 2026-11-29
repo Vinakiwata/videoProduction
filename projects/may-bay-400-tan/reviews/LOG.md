@@ -12,3 +12,16 @@
 | 2026-11-29T12:41:58+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261129-124034/report.md](voice/20261129-124034/report.md) |
 | 2026-11-29T12:52:20+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261129-125205/report.md](timeline/20261129-125205/report.md) |
 | 2026-11-29T12:53:12+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261129-125247/report.md](animation/20261129-125247/report.md) |
+| 2026-11-29T12:54:33+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261129-125432/report.md](design/20261129-125432/report.md) |
+| 2026-11-29T12:54:40+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-125439/report.md](animatic/20261129-125439/report.md) |
+| 2026-11-29T12:54:43+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261129-125442/report.md](timeline/20261129-125442/report.md) |
+| 2026-11-29T12:54:46+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261129-125444/report.md](animation/20261129-125444/report.md) |
+| 2026-11-29T12:55:26+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261129-125525/report.md](design/20261129-125525/report.md) |
+| 2026-11-29T12:55:33+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-125532/report.md](animatic/20261129-125532/report.md) |
+| 2026-11-29T12:55:36+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261129-125535/report.md](timeline/20261129-125535/report.md) |
+| 2026-11-29T12:55:38+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261129-125537/report.md](animation/20261129-125537/report.md) |
+| 2026-11-29T12:56:20+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261129-125618/report.md](design/20261129-125618/report.md) |
+| 2026-11-29T12:56:27+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261129-125626/report.md](animatic/20261129-125626/report.md) |
+| 2026-11-29T12:56:30+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261129-125629/report.md](timeline/20261129-125629/report.md) |
+| 2026-11-29T12:56:32+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261129-125631/report.md](animation/20261129-125631/report.md) |
+| 2026-11-29T12:57:28+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261129-125704/report.md](presentation/20261129-125704/report.md) |

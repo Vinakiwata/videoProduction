@@ -204,7 +204,7 @@
 | e1 | A-DUONG-BANG | 0,0,100,100 |  | shimmer |  |
 | ⭐ e2 | A-MAY-BAY | 6,51,70,15.5 | slide_right @0 0.7s |  |  |
 | e3 | A-DONG-HO | 56,13,26,14.6 | pop @0.3 0.4s |  |  |
-| e4 | chữ "~300 km/h" (number, 72px, #FFC907) | 38,29,46,6.5 | pop @0.52 0.4s |  |  |
+| e4 | chữ "gần 300 km/h" (number, 64px, #FFC907) | 31,29,48,6 | pop @0.52 0.4s |  |  |
 
 🔊 whoosh nhẹ ← e2.enter
 

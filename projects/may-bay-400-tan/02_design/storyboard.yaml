@@ -203,7 +203,7 @@ shots:
       - {id: e1, asset: A-DUONG-BANG, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
       - {id: e2, asset: A-MAY-BAY, box: {x: 6, y: 51, w: 70, h: 15.5}, enter: {anim: slide_right, at: 0, dur_s: 0.7, ease: ease_out}}
       - {id: e3, asset: A-DONG-HO, box: {x: 56, y: 13, w: 26, h: 14.6}, enter: {anim: pop, at: 0.3, dur_s: 0.4, ease: back_out}}
-      - {id: e4, text: '~300 km/h', style: number, font_px: 72, color: '#FFC907', box: {x: 38, y: 29, w: 46, h: 6.5}, enter: {anim: pop, at: 0.52, dur_s: 0.4, ease: back_out}}
+      - {id: e4, text: 'gần 300 km/h', style: number, font_px: 64, color: '#FFC907', box: {x: 31, y: 29, w: 48, h: 6}, enter: {anim: pop, at: 0.52, dur_s: 0.4, ease: back_out}}
     sfx:
       - {name: whoosh nhẹ, target: e2, event: enter}
     notes: 'Máy bay lao vào từ trái trên đường băng; vạch giữa đường băng chạy liên tục sang trái (chuyển động lớp của cảnh) để thấy đang chạy đà. Đồng hồ tốc độ góc phải trên, kim gần cuối cung; số "~300 km/h" bật đúng "ba trăm".'
