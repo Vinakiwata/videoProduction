@@ -16,8 +16,9 @@ BREAK_BEFORE = {"và", "thì", "là", "như", "khi", "nếu", "để", "của", 
 # Đơn vị đọc rời âm tiết: không bao giờ ngắt dòng giữa chúng ('ki / lô mét' đọc ra vô nghĩa)
 NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), ("phần", "trăm"), ("mét", "khối"),
             ("độ", "c"), ("giờ", "đồng"), ("so", "với"), ("không", "khí"), ("áp", "suất"), ("tốc", "độ"), ("máy", "bay"),
-            ("sức", "nặng"), ("không", "phải"), ("lực", "nâng"), ("lực", "đẩy"), ("động", "cơ")}
-NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ"}
+            ("sức", "nặng"), ("không", "phải"), ("lực", "nâng"), ("lực", "đẩy"), ("động", "cơ"),
+            ("nước", "mỹ"), ("cái", "tên"), ("màu", "đen"), ("gắn", "với"), ("đô", "la"), ("cảnh", "sát")}
+NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm"}
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam"}
 
 
@@ -48,8 +49,10 @@ def split_lines(text: str, max_chars: int = 42) -> list[str]:
                 sc = (max_chars - len(left)) + (0 if words[i].lower() in BREAK_BEFORE else 8)
                 if len(" ".join(words[i:])) < 12:      # đuôi mồ côi ('li / ti,') — cắt giữa cụm, khó đọc
                     sc += 30
+                if i == 1 and len(left) < 8:            # dòng chỉ một từ ngắn ('Cuối / những năm…')
+                    sc += 150
                 pair = (words[i - 1].lower().strip(",.!?;:…"), words[i].lower().strip(",.!?;:…"))
-                if pair in NO_BREAK or (pair[0] in NUM_WORDS and (pair[1] in UNIT_START or pair[1] in NUM_WORDS)):
+                if pair in NO_BREAK or (pair[0] in NUM_WORDS | {"tháng", "năm"} and (pair[1] in UNIT_START or pair[1] in NUM_WORDS)):
                     sc += 100
                 if sc < score:
                     best, score = i, sc

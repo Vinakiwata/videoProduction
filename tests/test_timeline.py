@@ -219,3 +219,19 @@ def test_split_lines_keeps_common_two_syllable_words():
               "Bẻ dòng khí và chênh áp suất không phải hai lực, mà là hai cách nhìn cùng một lực nâng."):
         j = " | ".join(tl.split_lines(t, 42))
         assert "sức | nặng" not in j and "không | phải" not in j, j
+
+
+def test_split_lines_black_friday_phrases():
+    """Lỗi thấy ở video Black Friday: 'tám mươi / mốt', 'nước / Mỹ', 'cái / tên', 'màu / đen', dòng chỉ có 'Cuối'."""
+    cases = ["Nhưng chuyện này được ghi lại sớm nhất vào khoảng năm một nghìn chín trăm tám mươi mốt, hơn hai mươi năm sau cái tên.",
+             "Black Friday đầu tiên của nước Mỹ là thứ Sáu, hai mươi bốn tháng chín năm một nghìn tám trăm sáu mươi chín.",
+             "Sao một ngày mua sắm vui vẻ lại mang cái tên đáng sợ như vậy?",
+             "Thế là câu chuyện sổ sách chuyển sang màu đen được kể ra, nghe tích cực hơn hẳn.",
+             "Cuối những năm một nghìn chín trăm tám mươi, cái tên lan khắp nước Mỹ, rồi tới nhiều nước khác.",
+             "Tóm lại, chữ đen của ngày mua sắm không đến từ tiền lãi, mà từ kẹt xe, chen lấn và những người cảnh sát mệt nhoài."]
+    for t in cases:
+        lines = tl.split_lines(t, 42)
+        j = " | ".join(lines)
+        for bad in ("mươi | mốt", "nước | Mỹ", "cái | tên", "màu | đen", "cảnh | sát", "tháng | chín"):
+            assert bad not in j, j
+        assert all(len(ln.split()) > 1 for ln in lines), j

@@ -776,7 +776,8 @@ shots:
   background: '#0B3D91'
   focal: e3
   camera:
-    move: static
+    move: zoom_in
+    amount: 0.06
   transition_in: crossfade
   elements:
   - id: e2
@@ -816,7 +817,8 @@ shots:
       anim: fade
       at: 0.35
       dur_s: 0.3
-  notes: Toà nhà giao dịch thế kỷ 19 hiện dần; tờ lịch cũ rơi xuống đúng 'Black Friday đầu tiên của nước Mỹ'; ngày tháng hiện trên tờ lịch.
+  notes: Camera tiến chậm vào tờ lịch và toà nhà suốt khung (giữ khung sống khi lời đọc ngày tháng dài). Toà nhà giao dịch thế kỷ 19 hiện dần; tờ lịch cũ rơi xuống đúng 'Black Friday
+    đầu tiên của nước Mỹ'; ngày tháng hiện trên tờ lịch.
 - id: S03-03-a
   segment: S03-03
   span:
@@ -1595,7 +1597,7 @@ shots:
       at: 0.34
       dur_s: 0.3
   - id: e5
-    text: '1960:
+    text: '1961:
 
       tên Black Friday'
     style: label

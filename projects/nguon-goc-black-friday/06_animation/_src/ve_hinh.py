@@ -161,7 +161,9 @@ A["A-SAN-GIAO-DICH"] = svg("0 0 800 500",
         f'<rect x="{124 + 98 * i}" y="186" width="54" height="14" fill="{W}"/><rect x="{124 + 98 * i}" y="418" width="54" height="14" fill="{W}"/>' for i in range(6)]),
     g("roof", f'<rect x="90" y="150" width="620" height="40" fill="{W}"/><rect x="90" y="182" width="620" height="8" fill="{D}" fill-opacity="0.3"/>',
       f'<path d="M80 152 L400 40 L720 152Z" fill="{W}" stroke="{D}" stroke-opacity="0.5" stroke-width="6" stroke-linejoin="round"/>',
-      f'<circle cx="400" cy="108" r="22" fill="{Y}"/>'))
+      f'<line x1="400" y1="44" x2="400" y2="2" stroke="{D}" stroke-width="6" stroke-linecap="round"/>'),
+    g("medal", f'<circle cx="400" cy="108" r="22" fill="{Y}"/>'),
+    g("flag", f'<path d="M403 4 Q430 -2 455 8 Q480 18 505 10 L505 34 Q480 42 455 32 Q430 22 403 28Z" fill="{NAVY}" stroke="{W}" stroke-width="4" stroke-linejoin="round"/>'))
 
 # ---------- vàng: chồng thỏi (400×300) / túi đổ (400×360) ----------
 def ingot(x, y):
@@ -308,8 +310,8 @@ def mini_car(x, y, s, col, flip=False):
             f'<circle cx="-16" cy="11" r="7" fill="{K}"/><circle cx="16" cy="11" r="7" fill="{K}"/></g>')
 
 
-def icon(*parts):
-    return svg("0 0 200 200", f'<circle cx="104" cy="106" r="90" fill="{K}" fill-opacity="0.25"/>', g("disc", f'<circle cx="100" cy="100" r="90" fill="{W}"/>'), g("glyph", *parts))
+def icon(*parts, sh=K):
+    return svg("0 0 200 200", f'<circle cx="104" cy="106" r="90" fill="{sh}" fill-opacity="0.25"/>', g("disc", f'<circle cx="100" cy="100" r="90" fill="{W}"/>'), g("glyph", *parts))
 
 
 A["A-ICON-TAC"] = icon(mini_car(48, 116, 0.95, N), mini_car(102, 116, 0.95, N), mini_car(156, 116, 0.95, N),
@@ -318,7 +320,7 @@ A["A-ICON-VA-CHAM"] = icon(mini_car(62, 120, 1.15, N), mini_car(140, 120, 1.15, 
                            f'<path d="M101 64 L109 86 L132 82 L116 100 L130 118 L106 112 L98 134 L92 110 L68 114 L84 98 L72 78 L94 86Z" fill="{O}"/>')
 A["A-ICON-DONG"] = icon(*[f'<path d="M{x - 22 * k:.0f} 170 L{x - 16 * k:.0f} {170 - 70 * k:.0f} Q{x} {160 - 80 * k:.0f} {x + 16 * k:.0f} {170 - 70 * k:.0f} L{x + 22 * k:.0f} 170Z" fill="{c}"/>'
                           f'<circle cx="{x}" cy="{170 - 96 * k:.0f}" r="{17 * k:.0f}" fill="{D}"/>' for x, k, c in ((62, 0.8, O), (138, 0.8, N), (100, 1.0, N))],
-                        f'<rect x="150" y="128" width="22" height="26" rx="4" fill="{O}"/>')
+                        f'<rect x="150" y="128" width="22" height="26" rx="4" fill="{O}"/>', sh=D)
 A["A-ICON-TROM"] = icon(f'<path d="M76 100 C76 70 116 70 116 100" stroke="{Y}" stroke-width="8" fill="none"/>',
                         f'<rect x="58" y="96" width="76" height="62" rx="12" fill="{Y}"/>',
                         f'<path d="M150 60 C130 64 120 80 116 96 L128 102 C134 88 144 80 158 78Z" fill="{K}"/><circle cx="160" cy="68" r="14" fill="{K}"/>',
@@ -363,7 +365,7 @@ LAYERS = {
     "A-LICH-DEN": ["page", "binding"], "A-LICH-CO": ["page", "binding"], "A-TUI-MUA-SAM": ["bags"], "A-NHAN-GIAM": ["tag"],
     "A-MAY-DEN": ["rain", "cloud"], "A-MAY-SET": ["rain", "cloud", "bolt"], "A-SO-SACH": ["cover", "pages"],
     "A-MUC-DO": ["ink"], "A-MUC-DEN": ["ink", "pen"], "A-THANH-NAM": ["bar", "arrow"], "A-NGAY-DEN": ["cell", "up"],
-    "A-TRUC-DOC": ["span", "axis", "dots"], "A-SAN-GIAO-DICH": ["steps", "body", "roof"], "A-VANG-CHONG": ["bars", "sparkle"],
+    "A-TRUC-DOC": ["span", "axis", "dots"], "A-SAN-GIAO-DICH": ["steps", "body", "roof", "medal", "flag"], "A-VANG-CHONG": ["bars", "sparkle"],
     "A-TUI-VANG": ["coins", "sack"], "A-GIA-LEN": ["axes", "line"], "A-GIA-SUP": ["line"], "A-BAN-DO-MY": ["land", "ring", "dot"],
     "A-CHAM-LAN": ["dots"], "A-QUA-DIA-CAU": ["orbit", "globe", "dots"], "A-LICH-THANG-11": ["sheet", "cells", "circle"],
     "A-DOAN-XE": ["cars"], "A-BONG-BAU-DUC": ["wind", "ball"], "A-DAM-DONG": ["people"], "A-MU-CANH-SAT": ["cap", "whistle"],
@@ -373,8 +375,10 @@ LAYERS = {
 }
 MOTION = {
     "A-MAY-DEN": [{"layer": "rain", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.5}],
+    "A-SAN-GIAO-DICH": [{"layer": "flag", "recipe": "bob", "amp": 4, "ax": 6, "period_s": 1.4},
+                        {"layer": "medal", "recipe": "twinkle", "lo": 0.45, "hi": 1, "period_s": 1.2}],
     "A-MAY-SET": [{"layer": "bolt", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 0.7}],
-    "A-THANH-NAM": [{"layer": "arrow", "recipe": "bob", "amp": 10, "ax": "x", "period_s": 1.2}],
+    "A-THANH-NAM": [{"layer": "arrow", "recipe": "bob", "amp": 0.01, "ax": 10, "period_s": 1.2}],
     "A-VANG-CHONG": [{"layer": "sparkle", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 0.9}],
     "A-BAN-DO-MY": [{"layer": "ring", "recipe": "twinkle", "lo": 0.15, "hi": 1, "period_s": 1.0}],
     "A-QUA-DIA-CAU": [{"layer": "dots", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 1.1}],

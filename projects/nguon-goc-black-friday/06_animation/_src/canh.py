@@ -68,7 +68,7 @@ for i, (x, wall, aw) in enumerate(((0, CREAM, R), (180, SAND, SKY_TOP), (360, CR
         # biển treo hình nhãn % trên tường
         f'<rect x="{x + 40}" y="412" width="60" height="32" rx="6" fill="{aw}"/>' + pct(x + 70, 428, 0.75, W))
 S["A-PHO-MUA-SAM"] = svg("0 0 540 960",
-    g("sky", bands([SKY_TOP, SKY_TOP, SKY, SKY, SKY_L, SKY_PALE], 0, SH0 + 40)),
+    g("sky", bands([SKY_TOP, SKY_TOP, SKY, SKY, SKY_PALE, SKY_PALE], 0, SH0 + 40)),
     g("clouds", cloud(110, 140, 0.6, 0.9), cloud(430, 210, 0.7, 0.9), cloud(270, 90, 0.4, 0.7)),
     g("shops", *shops),
     # dây cờ đuôi nheo vắt ngang phố
@@ -127,9 +127,9 @@ LAYERS = {
 }
 MOTION = {
     # phố mua sắm: mây trôi, dây cờ lay nhẹ
-    "A-PHO-MUA-SAM": [{"layer": "clouds", "recipe": "bob", "amp": 6, "ax": "x", "period_s": 6},
+    "A-PHO-MUA-SAM": [{"layer": "clouds", "recipe": "bob", "amp": 1, "ax": 6, "period_s": 6},
                       {"layer": "bunting", "recipe": "bob", "amp": 3, "period_s": 1.8}],
     # phố 1960: mây trôi, đèn đỏ nhấp nháy
-    "A-PHO-1960": [{"layer": "clouds", "recipe": "bob", "amp": 6, "ax": "x", "period_s": 7},
+    "A-PHO-1960": [{"layer": "clouds", "recipe": "bob", "amp": 1, "ax": 6, "period_s": 7},
                    {"layer": "redlight", "recipe": "twinkle", "lo": 0.35, "hi": 1, "period_s": 1.0}],
 }
