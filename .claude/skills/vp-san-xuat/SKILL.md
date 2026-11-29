@@ -79,6 +79,8 @@ Mỗi công đoạn:
 - **Chuyển động lớp `bob`:** `amp` là biên độ dọc, `ax` là biên độ NGANG bằng số px — không phải tên trục (`"ax": "x"` làm player ra `translate(NaN …)`).
 - **Khung giữ hình lâu (ngày tháng đọc dài, biểu đồ sau khi sụp):** cờ bay nhỏ hay đường mảnh không qua RND-A04/QC; dùng camera tiến chậm ngay ở storyboard, hoặc một vật lớn chuyển động có nghĩa.
 - **Mốc năm trên hình phải khớp nguồn đến từng năm** (1961 theo Snopes, không làm tròn thành 1960); hai dòng thời gian cùng nói về một tên gọi thì dùng cùng mốc.
+- **Dòng thời gian nhiều mốc nhỏ** (SpaceX 80–88 s) bị QC đo là tĩnh 7,4 s dù mốc hiện lần lượt: chấm và nhãn nhỏ dưới ngưỡng. Cho mỗi mốc một chuyển động lớn (chấm chạy dọc trục, mốc phóng to) hoặc camera trượt theo trục.
+- **Tin thời sự**: kể đúng khung pháp lý (giấy phép *có điều kiện*), nêu mốc hạn và bên phản đối; tên hãng chỉ là chủ thể tin, không logo. Xem lại phụ đề sau `timeline build`: cụm mới bị ngắt thì thêm vào `NO_BREAK` kèm test.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 ## 4. Khi cổng trượt hoặc phải sửa ngược
