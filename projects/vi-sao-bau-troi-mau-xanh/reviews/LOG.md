@@ -14,3 +14,4 @@
 | 2026-11-29T10:01:15+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261129-100045/report.md](animation/20261129-100045/report.md) |
 | 2026-11-29T10:03:49+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261129-100309/report.md](presentation/20261129-100309/report.md) |
 | 2026-11-29T10:09:05+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261129-100735/report.md](render/20261129-100735/report.md) |
+| 2026-11-29T10:10:41+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261129-100937/report.md](mix/20261129-100937/report.md) |
