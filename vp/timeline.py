@@ -12,7 +12,12 @@ from vp.project import dump_yaml
 
 DIR = "05_timeline"
 BREAK_BEFORE = {"và", "thì", "là", "như", "khi", "nếu", "để", "của", "cho", "bị", "sẽ", "rồi", "nhưng", "với",
-                "mà", "vì", "nên", "đang", "vẫn", "đã", "các", "những", "một", "trong", "trên", "dưới", "còn"}
+                "mà", "vì", "nên", "đang", "vẫn", "đã", "các", "những", "một", "trong", "trên", "dưới", "còn", "khoảng"}
+# Đơn vị đọc rời âm tiết: không bao giờ ngắt dòng giữa chúng ('ki / lô mét' đọc ra vô nghĩa)
+NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), ("phần", "trăm"), ("mét", "khối"),
+            ("độ", "c"), ("giờ", "đồng"), ("so", "với"), ("không", "khí"), ("áp", "suất"), ("tốc", "độ"), ("máy", "bay")}
+NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ"}
+UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam"}
 
 
 class TimelineError(RuntimeError):
@@ -42,6 +47,9 @@ def split_lines(text: str, max_chars: int = 42) -> list[str]:
                 sc = (max_chars - len(left)) + (0 if words[i].lower() in BREAK_BEFORE else 8)
                 if len(" ".join(words[i:])) < 12:      # đuôi mồ côi ('li / ti,') — cắt giữa cụm, khó đọc
                     sc += 30
+                pair = (words[i - 1].lower().strip(",.!?;:…"), words[i].lower().strip(",.!?;:…"))
+                if pair in NO_BREAK or (pair[0] in NUM_WORDS and (pair[1] in UNIT_START or pair[1] in NUM_WORDS)):
+                    sc += 100
                 if sc < score:
                     best, score = i, sc
             out.append(" ".join(words[:best]))
@@ -125,8 +133,10 @@ def _subtitle_cues(seg: dict, fps: float, max_chars: int, max_lines: int, min_fr
         n = round(span * syllables(" ".join(g)) / total_syl)
         end = seg["speech_end_frame"] if i == len(groups) - 1 else f + n
         if pauses and i < len(groups) - 1:
-            # ranh giới ước theo âm tiết → kéo về khoảng lặng thật gần nhất (±snap_s)
-            near = [p for p in pauses if abs(p - end) <= snap_s * fps and f < p < seg["speech_end_frame"]]
+            # ranh giới ước theo âm tiết → kéo về khoảng lặng thật gần nhất (±snap_s). Cụm kết thúc bằng dấu câu
+            # thì người đọc chắc chắn ngắt hơi ở đó → cho tìm xa hơn (±0,8 s): ước theo âm tiết hay lệch ở cụm có phẩy.
+            win = max(snap_s, 0.8) if g[-1].rstrip().endswith(PUNCT_END) else snap_s
+            near = [p for p in pauses if abs(p - end) <= win * fps and f < p < seg["speech_end_frame"]]
             if near:
                 end = min(near, key=lambda p: abs(p - end))
         cues.append({"start": f, "end": end, "lines": g})

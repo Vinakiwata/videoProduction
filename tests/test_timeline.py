@@ -183,3 +183,30 @@ def test_subtitle_groups_avoid_too_short_cue():
     cues = tl._subtitle_cues(seg, 30, 42, 2, 30)
     assert cues[0]["lines"] != ["Ngoài ra,"], [c["lines"] for c in cues]
     assert all(c["end"] - c["start"] >= 30 for c in cues)
+
+
+def test_split_lines_never_inside_unit_word():
+    """Không ngắt giữa một đơn vị đo đọc rời âm tiết ('ki / lô mét', 'mét / vuông')."""
+    text = "Vì thế, máy bay phải chạy đà tới khoảng ba trăm ki lô mét mỗi giờ mới cất cánh."
+    lines = tl.split_lines(text, 42)
+    joined = " | ".join(lines)
+    assert "ki |" not in joined and "| lô" not in joined and "lô |" not in joined, lines
+    assert "trăm | ki" not in joined and "ba | trăm" not in joined, lines   # số và đơn vị đi liền
+    sv = " | ".join(tl.split_lines("Cánh hơi cong và chếch lên một chút so với luồng gió.", 42))
+    assert "so | với" not in sv, sv          # 'so với' là một từ
+    for t in ("Cánh lại rộng hơn năm trăm mét vuông, mỗi mét vuông gánh hơn bảy trăm ki lô gam.",):
+        for ln in tl.split_lines(t, 30):
+            assert not ln.startswith(("vuông", "lô", "gam", "mét vuông")), tl.split_lines(t, 30)
+
+
+def test_subtitle_boundary_after_comma_snaps_to_farther_pause():
+    """Cụm kết thúc bằng dấu câu: kéo ranh giới về khoảng lặng thật dù ước theo âm tiết lệch ~0,5 giây
+    (S05-02 video máy bay: ước 50,10 s, lặng thật 50,57 s — phụ đề tắt trước khi đọc xong 'bay đủ nhanh,')."""
+    seg = {"text": "Tóm lại, cánh bẻ dòng khí xuống; bay đủ nhanh, cánh đủ rộng là nhấc bổng được bốn trăm tấn!",
+           "start_frame": 1427, "speech_end_frame": 1579, "end_frame": 1600}
+    cues = tl._subtitle_cues(seg, 30, 42, 2, 30, pauses=[1447, 1487, 1517])
+    assert len(cues) == 2 and cues[0]["lines"][-1] == "bay đủ nhanh,", [c["lines"] for c in cues]
+    assert cues[0]["end"] == 1517 and cues[1]["start"] == 1517, [(c["start"], c["end"]) for c in cues]
+    # không có khoảng lặng gần → giữ ước tính (không nhảy xa hơn 0,8 giây)
+    far = tl._subtitle_cues(seg, 30, 42, 2, 30, pauses=[1447, 1540])
+    assert far[0]["end"] == 1503
