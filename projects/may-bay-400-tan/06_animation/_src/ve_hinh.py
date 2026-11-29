@@ -299,6 +299,8 @@ LAYERS = {
     "A-NUT-DANG-KY": ["button", "label"],
 }
 MOTION = {
+    # mũi tên gió tới đẩy nhẹ qua lại theo chiều gió — khung S02-01 không đứng hình khi chưa có dòng khí
+    "A-MAT-CAT-CANH": [{"layer": "wind", "recipe": "bob", "amp": 0, "ax": 12, "period_s": 1.0}],
     # khí chảy quanh cánh: chấm sáng chạy dọc đường dòng
     "A-DONG-KHI": [{"layer": "crest", "recipe": "along", "path": "flow", "spacing": 150, "period_s": 1.2, "r": 7, "fade": 0.4, "opacity": 0.95}],
     # khí trên cánh chạy nhanh (chu kỳ ngắn), dưới cánh chậm (chu kỳ dài) — cùng khoảng cách hạt

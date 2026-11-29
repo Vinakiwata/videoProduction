@@ -413,7 +413,7 @@
      "asset": "A-MAT-CAT-CANH",
      "file": "assets/A-MAT-CAT-CANH.svg",
      "kind": "diagram",
-     "layer_motion": false,
+     "layer_motion": true,
      "enter": {
       "anim": "scale_in",
       "start": 210,
@@ -463,7 +463,7 @@
      "asset": "A-MAT-CAT-CANH",
      "file": "assets/A-MAT-CAT-CANH.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -533,7 +533,7 @@
      "asset": "A-MAT-CAT-CANH",
      "file": "assets/A-MAT-CAT-CANH.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -636,7 +636,7 @@
      "asset": "A-MAT-CAT-CANH",
      "file": "assets/A-MAT-CAT-CANH.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -726,7 +726,7 @@
      "asset": "A-MAT-CAT-CANH",
      "file": "assets/A-MAT-CAT-CANH.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -859,7 +859,7 @@
      "asset": "A-MAT-CAT-CANH",
      "file": "assets/A-MAT-CAT-CANH.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -1610,7 +1610,15 @@
   "A-MAT-CAT-CANH": {
    "file": "assets/A-MAT-CAT-CANH.svg",
    "kind": "diagram",
-   "motion": []
+   "motion": [
+    {
+     "layer": "wind",
+     "recipe": "bob",
+     "amp": 0,
+     "ax": 12,
+     "period_s": 1.0
+    }
+   ]
   },
   "A-DONG-KHI": {
    "file": "assets/A-DONG-KHI.svg",
@@ -1751,7 +1759,7 @@
    "motion": []
   }
  },
- "input_hash": "a9b9f498870e95b8b54138ba88f0553c59c000473a53e855d01d4bc6939e6af2",
+ "input_hash": "4f4f7b83befdae8f62d3d2562d842c5da2e6e87d33a86b7277016560b7f7ba75",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",
