@@ -1,8 +1,8 @@
 {
- "master_sha256": "fc1556fbd950d8df4b4f0c18ce1fac708df3d7b003d500e418bc83a8e03f4c66",
- "mix_sha256": "fc1556fbd950d8df4b4f0c18ce1fac708df3d7b003d500e418bc83a8e03f4c66",
- "srt_sha256": "90d93982a9455666c04e2d3de890eac03cca7c6603fc9fc0fa1e31a59d456987",
- "duration_s": 95.9,
+ "master_sha256": "79360cf0fe11968003aae604c1aa8fb6dc130fb4d12a6d238446f12978a24e62",
+ "mix_sha256": "79360cf0fe11968003aae604c1aa8fb6dc130fb4d12a6d238446f12978a24e62",
+ "srt_sha256": "49c981f913a373e66c26fa25f299b383390016c026c9764c3b1ffc036772d33b",
+ "duration_s": 133.667,
  "size": [
   1080,
   1920
@@ -12,8 +12,13 @@
   "true_peak": -1.5
  },
  "dead_threshold": 0.002,
- "longest_dead_s": 3.9,
- "dead_segments_over_4s": [],
+ "longest_dead_s": 4.0,
+ "dead_segments_over_4s": [
+  [
+   93.1,
+   97.1
+  ]
+ ],
  "script_diff_ok": true,
  "script_diff": [
   {
@@ -31,29 +36,35 @@
   {
    "segment": "S01-03",
    "status": "ok",
-   "script": "Bí mật nằm ở thứ bạn không nhìn thấy bên trong thân tàu. Và cuối video là lý do tàu vẫn có thể chìm.",
-   "subtitles": "Bí mật nằm ở thứ bạn không nhìn thấy bên trong thân tàu. Và cuối video là lý do tàu vẫn có thể chìm."
+   "script": "Bí mật nằm bên trong thân tàu. Và cũng chính nó đã quyết định số phận của Titanic.",
+   "subtitles": "Bí mật nằm bên trong thân tàu. Và cũng chính nó đã quyết định số phận của Titanic."
   },
   {
    "segment": "S02-01",
    "status": "ok",
-   "script": "Khi tàu hạ xuống nước, nó phải đẩy nước dạt sang hai bên để lấy chỗ.",
-   "subtitles": "Khi tàu hạ xuống nước, nó phải đẩy nước dạt sang hai bên để lấy chỗ."
+   "script": "Nước càng sâu càng phải đỡ nhiều lớp nước phía trên, nên ép càng mạnh.",
+   "subtitles": "Nước càng sâu càng phải đỡ nhiều lớp nước phía trên, nên ép càng mạnh."
   },
   {
    "segment": "S02-02",
    "status": "ok",
-   "script": "Nước bị chen chỗ thì đẩy ngược lên đáy tàu.",
-   "subtitles": "Nước bị chen chỗ thì đẩy ngược lên đáy tàu."
+   "script": "Đáy tàu sâu chừng mười sáu mét, mỗi mét vuông bị nước ép lên chừng mười sáu tấn.",
+   "subtitles": "Đáy tàu sâu chừng mười sáu mét, mỗi mét vuông bị nước ép lên chừng mười sáu tấn."
   },
   {
    "segment": "S02-03",
+   "status": "ok",
+   "script": "Phía trên chỉ có không khí, nên tàu bị đẩy lên mạnh hơn bị ép xuống. Đó là lực đẩy.",
+   "subtitles": "Phía trên chỉ có không khí, nên tàu bị đẩy lên mạnh hơn bị ép xuống. Đó là lực đẩy."
+  },
+  {
+   "segment": "S02-04",
    "status": "ok",
    "script": "Hơn hai nghìn năm trước, Ác-si-mét đã tìm ra lực đẩy ấy bằng đúng sức nặng của phần nước bị chiếm chỗ.",
    "subtitles": "Hơn hai nghìn năm trước, Ác-si-mét đã tìm ra lực đẩy ấy bằng đúng sức nặng của phần nước bị chiếm chỗ."
   },
   {
-   "segment": "S02-04",
+   "segment": "S02-05",
    "status": "ok",
    "script": "Tàu càng chìm sâu, càng chiếm nhiều nước, lực đẩy càng lớn. Tới khi lực đẩy bằng sức nặng con tàu, tàu dừng lại và nổi.",
    "subtitles": "Tàu càng chìm sâu, càng chiếm nhiều nước, lực đẩy càng lớn. Tới khi lực đẩy bằng sức nặng con tàu, tàu dừng lại và nổi."
@@ -91,41 +102,77 @@
   {
    "segment": "S04-01",
    "status": "ok",
-   "script": "Vì thế trên mạn tàu hàng có sơn một vạch tải trọng. Chất hàng tới vạch ấy là phải dừng.",
-   "subtitles": "Vì thế trên mạn tàu hàng có sơn một vạch tải trọng. Chất hàng tới vạch ấy là phải dừng."
+   "script": "Nhưng chất hàng quá tay thì sao? Thế kỷ mười chín, có tàu chở quá tải tới mức bị gọi là tàu quan tài.",
+   "subtitles": "Nhưng chất hàng quá tay thì sao? Thế kỷ mười chín, có tàu chở quá tải tới mức bị gọi là tàu quan tài."
   },
   {
    "segment": "S04-02",
    "status": "ok",
-   "script": "Vào sông nước ngọt, tàu còn chìm sâu thêm, vì nước ngọt nhẹ hơn nước biển.",
-   "subtitles": "Vào sông nước ngọt, tàu còn chìm sâu thêm, vì nước ngọt nhẹ hơn nước biển."
+   "script": "Một trăm năm mươi năm trước, luật nước Anh buộc tàu sơn vạch tải trọng. Nước chạm vạch là phải dừng chất hàng.",
+   "subtitles": "Một trăm năm mươi năm trước, luật nước Anh buộc tàu sơn vạch tải trọng. Nước chạm vạch là phải dừng chất hàng."
+  },
+  {
+   "segment": "S04-03",
+   "status": "ok",
+   "script": "Phần thân trên mặt nước là sức nổi dự trữ, phòng khi sóng lớn hay khi bị thủng.",
+   "subtitles": "Phần thân trên mặt nước là sức nổi dự trữ, phòng khi sóng lớn hay khi bị thủng."
   },
   {
    "segment": "S05-01",
    "status": "ok",
-   "script": "Vậy tàu chìm khi nào? Không phải khi nặng thêm thép, mà khi nước tràn vào chiếm chỗ của không khí.",
-   "subtitles": "Vậy tàu chìm khi nào? Không phải khi nặng thêm thép, mà khi nước tràn vào chiếm chỗ của không khí."
+   "script": "Vậy tàu chìm khi nào? Khi nước tràn vào chiếm chỗ của không khí, tàu mất dần sức nổi.",
+   "subtitles": "Vậy tàu chìm khi nào? Khi nước tràn vào chiếm chỗ của không khí, tàu mất dần sức nổi."
   },
   {
    "segment": "S05-02",
    "status": "ok",
-   "script": "Tàu Titanic có mười sáu khoang kín nước, chịu được bốn khoang ngập. Tảng băng làm thủng ít nhất năm khoang.",
-   "subtitles": "Tàu Titanic có mười sáu khoang kín nước, chịu được bốn khoang ngập. Tảng băng làm thủng ít nhất năm khoang."
+   "script": "Vì thế thân tàu được chia thành nhiều khoang bằng những vách kín nước, giống khay đá trong tủ lạnh.",
+   "subtitles": "Vì thế thân tàu được chia thành nhiều khoang bằng những vách kín nước, giống khay đá trong tủ lạnh."
   },
   {
    "segment": "S05-03",
    "status": "ok",
-   "script": "Bạn thử nhé. Vo giấy bạc thật chặt, nó chìm. Gấp chính miếng ấy thành chiếc thuyền, nó nổi, còn chở được mấy đồng xu.",
-   "subtitles": "Bạn thử nhé. Vo giấy bạc thật chặt, nó chìm. Gấp chính miếng ấy thành chiếc thuyền, nó nổi, còn chở được mấy đồng xu."
+   "script": "Thủng một chỗ, nước chỉ vào một khoang. Các khoang khác vẫn giữ không khí, giữ tàu nổi.",
+   "subtitles": "Thủng một chỗ, nước chỉ vào một khoang. Các khoang khác vẫn giữ không khí, giữ tàu nổi."
+  },
+  {
+   "segment": "S05-04",
+   "status": "ok",
+   "script": "Người Trung Hoa đã đóng thuyền có khoang kín nước từ gần một nghìn năm trước.",
+   "subtitles": "Người Trung Hoa đã đóng thuyền có khoang kín nước từ gần một nghìn năm trước."
+  },
+  {
+   "segment": "S05-05",
+   "status": "ok",
+   "script": "Titanic có mười sáu khoang, vẫn nổi nếu bốn khoang ngập. Tảng băng làm thủng ít nhất năm khoang.",
+   "subtitles": "Titanic có mười sáu khoang, vẫn nổi nếu bốn khoang ngập. Tảng băng làm thủng ít nhất năm khoang."
+  },
+  {
+   "segment": "S05-06",
+   "status": "ok",
+   "script": "Tệ hơn, vách ngăn không cao tới nóc. Mũi tàu chúi xuống, nước tràn qua đỉnh vách sang khoang sau, như khay đá bị nghiêng.",
+   "subtitles": "Tệ hơn, vách ngăn không cao tới nóc. Mũi tàu chúi xuống, nước tràn qua đỉnh vách sang khoang sau, như khay đá bị nghiêng."
+  },
+  {
+   "segment": "S05-07",
+   "status": "ok",
+   "script": "Hai năm sau, các nước ký công ước an toàn trên biển, buộc tàu khách chia khoang để còn nổi khi bị thủng.",
+   "subtitles": "Hai năm sau, các nước ký công ước an toàn trên biển, buộc tàu khách chia khoang để còn nổi khi bị thủng."
   },
   {
    "segment": "S06-01",
+   "status": "ok",
+   "script": "Bạn thử nhé: giấy bạc vo chặt thì chìm, gấp thành thuyền thì nổi, còn chở được mấy đồng xu.",
+   "subtitles": "Bạn thử nhé: giấy bạc vo chặt thì chìm, gấp thành thuyền thì nổi, còn chở được mấy đồng xu."
+  },
+  {
+   "segment": "S06-02",
    "status": "ok",
    "script": "Thuyền giấy bạc của bạn chở được bao nhiêu đồng xu? Bình luận cho Khỉ biết nhé!",
    "subtitles": "Thuyền giấy bạc của bạn chở được bao nhiêu đồng xu? Bình luận cho Khỉ biết nhé!"
   },
   {
-   "segment": "S06-02",
+   "segment": "S06-03",
    "status": "ok",
    "script": "Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!",
    "subtitles": "Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!"
@@ -136,12 +183,12 @@
   "S01-02-a",
   "S01-02-b",
   "S01-03-a",
-  "S01-03-b",
   "S02-01-a",
   "S02-02-a",
   "S02-03-a",
   "S02-04-a",
-  "S02-04-b",
+  "S02-05-a",
+  "S02-05-b",
   "S03-01-a",
   "S03-02-a",
   "S03-03-a",
@@ -149,12 +196,18 @@
   "S03-05-a",
   "S04-01-a",
   "S04-02-a",
+  "S04-03-a",
   "S05-01-a",
   "S05-02-a",
   "S05-03-a",
-  "S05-03-b",
+  "S05-04-a",
+  "S05-05-a",
+  "S05-06-a",
+  "S05-07-a",
   "S06-01-a",
+  "S06-01-b",
   "S06-02-a",
+  "S06-03-a",
   "khung cuối"
  ],
  "contact_every_s": 2.0,
@@ -207,7 +260,26 @@
   90.0,
   92.0,
   94.0,
-  95.867
+  96.0,
+  98.0,
+  100.0,
+  102.0,
+  104.0,
+  106.0,
+  108.0,
+  110.0,
+  112.0,
+  114.0,
+  116.0,
+  118.0,
+  120.0,
+  122.0,
+  124.0,
+  126.0,
+  128.0,
+  130.0,
+  132.0,
+  133.633
  ],
- "video_duration_s": 95.9
+ "video_duration_s": 133.667
 }
