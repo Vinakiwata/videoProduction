@@ -14,8 +14,9 @@ Ngày tra: 30/11/2026. Mỗi khẳng định → nguồn → ý trong nguồn (d
 - **200.000 tấn → 195.000 m³ nước biển** (S03-01): 200.000.000 kg ÷ 1.025 kg/m³ = 195.122 m³ → nói "chừng một trăm chín mươi lăm nghìn".
 - **≈ 78 bể bơi Olympic** (S03-02): bể Olympic 50 × 25 × 2 m = 2.500 m³ (SRC7); 195.122 ÷ 2.500 = 78,05.
 - **Khối thép đặc cạnh 29 m** (S03-03): 200.000.000 ÷ 7.850 = 25.478 m³; căn bậc ba = 29,4 m. Khối ấy chìm hẳn cũng chỉ chiếm 25.478 m³ nước, lực đẩy ≈ 26.100 tấn, chỉ khoảng 13% sức nặng của nó → chìm.
-- **200.000 tấn = 500 máy bay 400 tấn** (S01-02): 200.000 ÷ 400 = 500; nối với video "Máy bay 400 tấn" của kênh.
-- **Quy mô tàu thật** (S01-02, hình): tàu container lớn nhất hiện nay dài gần 400 m, rộng 61,3 m, chở hơn 240.000 tấn hàng (SRC6 Marine Insight). Con số 200.000 tấn của chủ đề hiểu là tàu cộng hàng; không nêu tên tàu, hãng tàu.
+- **Máy bay 400 tấn** (S01-02): Boeing 747-400 có trọng lượng cất cánh tối đa 396.900 kg (SRC12, thông số của hãng khai thác Cargolux) — chiếc máy bay trong video "Máy bay 400 tấn" của kênh; đó là khi chở đầy, máy bay rỗng nhẹ hơn nhiều. 200.000 ÷ 400 = 500.
+- **Tàu thép chở đầy hàng nặng hơn 200.000 tấn** (S01-02): tàu container 24.000 TEU lớn nhất chở được 240.000 tấn hàng (SRC11, Ever Alot; trọng tải toàn phần khoảng 241.800 tấn), dài gần 400 m, rộng 61,3 m (SRC6). Riêng hàng đã quá 200.000 tấn nên tàu cộng hàng khi chất đầy chắc chắn nặng hơn 200.000 tấn.
+- **Sửa ngày 30/11/2026 sau khi chủ dự án hỏi kiểm chứng:** câu cũ "con tàu thép nặng hai trăm nghìn tấn" nghe như 200.000 tấn thép, trong khi phần lớn sức nặng là hàng hoá; nay đọc "con tàu thép chở đầy hàng, nặng hơn hai trăm nghìn tấn". Không nêu tên tàu, hãng tàu trong video.
 
 ## Vạch tải trọng
 - **Mọi tàu hàng có vạch tải trọng sơn giữa mạn; chất hàng không quá vạch** (S04-01) — SRC8 Wikipedia *Load line*: trừ trường hợp đặc biệt, mọi tàu buôn có ký hiệu vạch tải trọng sơn giữa thân ở hai mạn; SRC9 Royal Museums Greenwich: khi chất hàng, mực nước không được vượt vạch (đặt theo tên nghị sĩ Samuel Plimsoll).
@@ -30,4 +31,4 @@ Ngày tra: 30/11/2026. Mỗi khẳng định → nguồn → ý trong nguồn (d
 
 ## Đã cân nhắc và bỏ
 - Không nêu tên tàu (MSC Irina) hay hãng tàu: luật kênh không nêu tên hãng.
-- Không nói "tàu 200.000 tấn thép": thép vỏ chỉ là một phần; lời đọc nói "con tàu thép nặng hai trăm nghìn tấn".
+- Không nói "tàu 200.000 tấn thép": thép vỏ chỉ là một phần; lời đọc nói "con tàu thép chở đầy hàng, nặng hơn hai trăm nghìn tấn".

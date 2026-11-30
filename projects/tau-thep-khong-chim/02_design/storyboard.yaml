@@ -413,7 +413,7 @@ shots:
   span:
   - 0
   - 0.42
-  purpose: Tàu thép nặng 200 nghìn tấn
+  purpose: Tàu thép chở đầy hàng nặng hơn 200 nghìn tấn
   background: '#0B3D91'
   focal: e2
   camera:
@@ -446,14 +446,14 @@ shots:
       anim: bob
       period_s: 2.4
   - id: e3
-    text: 200.000 tấn
+    text: hơn 200.000 tấn
     style: title
     font_px: 72
     color: '#FFC907'
     box: *id001
     enter:
       anim: pop
-      at: 0.3
+      at: 0.25
       dur_s: 0.4
       ease: back_out
   sfx:
