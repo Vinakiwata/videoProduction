@@ -32,3 +32,25 @@ Ngày tra: 30/11/2026. Mỗi khẳng định → nguồn → ý trong nguồn (d
 ## Đã cân nhắc và bỏ
 - Không nêu tên tàu (MSC Irina) hay hãng tàu: luật kênh không nêu tên hãng.
 - Không nói "tàu 200.000 tấn thép": thép vỏ chỉ là một phần; lời đọc nói "con tàu thép chở đầy hàng, nặng hơn hai trăm nghìn tấn".
+
+## Bản làm sâu (30/11/2026, theo góp ý chủ dự án: chưa thuyết phục, chưa sâu, chưa giải thích vì sao chia nhiều khoang)
+
+### Vì sao nước đẩy lên (S02-01 → S02-03)
+- **Áp suất nước tăng theo độ sâu; đáy bị đẩy lên mạnh hơn phía trên bị ép xuống; hiệu số là lực đẩy** — SRC13 OpenStax University Physics 14.4: áp suất do sức nặng chất lỏng tăng theo độ sâu (p = ρgh), nên lực ép lên đáy lớn hơn lực ép xuống mặt trên; hiệu hai lực là lực đẩy, lực ngang triệt tiêu.
+- **Đáy tàu sâu chừng 16 m, mỗi m² bị ép lên chừng 16 tấn** (S02-02): tàu container 24.000 TEU có mớn nước 17 m khi chất đầy (SRC14) — lời đọc lấy 16 m cho tròn. Áp suất nước biển ở 16 m: ρgh = 1.025 × 9,81 × 16 ≈ 161.000 Pa, tức lực bằng sức nặng 1.025 × 16 = 16.400 kg ≈ 16 tấn trên mỗi mét vuông (mỗi mét sâu thêm chừng một tấn mỗi m²). Không tính áp suất khí quyển vì nó ép cả trên lẫn dưới.
+
+### Vạch tải trọng (S04-01 → S04-03)
+- **"Tàu quan tài" thế kỷ 19** — SRC9 RMG: thế kỷ 19, chất quá tải và sửa chữa kém khiến một số tàu nguy hiểm tới mức bị gọi là "coffin ships"; SRC15 Britannica: năm 1873 Samuel Plimsoll công kích "coffin ships" — tàu quá tải, thường được bảo hiểm cao.
+- **Luật 1876 (≈ 150 năm trước) buộc vạch tải trọng** — SRC15 Britannica: Đạo luật Hàng hải 1876 trao quyền thanh tra và quy định vạch tải trọng. 2026 − 1876 = 150.
+- **Phần thân trên mặt nước là sức nổi dự trữ** — SRC16 Britannica (kiến trúc tàu): mạn khô (freeboard) cho sức nổi dự trữ khi tàu lắc, chúi, giữ boong trên khỏi nước, và giữ boong trên mặt nước khi thân bị ngập một phần.
+
+### Vì sao chia nhiều khoang (S05-02 → S05-07)
+- **Vách kín nước chặn ngập lan: thủng một chỗ chỉ ngập khoang đó, tàu chúi nhưng vẫn nổi** — SRC16 Britannica: chia khoang bằng vách kín nước là cần để ngăn ngập lan rộng sau một hư hỏng cục bộ; SRC17 Wikipedia (floodability): thân chia khoang kín nước thì nước ngập do thủng được giữ trong khoang bị thủng; SRC20 MIT OCW: hỏng một khoang thì chỉ khoang đó ngập, tàu chúi nhưng không chìm.
+- **Phép so sánh khay đá** — chính hình ảnh các tài liệu dùng khi giải thích nước tràn qua vách hở trên (thảo luận về Titanic); ở đây là phép so sánh của kênh, không trích.
+- **Người Trung Hoa làm khoang kín nước từ gần 1.000 năm trước** — SRC17: tác giả Chu Úc thời Tống viết về khoang kín nước trong sách xuất bản năm 1119 (≈ 907 năm trước); con tàu thời Tống tìm thấy năm 1973 có 12 khoang kín nước. Lời đọc "gần một nghìn năm trước".
+- **Titanic: 16 khoang, nổi được nếu 4 khoang ngập; băng làm thủng ít nhất 5** — SRC10 Britannica.
+- **Vách chỉ cao tới boong E; mũi chúi làm nước tràn qua đỉnh vách sang khoang sau, lần lượt từng khoang** — SRC18 National Geographic: vách chỉ cao tới boong E, cao hơn mặt nước khi tàu lành nhưng vô dụng khi mũi chìm và nước chạm mép trên; nước năm khoang đầu kéo tàu sâu xuống, tràn sang khoang sáu, rồi bảy… Lời đọc "không cao tới nóc" = không kín tới boong trên cùng.
+- **Hai năm sau, công ước an toàn trên biển; nay vẫn buộc tàu khách chia khoang để còn nổi khi thủng** — SRC19 IMO: SOLAS bản đầu thông qua năm 1914 để đáp lại thảm hoạ Titanic (tháng 4/1912 → tháng 1/1914 ≈ 2 năm); SOLAS 1974 hiện hành: tàu khách phải chia khoang kín nước sao cho sau hư hỏng giả định vẫn nổi và ổn định.
+
+### Đã bỏ trong bản làm sâu
+- Ý "vào nước ngọt tàu chìm sâu hơn" (giữ video gọn, nhường thời lượng cho phần chia khoang).
