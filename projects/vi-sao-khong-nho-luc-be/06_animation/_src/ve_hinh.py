@@ -120,10 +120,10 @@ A["A-DUONG-THOI-GIAN"] = svg("0 0 800 300",
                for k, x in enumerate(pts)]))
 
 # chuột con (300×300), mạch cũ (500×400), chuột + ánh sáng (600×450)
-def mouse(x, y, s):
-    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M220 170 Q300 160 300 220" stroke="{O}" stroke-width="10" fill="none" stroke-linecap="round"/>'
+def mouse(x, y, s, ear=O):
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M220 170 Q300 160 300 220" stroke="{ear}" stroke-width="10" fill="none" stroke-linecap="round"/>'
             f'<ellipse cx="150" cy="180" rx="100" ry="70" fill="{W}"/><circle cx="70" cy="140" r="44" fill="{W}"/>'
-            f'<circle cx="60" cy="96" r="28" fill="{O}"/><circle cx="60" cy="96" r="16" fill="{W}"/><circle cx="52" cy="140" r="7" fill="{NV}"/><circle cx="28" cy="152" r="7" fill="{O}"/></g>')
+            f'<circle cx="60" cy="96" r="28" fill="{ear}"/><circle cx="60" cy="96" r="16" fill="{W}"/><circle cx="52" cy="140" r="7" fill="{NV}"/><circle cx="28" cy="152" r="7" fill="{ear}"/></g>')
 
 
 A["A-CHUOT-CON"] = svg("0 0 300 300", shadow(150, 282, 110, 8), g("mouse", mouse(0, 30, 0.95)))
@@ -136,7 +136,7 @@ A["A-MACH-CU"] = svg("0 0 500 400",
     g("new", f'<path d="M40 150 Q200 120 300 270 T470 300" stroke="{O}" stroke-width="9" fill="none" stroke-linecap="round"/>'
       f'<path d="M60 280 Q240 300 330 120 T480 60" stroke="{O}" stroke-width="9" fill="none" stroke-linecap="round"/>'))
 A["A-CHUOT-ANH-SANG"] = svg("0 0 600 450", shadow(300, 436, 220, 10),
-    g("mouse", mouse(60, 150, 1.5), f'<ellipse cx="190" cy="350" rx="56" ry="38" fill="{N}" fill-opacity="0.5"/>',
+    g("mouse", mouse(60, 150, 1.5, ear=Y), f'<ellipse cx="190" cy="350" rx="56" ry="38" fill="{N}" fill-opacity="0.5"/>',
       *[f'<circle cx="{x}" cy="{y}" r="8" fill="{Y}"/>' for x, y in ((180, 344), (196, 356), (204, 338))]),
     g("beam", f'<path d="M170 10 L230 10 L206 340 L186 340Z" fill="{N}" fill-opacity="0.55"/>'),
     g("memory", f'<rect x="300" y="40" width="200" height="160" rx="14" fill="{W}"/><rect x="314" y="54" width="172" height="132" rx="6" fill="{Y}"/>'
@@ -191,7 +191,7 @@ A["A-KY-UC-GHEP"] = svg("0 0 500 400",
     g("cloud", f'<path d="M110 300 Q40 300 50 230 Q10 160 80 130 Q90 50 180 60 Q230 10 300 50 Q380 30 410 100 Q480 120 460 200 Q490 280 400 300Z" fill="{W}" fill-opacity="0.15" stroke="{W}" stroke-width="8"/>'
       f'<circle cx="120" cy="345" r="18" fill="{W}"/><circle cx="90" cy="380" r="10" fill="{W}"/>'),
     g("pieces", f'<g transform="rotate(-6 170 170)"><rect x="100" y="100" width="150" height="130" rx="8" fill="{W}"/><rect x="112" y="112" width="126" height="94" fill="{N}"/>'
-      f'<circle cx="175" cy="150" r="24" fill="{W}"/><circle cx="168" cy="146" r="3" fill="{NV}" /></g>',
+      f'<circle cx="175" cy="150" r="24" fill="{W}"/><circle cx="168" cy="146" r="3" fill="{N}" /></g>',
       f'<g transform="rotate(5 340 170)">{bubble(270, 110, 150, 90, O)}</g>',
       f'<path d="M190 240 L270 240 Q270 222 286 222 Q302 222 302 240 L350 240 L350 290 L190 290Z" fill="{N}"/>'),
     g("seams", f'<path d="M250 170 L272 160 M240 236 L262 214 M330 214 L350 240" stroke="{Y}" stroke-width="8" stroke-linecap="round"/>'))
