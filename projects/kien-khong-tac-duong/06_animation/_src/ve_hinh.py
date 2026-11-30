@@ -380,6 +380,14 @@ if __name__ == "__main__":
         if f.stem not in used:
             f.unlink()                                   # hình của bản cũ không còn trong storyboard
     A = {k: v for k, v in A.items() if k in used}
+    import re as _re
+    for k in list(A):                                   # cắt theo viewBox: lớp trôi lặp (rise/fall) có bản sao nằm ngoài khung
+        v = A[k]
+        m = _re.match(r'(<svg[^>]*viewBox="([\d.\- ]+)"[^>]*>\n)', v)
+        x0, y0, w0, h0 = m.group(2).split()
+        cid = "clip-" + k.lower()
+        A[k] = (m.group(1) + f'<defs><clipPath id="{cid}"><rect x="{x0}" y="{y0}" width="{w0}" height="{h0}"/></clipPath></defs>'
+                f'<g clip-path="url(#{cid})">\n' + v[m.end():].replace("\n</svg>", "\n</g>\n</svg>"))
     for k, v in A.items():
         (out / f"{k}.svg").write_text(v, encoding="utf-8")
     man_f = out.parent / "assets.yaml"
