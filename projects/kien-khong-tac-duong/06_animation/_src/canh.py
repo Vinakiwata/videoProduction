@@ -152,7 +152,8 @@ def cover():
     return svg("0 0 540 960", g("picture", top, bot, band), g("title", text))
 
 
-S["A-ANH-BIA"] = cover()
+# ảnh bìa ≤ 16 màu (ANI-A03): gộp lá non vào lá, cây đậm vào lá đậm, mồi cam vào màu đèn phanh
+S["A-ANH-BIA"] = cover().replace(LEAF_L, LEAF).replace(TREE_D, LEAF_D).replace(ORANGE_B, BRAKE)
 
 LAYERS = {"A-PHO-KET-XE": ["sky", "buildings", "street", "cars", "brakes"],
           "A-MAT-DAT": ["soil", "roots", "stones", "leaves", "sun"],
