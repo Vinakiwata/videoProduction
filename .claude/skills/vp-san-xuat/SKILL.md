@@ -89,6 +89,8 @@ Mỗi công đoạn:
 - **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.
 - **Lời hứa đếm số phải khớp**: "ba bí quyết, cái cuối khó tin" mà lời kể ba cái rồi thêm cái thứ tư → sửa trước khi gửi bộ giọng. Đọc lại cấu trúc móc–trả trước khi `voice kit`.
 - **Nhịp thở timeline cộng thêm khoảng 10 % thời lượng** (0,6–0,9 s × số đoạn): ước tính 100 s thành 114 s. Muốn ≤ 100 s thì nhắm ước tính khoảng 88 s.
+- **Kiểm chứng cả con số trong chủ đề chủ dự án đặt** (vd. "tàu 200.000 tấn bằng thép"): nói đúng vật mang sức nặng ("tàu thép chở đầy hàng, nặng hơn…" — phần lớn là hàng), và mọi phép so sánh quy mô phải có nguồn (máy bay 400 tấn = 747-400 cất cánh tối đa). Làm trước khi gửi bộ giọng, kẻo phải gửi lại.
+- **Nhận file giọng sau một khoảng nghỉ**: xem `git log` trước khi `voice nhap` — phiên trước có thể đã xử lý chính file đó. Lỡ nhập lại thì `git checkout -- <dự án>/04_voice` và xoá `recordings_cu/`, không làm lại.
 - **Chủ dự án gửi nhầm bộ giọng (`_bo_giong.zip`) thay vì kết quả (`_giong.zip`)**: so mã băm với bộ đã gửi, rồi nhắc đúng tên file kết quả và 3 bước chạy.
 - **Làm sâu chủ đề**: giải thích cơ chế (vì sao, chứ không chỉ cái gì), thêm một ý bất ngờ ("không ai có lỗi"), nối với ứng dụng con người đã học (đèn điều tiết), kết bằng bài học khái quát; bỏ số liệu không công bố cách tính.
 
