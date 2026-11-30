@@ -274,3 +274,17 @@ def test_split_lines_ship_phrases():
         j = " | ".join(tl.split_lines(t, 42))
         for bad in ("bên | trong", "hai | bên", "bao | nhiêu", "ngược | lên", "mét | khối"):
             assert bad not in j, j
+
+
+def test_split_lines_ship_compartment_phrases():
+    """Video tàu thép bản làm sâu: 'nhiều lớp / nước', 'cạnh / hai mươi', 'bị gọi / là', 'nhiều / khoang', 'khoang / kín nước', 'số phận / của' bị ngắt giữa cụm."""
+    cases = ["Nước càng sâu càng phải đỡ nhiều lớp nước phía trên, nên ép càng mạnh.",
+             "Nếu ngần ấy tấn là một khối thép đặc, nó chỉ là khối vuông cạnh hai mươi chín mét, chiếm quá ít nước, nên chìm.",
+             "Thế kỷ mười chín, có tàu chở quá tải tới mức bị gọi là tàu quan tài.",
+             "Vì thế thân tàu được chia thành nhiều khoang bằng những vách kín nước, giống khay đá trong tủ lạnh.",
+             "Người Trung Hoa đã đóng thuyền có khoang kín nước từ gần một nghìn năm trước.",
+             "Và cũng chính nó đã quyết định số phận của Titanic."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("lớp | nước", "cạnh | hai", "gọi | là", "nhiều | khoang", "khoang | kín", "phận | của", "số | phận", "nhiều | lớp", "gần | một"):
+            assert bad not in j, j
