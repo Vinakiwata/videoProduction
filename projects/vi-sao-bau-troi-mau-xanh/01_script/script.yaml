@@ -1,0 +1,173 @@
+meta:
+  title: Vì sao bầu trời màu xanh?
+  language: vi
+  target_duration_s: 55
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 55 giây, người xem giải thích lại được vì sao bầu trời ban ngày màu xanh (ánh nắng gồm nhiều màu; phân tử không khí tán xạ ánh sáng xanh mạnh hơn hẳn ánh sáng đỏ), vì sao trời không tím, vì sao hoàng hôn đỏ cam — và bấm Đăng ký kênh.
+pronunciation: {}
+sources:
+- id: SRC1
+  title: NOAA SciJinks - Why Is the Sky Blue?
+  url: https://scijinks.gov/blue-sky/
+  accessed: '2026-11-29'
+- id: SRC2
+  title: National Weather Service (Flagstaff) - Why is the sky blue?
+  url: https://www.weather.gov/fgz/SkyBlue
+  accessed: '2026-11-29'
+- id: SRC3
+  title: Royal Museums Greenwich - Why is the sky blue?
+  url: https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue
+  accessed: '2026-11-29'
+- id: SRC4
+  title: NOAA Storm Prediction Center (S. F. Corfidi) - The Colors of Sunset and Twilight
+  url: https://www.spc.noaa.gov/publications/corfidi/sunset/
+  accessed: '2026-11-29'
+scenes:
+- id: S01
+  title: Móc
+  purpose: Nêu nghịch lý ánh nắng trắng mà bầu trời lại xanh để gợi tò mò
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa mở đầu (khung riêng 1 giây) — bầu trời xanh thật trên đồng cỏ, câu hỏi lớn ''Vì sao bầu trời màu xanh?'' trên tấm nền, Khỉ thắc mắc nhìn lên trời; có tiếng whoosh nhẹ ngay khung đầu để móc người lướt (bài học video trước: không để im lặng)'
+    on_screen_text: Vì sao bầu trời màu xanh?
+    sfx:
+    - whoosh nhẹ
+  - id: S01-01
+    kind: voice
+    text: Ánh nắng trông gần như trắng, vậy mà bầu trời lại xanh. Màu xanh ấy từ đâu ra?
+    visual: Mặt Trời trắng sáng trên bầu trời xanh; tia nắng trắng chiếu xuống; dấu chấm hỏi vàng bật lên cạnh Mặt Trời để người xem thấy nghịch lý trắng – xanh
+    on_screen_text: Màu xanh từ đâu ra?
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 4.1
+- id: S02
+  title: Ánh nắng gồm nhiều màu
+  purpose: Cho thấy ánh nắng trắng là hỗn hợp nhiều màu, mỗi màu có bước sóng khác nhau
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Thật ra, ánh nắng gồm nhiều màu như cầu vồng, từ đỏ đến tím.
+    visual: Tia nắng trắng đi qua lăng kính tách thành dải bảy màu từ đỏ đến tím để người xem nhận ra ánh trắng gồm nhiều màu
+    on_screen_text: Đỏ cam vàng lục lam chàm tím
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.2
+  - id: S02-02
+    kind: voice
+    text: Ánh đỏ có sóng dài, còn ánh xanh và tím có sóng ngắn.
+    visual: Dải màu thu lại thành hai sợi sóng chạy song song — sóng đỏ dài và thưa ở trên, sóng xanh ngắn và dày ở dưới; nhãn 'sóng dài' và 'sóng ngắn' để người xem so được độ dài sóng
+    on_screen_text: sóng dài · sóng ngắn
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.0
+- id: S03
+  title: Không khí tán xạ ánh xanh
+  purpose: Giải thích tán xạ Rayleigh — phân tử không khí hắt ánh sáng sóng ngắn đi khắp hướng mạnh hơn sóng dài
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Không khí có vô số phân tử khí, nhỏ hơn bước sóng ánh sáng cả nghìn lần.
+    visual: Phóng to vào bầu trời thấy vô số chấm tròn nhỏ (phân tử nitơ, ôxy) lơ lửng; một sóng ánh sáng dài vắt ngang so với chấm tròn bé xíu để người xem thấy phân tử nhỏ hơn bước sóng rất nhiều
+    on_screen_text: phân tử khí
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 3.9
+  - id: S03-02
+    kind: voice
+    text: Chúng hắt ánh nắng đi khắp mọi hướng. Hiện tượng này gọi là tán xạ.
+    visual: Tia nắng chạm một phân tử, ánh sáng toả ra nhiều mũi tên nhỏ theo mọi hướng để người xem hình dung 'tán xạ'
+    on_screen_text: tán xạ
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.5
+  - id: S03-03
+    kind: voice
+    text: Sóng càng ngắn càng bị tán xạ mạnh. Nên ánh xanh lan khắp bầu trời, còn ánh đỏ gần như đi thẳng.
+    visual: Hai tia cùng đi qua đám phân tử — tia xanh bị bẻ ra tung toé khắp hướng, tia đỏ đi thẳng qua; để người xem thấy xanh bị tán xạ nhiều hơn đỏ
+    on_screen_text: Xanh tán xạ mạnh hơn
+    source_ids:
+    - SRC1
+    - SRC2
+    - SRC3
+    est_duration_s: 5.0
+  - id: S03-04
+    kind: voice
+    text: Nhìn đâu ta cũng gặp ánh xanh ấy. Vì thế, bầu trời màu xanh!
+    visual: Thu ra thấy Khỉ đứng trên đồng cỏ nhìn lên; các mũi tên xanh từ khắp bầu trời hướng về mắt Khỉ; Khỉ reo vui khi hiểu ra
+    on_screen_text: Bầu trời xanh!
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.2
+  - id: S03-05
+    kind: silent
+    est_duration_s: 0.8
+    visual: Bầu trời xanh sáng dần, các mũi tên xanh tan vào nền trời
+- id: S04
+  title: Không tím và hoàng hôn đỏ
+  purpose: Trả lời hai câu hỏi phụ bằng cùng cơ chế — vì sao không tím, vì sao hoàng hôn đỏ cam
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Ánh tím tán xạ còn mạnh hơn, nhưng nắng có ít tím hơn xanh, và mắt ta nhạy với màu xanh hơn.
+    visual: Hai cột so sánh — cột xanh cao hơn cột tím (lượng trong ánh nắng); con mắt cạnh cột xanh sáng hơn; để người xem thấy vì sao trời không tím
+    on_screen_text: Ít tím · mắt nhạy xanh
+    source_ids:
+    - SRC3
+    est_duration_s: 5.0
+  - id: S04-02
+    kind: voice
+    text: Lúc hoàng hôn, ánh nắng đi xiên qua lớp không khí dày hơn nhiều.
+    visual: Cảnh Trái Đất cong với lớp khí quyển; tia nắng buổi trưa đi xuống thẳng và ngắn, tia nắng hoàng hôn đi xiên và dài hơn hẳn qua lớp không khí
+    on_screen_text: Đường đi dài hơn
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC2
+    - SRC3
+    - SRC4
+    est_duration_s: 3.2
+  - id: S04-03
+    kind: voice
+    text: Dọc đường, ánh xanh bị tán xạ gần hết, chỉ còn đỏ và cam đến mắt ta.
+    visual: Trên đường đi dài, các chấm xanh rơi rụng dần khỏi tia nắng; đến cuối chỉ còn tia đỏ cam chiếu vào cảnh hoàng hôn thật trên biển
+    on_screen_text: Còn lại đỏ cam
+    source_ids:
+    - SRC2
+    - SRC3
+    - SRC4
+    est_duration_s: 3.9
+- id: S05
+  title: Chốt và mời đăng ký
+  purpose: Tóm một câu cơ chế chung rồi CTA của kênh
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Tóm lại, không khí tán xạ ánh xanh mạnh nhất, nên trời xanh, còn hoàng hôn đỏ cam.
+    visual: Hai nửa khung — trời xanh ban ngày và hoàng hôn đỏ cam — hiện lần lượt theo hai vế câu; nhãn chữ thật ở mỗi nửa
+    on_screen_text: Ngày xanh · Chiều đỏ cam
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.1
+  - id: S05-02
+    kind: voice
+    text: Đăng ký kênh để Khỉ khám phá cùng bạn thêm nhiều hiện tượng khoa học nhé!
+    visual: Cảnh kết của kênh Khỉ Khám Phá — logo tròn ở trên, chữ lớn 'Cảm ơn bạn đã xem!', nút ĐĂNG KÝ vàng nảy lên; nhãn AI nhỏ sát mép dưới
+    sfx:
+    - click
+    est_duration_s: 3.7

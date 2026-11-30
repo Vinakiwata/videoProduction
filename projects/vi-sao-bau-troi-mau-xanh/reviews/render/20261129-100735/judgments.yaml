@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: "Trích 14 khung từ MP4 (scale in_color_matrix=bt709) ở 0,5 / 3,6 / 8 / 11,9 / 17 / 20 / 25,4 / 30 / 34,5 / 40 / 42 / 44 / 48,5 / 53 giây, xếp thành tờ /tmp/rnd/sheet.png rồi so với contact.png của 07. Khớp từng khung: thumbnail câu hỏi + Khỉ, lăng kính 7 màu, sóng dài/ngắn, phân tử + sóng đỏ, tán xạ, tia đỏ đi thẳng, 'Bầu trời xanh!', cột so sánh + mắt, địa cầu + tia chiều, chấm xanh rơi, hoàng hôn, icon ngày/chiều, màn kết. Màu nhận diện đúng (#0B3D91 nền, vàng #FFC907 chữ). Chữ nét, 'Nhiều màu như cầu vồng' ngắt hai dòng đúng storyboard. Trời chuyển sắc là dải phẳng nên không banding. RND-A06: PSNR độ sáng thấp nhất 47,3 dB (khung 1578), trung bình 49,3 dB."
+  fix: ""
+RND-C03:
+  verdict: pass
+  evidence: "CRF 18, preset veryfast, H.264 yuv420p BT.709, 1642 khung, bitrate trung bình 0,61 Mb/s (nhiều mảng phẳng). Soi vùng cắt cỡ thật 600×600 ở cảnh nhiều chi tiết nhất: 22,7 giây, S03-03-a, 40 phân tử trắng và 20 mũi tên xanh đang vẽ (/tmp/rnd/crop.png). Mép tròn của chấm và nét mũi tên sạch, không vỡ khối, không viền nhoè quanh chấm trắng trên nền xanh đậm. Các cảnh có chuyển động lớp (chấm chạy dọc sóng 10–14 giây, mây trôi, vệt nắng nhấp nháy 42,7–45,6 giây) cũng không vỡ khối."
+  fix: ""

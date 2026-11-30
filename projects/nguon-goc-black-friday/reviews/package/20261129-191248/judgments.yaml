@@ -1,0 +1,47 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Nghiêm trọng] Ảnh bìa đọc được ở cỡ nhỏ, khớp nội dung
+#   Thu nhỏ thumbnail.jpg về 108×192 (cỡ ô gợi ý / trang kênh). Chữ chính vẫn đọc được. Không câu view sai nội dung.
+PKG-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Tiêu đề và chú thích trung thực, có từ khoá, móc tò mò
+#   Tiêu đề hứa gì thì video phải có điều đó. Từ khoá người ta sẽ gõ tìm có mặt. Hashtag ít mà trúng (≤ 5 mỗi nền tảng).
+PKG-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Mô tả có tóm tắt đúng nội dung, nguồn tham khảo, ghi công tài nguyên
+#   Đọc youtube.txt. Tóm tắt khớp video; nguồn đầy đủ (PKG-A06 kiểm link); ghi công font và tài nguyên. Shorts không dùng chapters.
+PKG-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Gắn nhãn nội dung AI theo Luật Trí tuệ nhân tạo và khai báo khi tải lên
+#   Dòng nhãn rõ, đúng sự thật (giọng đọc do AI tạo — VieNeu-TTS); PKG-A04 kiểm có mặt ở cả 3 file.
+#   UPLOAD.md hướng dẫn bật "AI use" (YouTube), "Nội dung do AI tạo" (TikTok), nhãn AI (Instagram).
+PKG-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Nếu có quảng cáo/tài trợ — đánh dấu "Có quảng cáo trả phí" và ghi rõ trong video/mô tả  (được phép na)
+#   Theo Luật Quảng cáo sửa đổi 75/2025/QH15 và chính sách nền tảng. na nếu brief.is_advertising = false.
+PKG-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Đã quyết định "dành cho trẻ em" hay không đúng quy định
+#   metadata.yaml có made_for_kids, có lý do dựa trên khán giả trong brief.
+PKG-C07:
+  verdict: ""
+  evidence: ""
+  fix: ""

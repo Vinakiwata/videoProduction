@@ -1,0 +1,46 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 35 asset ở 53 chỗ (21 khung). assets.yaml đủ 35 mục, hiệu tập hợp mã bằng rỗng: 31 SVG vẽ bằng _src/ve_hinh.py và canh.py, 4 PNG linh vật chép từ kênh (ngạc nhiên, thắc mắc, vui, logo). 13 asset có chuyển động theo lớp: A-VU-TRU (sao nhấp nháy, dải Ngân Hà trôi nhẹ), A-VE-TINH-DAY (chấm vệ tinh lấp lánh), A-TEN-LUA (lửa phụt), A-VE-TINH (đèn lõi chip), A-QUY-DAO (vệ tinh chạy vòng), A-NHA-KHO-MAY-CHU (đèn máy chủ + quạt quay), A-COT-DIEN (tia sét), A-GIOT-NUOC (giọt rơi), A-NGAY-DEM (vệ tinh dập dềnh trên ranh giới), A-LASER-NOI (tia laser chạy), A-TOA-NHIET (quạt quay + sóng nhiệt), A-VA-CHAM (vòng cảnh báo + vệ tinh quay), A-KE-HOACH (đồng hồ cát).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (35 hình, hai nền nâu và xanh) và ghép thử cả 21 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png).
+
+    - Ảnh bìa: ''1 TRIỆU'' vàng to + ''VỆ TINH AI?!'' trắng ở trên, Trái Đất nhìn từ quỹ đạo, các dòng chấm vệ tinh vàng uốn theo chân trời, vệ tinh lớn nghiêng, Mặt Trời loé mép trái, Khỉ ngạc nhiên và logo góc dưới — không còn chữ TIN NÓNG.
+
+    - Giấy phép + con dấu tích khít góc phải dưới tờ giấy; tên lửa bay sát mép Trái Đất, vành vệ tinh dày ôm đúng quả cầu.
+
+    - Vệ tinh Starmind: khối máy chủ giữa, hai cánh pin; wifi gạch cam và chip AI xếp dưới.
+
+    - 17.000 so với 1 triệu: 1 khối nhỏ cạnh lưới 60 khối, nhãn đúng chỗ; Khỉ ngạc nhiên góc dưới phải không che lưới.
+
+    - Quỹ đạo: dải vệ tinh nằm trên khí quyển, thước độ cao bên trái.
+
+    - Nhà kho máy chủ 3 dãy tủ; cột điện + giọt nước dưới nhà kho.
+
+    - Ngày đêm: Trái Đất nửa sáng nửa tối, Mặt Trời bên trái, vệ tinh trên ranh giới. Laser nối ba vệ tinh dưới vệ tinh lớn.
+
+    - Nhiệt kế + dấu hỏi, Khỉ thắc mắc góc phải. Hai ô so sánh toả nhiệt (quạt/nước so với tấm bức xạ). Tấm tản nhiệt lưới trắng ngay trên 2×2 sân bóng rổ cam, khít bề rộng.
+
+    - Va chạm: quỹ đạo elip đan nhau, vòng cảnh báo cam. Ba biển phản đối + kế hoạch có đồng hồ cát. Dòng thời gian 5 mốc thẳng hàng. Ba thẻ câu hỏi (tên lửa, chip, tản nhiệt).
+
+    - Kết: Trái Đất + vành vệ tinh, bong bóng bình luận, Khỉ vui; màn cuối logo, ''Cảm ơn bạn đã xem!'', nút THEO DÕI, nhãn AI sát mép dưới.
+
+    Mọi chữ, Khỉ và nút nằm trong khung vùng an toàn.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: '28 lượt vào không ghi ease (chủ yếu fade của nhãn); motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, draw ease_in_out, scale_in/slide ease_out; vòng bob/pulse/shimmer sine_in_out, rotate/flow tuyến tính liền mạch (đúng bản chất quay đều). Các lượt pop/scale_in/slide/draw chính đều ghi ease trong storyboard.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: con dấu đóng xuống giấy phép (được phép); tên lửa bay lên, vành vệ tinh bung quanh Trái Đất (một triệu); wifi bị gạch, chip hiện ra (không phải internet mà là AI); chấm thưa rồi lưới 60 khối hiện dần (quy mô); vệ tinh chạy vòng trên quỹ đạo; quạt máy chủ quay, tia sét và giọt nước (ngốn điện, nước); vệ tinh dập dềnh trên ranh giới ngày đêm (luôn có nắng); tia laser chạy giữa vệ tinh (nói chuyện bằng la de); quạt và sóng nhiệt so với tấm bức xạ (không khí mang nhiệt đi / chỉ bức xạ); sân bóng rổ hiện dưới tấm tản nhiệt (quy mô); vệ tinh quay trên quỹ đạo đan nhau + vòng cảnh báo (va chạm); đồng hồ cát chảy (chưa duyệt); mốc thời gian lần lượt hiện; Khỉ phản ứng 3 lần ở điểm nhấn. Trời sao nhấp nháy giữ các khung giữ lâu luôn sống.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient (Trái Đất và trời chuyển sắc bằng dải phẳng/opacity), nét tròn ở quỹ đạo, laser, dòng thời gian, dấu tích. Bóng đổ nhẹ cho giấy phép, thẻ câu hỏi, biển phản đối, nút. Hình lặp lại dùng chung hàm: một file A-TRAI-DAT dùng lại ở S01-01-b, S02-01, S06-01; wing() cho cánh pin mọi vệ tinh; minisat() cho vệ tinh nhỏ trên laser, quỹ đạo, va chạm; chip() cho lõi chip; ring_dots()/ring_glow() cho vành thưa và dày; cube() cho khối nhỏ và lưới 60; tile() cho ba thẻ câu hỏi; sign() cho ba biển phản đối; court() cho bốn sân; stars()/swarm()/big_sat() dùng chung giữa nền vũ trụ và ảnh bìa. Chữ trong ảnh bìa đúng font Be Vietnam Pro 800 (ANI-A02 kiểm).'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 31 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất (ảnh bìa A-KHI-NGAC-NHIEN) rộng 28% × 1080 = 302 px ≤ 512 px; logo màn kết ≤ 1024 px (ANI-A07 đạt).
+  fix: ''
