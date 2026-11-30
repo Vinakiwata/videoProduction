@@ -1,0 +1,49 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 19/19 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (358/358 từ, FIN-A08 đạt), kể cả câu mở đã sửa theo kiểm chứng ''con tàu thép chở đầy hàng, nặng hơn hai trăm nghìn tấn''. Ảnh bìa S01-00 1 giây. Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png (mỗi 2 giây) và mobile.png (23 khung hình + khung cuối). Mạch đi một chiều:
+
+    - móc: đinh thép chìm — tàu chở đầy hàng hơn 200.000 tấn = 500 máy bay 400 tấn vẫn nổi — bí mật trong thân tàu, cuối video là lúc tàu chìm (0–17 s);
+
+    - cơ chế: tàu chiếm chỗ đẩy nước dạt → nước đẩy ngược lên → Ác-si-mét: lực đẩy = sức nặng nước bị chiếm chỗ → chìm dần tới khi hai lực bằng nhau (17–37 s);
+
+    - phép tính: 195.000 m³ = 78 bể bơi → khối thép đặc 29 m chìm → thân rỗng phần lớn là không khí → ''nổi nhờ chiếm đủ nhiều nước'' (37–60 s);
+
+    - đời thật: vạch tải trọng, nước ngọt chìm sâu hơn (60–70 s);
+
+    - bí mật cuối: nước chiếm chỗ không khí → Titanic 16 khoang, thủng 5 → thử giấy bạc → bình luận → màn kết (70–95,9 s).
+
+    Không khung trống giữa khung hình, không chữ đè nhau.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn dưới ngưỡng dài nhất 3,9 s (64,8–68,7 s, cảnh cửa sông sau khi tàu trượt vào — sóng trôi nhẹ), kế đến 3,7 s (83,8–87,5 s, thuyền giấy bạc đã nhận 3 đồng xu), 3,3 s (26,3–29,6 s, cân Ác-si-mét) — không đoạn nào trong dải cảnh báo 4–8 s; FIN-A09 và RND-A04 đạt. Cứ 2–4 s có cue mới hoặc chuyển cảnh; tàu, sóng, bọt, mũi tên lực chuyển động liên tục.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: ''đinh thép: chìm'', ''hơn 200.000 tấn'', ''= 500 máy bay 400 tấn'', ''bí mật trong thân tàu'', ''cuối video: khi nào chìm?'', ''tàu chiếm chỗ của nước'', ''nước đẩy ngược lên'', ''Ác-si-mét tìm ra'', ''sâu hơn: đẩy mạnh hơn'', ''bằng nhau: tàu nổi'', ''195.000 m³'', ''78 bể bơi Olympic'', ''thép đặc: cạnh 29 m'', ''phần lớn là không khí'', ''trung bình: nhẹ hơn nước'', ''nổi nhờ chiếm đủ nhiều nước'', ''vạch tải trọng'', ''tới vạch: dừng'', ''nước ngọt: chìm sâu hơn'', ''khi nào chìm?'', ''nước chiếm chỗ không khí'', ''16 khoang, chịu được 4 / thủng 5 khoang: chìm'', ''vo chặt: chìm'', ''gấp thuyền: nổi'', ''chở được bao nhiêu xu?'', ''Cảm ơn bạn đã xem!'' đều đọc rõ. Nhỏ nhất: nhãn 48 px ''nước bị chiếm chỗ'', ''sức nặng'', ''lực đẩy'' — vẫn đọc được; viên giấy bạc, thuyền và đồng xu trong chậu khá nhỏ. Tiếng: master −14,0 LUFS, đỉnh thực −1,5 dBTP (loudnorm 2 lượt, stereo, AAC 192 kbit/s 48 kHz); giọng −16,4 LUFS trước chuẩn hoá; MIX-A08 đạt (SFX ≤
+    giọng − 3 LU).'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: khung cuối 95,9 s trong mobile.png có dòng ''Giọng đọc tạo bằng AI'' 30 px sát mép dưới (DSN-A12/TML-A05 đạt), đọc được ở 400 px. Nhãn trong mô tả và khai báo khi tải lên sẽ kiểm ở cổng package.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 88/100.
+
+    - Nội dung 19/20: cơ chế đầy đủ (chiếm chỗ → nước đẩy lên → Ác-si-mét → cân bằng), phép tính khép lại (195.000 m³, 78 bể, khối thép 29 m chìm), câu chốt ''nổi không phải vì nhẹ'', đời thật (vạch tải trọng, nước ngọt), bí mật cuối (Titanic) và thí nghiệm ở nhà; 12 nguồn (Britannica ×2, ĐH McGill, IEEE, Bộ GTVT Canada, RMG…); câu mở đã sửa theo kiểm chứng của chủ dự án. Trừ 1 vì chưa nói vạch tải trọng giữ lại phần nổi dự trữ để tàu không ngập khi sóng lớn (lý do của ''phải dừng'').
+
+    - Hình ảnh 17/20: cảnh biển/mặt cắt dưới nước thật, mặt cắt tàu nổi đúng mặt nước, mũi tên lực, cân, khối thép rơi, tàu 16 khoang chúi, Khỉ 3 lần. Trừ 3: khung nền xanh trơn (khối nước, lưới bể, vạch tải trọng, chậu giấy bạc 82–92 s) còn trống nửa dưới; thuyền và đồng xu nhỏ.
+
+    - Âm thanh 17/20: giọng thật VieNeu Xuân Vĩnh +2,5 nửa cung, −14 LUFS, SFX đúng sự kiện (bubble khi vật chìm, pop, click). Trừ 3: tôi chỉ kiểm bằng đo (đỉnh âm tiết 0,86–1,07, mức), chưa nghe tai; chủ dự án nghe lại phát âm ''Ác-si-mét'', ''Titanic'', ''Olympic'' trên điện thoại.
+
+    - Nhịp độ 17/20: không đoạn tĩnh ≥ 4 s, 2–4 s có thay đổi. Trừ 3: 95,9 s vẫn dài hơn đích 90 s; phần 0–17 s móc khá dài (3 câu).
+
+    - Hoàn thiện 18/20: phụ đề khớp 100%, nhãn AI, màn kết, −14 LUFS, 1080×1920. Trừ 2: phụ đề và chữ trên hình đôi khi nói cùng ý (dư chữ trên điện thoại nhỏ).
+
+    Ba việc nên cải thiện: (1) khung sơ đồ nền trơn nên đặt lên cảnh (bàn bếp cho thí nghiệm, bến cảng cho vạch tải trọng) để không trống nửa dưới; (2) rút móc còn 2 câu để video ≤ 90 s; (3) phóng to vật nhỏ ở thí nghiệm (thuyền, đồng xu) cho điện thoại.'
+  fix: ''
