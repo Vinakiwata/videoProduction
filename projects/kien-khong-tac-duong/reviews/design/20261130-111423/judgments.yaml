@@ -1,0 +1,46 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng hình SVG thật (/tmp/sx_ghep.png, vẽ từ _src/ve_hinh.py + canh.py bản làm sâu) từng khung (25 khung), mỗi khung một điểm nhìn chính:
+
+    - S01-00 ảnh bìa chữ ''KIẾN KHÔNG KẸT XE?!'' giữa đường kiến (trên) và phố kẹt (dưới); S01-01 phố kẹt cứng + dấu hỏi vàng; S01-02 hai dòng kiến lớn chạy ngược chiều; S01-03 ''4 luật của kiến'', bốn thẻ úp, thẻ 4 vàng.
+
+    - S02-01/02 đường đua tròn 22 xe + biển 30; S02-02-b cụm xe dồn đèn phanh cam; S02-03 cột 5 xe, đồng hồ bấm giờ, đèn phanh to dần; S02-04/05 sóng cam chạy ngược + ''sóng ngược: 15 km/h'' + bóng ma; S02-06 kính lúp đi tìm thủ phạm trên phố kẹt.
+
+    - S03-01 cây cầu đầy kiến → hai cột 40% / 80%; S03-03 hàng kiến nối đuôi + mũi tên vượt bị gạch; S03-04 ba làn kiến; S03-05 kiến đứng chờ → lối vào cao tốc có đèn điều tiết.
+
+    - S04-01 kiến rơi vào nằm vừa khít ổ gà; S04-02 ba ổ gà rồi biểu đồ 30%; S05-01 dòng kiến ''nhường một chút, cả đàn nhanh hơn''; S05-02 hai xe máy + thước khoảng cách; S05-03 vòng đua có xe xanh lá; S06-01 bốn thẻ ngửa + Khỉ vui; S06-02 màn kết.
+
+    Không khung rối; 12/25 khung có cảnh thật nền (mặt đất, phố).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: phố kẹt mà cuối đường trống = tắc không lý do (IOP); hai dòng kiến chạy không dừng = gần như không tắc (eLife, CNRS); đường đua 22 xe, biển 30 km/h, xe dồn cục = thí nghiệm Nagoya 2008 (IOP); đồng hồ bấm giờ + đèn phanh to dần ra sau = phản ứng chậm một nhịp, phanh mạnh hơn (Plus/Cambridge); sóng chạy ngược + nhãn 15 km/h = tốc độ sóng 15 ± 5 km/h (Schönhof & Helbing); kính lúp không tìm ra thủ phạm = tắc đường ma không có nguyên nhân bên ngoài (Traffic wave); cầu kiến 400–25.600 con (CNRS); cột 40% / 80% = gấp đôi (Physics World); nối đuôi không vượt (eLife digest, Couzin); ba làn — làn giữa tha mồi về, mũi tên rẽ (Princeton); kiến chờ (CNRS) và đèn điều tiết cho từng xe nhập làn (FHWA); kiến lấp ổ gà vừa khít (Bristol, Science News Explores); biểu đồ thấp hơn 30%; xe xanh chạy đều làm sóng tan (Smithsonian, Illinois). Bóng ma dễ thương chỉ minh hoạ tên gọi, không mê tín; kính lúp không chỉ vào người nào.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '14 SFX, mỗi cái gắn một hành động: whoosh khung 0 (ảnh bìa); pop nhẹ khi dấu hỏi bật; pop khi thẻ luật số 4 bật; click khi đèn phanh đầu tiên bật; whoosh nhẹ khi sóng tắc chạy; pop nhẹ khi ''80% vẫn chạy''; pop khi lật thẻ 1, 2, 3; pop khi kiến rơi vào ổ gà; pop nhẹ khi ''cả đàn nhanh hơn''; pop nhẹ khi ''bạn cũng làm được!''; pop khi Khỉ vui; click khi nút THEO DÕI. DSN-A09 đạt (≤ 5/10 s). Tiếng rơi ngay lúc hình xuất hiện, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng đổ nhẹ (thẻ, đồng hồ bấm giờ, kính lúp, dấu hỏi, bóng ma); cảnh thật (phố, mặt đất, ảnh bìa) bằng scene_colors, đèn phanh và nắng loang nhấp nháy theo lớp; kiến, xe, sơ đồ, chữ, nút dùng màu nhận diện (≤ 4 màu mỗi hình); khung giải thích nền xanh đậm; mọi chữ trên tấm nền; xe chung chung không logo; không người thật.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn hoặc số: ''kẹt xe… không lý do?'', ''kiến: gần như không tắc'', ''4 luật của kiến'', ''luật cuối: khó tin!'', ''Nhật Bản, 2008: 22 xe'', ''đi đều 30 km/h'', ''… vẫn đứng khựng!'', ''chậm một nhịp'', ''phanh mạnh hơn'', ''sóng ngược: 15 km/h'', ''“tắc đường ma”'', ''không ai có lỗi'', ''cái tắc tự sinh ra'', ''25.000 kiến qua cầu'', ''kiến: 80% vẫn chạy'', ''gấp đôi con người'', ''1. không ích kỷ'', ''2. tự chia 3 làn'', ''không cần chỉ huy'', ''3. đông quá thì chờ'', ''đèn điều tiết cao tốc'', ''từng xe nhập làn'', ''4. lấp ổ gà / bằng thân mình!'', ''vừa khít từng lỗ'', ''thiếu vá: mồi giảm 30%'', ''nhường một chút,'', ''cả đàn nhanh hơn'', ''giữ khoảng cách đều'', ''1 xe chạy đều: / hết sóng tắc'', ''bạn cũng làm được!'', ''bạn chọn luật nào?'', ''Cảm ơn bạn / đã xem!''. ≤ 7 từ mỗi dòng; ký tự ''…'', ''“”'', ''%'' có trong Be Vietnam Pro.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG phẳng (_src/ve_hinh.py + canh.py, 34 SVG + 4 PNG linh vật) và ghép đúng ô (/tmp/sx_ghep.png). Chuyển động dùng công thức của bộ dựng: dòng kiến và xe cao tốc trôi lặp liền mạch (rise/fall), đường đua và kim đồng hồ quay (rotate), đèn phanh, đèn điều tiết, nắng nhấp nháy (twinkle), sóng tắc trôi xuống (fall), bóng ma dập dềnh và kính lúp quét qua lại (bob có ax); vào bằng pop/scale_in/drop/grow/slide; camera zoom_in ở 6 khung.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: kiến, xe hơi, xe máy, phố, đường đua, lối vào cao tốc chung chung, không logo hãng xe hay hình nhân vật có bản quyền; bóng ma, kính lúp tự vẽ đơn giản; nút THEO DÕI tự thiết kế; Khỉ và logo là của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 97,6 s, không khung nào dài quá 5 s mà không đổi: S03-01 7,7 s tách đôi (cầu kiến → cột mật độ); S04-02 6,2 s tách đôi; S03-04 6,0 s (thẻ 0,05, ba làn 0,22, chữ 0,35, ba dòng kiến trôi liên tục); S05-03 6,0 s (vòng xe quay, sóng mờ nhấp nháy, hai chữ, camera tiến); S02-02 và S03-05 5,5 s tách đôi; S02-04 5,5 s (sóng 0,05, chữ 0,25, chữ 0,7, bóng ma 0,82, sóng trôi liên tục); S01-03 5,1 s (chữ 0,3, bốn thẻ 0,4–0,62, sao lấp lánh); S04-01 5,1 s (thẻ, ổ gà, chữ, kiến rơi, Khỉ, dòng kiến chạy qua). Mọi khung có kiến đều có dòng kiến chạy liên tục — chuyển động lớn, mang nghĩa.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: đường đua tròn cùng ô ở S02-01 → S02-02 (cut, thêm biển) → S02-02-b (cụm tắc) và trở lại ở S05-03 (xe xanh làm tan sóng); cột 5 xe giữ nguyên ô qua S02-03 → S02-04 → S02-05 (cut, thêm sóng và bóng ma); phố kẹt ở S01-01 và S02-06; mặt đất ở mọi khung kiến; bốn thẻ úp S01-03 → lật từng thẻ 1, 2, 3, 4 → bốn thẻ ngửa S06-01; hàng kiến nối đuôi ở luật 1 (S03-03) trở lại ở bài học S05-01. Hướng: xe chạy lên, cú phanh lan xuống (về sau).'
+  fix: ''

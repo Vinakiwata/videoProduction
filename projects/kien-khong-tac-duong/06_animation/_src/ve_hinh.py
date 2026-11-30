@@ -295,6 +295,31 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 180",
     g("label", f'<text x="255" y="104" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">THEO DÕI</text>'))
 
 
+
+# ---------- bản làm sâu: đồng hồ bấm giờ (200×200), kính lúp (400×500), đèn điều tiết lối vào cao tốc (600×600) ----------
+A["A-DONG-HO-BAM"] = svg("0 0 200 200", f'<circle cx="104" cy="114" r="80" fill="{NV}" fill-opacity="0.3"/>',
+    g("body", f'<rect x="88" y="10" width="24" height="22" rx="6" fill="{Y}"/><rect x="140" y="34" width="20" height="14" rx="5" fill="{Y}" transform="rotate(40 150 41)"/>',
+      f'<circle cx="100" cy="112" r="78" fill="{W}"/><circle cx="100" cy="112" r="66" fill="none" stroke="{NV}" stroke-width="8"/>',
+      *[f'<line x1="{100 + 52 * math.cos(a):.1f}" y1="{112 + 52 * math.sin(a):.1f}" x2="{100 + 60 * math.cos(a):.1f}" y2="{112 + 60 * math.sin(a):.1f}" stroke="{NV}" stroke-width="5" stroke-linecap="round"/>' for a in [i * math.pi / 6 for i in range(12)]]),
+    g("hand", f'<path d="M100 112 L100 58" stroke="{NV}" stroke-width="8" stroke-linecap="round"/><circle cx="100" cy="112" r="9" fill="{NV}"/>'))
+A["A-KINH-LUP"] = svg("0 0 400 500", shadow(200, 486, 120, 10, NV),
+    g("lens", f'<path d="M262 300 L360 440" stroke="{D}" stroke-width="44" stroke-linecap="round"/>',
+      f'<circle cx="180" cy="200" r="150" fill="{W}" fill-opacity="0.35"/><circle cx="180" cy="200" r="150" fill="none" stroke="{D}" stroke-width="26"/>',
+      f'<path d="M110 120 A100 100 0 0 1 200 90" stroke="{W}" stroke-width="14" fill="none" stroke-linecap="round"/>',
+      qmark(180, 200, 2.6, NV, 30), qmark(180, 200, 2.6, Y, 18)))
+RAMP = "M40 600 C80 470 170 380 330 300"
+hw_cars = "".join(car_top(430 + (14 if k % 2 else -14) * 0, 75 + 150 * k, 0, 1.7, N) for k in range(4))
+q_cars = "".join(car_top(x, y, a, 1.6, W, N) for x, y, a in ((86, 520, 24), (138, 450, 40), (206, 392, 56)))
+A["A-DEN-DIEU-TIET"] = svg("0 0 600 600",
+    g("roads", f'<rect x="340" y="0" width="190" height="600" fill="{W}" fill-opacity="0.18"/>',
+      f'<path d="M435 0 L435 600" stroke="{W}" stroke-opacity="0.5" stroke-width="4" stroke-dasharray="26 22"/>',
+      f'<path d="{RAMP} L355 300" stroke="{W}" stroke-opacity="0.18" stroke-width="86" fill="none" stroke-linecap="round"/>'),
+    g("hw", hw_cars),
+    g("queue", q_cars),
+    g("pole", f'<path d="M262 410 L262 300" stroke="{W}" stroke-width="10" stroke-linecap="round"/><rect x="236" y="214" width="52" height="96" rx="14" fill="{N}"/>',
+      f'<circle cx="262" cy="240" r="16" fill="{O}" fill-opacity="0.35"/>'),
+    g("light", f'<circle cx="262" cy="284" r="17" fill="{G}"/><circle cx="262" cy="284" r="28" fill="{G}" fill-opacity="0.35"/>'))
+
 LAYERS = {
     "A-DAU-HOI": ["q"], "A-DUONG-KIEN": ["trail", "lane_r", "lane_l"],
     "A-THE-UP": ["card"], "A-THE-BI-MAT": ["card", "sparkle"], "A-THE-1": ["card"], "A-THE-2": ["card"], "A-THE-3": ["card"], "A-THE-4": ["card"],
@@ -305,7 +330,7 @@ LAYERS = {
     "A-KIEN-NOI-DUOI": ["trail", "line", "nopass"], "A-BA-LAN": ["trail", "out", "mid", "arrows"],
     "A-KIEN-CHO": ["trail", "crowd", "waiters", "dots"], "A-O-GA": ["trail", "hole", "queue"], "A-KIEN-LAP": ["plug", "over"],
     "A-BA-O-GA": ["trail", "holes", "plugs", "over"], "A-BIEU-DO-30": ["base", "bars", "icons"],
-    "A-HAI-XE": ["road", "bikes", "ruler", "nobrake"], "A-BINH-LUAN": ["bubble", "heart"], "A-NUT-THEO-DOI": ["button", "label"],
+    "A-HAI-XE": ["road", "bikes", "ruler", "nobrake"], "A-DONG-HO-BAM": ["body", "hand"], "A-KINH-LUP": ["lens"], "A-DEN-DIEU-TIET": ["roads", "hw", "queue", "pole", "light"], "A-BINH-LUAN": ["bubble", "heart"], "A-NUT-THEO-DOI": ["button", "label"],
 }
 MOTION = {
     "A-DAU-HOI": [{"layer": "q", "recipe": "bob", "amp": 6, "ax": 5, "period_s": 1.4}],
@@ -331,6 +356,10 @@ MOTION = {
     "A-BA-O-GA": [{"layer": "over", "recipe": "rise", "dx": 800, "dy": 0.001, "period_s": 7}],
     "A-HAI-XE": [{"layer": "ruler", "recipe": "twinkle", "lo": 0.45, "hi": 1, "period_s": 1.0},
                  {"layer": "bikes", "recipe": "bob", "amp": 3, "ax": 6, "period_s": 1.6}],
+    "A-DONG-HO-BAM": [{"layer": "hand", "recipe": "rotate", "center": [100, 112], "period_s": 1.2}],
+    "A-KINH-LUP": [{"layer": "lens", "recipe": "bob", "amp": 18, "ax": 70, "period_s": 2.6}],
+    "A-DEN-DIEU-TIET": [{"layer": "hw", "recipe": "rise", "dx": 0, "dy": -600, "period_s": 4},
+                        {"layer": "light", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 1.4}],
     "A-BINH-LUAN": [{"layer": "heart", "recipe": "twinkle", "lo": 0.5, "hi": 1, "period_s": 1.0}],
 }
 

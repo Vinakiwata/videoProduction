@@ -181,14 +181,30 @@ assets:
   - '#FFFFFF'
   - '#0B3D91'
   - '#FD8305'
-- id: A-DONG-HO-TIEN
-  kind: illustration
-  description: Đồng hồ treo tường trắng kim xanh đậm, các đồng xu vàng rơi ra từ đáy đồng hồ (lớp xu rơi) — thời gian và tiền mất vì kẹt xe
+- id: A-DONG-HO-BAM
+  kind: icon
+  description: Đồng hồ bấm giờ trắng, kim xanh đậm quay (lớp riêng), nút bấm vàng — 'chậm một nhịp'
   colors:
   - '#FFFFFF'
   - '#0B3D91'
   - '#FFC907'
+- id: A-KINH-LUP
+  kind: icon
+  description: Kính lúp lớn cán nâu, mắt kính trắng mờ có dấu hỏi vàng, quét qua lại như đi tìm thủ phạm (lớp riêng)
+  colors:
+  - '#FFFFFF'
   - '#5E270E'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-DEN-DIEU-TIET
+  kind: diagram
+  description: 'Lối vào cao tốc nhìn từ trên: đường cao tốc dọc bên phải có xe chạy đều (lớp trôi), nhánh vào từ trái có hàng xe chờ, cột đèn điều tiết xanh/đỏ nhấp nháy (lớp riêng)
+    cho từng xe một nhập làn'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#669F2D'
+  - '#FD8305'
 - id: A-CAU-KIEN
   kind: diagram
   description: 'Sơ đồ dọc: tổ kiến (gò đất nâu, miệng tổ tối) ở trên, cây cầu gỗ hẹp đi xuống, miếng mồi vàng ở dưới; dòng kiến dày đặc hai chiều trên cầu (lớp trôi); camera quay phim
@@ -473,7 +489,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Kiến có bốn bí quyết, cái cuối khó tin
+  purpose: 'Bí mật ở luật chơi: bốn luật, luật cuối khó tin'
   background: '#0B3D91'
   focal: e5
   camera:
@@ -490,14 +506,14 @@ shots:
     loop:
       anim: shimmer
   - id: e6
-    text: 4 bí quyết
+    text: 4 luật của kiến
     style: label
     font_px: 64
     color: '#FFC907'
     box: *id001
     enter:
       anim: fade
-      at: 0.05
+      at: 0.3
       dur_s: 0.3
   - id: e2
     asset: A-THE-UP
@@ -508,7 +524,7 @@ shots:
       h: 13.4
     enter:
       anim: pop
-      at: 0.08
+      at: 0.4
       dur_s: 0.4
       ease: back_out
   - id: e3
@@ -520,7 +536,7 @@ shots:
       h: 13.4
     enter:
       anim: pop
-      at: 0.14
+      at: 0.45
       dur_s: 0.4
       ease: back_out
   - id: e4
@@ -532,7 +548,7 @@ shots:
       h: 13.4
     enter:
       anim: pop
-      at: 0.2
+      at: 0.5
       dur_s: 0.4
       ease: back_out
   - id: e5
@@ -544,11 +560,11 @@ shots:
       h: 13.4
     enter:
       anim: pop
-      at: 0.32
+      at: 0.62
       dur_s: 0.4
       ease: back_out
   - id: e7
-    text: 'cái cuối: khó tin!'
+    text: 'luật cuối: khó tin!'
     style: label
     font_px: 56
     color: '#FFFFFF'
@@ -559,7 +575,7 @@ shots:
       h: 6
     enter:
       anim: fade
-      at: 0.42
+      at: 0.5
       dur_s: 0.3
   sfx:
   - name: pop
@@ -684,7 +700,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Một cú phanh nhỏ, xe sau phanh mạnh hơn
+  purpose: Phản ứng chậm một nhịp nên xe sau phanh mạnh hơn
   background: '#0B3D91'
   focal: e4
   camera:
@@ -704,7 +720,7 @@ shots:
       dur_s: 0.5
       ease: ease_out
   - id: e3
-    text: một cú phanh nhỏ
+    text: chậm một nhịp
     style: label
     font_px: 64
     color: '#FFC907'
@@ -712,6 +728,32 @@ shots:
     enter:
       anim: fade
       at: 0.08
+      dur_s: 0.3
+  - id: e11
+    asset: A-DONG-HO-BAM
+    box:
+      x: 62
+      y: 24
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.12
+      dur_s: 0.4
+      ease: back_out
+  - id: e12
+    text: phanh mạnh hơn
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.55
       dur_s: 0.3
   - id: e4
     asset: A-DEN-PHANH
@@ -722,7 +764,7 @@ shots:
       h: 2.81
     enter:
       anim: pop
-      at: 0.3
+      at: 0.45
       dur_s: 0.4
       ease: back_out
   - id: e5
@@ -734,7 +776,7 @@ shots:
       h: 3.38
     enter:
       anim: pop
-      at: 0.44
+      at: 0.55
       dur_s: 0.4
       ease: back_out
   - id: e6
@@ -746,7 +788,7 @@ shots:
       h: 3.94
     enter:
       anim: pop
-      at: 0.58
+      at: 0.65
       dur_s: 0.4
       ease: back_out
   - id: e7
@@ -758,7 +800,7 @@ shots:
       h: 4.5
     enter:
       anim: pop
-      at: 0.72
+      at: 0.75
       dur_s: 0.4
       ease: back_out
   - id: e8
@@ -770,7 +812,7 @@ shots:
       h: 5.06
     enter:
       anim: pop
-      at: 0.86
+      at: 0.85
       dur_s: 0.4
       ease: back_out
   sfx:
@@ -852,21 +894,35 @@ shots:
       h: 13.5
     enter:
       anim: pop
-      at: 0.6
+      at: 0.82
       dur_s: 0.4
       ease: back_out
     loop:
       anim: bob
       period_s: 1.6
   - id: e3
-    text: “tắc đường ma”
+    text: 'sóng ngược: 15 km/h'
     style: label
     font_px: 64
     color: '#FFC907'
     box: *id001
     enter:
       anim: fade
-      at: 0.55
+      at: 0.25
+      dur_s: 0.3
+  - id: e11
+    text: “tắc đường ma”
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.7
       dur_s: 0.3
   sfx:
   - name: whoosh nhẹ
@@ -945,18 +1001,28 @@ shots:
       anim: bob
       period_s: 1.6
   - id: e3
-    text: “tắc đường ma”
+    text: 'sóng ngược: 15 km/h'
     style: label
     font_px: 64
     color: '#FFC907'
     box: *id001
+  - id: e11
+    text: “tắc đường ma”
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
   notes: 'Đoạn lặng 0,6 giây: sóng vẫn chạy, bóng ma dập dềnh.'
 - id: S02-06-a
   segment: S02-06
   span:
   - 0
   - 1
-  purpose: Hà Nội mất khoảng 1,2 tỷ đô la mỗi năm vì tắc đường
+  purpose: Không ai muốn tắc, chẳng ai có lỗi — cái tắc tự sinh ra
   background: '#0B3D91'
   focal: e2
   camera:
@@ -974,40 +1040,48 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    asset: A-DONG-HO-TIEN
+    asset: A-KINH-LUP
     box:
-      x: 30
-      y: 24
-      w: 30
-      h: 22.5
+      x: 24
+      y: 30
+      w: 36
+      h: 25.3
     enter:
       anim: pop
-      at: 0.1
+      at: 0.05
       dur_s: 0.4
       ease: back_out
   - id: e3
-    text: 'Hà Nội: 1,2 tỷ đô la
-
-      mỗi năm'
+    text: không ai có lỗi
     style: label
     font_px: 64
     color: '#FFC907'
-    box:
-      x: 7
-      y: 50
-      w: 76
-      h: 10.5
+    box: *id001
     enter:
       anim: fade
-      at: 0.12
+      at: 0.3
       dur_s: 0.3
-  notes: Đồng hồ trên phố kẹt xe, đồng xu rơi ra liên tục.
+  - id: e4
+    text: cái tắc tự sinh ra
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 60
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  notes: Kính lúp quét qua lại trên đoàn xe đi tìm thủ phạm mà không thấy ai — tắc đường ma không do một người.
 - id: S03-01-a
   segment: S03-01
   span:
   - 0
-  - 1
-  purpose: Các nhà khoa học Pháp thả tới 25.000 con kiến qua cầu
+  - 0.4
+  purpose: Thí nghiệm với tới 25.000 con kiến qua cầu
   background: '#0B3D91'
   focal: e2
   camera:
@@ -1032,7 +1106,7 @@ shots:
       h: 52.31
     enter:
       anim: scale_in
-      at: 0.15
+      at: 0.05
       dur_s: 0.6
       ease: ease_out
   - id: e3
@@ -1043,13 +1117,13 @@ shots:
     box: *id001
     enter:
       anim: fade
-      at: 0.3
+      at: 0.15
       dur_s: 0.3
-  notes: Tổ kiến trên, mồi dưới, cây cầu hẹp ở giữa đầy kiến hai chiều chạy liên tục; camera quay phim ở góc.
-- id: S03-02-a
-  segment: S03-02
+  notes: Tổ kiến trên, mồi dưới, cây cầu hẹp đầy kiến hai chiều chạy liên tục; camera quay phim ở góc.
+- id: S03-01-b
+  segment: S03-01
   span:
-  - 0
+  - 0.4
   - 1
   purpose: Kiến vẫn chạy khi chiếm 80% mặt đường, gấp đôi người
   background: '#0B3D91'
@@ -1067,7 +1141,7 @@ shots:
       h: 39.38
     enter:
       anim: scale_in
-      at: 0.05
+      at: 0.02
       dur_s: 0.5
       ease: back_out
   - id: e3
@@ -1078,7 +1152,7 @@ shots:
     box: *id001
     enter:
       anim: pop
-      at: 0.2
+      at: 0.1
       dur_s: 0.4
       ease: back_out
   - id: e4
@@ -1093,7 +1167,7 @@ shots:
       h: 6
     enter:
       anim: fade
-      at: 0.5
+      at: 0.45
       dur_s: 0.3
   sfx:
   - name: pop nhẹ
@@ -1105,7 +1179,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Bí quyết 1: không ích kỷ — không chen, không vượt'
+  purpose: 'Luật 1: không ích kỷ — không chen, không vượt'
   background: '#0B3D91'
   focal: e2
   camera:
@@ -1134,9 +1208,9 @@ shots:
       dur_s: 0.4
       ease: back_out
   - id: e3
-    text: 1. không chen, không vượt
+    text: 1. không ích kỷ
     style: label
-    font_px: 56
+    font_px: 64
     color: '#FFC907'
     box:
       x: 23
@@ -1168,7 +1242,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Bí quyết 2: tự chia ba làn'
+  purpose: 'Luật 2: tự chia ba làn nhờ một quy tắc rẽ, không cần chỉ huy'
   background: '#0B3D91'
   focal: e2
   camera:
@@ -1215,9 +1289,23 @@ shots:
       h: 42
     enter:
       anim: scale_in
-      at: 0.28
+      at: 0.22
       dur_s: 0.5
       ease: ease_out
+  - id: e4
+    text: không cần chỉ huy
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
   sfx:
   - name: pop
     target: e5
@@ -1227,8 +1315,8 @@ shots:
   segment: S03-05
   span:
   - 0
-  - 1
-  purpose: 'Bí quyết 3: đông quá thì chậm lại và chờ'
+  - 0.48
+  purpose: 'Luật 3: đông quá thì chờ'
   background: '#0B3D91'
   focal: e2
   camera:
@@ -1253,9 +1341,9 @@ shots:
       dur_s: 0.4
       ease: back_out
   - id: e3
-    text: '3. đông quá: chậm và chờ'
+    text: 3. đông quá thì chờ
     style: label
-    font_px: 56
+    font_px: 64
     color: '#FFC907'
     box:
       x: 23
@@ -1264,7 +1352,7 @@ shots:
       h: 11
     enter:
       anim: fade
-      at: 0.08
+      at: 0.02
       dur_s: 0.3
   - id: e2
     asset: A-KIEN-CHO
@@ -1275,19 +1363,68 @@ shots:
       h: 27.42
     enter:
       anim: fade
-      at: 0.2
+      at: 0.15
       dur_s: 0.3
   sfx:
   - name: pop
     target: e5
     event: enter
   notes: Dòng kiến đông chạy chậm, vài con đứng chờ bên lề với bong bóng ba chấm.
+- id: S03-05-b
+  segment: S03-05
+  span:
+  - 0.48
+  - 1
+  purpose: Đèn điều tiết lối vào cao tốc làm y như vậy
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-DEN-DIEU-TIET
+    box:
+      x: 8
+      y: 22
+      w: 74
+      h: 41.62
+    enter:
+      anim: scale_in
+      at: 0.02
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: đèn điều tiết cao tốc
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: từng xe nhập làn
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 66
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  notes: Hàng xe chờ ở nhánh vào, đèn xanh cho từng xe nhập làn cao tốc đang chạy đều.
 - id: S04-01-a
   segment: S04-01
   span:
   - 0
   - 1
-  purpose: 'Bí quyết 4, khó tin nhất: kiến lấp ổ gà bằng thân mình'
+  purpose: 'Luật 4, khó tin nhất: kiến lấp ổ gà bằng thân mình'
   background: '#0B3D91'
   focal: e6
   camera:
@@ -1459,7 +1596,70 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Bài học: giữ khoảng cách đều, tránh phanh gấp'
+  purpose: 'Kiến không thông minh hơn ta: nhường một chút, cả đàn nhanh hơn'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    text: nhường một chút,
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-KIEN-NOI-DUOI
+    box:
+      x: 6
+      y: 26
+      w: 78
+      h: 21.94
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: cả đàn nhanh hơn
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 6
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e4
+    event: enter
+  notes: 'Đóng ý ''luật chơi, không phải trí khôn'' ở S01-03: dòng kiến chạy đều, không chen.'
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Với ta: giữ khoảng cách đều, đừng phanh gấp, đừng chen làn'
   background: '#0B3D91'
   focal: e2
   camera:
@@ -1489,8 +1689,8 @@ shots:
       dur_s: 0.5
       ease: ease_out
   notes: Hai xe máy giữ khoảng cách đều, thước đo nhấp nháy; biểu tượng phanh gấp bị gạch.
-- id: S05-02-a
-  segment: S05-02
+- id: S05-03-a
+  segment: S05-03
   span:
   - 0
   - 1
@@ -1568,7 +1768,7 @@ shots:
     loop:
       anim: shimmer
   - id: e7
-    text: bạn chọn bí quyết nào?
+    text: bạn chọn luật nào?
     style: label
     font_px: 64
     color: '#FFC907'
