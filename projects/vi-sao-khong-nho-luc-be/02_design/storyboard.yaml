@@ -925,7 +925,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Ở chuột con, tế bào mới làm ký ức cũ mờ; bớt tế bào mới thì nhớ lâu hơn
+  purpose: Ở chuột con, tế bào mới làm ký ức cũ mờ; bớt tế bào mới thì nhớ lâu hơn (chữ trên hình khớp vế đầu)
   background: '#0B3D91'
   focal: e3
   camera:
@@ -967,9 +967,9 @@ shots:
       dur_s: 0.5
       ease: ease_out
   - id: e4
-    text: 'bớt tế bào mới:
+    text: 'tế bào mới:
 
-      nhớ lâu hơn'
+      ký ức mờ đi'
     style: label
     font_px: 64
     color: '#FFC907'
@@ -1188,7 +1188,9 @@ shots:
       dur_s: 0.5
       ease: ease_out
   - id: e4
-    text: 'chuột: ký ức quay lại'
+    text: 'chiếu sáng:
+
+      ký ức quay lại'
     style: label
     font_px: 64
     color: '#FFC907'
@@ -1196,10 +1198,10 @@ shots:
       x: 7
       y: 56
       w: 76
-      h: 6
+      h: 10.5
     enter:
       anim: pop
-      at: 0.45
+      at: 0.36
       dur_s: 0.4
       ease: back_out
   sfx:

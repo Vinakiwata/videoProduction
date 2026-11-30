@@ -288,3 +288,16 @@ def test_split_lines_ship_compartment_phrases():
         j = " | ".join(tl.split_lines(t, 42))
         for bad in ("lớp | nước", "cạnh | hai", "gọi | là", "nhiều | khoang", "khoang | kín", "phận | của", "số | phận", "nhiều | lớp", "gần | một"):
             assert bad not in j, j
+
+
+def test_split_lines_baby_memory_phrases():
+    """Video ký ức em bé: 'khoảnh / khắc', 'hai mươi sáu / em bé', 'tế bào / thần kinh', 'sách không / tên', 'nhiều / chi tiết'."""
+    cases = ["Vậy mà gần như không ai nhớ nổi một khoảnh khắc nào trước ba tuổi.",
+             "Gần đây, các nhà khoa học Mỹ chụp não hai mươi sáu em bé đang thức.",
+             "Lý do thứ nhất: não lớn quá nhanh. Hồi hải mã liên tục mọc thêm tế bào thần kinh mới.",
+             "Ký ức không có chữ giống cuốn sách không tên trên kệ: vẫn còn đó, nhưng không tìm ra.",
+             "Trẻ được hỏi như thế nhớ nhiều chi tiết hơn."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("khoảnh | khắc", "sáu | em", "bào | thần", "tế | bào", "không | tên", "nhiều | chi", "chi | tiết"):
+            assert bad not in j, j
