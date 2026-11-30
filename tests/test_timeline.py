@@ -250,3 +250,14 @@ def test_split_lines_spacex_phrases():
         j = " | ".join(lines)
         for bad in ("mỗi | khi", "ranh | giới", "giới | ngày", "không | trăm", "ở | trên", "mét cũng |", "dữ | liệu", "tâm | dữ", "Việt | Nam"):
             assert bad not in j, j
+
+
+def test_split_lines_number_classifier_and_ant_phrases():
+    """Video kiến: 'hai mươi hai / chiếc xe', 'nghìn con / kiến', 'sóng / tắc' bị ngắt giữa cụm."""
+    cases = ["Năm hai nghìn không trăm lẻ tám, các nhà khoa học Nhật Bản cho hai mươi hai chiếc xe chạy vòng tròn.",
+             "Thí nghiệm với tới hai mươi lăm nghìn con kiến cho thấy, chúng vẫn chạy đều.",
+             "Ở Mỹ, một xe tự lái chạy thật đều giữa khoảng hai mươi xe đã làm sóng tắc tan dần."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("hai | chiếc", "con | kiến", "nghìn | con", "sóng | tắc", "mươi | xe"):
+            assert bad not in j, j
