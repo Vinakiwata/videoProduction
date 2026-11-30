@@ -1,0 +1,6 @@
+# Nhật ký kiểm duyệt — tau-thep-khong-chim
+
+| Thời gian | Công đoạn | Kết quả | Điểm | Mục trượt | Báo cáo |
+|---|---|---|---|---|---|
+| 2026-11-30T12:26:20+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261130-122619/report.md](brief/20261130-122619/report.md) |
+| 2026-11-30T12:29:19+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261130-122918/report.md](script/20261130-122918/report.md) |

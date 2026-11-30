@@ -1,0 +1,271 @@
+meta:
+  title: Con tàu nặng 200.000 tấn bằng thép, sao không chìm?
+  language: vi
+  target_duration_s: 90
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 90 giây, người xem giải thích lại được vì sao tàu thép khổng lồ nổi (nước đẩy lên một lực bằng đúng sức nặng phần nước bị tàu chiếm chỗ — nguyên lý Ác-si-mét; thân tàu rỗng, phần lớn là không khí nên trung bình nhẹ hơn nước, còn cùng lượng thép ấy nén thành khối đặc thì chìm), thấy được phép tính khép lại (200 nghìn tấn cần chiếm chỗ khoảng 195 nghìn mét khối nước biển), biết vạch tải trọng trên mạn tàu và vì sao tàu vẫn có thể chìm (nước tràn vào chiếm chỗ không khí — Titanic), làm được thí nghiệm giấy bạc ở nhà — rồi bình luận và bấm Theo dõi kênh.
+  pronunciation:
+    Ác-si-mét: Ác si mét
+    Olympic: ô lim pích
+    Titanic: ti ta ních
+  pronunciation_probes:
+    Titanic:
+    - ti ta ních
+    - tai ta ních
+    Olympic:
+    - ô lim pích
+    - ô lym pích
+sources:
+- id: SRC1
+  title: Encyclopaedia Britannica - Archimedes' principle
+  url: https://www.britannica.com/science/Archimedes-principle
+  accessed: '2026-11-30'
+- id: SRC2
+  title: McGill University Office for Science and Society - How does a ship float? (Archimedes; floats higher in salt water)
+  url: https://mcgill.ca/oss/node/9042
+  accessed: '2026-11-30'
+- id: SRC3
+  title: IEEE TechNav - Buoyancy (Archimedes c. 250 BCE; hollow steel hull displaces enough water)
+  url: https://technav.ieee.org/topic/buoyancy/
+  accessed: '2026-11-30'
+- id: SRC4
+  title: Transport Canada TP 14609 - Small Vessel Stability, density (saltwater 1,025 kg/m3)
+  url: https://www.tc.gc.ca/eng/marinesafety/tp-tp14609-3-stability-180.htm
+  accessed: '2026-11-30'
+- id: SRC5
+  title: Vedantu - Density of steel (7,750–8,050 kg/m3)
+  url: https://www.vedantu.com/physics/density-of-steel
+  accessed: '2026-11-30'
+- id: SRC6
+  title: Marine Insight - Top largest container ships 2024 (≈400 m long, 61.3 m wide, carries over 240,000 tonnes of cargo)
+  url: https://www.marineinsight.com/know-more/top-10-worlds-largest-container-ships-in-2019/
+  accessed: '2026-11-30'
+- id: SRC7
+  title: Wikipedia - Olympic-size swimming pool (50 × 25 × 2 m = 2,500 m3)
+  url: https://en.wikipedia.org/wiki/Olympic-size_swimming_pool
+  accessed: '2026-11-30'
+- id: SRC8
+  title: Wikipedia - Load line (watercraft) / Plimsoll line
+  url: https://en.wikipedia.org/wiki/Load_line_(watercraft)
+  accessed: '2026-11-30'
+- id: SRC9
+  title: Royal Museums Greenwich - Samuel Plimsoll and ship safety
+  url: https://www.rmg.co.uk/discover/explore/samuel-plimsoll-and-ship-safety
+  accessed: '2026-11-30'
+- id: SRC10
+  title: Encyclopaedia Britannica - Why did the Titanic sink? (afloat with 4 of 16 compartments breached; at least 5 affected)
+  url: https://www.britannica.com/question/Why-did-the-Titanic-sink
+  accessed: '2026-11-30'
+scenes:
+- id: S01
+  title: 'Móc: đinh chìm, tàu nổi'
+  purpose: Mở bằng nghịch lý ai cũng thấy (đinh thép chìm, tàu thép khổng lồ nổi), cho quy mô gần gũi và giữ lại một bí mật tới cuối
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: con tàu hàng khổng lồ nổi trên biển, bên cạnh cây đinh nhỏ đang chìm xuống đáy; chữ TÀU 200.000 TẤN / SAO KHÔNG CHÌM?!; Khỉ thắc mắc'
+    on_screen_text: TÀU 200.000 TẤN SAO KHÔNG CHÌM?!
+    sfx:
+    - whoosh nhẹ
+  - id: S01-01
+    kind: voice
+    text: Thả một cây đinh thép xuống nước, nó chìm ngay.
+    visual: Cận cảnh mặt nước trong cốc; cây đinh rơi xuống, bọt nhỏ, chìm thẳng xuống đáy
+    on_screen_text: 'đinh thép: chìm'
+    sfx:
+    - bubble
+    source_ids:
+    - SRC5
+    est_duration_s: 2.4
+  - id: S01-02
+    kind: voice
+    text: Vậy mà một con tàu thép nặng hai trăm nghìn tấn, bằng năm trăm chiếc máy bay bốn trăm tấn, lại nổi bồng bềnh.
+    visual: Con tàu hàng dài gần 400 mét chở đầy container nổi trên biển; bên cạnh hiện ô so sánh 500 máy bay nhỏ xếp lưới; Khỉ ngạc nhiên
+    on_screen_text: 200.000 tấn = 500 máy bay
+    sfx:
+    - pop
+    source_ids:
+    - SRC6
+    est_duration_s: 5.6
+  - id: S01-03
+    kind: voice
+    text: Bí mật nằm ở thứ bạn không nhìn thấy bên trong thân tàu. Và cuối video là lý do tàu vẫn có thể chìm.
+    visual: Thân tàu mờ đi như nhìn xuyên, bên trong có dấu hỏi lớn; góc dưới một biểu tượng tàu nghiêng nhỏ có dấu khoá chờ cuối video
+    on_screen_text: bí mật bên trong thân tàu
+    sfx:
+    - click
+    est_duration_s: 5.6
+- id: S02
+  title: Nước đẩy ngược lên
+  purpose: 'Giải thích cơ chế: tàu chiếm chỗ của nước, nước đẩy lên một lực bằng sức nặng phần nước bị chiếm chỗ'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Khi tàu hạ xuống nước, nó phải đẩy nước dạt sang hai bên để lấy chỗ.
+    visual: Mặt cắt ngang tàu hạ xuống mặt nước; mũi tên nước dạt sang hai bên, mực nước dâng lên
+    on_screen_text: tàu chiếm chỗ của nước
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC2
+    est_duration_s: 3.7
+  - id: S02-02
+    kind: voice
+    text: Nước bị chen chỗ thì đẩy ngược lên đáy tàu.
+    visual: Các mũi tên vàng từ dưới nước đẩy lên đáy tàu, mũi tên lớn dần theo độ sâu
+    on_screen_text: nước đẩy ngược lên
+    source_ids:
+    - SRC1
+    est_duration_s: 2.4
+  - id: S02-03
+    kind: voice
+    text: Hơn hai nghìn năm trước, Ác-si-mét đã tìm ra lực đẩy ấy bằng đúng sức nặng của phần nước bị chiếm chỗ.
+    visual: Cân hai đĩa; một bên là khối nước có hình dạng đúng phần thân tàu dưới nước, một bên là mũi tên lực đẩy; hai bên cân bằng
+    on_screen_text: lực đẩy = sức nặng nước bị chiếm chỗ
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 5.1
+  - id: S02-04
+    kind: voice
+    text: Tàu càng chìm sâu, càng chiếm nhiều nước, lực đẩy càng lớn. Tới khi lực đẩy bằng sức nặng con tàu, tàu dừng lại và nổi.
+    visual: Tàu chìm dần từng nấc; vạch mực nước trên thân và mũi tên lực đẩy lớn dần cho tới khi bằng mũi tên trọng lượng, tàu đứng yên
+    on_screen_text: 'lực đẩy = sức nặng tàu: nổi'
+    sfx:
+    - click
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 6.1
+- id: S03
+  title: Phép tính khép lại
+  purpose: 'Cho con số cụ thể: tàu 200 nghìn tấn phải chiếm 195 nghìn mét khối nước; khối thép đặc chiếm quá ít nên chìm; thân rỗng nên nổi'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Vậy tàu hai trăm nghìn tấn phải chiếm chỗ chừng một trăm chín mươi lăm nghìn mét khối nước biển.
+    visual: Khối nước biển hình hộp có kích thước phần thân tàu dưới nước, đếm số lên 195.000 m³
+    on_screen_text: 195.000 m³ nước biển
+    source_ids:
+    - SRC4
+    est_duration_s: 4.7
+  - id: S03-02
+    kind: voice
+    text: Nhiều cỡ bảy mươi tám bể bơi Olympic.
+    visual: Lưới 78 bể bơi nhỏ màu xanh xếp từ trên xuống, đếm nhanh
+    on_screen_text: = 78 bể bơi Olympic
+    sfx:
+    - pop
+    source_ids:
+    - SRC7
+    est_duration_s: 1.9
+  - id: S03-03
+    kind: voice
+    text: Nếu ngần ấy tấn là một khối thép đặc, nó chỉ là khối vuông cạnh hai mươi chín mét, chiếm quá ít nước, nên chìm.
+    visual: Khối lập phương thép xám cạnh 29 m rơi xuống nước và chìm; bên cạnh là con tàu cùng sức nặng nổi; khối nước nó chiếm nhỏ xíu so với của tàu
+    on_screen_text: 'thép đặc cạnh 29 m: chìm'
+    sfx:
+    - bubble
+    source_ids:
+    - SRC5
+    - SRC4
+    est_duration_s: 5.8
+  - id: S03-04
+    kind: voice
+    text: Còn thân tàu thì rỗng, bên trong phần lớn là không khí. Tính trung bình, cả con tàu nhẹ hơn nước.
+    visual: Mặt cắt dọc tàu, các khoang rỗng được tô màu không khí xanh nhạt chiếm gần hết thân; vỏ thép chỉ là đường viền mỏng
+    on_screen_text: phần lớn là không khí
+    source_ids:
+    - SRC3
+    est_duration_s: 4.9
+  - id: S03-05
+    kind: voice
+    text: Tàu nổi không phải vì nhẹ, mà vì chiếm chỗ đủ nhiều nước.
+    visual: Câu chốt nổi lên trên tấm nền; tàu nổi phía dưới; Khỉ thích lắm
+    on_screen_text: nổi vì chiếm chỗ đủ nhiều nước
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+- id: S04
+  title: Vạch tải trọng
+  purpose: 'Nối nguyên lý với đời thật: chất hàng làm tàu chìm sâu hơn, vạch trên mạn tàu là giới hạn; nước ngọt làm tàu chìm sâu hơn'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Vì thế trên mạn tàu hàng có sơn một vạch tải trọng. Chất hàng tới vạch ấy là phải dừng.
+    visual: Cận mạn tàu với vạch tải trọng (vòng tròn có gạch ngang và các vạch bậc thang); container được chất thêm, mực nước dâng tới vạch thì dừng
+    on_screen_text: vạch tải trọng
+    sfx:
+    - click
+    source_ids:
+    - SRC8
+    - SRC9
+    est_duration_s: 4.7
+  - id: S04-02
+    kind: voice
+    text: Vào sông nước ngọt, tàu còn chìm sâu thêm, vì nước ngọt nhẹ hơn nước biển.
+    visual: Tàu đi từ biển xanh đậm vào cửa sông xanh nhạt; mực nước trên mạn nhích lên vạch nước ngọt
+    on_screen_text: 'nước ngọt: chìm sâu hơn'
+    source_ids:
+    - SRC2
+    - SRC8
+    est_duration_s: 3.7
+- id: S05
+  title: 'Bí mật cuối: tàu chìm khi nào'
+  purpose: 'Trả lời điều đã hứa: tàu chìm khi nước tràn vào chiếm chỗ không khí (Titanic); cho thí nghiệm làm được ở nhà'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy tàu chìm khi nào? Không phải khi nặng thêm thép, mà khi nước tràn vào chiếm chỗ của không khí.
+    visual: Mặt cắt tàu; nước xanh tràn vào một khoang, đẩy phần không khí ra, mực nước bên ngoài dâng lên thân tàu
+    on_screen_text: nước chiếm chỗ không khí
+    sfx:
+    - bubble
+    source_ids:
+    - SRC1
+    est_duration_s: 4.9
+  - id: S05-02
+    kind: voice
+    text: Tàu Titanic có mười sáu khoang kín nước, chịu được bốn khoang ngập. Tảng băng làm thủng ít nhất năm khoang.
+    visual: Hàng 16 khoang đánh số trên mặt cắt tàu; 4 khoang đầu ngập vẫn nổi, khoang thứ 5 ngập thì mũi tàu chúi xuống; tảng băng ở bên; Khỉ ngạc nhiên
+    on_screen_text: '16 khoang, ngập 5: chìm'
+    sfx:
+    - click
+    source_ids:
+    - SRC10
+    est_duration_s: 4.9
+  - id: S05-03
+    kind: voice
+    text: Bạn thử nhé. Vo giấy bạc thật chặt, nó chìm. Gấp chính miếng ấy thành chiếc thuyền, nó nổi, còn chở được mấy đồng xu.
+    visual: Viên giấy bạc vo chặt chìm trong chậu nước; rồi miếng giấy bạc gấp thành thuyền nổi, từng đồng xu đặt vào mà thuyền vẫn nổi
+    on_screen_text: 'thử ngay: thuyền giấy bạc'
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    est_duration_s: 5.8
+- id: S06
+  title: Kết
+  purpose: Mời bình luận bằng câu hỏi về thí nghiệm, rồi kêu gọi theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Thuyền giấy bạc của bạn chở được bao nhiêu đồng xu? Bình luận cho Khỉ biết nhé!
+    visual: Thuyền giấy bạc đầy đồng xu; bong bóng bình luận có dấu hỏi; Khỉ vui
+    on_screen_text: chở được bao nhiêu đồng xu?
+    sfx:
+    - pop
+    est_duration_s: 4.0
+  - id: S06-02
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.5
