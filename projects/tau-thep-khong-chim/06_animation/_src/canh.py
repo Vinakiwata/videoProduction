@@ -171,10 +171,35 @@ def cover():
 
 S["A-ANH-BIA"] = cover()
 
+# ---------- góc bếp (mặt bàn y 518 = 54 %) ----------
+WOOD, WOOD_D = "#8A5A2B", "#6B4A2E"
+
+
+def kitchen():
+    wall = [f'<rect x="0" y="0" width="540" height="540" fill="{SAND}"/>']
+    tiles = [f'<path d="M0 {y} L540 {y}" stroke="{SAND_D}" stroke-width="3"/>' for y in range(40, 520, 60)]
+    tiles += [f'<path d="M{x + (30 if (y // 60) % 2 else 0)} {y} L{x + (30 if (y // 60) % 2 else 0)} {y + 60}" stroke="{SAND_D}" stroke-width="3"/>'
+              for y in range(40, 480, 60) for x in range(0, 560, 60)]
+    window = [f'<rect x="300" y="70" width="190" height="170" rx="10" fill="{SKY}"/>', cloud(380, 130, 0.5),
+              f'<rect x="300" y="70" width="190" height="170" rx="10" fill="none" stroke="{W}" stroke-width="12"/>',
+              f'<path d="M395 70 L395 240 M300 155 L490 155" stroke="{W}" stroke-width="8"/>']
+    shelf = [f'<rect x="20" y="230" width="200" height="14" rx="4" fill="{WOOD}"/>',
+             f'<rect x="40" y="186" width="34" height="44" rx="8" fill="{LEAF}"/>', f'<rect x="90" y="196" width="30" height="34" rx="8" fill="{ORANGE}"/>',
+             f'<rect x="136" y="180" width="36" height="50" rx="8" fill="{SKY_L}"/>']
+    table = [f'<rect x="0" y="518" width="540" height="442" fill="{WOOD}"/>', f'<rect x="0" y="518" width="540" height="18" fill="{WOOD_D}"/>',
+             *[f'<path d="M{x} 560 Q{x + 60} 556 {x + 120} 562" stroke="{WOOD_D}" stroke-width="4" fill="none" stroke-opacity="0.6"/>' for x in (30, 220, 380)],
+             *[f'<path d="M{x} 700 Q{x + 70} 694 {x + 140} 702" stroke="{WOOD_D}" stroke-width="4" fill="none" stroke-opacity="0.6"/>' for x in (90, 300)]]
+    sun = [f'<path d="M300 240 L490 240 L540 518 L230 518Z" fill="{W}" fill-opacity="0.12"/>']
+    return svg("0 0 540 960", g("room", *wall, *tiles, *window, *shelf), g("table", *table), g("sun", *sun))
+
+
+S["A-BAN-BEP"] = kitchen()
+
 LAYERS = {"A-BIEN": ["sky", "clouds", "sea", "glint", "waves"],
           "A-BIEN-MAT-CAT": ["sky", "water", "rays", "bottom", "surf", "bubbles"],
           "A-CUA-SONG": ["sky", "hills", "water", "waves"],
-          "A-ANH-BIA": ["picture", "title"]}
+          "A-ANH-BIA": ["picture", "title"],
+          "A-BAN-BEP": ["room", "table", "sun"]}
 MOTION = {"A-BIEN": [{"layer": "clouds", "recipe": "bob", "amp": 2, "ax": 14, "period_s": 6},
                      {"layer": "waves", "recipe": "bob", "amp": 3, "ax": 8, "period_s": 2.2},
                      {"layer": "glint", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 1.8}],
