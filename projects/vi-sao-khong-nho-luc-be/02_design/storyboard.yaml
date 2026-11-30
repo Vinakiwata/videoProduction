@@ -1344,6 +1344,26 @@ shots:
       at: 0.3
       dur_s: 0.4
       ease: back_out
+  - id: e4
+    asset: A-BONG-TU
+    box:
+      x: 46
+      y: 20
+      w: 36
+      h: 15.19
+    enter:
+      anim: scale_in
+      at: 0.6
+      dur_s: 0.5
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.2
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Bong bóng lời của bé đầy vạch chữ bật lên đúng 'nhớ nhiều chi tiết hơn' và dập dềnh (tránh đứng hình > 4 s).
 - id: S06-01-a
   segment: S06-01
   span:

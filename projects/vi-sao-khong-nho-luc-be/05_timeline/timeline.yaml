@@ -898,6 +898,19 @@ cues:
   anim: pop
   dur_frames: 12
   ease: back_out
+- shot: S05-03-a
+  element: e4
+  event: enter
+  frame: 2915
+  anim: scale_in
+  dur_frames: 15
+  ease: back_out
+- shot: S05-03-a
+  element: e4
+  event: loop
+  frame: 2915
+  anim: bob
+  period_frames: 36
 - shot: S06-01-a
   element: e2
   event: enter
@@ -1036,6 +1049,11 @@ sfx:
   target: e2
   event: enter
   frame: 2710
+- name: pop
+  shot: S05-03-a
+  target: e4
+  event: enter
+  frame: 2915
 - name: pop
   shot: S06-01-a
   target: e4

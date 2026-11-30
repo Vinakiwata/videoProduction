@@ -1754,6 +1754,31 @@
       "dur": 12,
       "ease": "back_out"
      }
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 46.0,
+      "y": 20.0,
+      "w": 36.0,
+      "h": 15.19
+     },
+     "asset": "A-BONG-TU",
+     "file": "assets/A-BONG-TU.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "scale_in",
+      "start": 2915,
+      "dur": 15,
+      "ease": "back_out"
+     },
+     "loop": {
+      "anim": "bob",
+      "start": 2915,
+      "period": 36
+     }
     }
    ]
   },
@@ -2383,7 +2408,7 @@
    "motion": []
   }
  },
- "input_hash": "3337ac49de3f513bdd096c3beec01cf6c66535545496a04fdbcc2910ced0f4a8",
+ "input_hash": "eab9a2eb2e7bbd5836e37efba11fc80021debd841b9084ed5b0273bce5eee0c3",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",
