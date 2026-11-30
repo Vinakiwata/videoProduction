@@ -86,6 +86,12 @@ Mỗi công đoạn:
 - **Viết lại kịch bản sau khi đã có giọng**: xoá `03_animatic/scratch_voice/` cũ trước khi dựng animatic theo ước tính, kẻo animatic lấy lời cũ ("nguồn lời: mixed"). Bộ giọng chỉ cần cổng `script`, nên gửi ngay rồi vẽ hình trong lúc chờ.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
+- **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.
+- **Lời hứa đếm số phải khớp**: "ba bí quyết, cái cuối khó tin" mà lời kể ba cái rồi thêm cái thứ tư → sửa trước khi gửi bộ giọng. Đọc lại cấu trúc móc–trả trước khi `voice kit`.
+- **Nhịp thở timeline cộng thêm khoảng 10 % thời lượng** (0,6–0,9 s × số đoạn): ước tính 100 s thành 114 s. Muốn ≤ 100 s thì nhắm ước tính khoảng 88 s.
+- **Chủ dự án gửi nhầm bộ giọng (`_bo_giong.zip`) thay vì kết quả (`_giong.zip`)**: so mã băm với bộ đã gửi, rồi nhắc đúng tên file kết quả và 3 bước chạy.
+- **Làm sâu chủ đề**: giải thích cơ chế (vì sao, chứ không chỉ cái gì), thêm một ý bất ngờ ("không ai có lỗi"), nối với ứng dụng con người đã học (đèn điều tiết), kết bằng bài học khái quát; bỏ số liệu không công bố cách tính.
+
 ## 4. Khi cổng trượt hoặc phải sửa ngược
 - Sửa ở **đúng công đoạn gây lỗi**, rồi dựng lại và **duyệt lại lần lượt mọi công đoạn sau nó**. Đổi một file làm cổng sau đóng (niêm phong bằng mã băm).
 - **Duyệt lại sau khi sửa nhỏ:**

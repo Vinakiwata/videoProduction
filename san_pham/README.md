@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **5** video.
+Tổng cộng: **6** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="kien-khong-tac-duong/thumbnail.jpg" width="60"> | **Vì sao kiến không bao giờ tắc đường, nhưng chúng ta thì có?** (`kien-khong-tac-duong`) | 113,7 giây | 88/100 | 12/12 | 2026-11-30 | [kien-khong-tac-duong_goi_dang.zip](kien-khong-tac-duong/kien-khong-tac-duong_goi_dang.zip) (23,4 MB) |
 | <img src="spacex-trieu-ve-tinh-ai/thumbnail.jpg" width="60"> | **SpaceX được phép phóng 1 TRIỆU vệ tinh làm trung tâm dữ liệu AI** (`spacex-trieu-ve-tinh-ai`) | 113,4 giây | 89/100 | 12/12 | 2026-11-29 | [spacex-trieu-ve-tinh-ai_goi_dang.zip](spacex-trieu-ve-tinh-ai/spacex-trieu-ve-tinh-ai_goi_dang.zip) (13,6 MB) |
 | <img src="nguon-goc-black-friday/thumbnail.jpg" width="60"> | **Vì sao Black Friday lại là “Thứ Sáu Đen”?** (`nguon-goc-black-friday`) | 113,7 giây | 85/100 | 12/12 | 2026-11-29 | [nguon-goc-black-friday_goi_dang.zip](nguon-goc-black-friday/nguon-goc-black-friday_goi_dang.zip) (7,7 MB) |
 | <img src="may-bay-400-tan/thumbnail.jpg" width="60"> | **Máy bay nặng 400 tấn sao bay được?** (`may-bay-400-tan`) | 117,4 giây | 87/100 | 12/12 | 2026-11-29 | [may-bay-400-tan_goi_dang.zip](may-bay-400-tan/may-bay-400-tan_goi_dang.zip) (9,5 MB) |
