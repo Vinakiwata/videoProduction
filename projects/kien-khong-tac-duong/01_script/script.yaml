@@ -1,0 +1,271 @@
+meta:
+  title: Vì sao kiến không bao giờ tắc đường, nhưng chúng ta thì có?
+  language: vi
+  target_duration_s: 90
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 90 giây, người xem giải thích lại được vì sao đường đông người lại tắc dù không có tai nạn (chỉ một cú phanh nhỏ lan thành sóng tắc, thí nghiệm 22 xe), và 3 bí quyết giúp kiến gần như không tắc ở mật độ gấp đôi (cùng chung mục tiêu nên không tranh giành, tự chia làn, tự điều chỉnh tốc độ và chờ khi quá đông, thậm chí lấp ổ gà bằng thân mình), rút ra một mẹo lái xe (giữ khoảng cách đều, tránh phanh gấp) — rồi bình luận và bấm Theo dõi kênh.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: eLife (2019) - Experimental investigation of ant traffic under crowded conditions (Poissonnier, Motsch… Dussutour)
+  url: https://elifesciences.org/articles/48945
+  accessed: '2026-11-30'
+- id: SRC2
+  title: 'CNRS - Ants: Jam-free traffic champions'
+  url: https://www.cnrs.fr/en/node/4166
+  accessed: '2026-11-30'
+- id: SRC3
+  title: Physics World - Self-regulating behaviour helps ants avoid traffic jams
+  url: https://physicsworld.com/a/self-regulating-behaviour-helps-ants-avoid-traffic-jams/
+  accessed: '2026-11-30'
+- id: SRC4
+  title: eLife digest - How to avoid traffic jams, according to ants
+  url: https://elifesciences.org/digests/48945/how-to-avoid-traffic-jams-according-to-ants
+  accessed: '2026-11-30'
+- id: SRC5
+  title: Princeton University - The ants go marching, and manage to avoid traffic jams (2003)
+  url: https://www.princeton.edu/news/2003/04/02/ants-go-marching-and-manage-avoid-traffic-jams
+  accessed: '2026-11-30'
+- id: SRC6
+  title: 'Science News - Ant Traffic Flow: Raiding swarms with few rules avoid gridlock'
+  url: https://www.sciencenews.org/article/ant-traffic-flow-raiding-swarms-few-rules-avoid-gridlock
+  accessed: '2026-11-30'
+- id: SRC7
+  title: Phys.org / Institute of Physics (2008) - An accident? Construction work? A bottleneck? No, just too much traffic
+  url: https://phys.org/news/2008-03-accident-bottleneck-traffic.pdf
+  accessed: '2026-11-30'
+- id: SRC8
+  title: University of Bristol (2007) - Ants form living pothole plugs to make super-highways
+  url: https://bristol.ac.uk/news/2007/5465.html
+  accessed: '2026-11-30'
+- id: SRC9
+  title: Science News Explores - Pothole repair, insect-style
+  url: https://www.snexplores.org/article/pothole-repair-insect-style
+  accessed: '2026-11-30'
+- id: SRC10
+  title: Smithsonian Magazine (2017) - Just a few self-driving cars could fix phantom traffic jams
+  url: https://www.smithsonianmag.com/innovation/few-self-driving-cars-could-fix-phantom-traffic-jams-180963472/
+  accessed: '2026-11-30'
+- id: SRC11
+  title: University of Illinois Grainger Engineering (2017) - A few self-driving cars can dramatically improve traffic flow
+  url: https://grainger.illinois.edu/news/stories/29357
+  accessed: '2026-11-30'
+- id: SRC12
+  title: VnEconomy - Hà Nội mất 1,2 tỷ USD/năm vì tắc nghẽn giao thông
+  url: https://vneconomy.vn/ha-noi-mat-1-2-ty-usd-nam-vi-tac-nghen-giao-thong.htm
+  accessed: '2026-11-30'
+scenes:
+- id: S01
+  title: 'Móc: kẹt xe không lý do'
+  purpose: Mở bằng trải nghiệm quen thuộc, đối lập với kiến, và hứa một bí quyết khó tin ở cuối
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: nửa trên con đường kiến chạy đều thành dòng, nửa dưới hàng xe máy và ô tô kẹt cứng đèn phanh đỏ; chữ vẽ trong hình VÌ SAO KIẾN / KHÔNG KẸT XE?!; Khỉ thắc mắc'
+    on_screen_text: VÌ SAO KIẾN KHÔNG KẸT XE?!
+    sfx:
+    - whoosh nhẹ
+  - id: S01-01
+    kind: voice
+    text: Bạn đã bao giờ kẹt xe mà chẳng thấy tai nạn, cũng chẳng có đèn đỏ nào chưa?
+    visual: Đường phố giờ tan tầm, hàng xe máy và ô tô đứng im, đèn phanh đỏ nhấp nháy; phía trước đường trống trơn, dấu hỏi lớn
+    on_screen_text: kẹt xe… mà không có lý do?
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC7
+    est_duration_s: 4.0
+  - id: S01-02
+    kind: voice
+    text: Trong khi đó, hàng trăm nghìn con kiến chen chúc trên một con đường nhỏ, mà gần như không bao giờ tắc.
+    visual: Cận cảnh đường kiến trên mặt đất, dòng kiến hai chiều chạy đều liên tục, không con nào dừng; Khỉ ngạc nhiên
+    on_screen_text: 'kiến: gần như không tắc'
+    source_ids:
+    - SRC5
+    - SRC1
+    est_duration_s: 4.9
+  - id: S01-03
+    kind: voice
+    text: Kiến có ba bí quyết. Bí quyết cuối cùng nghe thì khó tin, nhưng hoàn toàn có thật.
+    visual: Ba thẻ bài úp số 1, 2, 3; thẻ số 3 có dấu hỏi lấp lánh
+    on_screen_text: 3 bí quyết
+    sfx:
+    - pop
+    source_ids:
+    - SRC8
+    est_duration_s: 4.0
+- id: S02
+  title: 'Vì sao ta tắc: tắc đường ma'
+  purpose: 'Giải thích sóng tắc bằng thí nghiệm 22 xe: một cú phanh nhỏ lan ngược thành tắc'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Năm hai nghìn không trăm lẻ tám, các nhà khoa học Nhật Bản cho hai mươi hai chiếc xe chạy vòng tròn.
+    visual: Đường đua tròn nhìn từ trên, 22 ô tô nhỏ cách đều chạy vòng
+    on_screen_text: 22 xe chạy vòng tròn
+    source_ids:
+    - SRC7
+    est_duration_s: 4.9
+  - id: S02-02
+    kind: voice
+    text: Không đèn, không ngã tư, chỉ đi đều ba mươi ki lô mét một giờ. Vậy mà một lúc sau, cả đoàn đứng khựng lại.
+    visual: Biển báo 30 km/h; các xe chạy đều rồi dồn cục lại một chỗ, đèn phanh đỏ bật
+    on_screen_text: đi đều 30 km/h… vẫn tắc
+    source_ids:
+    - SRC7
+    est_duration_s: 5.5
+  - id: S02-03
+    kind: voice
+    text: Thủ phạm là một cú phanh nhỏ. Xe sau phanh mạnh hơn một chút, xe sau nữa còn mạnh hơn.
+    visual: Hàng xe thẳng, đèn phanh đỏ bật lần lượt từ xe đầu ra sau, mỗi xe đèn to hơn
+    on_screen_text: một cú phanh nhỏ
+    sfx:
+    - click
+    source_ids:
+    - SRC7
+    est_duration_s: 4.4
+  - id: S02-04
+    kind: voice
+    text: Cú phanh lan ngược về phía sau như một con sóng. Người ta gọi đó là tắc đường ma.
+    visual: Sóng đỏ chạy ngược dọc hàng xe; bóng ma nhỏ dễ thương hiện trên hàng xe
+    on_screen_text: '"tắc đường ma"'
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC7
+    est_duration_s: 4.2
+  - id: S02-05
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ sóng đỏ chạy ngược trên hàng xe
+  - id: S02-06
+    kind: voice
+    text: Ở Hà Nội, tắc đường ước tính làm mất khoảng một tỷ hai trăm triệu đô la mỗi năm.
+    visual: Bản đồ thành phố giản lược có chấm đỏ tắc đường, đồng tiền rơi ra từ đồng hồ
+    on_screen_text: 'Hà Nội: 1,2 tỷ đô la/năm'
+    source_ids:
+    - SRC12
+    est_duration_s: 4.2
+- id: S03
+  title: Ba bí quyết của kiến
+  purpose: 'Cho thấy kiến chạy đều ở mật độ gấp đôi và ba bí quyết: không ích kỷ, tự chia làn, tự điều tốc và chờ'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Kiến thì khác. Các nhà khoa học Pháp đã thả tới hai mươi lăm nghìn con kiến chạy qua một cây cầu nhỏ.
+    visual: Cây cầu nhỏ nối tổ kiến với miếng mồi, dòng kiến dày đặc chạy qua cầu hai chiều; nhãn số kiến
+    on_screen_text: 25.000 con kiến qua cầu
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 5.1
+  - id: S03-02
+    kind: voice
+    text: Kiến vẫn chạy đều khi chiếm tới tám mươi phần trăm mặt đường, gấp đôi mức khiến con người tắc cứng.
+    visual: 'Thanh đo mật độ: thanh người dừng ở 40 phần trăm màu đỏ, thanh kiến lên tới 80 phần trăm màu xanh'
+    on_screen_text: 'kiến: 80% vẫn chạy'
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC3
+    est_duration_s: 4.7
+  - id: S03-03
+    kind: voice
+    text: 'Bí quyết thứ nhất: không ích kỷ. Cả đàn chung một mục tiêu, nên không con nào chen lấn hay vượt lên.'
+    visual: Thẻ số 1 lật ra; dòng kiến chạy nối đuôi đều, một mũi tên vượt bị gạch
+    on_screen_text: 1. không chen, không vượt
+    sfx:
+    - pop
+    source_ids:
+    - SRC6
+    - SRC4
+    est_duration_s: 4.9
+  - id: S03-04
+    kind: voice
+    text: 'Bí quyết thứ hai: tự chia làn. Kiến quân đội đi săn chạy hai làn ngoài, kiến tha mồi về chạy làn giữa.'
+    visual: 'Thẻ số 2 lật ra; đường kiến ba làn nhìn từ trên: hai làn ngoài đi lên, làn giữa đi xuống mang mồi'
+    on_screen_text: 2. tự chia 3 làn
+    sfx:
+    - pop
+    source_ids:
+    - SRC5
+    - SRC6
+    est_duration_s: 5.1
+  - id: S03-05
+    kind: voice
+    text: 'Bí quyết thứ ba: đường quá đông thì chạy chậm lại, có con còn đứng chờ cho bớt đông.'
+    visual: Thẻ số 3 lật ra; kiến chậm lại, vài con đứng chờ bên lề rồi mới nhập dòng
+    on_screen_text: 3. đông quá thì chậm và chờ
+    sfx:
+    - pop
+    source_ids:
+    - SRC2
+    est_duration_s: 4.2
+- id: S04
+  title: Điều khó tin nhất
+  purpose: 'Trả lời hứa ở mở đầu: kiến lấp ổ gà bằng thân mình, vừa khít từng lỗ, để cả đàn mang mồi về nhiều hơn'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Còn đây là điều khó tin nhất. Gặp ổ gà trên đường, kiến quân đội nằm xuống lấp kín bằng chính thân mình.
+    visual: Đường kiến có ổ gà; một con kiến chui vào nằm vừa khít lỗ, mặt đường phẳng lại; Khỉ ngạc nhiên
+    on_screen_text: lấp ổ gà bằng thân mình!
+    sfx:
+    - pop
+    source_ids:
+    - SRC8
+    - SRC9
+    est_duration_s: 5.1
+  - id: S04-02
+    kind: voice
+    text: Kiến to lấp lỗ to, kiến nhỏ lấp lỗ nhỏ. Thiếu những miếng vá sống này, mồi mang về tổ có thể giảm tới ba mươi phần trăm.
+    visual: 'Ba ổ gà to nhỏ, ba con kiến cỡ khác nhau lấp vừa khít, dòng kiến tha mồi chạy qua trên lưng; rồi biểu đồ hai cột: có vá và không vá (thấp hơn 30 phần trăm)'
+    on_screen_text: 'thiếu vá: mồi giảm 30%'
+    source_ids:
+    - SRC9
+    - SRC8
+    est_duration_s: 6.2
+- id: S05
+  title: Bài học cho người lái
+  purpose: Rút ra mẹo dùng ngay và bằng chứng một xe chạy đều làm tan sóng tắc
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy ta học được gì? Giữ khoảng cách đều với xe trước, và tránh phanh gấp.
+    visual: Hai xe máy giữ khoảng cách đều, thước đo khoảng cách; biểu tượng phanh gấp bị gạch
+    on_screen_text: giữ khoảng cách đều
+    source_ids:
+    - SRC11
+    est_duration_s: 3.6
+  - id: S05-02
+    kind: voice
+    text: Ở Mỹ, chỉ một chiếc xe tự lái chạy thật đều giữa khoảng hai mươi chiếc đã làm sóng tắc tan dần. Bạn cũng có thể lái đều như thế.
+    visual: Đường đua tròn lại, một xe xanh lá chạy đều giữa các xe, sóng đỏ nhạt dần rồi biến mất
+    on_screen_text: '1 xe chạy đều: hết sóng tắc'
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC10
+    - SRC11
+    est_duration_s: 6.6
+- id: S06
+  title: Kết
+  purpose: Mời bình luận bằng câu hỏi chọn bí quyết, rồi kêu gọi theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Nếu được học một bí quyết của kiến, bạn chọn bí quyết nào? Bình luận cho Khỉ biết nhé!
+    visual: Ba thẻ bí quyết 1, 2, 3 xếp hàng; bong bóng bình luận; Khỉ vui
+    on_screen_text: bạn chọn bí quyết nào?
+    sfx:
+    - pop
+    est_duration_s: 4.2
+  - id: S06-02
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.3
