@@ -21,10 +21,13 @@ NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), 
             ("mỗi", "khi"), ("giới", "ngày"), ("ngày", "và"), ("và", "đêm"), ("ở", "trên"),
             ("nghìn", "không"), ("không", "trăm"), ("hết", "hạn"), ("ranh", "giới"), ("quỹ", "đạo"),
             ("dữ", "liệu"), ("trung", "tâm"), ("tâm", "dữ"), ("việt", "nam"),
-            ("con", "kiến"), ("sóng", "tắc"), ("thân", "mình"), ("ổ", "gà")}
+            ("con", "kiến"), ("sóng", "tắc"), ("thân", "mình"), ("ổ", "gà"),
+            ("bên", "trong"), ("hai", "bên"), ("bao", "nhiêu"), ("ngược", "lên")}
 NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm"}
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam",
               "chiếc", "con", "xe", "cây", "người", "vệ", "sân"}   # cả lượng từ: 'hai mươi hai / chiếc' khó đọc
+# Đơn vị đo nhiều âm tiết: thà ngắt 'nghìn / mét khối' còn hơn 'mét / khối' (phạt nhẹ hơn NO_BREAK)
+MEASURE_UNITS = {"ki", "mét", "lít", "xen", "mi"}
 
 
 class TimelineError(RuntimeError):
@@ -57,7 +60,11 @@ def split_lines(text: str, max_chars: int = 42) -> list[str]:
                 if i == 1 and len(left) < 8:            # dòng chỉ một từ ngắn ('Cuối / những năm…')
                     sc += 150
                 pair = (words[i - 1].lower().strip(",.!?;:…"), words[i].lower().strip(",.!?;:…"))
-                if pair in NO_BREAK or (pair[0] in NUM_WORDS | {"tháng", "năm"} and (pair[1] in UNIT_START or pair[1] in NUM_WORDS)):
+                if pair in NO_BREAK:
+                    sc += 100
+                elif pair[0] in NUM_WORDS and pair[1] in MEASURE_UNITS:
+                    sc += 60
+                elif pair[0] in NUM_WORDS | {"tháng", "năm"} and (pair[1] in UNIT_START or pair[1] in NUM_WORDS):
                     sc += 100
                 if sc < score:
                     best, score = i, sc

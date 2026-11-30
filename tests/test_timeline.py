@@ -261,3 +261,16 @@ def test_split_lines_number_classifier_and_ant_phrases():
         j = " | ".join(tl.split_lines(t, 42))
         for bad in ("hai | chiếc", "con | kiến", "nghìn | con", "sóng | tắc", "mươi | xe"):
             assert bad not in j, j
+
+
+def test_split_lines_ship_phrases():
+    """Video tàu thép: 'bên / trong', 'hai / bên', 'bao / nhiêu', 'ngược / lên', 'mét / khối' bị ngắt giữa cụm."""
+    cases = ["Bí mật nằm ở thứ bạn không nhìn thấy bên trong thân tàu.",
+             "nó phải đẩy nước dạt sang hai bên để lấy chỗ.",
+             "Thuyền giấy bạc của bạn chở được bao nhiêu đồng xu?",
+             "Nước bị chen chỗ thì đẩy ngược lên đáy tàu.",
+             "chừng một trăm chín mươi lăm nghìn mét khối nước biển."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("bên | trong", "hai | bên", "bao | nhiêu", "ngược | lên", "mét | khối"):
+            assert bad not in j, j
