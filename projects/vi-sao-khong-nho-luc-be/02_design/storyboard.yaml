@@ -1,0 +1,1514 @@
+meta:
+  title: Vì sao bạn không nhớ gì về lúc mình còn là em bé?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật (kind scene) — phòng em bé, phòng chụp não, phòng khách, góc chơi, thư viện — bằng màu tự nhiên; người (em bé, trẻ, mẹ) chỉ vẽ trong cảnh, kiểu hoạt hình chung chung, không giống người thật; não, tế bào, biểu đồ, chữ, nút dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; không ảnh não thật; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: nền phòng em bé ấm màu kem, em bé hoạt hình ngồi giữa sàn gỗ ôm gấu bông; quanh bé là các khung ảnh ký ức nhỏ bay lên và mờ dần thành trắng;
+    dấu hỏi vàng lớn; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''VÌ SAO BẠN'' trắng, ''KHÔNG NHỚ'' vàng, ''LÚC LÀ EM BÉ?'' trắng'
+  colors:
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#1F7FC4'
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-PHONG-BE
+  kind: scene
+  description: 'Phòng em bé nhìn ngang khung dọc: tường xanh nhạt có cửa sổ trời, sàn gỗ; nôi gỗ ở giữa (y 50–70 %), em bé ba tháng nằm ngửa mặc áo cam, một dải dây vàng nối cổ chân
+    phải lên đồ chơi treo nôi phía trên (ba con thú nhồi bông treo trên thanh ngang); lớp chân bé đạp (dập dềnh), lớp đồ chơi treo lắc (dập dềnh ngang)'
+  colors: &id001
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#1F7FC4'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-PHONG-CHUP-NAO
+  kind: scene
+  description: 'Phòng chụp não nhìn ngang: máy chụp hình trụ trắng lớn có lỗ tròn, em bé nằm trên giường trượt trong lỗ, đeo tai nghe chống ồn cam, mắt nhìn màn hình nhỏ phía trên có
+    hình con vật; bố mẹ không hiện; đèn tường xanh; lớp màn hình nhấp nháy'
+  colors: *id001
+- id: A-PHONG-KHACH
+  kind: scene
+  description: 'Phòng khách nhìn ngang: mẹ (tóc nâu, áo xanh) ngồi trên ghế sô pha, bé gái ba tuổi (áo cam) ngồi cạnh đang kể chuyện vung tay; trên bàn nhỏ có máy ghi âm; tranh hươu
+    cao cổ trên tường; lớp tay bé dập dềnh'
+  colors: *id001
+- id: A-BE-CHOI
+  kind: scene
+  description: 'Góc chơi nhìn ngang: bé trai khoảng hai tuổi (áo xanh lá) ngồi trên thảm trước một chiếc hộp đồ chơi lạ có cần gạt, đèn tròn nhiều màu và ống chui; sàn gỗ, kệ đồ chơi
+    phía sau; lớp đèn nhấp nháy'
+  colors: *id001
+- id: A-THU-VIEN
+  kind: scene
+  description: 'Thư viện ấm áp nhìn ngang: các kệ gỗ cao đầy sách màu ở nền, đèn treo, bàn gỗ phía trước có cuốn sách mở và cây bút; vài cuốn sách trên kệ đang trượt đổi chỗ (lớp dập
+    dềnh ngang)'
+  colors: *id001
+- id: A-LICH
+  kind: icon
+  description: Tờ lịch bóc trắng có gáy xanh đậm và hai khoen vàng, các trang đang lật bay lên (lớp trang dập dềnh)
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-KHUNG-KY-UC
+  kind: diagram
+  description: 'Dải 5 khung ảnh nối nhau trên một mũi tên thời gian (viewBox 800×300): ba khung đầu trắng trơn (0, 1, 2 tuổi — không có ký ức), hai khung sau có hình mặt trời và ngôi
+    nhà nhỏ màu (3, 4 tuổi); ba khung trắng nhấp nháy mờ'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-NAO-KHOA
+  kind: diagram
+  description: Bộ não nhìn ngang màu hồng cam phẳng (viewBox 500×400) có một ngăn kéo nhỏ hé mở, khoá vàng, bên trong ánh sáng vàng le lói (lớp sáng nhấp nháy)
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-LICH-7
+  kind: icon
+  description: Tờ lịch nhỏ có 7 ô ngày, ô thứ 7 khoanh vàng
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-NAO-HHM
+  kind: diagram
+  description: Bộ não nhìn ngang (viewBox 600×450) màu cam nhạt, bên trong có hồi hải mã hình con cá ngựa màu vàng (lớp sáng nhấp nháy)
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-ANH-LA
+  kind: icon
+  description: Tấm ảnh vuông viền trắng có hình con cá xanh dương, bên cạnh dấu tích xanh lá lớn (lớp dấu tích riêng)
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#669F2D'
+  - '#0B3D91'
+- id: A-COT-NHO
+  kind: diagram
+  description: 'Biểu đồ hai cột (viewBox 600×500): cột vàng cao 60 % (5–7 tuổi) và cột cam thấp 40 % (8–9 tuổi), đường nền trắng, vạch 50 % đứt; các bong bóng ký ức nhỏ trên cột cam
+    vỡ (lớp nhấp nháy)'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-DUONG-THOI-GIAN
+  kind: diagram
+  description: Trục thời gian ngang 3 → 9 tuổi (viewBox 800×300) với 7 chấm mốc; bong bóng ký ức trên mỗi mốc nhạt dần từ trái sang phải; mốc 7 tuổi to và vàng (lớp bong bóng dập dềnh)
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-TE-BAO-MOI
+  kind: diagram
+  description: Cận cảnh hồi hải mã vàng (viewBox 600×450) với nhiều tế bào thần kinh mới màu trắng mọc ra, nhánh vươn dài (lớp tế bào mới nhấp nháy)
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-CHUOT-CON
+  kind: icon
+  description: Chuột con nhìn ngang màu trắng, tai và đuôi cam, mắt xanh đậm, ngồi trên mặt đất
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-MACH-CU
+  kind: diagram
+  description: 'Mạch thần kinh (viewBox 500×400): các nút trắng nối nhau bằng đường xanh dương, ba điểm sáng vàng là ký ức; dây mới màu cam đan chéo vào giữa làm điểm sáng mờ (lớp điểm
+    sáng nhấp nháy, lớp dây mới dập dềnh)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-SACH-KHONG-TEN
+  kind: diagram
+  description: 'Cận cảnh một ngăn kệ (viewBox 600×300): 9 cuốn sách gáy màu có vạch nhãn, một cuốn gáy trắng trơn không nhãn ở giữa; kính lúp vàng lướt ngang (lớp kính lúp dập dềnh ngang)'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-BONG-TU
+  kind: icon
+  description: Bong bóng lời trắng (viewBox 400×300) chứa nhiều vạch chữ màu — vốn từ đã lớn
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-BONG-TU-CU
+  kind: icon
+  description: Bong bóng lời trắng (viewBox 400×300) chỉ có 3 vạch chữ cũ xanh, các vạch mới cam bị gạch chéo
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-CHUOT-ANH-SANG
+  kind: diagram
+  description: Chuột trưởng thành nhìn ngang (viewBox 600×450) màu trắng, não lộ hình bầu dục; tia sáng xanh dương từ trên chiếu vào một cụm tế bào vàng, một khung ảnh ký ức sáng lên
+    phía trên (lớp tia sáng và khung ảnh nhấp nháy)
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-DAM-DONG
+  kind: diagram
+  description: 'Hai hàng 10 người tí hon (viewBox 700×300): 6 người trắng, 4 người vàng có bong bóng em bé nhỏ trên đầu (lớp bong bóng dập dềnh)'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#0B3D91'
+  - '#0078E0'
+- id: A-KY-UC-GHEP
+  kind: diagram
+  description: 'Bong bóng suy nghĩ lớn (viewBox 500×400) ghép từ các mảnh: mảnh ảnh cũ viền trắng có hình em bé, mảnh bong bóng lời kể cam, mảnh ghép xanh; đường nối mảnh vàng (lớp mảnh
+    dập dềnh)'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0078E0'
+  - '#FFC907'
+- id: A-NAO-LON
+  kind: diagram
+  description: Bộ não nhìn ngang (viewBox 600×450) màu cam nhạt to dần với vệt sáng vàng quanh viền (lớp vệt sáng nhấp nháy)
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — ký ức có thể vẫn còn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — câu chốt
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: vì sao bạn không nhớ lúc là em bé?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Hơn một nghìn ngày đầu đời: tập lẫy, tập đi, tập nói'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-BE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-LICH
+    box:
+      x: 54
+      y: 22
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: hơn 1.000 ngày đầu đời
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Lịch bóc lật nhanh góc phải trên nôi; bé đạp trong nôi.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Gần như không ai nhớ gì trước ba tuổi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'không nhớ gì
+
+      trước 3 tuổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-KHUNG-KY-UC
+    box:
+      x: 6
+      y: 34
+      w: 78
+      h: 16.45
+    enter:
+      anim: wipe
+      at: 0.1
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    text: 0–2 tuổi
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 53
+      w: 44
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e5
+    text: 3 tuổi
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 55
+      y: 53
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  notes: Ba khung đầu trắng trơn nhấp nháy mờ; khung 3 tuổi có hình.
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Não em bé không biết nhớ? Sai. Ký ức có thể vẫn còn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: ký ức vẫn còn?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-KHOA
+    box:
+      x: 7
+      y: 21
+      w: 76
+      h: 34.2
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box: &id006
+      x: 58
+      y: 60
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+  notes: Ngăn kéo khoá trong não le lói sáng; Khỉ ngạc nhiên đúng 'vẫn còn trong đầu bạn' (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thí nghiệm: bé ba tháng đạp chân làm đồ chơi treo nôi rung'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-BE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'thí nghiệm
+
+      đồ chơi treo nôi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+  notes: Dây vàng nối chân bé với đồ chơi; bé đạp, đồ chơi lắc.
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Một tuần sau bé thấy lại đồ chơi là đạp ngay: vẫn nhớ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-BE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-LICH-7
+    box:
+      x: 56
+      y: 22
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: '1 tuần sau: vẫn nhớ'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Science 2025: chụp não 26 em bé đang thức'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-CHUP-NAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'Science, 2025:
+
+      26 em bé đang thức'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Hồi hải mã càng sáng khi xem ảnh lạ, về sau bé càng nhận ra
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'hồi hải mã sáng
+
+      = nhớ lâu'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-HHM
+    box: &id004
+      x: 12
+      y: 20
+      w: 66
+      h: 27.84
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: hồi hải mã
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 52
+      y: 47
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e5
+    asset: A-ANH-LA
+    box:
+      x: 30
+      y: 52
+      w: 30
+      h: 16.88
+    enter:
+      anim: pop
+      at: 0.12
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    text: từ 1 tuổi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 70
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.86
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+  notes: Ảnh lạ bật lên; hồi hải mã (cá ngựa vàng) sáng; dấu tích hiện đúng 'càng nhận ra'; dòng 'từ 1 tuổi' hiện cuối câu và nối sang S02-05.
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: Rõ nhất từ khoảng một tuổi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-NAO-HHM
+    box: *id004
+  - id: e5
+    asset: A-ANH-LA
+    box:
+      x: 30
+      y: 52
+      w: 30
+      h: 16.88
+  - id: e6
+    text: từ 1 tuổi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 70
+      w: 76
+      h: 5.2
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Ghi lại lời kể của trẻ ba tuổi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-KHACH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'Memory, 2014:
+
+      ghi lời kể lúc 3 tuổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 5–7 tuổi còn nhớ hơn 60%, 8–9 tuổi dưới 40%
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e5
+    text: còn nhớ bao nhiêu?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-COT-NHO
+    box:
+      x: 7
+      y: 20
+      w: 76
+      h: 35.62
+    enter:
+      anim: grow
+      at: 0.1
+      dur_s: 0.8
+      ease: ease_out
+  - id: e3
+    text: '5–7 tuổi: hơn 60%'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 58
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e4
+    text: '8–9 tuổi: dưới 40%'
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 65
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.55
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Ký ức phai dần, mạnh nhất quanh bảy tuổi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'phai mạnh
+
+      quanh 7 tuổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e2
+    asset: A-DUONG-THOI-GIAN
+    box:
+      x: 6
+      y: 32
+      w: 78
+      h: 16.45
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 1.0
+      ease: ease_out
+  - id: e4
+    text: 3 tuổi
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 6.5
+      y: 50
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: 9 tuổi
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 63
+      y: 50
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do 1: não lớn quá nhanh, hồi hải mã mọc thêm tế bào mới'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 1. não lớn quá nhanh
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TE-BAO-MOI
+    box: &id005
+      x: 7
+      y: 20
+      w: 76
+      h: 32.06
+    enter:
+      anim: scale_in
+      at: 0.1
+      dur_s: 0.6
+      ease: ease_out
+  - id: e4
+    text: tế bào thần kinh mới
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 56
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.42
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Ở chuột con, tế bào mới làm ký ức cũ mờ; bớt tế bào mới thì nhớ lâu hơn
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e5
+    text: 'Science, 2014: chuột'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CHUOT-CON
+    box:
+      x: 6.5
+      y: 28
+      w: 34
+      h: 19.13
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-MACH-CU
+    box:
+      x: 41.5
+      y: 21
+      w: 42.4
+      h: 26.5
+    enter:
+      anim: scale_in
+      at: 0.15
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: 'bớt tế bào mới:
+
+      nhớ lâu hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 54
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e3
+    event: enter
+  notes: Dây cam mới đan chéo làm điểm sáng ký ức mờ đi.
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Như vừa viết sách vừa xếp lại thư viện
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THU-VIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: vừa viết, vừa xếp lại
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  notes: Sách trên kệ trượt đổi chỗ trong khi cuốn sách trên bàn đang được viết.
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do 2: chưa có lời; một năm sau vốn từ đã nhiều hơn hẳn'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BE-CHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 2. chưa có lời
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-BONG-TU
+    box:
+      x: 46
+      y: 20
+      w: 36
+      h: 15.19
+    enter:
+      anim: scale_in
+      at: 0.6
+      dur_s: 0.5
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+  notes: Bong bóng từ đầy vạch chữ bật đúng 'vốn từ đã nhiều hơn hẳn'.
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Không bé nào dùng từ chưa biết lúc chơi để kể lại
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BE-CHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-BONG-TU-CU
+    box:
+      x: 46
+      y: 20
+      w: 36
+      h: 15.19
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    text: 'không dùng từ mới
+
+      để kể lại'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: 'Ký ức không có chữ như sách không tên: còn mà không tìm ra'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THU-VIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-SACH-KHONG-TEN
+    box:
+      x: 10
+      y: 26
+      w: 70
+      h: 19.69
+    enter:
+      anim: scale_in
+      at: 0.1
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: 'sách không tên:
+
+      không tìm ra'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  notes: Kính lúp lướt qua cuốn gáy trắng mà không dừng.
+- id: S04-07-a
+  segment: S04-07
+  span:
+  - 0
+  - 1
+  purpose: Ở chuột, chiếu ánh sáng vào tế bào giữ ký ức thì ký ức quay lại
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: Science Advances, 2023
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CHUOT-ANH-SANG
+    box: *id005
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: 'chuột: ký ức quay lại'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 56
+      w: 76
+      h: 6
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Hơn 6.000 người: gần 40% nói nhớ từ 2 tuổi trở xuống'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 6.641 người
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-DAM-DONG
+    box:
+      x: 7
+      y: 22
+      w: 76
+      h: 18.32
+    enter:
+      anim: wipe
+      at: 0.25
+      dur_s: 0.7
+      ease: ease_out
+  - id: e4
+    text: 'gần 40%: “nhớ”
+
+      từ 2 tuổi trở xuống'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 46
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.42
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Thường là ký ức ghép từ ảnh cũ và lời kể
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'ký ức ghép
+
+      từ ảnh, lời kể'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-KY-UC-GHEP
+    box:
+      x: 7
+      y: 24
+      w: 76
+      h: 34.2
+    enter:
+      anim: scale_in
+      at: 0.1
+      dur_s: 0.6
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo: hỏi con ''rồi sao nữa?'' để con nhớ nhiều chi tiết hơn'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-KHACH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'hỏi: “rồi sao nữa?”'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e3
+    text: Rồi sao nữa?
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 10
+      y: 22
+      w: 40
+      h: 4.6
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Không quên vì lười, mà vì não lớn quá nhanh
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'không quên vì lười,
+
+      vì não lớn quá nhanh'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-LON
+    box: *id005
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 1.0
+      ease: ease_out
+  - id: e4
+    asset: A-KHI-THICH-LAM
+    box: *id006
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khỉ giơ ngón cái (phản ứng 2).
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Ký ức sớm nhất của bạn là lúc mấy tuổi? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e7
+    text: 'ký ức sớm nhất:
+
+      mấy tuổi?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 27
+      w: 60
+      h: 18.98
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id006
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
