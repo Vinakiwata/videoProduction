@@ -21,3 +21,4 @@
 | 2026-11-30T21:39:09+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261130-213906/report.md](voice/20261130-213906/report.md) |
 | 2026-11-30T21:39:14+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261130-213912/report.md](timeline/20261130-213912/report.md) |
 | 2026-11-30T21:39:50+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261130-213948/report.md](animation/20261130-213948/report.md) |
+| 2026-11-30T21:41:04+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261130-214103/report.md](presentation/20261130-214103/report.md) |
