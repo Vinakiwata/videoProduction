@@ -73,7 +73,7 @@ def plane(x, y, s, col):
             f'L{x - 6 * s} {y + 2.4 * s} L{x - 6 * s} {y + 1 * s} L{x - 1.4 * s} {y - 1 * s}Z" fill="{col}"/>')
 
 
-planes = "".join(plane(24 + c * 22.6, 22 + r * 14.8, 1.45, W) for c in range(20) for r in range(25))
+planes = "".join(plane(24 + c * 22.6, 22 + r * 14.8, 1.2, W) for c in range(20) for r in range(25))
 A["A-LUOI-MAY-BAY"] = svg("0 0 500 400", f'<rect x="8" y="10" width="488" height="386" rx="26" fill="{NV}" fill-opacity="0.3"/>',
     g("plate", f'<rect x="2" y="2" width="488" height="386" rx="26" fill="{N}" stroke="{W}" stroke-width="5"/>'),
     g("planes", planes),
