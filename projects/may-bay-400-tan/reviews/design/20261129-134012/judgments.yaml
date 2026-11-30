@@ -1,0 +1,89 @@
+DSN-C02:
+  verdict: pass
+  evidence: "Xem storyboard.png và ảnh ghép bằng hình SVG thật (/tmp/mb2/ghep.png) từng khung, mỗi khung một điểm nhìn chính:
+    - S01-01-a: hòn đá rơi; S01-01-b: số '400 tấn' → máy bay bay lên;
+    - S01-02-a: mũi tên dấu hỏi;
+    - S02-01-a: ô tô có bàn tay; S02-02-a: mũi tên đẩy tay; S02-03-a: mặt cắt cánh;
+    - S03-01-a: dòng khí; S03-02-a: thuyền; S03-03-a: lực nâng;
+    - S04-01-a: hạt áp suất; S04-02-a: cột 7%; S04-03-a: ô tạ; S04-04-a: hình cân bằng; S04-05/06-a: mũi tên hợp nhất;
+    - S05-01-a: ô tô; S05-02-a: cột 90 km/h; S05-03-a: đồ thị; S05-03-b: máy bay chạy đà; S05-04-a: cánh tà;
+    - S06-01-a: thanh lực; S06-02-a: động cơ; S06-03-a: mũi tên nâng lớn;
+    - S07-01-a: bốn lực; S07-02-a: nút ĐĂNG KÝ.
+    Phần tử phụ (nhãn, Khỉ) vào sau và nhỏ hơn."
+  fix: ""
+DSN-C03:
+  verdict: pass
+  evidence: "Hình đúng lời và đúng khoa học.
+    - Hòn đá rơi thẳng xuống đất.
+    - Mũi tên nâng (dấu hỏi) và sức nặng dài bằng nhau: 'mạnh bằng sức nặng'.
+    - Bàn tay nghiêng lên ~15°, gió đập vào lòng bàn tay rồi lệch xuống, mũi tên đẩy tay lên (NASA Angle of Attack).
+    - Mái chèo đẩy nước ra sau (mũi tên trái), thuyền tiến (mũi tên phải): định luật 3.
+    - Đường dòng chúc xuống sau cánh, lực nâng mọc từ cánh.
+    - Cột áp suất có lát vàng đúng 7% chiều cao.
+    - Phép tính '7% × 525 m² = gần 4 triệu N' rồi hình cân bằng.
+    - Hai ô cách nhìn chụm thành một mũi tên.
+    - Mũi tên 90 km/h dài đúng 9 lần mũi 30 km/h (9 phần × 55 đơn vị); đồ thị parabol với chấm 1-4-9.
+    - Cánh tà chúc xuống sau mép sau.
+    - Thanh lực đẩy 29% chưa tới vạch 1/3.
+    - Mũi tên nâng dài 3,4 lần mũi đẩy (3 vạch bằng mũi đẩy).
+    Điểm vào theo vị trí âm tiết: đá 0,2; '400 tấn' 0,45 khung b; máy bay ngóc mũi 0,65; mũi tên nâng 0,33; ô tô 0; mũi đẩy tay 0,75 ('đẩy bật lên'); thuyền-nước 0,4, thuyền-tới 0,78; lực nâng 0,5; cột 90 km/h 0,5 ('Chạy chín mươi'); cánh tà 0,38 ('thả cánh tà'); thanh lực 0,28 ('Cộng lại'); mũi đẩy 0,62 ('chỉ đẩy'); mũi nâng lớn 0,4 ('thành lực nâng'); Khỉ vui 0,78."
+  fix: ""
+DSN-C04:
+  verdict: pass
+  evidence: "8 SFX, mỗi cái gắn một hành động và một ý:
+    - whoosh nhẹ khung 0 (ảnh bìa);
+    - pop nhẹ khi hòn đá chạm đất;
+    - pop khi '400 tấn' bật;
+    - whoosh nhẹ khi ô tô chạy vào;
+    - whoosh nhẹ khi dòng khí vẽ qua cánh;
+    - pop khi lực nâng mọc;
+    - whoosh nhẹ khi máy bay lao trên đường băng;
+    - pop khi Khỉ reo; click khi nút ĐĂNG KÝ hiện.
+    DSN-A09 đạt (≤ 5/10 s). Mức SFX dưới giọng, không đè từ khoá."
+  fix: ""
+DSN-C05:
+  verdict: pass
+  evidence: "Phẳng, nét tròn, bóng đổ nhẹ. 4 cảnh thật màu tự nhiên luôn là lớp dưới cùng: sân bay có nhà ga và tháp, bầu trời, đường phố có nhà và cây, hồ nước có bờ cây và lau sậy. Sơ đồ chỉ dùng màu nhận diện. Bàn tay vẽ kiểu găng trắng viền nâu, tay áo vàng (không người thật). Khung giải thích nền #0B3D91, chữ trên tấm nền."
+  fix: ""
+DSN-C06:
+  verdict: pass
+  evidence: "Chữ chỉ là từ khoá, nhãn hoặc phép tính, ≤ 5 từ:
+    - '400 tấn', 'Vì sao?', 'cần 4 triệu N';
+    - 'tay nghiêng, bị đẩy lên', 'cánh cong, chếch lên', 'đẩy ra sau, tiến tới', 'lực nâng';
+    - 'trên thấp, dưới cao', 'chỉ chênh 7%', 'cánh hơn 500 m²', '1 m² × 700 kg', '7% × 525 m²', '= gần 4 triệu N';
+    - 'hai cách nhìn, một lực', 'Còn tốc độ?', 'nhanh x3, nâng x9', 'lực nâng theo tốc độ²', 'gần 300 km/h', 'cánh tà: rộng + cong hơn';
+    - 'lực đẩy chưa tới 1/3', 'động cơ chỉ đẩy tới', 'nâng hơn 3 lần đẩy', 'Tốc độ + cánh = bay!'.
+    Không chép nguyên câu lời đọc. Không dùng ký tự ngoài font ('→', '≈' đã thay bằng chữ)."
+  fix: ""
+DSN-C07:
+  verdict: pass
+  evidence: "Mọi asset đã vẽ thử được bằng SVG phẳng (script _src/ve_hinh.py + canh.py, 40 hình). Chuyển động:
+    - bánh xe quay (rotate theo lớp); gió chạy dọc đường (along); mái chèo gạt (bob); bọt nước (twinkle);
+    - vạch đường, gợn nước trôi (dashflow);
+    - đồ thị và mũi tên hợp nhất vẽ dần (draw); mũi tên mọc (grow).
+    Không 3D, không ảnh chụp."
+  fix: ""
+DSN-C08:
+  verdict: pass
+  evidence: "Hình gốc: máy bay, ô tô, thuyền chung chung, không logo hay dáng nhận ra hãng. Bàn tay kiểu găng hoạt hình tự vẽ. Nút ĐĂNG KÝ tự thiết kế. Linh vật Khỉ của kênh."
+  fix: ""
+DSN-C09:
+  verdict: pass
+  evidence: "Không khung nào dài quá 5 s mà không đổi. Dài nhất:
+    - S05-02-a 5,8 s: cột 30 ở 0,03, cột 90 ở 0,5, nhãn 0,55;
+    - S05-03 chia 2 khung (2,5 + 3,1 s);
+    - S05-04-a 5,6 s: cánh 0, tà 0,38, nhãn 0,45, lực nâng 0,82;
+    - S07-01-a 5,4 s: 0,03 / 0,3 / 0,78;
+    - S02-03-a 5,4 s: cánh 0, nhãn 0,55, camera tiến, gió đẩy qua lại.
+    Các khung khác 0,6–4,7 s."
+  fix: ""
+DSN-C10:
+  verdict: pass
+  evidence: "Liên tục:
+    - Máy bay và ô tô luôn quay mũi sang phải.
+    - Mặt cắt cánh, dòng khí, hạt áp suất, cánh tà chung hình học (ô x6 y36 w78 h22); mũi tên lực nâng cùng ô ở S03-03 và S05-04.
+    - Ví dụ bàn tay mở ở S02 và quay lại ở S05-01 bằng đúng asset A-O-TO.
+    - Bài toán 4 triệu N mở ở S01-02 (mũi tên nâng = sức nặng) được giải ở S04-04 (hình cân bằng cùng kiểu mũi tên).
+    - Cut chỉ giữa các khung cùng cánh (S02-03 → S03-01) hoặc cùng cảnh (S01-01-a → b), luôn có phần tử mới.
+    - Gió đi trái → phải; động cơ phụt ra sau, lực đẩy về trước."
+  fix: ""

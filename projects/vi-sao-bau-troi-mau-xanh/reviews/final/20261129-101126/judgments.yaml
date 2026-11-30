@@ -1,0 +1,30 @@
+FIN-C01:
+  verdict: pass
+  evidence: "10_final/qc/script_diff.md: KHỚP 12/12 đoạn giọng. Phụ đề master trùng từng chữ với 01_script/script.yaml (200/200 từ, FIN-A08 đạt). Đoạn lặng S03-05 đúng 0,8 giây như kịch bản. Không câu thiếu, thừa hay khác chữ."
+  fix: ""
+FIN-C02:
+  verdict: pass
+  evidence: "Xem hết theo contact.png (mỗi 2 giây) và mobile.png (16 khung hình + khung cuối). Mạch đi một chiều: câu hỏi (0–5 s) → nắng nhiều màu, bước sóng (6–13 s) → phân tử, tán xạ (14–27 s) → đáp án 'Bầu trời xanh!' (28–31 s) → vì sao không tím (31–37 s) → hoàng hôn trên sơ đồ địa cầu rồi cảnh thật (37–45 s) → tóm lại (46–50 s) → kết. Chỗ dễ khựng nhất là 37,1 s: chuyển từ trời sang sơ đồ địa cầu nhìn từ vũ trụ. Chữ 'Đường đi dài hơn' và hai tia (trưa ngắn, chiều dài) giúp hiểu ngay, không cần tua lại."
+  fix: ""
+FIN-C03:
+  verdict: pass
+  evidence: "activity.json (ngưỡng 0,002, chia theo mốc lời mới): đoạn tĩnh dài nhất 3,5 giây (37,5–41,0 s, sơ đồ địa cầu đang có lời đọc), không đoạn nào 4–8 giây (nền vàng) hay > 8 giây (FIN-A09 đạt). Cứ 2–4 giây có một thay đổi: cue mới, chuyển cảnh, hoặc chấm chạy dọc sóng / mây trôi / nắng nhấp nháy."
+  fix: ""
+FIN-C04:
+  verdict: pass
+  evidence: "mobile.png rộng 400 px: tiêu đề 'Vì sao bầu trời màu xanh?', các nhãn ('sóng dài', 'tán xạ', 'Đỏ đi thẳng', 'Đường đi dài hơn', 'Còn lại đỏ cam') và 'Cảm ơn bạn đã xem!' đều đọc rõ trên tấm nền. Nhỏ nhất là 'Nắng ít tím hơn xanh' / 'Mắt nhạy màu xanh' (48 px): vẫn đọc được nhưng sát ngưỡng. Không có chữ vẽ sẵn trong SVG (rút kinh nghiệm video trước). Tiếng: giọng −16,2 LUFS stem, master −14 LUFS, đỉnh −2,0 dBTP, SFX thấp hơn giọng ≥ 10 dB, nên loa ngoài vẫn nghe rõ lời."
+  fix: ""
+FIN-C05:
+  verdict: pass
+  evidence: "Nhãn trên hình: khung cuối 54,7 s trong mobile.png và contact.png có dòng 'Giọng đọc tạo bằng AI' 30 px sát mép dưới (where: bottom_edge, DSN-A12/TML-A05 đạt); ở 400 px vẫn đọc được. Nhãn trong mô tả và khai báo 'nội dung tạo bằng AI' khi tải lên sẽ kiểm ở cổng package (Tool 11 tự thêm dòng AI theo voice_manifest.engine)."
+  fix: ""
+FIN-C06:
+  verdict: pass
+  evidence: "Bảng điểm 86/100.
+    - Nội dung 18/20: đúng theo 4 nguồn (NOAA SciJinks, NWS Flagstaff, Royal Museums Greenwich, NOAA SPC). Chuỗi nhân quả rõ: ánh nắng nhiều màu → bước sóng → phân tử nhỏ tán xạ, sóng ngắn mạnh hơn → trời xanh. Có trả lời câu hỏi bất ngờ 'sao không tím' và mở rộng sang hoàng hôn. Trừ 2 vì đơn giản hoá: không nói tán xạ tăng rất nhanh khi bước sóng ngắn lại (luật mũ 4), 'mắt nhạy với xanh hơn' nói gọn.
+    - Hình ảnh 17/20: phẳng, nét tròn nhất quán, bảng quang phổ làm sóng và lăng kính đúng màu thật, Khỉ 3 lần đúng điểm nhấn, chữ trên tấm nền. Trừ 3 vì vài khung sơ đồ nền xanh đậm khá trống (S03-02-a, S05-01-a trước khi icon thứ hai vào ở 48,4 s) và nhãn 48 px ở S04-01-a sát ngưỡng đọc.
+    - Âm thanh 16/20: giọng AI sạch, đồng nhất (lệch cao độ 1,9 nửa cung), −14 LUFS, 7 SFX đúng lúc. Trừ 4 vì SFX tổng hợp đơn giản và nhỏ, không nhạc nền nên khô.
+    - Nhịp độ 17/20: có tiếng whoosh móc ở khung 0, đoạn tĩnh dài nhất 3,5 s, nghỉ 0,6–1,0 s giữa câu. Trừ 3 vì lời đầu vào lúc 1,0 s (sau ảnh bìa) và đoạn địa cầu 37,5–41,0 s hơi đứng.
+    - Hoàn thiện 18/20: vùng an toàn 3 nền tảng, phụ đề ngắt theo hơi thật, nhãn AI, master trùng byte bản mix. Trừ 2 vì chưa có ảnh bìa và chữ đăng (Tool 11).
+    3 việc nên cải thiện nhất: (1) sơ đồ dùng thêm chuyển động lớp (tia chiều 'chảy', chấm xanh rơi theo thời gian) để đoạn 37–41 s không đứng; (2) lấp khoảng trống các khung nền xanh đậm bằng cảnh hoặc chi tiết phụ; (3) nâng mức SFX hoặc thêm lớp nhạc rất nhẹ (chủ dự án quyết)."
+  fix: ""

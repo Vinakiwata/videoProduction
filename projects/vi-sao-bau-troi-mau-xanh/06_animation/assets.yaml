@@ -1,0 +1,319 @@
+assets:
+- id: A-TROI-DONG-CO
+  file: assets/A-TROI-DONG-CO.svg
+  kind: scene
+  description: 'Phong cảnh trưa nắng khung dọc: bầu trời trong xanh chiếm 62% phía trên, xanh đậm ở đỉnh nhạt dần về chân trời, vài đám mây trắng mỏng ở góc phải, dãy đồi xa xanh thẫm ở đường chân trời
+    (62% chiều cao), đồng cỏ xanh tươi phía dưới có vài bụi cây và hai cây tán tròn bên trái; không có Mặt Trời (Mặt Trời là asset riêng)'
+  layers:
+  - sky
+  - clouds
+  - hills
+  - meadow
+  - trees
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 2
+    ax: 6
+    period_s: 6
+- id: A-HOANG-HON
+  file: assets/A-HOANG-HON.svg
+  kind: scene
+  description: 'Hoàng hôn trên biển khung dọc: trời trên cùng xanh sẫm chuyển dần sang cam rực rồi vàng nhạt sát chân trời ở 55% chiều cao, Mặt Trời tròn vàng nhạt nửa chìm trên mặt biển, biển xanh đậm
+    có vệt sáng cam phản chiếu dài từ Mặt Trời xuống, dải bãi cát vàng ở 12% dưới cùng'
+  layers:
+  - sky
+  - clouds
+  - sun
+  - sea
+  - glint
+  - beach
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glint
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.6
+- id: A-MAT-TROI
+  file: assets/A-MAT-TROI.svg
+  kind: illustration
+  description: Mặt Trời tròn vàng với lõi trắng sáng và 10 tia ngắn bo tròn — trông gần như trắng ở giữa để gợi "ánh nắng trắng"
+  layers:
+  - rays
+  - core
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TIA-NANG
+  file: assets/A-TIA-NANG.svg
+  kind: diagram
+  description: Ba tia nắng trắng thẳng, mờ dần, chiếu chéo từ góc trên trái xuống dưới phải (từ Mặt Trời xuống đồng cỏ)
+  layers:
+  - beams
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DAU-HOI
+  file: assets/A-DAU-HOI.svg
+  kind: icon
+  description: Dấu chấm hỏi lớn bo tròn màu vàng có viền trắng mảnh
+  layers:
+  - mark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-LANG-KINH
+  file: assets/A-LANG-KINH.svg
+  kind: diagram
+  description: Lăng kính tam giác trong suốt viền trắng ở giữa; một tia sáng trắng đi từ trên xuống đâm vào cạnh trái lăng kính, ló ra phía dưới thành dải xoè 7 màu cầu vồng (đỏ ở trên cùng của dải, tím
+    ở dưới cùng) toả xuống phía dưới khung
+  layers:
+  - beam
+  - spectrum
+  - prism
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-SONG-DO
+  file: assets/A-SONG-DO.svg
+  kind: diagram
+  description: 'Sóng hình sin màu đỏ nét dày bo tròn chạy ngang, bước sóng DÀI: chỉ 2 chu kỳ trên toàn chiều rộng; hai vạch trắng nhỏ đánh dấu khoảng cách giữa hai đỉnh'
+  layers:
+  - wave
+  - marks
+  - crest
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: crest
+    recipe: along
+    path: flow
+    spacing: 206
+    period_s: 2.4
+    r: 9
+    fade: 0.4
+    opacity: 0.95
+- id: A-SONG-XANH
+  file: assets/A-SONG-XANH.svg
+  kind: diagram
+  description: 'Hai sóng hình sin chạy ngang sát nhau, bước sóng NGẮN: sóng xanh lam 7 chu kỳ ở trên, sóng tím 8 chu kỳ mảnh hơn ở dưới; cùng chiều rộng với sóng đỏ để so sánh'
+  layers:
+  - waves
+  - crest
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: crest
+    recipe: along
+    path: flow
+    spacing: 120
+    period_s: 1.4
+    r: 7
+    fade: 0.4
+    opacity: 0.95
+- id: A-PHAN-TU
+  file: assets/A-PHAN-TU.svg
+  kind: diagram
+  description: 'Khoảng 40 phân tử khí nhỏ lơ lửng rải đều: mỗi phân tử là hai chấm tròn trắng dính nhau (kiểu N2, O2), kích thước khác nhau chút ít, một số mờ hơn ở xa'
+  layers:
+  - molecules
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TAN-XA
+  file: assets/A-TAN-XA.svg
+  kind: diagram
+  description: 'Tán xạ: một tia sáng trắng từ góc trên trái đi vào một phân tử trắng lớn ở giữa; từ phân tử toả ra 12 mũi tên theo mọi hướng (đều quanh 360 độ) — 8 mũi xanh lam dài và đậm, 4 mũi đỏ và vàng
+    ngắn, mảnh (mọi màu đều bị tán xạ nhưng xanh mạnh hơn nhiều)'
+  layers:
+  - beam
+  - arrows
+  - molecule
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 1.4
+- id: A-XANH-TOE
+  file: assets/A-XANH-TOE.svg
+  kind: diagram
+  description: Tia xanh lam đi từ trên trái vào đám phân tử rồi vỡ ra thành nhiều mũi tên xanh nhỏ bắn tung toé khắp các hướng
+  layers:
+  - beam
+  - splash
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TIA-DO
+  file: assets/A-TIA-DO.svg
+  kind: diagram
+  description: Tia đỏ thẳng, đi từ trên trái xuống dưới phải xuyên qua đám phân tử gần như không đổi hướng, đầu mũi tên đỏ ở cuối
+  layers:
+  - beam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MUI-TEN-XANH
+  file: assets/A-MUI-TEN-XANH.svg
+  kind: diagram
+  description: 12 mũi tên xanh lam mảnh từ khắp bầu trời (trên, trái, phải) cùng hội tụ về một điểm ở giữa phía dưới (mắt người xem / Khỉ)
+  layers:
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-COT-SO-SANH
+  file: assets/A-COT-SO-SANH.svg
+  kind: diagram
+  description: 'Biểu đồ hai cột bo góc: cột xanh lam cao (lượng ánh xanh trong nắng) và cột tím thấp hơn hẳn (lượng ánh tím), đứng trên một đường nền trắng; không có chữ trong hình'
+  layers:
+  - bars
+  - base
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MAT
+  file: assets/A-MAT.svg
+  kind: icon
+  description: 'Con mắt cách điệu phẳng: lòng trắng, mống mắt xanh dương, con ngươi xanh đậm, hai tia sáng xanh nhỏ đi vào mắt'
+  layers:
+  - rays
+  - eye
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-QUYEN
+  file: assets/A-KHI-QUYEN.svg
+  kind: diagram
+  description: 'Mặt cắt Trái Đất nhìn từ vũ trụ: cung tròn Trái Đất lớn chiếm nửa dưới (đất xanh lá, biển xanh dương), lớp khí quyển là vành trắng mờ dày đều ôm quanh; một chấm vàng nhỏ (người quan sát)
+    ở đỉnh cung, đúng giữa chiều ngang và ở 20% chiều cao của hình — mọi tia nắng ở S04-02/S04-03 kết thúc tại chấm này'
+  layers:
+  - atmosphere
+  - earth
+  - observer
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TIA-TRUA
+  file: assets/A-TIA-TRUA.svg
+  kind: diagram
+  description: 'Tia nắng buổi trưa: tia trắng ngắn thẳng đứng từ Mặt Trời nhỏ trên cao đi xuyên lớp khí quyển mỏng xuống chấm người quan sát'
+  layers:
+  - beam
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TIA-CHIEU
+  file: assets/A-TIA-CHIEU.svg
+  kind: diagram
+  description: 'Tia nắng hoàng hôn: tia dài đi xiên gần như nằm ngang từ Mặt Trời thấp bên trái, xuyên qua lớp khí quyển dày tới chấm người quan sát; đầu tia trắng, càng đi càng ngả vàng, cam rồi đỏ'
+  layers:
+  - beam
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-XANH-RUNG
+  file: assets/A-XANH-RUNG.svg
+  kind: diagram
+  description: Các chấm xanh lam nhỏ rơi rụng dần khỏi tia nắng hoàng hôn dọc đường đi (dày ở đầu tia, thưa dần về cuối), bay toả ra hai bên
+  layers:
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-ICON-NGAY
+  file: assets/A-ICON-NGAY.svg
+  kind: icon
+  description: 'Ô vuông bo góc: trời xanh dương với Mặt Trời vàng tròn ở giữa — biểu tượng ban ngày'
+  layers:
+  - tile
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-ICON-CHIEU
+  file: assets/A-ICON-CHIEU.svg
+  kind: icon
+  description: 'Ô vuông bo góc: trời cam với nửa Mặt Trời vàng chìm xuống mặt biển xanh đậm — biểu tượng hoàng hôn'
+  layers:
+  - tile
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NUT-DANG-KY
+  file: assets/A-NUT-DANG-KY.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "ĐĂNG KÝ" màu tối đậm ở giữa, tự thiết kế — không dùng logo YouTube
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc, có dấu hỏi xanh — nêu câu hỏi mở đầu
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui giơ tay — lúc lộ đáp án bầu trời xanh
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên, dấu chấm than cam — câu hỏi bất ngờ "ánh tím còn tán xạ mạnh hơn"
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

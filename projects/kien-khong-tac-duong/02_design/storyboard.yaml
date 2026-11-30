@@ -1,0 +1,1932 @@
+meta:
+  title: Vì sao kiến không bao giờ tắc đường, nhưng chúng ta thì có?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật (kind scene) — phố giờ tan tầm, mặt đất có đường kiến — bằng màu tự nhiên; kiến, xe, sơ đồ, chữ, nút dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; xe vẽ chung chung, không logo hãng; không chân dung người thật; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+# Bài học áp ngay: mỗi khung một chuyển động lớn mang nghĩa (dòng kiến chạy liên tục, đèn phanh bật lần lượt, sóng đỏ chạy ngược, kiến lấp ổ gà); nền cảnh thật cho phần lớn khung để không trống nửa dưới.
+# Hàng xe A-HANG-XE (viewBox 300×1100, ô 34,20,22,45.4): 5 xe chạy lên, đuôi xe ở y 210/420/630/840/1050 → trong khung y 28,7 / 37,3 / 46,0 / 54,7 / 63,3 %, x 45 %; đèn phanh A-DEN-PHANH đặt đúng các điểm đó, to dần về phía sau.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung chia đôi: nửa trên mặt đất nâu vàng có lá khô, sỏi, cỏ, một con đường kiến uốn lượn với hai dòng kiến nâu đậm chạy đều thành hàng (rõ từng con);
+    nửa dưới con phố giờ tan tầm nhìn chéo: dãy nhà phố, hàng ô tô và xe máy đứng im kín đường, đèn phanh cam đỏ sáng rực; dải giữa có chữ vẽ trong hình bằng font Be Vietnam Pro 800:
+    ''VÌ SAO KIẾN'' trắng viền đậm và ''KHÔNG KẸT XE?!'' vàng cam khổng lồ viền đậm — không logo hãng xe'
+  colors:
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#5AA84C'
+  - '#3E9B4F'
+  - '#6F879E'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#4A98D6'
+- id: A-PHO-KET-XE
+  kind: scene
+  description: 'Con phố giờ tan tầm khung dọc nhìn từ trên cao chếch xuống: hai dãy nhà phố hai bên (mái, ban công, cây xanh), lòng đường xám kín ô tô và xe máy đứng im nhiều hàng, đèn
+    phanh cam nhấp nháy (lớp riêng); phía xa cuối đường trống trơn — không thấy tai nạn hay đèn đỏ'
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#5AA84C'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#7CC36A'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+- id: A-MAT-DAT
+  kind: scene
+  description: 'Mặt đất rừng nhìn từ trên xuống khung dọc: đất nâu vàng, lá khô to nhỏ, sỏi xám, vài cọng cỏ xanh và rễ cây; ánh nắng loang (lớp riêng lung linh nhẹ) — nền cho các cảnh
+    kiến'
+  colors:
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#5AA84C'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#8C8C94'
+  - '#B4B4BC'
+- id: A-DAU-HOI
+  kind: icon
+  description: Dấu hỏi vàng khổng lồ viền xanh đậm, lắc nhẹ (lớp riêng)
+  colors:
+  - '#FFC907'
+  - '#0B3D91'
+  - '#FFFFFF'
+- id: A-DUONG-KIEN
+  kind: diagram
+  description: 'Con đường kiến uốn lượn ngang khung nhìn từ trên: dải đất mòn sáng, hai dòng kiến nâu đậm ngược chiều chạy đều liên tục (lớp riêng trôi), một số con tha mồi cam'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-THE-UP
+  kind: icon
+  description: Thẻ bài úp màu xanh dương viền trắng, hoa văn chấm, dấu hỏi trắng ở giữa
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-THE-BI-MAT
+  kind: icon
+  description: Thẻ bài úp màu vàng viền trắng, dấu hỏi xanh đậm ở giữa, các ngôi sao lấp lánh quanh thẻ (lớp riêng) — bí quyết cuối khó tin
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-THE-1
+  kind: icon
+  description: Thẻ bài lật mặt trắng viền xanh, số '1' lớn xanh đậm (font kênh) và hình một con kiến nhỏ
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#5E270E'
+- id: A-THE-2
+  kind: icon
+  description: Thẻ bài lật mặt trắng viền xanh, số '2' lớn xanh đậm và hình ba vạch làn
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#5E270E'
+- id: A-THE-3
+  kind: icon
+  description: Thẻ bài lật mặt trắng viền xanh, số '3' lớn xanh đậm và hình đồng hồ cát nhỏ
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#5E270E'
+- id: A-THE-4
+  kind: icon
+  description: Thẻ bài lật mặt vàng viền trắng, số '4' lớn xanh đậm và hình con kiến nằm trong ổ gà
+  colors:
+  - '#FFC907'
+  - '#0B3D91'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-DUONG-DUA
+  kind: diagram
+  description: 'Đường đua tròn nhìn từ trên: vòng đường xám viền trắng trên nền cỏ xanh, 22 ô tô nhỏ nhiều màu cách đều chạy vòng (lớp xe quay đều)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#669F2D'
+- id: A-DUONG-DUA-TAC
+  kind: diagram
+  description: Cùng đường đua tròn, 22 xe dồn cục một đoạn, đèn phanh cam bật ở cụm xe (lớp riêng nhấp nháy), phần còn lại của vòng thưa trống; xe quay chậm
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-DUONG-DUA-EM
+  kind: diagram
+  description: Cùng đường đua tròn, xe cách đều trở lại, một xe màu xanh lá nổi bật chạy đều, quầng xanh quanh nó (lớp riêng), vệt sóng cam mờ dần (lớp riêng)
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#669F2D'
+  - '#FD8305'
+- id: A-BIEN-30
+  kind: icon
+  description: Biển báo tròn nền trắng viền cam đậm, số '30' xanh đậm (font kênh) và chữ nhỏ 'km/h'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-HANG-XE
+  kind: diagram
+  description: Đoạn đường thẳng đứng nhìn từ trên với 5 ô tô nhỏ nối đuôi nhau chạy lên (mui trắng, thân xanh), vạch kẻ giữa đường trắng; đuôi xe ở các mốc đã tính để đặt đèn phanh
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-DEN-PHANH
+  kind: icon
+  description: Quầng đèn phanh cam đỏ tròn phát sáng có tâm vàng (lớp quầng nhấp nháy)
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+- id: A-SONG-TAC
+  kind: diagram
+  description: Dải sóng cam đậm nhạt chạy ngược từ đầu hàng xe xuống cuối hàng (lớp trôi xuống), chồng khít ô A-HANG-XE
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+- id: A-BONG-MA
+  kind: icon
+  description: Bóng ma nhỏ dễ thương màu trắng có mắt tròn xanh đậm và má hồng cam, dập dềnh (lớp riêng)
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FD8305'
+- id: A-DONG-HO-BAM
+  kind: icon
+  description: Đồng hồ bấm giờ trắng, kim xanh đậm quay (lớp riêng), nút bấm vàng — 'chậm một nhịp'
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-KINH-LUP
+  kind: icon
+  description: Kính lúp lớn cán nâu, mắt kính trắng mờ có dấu hỏi vàng, quét qua lại như đi tìm thủ phạm (lớp riêng)
+  colors:
+  - '#FFFFFF'
+  - '#5E270E'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-DEN-DIEU-TIET
+  kind: diagram
+  description: 'Lối vào cao tốc nhìn từ trên: đường cao tốc dọc bên phải có xe chạy đều (lớp trôi), nhánh vào từ trái có hàng xe chờ, cột đèn điều tiết xanh/đỏ nhấp nháy (lớp riêng)
+    cho từng xe một nhập làn'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#669F2D'
+  - '#FD8305'
+- id: A-CAU-KIEN
+  kind: diagram
+  description: 'Sơ đồ dọc: tổ kiến (gò đất nâu, miệng tổ tối) ở trên, cây cầu gỗ hẹp đi xuống, miếng mồi vàng ở dưới; dòng kiến dày đặc hai chiều trên cầu (lớp trôi); camera quay phim
+    xanh đặt góc phải'
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+  - '#0078E0'
+  - '#FFFFFF'
+- id: A-THANH-MAT-DO
+  kind: diagram
+  description: 'Hai cột đo mật độ đứng cạnh nhau: cột trái (biểu tượng ô tô) đầy tới 40% màu cam với biển dừng tròn, cột phải (biểu tượng kiến) đầy tới 80% màu xanh lá với mũi tên đi;
+    vạch chia 20–40–60–80–100'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#669F2D'
+  - '#0B3D91'
+- id: A-KIEN-NOI-DUOI
+  kind: diagram
+  description: Hàng kiến nâu chạy nối đuôi đều nhau ngang khung (lớp trôi ngang), phía trên một mũi tên cam vượt lên bị gạch chéo
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-BA-LAN
+  kind: diagram
+  description: 'Đường kiến ba làn nhìn từ trên (dọc): hai làn ngoài kiến đi lên (lớp trôi lên), làn giữa kiến tha mồi cam đi xuống (lớp trôi xuống), mũi tên trắng chỉ hướng ở đầu mỗi
+    làn'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-KIEN-CHO
+  kind: diagram
+  description: Đoạn đường kiến đông đặc chạy chậm (lớp trôi chậm), bên lề vài con kiến đứng chờ với bong bóng ba chấm trắng (lớp riêng nhấp nháy)
+  colors:
+  - '#5E270E'
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-O-GA
+  kind: diagram
+  description: Đường kiến có một ổ gà tối giữa đường; dòng kiến tha mồi chạy ngang (lớp trôi) — vẽ để chồng khít với A-KIEN-LAP
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-KIEN-LAP
+  kind: illustration
+  description: Một con kiến nâu to nằm dang chân vừa khít trong ổ gà, lưng phẳng ngang mặt đường; chồng khít ô A-O-GA
+  colors:
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-BA-O-GA
+  kind: diagram
+  description: Ba ổ gà to, vừa, nhỏ trên đường; ba con kiến cỡ tương ứng nằm vừa khít từng lỗ; dòng kiến tha mồi chạy qua trên lưng (lớp trôi)
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-BIEU-DO-30
+  kind: diagram
+  description: 'Biểu đồ hai cột: cột ''có vá'' cao màu xanh lá có miếng mồi trên đỉnh, cột ''không vá'' thấp hơn khoảng 30% màu cam, mũi tên đi xuống'
+  colors:
+  - '#669F2D'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-HAI-XE
+  kind: diagram
+  description: Hai xe máy giản lược nhìn từ trên nối nhau trên làn đường, thước đo khoảng cách vàng ở giữa (lớp nhấp nháy); góc trên biểu tượng phanh gấp (vệt trượt) bị gạch cam
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — kiến gần như không tắc; kiến lấp ổ gà bằng thân mình
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui giơ tay — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: vì sao kiến không kẹt xe?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Ảnh bìa: tranh chia đôi vẽ sẵn chữ — trên đường kiến chạy đều, dưới phố kẹt cứng đèn phanh; chữ ''VÌ SAO KIẾN'' / ''KHÔNG KẸT XE?!'' ở dải giữa; Khỉ thắc mắc, logo kênh góc
+    trái dưới. Tĩnh, đủ ngay khung 0.'
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Kẹt xe mà không có tai nạn hay đèn đỏ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHO-KET-XE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    text: kẹt xe… không lý do?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-DAU-HOI
+    box:
+      x: 58
+      y: 22
+      w: 22
+      h: 19.8
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e2
+    event: enter
+  notes: Phố kẹt cứng, đèn phanh nhấp nháy, cuối đường trống trơn; dấu hỏi bật đúng 'chẳng thấy tai nạn'.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Kiến chen chúc mà gần như không tắc
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-DUONG-KIEN
+    box:
+      x: 0
+      y: 20
+      w: 100
+      h: 41.97
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e3
+    text: 'kiến: gần như không tắc'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 64
+      w: 48
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 62
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.75
+      dur_s: 0.4
+      ease: back_out
+  notes: Hai dòng kiến ngược chiều chạy đều không ngừng trên đường mòn; Khỉ ngạc nhiên đúng 'gần như không bao giờ tắc' (phản ứng 1).
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Bí mật ở luật chơi: bốn luật, luật cuối khó tin'
+  background: '#0B3D91'
+  focal: e5
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e6
+    text: 4 luật của kiến
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e2
+    asset: A-THE-UP
+    box:
+      x: 7
+      y: 30
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-THE-UP
+    box:
+      x: 27
+      y: 30
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-THE-UP
+    box:
+      x: 47
+      y: 30
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    asset: A-THE-BI-MAT
+    box:
+      x: 67
+      y: 30
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  - id: e7
+    text: 'luật cuối: khó tin!'
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 48
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+  notes: Bốn thẻ úp bật lần lượt; thẻ số 4 vàng lấp lánh sao đúng 'bí quyết cuối cùng'.
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thí nghiệm 2008: 22 xe chạy vòng tròn'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-DUONG-DUA
+    box: &id002
+      x: 6
+      y: 22
+      w: 78
+      h: 43.88
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.6
+      ease: back_out
+  - id: e3
+    text: 'Nhật Bản, 2008: 22 xe'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: Đường đua tròn nhìn từ trên, 22 xe cách đều quay vòng.
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 0.5
+  purpose: Không đèn, không ngã tư, đi đều 30 km/h
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-DUONG-DUA
+    box: *id002
+  - id: e3
+    asset: A-BIEN-30
+    box:
+      x: 62
+      y: 20
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: đi đều 30 km/h
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 66
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: Biển 30 bật ở góc đường đua đúng 'ba mươi ki lô mét một giờ'.
+- id: S02-02-b
+  segment: S02-02
+  span:
+  - 0.5
+  - 1
+  purpose: Vậy mà cả đoàn đứng khựng lại
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-DUONG-DUA-TAC
+    box: *id002
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.3
+  - id: e4
+    text: … vẫn đứng khựng!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 66
+      w: 76
+      h: 6
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  notes: Xe dồn cục một đoạn, đèn phanh cam nhấp nháy; phần còn lại vòng đua trống — tắc dù không có lý do.
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Phản ứng chậm một nhịp nên xe sau phanh mạnh hơn
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-HANG-XE
+    box:
+      x: 34
+      y: 20
+      w: 22
+      h: 45.4
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: chậm một nhịp
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.08
+      dur_s: 0.3
+  - id: e11
+    asset: A-DONG-HO-BAM
+    box:
+      x: 62
+      y: 24
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.12
+      dur_s: 0.4
+      ease: back_out
+  - id: e12
+    text: phanh mạnh hơn
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.55
+      dur_s: 0.3
+  - id: e4
+    asset: A-DEN-PHANH
+    box:
+      x: 42.5
+      y: 27.27
+      w: 5
+      h: 2.81
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    asset: A-DEN-PHANH
+    box:
+      x: 42.0
+      y: 35.64
+      w: 6
+      h: 3.38
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-DEN-PHANH
+    box:
+      x: 41.5
+      y: 44.03
+      w: 7
+      h: 3.94
+    enter:
+      anim: pop
+      at: 0.65
+      dur_s: 0.4
+      ease: back_out
+  - id: e7
+    asset: A-DEN-PHANH
+    box:
+      x: 41.0
+      y: 52.42
+      w: 8
+      h: 4.5
+    enter:
+      anim: pop
+      at: 0.75
+      dur_s: 0.4
+      ease: back_out
+  - id: e8
+    asset: A-DEN-PHANH
+    box:
+      x: 40.5
+      y: 60.8
+      w: 9
+      h: 5.06
+    enter:
+      anim: pop
+      at: 0.85
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: click
+    target: e4
+    event: enter
+  notes: Đèn phanh bật lần lượt từ xe đầu (trên) xuống xe cuối, mỗi đèn to hơn — cú phanh khuếch đại khi lan ra sau.
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Cú phanh lan ngược như sóng: tắc đường ma'
+  background: '#0B3D91'
+  focal: e9
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-HANG-XE
+    box:
+      x: 34
+      y: 20
+      w: 22
+      h: 45.4
+  - id: e4
+    asset: A-DEN-PHANH
+    box:
+      x: 42.5
+      y: 27.27
+      w: 5
+      h: 2.81
+  - id: e5
+    asset: A-DEN-PHANH
+    box:
+      x: 42.0
+      y: 35.64
+      w: 6
+      h: 3.38
+  - id: e6
+    asset: A-DEN-PHANH
+    box:
+      x: 41.5
+      y: 44.03
+      w: 7
+      h: 3.94
+  - id: e7
+    asset: A-DEN-PHANH
+    box:
+      x: 41.0
+      y: 52.42
+      w: 8
+      h: 4.5
+  - id: e8
+    asset: A-DEN-PHANH
+    box:
+      x: 40.5
+      y: 60.8
+      w: 9
+      h: 5.06
+  - id: e9
+    asset: A-SONG-TAC
+    box:
+      x: 34
+      y: 20
+      w: 22
+      h: 45.4
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e10
+    asset: A-BONG-MA
+    box:
+      x: 62
+      y: 36
+      w: 20
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.82
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.6
+  - id: e3
+    text: 'sóng ngược: 15 km/h'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e11
+    text: “tắc đường ma”
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.7
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e9
+    event: enter
+  notes: Sóng cam chạy ngược từ đầu hàng xuống cuối hàng; bóng ma nhỏ dễ thương bật ra đúng 'tắc đường ma'.
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: Giữ sóng tắc
+  background: '#0B3D91'
+  focal: e9
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-HANG-XE
+    box:
+      x: 34
+      y: 20
+      w: 22
+      h: 45.4
+  - id: e4
+    asset: A-DEN-PHANH
+    box:
+      x: 42.5
+      y: 27.27
+      w: 5
+      h: 2.81
+  - id: e5
+    asset: A-DEN-PHANH
+    box:
+      x: 42.0
+      y: 35.64
+      w: 6
+      h: 3.38
+  - id: e6
+    asset: A-DEN-PHANH
+    box:
+      x: 41.5
+      y: 44.03
+      w: 7
+      h: 3.94
+  - id: e7
+    asset: A-DEN-PHANH
+    box:
+      x: 41.0
+      y: 52.42
+      w: 8
+      h: 4.5
+  - id: e8
+    asset: A-DEN-PHANH
+    box:
+      x: 40.5
+      y: 60.8
+      w: 9
+      h: 5.06
+  - id: e9
+    asset: A-SONG-TAC
+    box:
+      x: 34
+      y: 20
+      w: 22
+      h: 45.4
+  - id: e10
+    asset: A-BONG-MA
+    box:
+      x: 62
+      y: 36
+      w: 20
+      h: 13.5
+    loop:
+      anim: bob
+      period_s: 1.6
+  - id: e3
+    text: 'sóng ngược: 15 km/h'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+  - id: e11
+    text: “tắc đường ma”
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+  notes: 'Đoạn lặng 0,6 giây: sóng vẫn chạy, bóng ma dập dềnh.'
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Không ai muốn tắc, chẳng ai có lỗi — cái tắc tự sinh ra
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHO-KET-XE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-KINH-LUP
+    box:
+      x: 24
+      y: 30
+      w: 36
+      h: 25.3
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: không ai có lỗi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e4
+    text: cái tắc tự sinh ra
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 60
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  notes: Kính lúp quét qua lại trên đoàn xe đi tìm thủ phạm mà không thấy ai — tắc đường ma không do một người.
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 0.4
+  purpose: Thí nghiệm với tới 25.000 con kiến qua cầu
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-CAU-KIEN
+    box:
+      x: 14
+      y: 20
+      w: 62
+      h: 52.31
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.6
+      ease: ease_out
+  - id: e3
+    text: 25.000 kiến qua cầu
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  notes: Tổ kiến trên, mồi dưới, cây cầu hẹp đầy kiến hai chiều chạy liên tục; camera quay phim ở góc.
+- id: S03-01-b
+  segment: S03-01
+  span:
+  - 0.4
+  - 1
+  purpose: Kiến vẫn chạy khi chiếm 80% mặt đường, gấp đôi người
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-THANH-MAT-DO
+    box:
+      x: 10
+      y: 22
+      w: 70
+      h: 39.38
+    enter:
+      anim: scale_in
+      at: 0.02
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: 'kiến: 80% vẫn chạy'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: gấp đôi con người
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 64
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  sfx:
+  - name: pop nhẹ
+    target: e3
+    event: enter
+  notes: Cột ô tô dừng ở 40% với biển dừng; cột kiến lên tới 80% với mũi tên đi.
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: 'Luật 1: không ích kỷ — không chen, không vượt'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-THE-1
+    box: &id003
+      x: 7
+      y: 20
+      w: 14
+      h: 11.03
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 1. không ích kỷ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 23
+      y: 20
+      w: 60
+      h: 11
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-KIEN-NOI-DUOI
+    box:
+      x: 6
+      y: 36
+      w: 78
+      h: 21.94
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+  notes: Thẻ 1 lật ra; hàng kiến nối đuôi chạy đều, mũi tên vượt bị gạch.
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: 'Luật 2: tự chia ba làn nhờ một quy tắc rẽ, không cần chỉ huy'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-THE-2
+    box:
+      x: 68
+      y: 26
+      w: 14
+      h: 11.03
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 2. tự chia 3 làn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-BA-LAN
+    box:
+      x: 8
+      y: 24
+      w: 56
+      h: 42
+    enter:
+      anim: scale_in
+      at: 0.22
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: không cần chỉ huy
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+  notes: Hai làn ngoài kiến đi ra (lên), làn giữa kiến tha mồi về (xuống) đúng lúc lời kể làn.
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 0.38
+  purpose: 'Luật 3: đông quá thì chờ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-THE-3
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 3. chờ khi đông
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 23
+      y: 20
+      w: 60
+      h: 11
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-KIEN-CHO
+    box:
+      x: 6
+      y: 36
+      w: 78
+      h: 27.42
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+  notes: Dòng kiến đông chạy chậm, vài con đứng chờ bên lề với bong bóng ba chấm.
+- id: S03-05-b
+  segment: S03-05
+  span:
+  - 0.38
+  - 1
+  purpose: Đèn điều tiết lối vào cao tốc làm y như vậy
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-DEN-DIEU-TIET
+    box:
+      x: 8
+      y: 22
+      w: 74
+      h: 41.62
+    enter:
+      anim: scale_in
+      at: 0.02
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: đèn điều tiết cao tốc
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: từng xe nhập làn
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 66
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  notes: Hàng xe chờ ở nhánh vào, đèn xanh cho từng xe nhập làn cao tốc đang chạy đều.
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Luật 4, khó tin nhất: kiến lấp ổ gà bằng thân mình'
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-THE-4
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.03
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: '4. lấp ổ gà
+
+      bằng thân mình!'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 23
+      y: 18
+      w: 60
+      h: 13
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-O-GA
+    box:
+      x: 6
+      y: 34
+      w: 78
+      h: 32.91
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e6
+    asset: A-KIEN-LAP
+    box:
+      x: 6
+      y: 34
+      w: 78
+      h: 32.91
+    enter:
+      anim: drop
+      at: 0.7
+      dur_s: 0.5
+      ease: back_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 62
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.85
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e6
+    event: enter
+  notes: Đóng vòng lặp ở S01-03. Con kiến rơi vào nằm vừa khít ổ gà đúng 'lấp kín bằng chính thân mình'; Khỉ ngạc nhiên (phản ứng 2).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 0.42
+  purpose: Kiến to lấp lỗ to, kiến nhỏ lấp lỗ nhỏ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-BA-O-GA
+    box:
+      x: 6
+      y: 26
+      w: 78
+      h: 21.94
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: vừa khít từng lỗ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: Ba ổ gà to nhỏ, ba con kiến cỡ tương ứng; dòng kiến tha mồi chạy qua trên lưng.
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.42
+  - 1
+  purpose: Thiếu vá, mồi về tổ có thể giảm tới 30%
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BIEU-DO-30
+    box:
+      x: 17
+      y: 22
+      w: 56
+      h: 26.25
+    enter:
+      anim: grow
+      at: 0.1
+      dur_s: 0.6
+      ease: ease_out
+  - id: e3
+    text: 'thiếu vá: mồi giảm 30%'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.08
+      dur_s: 0.3
+  notes: 'Hai cột mọc lên: có vá cao, không vá thấp hơn khoảng 30%.'
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Kiến không thông minh hơn ta: nhường một chút, cả đàn nhanh hơn'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    text: nhường một chút,
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-KIEN-NOI-DUOI
+    box:
+      x: 6
+      y: 26
+      w: 78
+      h: 21.94
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: cả đàn nhanh hơn
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 6
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e4
+    event: enter
+  notes: 'Đóng ý ''luật chơi, không phải trí khôn'' ở S01-03: dòng kiến chạy đều, không chen.'
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Với ta: giữ khoảng cách đều, đừng phanh gấp, đừng chen làn'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: giữ khoảng cách đều
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-XE
+    box:
+      x: 6
+      y: 26
+      w: 78
+      h: 27.42
+    enter:
+      anim: slide_up
+      at: 0.1
+      dur_s: 0.5
+      ease: ease_out
+  notes: Hai xe máy giữ khoảng cách đều, thước đo nhấp nháy; biểu tượng phanh gấp bị gạch.
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Một xe chạy đều làm sóng tắc tan dần
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-DUONG-DUA-EM
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.05
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: '1 xe chạy đều:
+
+      hết sóng tắc'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e4
+    text: bạn cũng làm được!
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 66
+      w: 76
+      h: 6
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e4
+    event: enter
+  notes: Vòng đua lại, xe xanh lá chạy đều, vệt sóng cam mờ dần; 'bạn cũng làm được!' đúng 'Bạn cũng có thể lái đều như thế'.
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Bạn chọn bí quyết nào? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-DAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: bạn chọn luật nào?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-THE-1
+    box:
+      x: 7
+      y: 24
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.08
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    asset: A-THE-2
+    box:
+      x: 27
+      y: 24
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.14
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-THE-3
+    box:
+      x: 47
+      y: 24
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    asset: A-THE-4
+    box:
+      x: 67
+      y: 24
+      w: 17
+      h: 13.4
+    enter:
+      anim: pop
+      at: 0.26
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 44
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 58
+      y: 46
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.66
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Bốn thẻ lật ngửa xếp hàng; bong bóng bình luận và Khỉ vui đúng 'Bình luận cho Khỉ biết nhé' (phản ứng 3).
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

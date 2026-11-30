@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: "thumbnail.jpg 1080×1920, 136 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi phóng lên xem: câu 'Vì sao / bầu trời / màu xanh?' ba dòng vàng trên tấm nền xanh đậm vẫn đọc được. Khỉ thắc mắc và dấu hỏi nhận ra được, nền trời xanh và đồng cỏ đúng chủ đề. Không câu view: video trả lời đúng câu hỏi trên ảnh bìa."
+  fix: ""
+PKG-C02:
+  verdict: pass
+  evidence: "Tiêu đề YouTube 'Vì sao bầu trời màu xanh mà hoàng hôn lại đỏ cam? 🌅' dài 52 ký tự (≤ 70). Mở đầu trùng câu hỏi ảnh bìa, có từ khoá người ta hay gõ ('vì sao bầu trời màu xanh', 'hoàng hôn đỏ'). Video có trả lời cả hai ý: đáp án ở 28,9 s, hoàng hôn ở 37–45 s. Chú thích TikTok/Reels móc tò mò, câu 'vì sao không phải màu tím' có trả lời ở 31,4 s. Không ghi 'xem hết', vì đáp án không nằm ở cuối. Hashtag YouTube 4, TikTok 4, Reels 3 (≤ 5), trúng chủ đề (#bautroi, #khoahoc) và kênh (#khikhampha); YouTube có #shorts."
+  fix: ""
+PKG-C03:
+  verdict: pass
+  evidence: "Đọc youtube.txt. Mô tả có câu móc trùng lời mở đầu, rồi tóm tắt đúng thứ tự video: nắng nhiều màu → sóng dài/ngắn → phân tử khí, tán xạ → sóng ngắn tán xạ mạnh nên trời xanh → tím mạnh hơn nhưng nắng ít tím, mắt nhạy xanh → hoàng hôn đi qua lớp khí dày, xanh bị tán xạ hết, còn đỏ cam. Kết bằng đúng lời kêu gọi trong video. Có đủ 4 nguồn kèm link (PKG-A06): NOAA SciJinks, NWS Flagstaff, Royal Museums Greenwich, NOAA SPC Corfidi; tên rút gọn ở TikTok/Reels không trùng nhau. Có ghi công font Be Vietnam Pro (OFL) và 'tiếng động, hình minh hoạ tự tạo'. Không chapters, không lỗi chính tả, không câu lặp."
+  fix: ""
+PKG-C04:
+  verdict: pass
+  evidence: "Cả 3 file chữ có dòng 'Giọng đọc tạo bằng AI (VieNeu-TTS).' (PKG-A04), đúng sự thật: voice_manifest engine recording, source vieneu-mac (VieNeu-TTS chạy trên máy chủ dự án). metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật 'AI use / Nội dung thay đổi hoặc tổng hợp' (YouTube), 'Nội dung do AI tạo' (TikTok), nhãn 'AI info' (Instagram), kèm căn cứ Luật 134/2025/QH15. Trên hình có thêm nhãn ở màn kết (FIN-C05)."
+  fix: ""
+PKG-C05:
+  verdict: na
+  evidence: "brief.is_advertising = false: video không nhắc sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false, UPLOAD.md ghi 'Quảng cáo trả phí: Không'."
+  fix: ""
+PKG-C07:
+  verdict: pass
+  evidence: "metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md bước 4 hướng dẫn chọn 'Không, nội dung này không dành cho trẻ em'. Văn phong nghiêm túc vừa phải, linh vật thân thiện nhưng nội dung là vật lý THPT, phù hợp quyết định này."
+  fix: ""

@@ -1,0 +1,40 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ xem bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm.
+
+    (1) Tách theo câu: 29 câu, mỗi câu 3 lượt tạo độc lập. Số đỉnh âm tiết (năng lượng dải 300–2500 Hz) từng lượt khớp nhau và khớp kịch bản (đã tính âm tiết của cách đọc): vd. S02-02_s1 15/15/15 trên 16, S05-03_s1 19/19/19 trên 22, S03-04_s1 9/9/9 trên 11, S06-02_s1 4/4/4 trên 4 (''Điều này cũng sai''), S04-05_s1 12/12/13 trên 13. Lệch nhiều nhất S02-04_s2 25/23/21 và S03-02_s1 22/25/26 (câu dài 27–28 âm tiết có số đọc).
+
+    (2) Đoạn đã chọn: tỉ lệ đỉnh/âm tiết 0,88–1,07 (tính trên lời gốc; S04-01 và S04-05 cao hơn đúng phần âm tiết thêm của ''phi la đen phi a'', ''bờ lách phờ rai đây''), cùng dải với các video chủ dự án đã nghe.
+
+    (3) Tổng 99,2 s so với ước tính 97,4 s (lệch 1,8 %).
+
+    Chủ dự án sẽ nghe lại ở bản cuối (điểm dừng 2).'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'meta.pronunciation có 4 mục, viết rời âm tiết đúng vần Việt: Black → ''bờ lách'', Friday → ''phờ rai đây'', Big → ''bích'', Philadelphia → ''phi la đen phi a''; doan_giong.json cho thấy đã áp đủ (vd. S04-01 ''…thành phố phi la đen phi a của Mỹ…'', S05-01 ''…đổi thành bích phờ rai đây, Thứ Sáu Lớn…''). Mọi số viết bằng chữ (''một nghìn chín trăm tám mươi mốt'', ''hai mươi bốn tháng chín năm một nghìn tám trăm sáu mươi chín'', ''bốn triệu đô la'', ''gần một trăm năm''). Không còn ký hiệu hay viết tắt.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 22 đoạn.
+
+    - Đỉnh −1,48…−1,88 dBFS, không mẫu chạm 0 dBFS: không méo.
+
+    - Đầu đoạn: 10 ms đầu ≤ −45 dBFS ở 19 đoạn; S03-03 (−42,6), S04-03 (−44,6), S07-01 (−43,2) là hơi thở nhẹ: soi năng lượng từng 10 ms thấy mức −42…−54 dB trong 70–80 ms rồi lời mới vào (−29 → −12 dB), nên chữ đầu không bị cắt. S01-02 và S05-01 (lặng đầu 0,0 s) có mức tăng dần −39 → −10 dB từ 10 ms: phụ âm ''Nh'', ''Ch'' vào trọn.
+
+    - Cuối đoạn: 10 ms cuối ≤ −40 dBFS, thấp hơn mức đoạn ≥ 24 dB.
+
+    - Toàn bài −16,4 LUFS, LRA 2,0 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 115,9–128 Hz, riêng S02-01 136,8 Hz (câu ngắn 10 âm tiết mở ý mới, cao hơn trung vị bài 121,7 Hz khoảng 2 nửa cung — nghe như nhấn giọng chuyển ý); độ lệch 2,87 nửa cung. Tốc độ 3,9–4,9 âm tiết/giây (tính trên lời gốc); S02-01 5,1 (đã chậm lại 0,99) và CTA S07-02 5,1 (đã chậm lại 0,92 lần, cùng kiểu CTA các video trước); S01-01 kéo nhanh 1,05 và S04-01 1,10 cho đều nhịp. Mọi đoạn chuẩn −16 LUFS, đỉnh −1,5 dBTP.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: khoảng lặng dài nhất trong đoạn 0,12–0,50 s, đúng chỗ dấu chấm/hỏi (vd. S01-02 0,48 s sau ''xui xẻo.'', S01-01 0,50 s ở dấu phẩy trước ''nghĩa là Thứ Sáu Đen'', S05-03 0,48 s, S03-04 0,44 s sau ''bốn triệu đô la vàng.''); đoạn một câu ngắn (S02-01, S07-02) lặng 0,02–0,06 s. Câu hỏi ''Sao một ngày mua sắm vui vẻ… như vậy?'' tách riêng. Câu ngắn ''Nghe rất hợp lý.'' và ''Điều này cũng sai.'' tách thành câu riêng nên có ngừng trước ý lật. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không mẫu giọng người thật nào.'
