@@ -1,0 +1,1707 @@
+meta:
+  title: Con tàu nặng 200.000 tấn bằng thép, sao không chìm?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật (kind scene) — biển khơi, mặt cắt dưới nước, cửa sông — bằng màu tự nhiên; tàu, mũi tên lực, sơ đồ, chữ, nút dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; tàu vẽ chung chung, không tên tàu, không logo hãng; không chân dung người thật; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+# Hai cảnh nước dùng chung mực nước: A-BIEN / A-CUA-SONG mặt biển y 56 % (tàu nhìn ngang A-TAU-HANG, viewBox 800×240, đường nước y 170 → ô y 46,68 h 13,16);
+# A-BIEN-MAT-CAT (nhìn ngang dưới nước) mặt nước y 34 %, đáy cát y 82 %: mặt cắt ngang tàu A-THAN-TAU viewBox 460×340, đường nước y 230 → ô y 21,07 h 19,12.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: trời xanh nhạt có mây, mặt biển xanh ở giữa với con tàu hàng khổng lồ chở đầy container cam vàng nổi trên mặt nước (nhìn ngang, không tên, không
+    logo); nửa dưới là mặt cắt dưới nước xanh đậm dần, một cây đinh thép xám nhỏ đang chìm xuống đáy cát với chuỗi bọt; dải trên có chữ vẽ trong hình bằng font Be Vietnam Pro 800: ''TÀU
+    200.000 TẤN'' trắng viền đậm và ''SAO KHÔNG CHÌM?!'' vàng cam khổng lồ viền đậm'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#0A2A66'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-BIEN
+  kind: scene
+  description: 'Biển khơi khung dọc nhìn ngang: trời xanh nhạt với vài đám mây trắng (lớp mây trôi nhẹ), đường chân trời, mặt biển xanh từ y 56 % xuống, sóng nhỏ lăn tăn (lớp lấp lánh),
+    vệt nắng trên nước'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#0A2A66'
+  - '#B4B4BC'
+  - '#F2D49B'
+- id: A-BIEN-MAT-CAT
+  kind: scene
+  description: 'Mặt cắt biển nhìn ngang như bể kính: dải trời xanh nhạt phía trên, mặt nước gợn sóng ở y 34 %, nước xanh đậm dần xuống sâu, đáy cát vàng có đá và rong ở y 82 %; bọt nhỏ
+    nổi lên (lớp riêng), tia sáng mờ dưới nước (lớp lấp lánh)'
+  colors:
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#0A2A66'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8C8C94'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#B4B4BC'
+- id: A-CUA-SONG
+  kind: scene
+  description: 'Cửa sông nhìn ngang khung dọc: trời xanh, đồi xanh và hàng cây hai bờ, dòng sông nước xanh nhạt đổ ra biển xanh đậm hơn; mặt nước ở y 56 % như cảnh biển; gợn sóng lấp
+    lánh (lớp riêng)'
+  colors:
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#F2D49B'
+  - '#B4B4BC'
+- id: A-COC-NUOC
+  kind: diagram
+  description: Cốc thuỷ tinh trong suốt viền trắng đựng nước xanh dương, mặt nước gợn; bọt nhỏ nổi lên (lớp riêng)
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-DINH
+  kind: icon
+  description: Cây đinh thép trắng xám nhìn ngang, mũ tròn ở trên, mũi nhọn ở dưới, viền xanh đậm
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-TAU-HANG
+  kind: illustration
+  description: 'Tàu hàng khổng lồ nhìn ngang (viewBox 800×240): thân xanh đậm, mũi nhọn bên phải, cabin trắng phía đuôi bên trái, các chồng container cam và vàng xếp kín boong; đường
+    nước ở y 170 — không tên tàu, không logo; lớp thân dập dềnh nhẹ'
+  colors:
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LUOI-MAY-BAY
+  kind: diagram
+  description: Tấm lưới 500 máy bay nhỏ màu trắng (20 cột × 25 hàng) trên nền xanh dương bo tròn, nhìn từ trên; lớp lấp lánh quét qua
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-TAU-XUYEN
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu như nhìn xuyên (viewBox 800×300): đường viền thân trắng, bên trong tô xanh đậm bí ẩn, dấu hỏi vàng lớn ở giữa lắc nhẹ (lớp riêng)'
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#0078E0'
+- id: A-TAU-KHOA
+  kind: icon
+  description: Biểu tượng con tàu nhỏ nghiêng chúi mũi trên sóng, bên cạnh ổ khoá vàng — điều sẽ mở ở cuối video; ổ khoá lắc nhẹ (lớp riêng)
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-THAN-TAU
+  kind: diagram
+  description: 'Mặt cắt ngang thân tàu hình chữ U (viewBox 460×340): vỏ thép xanh đậm viền trắng, bên trong rỗng màu xanh dương nhạt, ba chồng container cam trên boong; đường nước ở
+    y 230'
+  colors:
+  - '#0B3D91'
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+- id: A-NUOC-DAT
+  kind: diagram
+  description: Hai cụm mũi tên trắng chỉ ra hai bên từ mạn tàu ở mực nước, kèm hai gờ nước dâng nhẹ; khớp ô A-THAN-TAU (mạn tàu ở x 160 và 620 trong viewBox 780×200, mặt nước ở y 98);
+    lớp mũi tên dập dềnh ngang
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+- id: A-LUC-DAY
+  kind: diagram
+  description: Năm mũi tên vàng đậm chĩa lên đáy tàu, mũi tên giữa to nhất (viewBox 460×300, đầu mũi tên ở mép trên); lớp nhấp nháy
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CAN
+  kind: diagram
+  description: 'Cân hai đĩa (viewBox 600×400): trụ và đòn cân trắng nằm ngang cân bằng; đĩa trái là khối nước xanh dương hình đáy tàu, đĩa phải là mũi tên vàng chĩa lên; hai đĩa dập
+    dềnh nhẹ (lớp riêng)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-HAI-LUC
+  kind: diagram
+  description: 'Hai mũi tên lực thẳng đứng khớp ô A-THAN-TAU (viewBox 460×640): mũi tên cam từ trên chĩa xuống boong (sức nặng), mũi tên vàng từ dưới chĩa lên đáy (lực đẩy), dài bằng
+    nhau; lớp nhấp nháy'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-KHOI-NUOC
+  kind: diagram
+  description: 'Khối hộp nước biển vẽ phối cảnh (viewBox 500×400): mặt trên gợn sóng xanh dương, mặt bên xanh đậm, viền trắng; sóng lấp lánh (lớp riêng)'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFFFFF'
+- id: A-LUOI-BE-BOI
+  kind: diagram
+  description: 'Lưới 78 bể bơi nhỏ (6 cột × 13 hàng) nhìn từ trên: mỗi bể nền xanh dương viền trắng có các vạch làn; lớp lấp lánh mặt nước'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-KHOI-THEP
+  kind: illustration
+  description: 'Khối lập phương thép đặc phối cảnh (viewBox 300×300): mặt trên trắng, hai mặt bên xanh đậm và xanh dương, viền trắng'
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#0078E0'
+- id: A-TAU-KHOANG
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu (viewBox 800×300, cùng dáng A-TAU-XUYEN): vỏ thép chỉ là đường viền trắng mỏng, các vách ngăn trắng chia khoang, mọi khoang tô xanh dương nhạt (không
+    khí) với chấm sáng lấp lánh (lớp riêng)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-MAN-TAU
+  kind: diagram
+  description: 'Cận cảnh mạn tàu (viewBox 600×600): tấm thép xanh đậm có đinh tán, ký hiệu vạch tải trọng trắng — vòng tròn có gạch ngang ở giữa (y 330) và các vạch bậc thang bên phải'
+  colors:
+  - '#0B3D91'
+  - '#FFFFFF'
+  - '#0078E0'
+- id: A-MUC-NUOC
+  kind: diagram
+  description: Dải nước biển xanh dương có mép trên gợn sóng trắng (viewBox 600×271), chồng phần dưới ô A-MAN-TAU; mép trên dừng đúng vạch giữa vòng tròn; lớp sóng dập dềnh
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-TAU-NGAP
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu (viewBox 800×300, cùng dáng A-TAU-KHOANG): các khoang xanh nhạt là không khí; khoang mũi có lỗ thủng, nước xanh đậm tràn vào chiếm gần hết khoang
+    (lớp nước nhấp nháy), bọt khí trắng thoát lên (lớp bọt dập dềnh)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-16-KHOANG
+  kind: diagram
+  description: 'Tàu chở khách bốn ống khói nhìn ngang (viewBox 800×340, không tên): thân chia 16 khoang bằng 15 vách trắng, 4 khoang mũi tô nước xanh dương mà tàu vẫn nằm ngang trên
+    đường nước'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-16-KHOANG-CHUI
+  kind: diagram
+  description: 'Cùng tàu 16 khoang (viewBox 800×340): 5 khoang mũi ngập nước, mũi chúi xuống dưới đường nước, tảng băng trắng bên phải; nước nhấp nháy (lớp riêng); đường nước nét đứt
+    trùng mặt nước của cảnh'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-CHAU-NUOC
+  kind: diagram
+  description: 'Chậu nước nhìn ngang (viewBox 600×400): thành chậu trắng, nước xanh dương mặt nước ở y 120, đáy ở y 360; gợn sóng (lớp riêng)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-VIEN-GIAY-BAC
+  kind: icon
+  description: Viên giấy bạc vo chặt tròn, mặt nhàu trắng xám có nếp gấp xanh dương
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-THUYEN-GIAY-BAC
+  kind: illustration
+  description: Chiếc thuyền gấp bằng giấy bạc trắng có nếp gấp xanh dương (viewBox 300×150, đường nước ở y 100), lòng thuyền rộng để chở đồng xu
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+- id: A-DONG-XU
+  kind: icon
+  description: Đồng xu vàng tròn nhìn nghiêng có viền nâu, không mệnh giá, không quốc huy
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — tàu nặng bằng 500 máy bay mà vẫn nổi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái 'hay quá' — câu chốt nổi nhờ chiếm đủ nhiều nước
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui giơ tay — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: tàu 200.000 tấn sao không chìm?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Ảnh bìa: tranh vẽ sẵn chữ — tàu hàng khổng lồ nổi, cây đinh chìm dưới nước; Khỉ thắc mắc, logo kênh góc trái dưới. Tĩnh, đủ ngay khung 0.'
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Cây đinh thép chìm ngay
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-COC-NUOC
+    box:
+      x: 20
+      y: 22
+      w: 50
+      h: 37.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-DINH
+    box:
+      x: 41.25
+      y: 41.7
+      w: 7.5
+      h: 14.06
+    enter:
+      anim: drop
+      at: 0.3
+      dur_s: 0.5
+      ease: ease_in
+  - id: e4
+    text: 'đinh thép: chìm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: bubble
+    target: e3
+    event: enter
+  notes: Đinh rơi qua mặt nước, chạm đáy cốc đúng 'chìm ngay'; bọt nhỏ nổi lên trong cốc.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.42
+  purpose: Tàu thép nặng 200 nghìn tấn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TAU-HANG
+    box: &id002
+      x: 6
+      y: 46.68
+      w: 78
+      h: 13.16
+    enter:
+      anim: slide_left
+      at: 0.0
+      dur_s: 0.8
+      ease: ease_out
+    loop: &id003
+      anim: bob
+      period_s: 2.4
+  - id: e3
+    text: 200.000 tấn
+    style: title
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Tàu hàng trượt vào từ phải, nổi trên mặt biển; con số bật đúng 'hai trăm nghìn tấn'.
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.42
+  - 1
+  purpose: Bằng 500 máy bay 400 tấn mà vẫn nổi
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TAU-HANG
+    box: *id002
+    loop: *id003
+  - id: e3
+    asset: A-LUOI-MAY-BAY
+    box:
+      x: 19
+      y: 21
+      w: 52
+      h: 23.4
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    text: = 500 máy bay 400 tấn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e5
+    asset: A-KHI-NGAC-NHIEN
+    box: &id008
+      x: 58
+      y: 60
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+  notes: Lưới 500 máy bay bật ra trên tàu (phép so sánh nối video Máy bay 400 tấn); Khỉ ngạc nhiên đúng 'lại nổi bồng bềnh' (phản ứng 1).
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 0.5
+  purpose: Bí mật nằm bên trong thân tàu
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TAU-XUYEN
+    box: &id006
+      x: 6
+      y: 23.03
+      w: 78
+      h: 16.45
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e3
+    text: bí mật trong thân tàu
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+  notes: Thân tàu như nhìn xuyên, bên trong tối và dấu hỏi vàng lắc nhẹ — chưa lộ đáp án (không khí, S03-04).
+- id: S01-03-b
+  segment: S01-03
+  span:
+  - 0.5
+  - 1
+  purpose: 'Hứa: cuối video là lý do tàu vẫn chìm được'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-TAU-KHOA
+    box:
+      x: 20
+      y: 24
+      w: 50
+      h: 28.13
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'cuối video:
+
+      khi nào chìm?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id007
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  notes: Tàu nghiêng có ổ khoá — lời hứa giữ người xem tới S05.
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Tàu hạ xuống phải đẩy nước dạt sang hai bên
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-THAN-TAU
+    box: &id004
+      x: 22
+      y: 21.07
+      w: 46
+      h: 19.12
+    enter:
+      anim: slide_down
+      at: 0.0
+      dur_s: 0.7
+      ease: ease_out
+  - id: e3
+    asset: A-NUOC-DAT
+    box:
+      x: 6
+      y: 28.5
+      w: 78
+      h: 11.25
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  - id: e4
+    text: tàu chiếm chỗ của nước
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Mặt cắt ngang thân tàu hạ xuống nước; mũi tên trắng đẩy nước dạt hai bên đúng 'đẩy nước dạt sang hai bên'.
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Nước bị chen chỗ đẩy ngược lên đáy tàu
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-THAN-TAU
+    box: *id004
+  - id: e3
+    asset: A-LUC-DAY
+    box: &id005
+      x: 22
+      y: 39.5
+      w: 46
+      h: 16.88
+    enter:
+      anim: grow
+      at: 0.2
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: nước đẩy ngược lên
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  notes: Năm mũi tên vàng mọc từ dưới lên chạm đáy tàu.
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Ác-si-mét: lực đẩy bằng sức nặng phần nước bị chiếm chỗ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e5
+    text: Ác-si-mét tìm ra
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-CAN
+    box:
+      x: 7
+      y: 22
+      w: 76
+      h: 28.5
+    enter:
+      anim: scale_in
+      at: 0.35
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: 'nước bị
+
+      chiếm chỗ'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 52
+      w: 36
+      h: 7.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  - id: e4
+    text: lực đẩy
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 48
+      y: 52
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.6
+      dur_s: 0.3
+  sfx:
+  - name: pop nhẹ
+    target: e2
+    event: enter
+  notes: Cân bật đúng 'lực đẩy ấy bằng đúng'; đĩa trái khối nước hình đáy tàu, đĩa phải mũi tên lực đẩy, hai bên cân bằng.
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 0.47
+  purpose: Chìm càng sâu, chiếm càng nhiều nước, lực đẩy càng lớn
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-THAN-TAU
+    box: *id004
+    enter:
+      anim: slide_down
+      at: 0.0
+      dur_s: 1.6
+      ease: ease_out
+  - id: e3
+    asset: A-LUC-DAY
+    box: *id005
+    enter:
+      anim: grow
+      at: 0.35
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    text: 'sâu hơn: đẩy mạnh hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  notes: Tàu hạ chậm từng chút; mũi tên lực đẩy mọc dần theo độ sâu.
+- id: S02-04-b
+  segment: S02-04
+  span:
+  - 0.47
+  - 1
+  purpose: Lực đẩy bằng sức nặng thì tàu dừng lại và nổi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-THAN-TAU
+    box: *id004
+    loop: *id003
+  - id: e2
+    asset: A-HAI-LUC
+    box:
+      x: 22
+      y: 14
+      w: 46
+      h: 36
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: sức nặng
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 54
+      y: 14.5
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: lực đẩy
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 54
+      y: 46.5
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e6
+    text: 'bằng nhau: tàu nổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 64
+      w: 76
+      h: 6
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: click
+    target: e6
+    event: enter
+  notes: 'Hai mũi tên dài bằng nhau: cam chĩa xuống (sức nặng), vàng chĩa lên (lực đẩy); tàu dập dềnh nhẹ; ''bằng nhau: tàu nổi'' đúng ''tàu dừng lại và nổi''.'
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Tàu 200 nghìn tấn phải chiếm 195 nghìn mét khối nước
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    text: 200.000 tấn chiếm chỗ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHOI-NUOC
+    box:
+      x: 17
+      y: 22
+      w: 56
+      h: 25.2
+    enter:
+      anim: scale_in
+      at: 0.15
+      dur_s: 0.5
+      ease: back_out
+  - id: e3
+    text: 195.000 m³
+    style: title
+    font_px: 96
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 50
+      w: 76
+      h: 7.8
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    text: 78 bể bơi Olympic
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 60
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.88
+      dur_s: 0.3
+  notes: Con số bật đúng 'một trăm chín mươi lăm nghìn'; dòng '78 bể bơi Olympic' hiện ở cuối câu và nối sang S03-02.
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Bằng 78 bể bơi Olympic
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-LUOI-BE-BOI
+    box:
+      x: 17
+      y: 17
+      w: 56
+      h: 36.34
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  - id: e5
+    text: 78 bể bơi Olympic
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 60
+      w: 76
+      h: 5.2
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+  notes: Lưới 78 bể bơi bật ra, mặt nước lấp lánh.
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Khối thép đặc cạnh 29 m chiếm quá ít nước nên chìm
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-THAN-TAU
+    box:
+      x: 8
+      y: 23.88
+      w: 36
+      h: 14.97
+    loop: *id003
+  - id: e3
+    asset: A-KHOI-THEP
+    box:
+      x: 56
+      y: 27.8
+      w: 22
+      h: 12.375
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    exit:
+      anim: fade
+      at: 0.7
+      dur_s: 0.15
+  - id: e4
+    asset: A-KHOI-THEP
+    box:
+      x: 56
+      y: 69
+      w: 22
+      h: 12.375
+    enter:
+      anim: drop
+      at: 0.7
+      dur_s: 0.6
+      ease: ease_in
+  - id: e5
+    text: 'thép đặc: cạnh 29 m'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  sfx:
+  - name: bubble
+    target: e4
+    event: enter
+  notes: 'Cùng sức nặng: tàu rỗng bên trái nổi; khối thép đặc bên phải hiện ở mặt nước rồi chìm thẳng xuống đáy cát đúng ''nên chìm''.'
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Thân tàu rỗng, phần lớn là không khí
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TAU-KHOANG
+    box: *id006
+    enter:
+      anim: wipe
+      at: 0.05
+      dur_s: 0.8
+      ease: ease_out
+  - id: e3
+    text: phần lớn là không khí
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e4
+    text: 'trung bình:
+
+      nhẹ hơn nước'
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.47
+      dur_s: 0.3
+  notes: 'Mở đáp án hứa ở S01-03: cùng dáng thân tàu nhưng nay thấy rõ khoang không khí xanh nhạt chiếm gần hết, vỏ thép chỉ là viền mỏng.'
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: Nổi không phải vì nhẹ, mà vì chiếm đủ nhiều nước
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TAU-HANG
+    box: *id002
+    loop: *id003
+  - id: e3
+    text: 'nổi nhờ chiếm
+
+      đủ nhiều nước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id007
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-THICH-LAM
+    box: *id008
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Câu chốt; Khỉ giơ ngón cái (phản ứng 2).
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Vạch tải trọng: chất hàng tới vạch là dừng'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e5
+    text: vạch tải trọng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAN-TAU
+    box:
+      x: 15
+      y: 22
+      w: 60
+      h: 33.75
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e3
+    asset: A-MUC-NUOC
+    box:
+      x: 15
+      y: 40.5
+      w: 60
+      h: 15.24
+    enter:
+      anim: slide_up
+      at: 0.45
+      dur_s: 1.2
+      ease: ease_out
+  - id: e4
+    text: 'tới vạch: dừng'
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 60
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.55
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e4
+    event: enter
+  notes: Mạn tàu có vòng tròn vạch tải trọng; nước dâng dần tới đúng vạch giữa vòng tròn thì dừng.
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Vào nước ngọt, tàu chìm sâu hơn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    asset: A-TAU-HANG
+    box:
+      x: 6
+      y: 47.68
+      w: 78
+      h: 13.16
+    enter:
+      anim: slide_left
+      at: 0.0
+      dur_s: 1.2
+      ease: ease_out
+    loop: *id003
+  - id: e3
+    text: 'nước ngọt:
+
+      chìm sâu hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id007
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: Tàu đi vào cửa sông nước nhạt màu; ô tàu thấp hơn cảnh biển 1 % (ngập sâu hơn).
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Tàu chìm khi nước tràn vào chiếm chỗ không khí
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    text: khi nào chìm?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TAU-NGAP
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e4
+    text: 'nước chiếm chỗ
+
+      không khí'
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.47
+      dur_s: 0.3
+  sfx:
+  - name: bubble
+    target: e2
+    event: enter
+  notes: Khoang mũi thủng, nước xanh đậm tràn vào, bọt khí thoát lên đúng 'nước tràn vào'.
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Titanic chịu được 4 khoang ngập, băng làm thủng ít nhất 5
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-MAT-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e4
+    text: '16 khoang, chịu được 4
+
+      thủng 5 khoang: chìm'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box: *id007
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-16-KHOANG
+    box:
+      x: 6
+      y: 20.83
+      w: 78
+      h: 18.65
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+    exit:
+      anim: fade
+      at: 0.62
+      dur_s: 0.3
+  - id: e3
+    asset: A-16-KHOANG-CHUI
+    box:
+      x: 6
+      y: 20.83
+      w: 78
+      h: 18.65
+    enter:
+      anim: fade
+      at: 0.62
+      dur_s: 0.4
+  sfx:
+  - name: click
+    target: e3
+    event: enter
+  notes: Bốn khoang mũi ngập tàu vẫn ngang; đúng 'Tảng băng làm thủng' chuyển sang năm khoang ngập, mũi chúi, có tảng băng.
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 0.37
+  purpose: Vo giấy bạc thật chặt thì chìm
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-CHAU-NUOC
+    box: &id009
+      x: 10
+      y: 28
+      w: 70
+      h: 26.25
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-VIEN-GIAY-BAC
+    box:
+      x: 40
+      y: 45.9
+      w: 10
+      h: 5.625
+    enter:
+      anim: drop
+      at: 0.45
+      dur_s: 0.6
+      ease: ease_in
+  - id: e4
+    text: 'vo chặt: chìm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: bubble
+    target: e3
+    event: enter
+  notes: Viên giấy bạc rơi chìm xuống đáy chậu đúng 'nó chìm'.
+- id: S05-03-b
+  segment: S05-03
+  span:
+  - 0.37
+  - 1
+  purpose: Gấp thành thuyền thì nổi và chở được đồng xu
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e5
+    asset: A-CHAU-NUOC
+    box: *id009
+  - id: e2
+    asset: A-THUYEN-GIAY-BAC
+    box: &id010
+      x: 30
+      y: 30.3
+      w: 30
+      h: 8.44
+    enter:
+      anim: drop
+      at: 0.05
+      dur_s: 0.5
+      ease: ease_out
+    loop: *id003
+  - id: e6
+    asset: A-DONG-XU
+    box: &id011
+      x: 36
+      y: 31.2
+      w: 6
+      h: 1.69
+    enter:
+      anim: drop
+      at: 0.6
+      dur_s: 0.35
+      ease: ease_in
+  - id: e7
+    asset: A-DONG-XU
+    box: &id012
+      x: 42
+      y: 30.6
+      w: 6
+      h: 1.69
+    enter:
+      anim: drop
+      at: 0.7
+      dur_s: 0.35
+      ease: ease_in
+  - id: e8
+    asset: A-DONG-XU
+    box: &id013
+      x: 48
+      y: 31.2
+      w: 6
+      h: 1.69
+    enter:
+      anim: drop
+      at: 0.8
+      dur_s: 0.35
+      ease: ease_in
+  - id: e4
+    text: 'gấp thuyền: nổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e6
+    event: enter
+  notes: Cùng miếng giấy bạc gấp thành thuyền nổi; ba đồng xu rơi vào lần lượt đúng 'còn chở được mấy đồng xu'.
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Thuyền của bạn chở được bao nhiêu đồng xu? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e5
+    asset: A-CHAU-NUOC
+    box: *id009
+  - id: e2
+    asset: A-THUYEN-GIAY-BAC
+    box: *id010
+    loop: *id003
+  - id: e9
+    asset: A-DONG-XU
+    box: *id011
+  - id: e10
+    asset: A-DONG-XU
+    box: *id012
+  - id: e11
+    asset: A-DONG-XU
+    box: *id013
+  - id: e7
+    text: chở được bao nhiêu xu?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 58
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id008
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Bong bóng bình luận và Khỉ vui đúng 'Bình luận cho Khỉ biết nhé' (phản ứng 3).
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
