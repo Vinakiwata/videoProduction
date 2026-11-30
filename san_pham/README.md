@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **7** video.
+Tổng cộng: **8** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="vi-sao-khong-nho-luc-be/thumbnail.jpg" width="60"> | **Vì sao bạn không nhớ gì về lúc mình còn là em bé?** (`vi-sao-khong-nho-luc-be`) | 112,4 giây | 87/100 | 12/12 | 2026-11-30 | [vi-sao-khong-nho-luc-be_goi_dang.zip](vi-sao-khong-nho-luc-be/vi-sao-khong-nho-luc-be_goi_dang.zip) (8,9 MB) |
 | <img src="tau-thep-khong-chim/thumbnail.jpg" width="60"> | **Con tàu nặng 200.000 tấn bằng thép, sao không chìm?** (`tau-thep-khong-chim`) | 133,7 giây | 87/100 | 12/12 | 2026-11-30 | [tau-thep-khong-chim_goi_dang.zip](tau-thep-khong-chim/tau-thep-khong-chim_goi_dang.zip) (16,3 MB) |
 | <img src="kien-khong-tac-duong/thumbnail.jpg" width="60"> | **Vì sao kiến không bao giờ tắc đường, nhưng chúng ta thì có?** (`kien-khong-tac-duong`) | 113,7 giây | 88/100 | 12/12 | 2026-11-30 | [kien-khong-tac-duong_goi_dang.zip](kien-khong-tac-duong/kien-khong-tac-duong_goi_dang.zip) (23,4 MB) |
 | <img src="spacex-trieu-ve-tinh-ai/thumbnail.jpg" width="60"> | **SpaceX được phép phóng 1 TRIỆU vệ tinh làm trung tâm dữ liệu AI** (`spacex-trieu-ve-tinh-ai`) | 113,4 giây | 89/100 | 12/12 | 2026-11-29 | [spacex-trieu-ve-tinh-ai_goi_dang.zip](spacex-trieu-ve-tinh-ai/spacex-trieu-ve-tinh-ai_goi_dang.zip) (13,6 MB) |
