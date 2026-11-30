@@ -203,7 +203,7 @@ b0, wl0, _ = liner(4)
 A["A-16-KHOANG"] = svg("0 0 800 340", g("ship", b0), g("line", wl0))
 b1, wl1, ice1 = liner(5, True, 7)
 A["A-16-KHOANG-CHUI"] = svg("0 0 800 340", g("ship", b1), g("line", wl1), g("ice", ice1),
-    g("water", f'<rect x="0" y="240" width="800" height="100" fill="{N}" fill-opacity="0.25"/>'))
+    g("water", *[f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{W}" stroke-width="3"/>' for x, y, r in ((690, 238, 6), (712, 222, 8), (668, 214, 5), (700, 200, 4))]))
 
 # ---------- chậu nước (600×400), viên giấy bạc, thuyền, đồng xu ----------
 A["A-CHAU-NUOC"] = svg("0 0 600 400", shadow(300, 390, 250, 10),
@@ -261,7 +261,7 @@ MOTION = {
     "A-KHOI-NUOC": [{"layer": "waves", "recipe": "bob", "amp": 2, "ax": 6, "period_s": 1.6}],
     "A-LUOI-BE-BOI": [{"layer": "shine", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 1.2}],
     "A-MUC-NUOC": [{"layer": "surf", "recipe": "bob", "amp": 2, "ax": 10, "period_s": 1.8}],
-    "A-16-KHOANG-CHUI": [{"layer": "water", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 1.4}],
+    "A-16-KHOANG-CHUI": [{"layer": "water", "recipe": "bob", "amp": 8, "ax": 2, "period_s": 1.2}],
     "A-CHAU-NUOC": [{"layer": "surf", "recipe": "bob", "amp": 2, "ax": 8, "period_s": 1.8}],
     "A-BINH-LUAN": [{"layer": "heart", "recipe": "twinkle", "lo": 0.5, "hi": 1, "period_s": 1.0}],
 }
