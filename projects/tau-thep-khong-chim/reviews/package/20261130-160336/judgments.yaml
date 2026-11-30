@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 182 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/t_th.png): ''TÀU 200.000 TẤN'' trắng và ''SAO KHÔNG CHÌM?!'' vàng trên dải xanh đậm viền vàng vẫn đọc rõ; tàu hàng đầy container nổi trên mặt biển, dưới nước cây đinh chìm với mũi tên vàng chỉ xuống — nghịch lý nhận ra ngay; Khỉ thắc mắc và logo ở góc. Tàu không tên, không logo hãng.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Con tàu nặng 200.000 tấn bằng thép, sao không chìm? 🚢' dài 53 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng câu hỏi 'TÀU 200.000 TẤN SAO KHÔNG CHÌM?!' của ảnh bìa; có từ khoá người ta gõ ('tàu', 'thép', 'không chìm'). Video trả lời tận gốc (áp suất theo độ sâu, Ác-si-mét, phép tính, thân rỗng) và thêm vì sao chia khoang; mô tả nói rõ 'chở đầy hàng, nặng hơn 200.000 tấn'.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem. Mô tả (bản làm sâu, rút gọn để cùng 20 nguồn vẫn ≤ 5000 ký tự — PKG-A03) mở bằng đúng câu móc của video, rồi tóm tắt đúng thứ tự: áp suất theo độ sâu, 16 tấn/m², lực đẩy, Ác-si-mét → 195.000 m³, 78 bể, khối thép 29 m, ''nổi không phải vì nhẹ'' → tàu quan tài, luật 150 năm trước, sức nổi dự trữ → vách kín nước như khay đá, thời Tống → Titanic thủng 5, nước tràn qua đỉnh vách, công ước → thí nghiệm → câu hỏi đồng xu → lời ''Theo dõi kênh…'' giống CTA. Mọi con số trùng lời đọc. 20 nguồn có link, tool tự nối; không câu lặp, không lỗi chính tả. tiktok.txt nối bí mật với Titanic đúng câu móc; reels.txt nêu cả câu hỏi chia khoang; hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts và #titanic.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả người thật hay ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  fix: ''
+  evidence: 'brief.is_advertising = false: video khoa học về lực đẩy Ác-si-mét; không nêu tên tàu, hãng tàu, hãng máy bay trong video hay chữ đăng (chỉ trong danh sách nguồn), không sản phẩm hay nhà tài trợ; tàu vẽ chung chung không logo. metadata paid_promotion: false.'
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, thí nghiệm giấy bạc an toàn; Titanic chỉ minh hoạ khoang ngập, không cảnh thương vong.'
+  fix: ''
