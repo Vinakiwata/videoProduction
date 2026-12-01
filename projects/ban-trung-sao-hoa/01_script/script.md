@@ -13,9 +13,9 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-00 | 🔇 im lặng |  | Ảnh bìa: Sao Hỏa lao đi có vệt tốc độ, tên lửa bay tới, bia ngắm; chữ 24 KM/GIÂY VẪN BẮN TRÚNG?; Khỉ thắc mắc |  | 1 |
-| 00:01.0 | S01-01 | 🎙️ giọng | Sao Hỏa lao quanh Mặt Trời hai mươi bốn ki lô mét mỗi giây. <sub>[SRC1]</sub> | Sao Hỏa chạy trên quỹ đạo quanh Mặt Trời, vệt tốc độ | whoosh | 3.1 |
-| 00:04.1 | S01-02 | 🎙️ giọng | Nhanh đến mức chưa đầy chín phút, nó đã băng qua bề rộng Trái Đất. <sub>[SRC1]</sub> | Sao Hỏa lướt ngang qua hình Trái Đất, đồng hồ 9 phút |  | 3.3 |
-| 00:07.4 | S01-03 | 🎙️ giọng | Vậy mà con người vẫn đưa tàu xuống đúng một hố rộng bốn mươi lăm ki lô mét trên đó. Làm sao bắn trúng? <sub>[SRC13, SRC7]</sub> | Bề mặt Sao Hỏa có hố, tàu tự hành; Khỉ ngạc nhiên |  | 5.3 |
+| 00:01.0 | S01-01 | 🎙️ giọng | Sao Hỏa lao quanh Mặt Trời hai mươi bốn ki lô mét mỗi giây. <sub>[SRC1]</sub> | Sao Hỏa chạy trên quỹ đạo quanh Mặt Trời, vệt tốc độ | whoosh | 3.2 |
+| 00:04.2 | S01-02 | 🎙️ giọng | Nhanh đến mức chưa đầy chín phút, nó đã băng qua bề rộng Trái Đất. <sub>[SRC1]</sub> | Sao Hỏa lướt ngang qua hình Trái Đất, đồng hồ 9 phút |  | 3.4 |
+| 00:07.6 | S01-03 | 🎙️ giọng | Vậy mà con người vẫn đưa tàu xuống đúng một hố rộng bốn mươi lăm ki lô mét trên đó. Làm sao bắn trúng? <sub>[SRC13, SRC7]</sub> | Bề mặt Sao Hỏa có hố, tàu tự hành; Khỉ ngạc nhiên |  | 5.4 |
 
 ## S02 · Bí mật 1: cùng chạy
 
@@ -23,12 +23,12 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:12.7 | S02-01 | 🎙️ giọng | Bí mật thứ nhất: chính chúng ta cũng đang chạy. | Số 1 bật lên; Trái Đất chạy trên quỹ đạo | pop | 2.2 |
-| 00:14.9 | S02-02 | 🎙️ giọng | Trái Đất lao quanh Mặt Trời gần ba mươi ki lô mét mỗi giây, còn nhanh hơn Sao Hỏa. <sub>[SRC1]</sub> | Hai hành tinh trên hai quỹ đạo, nhãn tốc độ |  | 4.2 |
-| 00:19.1 | S02-03 | 🎙️ giọng | Tên lửa đứng yên trên bệ phóng thật ra đã chạy cùng tốc độ đó. <sub>[SRC2, SRC3]</sub> | Tên lửa trên bệ phóng, phóng to ra thấy Trái Đất đang chạy |  | 3.3 |
-| 00:22.4 | S02-04 | 🎙️ giọng | Giống như trên xe khách đang chạy, bạn vẫn ném bóng cho bạn bên cạnh dễ dàng. | Trong xe khách, hai bạn nhỏ ném bóng cho nhau, cửa sổ cây lùi nhanh |  | 3.7 |
-| 00:26.1 | S02-05 | 🎙️ giọng | Nên tên lửa không phải đuổi Sao Hỏa từ con số không. Nó chỉ cần đẩy thêm một chút, rồi thả trôi. <sub>[SRC3, SRC2]</sub> | Tàu tách khỏi quỹ đạo Trái Đất, ngọn lửa ngắn rồi tắt, tàu trôi |  | 4.8 |
-| 00:30.9 | S02-06 | 🎙️ giọng | Nhanh hơn Trái Đất chừng ba ki lô mét mỗi giây là đủ để vươn ra tới quỹ đạo Sao Hỏa. <sub>[SRC14]</sub> | Thanh tốc độ: 30 km/giây cộng thêm một đoạn nhỏ 3 km/giây |  | 4.6 |
+| 00:13.0 | S02-01 | 🎙️ giọng | Bí mật thứ nhất: chính chúng ta cũng đang chạy. | Số 1 bật lên; Trái Đất chạy trên quỹ đạo | pop | 2.3 |
+| 00:15.3 | S02-02 | 🎙️ giọng | Trái Đất lao quanh Mặt Trời gần ba mươi ki lô mét mỗi giây, còn nhanh hơn Sao Hỏa. <sub>[SRC1]</sub> | Hai hành tinh trên hai quỹ đạo, nhãn tốc độ |  | 4.3 |
+| 00:19.6 | S02-03 | 🎙️ giọng | Tên lửa đứng yên trên bệ phóng thật ra đã chạy cùng tốc độ đó. <sub>[SRC2, SRC3]</sub> | Tên lửa trên bệ phóng, phóng to ra thấy Trái Đất đang chạy |  | 3.4 |
+| 00:23.0 | S02-04 | 🎙️ giọng | Giống như trên xe khách đang chạy, bạn vẫn ném bóng cho bạn bên cạnh dễ dàng. | Trong xe khách, hai bạn nhỏ ném bóng cho nhau, cửa sổ cây lùi nhanh |  | 3.8 |
+| 00:26.8 | S02-05 | 🎙️ giọng | Nên tên lửa không phải đuổi Sao Hỏa từ con số không. Nó chỉ cần đẩy thêm một chút, rồi thả trôi. <sub>[SRC3, SRC2]</sub> | Tàu tách khỏi quỹ đạo Trái Đất, ngọn lửa ngắn rồi tắt, tàu trôi |  | 4.9 |
+| 00:31.7 | S02-06 | 🎙️ giọng | Nhanh hơn Trái Đất chừng ba ki lô mét mỗi giây là đủ để vươn ra tới quỹ đạo Sao Hỏa. <sub>[SRC14]</sub> | Thanh tốc độ: 30 km/giây cộng thêm một đoạn nhỏ 3 km/giây |  | 4.7 |
 
 ## S03 · Bí mật 2: ngắm trước
 
@@ -36,13 +36,13 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:35.5 | S03-01 | 🎙️ giọng | Bí mật thứ hai: không ai ngắm vào chỗ Sao Hỏa đang đứng. <sub>[SRC9]</sub> | Số 2 bật; dấu gạch chéo lên Sao Hỏa hiện tại | pop | 2.9 |
-| 00:38.4 | S03-02 | 🎙️ giọng | Các kỹ sư ngắm vào chỗ Sao Hỏa sẽ tới, sau gần bảy tháng bay. <sub>[SRC4, SRC7]</sub> | Bóng mờ Sao Hỏa ở vị trí tương lai, đường ngắm nét đứt |  | 3.3 |
-| 00:41.7 | S03-03 | 🎙️ giọng | Như chuyền bóng cho bạn đang chạy: bạn ném vào khoảng trống phía trước. <sub>[SRC4]</sub> | Sân bóng, bạn nhỏ chuyền bóng vào khoảng trống trước mặt bạn đang chạy |  | 3.1 |
-| 00:44.8 | S03-04 | 🎙️ giọng | Nhiều người nghĩ tàu bay thẳng. Thật ra nó lượn nửa vòng elip quanh Mặt Trời, con đường tốn ít nhiên liệu nhất. <sub>[SRC5, SRC8]</sub> | Đường thẳng bị gạch, đường nửa elip vẽ dần từ Trái Đất tới Sao Hỏa |  | 5 |
-| 00:49.8 | S03-05 | 🎙️ giọng | Suốt chặng đường, tàu gần như tắt máy. Lực hút của Mặt Trời tự uốn cong đường bay. <sub>[SRC2, SRC16]</sub> | Tàu trôi dọc nửa elip, mũi tên lực hút chỉ về Mặt Trời |  | 4 |
-| 00:53.8 | S03-06 | 🎙️ giọng | Tàu Perseverance đã bay cong như thế suốt bốn trăm bảy mươi hai triệu ki lô mét, trong hai trăm lẻ ba ngày. <sub>[SRC7, SRC8]</sub> | Chấm tàu chạy dọc nửa elip, bộ đếm km và ngày |  | 5 |
-| 00:58.8 | S03-07 | 🎙️ giọng | Lúc phóng, Sao Hỏa phải đi trước Trái Đất chừng bốn mươi lăm độ. Cứ hai mươi sáu tháng mới có một lần như vậy. <sub>[SRC15, SRC6, SRC9]</sub> | Góc 45 độ giữa Trái Đất và Sao Hỏa; lịch 26 tháng |  | 5.5 |
+| 00:36.4 | S03-01 | 🎙️ giọng | Bí mật thứ hai: không ai ngắm vào chỗ Sao Hỏa đang đứng. <sub>[SRC9]</sub> | Số 2 bật; dấu gạch chéo lên Sao Hỏa hiện tại | pop | 2.9 |
+| 00:39.3 | S03-02 | 🎙️ giọng | Các kỹ sư ngắm vào chỗ Sao Hỏa sẽ tới, sau gần bảy tháng bay. <sub>[SRC4, SRC7]</sub> | Bóng mờ Sao Hỏa ở vị trí tương lai, đường ngắm nét đứt |  | 3.4 |
+| 00:42.7 | S03-03 | 🎙️ giọng | Như chuyền bóng cho bạn đang chạy: bạn ném vào khoảng trống phía trước. <sub>[SRC4]</sub> | Sân bóng, bạn nhỏ chuyền bóng vào khoảng trống trước mặt bạn đang chạy |  | 3.2 |
+| 00:45.9 | S03-04 | 🎙️ giọng | Nhiều người nghĩ tàu bay thẳng. Thật ra nó lượn nửa vòng elip quanh Mặt Trời, con đường tốn ít nhiên liệu nhất. <sub>[SRC5, SRC8]</sub> | Đường thẳng bị gạch, đường nửa elip vẽ dần từ Trái Đất tới Sao Hỏa |  | 5.2 |
+| 00:51.1 | S03-05 | 🎙️ giọng | Suốt chặng đường, tàu gần như tắt máy. Lực hút của Mặt Trời tự uốn cong đường bay. <sub>[SRC2, SRC16]</sub> | Tàu trôi dọc nửa elip, mũi tên lực hút chỉ về Mặt Trời |  | 4 |
+| 00:55.1 | S03-06 | 🎙️ giọng | Tàu Perseverance đã bay cong như thế suốt bốn trăm bảy mươi hai triệu ki lô mét, trong hai trăm lẻ ba ngày. <sub>[SRC7, SRC8]</sub> | Chấm tàu chạy dọc nửa elip, bộ đếm km và ngày |  | 5.2 |
+| 01:00.3 | S03-07 | 🎙️ giọng | Lúc phóng, Sao Hỏa phải đi trước Trái Đất chừng bốn mươi lăm độ. Cứ hai mươi sáu tháng mới có một lần như vậy. <sub>[SRC15, SRC6, SRC9]</sub> | Góc 45 độ giữa Trái Đất và Sao Hỏa; lịch 26 tháng |  | 5.6 |
 
 ## S04 · Bí mật 3: nắn đường
 
@@ -50,12 +50,12 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:04.3 | S04-01 | 🎙️ giọng | Bí mật thứ ba: bắn rồi vẫn còn sửa được. | Số 3 bật; ăng ten chảo lớn | pop | 2.2 |
-| 01:06.5 | S04-02 | 🎙️ giọng | Những ăng ten khổng lồ trên Trái Đất theo dõi tàu liên tục, đo xem nó lệch bao nhiêu. <sub>[SRC10]</sub> | Ăng ten chảo khổng lồ lúc chiều, sóng tín hiệu đi lên trời |  | 4.2 |
-| 01:10.7 | S04-03 | 🎙️ giọng | Ở nửa đường, tín hiệu từ tàu đã mất hơn hai phút mới về tới Trái Đất. <sub>[SRC8]</sub> | Sóng tín hiệu chạy từ tàu về ăng ten, đồng hồ hơn 2 phút |  | 3.7 |
-| 01:14.4 | S04-04 | 🎙️ giọng | Trên đường đi, tàu Perseverance chỉ đốt động cơ nhỏ ba lần để nắn lại đường bay. <sub>[SRC11]</sub> | Đường bay hơi lệch, ba chớp lửa nhỏ nắn về đường chuẩn | click | 3.7 |
-| 01:18.1 | S04-05 | 🎙️ giọng | Kết quả: sau gần nửa tỉ ki lô mét, vùng hạ cánh dự kiến chỉ rộng chừng tám ki lô mét. <sub>[SRC12, SRC7]</sub> | Elip hạ cánh vàng trên hố Sao Hỏa, nhãn 7,7 × 6,6 km; Khỉ thích lắm |  | 4.6 |
-| 01:22.7 | S04-06 | 🎙️ giọng | Và bất ngờ nhất: ở chặng cuối, chính Sao Hỏa chạy nhanh hơn tàu, nó đuổi kịp tàu từ phía sau. <sub>[SRC14, SRC5]</sub> | Tàu tới quỹ đạo Sao Hỏa, Sao Hỏa từ phía sau đuổi tới gặp đúng chỗ | pop | 4.6 |
+| 01:05.9 | S04-01 | 🎙️ giọng | Bí mật thứ ba: bắn rồi vẫn còn sửa được. | Số 3 bật; ăng ten chảo lớn | pop | 2.3 |
+| 01:08.2 | S04-02 | 🎙️ giọng | Những ăng ten khổng lồ trên Trái Đất theo dõi tàu liên tục, đo xem nó lệch bao nhiêu. <sub>[SRC10]</sub> | Ăng ten chảo khổng lồ lúc chiều, sóng tín hiệu đi lên trời |  | 4.3 |
+| 01:12.5 | S04-03 | 🎙️ giọng | Ở nửa đường, tín hiệu từ tàu đã mất hơn hai phút mới về tới Trái Đất. <sub>[SRC8]</sub> | Sóng tín hiệu chạy từ tàu về ăng ten, đồng hồ hơn 2 phút |  | 3.8 |
+| 01:16.3 | S04-04 | 🎙️ giọng | Trên đường đi, tàu Perseverance chỉ đốt động cơ nhỏ ba lần để nắn lại đường bay. <sub>[SRC11]</sub> | Đường bay hơi lệch, ba chớp lửa nhỏ nắn về đường chuẩn | click | 3.8 |
+| 01:20.1 | S04-05 | 🎙️ giọng | Kết quả: sau gần nửa tỉ ki lô mét, vùng hạ cánh dự kiến chỉ rộng chừng tám ki lô mét. <sub>[SRC12, SRC7]</sub> | Elip hạ cánh vàng trên hố Sao Hỏa, nhãn 7,7 × 6,6 km; Khỉ thích lắm |  | 4.7 |
+| 01:24.8 | S04-06 | 🎙️ giọng | Và bất ngờ nhất: ở chặng cuối, chính Sao Hỏa chạy nhanh hơn tàu, nó đuổi kịp tàu từ phía sau. <sub>[SRC14, SRC5]</sub> | Tàu tới quỹ đạo Sao Hỏa, Sao Hỏa từ phía sau đuổi tới gặp đúng chỗ | pop | 4.7 |
 
 ## S05 · Kết
 
@@ -63,11 +63,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:27.3 | S05-01 | 🎙️ giọng | Vậy bí quyết là: cùng chạy, ngắm trước, và nắn đường. | Ba thẻ 1 2 3 xếp dọc |  | 2.4 |
-| 01:29.7 | S05-02 | 🎙️ giọng | Nếu được gửi một món đồ lên Sao Hỏa, bạn sẽ gửi gì? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận cạnh Sao Hỏa; Khỉ vui | pop | 4.2 |
-| 01:33.9 | S05-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới | click | 3.3 |
+| 01:29.5 | S05-01 | 🎙️ giọng | Vậy bí quyết là: cùng chạy, ngắm trước, và nắn đường. | Ba thẻ 1 2 3 xếp dọc |  | 2.5 |
+| 01:32.0 | S05-02 | 🎙️ giọng | Nếu được gửi một món đồ lên Sao Hỏa, bạn sẽ gửi gì? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận cạnh Sao Hỏa; Khỉ vui | pop | 4.3 |
+| 01:36.3 | S05-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới | click | 3.4 |
 
-**Tổng thời lượng: 97.2 giây**
+**Tổng thời lượng: 99.7 giây**
 
 ## Nguồn
 
