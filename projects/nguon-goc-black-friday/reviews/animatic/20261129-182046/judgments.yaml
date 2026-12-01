@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: Xem animatic 97,4 s (ước tính) qua tờ khung (/tmp/bf/am.png, các mốc 3–95 s), đối chiếu timing.yaml. 25 khung, 0,6–6,4 s mỗi khung. Khung dài (S02-04 6,4 s; S07-01 5,8 s; S05-01 5,3 s; S01-02 và S03-02 5,1 s) đều có 3–8 lượt vào hoặc chuyển động lặp; không đoạn > 4 s đứng yên. Không có 3 phần tử dồn liên tiếp dưới 0,5 s trừ ba biểu tượng S04-04 cố ý bật lần lượt theo ba từ. Timeline sẽ thêm nhịp thở và đuôi, khoảng 108 s.
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được từ hình và nhãn: phố giảm giá ''Black Friday = Thứ Sáu Đen'' → mây đen, lịch đen ''Sao lại "đen"?'' → sổ sách ''lỗ = đỏ, lãi = đen'' → ''từ đỏ sang đen'' → dòng thời gian ''1961: đã có tên'' / ''1981: sổ sách'' → mây sét ''đen = tai hoạ'' → lịch cũ ''Thứ Sáu 24/9/1869'' → vàng, giá lên rồi sụp 163/133 → bản đồ ''Philadelphia'' → lịch tháng 11 ''ngày sau Lễ Tạ ơn'' → phố kẹt xe, chật người → cảnh sát và ba biểu tượng → lịch đen ''Black Friday = ngày tồi tệ'' → ''Big Friday'' bị gạch → sổ sách có nơ ''một câu chuyện đẹp hơn'' → lan khắp bản đồ, địa cầu → tin đồn bị gạch, ''1865 / 1960, cách nhau gần 100 năm'' → ''đen vì kẹt xe, không vì tiền lãi'' → kết.'
+  fix: ''
+ATC-C03:
+  verdict: na
+  fix: ''
+  evidence: 'Animatic dựng theo thời lượng ước tính (nguồn lời: estimate), chưa có giọng — mục chỉ nghe chấm lại khi animatic dựng với giọng thật sau vòng giọng đọc. Lời đã kiểm khi duyệt kịch bản: mỗi câu nêu chủ thể (cửa hàng, cảnh sát, chủ cửa hàng, nhà đầu cơ), số đọc thành chữ, từ tiếng Anh có cách đọc.'
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s: 0 s ảnh bìa (câu hỏi ''Vì sao gọi là Thứ Sáu ĐEN?'', tờ lịch đen, Khỉ, whoosh); 1 s phố mua sắm, túi đồ trồi lên; khoảng 2,5 s nhãn % đỏ bật + pop và chữ ''Black Friday = Thứ Sáu Đen''; 5,4 s mây đen kéo tới, lịch đen bật. Câu móc là nghịch lý ''ngày mua sắm vui vẻ lại mang cái tên đáng sợ''.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 7 cảnh đúng kịch bản đã duyệt; mọi asset (37 SVG + 4 PNG linh vật) đã vẽ thử và ghép đúng ô bằng hình thật trước khi duyệt thiết kế, đã phóng to các khung sơ đồ còn trống (thanh năm, mây sét, lịch tháng, biểu tượng). Việc còn lại là tinh chỉnh vẽ ở Tool 06.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: ước tính 4,55 âm tiết/giây (tốc độ thật đo ở video trước, đã ghi vào hồ sơ kênh). Rủi ro: giọng thật lệch tốc độ thì khung co giãn — sẽ chạy voice to-animatic và dựng lại animatic với giọng thật rồi duyệt lại trước timeline.'
+  fix: ''

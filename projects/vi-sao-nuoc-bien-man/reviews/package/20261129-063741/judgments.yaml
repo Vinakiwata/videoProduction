@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'Thu thumbnail.jpg (1080×1920, 0,15 MB) về 108×192: câu hỏi ''Vì sao nước biển lại mặn?'' trên tấm nền xanh đậm vẫn đọc được, Khỉ thắc mắc và bãi biển nhận ra ngay. Ảnh bìa chính là câu hỏi mở đầu video (khung 0, PKG-A05 PSNR khớp) — không câu view sai nội dung.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề YouTube ''Vì sao nước biển mặn mà nước sông lại ngọt? 🌊'' (46 ký tự ≤ 70): đúng nghịch lý video giải thích, có từ khoá ''nước biển mặn'', ''nước sông ngọt''; video trả lời trọn vẹn. Chú thích TikTok/Reels móc cùng nghịch lý + ''muối bắt đầu từ… những hạt mưa'' — đúng ý trung tâm của video (mưa hoà tan khoáng chất từ đá); ''xem hết để hiểu'' hợp lý vì câu trả lời đầy đủ ở phần bốc hơi/hàng triệu năm. Hashtag: YouTube 3 (#shorts #khoahoc #khikhampha), TikTok 4, Reels 3 — ít mà trúng.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt: tóm tắt đi đúng thứ tự video (mưa hoà tan khí cacbonic → axit nhẹ → bào mòn đá, khoáng chất li ti → sông chở rất ít muối → bốc hơi để muối lại → hàng triệu năm + núi lửa, khe nứt nóng đáy biển), không thêm ý ngoài video; có lời kêu gọi đăng ký giống video; đủ 5 nguồn kèm link (PKG-A06); ghi công font Be Vietnam Pro (SIL OFL), tiếng động và hình tự tạo. Shorts không dùng chapters. Đã sửa dòng nguồn rút gọn TikTok/Reels bị lặp ''NOAA Ocean Service''.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' — đúng sự thật (giọng đọc AI; hình hoạt hình tự vẽ bằng code) (PKG-A04); metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật ''AI use'' (YouTube Studio → Thuộc tính), ''Nội dung do AI tạo'' (TikTok), nhãn AI (Instagram) — kết hợp dòng nhãn nhỏ sát mép dưới ở màn kết (chủ dự án chọn). Căn cứ Luật Trí tuệ nhân tạo 134/2025/QH15; YouTube/TikTok chỉ bắt buộc với nội dung AI trông như thật nhưng kênh vẫn bật để đúng luật Việt Nam.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: 'brief.is_advertising = false, không có tài trợ hay sản phẩm quảng cáo trong video; metadata paid_promotion: false; UPLOAD.md ghi ''Quảng cáo trả phí: Không''.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do: khán giả theo brief ''Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính'' — không nhắm trẻ dưới 13 tuổi (giọng điệu, từ vựng ''axit'', ''khoáng chất'', ''khí cacbonic'' dành cho học sinh trung học trở lên). UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''.'
+  fix: ''

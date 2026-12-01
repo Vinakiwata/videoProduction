@@ -1,0 +1,280 @@
+meta:
+  title: SpaceX được phép phóng 1 TRIỆU vệ tinh làm trung tâm dữ liệu AI
+  language: vi
+  target_duration_s: 100
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 100 giây, người xem kể lại được tin FCC cho phép có điều kiện (25/11/2026) SpaceX phóng tới 1 triệu vệ tinh làm trung tâm dữ liệu AI, cảm được quy mô (gấp 100 lần Starlink, điện gấp đôi cả Việt Nam), hiểu vì sao lên quỹ đạo và vì sao làm mát là bài toán khó nhất (chân không như phích nước), biết các rủi ro và mốc hạn — rồi bình luận và bấm Theo dõi kênh.
+  pronunciation:
+    SpaceX: xơ pây ích
+    Starlink: xơ ta linh
+    Amazon: a ma dôn
+    Viasat: vi a xát
+    internet: in tơ nét
+  pronunciation_probes:
+    SpaceX:
+    - xơ pây ích
+    - xơ pết ích
+    - xơ pây ếch
+sources:
+- id: SRC1
+  title: TechCrunch - FCC approves SpaceX plan to put AI data centers in space (25/11/2026)
+  url: https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/
+  accessed: '2026-11-29'
+- id: SRC2
+  title: Via Satellite - FCC Approves SpaceX's 1-Million Satellite Orbital Data Center Constellation (25/11/2026)
+  url: https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/
+  accessed: '2026-11-29'
+- id: SRC3
+  title: Al Jazeera - US grants SpaceX approval for 1 million space data centres (25/11/2026)
+  url: https://www.aljazeera.com/news/2026/11/25/us-grants-spacex-approval-for-1-million-space-data-centres
+  accessed: '2026-11-29'
+- id: SRC4
+  title: CBC News - U.S. approves SpaceX plan to deploy 1 million satellites for data centres in space
+  url: https://www.cbc.ca/news/science/spacex-one-million-data-centres-space-9.7436957
+  accessed: '2026-11-29'
+- id: SRC5
+  title: DCD - FCC approves SpaceX application to deploy one million satellites for data centers in space
+  url: https://www.datacenterdynamics.com/en/news/fcc-approves-spacex-application-to-deploy-one-million-satellites-for-data-centers-in-space/
+  accessed: '2026-11-29'
+- id: SRC6
+  title: Scientific American - Data Centers in Space Aren't as Wild as They Sound (quỹ đạo ranh giới ngày đêm, nắng gần liên tục)
+  url: https://www.scientificamerican.com/article/data-centers-in-space/
+  accessed: '2026-11-29'
+- id: SRC7
+  title: World Economic Forum - Cooling is the hidden obstacle for space data centres (tản nhiệt bức xạ, 1 MW cần ~1.600 m²)
+  url: https://www.weforum.org/stories/2026/06/space-data-centres-cooling/
+  accessed: '2026-11-29'
+- id: SRC8
+  title: Scientific American - SpaceX plans to launch one million satellites to power orbital AI data center (McDowell, số lần bay sát tăng ~10.000 lần)
+  url: https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/
+  accessed: '2026-11-29'
+- id: SRC9
+  title: 'IEA - Energy and AI, Executive summary (2025): một trung tâm dữ liệu AI điển hình dùng điện bằng 100.000 hộ gia đình'
+  url: https://www.iea.org/reports/energy-and-ai/executive-summary
+  accessed: '2026-11-29'
+- id: SRC10
+  title: VCCI - EVN đặt mục tiêu vào danh sách Forbes 500 (tổng công suất lắp đặt 87.600 MW)
+  url: https://www.vcci.com.vn/tin-tuc/evn-dat-muc-tieu-vao-danh-sach-forbes-500-toan-cau-nam-2030
+  accessed: '2026-11-29'
+- id: SRC11
+  title: Scientific American - SpaceX now has more than 10,000 Starlink satellites in orbit
+  url: https://www.scientificamerican.com/article/spacex-reaches-milestone-of-10-000-starlink-satellites-in-orbit/
+  accessed: '2026-11-29'
+- id: SRC12
+  title: 'GeekWire - Starcloud trains AI in space (Gemma: "Greetings, Earthlings!")'
+  url: https://www.geekwire.com/2025/starcloud-power-training-ai-space/
+  accessed: '2026-11-29'
+scenes:
+- id: S01
+  title: 'Móc: máy tính lên vũ trụ'
+  purpose: Gây sốc bằng tin thật và mở một bí mật để dành cho cuối video
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: Ảnh bìa (khung riêng 1 giây) — Trái Đất khổng lồ nhìn từ quỹ đạo, những dòng sông ánh sáng vệ tinh uốn theo chân trời, một vệ tinh lớn ở tiền cảnh; chữ khổng lồ '1 TRIỆU' và dòng 'VỆ TINH AI?!'; Khỉ ngạc nhiên; logo kênh ở góc; tiếng whoosh ở khung đầu
+    on_screen_text: 1 TRIỆU VỆ TINH AI?!
+    sfx:
+    - whoosh nhẹ
+  - id: S01-01
+    kind: voice
+    text: Để trí tuệ nhân tạo thông minh hơn, có người định đưa cả trung tâm dữ liệu lên vũ trụ.
+    visual: Nhà kho máy chủ trên mặt đất bị nhấc bổng lên, bay vút lên bầu trời sao; Khỉ ngạc nhiên
+    on_screen_text: máy tính… lên vũ trụ?!
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC1
+    est_duration_s: 4.4
+  - id: S01-02
+    kind: voice
+    text: Và ngày hai mươi lăm tháng mười một, nước Mỹ đã bật đèn xanh. Ủy ban Truyền thông Liên bang cho phép SpaceX phóng tới một triệu vệ tinh.
+    visual: Tờ giấy phép, con dấu ĐƯỢC PHÉP đóng xuống; chữ SpaceX lớn; tên lửa không logo phóng lên, vành vệ tinh dày bung quanh Trái Đất
+    on_screen_text: 'SpaceX: 1 triệu vệ tinh'
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC2
+    - SRC3
+    est_duration_s: 6.4
+  - id: S01-03
+    kind: voice
+    text: Nhưng có một chuyện nghe thì dễ, mà lại là bài toán khó nhất. Khỉ để dành đến cuối nhé.
+    visual: Ổ khoá có dấu hỏi lơ lửng giữa vũ trụ, nhịp đập nhẹ; Khỉ thắc mắc
+    on_screen_text: bài toán khó nhất?
+    source_ids:
+    - SRC7
+    est_duration_s: 4.4
+- id: S02
+  title: Một triệu lớn cỡ nào
+  purpose: Cho người xem cảm được quy mô bằng hai phép so sánh quen thuộc
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Một triệu lớn cỡ nào? Starlink, mạng internet vệ tinh lớn nhất hiện nay, có khoảng mười nghìn vệ tinh.
+    visual: Một khối nhỏ dán nhãn Starlink 10.000 hiện ra cạnh Trái Đất
+    on_screen_text: 'Starlink: 10.000'
+    source_ids:
+    - SRC11
+    est_duration_s: 4.4
+  - id: S02-02
+    kind: voice
+    text: Một triệu là gấp một trăm lần.
+    visual: Khối nhỏ nhân thành lưới 100 khối, lưới nở ra lấp màn hình
+    on_screen_text: × 100
+    sfx:
+    - pop
+    est_duration_s: 1.6
+  - id: S02-03
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ lưới 100 khối cho con số ngấm
+  - id: S02-04
+    kind: voice
+    text: Mỗi vệ tinh dùng khoảng một trăm bảy mươi lăm ki lô oát điện. Nhân với một triệu, là gấp đôi tất cả nhà máy điện của Việt Nam cộng lại.
+    visual: 'Một vệ tinh có tia sét; rồi cán cân: bên trái một cụm nhà máy điện nhãn Việt Nam 87.600 MW, bên phải hai cụm như vậy nhãn 1 triệu vệ tinh'
+    on_screen_text: gấp đôi điện cả Việt Nam
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC2
+    - SRC10
+    est_duration_s: 6.8
+- id: S03
+  title: Vì sao lên trời
+  purpose: 'Giải thích động cơ: AI đói điện, trên quỹ đạo có nắng gần như liên tục, và đã có người thử thật'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Vì sao phải lên tận vũ trụ? Vì trí tuệ nhân tạo rất đói điện.
+    visual: Nhà kho máy chủ, đồng hồ điện quay tít
+    on_screen_text: AI rất đói điện
+    source_ids:
+    - SRC9
+    est_duration_s: 3.3
+  - id: S03-02
+    kind: voice
+    text: Một trung tâm dữ liệu cho trí tuệ nhân tạo dùng điện bằng cả trăm nghìn hộ gia đình, lại cần rất nhiều nước để làm mát.
+    visual: Dãy nhà nhỏ hiện lần lượt nối dây vào nhà kho; giọt nước rơi vào ống làm mát
+    on_screen_text: = 100.000 hộ gia đình
+    source_ids:
+    - SRC9
+    - SRC7
+    est_duration_s: 6.0
+  - id: S03-03
+    kind: voice
+    text: Còn trên quỹ đạo dọc ranh giới ngày và đêm, tấm pin mặt trời gần như lúc nào cũng có nắng.
+    visual: Trái Đất nửa sáng nửa tối, vệ tinh bay dọc ranh giới, Mặt Trời chiếu liên tục
+    on_screen_text: nắng gần như liên tục
+    source_ids:
+    - SRC6
+    est_duration_s: 4.7
+  - id: S03-04
+    kind: voice
+    text: 'Nghe như viễn tưởng? Năm ngoái, một vệ tinh nhỏ đã chạy trí tuệ nhân tạo ngay trên quỹ đạo, và gửi về câu chào: Xin chào, người Trái Đất!'
+    visual: Vệ tinh nhỏ bay qua, bong bóng thoại bật ra chữ "Xin chào, người Trái Đất!"; Khỉ vui
+    on_screen_text: '"Xin chào, người Trái Đất!"'
+    sfx:
+    - pop
+    source_ids:
+    - SRC12
+    est_duration_s: 6.6
+- id: S04
+  title: 'Bài toán khó nhất: làm mát'
+  purpose: 'Trả bí mật đã hứa: chân không giữ nhiệt như phích nước, phải toả nhiệt bằng tấm rất lớn'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Giờ là bài toán khó nhất. Vũ trụ lạnh lắm, chắc làm mát dễ lắm, đúng không?
+    visual: Ổ khoá dấu hỏi mở ra; nhiệt kế xanh và bông tuyết
+    on_screen_text: vũ trụ lạnh → dễ làm mát?
+    source_ids:
+    - SRC7
+    est_duration_s: 3.8
+  - id: S04-02
+    kind: voice
+    text: Sai! Ngoài đó là chân không, không có không khí hay nước để mang nhiệt đi.
+    visual: 'Dấu X đỏ; hai ô so sánh: trên mặt đất quạt và nước mang nhiệt đi, ngoài vũ trụ nhiệt bị kẹt quanh con chip'
+    on_screen_text: 'chân không: nhiệt bị kẹt'
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC7
+    est_duration_s: 3.6
+  - id: S04-03
+    kind: voice
+    text: Giống như cái phích giữ nước nóng cả ngày, nhờ lớp chân không bên trong.
+    visual: 'Mặt cắt cái phích: ruột nước nóng bốc hơi, lớp chân không bao quanh, mũi tên nhiệt dội ngược vào trong'
+    on_screen_text: phích nước = chân không
+    est_duration_s: 3.3
+  - id: S04-04
+    kind: voice
+    text: Máy tính chỉ còn cách toả nhiệt thành bức xạ, qua những tấm tản nhiệt rất lớn. Một mê ga oát cần khoảng một nghìn sáu trăm mét vuông, gần bằng bốn sân bóng rổ.
+    visual: Vệ tinh bung tấm tản nhiệt khổng lồ, sóng nhiệt toả ra; bốn sân bóng rổ xếp dưới tấm tản nhiệt để so diện tích
+    on_screen_text: 1 MW → 4 sân bóng rổ
+    source_ids:
+    - SRC7
+    - SRC2
+    est_duration_s: 7.7
+- id: S05
+  title: Rủi ro và điều kiện
+  purpose: Cho thấy kế hoạch còn nhiều tranh cãi và giấy phép có hạn
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Rồi còn va chạm. Một nhà thiên văn ước tính số lần vệ tinh bay sát nhau có thể tăng tới mười nghìn lần.
+    visual: Các quỹ đạo đan chéo nhau, vòng cảnh báo cam nhấp nháy
+    on_screen_text: va chạm × 10.000
+    source_ids:
+    - SRC8
+    est_duration_s: 5.3
+  - id: S05-02
+    kind: voice
+    text: Amazon, Viasat và Hội Thiên văn học Mỹ đều phản đối. Amazon còn chê đây là tham vọng, chưa phải kế hoạch thật.
+    visual: Ba biển phản đối; một biển to lên với chữ "tham vọng?"
+    on_screen_text: 'phản đối: "chỉ là tham vọng"'
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 5.1
+  - id: S05-03
+    kind: voice
+    text: Vì thế giấy phép có điều kiện. Vệ tinh đầu tiên phải bay trước năm hai nghìn không trăm ba mươi ba, và đủ một triệu trước năm hai nghìn không trăm bốn mươi.
+    visual: Dòng thời gian dọc, chấm sáng chạy từ 2026 xuống 2033 rồi 2040, mỗi mốc phóng to khi được nhắc
+    on_screen_text: 2033 → 2040
+    source_ids:
+    - SRC2
+    est_duration_s: 7.5
+  - id: S05-04
+    kind: voice
+    text: Kế hoạch xử lý vệ tinh hết hạn cũng chưa được duyệt.
+    visual: Tờ kế hoạch với đồng hồ cát chảy
+    on_screen_text: chưa duyệt
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+- id: S06
+  title: Kết
+  purpose: Đặt câu hỏi hai phe để mời bình luận, rồi kêu gọi theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Một triệu máy tính chạy bằng nắng, hay chỉ là giấc mơ quá lớn? Bạn đứng về phía SpaceX hay Amazon? Bình luận cho Khỉ biết nhé!
+    visual: Trái Đất với vành vệ tinh; hai nút SpaceX và Amazon hai bên như bình chọn; bong bóng bình luận; Khỉ vui
+    on_screen_text: SpaceX hay Amazon?
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 6.0
+  - id: S06-02
+    kind: voice
+    text: Theo dõi kênh để Khỉ cập nhật cùng bạn những tin vũ trụ nóng nhất nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.6

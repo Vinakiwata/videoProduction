@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Bản render lại sau khi vẽ lại người (1/12/2026). Trích 6 khung từ MP4 ở 0,5 / 15 / 25 / 31 / 64 / 98 s (/tmp/vr_all.png) và so với contact.png của 07 (117 khung mốc): khớp từng khung — ảnh bìa bé gái hai búi + gấu bông quay mặt ra, Khỉ thắc mắc không che gấu; em bé nằm nôi mở miệng cười, chân đạp nối dây đồ chơi treo; em bé thức, mở mắt, đeo chụp tai trong máy chụp ''Science, 2025: 26 em bé đang thức''; não có hồi hải mã + ảnh lạ có dấu tích; bé trai xếp bằng với tay tới hộp đồ chơi ''2. chưa có lời''; mẹ và bé gái vẫy tay trên sofa, tường xanh lá ''hỏi: rồi sao nữa?''. Mặt, mắt có đốm sáng, má hồng, tay đọc rõ ở cỡ 360 px. RND-A06 (PSNR độ sáng ≥ 40 dB ở mọi khung mốc) và RND-A04 (không đứng hình > 4 s) đạt. Chữ hai dòng ngắt đúng storyboard.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3373 khung (112,4 s) = timeline (RND-A05), bitrate trung bình 0,48 Mb/s (hình phẳng, ít chi tiết). Soi vùng cắt cỡ thật 700×500 ở cảnh chi tiết nhất (61 s, kệ thư viện nhiều gáy sách đang trượt, /tmp/vr_crop.png): cạnh gáy sách sắc, không vỡ khối, không nhoè màu ở chỗ hai màu tương phản.'
+  fix: ''

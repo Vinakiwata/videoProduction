@@ -1,0 +1,48 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 19/19 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (433/433 từ, FIN-A08 đạt). Đoạn lặng S02-05 đúng 0,6 s; ảnh bìa S01-00 1 giây. Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png (mỗi 2 giây) và mobile.png (25 khung hình + khung cuối). Mạch đi một chiều:
+
+    - móc: kẹt xe không lý do — kiến chen chúc mà gần như không tắc — ''bí mật ở luật chơi'', bốn luật, luật cuối khó tin (0–17 s);
+
+    - cơ chế: thí nghiệm 22 xe đi đều vẫn tắc → chậm một nhịp nên phanh mạnh hơn → khuếch đại thành sóng ngược 15 km/h → tắc đường ma → không ai có lỗi (17–46 s);
+
+    - ba luật của kiến: chạy ở 80% mặt đường → không ích kỷ → tự chia 3 làn nhờ quy tắc rẽ, không cần chỉ huy → đông quá thì chờ = đèn điều tiết cao tốc (46–74 s);
+
+    - luật 4: lấp ổ gà bằng thân mình, vừa khít từng lỗ, thiếu vá mồi giảm 30% (74–87 s);
+
+    - bài học: nhường một chút cả đàn nhanh hơn → giữ khoảng cách, đừng phanh gấp, đừng chen làn → một xe chạy đều làm tan sóng → chọn luật nào? → kết (87–113,7 s).
+
+    Chỗ khó nhất là 28–41 s (vì sao cú phanh nhỏ thành sóng): đồng hồ bấm giờ + đèn phanh to dần + sóng chạy ngược giúp nắm ý. Vòng lặp ''luật cuối khó tin'' và ý ''luật chơi, không phải trí khôn'' đều được đóng.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn dưới ngưỡng dài nhất 3,8 s (83,6–87,4 s, biểu đồ 30% đứng sau khi mọc) — không đoạn nào trong dải cảnh báo 4–8 s; FIN-A09 và RND-A04 đạt. Các đoạn ngắn hơn 3 s ở đường đua, cột xe, màn kết. Phần lớn video có dòng kiến, xe quay hoặc sóng chạy liên tục; cứ 2–4 s có cue mới hoặc chuyển cảnh.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: ''kẹt xe… không lý do?'', ''4 luật của kiến'', ''Nhật Bản, 2008: 22 xe'', ''đi đều 30 km/h'', ''… vẫn đứng khựng!'', ''chậm một nhịp'', ''sóng ngược: 15 km/h'', ''“tắc đường ma”'', ''không ai có lỗi'', ''cái tắc tự sinh ra'', ''25.000 kiến qua cầu'', ''kiến: 80% vẫn chạy'', ''1. không ích kỷ'', ''2. tự chia 3 làn'', ''3. chờ khi đông'', ''đèn điều tiết cao tốc'', ''4. lấp ổ gà bằng thân mình!'', ''thiếu vá: mồi giảm 30%'', ''giữ khoảng cách đều'', ''bạn chọn luật nào?'', ''Cảm ơn bạn đã xem!'' đều đọc rõ. Nhỏ nhất là số trên thẻ nhỏ và biểu tượng dưới cột mật độ — vẫn nhận ra. Hai xe máy ở khung ''giữ khoảng cách đều'' khá nhỏ. Tiếng: master −14,0 LUFS, đỉnh thực −2,0 dBFS, SFX thấp hơn giọng 13–31 dB khi có lời.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: khung cuối 113,7 s trong mobile.png có dòng ''Giọng đọc tạo bằng AI'' 30 px sát mép dưới (DSN-A12/TML-A05 đạt), đọc được ở 400 px. Nhãn trong mô tả và khai báo khi tải lên sẽ kiểm ở cổng package.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 88/100.
+
+    - Nội dung 19/20: giải thích được cơ chế (phản ứng chậm một nhịp → khuếch đại → sóng ngược 15 ± 5 km/h), ý sâu ''không ai có lỗi, cái tắc tự sinh ra'', quy tắc rẽ tạo làn không cần chỉ huy, đèn điều tiết, bài học nhường; 15 nguồn (eLife, CNRS, Proc. R. Soc. B qua Princeton, Animal Behaviour qua ĐH Bristol, IOP, FHWA…). Trừ 1 vì phần kiến chưa nói vì sao kiến ''không ích kỷ'' (cả đàn chung gen/chung tổ) — có thể là một câu nữa.
+
+    - Hình ảnh 17/20: hình cụ thể cho từng ý (đường đua, đèn phanh to dần, sóng + bóng ma, kính lúp, ba làn, ổ gà, đèn điều tiết), dòng kiến chạy liên tục, Khỉ 3 lần, thẻ luật 1–4 làm sợi chỉ. Trừ 3 vì các khung sơ đồ trên nền xanh (đường đua, cột xe, biểu đồ, hai xe máy) còn trống phần dưới và hai xe máy hơi nhỏ.
+
+    - Âm thanh 17/20: giọng sạch, đúng chữ (đếm âm tiết 0,86–1,05), cao độ trải 1,07 nửa cung (đều nhất từ trước), −14 LUFS, 14 SFX đúng lúc. Trừ 3 vì chưa ai nghe bằng tai trước bản cuối, không nhạc nên hơi khô.
+
+    - Nhịp độ 17/20: đoạn tĩnh dài nhất 3,8 s, thay đổi mỗi 2–4 s, câu ngắn tạo nhịp. Trừ 3 vì 113,7 s dài cho Shorts (nhịp thở 0,6–0,9 s giữa 19 đoạn cộng thêm khoảng 11 s).
+
+    - Hoàn thiện 18/20: mọi cổng đạt, phụ đề khớp 433/433 từ và không ngắt giữa lượng từ (luật mới có test), nhãn AI, nút THEO DÕI đúng CTA, không logo hãng xe; đã sửa lỗi lớp trôi lặp tràn khung. Trừ 2 vì một dòng phụ đề chỉ có ''Kiến thì khác. / Thí nghiệm'' và nhãn nhỏ dưới cột mật độ.
+
+    Ba việc nên cải thiện nhất: (1) rút còn khoảng 90 s bằng nhịp thở ngắn hơn (0,4 s) hoặc gộp câu; (2) lấp phần dưới các khung sơ đồ (đặt đường đua trên nền phố, phóng to hai xe máy); (3) thêm một câu vì sao kiến ''không ích kỷ'' để luật 1 sâu hơn.'
+  fix: ''

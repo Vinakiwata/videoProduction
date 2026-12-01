@@ -1,0 +1,40 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ xem bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm.
+
+    (1) Tách theo câu: 32 câu, mỗi câu 3 lượt tạo độc lập.
+
+    (2) Đếm đỉnh âm tiết (năng lượng dải 300–2500 Hz) của đoạn đã chọn so với số âm tiết kịch bản: 0,86–1,05 ở cả 19 đoạn (vd. S03-01 35/35, S03-04 27/27, S03-05 25/25, S04-01 23/23, S06-01 19/19; thấp nhất S02-01 19/22 vì ''hai nghìn không trăm lẻ tám'' đọc liền) — không sót câu, không lặp.
+
+    (3) Tổng 100,8 s so với ước tính 102,4 s ở tốc độ mới.
+
+    Chủ dự án sẽ nghe lại ở bản cuối (điểm dừng 2).'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: meta.pronunciation để trống vì kịch bản không có từ nước ngoài, tên riêng nước ngoài hay viết tắt; mọi số đã viết bằng chữ ('năm hai nghìn không trăm lẻ tám', 'hai mươi hai', 'ba mươi cây số một giờ', 'mười lăm cây số một giờ', 'hai mươi lăm nghìn', 'tám mươi phần trăm', 'ba mươi phần trăm'). Không ký hiệu. Từ dễ đọc sai như 'khuếch đại', 'ích kỷ', 'điều tiết' là từ Việt thông dụng.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 19 đoạn.
+
+    - Đỉnh −1,47…−1,51 dBFS, không mẫu chạm 0 dBFS: không méo.
+
+    - Đầu đoạn: 10 ms đầu −50,6…−95,3 dBFS, đều thấp hơn mức đoạn (−14,7…−16,7) ≥ 34 dB: không cắt chữ đầu, không tiếng bụp.
+
+    - Cuối đoạn: 10 ms cuối −45,0…−180 dBFS, thấp hơn mức đoạn ≥ 29 dB.
+
+    - Toàn bài −16,2 LUFS, LRA 2,2 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 119,4–127,0 Hz, trung vị bài 124,5 Hz, độ lệch chỉ 1,07 nửa cung — đồng đều nhất từ trước tới nay. Tốc độ 4,08–4,85 âm tiết/giây; chỉ S01-01 chậm lại 0,99 và CTA S06-02 chậm lại 0,90 (cùng kiểu CTA các video trước). Mọi đoạn chuẩn −16 LUFS, đỉnh −1,5 dBTP.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: các câu hai vế có ngừng ở dấu chấm/phẩy (vd. S06-01 lặng 0,52 s giữa câu hỏi và ''Bình luận cho Khỉ biết nhé!'', S05-03 0,42 s trước ''Bạn cũng có thể lái như thế''); câu một hơi như CTA lặng 0,02 s. Các câu ngắn ''Kiến thì khác.'', ''Điều lạ là…'', ''Đó là tắc đường ma.'' tách riêng tạo nhấn. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

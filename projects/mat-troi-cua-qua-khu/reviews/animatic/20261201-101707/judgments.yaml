@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 107,1 s (nguồn lời: ước tính theo âm tiết, 4,48 âm tiết/giây) qua tờ khung mỗi 4 s (/tmp/m_am.png, 1–105 s), đối chiếu timing.yaml. 31 khung. Hình khớp câu đang đọc ở mọi mốc: 1 s đồi chiều ''chưa từng thấy''; 5 s đồng hồ ''Mặt Trời của 8 phút trước''; 9 s ''hơi ấm: hàng chục nghìn năm'' + Khỉ; 13 s vũ trụ ''150 triệu km''; 17 s phép chia; 21 s ''biến mất: vẫn sáng 8 phút''; 25 s quỹ đạo ''vẫn quay thêm 8 phút''; 29 s vòng sóng ''lực hút đi nhanh bằng ánh sáng''; 33 s ''LIGO, 2017''; 37 s mặt cắt lõi; 41–45 s zíc zắc ''chưa tới 1 mm đã va''; 49 s đám đông; 53 s ''đi thẳng: 2 giây'' / ''170.000 năm''; 57 s trục thời gian ''cũ hơn cả chữ viết''; 61 s dấu hỏi; 65 s tia neutrino; 69 s ''vài giây + 8 phút''; 73 s bàn tay ''100 tỉ hạt''; 77 s núi ''Borexino, Nature 2014''; 81 s hai cột; 85 s hoàng hôn; 89–93 s khúc xạ; 97 s ''đừng nhìn thẳng''; 101 s Mặt Trăng; 105 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: ảnh bìa ''BẠN CHƯA TỪNG THẤY MẶT TRỜI CỦA HIỆN TẠI'' → ''chưa từng thấy'' → ''Mặt Trời của 8 phút trước'' → ''hơi ấm: hàng chục nghìn năm'' → ''150 triệu km'', ''300.000 km mỗi giây'', ''= 8 phút 20 giây'' → ''biến mất: vẫn sáng 8 phút'', ''vẫn quay thêm 8 phút'', ''lực hút đi nhanh bằng ánh sáng'', ''LIGO, 2017'' → ''chặng cuối'', ''lõi: 15 triệu độ'', ''chưa tới 1 mm đã va'', ''chen giữa đám đông'', ''đi thẳng: 2 giây / vòng: 170.000 năm'', ''cũ hơn cả chữ viết'' → ''thấy Mặt Trời hiện tại?'', ''hạt ma: neutrino'', ''xuyên qua mọi thứ'', ''100 tỉ hạt qua móng tay'', ''Borexino, Nature 2014'', ''hôm nay = 100.000 năm trước'' → ''lúc hoàng hôn'', ''thật ra đã lặn'', ''không khí bẻ cong'', ''đừng nhìn thẳng Mặt Trời'' → ''nhìn về quá khứ'', ''Mặt Trăng: bao lâu trước?'' → ''Cảm ơn bạn đã xem!''.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Chưa có giọng thật: manifest.voice_source = estimate (bộ giọng 30 đoạn sẽ gửi chủ dự án — điểm dừng 1). Chỉ nghe kịch bản vẫn hiểu mạch: mỗi câu có chủ thể (bạn, Mặt Trời, ánh sáng, Trái Đất, các nhà khoa học, neutrino, không khí), số đọc thành chữ, tên nước ngoài duy nhất ''neutrino'' có cách đọc. Sẽ duyệt lại cổng này trên giọng thật trước timeline.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (theo ước tính): 0 s ảnh bìa (chữ vẽ sẵn, bạn nhỏ vẫy Mặt Trời, đồng hồ, Khỉ thắc mắc, logo) + whoosh; 1 s đồi chiều và câu đầu ''Bạn chưa bao giờ nhìn thấy Mặt Trời của hiện tại.'' bắt đầu ngay + whoosh; 3,5 s đồng hồ bật ''của tám phút trước''. Móc là khẳng định gây sốc về chính người xem, rồi một tầng bất ngờ nữa ở 6,5 s (''hàng chục nghìn năm'').'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 6 cảnh đúng kịch bản; mọi asset (8 cảnh, 20 sơ đồ/icon) đã vẽ thử và ghép đúng ô bằng hình thật; sơ đồ phóng to hết bề rộng vùng an toàn, xuống tới y khoảng 68–70 %.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: ước tính theo âm tiết (tổng 107,1 s, 4,48 âm tiết/giây theo hồ sơ kênh, hiệu chỉnh từ giọng thật video trước). Điểm vào theo âm tiết đã khớp lời (xem C01); design lint SẠCH. Timeline chưa khoá: sẽ dựng lại animatic trên giọng thật rồi duyệt lại trước khi khoá.'
+  fix: ''

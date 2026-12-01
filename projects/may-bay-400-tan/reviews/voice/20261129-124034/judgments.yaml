@@ -1,0 +1,32 @@
+VOI-C01:
+  verdict: pass
+  evidence: "Chủ dự án giao việc nghe (09:42: 'chỉ hỏi tôi 2 lúc') và sẽ xem bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm.
+    (1) Tách theo câu: 19 câu, mỗi câu 3 lượt tạo độc lập. Số đỉnh âm tiết (năng lượng dải 300–2500 Hz) từng lượt so với số âm tiết kịch bản: 17 câu khớp ±1 ở cả 3 lượt (vd. S03-01_s1 17/17/17 trên 17; S05-02_s1 20/20/20 trên 20; S04-01_s2 7/7/7 trên 7). S04-02_s1 17–18 trên 19. S05-03_s1 14–16 trên 16. Độ dài 3 lượt của mỗi câu gần nhau (vd. S04-02_s1 3,8–4,3 s). Mô hình sinh ngẫu nhiên mà 3 lượt cùng độ dài, cùng số âm tiết thì khó cùng bỏ một chữ.
+    (2) Đoạn đã chọn: tỉ lệ đỉnh/âm tiết 0,88–1,06, cùng dải với video trước chủ dự án đã nghe và xác nhận 'Đúng' (0,86–1,07).
+    (3) Tổng 49,3 s so với ước tính 49,1 s.
+    Chủ dự án sẽ nghe lại ở bản cuối (điểm dừng 2)."
+  fix: ""
+VOI-C02:
+  verdict: pass
+  evidence: "Kịch bản không có tên riêng, viết tắt hay từ nước ngoài; meta.pronunciation để trống là đúng. Mọi số viết bằng chữ ('bốn trăm tấn', 'ba trăm ki lô mét mỗi giờ', 'năm trăm mét vuông', 'bảy trăm ki lô gam'), nên VieNeu đọc như chữ thường, không phải tự đoán cách đọc số. Đơn vị viết rời âm tiết 'ki lô', đúng quy ước của kênh."
+  fix: ""
+VOI-C03:
+  verdict: pass
+  evidence: "Đo 12 đoạn.
+    - Đỉnh −1,49…−1,53 dBFS, 0 mẫu chạm 0 dBFS: không méo, không clip.
+    - Nền lặng giữa câu ≤ −49,7 dBFS, phần lớn là im tuyệt đối sau cắt lặng: không rè.
+    - Đầu/cuối: lặng đầu 0,02–0,08 s, lặng cuối 0,02–0,08 s. 10 ms đầu ≤ −67,5 dBFS và 10 ms cuối ≤ −48,7 dBFS ở các đoạn sát mép nhất (S04-01, S02-03, S05-01, S01-01), thấp hơn mức trung bình đoạn ≥ 33 dB, nên không cắt cụt âm tiết.
+    - Toàn bài −16,3 LUFS, LRA 2,0 LU."
+  fix: ""
+VOI-C04:
+  verdict: pass
+  evidence: "Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 117,6–131,1 Hz, trung vị bài 126 Hz, độ lệch 1,88 nửa cung (video trước 1,9, chủ dự án nghe 'đồng nhất'). Tốc độ 3,91–4,68 âm tiết/giây; riêng CTA S05-03 5,26 (đã chậm lại 0,9 lần, cùng kiểu CTA nhanh của 2 video trước: 4,94 và 4,97). Mọi đoạn chuẩn −16 LUFS, đỉnh −1,5 dBTP."
+  fix: ""
+VOI-C05:
+  verdict: pass
+  evidence: "Nhịp theo dấu câu: khoảng lặng dài nhất trong đoạn 0,24–0,52 s, đúng chỗ dấu phẩy/chấm (vd. S05-01 0,52 s sau 'Còn động cơ?', S02-03 0,44 s sau 'thì không khí đẩy ngược cánh lên.'); CTA một câu nên lặng 0,02 s. Câu hỏi 'Vì sao vậy?' và 'Còn động cơ?' là câu tách riêng, có trợ từ hỏi. Tiếng Việt có thanh điệu ('vậy' thanh nặng) nên không đo 'lên giọng' bằng đường cao độ được. Giọng đều, không đọc ngang máy móc (cao độ trải 1,88 nửa cung giữa các đoạn). Chủ dự án sẽ nghe ngữ điệu ở bản cuối."
+  fix: ""
+VOI-C07:
+  verdict: na
+  evidence: "Không dùng giọng nhân bản: preset có sẵn 'Xuân Vĩnh' của VieNeu-TTS v3 Turbo (manifest engine vieneu-mac, voice Xuân Vĩnh), không lấy mẫu giọng người thật."
+  fix: ""
