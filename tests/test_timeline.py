@@ -301,3 +301,15 @@ def test_split_lines_baby_memory_phrases():
         j = " | ".join(tl.split_lines(t, 42))
         for bad in ("khoảnh | khắc", "sáu | em", "bào | thần", "tế | bào", "không | tên", "nhiều | chi", "chi | tiết"):
             assert bad not in j, j
+
+
+def test_split_lines_sun_past_phrases():
+    """Video Mặt Trời của quá khứ: 'Mặt / Trời', 'năng / lượng', 'đúng / bằng', 'y / như'."""
+    cases = ["Hơi ấm bạn thấy hôm nay đã rời lõi Mặt Trời từ trước cả khi loài người biết viết chữ.",
+             "Neutrino sinh ra cùng lúc với năng lượng trong lõi, nhưng xuyên qua mọi thứ như không có gì.",
+             "Vì lực hút của Mặt Trời cũng lan đi đúng bằng tốc độ ánh sáng.",
+             "Kết quả: lõi Mặt Trời hôm nay vẫn tỏa năng lượng y như một trăm nghìn năm trước."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("Mặt | Trời", "năng | lượng", "đúng | bằng", "y | như"):
+            assert bad not in j, j
