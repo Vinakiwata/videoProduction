@@ -2,7 +2,8 @@ assets:
 - id: A-ANH-BIA
   file: assets/A-ANH-BIA.svg
   kind: scene
-  description: 'Tranh ảnh bìa toàn khung: vũ trụ xanh đen có sao; Sao Hỏa lớn màu cam lao sang phải có vệt tốc độ trắng phía sau và vòng bia ngắm vàng trên mặt; tên lửa trắng sọc cam bay lên từ dưới trái theo đường chấm cong tới Sao Hỏa; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''24 KM/GIÂY'' vàng, ''SAO TÊN LỬA'' trắng, ''VẪN BẮN TRÚNG?'' trắng'
+  description: 'Tranh ảnh bìa toàn khung: vũ trụ xanh đen có sao; Sao Hỏa lớn màu cam lao sang phải có vệt tốc độ trắng phía sau và vòng bia ngắm vàng trên mặt; tên lửa trắng sọc cam bay lên từ dưới trái
+    theo đường chấm cong tới Sao Hỏa; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''24 KM/GIÂY'' vàng, ''SAO TÊN LỬA'' trắng, ''VẪN BẮN TRÚNG?'' trắng'
   layers:
   - picture
   - title
@@ -12,7 +13,8 @@ assets:
 - id: A-HE-MAT-TROI
   file: assets/A-HE-MAT-TROI.svg
   kind: scene
-  description: 'Hệ Mặt Trời nhìn từ trên, khung dọc: nền vũ trụ xanh đen có sao nhấp nháy; Mặt Trời vàng cam ở giữa có quầng sáng; hai quỹ đạo tròn mảnh (Trái Đất trong, Sao Hỏa ngoài); Trái Đất xanh và Sao Hỏa cam quay quanh Mặt Trời ngược chiều kim đồng hồ — Trái Đất quay nhanh hơn (lớp xoay quanh tâm Mặt Trời)'
+  description: 'Hệ Mặt Trời nhìn từ trên, khung dọc: nền vũ trụ xanh đen có sao nhấp nháy; Mặt Trời vàng cam ở giữa có quầng sáng; hai quỹ đạo tròn mảnh (Trái Đất trong, Sao Hỏa ngoài); Trái Đất xanh và
+    Sao Hỏa cam quay quanh Mặt Trời ngược chiều kim đồng hồ — Trái Đất quay nhanh hơn (lớp xoay quanh tâm Mặt Trời)'
   layers:
   - space
   - stars
@@ -75,7 +77,8 @@ assets:
 - id: A-BE-PHONG
   file: assets/A-BE-PHONG.svg
   kind: scene
-  description: 'Bệ phóng lúc bình minh: trời xanh chuyển vàng cam ở chân trời, biển xa, tháp phóng thép xám, tên lửa trắng sọc cam đứng thẳng, hơi lạnh trắng bốc quanh chân (lớp mây khói dập dềnh), mây trôi'
+  description: 'Bệ phóng lúc bình minh: trời xanh chuyển vàng cam ở chân trời, biển xa, tháp phóng thép xám, tên lửa trắng sọc cam đứng thẳng, hơi lạnh trắng bốc quanh chân (lớp mây khói dập dềnh), mây
+    trôi'
   layers:
   - sky
   - clouds
@@ -98,7 +101,8 @@ assets:
 - id: A-XE-KHACH
   file: assets/A-XE-KHACH.svg
   kind: scene
-  description: 'Trong xe khách nhìn ngang: thành xe xanh, hai hàng ghế, cửa sổ lớn thấy cây xanh và cột điện lùi nhanh (lớp trôi ngang liên tục, bị cắt trong khung cửa); hai bạn nhỏ hoạt hình (áo cam tóc hai búi, áo xanh lá tóc ngắn) ngồi đối diện ném quả bóng cho nhau (lớp bóng nảy qua lại)'
+  description: 'Trong xe khách nhìn ngang: thành xe xanh, hai hàng ghế, cửa sổ lớn thấy cây xanh và cột điện lùi nhanh (lớp trôi ngang liên tục, bị cắt trong khung cửa); hai bạn nhỏ hoạt hình (áo cam tóc
+    hai búi, áo xanh lá tóc ngắn) ngồi đối diện ném quả bóng cho nhau (lớp bóng nảy qua lại)'
   layers:
   - bus
   - outside
@@ -127,7 +131,8 @@ assets:
 - id: A-SAN-BONG
   file: assets/A-SAN-BONG.svg
   kind: scene
-  description: 'Sân bóng cỏ sọc xanh nhìn chéo: bạn nhỏ áo cam bên trái vừa chuyền bóng; bạn nhỏ áo xanh bên phải đang chạy (lớp dập dềnh); quả bóng trắng bay theo đường cong nét đứt tới dấu X vàng ở khoảng trống phía trước bạn đang chạy (chấm chạy dọc đường)'
+  description: 'Sân bóng cỏ sọc xanh nhìn chéo: bạn nhỏ áo cam bên trái vừa chuyền bóng; bạn nhỏ áo xanh bên phải đang chạy (lớp dập dềnh); quả bóng trắng bay theo đường cong nét đứt tới dấu X vàng ở khoảng
+    trống phía trước bạn đang chạy (chấm chạy dọc đường)'
   layers:
   - sky
   - field
@@ -166,17 +171,18 @@ assets:
   - layer: waves
     recipe: along
     path: flow
-    spacing: 70
-    period_s: 0.7
+    spacing: 50
+    period_s: 0.6
     shape: ripple
-    size: 26
-    width: 5
-    fade: 0.4
-    opacity: 0.9
+    size: 38
+    width: 7
+    fade: 0.3
+    opacity: 1
 - id: A-SAO-HOA-MAT
   file: assets/A-SAO-HOA-MAT.svg
   kind: scene
-  description: 'Bề mặt Sao Hỏa: trời vàng cát nhạt, mặt đất cam nâu có đá; một hố lớn tròn ở giữa có vành nhô lên; tàu tự hành sáu bánh giản lược (thân trắng, cột camera) đứng bên trái vành hố; Mặt Trời nhỏ mờ; bụi bay nhẹ (lớp dập dềnh)'
+  description: 'Bề mặt Sao Hỏa: trời vàng cát nhạt, mặt đất cam nâu có đá; một hố lớn tròn ở giữa có vành nhô lên; tàu tự hành sáu bánh giản lược (thân trắng, cột camera) đứng bên trái vành hố; Mặt Trời
+    nhỏ mờ; bụi bay nhẹ (lớp dập dềnh)'
   layers:
   - sky
   - ground
@@ -193,7 +199,8 @@ assets:
 - id: A-SO-SANH-9-PHUT
   file: assets/A-SO-SANH-9-PHUT.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất lớn xanh có mây trắng ở giữa; Sao Hỏa nhỏ cam có vệt tốc độ lướt ngang qua trước mặt Trái Đất từ trái sang phải (lớp trôi ngang lặp); đồng hồ nhỏ vàng góc trên phải'
+  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất lớn xanh có mây trắng ở giữa; Sao Hỏa nhỏ cam có vệt tốc độ lướt ngang qua trước mặt Trái Đất từ trái sang phải (lớp trôi ngang lặp); đồng hồ nhỏ vàng
+    góc trên phải'
   layers:
   - earth
   - mars
@@ -242,7 +249,8 @@ assets:
 - id: A-THANH-TOC-DO
   file: assets/A-THANH-TOC-DO.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất xanh có mũi tên chạy ở trên; thanh dài xanh dương (Trái Đất 30 km/giây) nối tiếp một đoạn ngắn cam (+3 km/giây) nhấp nháy; tàu trắng nhỏ phía trên đoạn cam, lửa vàng ở đuôi'
+  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất xanh có mũi tên chạy ở trên; thanh dài xanh dương (Trái Đất 30 km/giây) nối tiếp một đoạn ngắn cam (+3 km/giây) nhấp nháy; tàu trắng nhỏ phía trên đoạn
+    cam, lửa vàng ở đuôi'
   layers:
   - earth
   - bar
@@ -259,9 +267,9 @@ assets:
     period_s: 0.8
   - layer: rocket
     recipe: bob
-    amp: 4
-    ax: 10
-    period_s: 0.8
+    amp: 6
+    ax: 26
+    period_s: 0.9
 - id: A-DUONG-ELIP
   file: assets/A-DUONG-ELIP.svg
   kind: diagram
@@ -276,9 +284,9 @@ assets:
   - layer: craft
     recipe: along
     path: flow
-    count: 2
-    period_s: 3.0
-    r: 9
+    count: 3
+    period_s: 2.4
+    r: 12
     color: '#FFFFFF'
     fade: 0.1
 - id: A-DUONG-THANG-GACH
@@ -291,6 +299,12 @@ assets:
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: cross
+    recipe: twinkle
+    lo: 0.25
+    hi: 1
+    period_s: 0.8
 - id: A-SAO-HOA-NAY
   file: assets/A-SAO-HOA-NAY.svg
   kind: diagram
@@ -476,7 +490,8 @@ assets:
 - id: A-BA-THE
   file: assets/A-BA-THE.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): ba thẻ ngang bo tròn xếp dọc, mỗi thẻ có huy hiệu số vàng 1, 2, 3 ở trái và biểu tượng nhỏ trắng (hai hành tinh cùng chạy, bia ngắm, cờ lê nắn đường) ở phải; chữ thật đặt giữa thẻ'
+  description: 'Sơ đồ cao (viewBox 600×700): ba thẻ ngang bo tròn xếp dọc, mỗi thẻ có huy hiệu số vàng 1, 2, 3 ở trái và biểu tượng nhỏ trắng (hai hành tinh cùng chạy, bia ngắm, cờ lê nắn đường) ở phải;
+    chữ thật đặt giữa thẻ'
   layers:
   - cards
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction

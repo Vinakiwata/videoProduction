@@ -393,6 +393,6 @@ MOTION = {
                    {"layer": "kids", "recipe": "bob", "amp": 2, "ax": 0, "period_s": 0.5}],
     "A-SAN-BONG": [{"layer": "ball", "recipe": "along", "path": "flow", "count": 1, "period_s": 1.4, "r": 16, "color": W, "fade": 0.05},
                    {"layer": "runner", "recipe": "bob", "amp": 8, "ax": 6, "period_s": 0.5}],
-    "A-ANG-TEN": [{"layer": "waves", "recipe": "along", "path": "flow", "spacing": 70, "period_s": 0.7, "shape": "ripple", "size": 26, "width": 5, "fade": 0.4, "opacity": 0.9}],
+    "A-ANG-TEN": [{"layer": "waves", "recipe": "along", "path": "flow", "spacing": 50, "period_s": 0.6, "shape": "ripple", "size": 38, "width": 7, "fade": 0.3, "opacity": 1}],
     "A-SAO-HOA-MAT": [{"layer": "dust", "recipe": "bob", "amp": 3, "ax": 24, "period_s": 3.0}],
 }

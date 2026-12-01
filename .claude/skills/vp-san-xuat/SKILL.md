@@ -89,6 +89,9 @@ Mỗi công đoạn:
 - **Chữ hai dòng luôn đặt `\n` cố định**: để trình duyệt tự ngắt thì hay rơi một chữ xuống dòng ('tốc độ ánh / sáng'). Sau `voice calibrate`, kiểm lại thời gian đọc chữ theo **độ dài thật của từng câu giọng** (0,3 s/từ + 1 s), không chỉ theo ước tính.
 - **Video nhiều câu (≥ 28 đoạn)**: `timeline build --breath 0.45 --breath-scene 0.8` cho nhịp Shorts gọn (mặc định 0,6/0,9 chèn gần 20 s lặng). Đọc lại toàn bộ phụ đề sau timeline: cụm hai âm tiết bị ngắt thì thêm NO_BREAK có test.
 - **Sơ đồ chỉ có chấm nhỏ chạy** vẫn bị RND-A04 coi là đứng hình: thêm một lớp dập dềnh lớn mang nghĩa (Mặt Trời nhìn thấy nhấp nhô ở sơ đồ khúc xạ).
+- **Đo hoạt động hình trước khi chấm QC** (video bắn trúng Sao Hỏa 1/12/2026): đoạn 4–5,3 s ít chuyển động (sơ đồ có chấm nhỏ, thanh tốc độ, ăng ten) nên sửa ngay — thêm nhấp nháy cho dấu nhấn, chấm to hơn, vật nhích mạnh hơn — rồi render lại; cả video không còn đoạn ≥ 4 s.
+- **Sơ đồ quỹ đạo dùng một hệ toạ độ chung** (Mặt Trời, bán kính quỹ đạo, hàm `pol()`/`elip_pt()` trong `canh.py`) cho cảnh nền và mọi lớp phủ cùng cỡ 540×960: lớp phủ khớp tuyệt đối, đổi một số là cả bộ đổi theo. Hành tinh quay thật bằng `rotate` quanh tâm Mặt Trời (chu kỳ âm = ngược chiều kim đồng hồ). Trôi ngang lặp dùng `rise` với `dy: 0.01` (dy = 0 bị thay bằng mặc định).
+- **Chữ đăng không nêu điều video không nói** (vd. 'của NASA' khi lời đọc không nhắc NASA).
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 - **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.
