@@ -72,6 +72,10 @@ sources:
   title: Britannica - Where did writing first develop? Explicit evidence of Sumerian script after 3200 BCE (about 5,200 years ago)
   url: https://www.britannica.com/question/Where-did-writing-first-develop
   accessed: '2026-12-01'
+- id: SRC17
+  title: NASA Glenn Research Center - How fast is the speed of light? A traveler at light speed would circle the equator about 7.5 times in one second
+  url: https://www.grc.nasa.gov/www/K-12/Numbers/Math/Mathematical_Thinking/how_fast_is_the_speed.htm
+  accessed: '2026-12-01'
 scenes:
 - id: S01
   title: Móc
@@ -123,12 +127,13 @@ scenes:
     est_duration_s: 3.2
   - id: S02-02
     kind: voice
-    text: Ánh sáng đi ba trăm nghìn ki lô mét mỗi giây, nhanh nhất vũ trụ.
-    visual: Chấm sáng vàng chạy dọc đường từ Mặt Trời xuống
+    text: Ánh sáng đi ba trăm nghìn ki lô mét mỗi giây, đủ chạy quanh Trái Đất bảy vòng rưỡi.
+    visual: Chấm sáng vàng chạy dọc đường từ Mặt Trời xuống Trái Đất
     on_screen_text: 300.000 km mỗi giây
     source_ids:
     - SRC2
-    est_duration_s: 3.4
+    - SRC17
+    est_duration_s: 4.3
   - id: S02-03
     kind: voice
     text: Chia ra, mỗi tia nắng phải bay khoảng năm trăm giây, tức tám phút hai mươi giây.

@@ -19,3 +19,4 @@ Ngày tra: 1/12/2026. Mỗi khẳng định → nguồn → ý trong nguồn (di
 | Lúc thấy Mặt Trời chạm chân trời, thật ra đã lặn | SRC13, SRC14, SRC15 | Đài Thiên văn Hồng Kông: Mặt Trời thật lặn dưới chân trời trước khi hoàng hôn xảy ra; BAA và timeanddate cùng ý |
 | Khúc xạ nâng hình lên nhiều hơn cả bề rộng Mặt Trời | SRC13 | Lúc hoàng hôn tâm Mặt Trời thật ở −50′: 16′ là bán kính, còn khoảng 34′ là khúc xạ — lớn hơn cả đường kính Mặt Trời (khoảng 32′) |
 | Mặt Trăng (câu hỏi bình luận) | SRC2 | Ánh sáng từ Mặt Trăng mất khoảng một giây (đáp án dự kiến: khoảng 1,3 giây) |
+| Ánh sáng đủ chạy quanh Trái Đất bảy vòng rưỡi mỗi giây | SRC17 | NASA Glenn: đi với tốc độ ánh sáng sẽ vòng quanh xích đạo khoảng 7,5 lần trong một giây (chu vi xích đạo khoảng 40.075 km). Thay cho "nhanh nhất vũ trụ" theo yêu cầu chủ dự án 1/12/2026 — tránh khẳng định tuyệt đối |

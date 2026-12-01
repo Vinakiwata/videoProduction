@@ -119,7 +119,7 @@
 
 *Ghi chú:* Mặt Trời trên phải, Trái Đất dưới trái; sao nhấp nháy.
 
-### S02-02 — Ánh sáng đi ba trăm nghìn ki lô mét mỗi giây, nhanh nhất vũ trụ.
+### S02-02 — Ánh sáng đi ba trăm nghìn ki lô mét mỗi giây, đủ chạy quanh Trái Đất bảy vòng rưỡi.
 
 **S02-02-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Ánh sáng đi 300.000 km mỗi giây
