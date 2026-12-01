@@ -216,8 +216,10 @@ MOTION = {
     "A-COT-NANG-LUONG": [{"layer": "equal", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 1.0},
                          {"layer": "icons", "recipe": "bob", "amp": 6, "ax": 0, "period_s": 1.4}],
     "A-MT-THAT": [{"layer": "arrow", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.9}],
-    "A-KHUC-XA": [{"layer": "raydot", "recipe": "along", "path": "flow", "count": 3, "period_s": 1.4, "r": 9, "color": Y, "fade": 0.2},
-                  {"layer": "real", "recipe": "twinkle", "lo": 0.5, "hi": 1, "period_s": 1.2}],
+    "A-KHUC-XA": [{"layer": "raydot", "recipe": "along", "path": "flow", "count": 4, "period_s": 1.2, "r": 13, "color": Y, "fade": 0.2},
+                  {"layer": "real", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 1.2},
+                  {"layer": "apparent", "recipe": "bob", "amp": 14, "ax": 0, "period_s": 1.6},
+                  {"layer": "air", "recipe": "twinkle", "lo": 0.55, "hi": 1, "period_s": 2.0}],
     "A-MAT-GACH": [{"layer": "slash", "recipe": "twinkle", "lo": 0.6, "hi": 1, "period_s": 0.8}],
     "A-BINH-LUAN": [{"layer": "heart", "recipe": "twinkle", "lo": 0.5, "hi": 1, "period_s": 1.0}],
 }

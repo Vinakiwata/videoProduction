@@ -813,7 +813,7 @@
       "w": 76.0,
       "h": 10.5
      },
-     "text": "lực hút: tốc độ ánh sáng",
+     "text": "lực hút:\ntốc độ ánh sáng",
      "style": "label",
      "font_px": 64,
      "color": "#FFC907",
@@ -2832,18 +2832,32 @@
      "layer": "raydot",
      "recipe": "along",
      "path": "flow",
-     "count": 3,
-     "period_s": 1.4,
-     "r": 9,
+     "count": 4,
+     "period_s": 1.2,
+     "r": 13,
      "color": "#FFC907",
      "fade": 0.2
     },
     {
      "layer": "real",
      "recipe": "twinkle",
-     "lo": 0.5,
+     "lo": 0.3,
      "hi": 1,
      "period_s": 1.2
+    },
+    {
+     "layer": "apparent",
+     "recipe": "bob",
+     "amp": 14,
+     "ax": 0,
+     "period_s": 1.6
+    },
+    {
+     "layer": "air",
+     "recipe": "twinkle",
+     "lo": 0.55,
+     "hi": 1,
+     "period_s": 2.0
     }
    ]
   },
@@ -2904,7 +2918,7 @@
    "motion": []
   }
  },
- "input_hash": "35cb4cec7e0fdbe1fd39bc76e032942e90a199a7d599f463671ec0f0199d7c0a",
+ "input_hash": "b2e19b7d425fce3ca41c5b2404dfcc302a3b48b4e52f3052a1a5d52482739e43",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",

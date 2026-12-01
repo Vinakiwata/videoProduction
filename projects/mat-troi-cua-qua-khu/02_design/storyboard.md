@@ -180,7 +180,7 @@
 | e0 | A-VU-TRU | 0,0,100,100 |  | shimmer |  |
 | e4 | A-CHUOI-SANG | 0,0,100,100 |  |  |  |
 | ⭐ e3 | A-SONG-HAP-DAN | 0,0,100,100 | fade @0.15 0.3s |  |  |
-| e2 | chữ "lực hút: tốc độ ánh sáng" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e2 | chữ "lực hút: / tốc độ ánh sáng" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 
 *Ghi chú:* Vòng sóng lan ra cùng nhịp với chuỗi sáng.
 
