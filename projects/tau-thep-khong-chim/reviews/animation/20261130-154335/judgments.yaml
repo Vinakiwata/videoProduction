@@ -1,0 +1,34 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard bản làm sâu dùng 45 asset ở 82 chỗ (30 khung). assets.yaml đủ 45 mục, hiệu tập hợp mã bằng rỗng (animation sync): 40 SVG vẽ bằng _src/ve_hinh.py và canh.py (12 hình mới: áp suất theo độ sâu, thước 16 m, mũi tên trên/dưới, tàu quan tài, sức nổi dự trữ, tàu một khoang, khay đá, khay nghiêng, thuyền mành, tàu nước tràn vách, công ước, góc bếp), 5 PNG linh vật chép từ kênh (thắc mắc, ngạc nhiên, thích lắm, vui, logo). 28 asset có chuyển động theo lớp: biển (mây, sóng, vệt nắng), mặt cắt dưới nước (bọt, tia sáng, gợn mặt nước), tàu/thuyền dập dềnh, lực đẩy và sức nổi dự trữ nhấp nháy, nước ngập/tràn nhấp nháy, mũi tên áp suất lắc ngang, dấu hỏi và ổ khoá lắc, con dấu công ước nhấp nháy.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (45 hình, hai nền nâu và xanh) và ghép thử cả 30 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png).
+
+    - Mặt cắt dọc tàu và tàu 16 khoang có đường nước nét đứt trùng mặt nước 34 % của cảnh; tàu một khoang ngập, tàu chỉ ngập khoang mũi hơi chúi, tàu 16 khoang chúi 4° rồi 12° với nước tràn qua đỉnh vách — đúng thứ tự lời.
+
+    - Thước 16 m nằm sát mạn trái từ mặt nước tới đáy; mũi tên trên boong nhỏ, dưới đáy to.
+
+    - Thuyền quan tài và thuyền mành có đường nước trùng mặt biển 56 %; hàng chất cao sát boong, sóng trùm.
+
+    - Góc bếp: chậu nằm đúng mặt bàn 54 %, thuyền giấy bạc nổi đúng mặt nước chậu, ba đồng xu nằm trong lòng thuyền, viên giấy bạc rơi chạm đáy chậu.
+
+    - Đã sửa tàu nhỏ trên cuộn công ước bị chìm vào nền xanh đậm (đổi thân trắng, vách xanh đậm).'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: '50 lượt vào không ghi ease (chủ yếu fade của nhãn và nền); motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, draw ease_in_out, scale_in/slide/drop/grow/wipe ease_out; vòng bob/pulse/shimmer sine_in_out; không chuyển động tuyến tính cứng.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: đinh rơi chìm; tàu trượt vào rồi dập dềnh; mũi tên áp suất hiện dần từ trên xuống, to dần (càng sâu ép càng mạnh); lực đẩy mọc dưới đáy; tàu hạ dần tới khi hai lực bằng nhau; khối thép bật ở mặt nước rồi rơi xuống đáy; khoang không khí lấp lánh; thuyền quan tài chồng chềnh với sóng trùm; nước dâng tới vạch; sức nổi dự trữ nhấp nháy; nước dâng khắp thân một khoang; vách ngăn hiện dần (wipe) + khay đá bật; chỉ khoang mũi ngập; tàu 16 khoang chuyển sang chúi; nước tràn qua đỉnh vách + khay nghiêng; con dấu công ước; giấy bạc chìm → thuyền nổi + đồng xu rơi.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient (vệt nắng, tia sáng, sức nổi dự trữ bằng mảng phẳng có opacity), nét tròn ở mũi tên, thước, vách. Bóng đổ nhẹ cho cốc, tàu, cân, khối nước, chậu, công ước, bình luận. Hình lặp lại dùng chung hàm: section()/SEC cho mọi mặt cắt dọc (bí ẩn, khoang, dự trữ, một khoang, ngập), liner() cho mọi tàu 16 khoang (ngang, chúi, tràn), tray() cho hai khay đá, arrow_v()/arrow_h() cho mọi mũi tên, ship_side() cho tàu hàng ở ảnh bìa và trong bài. Icon/sơ đồ ≤ 4 màu nhận diện; cảnh ≤ 13 màu (≤ 16).'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 40 SVG vector thuần (ANI-A02 đạt), mỗi SVG cắt theo viewBox. Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt). Ảnh bìa 12 màu, góc bếp 9 màu, mặt cắt dưới nước 13 màu.
+  fix: ''

@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời ''Đúng, sạch, đồng nhất''. Đối chiếu đo đạc: 16 câu đúng danh sách bộ giọng (văn bản đã đọc khớp script, VOI-A03); thời lượng từng đoạn khớp số âm tiết (4,15–4,97 âm tiết/giây, không đoạn nào ngắn bất thường cho thấy đọc sót).'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Kịch bản không có tên riêng, số, viết tắt hay từ nước ngoài trong lời đọc ('nitơ, ôxy' chỉ nằm trong mô tả hình); không cần từ điển phát âm.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời ''Đúng, sạch, đồng nhất''. Đo: đỉnh ≤ −1 dBFS, lặng hai đầu ≤ 0,35 giây, lặng giữa câu 0,04–0,58 giây (VOI-A02/A04 đạt); chuẩn −16 LUFS; mỗi lượt đã cắt lặng và chọn lượt tốt nhất trong 3.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: 'Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời ''Đúng, sạch, đồng nhất''. Đo: cao độ trung vị 121,2 Hz, độ lệch giữa các đoạn 1,9 nửa cung (cân tốc độ ±12%), tốc độ trung vị 4,42 âm tiết/giây; cùng preset Xuân Vĩnh +2,5 nửa cung như video trước.'
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: Chủ dự án nghe voice_full.wav (bau_troi_giong_v1.wav, 46,7 giây) ngày 29/11/2026 và trả lời 'Đúng, sạch, đồng nhất'. Câu hỏi S01-01 'Màu xanh ấy từ đâu ra?' và câu cảm 'Vì thế, bầu trời màu xanh!' có khoảng ngắt riêng (tách câu, lặng sau câu hỏi 0,55 giây); câu dài S03-03, S04-01 ngắt đúng dấu phẩy.
+  fix: ''
+VOI-C07:
+  verdict: na
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn Xuân Vĩnh của VieNeu-TTS v3 Turbo (BRF-A03), không nhân bản giọng người thật.'
+  fix: ''

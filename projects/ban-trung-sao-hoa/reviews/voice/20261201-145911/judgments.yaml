@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm. (1) Tách theo câu: 31 câu trong 25 đoạn, mỗi câu 3 lượt tạo độc lập trên Mac (vieneu-mac), nhập đủ 93 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết của đoạn đã chọn so với số âm tiết kịch bản: 0,84–1,07 ở 23/25 đoạn; S03-01 0,77 — ba lượt dài 2,72–2,88 s, gần bằng nhau, tốc độ tính trên đủ âm tiết 4,6 âm tiết/giây, nên là bộ đếm gộp âm tiết đọc liền (''Bí mật thứ hai''), không phải sót; S04-04 1,12 — kịch bản tính ''Perseverance'' là 1 âm tiết, giọng đọc đúng 4 âm tiết ''Pơ xơ vi rần'' (17 − 1 + 4 = 20, đếm được 19). Không lặp. (3) voice_manifest không ghi lỗi đoạn. Ghi rõ để chủ dự án nghe lại S03-01 ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Tên nước ngoài duy nhất 'Perseverance' khai meta.pronunciation 'Pơ xơ vi rần' và đã áp vào câu đọc (bộ giọng S03-06, S04-04 ghi 'Pơ xơ vi rần'); phụ đề giữ đúng tên tàu. Tên 'Hohmann', 'NASA' không có trong lời đọc. Mọi số viết bằng chữ ('hai mươi bốn', 'chín phút', 'bốn mươi lăm', 'ba mươi', 'ba ki lô mét', 'bảy tháng', 'bốn trăm bảy mươi hai triệu', 'hai trăm lẻ ba ngày', 'bốn mươi lăm độ', 'hai mươi sáu tháng', 'hai phút', 'ba lần', 'nửa tỉ', 'tám ki lô mét'). Không ký hiệu.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 25 đoạn. Đỉnh cao nhất −1,49 dBFS, không méo. Đầu đoạn: 10 ms đầu ≤ −50,9 dBFS, thấp hơn mức đoạn (−17,8…−14,5 dBFS RMS) ≥ 34,9 dB: không cắt chữ đầu, không tiếng bụp. Cuối đoạn: 10 ms cuối ≤ −45,0 dBFS, thấp hơn mức đoạn ≥ 29,3 dB (đoạn thấp nhất là đuôi hơi thở nhẹ, không phải chữ bị cắt). Toàn bài −16,4 LUFS, LRA 2,3 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 117,6–128,0 Hz, trung vị 124,0 Hz, độ lệch 1,47 nửa cung. Tốc độ 3,96–5,08 âm tiết/giây, trung vị 4,50 (đã hiệu chỉnh vào hồ sơ kênh). Mọi đoạn chuẩn −16 LUFS.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: 12 đoạn có ngừng 0,36–0,54 s ở dấu phẩy/chấm/hai chấm/hỏi (S01-03 0,42 s trước ''Làm sao bắn trúng?''; S02-05 0,42 s giữa hai câu; S03-03 0,44 s sau ''đang chạy:''; S03-04 0,52 s sau ''bay thẳng.''; S03-05 0,38 s; S03-07 0,44 s; S04-02 0,50 s; S04-03 0,48 s; S04-04 0,48 s; S04-05 0,44 s sau ''Kết quả:''; S05-02 0,54 s trước ''Bình luận…''); câu một hơi như ''Bí mật thứ nhất…'' không ngừng thừa. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 12 khung từ MP4 ở 0,5 / 7 / 15 / 31 / 46 / 60 / 74 / 79 / 89 / 97 / 100 / 114 s (/tmp/mr_all.png) và so với contact.png của 07 (131 khung mốc): khớp từng khung — ảnh bìa chữ vẽ sẵn, bạn nhỏ vẫy Mặt Trời, đồng hồ, Khỉ thắc mắc, logo; ''hơi ấm: hàng chục nghìn năm'' trên đồi chiều có tia nắng; ''300.000 km mỗi giây'' chuỗi chấm sáng từ Mặt Trời xuống Trái Đất; ''lực hút: tốc độ ánh sáng'' với vòng sóng (đã đặt xuống dòng cố định sau khi lần render đầu thấy chữ ''sáng'' rơi một mình); ''chưa tới 1 mm đã va'' đường zíc zắc trong mặt cắt; trục thời gian ''170.000 năm trước''; tia neutrino thẳng giữa zíc zắc; bàn tay mưa hạt ''100 tỉ hạt qua móng tay''; hai cột ''trước''/''hôm nay''; hoàng hôn vòng Mặt Trời thật dưới chân trời; khúc xạ; trời đêm + bình luận + Khỉ vui. RND-A06 (PSNR độ sáng ≥ 40 dB ở mọi khung mốc) và RND-A04 (không đứng hình > 4 s — đã thêm chuyển động cho khung khúc xạ sau lần render đầu báo 4,9 s ở 98,7 s) đạt.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3576 khung (119,2 s) = timeline (RND-A05), bitrate trung bình 0,79 Mb/s (nhiều sao và chấm chuyển động). Soi vùng cắt cỡ thật 700×600 ở mặt cắt Mặt Trời có đường zíc zắc mảnh (71 s, /tmp/mr_crop.png): nét trắng 3 px sắc, vân sóng mờ trên nền cam không vỡ khối, không dải màu; cảnh sao (vũ trụ, trời đêm) chấm nhỏ còn rõ, không nhoè.'
+  fix: ''

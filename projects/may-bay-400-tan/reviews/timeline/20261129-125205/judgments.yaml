@@ -1,0 +1,26 @@
+TML-C03:
+  verdict: pass
+  evidence: "Đối chiếu cue với nhịp lời đo bằng voice_pauses. Không cue nào vào muộn quá 0,5 giây so với từ khoá.
+    - 2,93 s: số '400 tấn' + pop, câu 1 kết thúc ở 3,53 s; 'bốn trăm tấn' ≈ 2,9–3,5 s.
+    - 3,83 s: máy bay ngóc mũi, đầu 'Vậy mà nó vẫn bay lên được'.
+    - 5,30 s: Khỉ thắc mắc, ngay sau lặng 5,20 s, đúng 'Vì sao vậy?'.
+    - 12,37 s: dòng khí + whoosh, ngay trước 'cánh bẻ' (lặng 12,73 s sau 'lao nhanh,'); mũi tên khí xuống 13,53 s ≈ 'đi xuống'.
+    - 16,97 s: mũi tên lực nâng + pop, trước 'đẩy ngược cánh lên' (lặng 17,07 s).
+    - 22,30 s: 'áp suất thấp', trước 'áp suất thấp hơn' (lặng 22,53 s); 'áp suất cao' 23,23 s ≈ 'phía dưới cánh'.
+    - 27,37 s: lực nâng mọc lại, trước 'cùng một lực nâng' (lặng 27,53 s).
+    - 30,70 s: cột 4X và 'tốc độ x2', đúng 'Nhanh gấp đôi' (lặng 30,73 s).
+    - 35,50 s: '~300 km/h' ≈ 'ba trăm'.
+    - 39,60 s: ô tạ + '1 m² gánh 700 kg', trước 'mỗi mét vuông gánh' (lặng 39,83 s).
+    - 44,10 s: Khỉ ngạc nhiên, ngay sau 'Còn động cơ?' (lặng 44,03 s); mũi tên đẩy 45,40 s, trước 'mà đẩy nó lao tới' (lặng 45,47 s).
+    - 51,20 s: Khỉ vui + pop ≈ 'nhấc bổng'.
+    - 54,40 s: nút + click, giữa lời CTA.
+    Có 7 SFX trong 57,4 s."
+  fix: ""
+TML-C05:
+  verdict: na
+  evidence: "timeline.yaml có music: []. Kênh không dùng nhạc nền (chủ dự án chốt 'Không dùng nhạc' ở Tool 09), nên không có ducking, nguồn hay giấy phép để kiểm."
+  fix: ""
+TML-C07:
+  verdict: pass
+  evidence: "breath_s: giữa câu liền mạch 0,6 s (S02-01, S02-02, S03-01, S04-01, S04-02, S05-01); sau câu hỏi móc S01-01 1,0 s; sau hai ý lớn S02-03 (lực nâng) và S04-03 (diện tích cánh) 0,9 s; S05-02 0,7 s trước CTA. S03-02 breath 0 nối đoạn lặng S03-03 0,6 s (28,40→29,00 s) để hình lực nâng ngấm. Đuôi sau CTA 1,0 s. Phụ đề trong đoạn cắt đúng nhịp ngừng thật: 3,533 / 8,400 / 16,133 / 22,533 / 45,467 / 50,567 s trùng voice_pauses (đã sửa thuật toán: cụm kết bằng dấu câu tìm lặng thật trong ±0,8 s; không ngắt giữa 'ki lô mét', 'ba trăm', 'so với'). Tổng 57,37 s ≤ 60 s."
+  fix: ""

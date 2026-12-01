@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 (scale in_color_matrix=bt709) ở 2 / 8 / 26 / 33 / 48 / 62 / 78 / 85 s, xếp thành /tmp/r_all.png rồi so với contact.png của 07. Khớp từng khung: cốc nước + đinh đang rơi (2 s), lưới 500 máy bay trên tàu (8 s), cân ''Ác-si-mét tìm ra'' (26 s), hai lực + ''sức nặng'' (33 s), khối thép cạnh tàu ''thép đặc: cạnh 29 m'' (48 s), vạch tải trọng + ''tới vạch: dừng'' (62 s), tàu 16 khoang chúi có tảng băng (78 s), thuyền giấy bạc trong chậu (85 s). Chữ hai dòng ngắt đúng storyboard (''16 khoang, chịu được 4 / thủng 5 khoang: chìm''). RND-A06 PSNR độ sáng ≥ 40 dB ở mọi khung mốc. Đã render lại sau khi thu nhỏ máy bay trong lưới 500 máy bay (soi cỡ thật thấy chồng nhau thành cột); bản mới tách rời từng chiếc.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18 (preset veryfast), H.264 yuv420p BT.709, 2877 khung (95,9 s), bitrate trung bình 0,77 Mb/s (mảng phẳng nhiều). Soi vùng cắt cỡ thật 700×500 ở hai cảnh nhiều chi tiết nhất (/tmp/crops.png, /tmp/crop2.png): lưới 500 máy bay nhỏ (8 s) từng chiếc sắc nét, không nhoè; mặt cắt tàu trên nước có sóng, bọt, tia sáng (48,5 s) mép sạch, không vỡ khối. RND-A04 đạt: không đoạn đứng hình > 4 giây.'
+  fix: ''
