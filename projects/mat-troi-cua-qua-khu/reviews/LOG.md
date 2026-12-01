@@ -29,3 +29,5 @@
 | 2026-12-01T11:10:34+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261201-110935/report.md](render/20261201-110935/report.md) |
 | 2026-12-01T11:12:27+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261201-111225/report.md](timeline/20261201-111225/report.md) |
 | 2026-12-01T11:13:01+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261201-111256/report.md](mix/20261201-111256/report.md) |
+| 2026-12-01T11:15:16+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261201-111459/report.md](final/20261201-111459/report.md) |
+| 2026-12-01T11:15:56+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261201-111554/report.md](package/20261201-111554/report.md) |
