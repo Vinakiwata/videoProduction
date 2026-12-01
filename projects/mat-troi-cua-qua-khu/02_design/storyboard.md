@@ -83,7 +83,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e0 | A-DOI-CHIEU | 0,0,100,100 |  | shimmer |  |
-| e2 | chữ "Mặt Trời của / 8 phút trước" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e2 | chữ "8 phút trước" (label, 64px, #FFC907) | 7,12,76,6 | fade @0 0.3s |  |  |
 | ⭐ e3 | A-DONG-HO | 8,29,24,13.5 | pop @0.35 0.4s |  |  |
 
 🔊 pop ← e3.enter
@@ -155,7 +155,7 @@
 |---|---|---|---|---|---|
 | ⭐ e0 | A-VU-TRU-TAT | 0,0,100,100 |  | shimmer |  |
 | e3 | A-CHUOI-SANG | 0,0,100,100 |  |  |  |
-| e2 | chữ "biến mất: / vẫn sáng 8 phút" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0.1 0.3s |  |  |
+| e2 | chữ "biến mất: / vẫn sáng 8 phút" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 
 *Ghi chú:* Chỗ Mặt Trời chỉ còn vòng nét đứt nhưng chuỗi sáng vẫn đang bay tới Trái Đất.
 
@@ -180,7 +180,7 @@
 | e0 | A-VU-TRU | 0,0,100,100 |  | shimmer |  |
 | e4 | A-CHUOI-SANG | 0,0,100,100 |  |  |  |
 | ⭐ e3 | A-SONG-HAP-DAN | 0,0,100,100 | fade @0.15 0.3s |  |  |
-| e2 | chữ "lực hút đi nhanh / bằng ánh sáng" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e2 | chữ "lực hút: tốc độ ánh sáng" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 
 *Ghi chú:* Vòng sóng lan ra cùng nhịp với chuỗi sáng.
 
@@ -193,7 +193,7 @@
 |---|---|---|---|---|---|
 | e3 | chữ "LIGO, 2017" (label, 64px, #FFC907) | 7,12,76,6 | fade @0.15 0.3s |  |  |
 | ⭐ e2 | A-HAI-TIN-HIEU | 7,20,76,49.88 | scale_in @0 0.5s |  |  |
-| e4 | chữ "về gần như cùng lúc" (label, 64px, #FFC907) | 7,69.5,76,5.2 | fade @0.25 0.3s |  |  |
+| e4 | chữ "về gần như cùng lúc" (label, 64px, #FFC907) | 7,69.5,76,5.2 | fade @0.15 0.3s |  |  |
 
 🔊 click ← e2.enter
 
@@ -282,7 +282,7 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
-| e3 | chữ "thấy Mặt Trời / hiện tại?" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e3 | chữ "có cách nào?" (label, 64px, #FFC907) | 7,12,76,6 | fade @0 0.3s |  |  |
 | e2 | A-LOI-MAT-TROI | 7,25,76,42.75 | fade @0 0.3s |  |  |
 | ⭐ e4 | A-DAU-HOI | 36,31,18,19 | pop @0.2 0.4s | bob |  |
 
@@ -332,7 +332,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BAN-TAY | 0,0,100,100 |  | shimmer |  |
-| e2 | chữ "100 tỉ hạt / qua móng tay" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0.05 0.3s |  |  |
+| e2 | chữ "100 tỉ hạt / qua móng tay" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 
 *Ghi chú:* Chấm trắng rơi xuyên qua bàn tay liên tục.
 

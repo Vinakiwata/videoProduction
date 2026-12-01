@@ -13,9 +13,9 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-00 | 🔇 im lặng |  | Ảnh bìa: bạn nhỏ ngồi trên đồi nhìn hoàng hôn, Mặt Trời lớn có đồng hồ 8:20; chữ BẠN CHƯA TỪNG THẤY MẶT TRỜI CỦA HIỆN TẠI; Khỉ thắc mắc |  | 1 |
-| 00:01.0 | S01-01 | 🎙️ giọng | Bạn chưa bao giờ nhìn thấy Mặt Trời của hiện tại. <sub>[SRC1]</sub> | Bạn nhỏ ngồi trên đồi ngắm Mặt Trời buổi chiều; chữ hiện | whoosh | 2.5 |
-| 00:03.5 | S01-02 | 🎙️ giọng | Mặt Trời bạn thấy lúc này là Mặt Trời của tám phút trước. <sub>[SRC1]</sub> | Đồng hồ nhỏ cạnh Mặt Trời quay ngược về 8 phút trước |  | 3 |
-| 00:06.5 | S01-03 | 🎙️ giọng | Còn hơi ấm trên da bạn đã lên đường từ hàng chục nghìn năm trước. <sub>[SRC6, SRC8]</sub> | Tia nắng chạm tay bạn nhỏ; nhãn hàng chục nghìn năm; Khỉ ngạc nhiên |  | 3.4 |
+| 00:01.0 | S01-01 | 🎙️ giọng | Bạn chưa bao giờ nhìn thấy Mặt Trời của hiện tại. <sub>[SRC1]</sub> | Bạn nhỏ ngồi trên đồi ngắm Mặt Trời buổi chiều; chữ hiện | whoosh | 2.4 |
+| 00:03.4 | S01-02 | 🎙️ giọng | Mặt Trời bạn thấy lúc này là Mặt Trời của tám phút trước. <sub>[SRC1]</sub> | Đồng hồ nhỏ cạnh Mặt Trời quay ngược về 8 phút trước |  | 2.9 |
+| 00:06.3 | S01-03 | 🎙️ giọng | Còn hơi ấm trên da bạn đã lên đường từ hàng chục nghìn năm trước. <sub>[SRC6, SRC8]</sub> | Tia nắng chạm tay bạn nhỏ; nhãn hàng chục nghìn năm; Khỉ ngạc nhiên |  | 3.3 |
 
 ## S02 · Tám phút
 
@@ -23,13 +23,13 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:09.9 | S02-01 | 🎙️ giọng | Mặt Trời cách chúng ta khoảng một trăm năm mươi triệu ki lô mét. <sub>[SRC1]</sub> | Vũ trụ: Mặt Trời trên, Trái Đất dưới, thước đo giữa hai bên |  | 3.2 |
-| 00:13.1 | S02-02 | 🎙️ giọng | Ánh sáng đi ba trăm nghìn ki lô mét mỗi giây, đủ chạy quanh Trái Đất bảy vòng rưỡi. <sub>[SRC2, SRC17]</sub> | Chấm sáng vàng chạy dọc đường từ Mặt Trời xuống Trái Đất |  | 4.3 |
-| 00:17.4 | S02-03 | 🎙️ giọng | Chia ra, mỗi tia nắng phải bay khoảng năm trăm giây, tức tám phút hai mươi giây. <sub>[SRC2, SRC3]</sub> | Phép chia hiện ra, kết quả 8 phút 20 giây nảy lên | pop | 3.8 |
-| 00:21.2 | S02-04 | 🎙️ giọng | Nếu Mặt Trời đột nhiên biến mất, bầu trời vẫn sáng thêm tám phút. <sub>[SRC2, SRC4]</sub> | Mặt Trời tắt nhưng chuỗi ánh sáng vẫn đang bay tới Trái Đất |  | 3.2 |
-| 00:24.4 | S02-05 | 🎙️ giọng | Trái Đất cũng vẫn quay quanh một Mặt Trời không còn nữa, trong tám phút đó. <sub>[SRC4]</sub> | Trái Đất tiếp tục chạy trên quỹ đạo nét đứt quanh chỗ trống |  | 3.6 |
-| 00:28.0 | S02-06 | 🎙️ giọng | Vì lực hút của Mặt Trời cũng lan đi đúng bằng tốc độ ánh sáng. <sub>[SRC4, SRC5]</sub> | Vòng sóng hấp dẫn lan ra cùng nhịp với chấm sáng |  | 3.4 |
-| 00:31.4 | S02-07 | 🎙️ giọng | Năm hai nghìn không trăm mười bảy, các nhà khoa học đã đo được điều này. <sub>[SRC5]</sub> | Hai tín hiệu sóng hấp dẫn và tia sáng về gần như cùng lúc; nhãn LIGO, 2017 |  | 3.6 |
+| 00:09.6 | S02-01 | 🎙️ giọng | Mặt Trời cách chúng ta khoảng một trăm năm mươi triệu ki lô mét. <sub>[SRC1]</sub> | Vũ trụ: Mặt Trời trên, Trái Đất dưới, thước đo giữa hai bên |  | 3.1 |
+| 00:12.7 | S02-02 | 🎙️ giọng | Ánh sáng đi ba trăm nghìn ki lô mét mỗi giây, đủ chạy quanh Trái Đất bảy vòng rưỡi. <sub>[SRC2, SRC17]</sub> | Chấm sáng vàng chạy dọc đường từ Mặt Trời xuống Trái Đất |  | 4.2 |
+| 00:16.9 | S02-03 | 🎙️ giọng | Chia ra, mỗi tia nắng phải bay khoảng năm trăm giây, tức tám phút hai mươi giây. <sub>[SRC2, SRC3]</sub> | Phép chia hiện ra, kết quả 8 phút 20 giây nảy lên | pop | 3.7 |
+| 00:20.6 | S02-04 | 🎙️ giọng | Nếu Mặt Trời đột nhiên biến mất, bầu trời vẫn sáng thêm tám phút. <sub>[SRC2, SRC4]</sub> | Mặt Trời tắt nhưng chuỗi ánh sáng vẫn đang bay tới Trái Đất |  | 3.1 |
+| 00:23.7 | S02-05 | 🎙️ giọng | Trái Đất cũng vẫn quay quanh một Mặt Trời không còn nữa, trong tám phút đó. <sub>[SRC4]</sub> | Trái Đất tiếp tục chạy trên quỹ đạo nét đứt quanh chỗ trống |  | 3.5 |
+| 00:27.2 | S02-06 | 🎙️ giọng | Vì lực hút của Mặt Trời cũng lan đi đúng bằng tốc độ ánh sáng. <sub>[SRC4, SRC5]</sub> | Vòng sóng hấp dẫn lan ra cùng nhịp với chấm sáng |  | 3.3 |
+| 00:30.5 | S02-07 | 🎙️ giọng | Năm hai nghìn không trăm mười bảy, các nhà khoa học đã đo được điều này. <sub>[SRC5]</sub> | Hai tín hiệu sóng hấp dẫn và tia sáng về gần như cùng lúc; nhãn LIGO, 2017 |  | 3.5 |
 
 ## S03 · Năng lượng cũ
 
@@ -37,12 +37,12 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:35.0 | S03-01 | 🎙️ giọng | Nhưng tám phút mới chỉ là chặng cuối. <sub>[SRC6]</sub> | Phóng to vào bên trong Mặt Trời | whoosh | 1.8 |
-| 00:36.8 | S03-02 | 🎙️ giọng | Năng lượng của tia nắng sinh ra trong lõi Mặt Trời, nơi nóng mười lăm triệu độ. <sub>[SRC8]</sub> | Mặt cắt Mặt Trời: lõi sáng ở giữa, nhãn 15 triệu độ |  | 3.8 |
-| 00:40.6 | S03-03 | 🎙️ giọng | Lõi đặc đến mức ánh sáng chưa đi được một mi li mét đã va phải hạt khác, rồi bật sang hướng bất kỳ. <sub>[SRC6]</sub> | Đường zíc zắc vàng chạy lòng vòng trong lớp giữa |  | 5.4 |
-| 00:46.0 | S03-04 | 🎙️ giọng | Giống như bạn bị bịt mắt, phải chen ra khỏi một sân vận động chật kín người. <sub>[SRC7]</sub> | Chấm vàng chen lòng vòng giữa đám đông chấm trắng |  | 3.8 |
-| 00:49.8 | S03-05 | 🎙️ giọng | Đi thẳng, nó chỉ cần hơn hai giây. Đi lòng vòng như thế, có ước tính lên tới một trăm bảy mươi nghìn năm. <sub>[SRC6, SRC7]</sub> | Hai con số so sánh: 2 giây và 170.000 năm | pop | 5.4 |
-| 00:55.2 | S03-06 | 🎙️ giọng | Hơi ấm bạn thấy hôm nay đã rời lõi Mặt Trời từ trước cả khi loài người biết viết chữ. <sub>[SRC6, SRC8, SRC16]</sub> | Trục thời gian dài: chữ viết ở gần cuối, điểm xuất phát xa tít bên kia; Khỉ ngạc nhiên |  | 4.5 |
+| 00:34.0 | S03-01 | 🎙️ giọng | Nhưng tám phút mới chỉ là chặng cuối. <sub>[SRC6]</sub> | Phóng to vào bên trong Mặt Trời | whoosh | 1.8 |
+| 00:35.8 | S03-02 | 🎙️ giọng | Năng lượng của tia nắng sinh ra trong lõi Mặt Trời, nơi nóng mười lăm triệu độ. <sub>[SRC8]</sub> | Mặt cắt Mặt Trời: lõi sáng ở giữa, nhãn 15 triệu độ |  | 3.7 |
+| 00:39.5 | S03-03 | 🎙️ giọng | Lõi đặc đến mức ánh sáng chưa đi được một mi li mét đã va phải hạt khác, rồi bật sang hướng bất kỳ. <sub>[SRC6]</sub> | Đường zíc zắc vàng chạy lòng vòng trong lớp giữa |  | 5.3 |
+| 00:44.8 | S03-04 | 🎙️ giọng | Giống như bạn bị bịt mắt, phải chen ra khỏi một sân vận động chật kín người. <sub>[SRC7]</sub> | Chấm vàng chen lòng vòng giữa đám đông chấm trắng |  | 3.7 |
+| 00:48.5 | S03-05 | 🎙️ giọng | Đi thẳng, nó chỉ cần hơn hai giây. Đi lòng vòng như thế, có ước tính lên tới một trăm bảy mươi nghìn năm. <sub>[SRC6, SRC7]</sub> | Hai con số so sánh: 2 giây và 170.000 năm | pop | 5.3 |
+| 00:53.8 | S03-06 | 🎙️ giọng | Hơi ấm bạn thấy hôm nay đã rời lõi Mặt Trời từ trước cả khi loài người biết viết chữ. <sub>[SRC6, SRC8, SRC16]</sub> | Trục thời gian dài: chữ viết ở gần cuối, điểm xuất phát xa tít bên kia; Khỉ ngạc nhiên |  | 4.4 |
 
 ## S04 · Hạt ma
 
@@ -50,13 +50,13 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:59.7 | S04-01 | 🎙️ giọng | Vậy có cách nào thấy Mặt Trời của hiện tại không? | Dấu hỏi lớn trên Mặt Trời |  | 2.5 |
-| 01:02.2 | S04-02 | 🎙️ giọng | Có. Nhờ một loại hạt ma tên là neutrino. <sub>[SRC12]</sub> | Hạt ma nhỏ mờ bay ra từ lõi | pop | 2.1 |
-| 01:04.3 | S04-03 | 🎙️ giọng | Neutrino sinh ra cùng lúc với năng lượng trong lõi, nhưng xuyên qua mọi thứ như không có gì. <sub>[SRC9, SRC11]</sub> | Neutrino bay thẳng xuyên qua các lớp Mặt Trời, ánh sáng vẫn kẹt lòng vòng |  | 4.3 |
-| 01:08.6 | S04-04 | 🎙️ giọng | Nó bay ra ngoài trong vài giây, và tới Trái Đất sau tám phút. <sub>[SRC9, SRC11]</sub> | Chấm neutrino chạy thẳng tới Trái Đất |  | 3.2 |
-| 01:11.8 | S04-05 | 🎙️ giọng | Mỗi giây, khoảng một trăm tỉ hạt như vậy xuyên qua móng tay bạn. <sub>[SRC11]</sub> | Bàn tay, móng tay có chấm nhỏ xuyên qua liên tục |  | 3.2 |
-| 01:15.0 | S04-06 | 🎙️ giọng | Năm hai nghìn không trăm mười bốn, một thí nghiệm nằm sâu dưới lòng núi ở Ý đã bắt được chúng. <sub>[SRC10, SRC12]</sub> | Mặt cắt ngọn núi, quả cầu dò sâu bên dưới lóe sáng |  | 4.7 |
-| 01:19.7 | S04-07 | 🎙️ giọng | Kết quả: lõi Mặt Trời hôm nay vẫn tỏa năng lượng y như một trăm nghìn năm trước. <sub>[SRC9]</sub> | Hai cột năng lượng bằng nhau: hôm nay và 100.000 năm trước; Khỉ thích lắm |  | 4.1 |
+| 00:58.2 | S04-01 | 🎙️ giọng | Vậy có cách nào thấy Mặt Trời của hiện tại không? | Dấu hỏi lớn trên Mặt Trời |  | 2.4 |
+| 01:00.6 | S04-02 | 🎙️ giọng | Có. Nhờ một loại hạt ma tên là neutrino. <sub>[SRC12]</sub> | Hạt ma nhỏ mờ bay ra từ lõi | pop | 2 |
+| 01:02.6 | S04-03 | 🎙️ giọng | Neutrino sinh ra cùng lúc với năng lượng trong lõi, nhưng xuyên qua mọi thứ như không có gì. <sub>[SRC9, SRC11]</sub> | Neutrino bay thẳng xuyên qua các lớp Mặt Trời, ánh sáng vẫn kẹt lòng vòng |  | 4.2 |
+| 01:06.8 | S04-04 | 🎙️ giọng | Nó bay ra ngoài trong vài giây, và tới Trái Đất sau tám phút. <sub>[SRC9, SRC11]</sub> | Chấm neutrino chạy thẳng tới Trái Đất |  | 3.1 |
+| 01:09.9 | S04-05 | 🎙️ giọng | Mỗi giây, khoảng một trăm tỉ hạt như vậy xuyên qua móng tay bạn. <sub>[SRC11]</sub> | Bàn tay, móng tay có chấm nhỏ xuyên qua liên tục |  | 3.1 |
+| 01:13.0 | S04-06 | 🎙️ giọng | Năm hai nghìn không trăm mười bốn, một thí nghiệm nằm sâu dưới lòng núi ở Ý đã bắt được chúng. <sub>[SRC10, SRC12]</sub> | Mặt cắt ngọn núi, quả cầu dò sâu bên dưới lóe sáng |  | 4.6 |
+| 01:17.6 | S04-07 | 🎙️ giọng | Kết quả: lõi Mặt Trời hôm nay vẫn tỏa năng lượng y như một trăm nghìn năm trước. <sub>[SRC9]</sub> | Hai cột năng lượng bằng nhau: hôm nay và 100.000 năm trước; Khỉ thích lắm |  | 4 |
 
 ## S05 · Hoàng hôn
 
@@ -64,10 +64,10 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:23.8 | S05-01 | 🎙️ giọng | Còn một điều bất ngờ nữa, ngay lúc hoàng hôn. | Bạn nhỏ trên đồi lúc hoàng hôn, trời cam | whoosh | 2.3 |
-| 01:26.1 | S05-02 | 🎙️ giọng | Khi bạn thấy Mặt Trời vừa chạm chân trời, thật ra nó đã lặn rồi. <sub>[SRC13, SRC14]</sub> | Mặt Trời chạm chân trời; hình mờ Mặt Trời thật nằm dưới chân trời |  | 3.4 |
-| 01:29.5 | S05-03 | 🎙️ giọng | Không khí bẻ cong tia nắng, nâng hình Mặt Trời lên cao hơn chỗ thật, nhiều hơn cả bề rộng của nó. <sub>[SRC13, SRC15]</sub> | Tia nắng cong qua lớp không khí; mũi tên nâng hình lên |  | 5 |
-| 01:34.5 | S05-04 | 🎙️ giọng | Nhưng nhớ nhé: dù là Mặt Trời của quá khứ, đừng bao giờ nhìn thẳng vào nó. | Biểu tượng con mắt có gạch chéo trước Mặt Trời |  | 3.8 |
+| 01:21.6 | S05-01 | 🎙️ giọng | Còn một điều bất ngờ nữa, ngay lúc hoàng hôn. | Bạn nhỏ trên đồi lúc hoàng hôn, trời cam | whoosh | 2.2 |
+| 01:23.8 | S05-02 | 🎙️ giọng | Khi bạn thấy Mặt Trời vừa chạm chân trời, thật ra nó đã lặn rồi. <sub>[SRC13, SRC14]</sub> | Mặt Trời chạm chân trời; hình mờ Mặt Trời thật nằm dưới chân trời |  | 3.3 |
+| 01:27.1 | S05-03 | 🎙️ giọng | Không khí bẻ cong tia nắng, nâng hình Mặt Trời lên cao hơn chỗ thật, nhiều hơn cả bề rộng của nó. <sub>[SRC13, SRC15]</sub> | Tia nắng cong qua lớp không khí; mũi tên nâng hình lên |  | 4.8 |
+| 01:31.9 | S05-04 | 🎙️ giọng | Nhưng nhớ nhé: dù là Mặt Trời của quá khứ, đừng bao giờ nhìn thẳng vào nó. | Biểu tượng con mắt có gạch chéo trước Mặt Trời |  | 3.7 |
 
 ## S06 · Kết
 
@@ -75,11 +75,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:38.3 | S06-01 | 🎙️ giọng | Mỗi lần nhìn lên bầu trời, bạn đang nhìn về quá khứ. <sub>[SRC2]</sub> | Bầu trời đêm có Mặt Trăng và sao; Khỉ thích lắm |  | 2.7 |
-| 01:41.0 | S06-02 | 🎙️ giọng | Vậy Mặt Trăng bạn thấy là của bao lâu trước? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận có dấu hỏi cạnh Mặt Trăng; Khỉ vui | pop | 3.6 |
-| 01:44.6 | S06-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới | click | 3.4 |
+| 01:35.6 | S06-01 | 🎙️ giọng | Mỗi lần nhìn lên bầu trời, bạn đang nhìn về quá khứ. <sub>[SRC2]</sub> | Bầu trời đêm có Mặt Trăng và sao; Khỉ thích lắm |  | 2.7 |
+| 01:38.3 | S06-02 | 🎙️ giọng | Vậy Mặt Trăng bạn thấy là của bao lâu trước? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận có dấu hỏi cạnh Mặt Trăng; Khỉ vui | pop | 3.5 |
+| 01:41.8 | S06-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới | click | 3.3 |
 
-**Tổng thời lượng: 108.0 giây**
+**Tổng thời lượng: 105.1 giây**
 
 ## Nguồn
 

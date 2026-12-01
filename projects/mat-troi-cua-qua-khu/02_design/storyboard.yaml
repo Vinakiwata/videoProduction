@@ -316,7 +316,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: &id003
+    box: &id002
       x: 7
       y: 12
       w: 76
@@ -352,17 +352,11 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    text: 'Mặt Trời của
-
-      8 phút trước'
+    text: 8 phút trước
     style: label
     font_px: 64
     color: '#FFC907'
-    box: &id002
-      x: 7
-      y: 12
-      w: 76
-      h: 10.5
+    box: *id002
     enter:
       anim: fade
       at: 0.0
@@ -412,7 +406,11 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: &id004
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
     enter:
       anim: fade
       at: 0.0
@@ -456,7 +454,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.2
@@ -492,14 +490,14 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.05
       dur_s: 0.3
   - id: e3
     asset: A-CHUOI-SANG
-    box: &id004
+    box: &id003
       x: 0
       y: 0
       w: 100
@@ -532,7 +530,7 @@ shots:
       anim: shimmer
   - id: e3
     asset: A-CHUOI-SANG
-    box: *id004
+    box: *id003
   - id: e2
     text: '150 triệu km
 
@@ -540,7 +538,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
       at: 0.0
@@ -587,7 +585,7 @@ shots:
       anim: shimmer
   - id: e3
     asset: A-CHUOI-SANG
-    box: *id004
+    box: *id003
   - id: e2
     text: 'biến mất:
 
@@ -595,10 +593,10 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
-      at: 0.1
+      at: 0.0
       dur_s: 0.3
   notes: Chỗ Mặt Trời chỉ còn vòng nét đứt nhưng chuỗi sáng vẫn đang bay tới Trái Đất.
 - id: S02-05-a
@@ -624,7 +622,7 @@ shots:
       anim: shimmer
   - id: e3
     asset: A-QUY-DAO
-    box: *id004
+    box: *id003
     enter:
       anim: draw
       at: 0.1
@@ -635,7 +633,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.05
@@ -663,22 +661,20 @@ shots:
       anim: shimmer
   - id: e4
     asset: A-CHUOI-SANG
-    box: *id004
+    box: *id003
   - id: e3
     asset: A-SONG-HAP-DAN
-    box: *id004
+    box: *id003
     enter:
       anim: fade
       at: 0.15
       dur_s: 0.3
   - id: e2
-    text: 'lực hút đi nhanh
-
-      bằng ánh sáng'
+    text: 'lực hút: tốc độ ánh sáng'
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
       at: 0.0
@@ -701,7 +697,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.15
@@ -726,7 +722,7 @@ shots:
     box: *id005
     enter:
       anim: fade
-      at: 0.25
+      at: 0.15
       dur_s: 0.3
   sfx:
   - name: click
@@ -749,7 +745,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.0
@@ -788,7 +784,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.3
@@ -825,7 +821,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.2
@@ -847,7 +843,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.1
@@ -886,7 +882,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFFFFF'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.05
@@ -923,7 +919,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.35
@@ -977,9 +973,7 @@ shots:
   transition_in: crossfade
   elements:
   - id: e3
-    text: 'thấy Mặt Trời
-
-      hiện tại?'
+    text: có cách nào?
     style: label
     font_px: 64
     color: '#FFC907'
@@ -1049,7 +1043,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.05
@@ -1093,7 +1087,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.45
@@ -1121,7 +1115,7 @@ shots:
       anim: shimmer
   - id: e3
     asset: A-CHUOI-NEUTRINO
-    box: *id004
+    box: *id003
     enter:
       anim: fade
       at: 0.05
@@ -1131,7 +1125,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.05
@@ -1164,10 +1158,10 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
-      at: 0.05
+      at: 0.0
       dur_s: 0.3
   notes: Chấm trắng rơi xuyên qua bàn tay liên tục.
 - id: S04-06-a
@@ -1196,7 +1190,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.1
@@ -1235,7 +1229,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
       at: 0.1
@@ -1319,7 +1313,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.0
@@ -1351,7 +1345,7 @@ shots:
       anim: shimmer
   - id: e3
     asset: A-MT-THAT
-    box: *id004
+    box: *id003
     enter:
       anim: fade
       at: 0.5
@@ -1361,7 +1355,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.3
@@ -1386,7 +1380,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
       at: 0.0
@@ -1439,7 +1433,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
       at: 0.3
@@ -1474,7 +1468,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.0
@@ -1507,7 +1501,7 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id002
+    box: *id004
     enter:
       anim: fade
       at: 0.0
