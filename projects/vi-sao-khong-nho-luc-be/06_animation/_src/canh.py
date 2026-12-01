@@ -18,37 +18,139 @@ def g(id_, *parts):
     return f'<g id="{id_}">' + "".join(parts) + "</g>"
 
 
-def face(cx, cy, r):
-    return (f'<circle cx="{cx - r * 0.35:.1f}" cy="{cy - r * 0.05:.1f}" r="{r * 0.09:.1f}" fill="{GREY_D}"/>'
-            f'<circle cx="{cx + r * 0.35:.1f}" cy="{cy - r * 0.05:.1f}" r="{r * 0.09:.1f}" fill="{GREY_D}"/>'
-            f'<path d="M{cx - r * 0.25:.1f} {cy + r * 0.3:.1f} Q{cx:.1f} {cy + r * 0.5:.1f} {cx + r * 0.25:.1f} {cy + r * 0.3:.1f}" stroke="{GREY_D}" stroke-width="{r * 0.08:.1f}" fill="none" stroke-linecap="round"/>')
+DEEP = "#0A2A66"   # mắt, tóc đậm
+OUT = f' stroke="{DEEP}" stroke-opacity="0.3" stroke-width="2.5"'   # viền mảnh cho da
 
 
-def head(cx, cy, r, hair=HAIR, long=False):
-    back = ""
-    if long:   # tóc dài xoã sau gáy
-        back = f'<path d="M{cx - r * 1.1} {cy + r * 1.1} L{cx - r * 1.05} {cy - r * 0.2} A{r * 1.05} {r * 1.05} 0 0 1 {cx + r * 1.05} {cy - r * 0.2} L{cx + r * 1.1} {cy + r * 1.1}Z" fill="{hair}"/>'
-    fringe = (f'<path d="M{cx - r} {cy - r * 0.1} A{r} {r} 0 0 1 {cx + r} {cy - r * 0.1} Q{cx + r * 0.5} {cy - r * 0.55} {cx} {cy - r * 0.5} '
-              f'Q{cx - r * 0.5} {cy - r * 0.55} {cx - r} {cy - r * 0.1}Z" fill="{hair}"/>')
-    return back + f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{SKIN}"/>' + fringe + face(cx, cy, r)
-
-
-def sitter(cx, top, s, shirt, pants=BLUE_D, hair=HAIR, long=False, arm_up=False):
-    """Người ngồi nhìn thẳng: cx tâm, top đỉnh đầu, s tỉ lệ (người lớn 1, trẻ 0.7)."""
-    r = 34 * s
-    cy = top + r
-    body_t, body_b = cy + r * 0.9, cy + r * 0.9 + 110 * s
-    body = f'<rect x="{cx - 48 * s:.1f}" y="{body_t:.1f}" width="{96 * s:.1f}" height="{110 * s:.1f}" rx="{30 * s:.1f}" fill="{shirt}"/>'
-    legs = (f'<rect x="{cx - 48 * s:.1f}" y="{body_b - 30 * s:.1f}" width="{96 * s:.1f}" height="{40 * s:.1f}" rx="{16 * s:.1f}" fill="{pants}"/>'
-            f'<rect x="{cx - 46 * s:.1f}" y="{body_b - 4 * s:.1f}" width="{34 * s:.1f}" height="{60 * s:.1f}" rx="{14 * s:.1f}" fill="{pants}"/>'
-            f'<rect x="{cx + 12 * s:.1f}" y="{body_b - 4 * s:.1f}" width="{34 * s:.1f}" height="{60 * s:.1f}" rx="{14 * s:.1f}" fill="{pants}"/>')
-    arm_l = f'<rect x="{cx - 66 * s:.1f}" y="{body_t + 10 * s:.1f}" width="{24 * s:.1f}" height="{78 * s:.1f}" rx="{12 * s:.1f}" fill="{shirt}"/><circle cx="{cx - 54 * s:.1f}" cy="{body_t + 92 * s:.1f}" r="{12 * s:.1f}" fill="{SKIN}"/>'
-    if arm_up:
-        arm_r = (f'<g><rect x="{cx + 42 * s:.1f}" y="{body_t - 60 * s:.1f}" width="{24 * s:.1f}" height="{78 * s:.1f}" rx="{12 * s:.1f}" fill="{shirt}" transform="rotate(25 {cx + 54 * s:.1f} {body_t + 10 * s:.1f})"/>'
-                 f'<circle cx="{cx + 84 * s:.1f}" cy="{body_t - 54 * s:.1f}" r="{12 * s:.1f}" fill="{SKIN}"/></g>')
+def face(cx, cy, r, mood="smile"):
+    """Mặt kiểu hoạt hình thiếu nhi: mắt to có đốm sáng, lông mày, mũi nhỏ, má hồng, miệng cười."""
+    ex, ey = r * 0.36, cy + r * 0.12
+    out = []
+    for sx in (-1, 1):
+        x = cx + sx * ex
+        out.append(f'<ellipse cx="{x + sx * r * 0.22:.1f}" cy="{cy + r * 0.42:.1f}" rx="{r * 0.16:.1f}" ry="{r * 0.09:.1f}" fill="{ORANGE}" fill-opacity="0.35"/>')
+        if mood == "sleep":
+            out.append(f'<path d="M{x - r * 0.13:.1f} {ey:.1f} Q{x:.1f} {ey + r * 0.12:.1f} {x + r * 0.13:.1f} {ey:.1f}" stroke="{DEEP}" stroke-width="{r * 0.06:.1f}" fill="none" stroke-linecap="round"/>')
+        else:
+            out.append(f'<ellipse cx="{x:.1f}" cy="{ey:.1f}" rx="{r * 0.12:.1f}" ry="{r * 0.16:.1f}" fill="{DEEP}"/>'
+                       f'<circle cx="{x + r * 0.045:.1f}" cy="{ey - r * 0.06:.1f}" r="{r * 0.05:.1f}" fill="{W}"/>'
+                       f'<circle cx="{x - r * 0.04:.1f}" cy="{ey + r * 0.07:.1f}" r="{r * 0.022:.1f}" fill="{W}"/>')
+            out.append(f'<path d="M{x - r * 0.13:.1f} {cy - r * 0.16:.1f} Q{x:.1f} {cy - r * 0.25:.1f} {x + r * 0.13:.1f} {cy - r * 0.16:.1f}" stroke="{WOOD_D}" stroke-width="{r * 0.05:.1f}" fill="none" stroke-linecap="round"/>')
+    out.append(f'<path d="M{cx - r * 0.05:.1f} {cy + r * 0.32:.1f} Q{cx:.1f} {cy + r * 0.37:.1f} {cx + r * 0.05:.1f} {cy + r * 0.32:.1f}" stroke="{SAND_D}" stroke-width="{r * 0.05:.1f}" fill="none" stroke-linecap="round"/>')
+    if mood == "open":
+        out.append(f'<path d="M{cx - r * 0.17:.1f} {cy + r * 0.47:.1f} Q{cx:.1f} {cy + r * 0.5:.1f} {cx + r * 0.17:.1f} {cy + r * 0.47:.1f} Q{cx + r * 0.12:.1f} {cy + r * 0.72:.1f} {cx:.1f} {cy + r * 0.72:.1f} Q{cx - r * 0.12:.1f} {cy + r * 0.72:.1f} {cx - r * 0.17:.1f} {cy + r * 0.47:.1f}Z" fill="{WOOD_D}"/>'
+                   f'<ellipse cx="{cx:.1f}" cy="{cy + r * 0.65:.1f}" rx="{r * 0.08:.1f}" ry="{r * 0.05:.1f}" fill="{ORANGE}"/>')
+    elif mood == "sleep":
+        out.append(f'<ellipse cx="{cx:.1f}" cy="{cy + r * 0.55:.1f}" rx="{r * 0.06:.1f}" ry="{r * 0.05:.1f}" fill="{WOOD_D}"/>')
     else:
-        arm_r = f'<rect x="{cx + 42 * s:.1f}" y="{body_t + 10 * s:.1f}" width="{24 * s:.1f}" height="{78 * s:.1f}" rx="{12 * s:.1f}" fill="{shirt}"/><circle cx="{cx + 54 * s:.1f}" cy="{body_t + 92 * s:.1f}" r="{12 * s:.1f}" fill="{SKIN}"/>'
-    return legs + body + arm_l, arm_r, head(cx, cy, r, hair, long)
+        out.append(f'<path d="M{cx - r * 0.18:.1f} {cy + r * 0.5:.1f} Q{cx:.1f} {cy + r * 0.68:.1f} {cx + r * 0.18:.1f} {cy + r * 0.5:.1f}" stroke="{WOOD_D}" stroke-width="{r * 0.07:.1f}" fill="none" stroke-linecap="round"/>')
+    return "".join(out)
+
+
+def hair_back(cx, cy, r, style, hair):
+    if style == "mom":     # tóc dài xoã qua vai
+        return (f'<path d="M{cx - r * 1.08:.1f} {cy:.1f} Q{cx - r * 1.25:.1f} {cy + r * 1.5:.1f} {cx - r * 1.2:.1f} {cy + r * 2.1:.1f} '
+                f'Q{cx:.1f} {cy + r * 2.35:.1f} {cx + r * 1.2:.1f} {cy + r * 2.1:.1f} Q{cx + r * 1.25:.1f} {cy + r * 1.5:.1f} {cx + r * 1.08:.1f} {cy:.1f}Z" fill="{hair}"/>')
+    if style == "girl":    # tóc ngắn bob + hai búi
+        return (f'<path d="M{cx - r * 1.12:.1f} {cy - r * 0.1:.1f} Q{cx - r * 1.2:.1f} {cy + r * 0.8:.1f} {cx - r * 0.8:.1f} {cy + r * 0.85:.1f} L{cx + r * 0.8:.1f} {cy + r * 0.85:.1f} '
+                f'Q{cx + r * 1.2:.1f} {cy + r * 0.8:.1f} {cx + r * 1.12:.1f} {cy - r * 0.1:.1f}Z" fill="{hair}"/>'
+                + "".join(f'<circle cx="{cx + sx * r * 1.18:.1f}" cy="{cy - r * 0.55:.1f}" r="{r * 0.34:.1f}" fill="{hair}"/>'
+                          f'<circle cx="{cx + sx * r * 0.98:.1f}" cy="{cy - r * 0.42:.1f}" r="{r * 0.11:.1f}" fill="{Y}"/>' for sx in (-1, 1)))
+    return ""
+
+
+def hair_front(cx, cy, r, style, hair):
+    if style == "boy":
+        return (f'<path d="M{cx - r * 1.03:.1f} {cy + r * 0.1:.1f} C{cx - r * 1.1:.1f} {cy - r * 1.42:.1f} {cx + r * 1.1:.1f} {cy - r * 1.42:.1f} {cx + r * 1.03:.1f} {cy + r * 0.1:.1f} '
+                f'Q{cx + r * 0.95:.1f} {cy - r * 0.3:.1f} {cx + r * 0.6:.1f} {cy - r * 0.38:.1f} Q{cx + r * 0.42:.1f} {cy - r * 0.22:.1f} {cx + r * 0.25:.1f} {cy - r * 0.42:.1f} '
+                f'Q{cx:.1f} {cy - r * 0.2:.1f} {cx - r * 0.2:.1f} {cy - r * 0.45:.1f} Q{cx - r * 0.45:.1f} {cy - r * 0.25:.1f} {cx - r * 0.65:.1f} {cy - r * 0.4:.1f} '
+                f'Q{cx - r * 0.95:.1f} {cy - r * 0.3:.1f} {cx - r * 1.03:.1f} {cy + r * 0.1:.1f}Z" fill="{hair}"/>'
+                f'<path d="M{cx + r * 0.05:.1f} {cy - r * 1.0:.1f} Q{cx + r * 0.2:.1f} {cy - r * 1.35:.1f} {cx + r * 0.45:.1f} {cy - r * 1.25:.1f}" stroke="{hair}" stroke-width="{r * 0.12:.1f}" fill="none" stroke-linecap="round"/>')
+    if style == "girl":
+        return (f'<path d="M{cx - r * 1.04:.1f} {cy + r * 0.05:.1f} C{cx - r * 1.1:.1f} {cy - r * 1.42:.1f} {cx + r * 1.1:.1f} {cy - r * 1.42:.1f} {cx + r * 1.04:.1f} {cy + r * 0.05:.1f} '
+                f'Q{cx + r * 0.9:.1f} {cy - r * 0.3:.1f} {cx + r * 0.7:.1f} {cy - r * 0.32:.1f} '
+                + "".join(f'Q{cx + (k - 0.5) * r * 0.28:.1f} {cy - r * 0.18:.1f} {cx + (k - 1) * r * 0.28:.1f} {cy - r * 0.32:.1f} ' for k in range(3, -3, -1))
+                + f'Q{cx - r * 0.9:.1f} {cy - r * 0.3:.1f} {cx - r * 1.04:.1f} {cy + r * 0.05:.1f}Z" fill="{hair}"/>')
+    if style == "mom":     # rẽ ngôi lệch, mái vuốt sang một bên
+        return (f'<path d="M{cx - r * 1.06:.1f} {cy + r * 0.45:.1f} C{cx - r * 1.25:.1f} {cy - r * 1.5:.1f} {cx + r * 1.2:.1f} {cy - r * 1.55:.1f} {cx + r * 1.06:.1f} {cy + r * 0.3:.1f} '
+                f'Q{cx + r * 0.85:.1f} {cy - r * 0.45:.1f} {cx + r * 0.1:.1f} {cy - r * 0.6:.1f} Q{cx - r * 0.55:.1f} {cy - r * 0.3:.1f} {cx - r * 0.82:.1f} {cy + r * 0.45:.1f}Z" fill="{hair}"/>')
+    if style == "baby":    # vài sợi tóc tơ + lọn xoăn
+        return (f'<path d="M{cx - r * 0.75:.1f} {cy - r * 0.55:.1f} A{r * 1.0:.1f} {r * 1.0:.1f} 0 0 1 {cx + r * 0.75:.1f} {cy - r * 0.55:.1f} Q{cx:.1f} {cy - r * 0.7:.1f} {cx - r * 0.75:.1f} {cy - r * 0.55:.1f}Z" fill="{hair}" fill-opacity="0.85"/>'
+                f'<path d="M{cx - r * 0.05:.1f} {cy - r * 0.95:.1f} Q{cx + r * 0.1:.1f} {cy - r * 1.35:.1f} {cx + r * 0.35:.1f} {cy - r * 1.2:.1f} Q{cx + r * 0.5:.1f} {cy - r * 1.05:.1f} {cx + r * 0.3:.1f} {cy - r * 0.98:.1f}" stroke="{hair}" stroke-width="{r * 0.1:.1f}" fill="none" stroke-linecap="round"/>')
+    return ""
+
+
+def head(cx, cy, r, hair=HAIR, style="boy", mood="smile", back=True):
+    ears = "".join(f'<circle cx="{cx + sx * r * 0.97:.1f}" cy="{cy + r * 0.15:.1f}" r="{r * 0.2:.1f}" fill="{SKIN}"{OUT}/>'
+                   f'<circle cx="{cx + sx * r * 0.99:.1f}" cy="{cy + r * 0.15:.1f}" r="{r * 0.1:.1f}" fill="{SAND_D}"/>' for sx in (-1, 1))
+    return ((hair_back(cx, cy, r, style, hair) if back else "") + ears + f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{SKIN}"{OUT}/>'
+            + hair_front(cx, cy, r, style, hair) + face(cx, cy, r, mood))
+
+
+def figure(cx, top, s, shirt, pants=BLUE_D, hair=HAIR, style="boy", pose="sofa", arm="lap", adult=False, shoes=W, mood="smile"):
+    """Người ngồi nhìn thẳng, vẽ ở toạ độ riêng rồi đặt bằng translate/scale.
+    pose: sofa (chân buông) | floor (ngồi xếp bằng). arm (tay phải): lap | wave | reach.
+    Trả về (thân + tay trái, tay phải, đầu)."""
+    hr, tl, sw = (28, 100, 38) if adult else (34, 72, 32)
+    y0 = 2 * hr + 6                       # vai
+    yw = y0 + tl                          # hông
+    aw = sw * 0.5                          # độ dày tay
+    T = f'translate({cx} {top}) scale({s})'
+    neck = f'<rect x="{-hr * 0.28:.1f}" y="{2 * hr - 10:.1f}" width="{hr * 0.56:.1f}" height="18" rx="6" fill="{SAND_D}"/>'
+    torso = (f'<path d="M{-sw} {y0 + 16} Q{-sw} {y0} {-sw + 16} {y0} L{sw - 16} {y0} Q{sw} {y0} {sw} {y0 + 16} '
+             f'L{sw + 4} {yw - 6} Q{sw + 4} {yw + 4} {sw - 6} {yw + 4} L{-sw + 6} {yw + 4} Q{-sw - 4} {yw + 4} {-sw - 4} {yw - 6}Z" fill="{shirt}"/>'
+             f'<path d="M{-hr * 0.42:.1f} {y0} Q0 {y0 + hr * 0.5:.1f} {hr * 0.42:.1f} {y0}Z" fill="{SAND_D}"/>')
+    if pose == "sofa":
+        ll = 78 if adult else 46
+        legs = (f'<rect x="{-sw - 2}" y="{yw - 10}" width="{2 * sw + 4}" height="34" rx="14" fill="{pants}"/>'
+                + "".join(f'<rect x="{sx * sw * 0.5 - sw * 0.24:.1f}" y="{yw + 10}" width="{sw * 0.48:.1f}" height="{ll}" rx="{sw * 0.2:.1f}" fill="{pants}"/>'
+                          f'<ellipse cx="{sx * sw * 0.5 + sx * 3:.1f}" cy="{yw + 12 + ll:.1f}" rx="{sw * 0.36:.1f}" ry="{sw * 0.2:.1f}" fill="{shoes}"/>' for sx in (-1, 1)))
+        lap_y = yw + 6
+    else:   # xếp bằng
+        legs = (f'<ellipse cx="0" cy="{yw + 14}" rx="{sw * 1.7:.1f}" ry="26" fill="{pants}"/>'
+                + "".join(f'<ellipse cx="{sx * sw * 0.55:.1f}" cy="{yw + 30}" rx="{sw * 0.34:.1f}" ry="{sw * 0.2:.1f}" fill="{shoes}"/>' for sx in (-1, 1)))
+        lap_y = yw + 2
+
+    def arm_path(sx, kind):
+        x0, y_0 = sx * (sw - aw * 0.45), y0 + aw * 0.6
+        if kind == "wave":
+            pts = [(x0, y_0), (sx * (sw + 24), y0 - 6), (sx * (sw + 30), y0 - 52)]
+        elif kind == "reach":
+            pts = [(x0, y_0), (sx * (sw + 26), y0 + tl * 0.45), (sx * (sw + 64), y0 + tl * 0.5)]
+        else:
+            pts = [(x0, y_0), (sx * (sw + 4), y0 + tl * 0.55), (sx * sw * 0.42, lap_y)]
+        (a, b), (c, d), (e, f) = pts
+        hand = f'<circle cx="{e:.1f}" cy="{f:.1f}" r="{aw * 0.62:.1f}" fill="{SKIN}"{OUT}/>'
+        if kind == "wave":   # bàn tay xoè: 3 ngón
+            fingers = [f'M{e:.1f} {f - 4:.1f} L{e + dx:.1f} {f - 22:.1f}' for dx in (-11, -4, 4, 11)]
+            hand = (f'<path d="{" ".join(fingers)}" stroke="{DEEP}" stroke-opacity="0.3" stroke-width="{aw * 0.3 + 5:.1f}" stroke-linecap="round"/>'
+                    f'<circle cx="{e:.1f}" cy="{f - 4:.1f}" r="{aw * 0.75:.1f}" fill="{SKIN}"{OUT}/>'
+                    f'<path d="{" ".join(fingers)}" stroke="{SKIN}" stroke-width="{aw * 0.3:.1f}" stroke-linecap="round"/>')
+        return (f'<path d="M{a:.1f} {b:.1f} Q{c:.1f} {d:.1f} {e:.1f} {f:.1f}" stroke="{DEEP}" stroke-opacity="0.22" stroke-width="{aw + 5:.1f}" fill="none" stroke-linecap="round"/>'
+                f'<path d="M{a:.1f} {b:.1f} Q{c:.1f} {d:.1f} {e:.1f} {f:.1f}" stroke="{shirt}" stroke-width="{aw:.1f}" fill="none" stroke-linecap="round"/>'
+                + hand)
+
+    body = f'<g transform="{T}">' + hair_back(0, hr, hr, style, hair) + legs + torso + neck + arm_path(-1, "lap") + "</g>"
+    arm_r = f'<g transform="{T}">' + arm_path(1, arm) + "</g>"
+    hd = f'<g transform="{T}">' + head(0, hr, hr, hair, style, mood, back=False) + "</g>"
+    return body, arm_r, hd
+
+
+def baby_lying(hx, hy, r, suit, hair=HAIR, mood="smile"):
+    """Em bé nằm ngửa nhìn nghiêng thân, mặt quay ra người xem. Trả về (thân + đầu, chân)."""
+    body = (f'<path d="M{hx + r * 0.7:.1f} {hy - r * 0.55:.1f} Q{hx + r * 2.6:.1f} {hy - r * 1.25:.1f} {hx + r * 4.4:.1f} {hy - r * 0.3:.1f} '
+            f'Q{hx + r * 4.7:.1f} {hy + r * 0.6:.1f} {hx + r * 4.0:.1f} {hy + r * 0.75:.1f} L{hx + r * 0.8:.1f} {hy + r * 0.75:.1f} Q{hx + r * 0.4:.1f} {hy + r * 0.2:.1f} {hx + r * 0.7:.1f} {hy - r * 0.55:.1f}Z" fill="{suit}"/>'
+            f'<circle cx="{hx + r * 2.5:.1f}" cy="{hy - r * 0.35:.1f}" r="{r * 0.28:.1f}" fill="{Y}"/>'
+            # tay giơ lên với đồ chơi
+            f'<path d="M{hx + r * 1.4:.1f} {hy - r * 0.6:.1f} Q{hx + r * 1.3:.1f} {hy - r * 1.4:.1f} {hx + r * 1.9:.1f} {hy - r * 1.85:.1f}" stroke="{suit}" stroke-width="{r * 0.5:.1f}" fill="none" stroke-linecap="round"/>'
+            f'<circle cx="{hx + r * 1.98:.1f}" cy="{hy - r * 1.95:.1f}" r="{r * 0.3:.1f}" fill="{SKIN}"{OUT}/>')
+    hd = head(hx, hy, r, hair, "baby", mood)
+    fx, fy = hx + r * 4.0, hy - r * 0.2       # hông
+    legs = (f'<path d="M{fx:.1f} {fy:.1f} Q{fx + r * 0.3:.1f} {fy - r * 1.4:.1f} {fx + r * 1.35:.1f} {fy - r * 1.4:.1f}" stroke="{suit}" stroke-width="{r * 0.62:.1f}" fill="none" stroke-linecap="round"/>'
+            f'<ellipse cx="{fx + r * 1.62:.1f}" cy="{fy - r * 1.42:.1f}" rx="{r * 0.36:.1f}" ry="{r * 0.26:.1f}" fill="{SKIN}"{OUT}/>'
+            f'<path d="M{fx:.1f} {fy + r * 0.3:.1f} Q{fx + r * 0.9:.1f} {fy - r * 0.6:.1f} {fx + r * 1.55:.1f} {fy - r * 0.15:.1f}" stroke="{suit}" stroke-width="{r * 0.62:.1f}" fill="none" stroke-linecap="round"/>'
+            f'<ellipse cx="{fx + r * 1.8:.1f}" cy="{fy - r * 0.08:.1f}" rx="{r * 0.36:.1f}" ry="{r * 0.26:.1f}" fill="{SKIN}"{OUT}/>')
+    return body + hd, legs, (fx + r * 1.62, fy - r * 1.42)
 
 
 def room(wall, floor, floor_y=640):
@@ -76,13 +178,8 @@ def nursery():
     mattress = f'<rect x="86" y="560" width="368" height="40" rx="14" fill="{W}"/>'
     crib_front = (f'<rect x="70" y="600" width="400" height="22" rx="8" fill="{WOOD}"/>'
                   f'<rect x="70" y="410" width="18" height="250" rx="6" fill="{WOOD}"/><rect x="452" y="410" width="18" height="250" rx="6" fill="{WOOD}"/>')
-    baby = (f'<ellipse cx="250" cy="548" rx="78" ry="30" fill="{ORANGE}"/>'
-            f'<circle cx="150" cy="540" r="34" fill="{SKIN}"/>' + face(150, 540, 34)
-            + f'<path d="M118 528 A34 34 0 0 1 182 528 Q150 512 118 528Z" fill="{HAIR}"/>'
-            f'<circle cx="230" cy="520" r="12" fill="{SKIN}"/>')
-    legs = (f'<path d="M318 548 L372 500" stroke="{ORANGE}" stroke-width="30" stroke-linecap="round"/><circle cx="378" cy="494" r="15" fill="{SKIN}"/>'
-            f'<path d="M318 556 L380 548" stroke="{ORANGE}" stroke-width="30" stroke-linecap="round"/><circle cx="388" cy="548" r="15" fill="{SKIN}"/>'
-            f'<path d="M378 494 L330 328" stroke="{Y}" stroke-width="6"/>')
+    baby, legs, foot = baby_lying(150, 528, 36, ORANGE, HAIR, "open")
+    legs += f'<path d="M{foot[0]:.1f} {foot[1] - 6:.1f} L330 328" stroke="{Y}" stroke-width="6" stroke-linecap="round"/>'
     mobile = (f'<path d="M452 420 L452 300 Q452 286 438 286 L200 286" stroke="{WOOD}" stroke-width="10" fill="none" stroke-linecap="round"/>'
               + "".join(f'<path d="M{x} 286 L{x} {y}" stroke="{W}" stroke-width="3"/>' for x, y in ((230, 340), (290, 330), (350, 345)))
               + f'<circle cx="230" cy="356" r="20" fill="{LEAF_L}"/><path d="M290 316 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3z" fill="{Y}"/>'
@@ -99,11 +196,11 @@ def scanner():
     machine = (f'<rect x="150" y="360" width="340" height="360" rx="60" fill="{W}"/>'
                f'<circle cx="320" cy="540" r="112" fill="{GREY_D}"/><circle cx="320" cy="540" r="96" fill="{GREY}"/>')
     bed = f'<rect x="40" y="590" width="330" height="34" rx="14" fill="{SAND_D}"/><rect x="70" y="624" width="24" height="96" fill="{GREY_D}"/>'
-    baby = (f'<ellipse cx="230" cy="572" rx="76" ry="26" fill="{BLUE}"/><circle cx="330" cy="566" r="30" fill="{SKIN}"/>'
-            f'<path d="M300 556 A30 30 0 0 1 360 556 Q330 540 300 556Z" fill="{HAIR}"/>'
-            f'<rect x="312" y="530" width="36" height="16" rx="8" fill="{ORANGE}"/><circle cx="314" cy="566" r="12" fill="{ORANGE}"/>'
-            f'<circle cx="338" cy="566" r="3" fill="{GREY_D}"/>'
-            f'<rect x="120" y="562" width="40" height="22" rx="10" fill="{SKIN}"/>')
+    blanket = (f'<path d="M120 600 Q120 552 170 548 L300 548 Q312 576 300 604Z" fill="{BLUE}"/>'
+               + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="{W}" fill-opacity="0.7"/>' for x, y in ((160, 566), (200, 584), (240, 562), (275, 586))))
+    baby = (blanket + head(332, 562, 34, HAIR, "baby", "smile")
+            + f'<path d="M296 548 A38 38 0 0 1 368 548" stroke="{ORANGE}" stroke-width="9" fill="none" stroke-linecap="round"/>'
+            f'<ellipse cx="298" cy="568" rx="11" ry="15" fill="{ORANGE}"/><ellipse cx="366" cy="568" rx="11" ry="15" fill="{ORANGE}"/>')
     screen = (f'<rect x="250" y="430" width="140" height="60" rx="8" fill="{NAVY}"/>')
     fish = f'<ellipse cx="315" cy="460" rx="26" ry="14" fill="{Y}"/><path d="M341 460 l16 -12 0 24z" fill="{Y}"/><circle cx="304" cy="456" r="3" fill="{NAVY}"/>'
     return svg("0 0 540 960", g("room", base, lamp, machine, bed), g("baby", baby), g("screen", screen), g("fish", fish))
@@ -113,13 +210,13 @@ S["A-PHONG-CHUP-NAO"] = scanner()
 
 # ---------- phòng khách: mẹ và bé kể chuyện ----------
 def living():
-    base = room(SAND, WOOD)
+    base = room(LEAF_L, WOOD)
     pic = (f'<rect x="300" y="250" width="160" height="130" rx="6" fill="{W}"/><rect x="312" y="262" width="136" height="106" fill="{SKY}"/>'
            f'<path d="M370 360 L378 300 L388 290 L400 296 L392 306 L386 360Z" fill="{Y}"/><circle cx="380" cy="320" r="4" fill="{WOOD}"/>'
            f'<circle cx="384" cy="340" r="5" fill="{WOOD}"/><rect x="340" y="336" width="60" height="24" rx="10" fill="{Y}"/>')
     sofa = (f'<rect x="40" y="470" width="460" height="90" rx="30" fill="{BLUE}"/><rect x="30" y="540" width="480" height="110" rx="30" fill="{BLUE_D}"/>')
-    mom_b, mom_arm, mom_h = sitter(170, 360, 1.0, SKY_D, GREY_D, HAIR, long=True)
-    kid_b, kid_arm, kid_h = sitter(360, 430, 0.72, ORANGE, LEAF, HAIR, arm_up=True)
+    mom_b, mom_arm, mom_h = figure(165, 352, 1.12, SKY_D, GREY_D, HAIR, "mom", "sofa", "lap", adult=True, shoes=WOOD_D)
+    kid_b, kid_arm, kid_h = figure(355, 410, 0.92, ORANGE, LEAF, HAIR, "girl", "sofa", "wave", shoes=W, mood="open")
     table = (f'<rect x="380" y="700" width="140" height="18" rx="6" fill="{WOOD_D}"/><rect x="396" y="718" width="14" height="80" fill="{WOOD_D}"/><rect x="490" y="718" width="14" height="80" fill="{WOOD_D}"/>'
              f'<rect x="410" y="664" width="80" height="36" rx="8" fill="{GREY_D}"/><circle cx="432" cy="682" r="9" fill="{GREY_L}"/><circle cx="470" cy="682" r="5" fill="{ORANGE}"/>')
     return svg("0 0 540 960", g("room", base, pic, sofa, table), g("people", mom_b, mom_arm, mom_h, kid_b, kid_h), g("wave", kid_arm))
@@ -133,7 +230,7 @@ def play():
     shelf = (f'<rect x="40" y="300" width="200" height="14" rx="5" fill="{WOOD}"/>'
              f'<rect x="60" y="250" width="40" height="50" rx="8" fill="{ORANGE}"/><circle cx="140" cy="276" r="24" fill="{LEAF_L}"/><rect x="178" y="262" width="44" height="38" rx="6" fill="{Y}"/>')
     rug = f'<ellipse cx="270" cy="760" rx="250" ry="70" fill="{ORANGE}"/><ellipse cx="270" cy="760" rx="200" ry="50" fill="none" stroke="{SAND}" stroke-width="8"/>'
-    kid_b, kid_arm, kid_h = sitter(150, 520, 0.8, LEAF, BLUE_D, HAIR)
+    kid_b, kid_arm, kid_h = figure(150, 470, 1.05, LEAF, BLUE_D, HAIR, "boy", "floor", "reach", mood="open")
     box = (f'<rect x="270" y="560" width="210" height="170" rx="18" fill="{SKY_D}"/><rect x="290" y="580" width="170" height="60" rx="10" fill="{BLUE_D}"/>'
            f'<path d="M440 560 L470 500" stroke="{GREY_D}" stroke-width="12" stroke-linecap="round"/><circle cx="472" cy="496" r="16" fill="{ORANGE}"/>'
            f'<rect x="300" y="660" width="70" height="50" rx="25" fill="{GREY_D}"/>')
@@ -176,8 +273,14 @@ def cover():
     for (x, y, sz, op) in ((80, 400, 90, 0.9), (380, 380, 100, 0.8), (300, 520, 70, 0.55), (420, 600, 60, 0.35), (60, 560, 64, 0.5)):
         frames.append(f'<g opacity="{op}"><rect x="{x}" y="{y}" width="{sz}" height="{sz * 0.8:.0f}" rx="6" fill="{W}"/>'
                       f'<rect x="{x + 8}" y="{y + 8}" width="{sz - 16}" height="{sz * 0.8 - 16:.0f}" fill="{SKY}"/></g>')
-    kid_b, kid_arm, kid_h = sitter(200, 560, 0.75, ORANGE, BLUE_D, HAIR)
-    bear = f'<circle cx="250" cy="690" r="34" fill="{WOOD}"/><circle cx="250" cy="650" r="24" fill="{WOOD}"/><circle cx="232" cy="632" r="9" fill="{WOOD}"/><circle cx="268" cy="632" r="9" fill="{WOOD}"/>'
+    kid_b, kid_arm, kid_h = figure(185, 452, 1.28, ORANGE, BLUE_D, HAIR, "girl", "floor", "lap")
+    bx, by = 268, 648     # gấu bông ngồi sát lòng bé, tránh chỗ Khỉ
+    bear = (f'<ellipse cx="{bx}" cy="{by + 30}" rx="40" ry="36" fill="{WOOD}"{OUT}/>'
+            + "".join(f'<circle cx="{bx + sx * 26}" cy="{by - 30}" r="11" fill="{WOOD}"/><circle cx="{bx + sx * 26}" cy="{by - 30}" r="5" fill="{SAND_D}"/>' for sx in (-1, 1))
+            + f'<circle cx="{bx}" cy="{by - 8}" r="30" fill="{WOOD}"{OUT}/><ellipse cx="{bx}" cy="{by + 2}" rx="13" ry="10" fill="{SAND_D}"/>'
+            f'<ellipse cx="{bx}" cy="{by - 2}" rx="5" ry="4" fill="{DEEP}"/><circle cx="{bx - 11}" cy="{by - 14}" r="3.5" fill="{DEEP}"/><circle cx="{bx + 11}" cy="{by - 14}" r="3.5" fill="{DEEP}"/>'
+            f'<ellipse cx="{bx}" cy="{by + 38}" rx="20" ry="16" fill="{SAND_D}"/>'
+            + "".join(f'<ellipse cx="{bx + sx * 30}" cy="{by + 60}" rx="14" ry="10" fill="{WOOD}"{OUT}/>' for sx in (-1, 1)))
     q = (f'<path d="M410 440 Q410 410 440 410 Q470 410 470 438 Q470 456 446 466 L446 486" stroke="{Y}" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
          f'<circle cx="446" cy="516" r="11" fill="{Y}"/>')
     band = (f'<rect x="0" y="118" width="540" height="210" fill="{NAVY}" fill-opacity="0.94"/>'
