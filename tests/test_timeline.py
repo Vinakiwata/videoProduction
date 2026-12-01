@@ -313,3 +313,16 @@ def test_split_lines_sun_past_phrases():
         j = " | ".join(tl.split_lines(t, 42))
         for bad in ("Mặt | Trời", "năng | lượng", "đúng | bằng", "y | như"):
             assert bad not in j, j
+
+
+def test_split_lines_mars_trajectory_phrases():
+    """Video bắn trúng Sao Hỏa: 'mỗi / giây', 'theo / dõi', 'uốn / cong', 'gần / ba mươi', 'từ / con số không'."""
+    cases = ["Nhanh hơn Trái Đất chừng ba ki lô mét mỗi giây là đủ để vươn ra tới quỹ đạo Sao Hỏa.",
+             "Những ăng ten khổng lồ trên Trái Đất theo dõi tàu liên tục, đo xem nó lệch bao nhiêu.",
+             "Suốt chặng đường, tàu gần như tắt máy. Lực hút của Mặt Trời tự uốn cong đường bay.",
+             "Trái Đất lao quanh Mặt Trời gần ba mươi ki lô mét mỗi giây, còn nhanh hơn Sao Hỏa.",
+             "Nên tên lửa không phải đuổi Sao Hỏa từ con số không. Nó chỉ cần đẩy thêm một chút, rồi thả trôi."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("mỗi | giây", "theo | dõi", "uốn | cong", "gần | ba", "từ | con"):
+            assert bad not in j, j
