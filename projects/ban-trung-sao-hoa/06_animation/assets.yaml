@@ -1,0 +1,578 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: vũ trụ xanh đen có sao; Sao Hỏa lớn màu cam lao sang phải có vệt tốc độ trắng phía sau và vòng bia ngắm vàng trên mặt; tên lửa trắng sọc cam bay lên từ dưới trái theo đường chấm cong tới Sao Hỏa; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''24 KM/GIÂY'' vàng, ''SAO TÊN LỬA'' trắng, ''VẪN BẮN TRÚNG?'' trắng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HE-MAT-TROI
+  file: assets/A-HE-MAT-TROI.svg
+  kind: scene
+  description: 'Hệ Mặt Trời nhìn từ trên, khung dọc: nền vũ trụ xanh đen có sao nhấp nháy; Mặt Trời vàng cam ở giữa có quầng sáng; hai quỹ đạo tròn mảnh (Trái Đất trong, Sao Hỏa ngoài); Trái Đất xanh và Sao Hỏa cam quay quanh Mặt Trời ngược chiều kim đồng hồ — Trái Đất quay nhanh hơn (lớp xoay quanh tâm Mặt Trời)'
+  layers:
+  - space
+  - stars
+  - orbits
+  - glow
+  - sun
+  - earth
+  - mars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: earth
+    recipe: rotate
+    center:
+    - 270
+    - 470
+    period_s: -12.0
+  - layer: mars
+    recipe: rotate
+    center:
+    - 270
+    - 470
+    period_s: -22.6
+  - layer: stars
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.4
+  - layer: glow
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.8
+- id: A-HE-HOHMANN
+  file: assets/A-HE-HOHMANN.svg
+  kind: scene
+  description: 'Như A-HE-MAT-TROI nhưng đứng yên để làm nền sơ đồ: Mặt Trời ở giữa, hai quỹ đạo, Trái Đất đứng ở bên trái quỹ đạo trong; sao nhấp nháy, quầng Mặt Trời nhấp nháy'
+  layers:
+  - space
+  - stars
+  - orbits
+  - glow
+  - sun
+  - earth
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stars
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.4
+  - layer: glow
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.8
+- id: A-BE-PHONG
+  file: assets/A-BE-PHONG.svg
+  kind: scene
+  description: 'Bệ phóng lúc bình minh: trời xanh chuyển vàng cam ở chân trời, biển xa, tháp phóng thép xám, tên lửa trắng sọc cam đứng thẳng, hơi lạnh trắng bốc quanh chân (lớp mây khói dập dềnh), mây trôi'
+  layers:
+  - sky
+  - clouds
+  - pad
+  - steam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: steam
+    recipe: bob
+    amp: 6
+    ax: 8
+    period_s: 1.6
+  - layer: clouds
+    recipe: bob
+    amp: 3
+    ax: 20
+    period_s: 5.0
+- id: A-XE-KHACH
+  file: assets/A-XE-KHACH.svg
+  kind: scene
+  description: 'Trong xe khách nhìn ngang: thành xe xanh, hai hàng ghế, cửa sổ lớn thấy cây xanh và cột điện lùi nhanh (lớp trôi ngang liên tục, bị cắt trong khung cửa); hai bạn nhỏ hoạt hình (áo cam tóc hai búi, áo xanh lá tóc ngắn) ngồi đối diện ném quả bóng cho nhau (lớp bóng nảy qua lại)'
+  layers:
+  - bus
+  - outside
+  - frame
+  - kids
+  - ball
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: outside
+    recipe: rise
+    dx: -540
+    dy: 0.01
+    period_s: 1.4
+  - layer: ball
+    recipe: bob
+    amp: 40
+    ax: 90
+    period_s: 1.2
+  - layer: kids
+    recipe: bob
+    amp: 2
+    ax: 0
+    period_s: 0.5
+- id: A-SAN-BONG
+  file: assets/A-SAN-BONG.svg
+  kind: scene
+  description: 'Sân bóng cỏ sọc xanh nhìn chéo: bạn nhỏ áo cam bên trái vừa chuyền bóng; bạn nhỏ áo xanh bên phải đang chạy (lớp dập dềnh); quả bóng trắng bay theo đường cong nét đứt tới dấu X vàng ở khoảng trống phía trước bạn đang chạy (chấm chạy dọc đường)'
+  layers:
+  - sky
+  - field
+  - passer
+  - runner
+  - ball
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ball
+    recipe: along
+    path: flow
+    count: 1
+    period_s: 1.4
+    r: 16
+    color: '#FFFFFF'
+    fade: 0.05
+  - layer: runner
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 0.5
+- id: A-ANG-TEN
+  file: assets/A-ANG-TEN.svg
+  kind: scene
+  description: Ba ăng ten chảo khổng lồ màu trắng xám trên đồi lúc chiều, trời cam tím; sóng tín hiệu trắng đi lên trời từ ăng ten lớn nhất (gợn sóng chạy dọc đường)
+  layers:
+  - sky
+  - land
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: waves
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.7
+    shape: ripple
+    size: 26
+    width: 5
+    fade: 0.4
+    opacity: 0.9
+- id: A-SAO-HOA-MAT
+  file: assets/A-SAO-HOA-MAT.svg
+  kind: scene
+  description: 'Bề mặt Sao Hỏa: trời vàng cát nhạt, mặt đất cam nâu có đá; một hố lớn tròn ở giữa có vành nhô lên; tàu tự hành sáu bánh giản lược (thân trắng, cột camera) đứng bên trái vành hố; Mặt Trời nhỏ mờ; bụi bay nhẹ (lớp dập dềnh)'
+  layers:
+  - sky
+  - ground
+  - dust
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dust
+    recipe: bob
+    amp: 3
+    ax: 24
+    period_s: 3.0
+- id: A-SO-SANH-9-PHUT
+  file: assets/A-SO-SANH-9-PHUT.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất lớn xanh có mây trắng ở giữa; Sao Hỏa nhỏ cam có vệt tốc độ lướt ngang qua trước mặt Trái Đất từ trái sang phải (lớp trôi ngang lặp); đồng hồ nhỏ vàng góc trên phải'
+  layers:
+  - earth
+  - mars
+  - clock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mars
+    recipe: rise
+    dx: 600
+    dy: 0.01
+    period_s: 2.4
+  - layer: clock
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.0
+- id: A-SO-1
+  file: assets/A-SO-1.svg
+  kind: icon
+  description: Huy hiệu tròn vàng viền trắng, số 1 màu xanh đậm ở giữa
+  layers:
+  - badge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-SO-2
+  file: assets/A-SO-2.svg
+  kind: icon
+  description: Huy hiệu tròn vàng viền trắng, số 2 màu xanh đậm ở giữa
+  layers:
+  - badge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-SO-3
+  file: assets/A-SO-3.svg
+  kind: icon
+  description: Huy hiệu tròn vàng viền trắng, số 3 màu xanh đậm ở giữa
+  layers:
+  - badge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THANH-TOC-DO
+  file: assets/A-THANH-TOC-DO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất xanh có mũi tên chạy ở trên; thanh dài xanh dương (Trái Đất 30 km/giây) nối tiếp một đoạn ngắn cam (+3 km/giây) nhấp nháy; tàu trắng nhỏ phía trên đoạn cam, lửa vàng ở đuôi'
+  layers:
+  - earth
+  - bar
+  - extra
+  - rocket
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: extra
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 0.8
+  - layer: rocket
+    recipe: bob
+    amp: 4
+    ax: 10
+    period_s: 0.8
+- id: A-DUONG-ELIP
+  file: assets/A-DUONG-ELIP.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ sơ đồ quỹ đạo 540×960: nửa elip vàng nét liền từ Trái Đất (trái) vòng xuống dưới tới quỹ đạo Sao Hỏa (phải); chấm tàu trắng chạy dọc đường'
+  layers:
+  - path
+  - craft
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: craft
+    recipe: along
+    path: flow
+    count: 2
+    period_s: 3.0
+    r: 9
+    color: '#FFFFFF'
+    fade: 0.1
+- id: A-DUONG-THANG-GACH
+  file: assets/A-DUONG-THANG-GACH.svg
+  kind: diagram
+  description: 'Lớp phủ: đường thẳng nét đứt trắng từ Trái Đất tới chỗ hẹn bên phải, có dấu gạch chéo cam lớn ở giữa'
+  layers:
+  - line
+  - cross
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-SAO-HOA-NAY
+  file: assets/A-SAO-HOA-NAY.svg
+  kind: diagram
+  description: 'Lớp phủ: Sao Hỏa cam nằm trên quỹ đạo ngoài ở phía dưới bên trái (chỗ lúc phóng, đi trước Trái Đất 45°), viền vàng nhấp nháy'
+  layers:
+  - mars
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-DAU-X
+  file: assets/A-DAU-X.svg
+  kind: diagram
+  description: 'Lớp phủ: dấu X cam lớn đè lên chỗ Sao Hỏa đang đứng lúc phóng'
+  layers:
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NGAM-TRUOC
+  file: assets/A-NGAM-TRUOC.svg
+  kind: diagram
+  description: 'Lớp phủ: bóng mờ Sao Hỏa nét đứt ở chỗ hẹn bên phải (chỗ nó sẽ tới), vòng bia vàng nhấp nháy, mũi tên cong nét đứt trắng chỉ Sao Hỏa sẽ chạy từ chỗ cũ tới chỗ hẹn'
+  layers:
+  - ghost
+  - target
+  - run
+  - runner
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: target
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.9
+  - layer: runner
+    recipe: along
+    path: flow
+    count: 1
+    period_s: 2.2
+    r: 12
+    color: '#FD8305'
+    fade: 0.1
+- id: A-LUC-HUT
+  file: assets/A-LUC-HUT.svg
+  kind: diagram
+  description: 'Lớp phủ: bốn mũi tên trắng ngắn từ các điểm trên nửa elip chỉ vào Mặt Trời (lực hút), nhấp nháy'
+  layers:
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.9
+- id: A-GOC-45
+  file: assets/A-GOC-45.svg
+  kind: diagram
+  description: 'Lớp phủ: hai tia trắng từ tâm Mặt Trời tới Trái Đất và tới Sao Hỏa lúc phóng, cung tròn vàng giữa hai tia (góc 45°)'
+  layers:
+  - rays
+  - arc
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arc
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+- id: A-TIN-HIEU
+  file: assets/A-TIN-HIEU.svg
+  kind: diagram
+  description: 'Lớp phủ: tàu trắng ở giữa nửa elip, gợn sóng tín hiệu trắng chạy từ tàu về Trái Đất (along ripple)'
+  layers:
+  - craft
+  - line
+  - signal
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: signal
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.7
+    shape: ripple
+    size: 18
+    width: 4
+    fade: 0.4
+  - layer: craft
+    recipe: bob
+    amp: 4
+    ax: 3
+    period_s: 1.4
+- id: A-NAN-DUONG
+  file: assets/A-NAN-DUONG.svg
+  kind: diagram
+  description: 'Lớp phủ: nửa elip vàng làm đường chuẩn; đường bay trắng hơi lệch ra rồi được nắn về ở ba chỗ có chớp lửa cam (nhấp nháy); chấm tàu chạy dọc'
+  layers:
+  - ideal
+  - path
+  - burns
+  - craft
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: craft
+    recipe: along
+    path: flow
+    count: 2
+    period_s: 3.0
+    r: 9
+    color: '#FFFFFF'
+    fade: 0.1
+  - layer: burns
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.6
+- id: A-DUOI-KIP
+  file: assets/A-DUOI-KIP.svg
+  kind: diagram
+  description: 'Lớp phủ: tàu trắng đang tới chỗ hẹn bên phải; Sao Hỏa cam ở ngay phía sau trên quỹ đạo, có vệt tốc độ và mũi tên vàng chỉ tới tàu (Sao Hỏa đuổi kịp, lớp Sao Hỏa nhích dần)'
+  layers:
+  - craft
+  - streak
+  - mars
+  - arrow
+  - pulse
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mars
+    recipe: bob
+    amp: 10
+    ax: 12
+    period_s: 1.4
+  - layer: pulse
+    recipe: along
+    path: flow
+    count: 3
+    period_s: 1.0
+    r: 8
+    color: '#FFC907'
+    fade: 0.2
+  - layer: streak
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+- id: A-VUNG-HA-CANH
+  file: assets/A-VUNG-HA-CANH.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh bề mặt Sao Hỏa: elip nét đứt vàng (vùng hạ cánh) nằm trong lòng hố, chấm đích ở giữa nhấp nháy'
+  layers:
+  - ellipse
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dot
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-BA-THE
+  file: assets/A-BA-THE.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ba thẻ ngang bo tròn xếp dọc, mỗi thẻ có huy hiệu số vàng 1, 2, 3 ở trái và biểu tượng nhỏ trắng (hai hành tinh cùng chạy, bia ngắm, cờ lê nắn đường) ở phải; chữ thật đặt giữa thẻ'
+  layers:
+  - cards
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cards
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — vẫn hạ cánh trúng hố 45 km
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — vùng hạ cánh chỉ chừng 8 km
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

@@ -165,7 +165,7 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
-| e3 | chữ "chỉ thêm khoảng 3 km/giây" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e3 | chữ "chỉ thêm khoảng / 3 km/giây" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 | ⭐ e2 | A-THANH-TOC-DO | 7,20,76,49.88 | wipe @0.05 0.8s |  |  |
 | e4 | chữ "Trái Đất: 30" (label, 48px, #FFFFFF) | 7,53,50,4.2 | fade @0.15 0.3s |  |  |
 | e5 | chữ "+ 3" (label, 48px, #FFC907) | 60,53,23,4.2 | pop @0.35 0.4s |  |  |
