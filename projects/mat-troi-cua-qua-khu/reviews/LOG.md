@@ -14,3 +14,4 @@
 | 2026-12-01T10:39:12+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261201-103910/report.md](design/20261201-103910/report.md) |
 | 2026-12-01T10:40:18+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261201-104017/report.md](animatic/20261201-104017/report.md) |
 | 2026-12-01T10:40:21+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261201-104019/report.md](voice/20261201-104019/report.md) |
+| 2026-12-01T10:41:41+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261201-104053/report.md](timeline/20261201-104053/report.md) |
