@@ -14,3 +14,5 @@
 | 2026-12-02T13:19:13+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261202-131912/report.md](timeline/20261202-131912/report.md) |
 | 2026-12-02T13:20:10+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261202-132009/report.md](animation/20261202-132009/report.md) |
 | 2026-12-02T13:21:22+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261202-132121/report.md](presentation/20261202-132121/report.md) |
+| 2026-12-02T13:31:47+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261202-133146/report.md](animation/20261202-133146/report.md) |
+| 2026-12-02T13:32:36+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261202-133235/report.md](presentation/20261202-133235/report.md) |

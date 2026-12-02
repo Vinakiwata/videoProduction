@@ -161,7 +161,7 @@ A["A-NUT-BASS"] = svg(BV, g("ticks", ticks),
 def meter(top_fill, part, up=True):
     out = f'<rect x="240" y="80" width="120" height="540" rx="60" fill="{NV}" stroke="{W}" stroke-width="8"/>'
     out += "".join(f'<path d="M372 {y} L392 {y}" stroke="{W}" stroke-width="5" stroke-opacity="0.6"{RC}/>' for y in range(120, 600, 60))
-    out += f'<rect x="256" y="{top_fill}" width="88" height="{604 - top_fill}" rx="44" fill="{W}"/>'
+    out += f'<g id="level"><rect x="256" y="{top_fill}" width="88" height="{604 - top_fill}" rx="44" fill="{W}"/></g>'
     return out
 
 
@@ -242,7 +242,7 @@ LAYERS = {
     "A-SONG-MONG": ["wave"], "A-GIONG-AN": ["mine", "ask"], "A-THUNG-PHUY": ["barrel", "echo"], "A-DIEN-THOAI": ["waves", "phone", "check"],
     "A-DAU-NGHIENG": ["head", "ear", "cord"], "A-DUONG-KHI": ["air"], "A-DUONG-XUONG": ["skull", "bone"],
     "A-COT-TU-NGHE": ["bars", "extra"], "A-COT-MICRO": ["bars", "lost"], "A-NUT-BASS": ["ticks", "knob", "arrow", "waves"],
-    "A-DB-TANG": ["boost", "arrow"], "A-DB-GIAM": ["lost", "arrow", "talk"], "A-TAI-GIUA": ["muscle"],
+    "A-DB-TANG": ["level", "boost", "arrow"], "A-DB-GIAM": ["level", "lost", "arrow", "talk"], "A-TAI-GIUA": ["muscle"],
     "A-HAI-GIONG": ["wave1", "wave2", "bolt"], "A-BIEU-DO-CHAM": ["tall", "star"], "A-SONG-EM": ["reel1", "reel2", "wave"],
     "A-SONG-RUN": ["reel1", "reel2", "jitter", "lens"], "A-BINH-LUAN": ["bubble", "dots", "heart"], "A-NUT-THEO-DOI": ["button", "label"],
 }
@@ -252,13 +252,14 @@ MOTION = {
     "A-GIONG-AN": [TW("mine", 0.3, 0.6), {"layer": "ask", "recipe": "bob", "amp": 12, "ax": 0, "period_s": 0.9}],
     "A-THUNG-PHUY": [TW("echo", 0.15, 0.45), {"layer": "barrel", "recipe": "bob", "amp": 4, "ax": 4, "period_s": 0.6}],
     "A-DIEN-THOAI": [TW("waves", 0.15, 0.7), {"layer": "check", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 1.2}],
-    "A-DUONG-KHI": [dict(canh.RIP, layer="air", size=34, width=7, spacing=56)],
-    "A-DUONG-XUONG": [dict(canh.RIP, layer="bone", size=30, width=7, spacing=40, color=O), TW("skull", 0.2, 0.5)],
+    "A-DUONG-KHI": [dict(canh.RIP, layer="air", size=54, width=10, spacing=48, period_s=0.6)],
+    "A-DUONG-XUONG": [dict(canh.RIP, layer="bone", size=48, width=10, spacing=40, period_s=0.6, color=O), TW("skull", 0.1, 0.5)],
+    "A-DAU-NGHIENG": [TW("ear", 0.35, 0.7), TW("cord", 0.1, 0.4)],
     "A-COT-TU-NGHE": [TW("extra", 0.2, 0.6), {"layer": "bars", "recipe": "bob", "amp": 6, "ax": 0, "period_s": 0.8}],
     "A-COT-MICRO": [TW("lost", 0.1, 0.6), {"layer": "bars", "recipe": "bob", "amp": 6, "ax": 0, "period_s": 0.8}],
     "A-NUT-BASS": [TW("arrow", 0.15, 0.6), {"layer": "knob", "recipe": "rotate", "center": [KX, KY], "period_s": -16.0}, TW("waves", 0.1, 0.5)],
-    "A-DB-TANG": [TW("boost", 0.25, 0.7), {"layer": "arrow", "recipe": "bob", "amp": 18, "ax": 0, "period_s": 0.9}],
-    "A-DB-GIAM": [TW("lost", 0.15, 0.7), {"layer": "arrow", "recipe": "bob", "amp": 18, "ax": 0, "period_s": 0.9}, TW("talk", 0.1, 0.4)],
+    "A-DB-TANG": [TW("boost", 0.15, 0.6), {"layer": "arrow", "recipe": "bob", "amp": 28, "ax": 0, "period_s": 0.8}, {"layer": "level", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 0.6}],
+    "A-DB-GIAM": [TW("lost", 0.1, 0.6), {"layer": "arrow", "recipe": "bob", "amp": 28, "ax": 0, "period_s": 0.8}, {"layer": "level", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 0.6}, TW("talk", 0.1, 0.4)],
     "A-TAI-GIUA": [TW("muscle", 0.25, 0.5), {"layer": "muscle", "recipe": "bob", "amp": 8, "ax": 8, "period_s": 0.5}],
     "A-HAI-GIONG": [{"layer": "wave1", "recipe": "bob", "amp": 0, "ax": 60, "period_s": 2.4},
                     {"layer": "wave2", "recipe": "bob", "amp": 0, "ax": 30, "period_s": 1.0}, TW("bolt", 0.2, 0.5)],

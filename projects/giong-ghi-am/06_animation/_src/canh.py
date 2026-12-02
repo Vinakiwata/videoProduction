@@ -301,16 +301,16 @@ S = {"A-ANH-BIA": anh_bia(), "A-PHONG-NGHE": phong_nghe_svg(), "A-PHONG-THU": ph
 LAYERS = {"A-ANH-BIA": ["picture", "title"], "A-PHONG-NGHE": ["room", "kid", "waves"], "A-PHONG-THU": ["room", "sign", "mic", "waves"],
           "A-NHOM-BAN": ["sky", "clouds", "park", "kids", "waves"], "A-BIT-TAI": ["room", "kid", "rings"],
           "A-PHONG-CHAM": ["room", "kid", "desk", "notes"], "A-PHONG-CUOI": ["room", "kid", "hearts"]}
-RIP = {"recipe": "along", "path": "flow", "spacing": 46, "period_s": 0.7, "shape": "ripple", "size": 30, "width": 6, "fade": 0.3, "opacity": 1, "color": W}
+RIP = {"recipe": "along", "path": "flow", "spacing": 46, "period_s": 0.6, "shape": "ripple", "size": 44, "width": 8, "fade": 0.3, "opacity": 1, "color": W}
 MOTION = {
-    "A-PHONG-NGHE": [dict(RIP, layer="waves"), {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.6}],
+    "A-PHONG-NGHE": [dict(RIP, layer="waves"), {"layer": "kid", "recipe": "bob", "amp": 5, "ax": 0, "period_s": 1.2}],
     "A-PHONG-THU": [dict(RIP, layer="waves"), {"layer": "sign", "recipe": "twinkle", "lo": 0.55, "hi": 1, "period_s": 1.0}],
-    "A-NHOM-BAN": [dict(RIP, layer="waves", size=26), {"layer": "clouds", "recipe": "bob", "amp": 3, "ax": 20, "period_s": 5.0},
-                   {"layer": "kids", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.2}],
+    "A-NHOM-BAN": [dict(RIP, layer="waves", size=38), {"layer": "clouds", "recipe": "bob", "amp": 3, "ax": 20, "period_s": 5.0},
+                   {"layer": "kids", "recipe": "bob", "amp": 5, "ax": 0, "period_s": 0.9}],
     "A-BIT-TAI": [{"layer": "rings", "recipe": "twinkle", "lo": 0.15, "hi": 1, "period_s": 0.5},
                   {"layer": "kid", "recipe": "bob", "amp": 4, "ax": 3, "period_s": 0.6}],
     "A-PHONG-CHAM": [{"layer": "notes", "recipe": "bob", "amp": 14, "ax": 6, "period_s": 1.4},
                      {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.0}],
-    "A-PHONG-CUOI": [{"layer": "hearts", "recipe": "bob", "amp": 16, "ax": 6, "period_s": 1.6},
+    "A-PHONG-CUOI": [{"layer": "hearts", "recipe": "bob", "amp": 22, "ax": 8, "period_s": 1.4}, {"layer": "hearts", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.7},
                      {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.6}],
 }

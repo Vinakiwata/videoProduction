@@ -2,8 +2,7 @@ assets:
 - id: A-ANH-BIA
   file: assets/A-ANH-BIA.svg
   kind: scene
-  description: 'Tranh ảnh bìa toàn khung: phòng ngủ tường xanh nhạt; bạn nhỏ hoạt hình áo cam tóc hai búi cầm điện thoại trước mặt, mắt tròn miệng há ngạc nhiên; sóng âm trắng mỏng nhọn bật ra từ điện thoại;
-    dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''GIỌNG GHI ÂM'' vàng, ''SAO LẠ THẾ?'' trắng'
+  description: 'Tranh ảnh bìa toàn khung: phòng ngủ tường xanh nhạt; bạn nhỏ hoạt hình áo cam tóc hai búi cầm điện thoại trước mặt, mắt tròn miệng há ngạc nhiên; sóng âm trắng mỏng nhọn bật ra từ điện thoại; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''GIỌNG GHI ÂM'' vàng, ''SAO LẠ THẾ?'' trắng'
   layers:
   - picture
   - title
@@ -13,8 +12,7 @@ assets:
 - id: A-PHONG-NGHE
   file: assets/A-PHONG-NGHE.svg
   kind: scene
-  description: 'Phòng ngủ buổi tối nhìn thẳng: tường xanh nhạt, cửa sổ có trăng, kệ sách gỗ, giường chăn xanh; bạn nhỏ hoạt hình áo cam tóc hai búi ngồi trên giường, cầm điện thoại giơ lên trước mặt, mặt
-    ngạc nhiên miệng tròn; gợn sóng âm trắng chạy ra từ điện thoại (along ripple)'
+  description: 'Phòng ngủ buổi tối nhìn thẳng: tường xanh nhạt, cửa sổ có trăng, kệ sách gỗ, giường chăn xanh; bạn nhỏ hoạt hình áo cam tóc hai búi ngồi trên giường, cầm điện thoại giơ lên trước mặt, mặt ngạc nhiên miệng tròn; gợn sóng âm trắng chạy ra từ điện thoại (along ripple)'
   layers:
   - room
   - kid
@@ -26,19 +24,19 @@ assets:
   - recipe: along
     path: flow
     spacing: 46
-    period_s: 0.7
+    period_s: 0.6
     shape: ripple
-    size: 30
-    width: 6
+    size: 44
+    width: 8
     fade: 0.3
     opacity: 1
     color: '#FFFFFF'
     layer: waves
   - layer: kid
     recipe: bob
-    amp: 3
+    amp: 5
     ax: 0
-    period_s: 1.6
+    period_s: 1.2
 - id: A-SONG-MONG
   file: assets/A-SONG-MONG.svg
   kind: diagram
@@ -62,8 +60,7 @@ assets:
 - id: A-PHONG-THU
   file: assets/A-PHONG-THU.svg
   kind: scene
-  description: 'Phòng thu phát thanh nhìn thẳng: tường gỗ ốp tấm tiêu âm, biển đèn ''ON AIR'' đỏ cam nhấp nháy trên tường; bàn gỗ có micro phát thanh cổ điển lớn trên tay đỡ, tai nghe để cạnh, bàn trộn
-    âm nhỏ có đèn; gợn sóng trắng toả ra từ micro; không vẽ người (không chân dung)'
+  description: 'Phòng thu phát thanh nhìn thẳng: tường gỗ ốp tấm tiêu âm, biển đèn ''ON AIR'' đỏ cam nhấp nháy trên tường; bàn gỗ có micro phát thanh cổ điển lớn trên tay đỡ, tai nghe để cạnh, bàn trộn âm nhỏ có đèn; gợn sóng trắng toả ra từ micro; không vẽ người (không chân dung)'
   layers:
   - room
   - sign
@@ -76,10 +73,10 @@ assets:
   - recipe: along
     path: flow
     spacing: 46
-    period_s: 0.7
+    period_s: 0.6
     shape: ripple
-    size: 30
-    width: 6
+    size: 44
+    width: 8
     fade: 0.3
     opacity: 1
     color: '#FFFFFF'
@@ -92,8 +89,7 @@ assets:
 - id: A-DIEN-THOAI
   file: assets/A-DIEN-THOAI.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): điện thoại lớn màu trắng, màn hình xanh có dạng sóng âm vàng; dấu tích xanh lá trong vòng tròn trắng ở góc trên phải (ghi đúng); ba vòng sóng trắng toả ra hai
-    bên nhấp nháy'
+  description: 'Sơ đồ cao (viewBox 600×700): điện thoại lớn màu trắng, màn hình xanh có dạng sóng âm vàng; dấu tích xanh lá trong vòng tròn trắng ở góc trên phải (ghi đúng); ba vòng sóng trắng toả ra hai bên nhấp nháy'
   layers:
   - waves
   - phone
@@ -115,8 +111,7 @@ assets:
 - id: A-DAU-NGHIENG
   file: assets/A-DAU-NGHIENG.svg
   kind: diagram
-  description: 'Sơ đồ mặt cắt đầu bạn nhỏ nhìn nghiêng quay sang phải (viewBox 600×700): đầu trắng mờ viền trắng, xương sọ vàng nhạt, tai ngoài trắng ở giữa đầu, ốc tai cam nhỏ ngay trong tai, miệng hé
-    bên phải, dây thanh ở cổ; nửa dưới khung trống cho nhãn'
+  description: 'Sơ đồ mặt cắt đầu bạn nhỏ nhìn nghiêng quay sang phải (viewBox 600×700): đầu trắng mờ viền trắng, xương sọ vàng nhạt, tai ngoài trắng ở giữa đầu, ốc tai cam nhỏ ngay trong tai, miệng hé bên phải, dây thanh ở cổ; nửa dưới khung trống cho nhãn'
   layers:
   - head
   - ear
@@ -124,6 +119,17 @@ assets:
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: ear
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.7
+  - layer: cord
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.4
 - id: A-DUONG-KHI
   file: assets/A-DUONG-KHI.svg
   kind: diagram
@@ -136,11 +142,11 @@ assets:
   motion:
   - recipe: along
     path: flow
-    spacing: 56
-    period_s: 0.7
+    spacing: 48
+    period_s: 0.6
     shape: ripple
-    size: 34
-    width: 7
+    size: 54
+    width: 10
     fade: 0.3
     opacity: 1
     color: '#FFFFFF'
@@ -159,24 +165,23 @@ assets:
   - recipe: along
     path: flow
     spacing: 40
-    period_s: 0.7
+    period_s: 0.6
     shape: ripple
-    size: 30
-    width: 7
+    size: 48
+    width: 10
     fade: 0.3
     opacity: 1
     color: '#FD8305'
     layer: bone
   - layer: skull
     recipe: twinkle
-    lo: 0.2
+    lo: 0.1
     hi: 1
     period_s: 0.5
 - id: A-COT-TU-NGHE
   file: assets/A-COT-TU-NGHE.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): biểu tượng cái đầu nhỏ trắng góc trên trái; 8 cột âm trắng xếp ngang từ trầm (trái) tới cao (phải); 4 cột trái có thêm đoạn cam ở trên (phần trầm do xương cộng
-    thêm) nhấp nháy; đáy chừa trống cho nhãn ''trầm'', ''cao'''
+  description: 'Sơ đồ cao (viewBox 600×700): biểu tượng cái đầu nhỏ trắng góc trên trái; 8 cột âm trắng xếp ngang từ trầm (trái) tới cao (phải); 4 cột trái có thêm đoạn cam ở trên (phần trầm do xương cộng thêm) nhấp nháy; đáy chừa trống cho nhãn ''trầm'', ''cao'''
   layers:
   - bars
   - extra
@@ -218,8 +223,7 @@ assets:
 - id: A-NUT-BASS
   file: assets/A-NUT-BASS.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): núm vặn tròn lớn màu trắng có vạch chỉ, vòng vạch mức quanh núm (vạch sáng vàng ít dần); mũi tên cong cam ngược chiều kim đồng hồ (vặn nhỏ) nhấp nháy; loa nhỏ
-    bên dưới có sóng trầm trắng thưa dần; chừa chỗ nhãn ''BASS'' dưới núm'
+  description: 'Sơ đồ cao (viewBox 600×700): núm vặn tròn lớn màu trắng có vạch chỉ, vòng vạch mức quanh núm (vạch sáng vàng ít dần); mũi tên cong cam ngược chiều kim đồng hồ (vặn nhỏ) nhấp nháy; loa nhỏ bên dưới có sóng trầm trắng thưa dần; chừa chỗ nhãn ''BASS'' dưới núm'
   layers:
   - ticks
   - knob
@@ -248,8 +252,7 @@ assets:
 - id: A-NHOM-BAN
   file: assets/A-NHOM-BAN.svg
   kind: scene
-  description: 'Công viên buổi chiều: trời xanh, cây xanh, bãi cỏ, ghế gỗ; ba bạn nhỏ hoạt hình ngồi trò chuyện — bạn giữa áo cam tóc hai búi đang nói (miệng mở), hai bạn hai bên (áo xanh dương tóc ngắn,
-    áo xanh lá) quay vào nghe, mỉm cười; gợn sóng âm trắng từ miệng bạn giữa lan sang hai bên (along ripple)'
+  description: 'Công viên buổi chiều: trời xanh, cây xanh, bãi cỏ, ghế gỗ; ba bạn nhỏ hoạt hình ngồi trò chuyện — bạn giữa áo cam tóc hai búi đang nói (miệng mở), hai bạn hai bên (áo xanh dương tóc ngắn, áo xanh lá) quay vào nghe, mỉm cười; gợn sóng âm trắng từ miệng bạn giữa lan sang hai bên (along ripple)'
   layers:
   - sky
   - clouds
@@ -263,10 +266,10 @@ assets:
   - recipe: along
     path: flow
     spacing: 46
-    period_s: 0.7
+    period_s: 0.6
     shape: ripple
-    size: 26
-    width: 6
+    size: 38
+    width: 8
     fade: 0.3
     opacity: 1
     color: '#FFFFFF'
@@ -278,14 +281,13 @@ assets:
     period_s: 5.0
   - layer: kids
     recipe: bob
-    amp: 3
+    amp: 5
     ax: 0
-    period_s: 1.2
+    period_s: 0.9
 - id: A-BIT-TAI
   file: assets/A-BIT-TAI.svg
   kind: scene
-  description: 'Phòng ngủ như A-PHONG-NGHE: bạn nhỏ áo cam tóc hai búi ngồi trên giường, hai ngón trỏ bịt hai tai, miệng mở đang nói, mắt tròn ngạc nhiên; các vòng rung vàng cam đồng tâm quanh đầu nhấp
-    nháy'
+  description: 'Phòng ngủ như A-PHONG-NGHE: bạn nhỏ áo cam tóc hai búi ngồi trên giường, hai ngón trỏ bịt hai tai, miệng mở đang nói, mắt tròn ngạc nhiên; các vòng rung vàng cam đồng tâm quanh đầu nhấp nháy'
   layers:
   - room
   - kid
@@ -328,9 +330,9 @@ assets:
 - id: A-DB-TANG
   file: assets/A-DB-TANG.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần dưới trắng, phần trên cam nhô cao hơn (thêm 20 dB); mũi tên vàng chỉ lên bên phải nhấp nhô; đầu nhỏ có tai bịt (biểu tượng)
-    bên trái'
+  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần dưới trắng, phần trên cam nhô cao hơn (thêm 20 dB); mũi tên vàng chỉ lên bên phải nhấp nhô; đầu nhỏ có tai bịt (biểu tượng) bên trái'
   layers:
+  - level
   - boost
   - arrow
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -339,19 +341,23 @@ assets:
   motion:
   - layer: boost
     recipe: twinkle
-    lo: 0.25
+    lo: 0.15
     hi: 1
-    period_s: 0.7
+    period_s: 0.6
   - layer: arrow
     recipe: bob
-    amp: 18
+    amp: 28
     ax: 0
-    period_s: 0.9
+    period_s: 0.8
+  - layer: level
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.6
 - id: A-TAI-GIUA
   file: assets/A-TAI-GIUA.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): vòng kính lúp vàng phóng to tai giữa: ống tai trắng từ trái vào, màng nhĩ hình bầu dục trắng, ba xương con trắng nối nhau, cơ tí hon cam gắn vào xương bàn đạp
-    đang co giãn (nhấp nháy); ốc tai cam xoắn bên phải'
+  description: 'Sơ đồ cao (viewBox 600×700): vòng kính lúp vàng phóng to tai giữa: ống tai trắng từ trái vào, màng nhĩ hình bầu dục trắng, ba xương con trắng nối nhau, cơ tí hon cam gắn vào xương bàn đạp đang co giãn (nhấp nháy); ốc tai cam xoắn bên phải'
   layers:
   - muscle
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -371,9 +377,9 @@ assets:
 - id: A-DB-GIAM
   file: assets/A-DB-GIAM.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần trắng thấp xuống, phần bị bớt vẽ nét đứt cam (bớt 20 dB); mũi tên vàng chỉ xuống nhấp nhô; miệng nhỏ đang nói (biểu tượng)
-    bên trái'
+  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần trắng thấp xuống, phần bị bớt vẽ nét đứt cam (bớt 20 dB); mũi tên vàng chỉ xuống nhấp nhô; miệng nhỏ đang nói (biểu tượng) bên trái'
   layers:
+  - level
   - lost
   - arrow
   - talk
@@ -383,14 +389,19 @@ assets:
   motion:
   - layer: lost
     recipe: twinkle
-    lo: 0.15
+    lo: 0.1
     hi: 1
-    period_s: 0.7
+    period_s: 0.6
   - layer: arrow
     recipe: bob
-    amp: 18
+    amp: 28
     ax: 0
-    period_s: 0.9
+    period_s: 0.8
+  - layer: level
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.6
   - layer: talk
     recipe: twinkle
     lo: 0.1
@@ -399,8 +410,7 @@ assets:
 - id: A-HAI-GIONG
   file: assets/A-HAI-GIONG.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): hai thẻ bo tròn xếp dọc; thẻ trên có sóng âm vàng dày, thưa, trầm (giọng trong đầu); thẻ dưới có sóng trắng mảnh, dày đặc, nhọn (giọng ghi âm); tia chớp cam
-    ở giữa hai thẻ nhấp nháy (bất ngờ); bên trái mỗi thẻ có chỗ cho nhãn'
+  description: 'Sơ đồ cao (viewBox 600×700): hai thẻ bo tròn xếp dọc; thẻ trên có sóng âm vàng dày, thưa, trầm (giọng trong đầu); thẻ dưới có sóng trắng mảnh, dày đặc, nhọn (giọng ghi âm); tia chớp cam ở giữa hai thẻ nhấp nháy (bất ngờ); bên trái mỗi thẻ có chỗ cho nhãn'
   layers:
   - wave1
   - wave2
@@ -427,8 +437,7 @@ assets:
 - id: A-PHONG-CHAM
   file: assets/A-PHONG-CHAM.svg
   kind: scene
-  description: 'Phòng thí nghiệm tâm lý sáng sủa: tường xanh nhạt, bàn gỗ có máy tính xách tay; bạn trẻ hoạt hình áo xanh lá tóc ngắn đeo tai nghe lớn ngồi trước máy, tay cầm bút; màn hình có một hàng thanh
-    giọng nói và ngôi sao vàng chấm điểm; nốt nhạc trắng bay ra từ tai nghe (dập dềnh)'
+  description: 'Phòng thí nghiệm tâm lý sáng sủa: tường xanh nhạt, bàn gỗ có máy tính xách tay; bạn trẻ hoạt hình áo xanh lá tóc ngắn đeo tai nghe lớn ngồi trước máy, tay cầm bút; màn hình có một hàng thanh giọng nói và ngôi sao vàng chấm điểm; nốt nhạc trắng bay ra từ tai nghe (dập dềnh)'
   layers:
   - room
   - kid
@@ -472,8 +481,7 @@ assets:
 - id: A-BIEU-DO-CHAM
   file: assets/A-BIEU-DO-CHAM.svg
   kind: diagram
-  description: 'Sơ đồ cao (viewBox 600×700): hai cột lớn bo đầu, cột trái trắng thấp hơn (người khác chấm), cột phải vàng cao hơn (tự chấm khi không nhận ra) có ngôi sao trắng trên đỉnh nhấp nháy; đường
-    đáy trắng; chừa chỗ nhãn dưới cột'
+  description: 'Sơ đồ cao (viewBox 600×700): hai cột lớn bo đầu, cột trái trắng thấp hơn (người khác chấm), cột phải vàng cao hơn (tự chấm khi không nhận ra) có ngôi sao trắng trên đỉnh nhấp nháy; đường đáy trắng; chừa chỗ nhãn dưới cột'
   layers:
   - tall
   - star
@@ -569,9 +577,14 @@ assets:
   motion:
   - layer: hearts
     recipe: bob
-    amp: 16
-    ax: 6
-    period_s: 1.6
+    amp: 22
+    ax: 8
+    period_s: 1.4
+  - layer: hearts
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
   - layer: kid
     recipe: bob
     amp: 3

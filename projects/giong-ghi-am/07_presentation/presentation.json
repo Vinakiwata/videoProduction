@@ -436,7 +436,7 @@
      "asset": "A-DAU-NGHIENG",
      "file": "assets/A-DAU-NGHIENG.svg",
      "kind": "diagram",
-     "layer_motion": false,
+     "layer_motion": true,
      "enter": {
       "anim": "fade",
       "start": 602,
@@ -532,7 +532,7 @@
      "asset": "A-DAU-NGHIENG",
      "file": "assets/A-DAU-NGHIENG.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -602,7 +602,7 @@
      "asset": "A-DAU-NGHIENG",
      "file": "assets/A-DAU-NGHIENG.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e3",
@@ -2068,10 +2068,10 @@
      "recipe": "along",
      "path": "flow",
      "spacing": 46,
-     "period_s": 0.7,
+     "period_s": 0.6,
      "shape": "ripple",
-     "size": 30,
-     "width": 6,
+     "size": 44,
+     "width": 8,
      "fade": 0.3,
      "opacity": 1,
      "color": "#FFFFFF",
@@ -2080,9 +2080,9 @@
     {
      "layer": "kid",
      "recipe": "bob",
-     "amp": 3,
+     "amp": 5,
      "ax": 0,
-     "period_s": 1.6
+     "period_s": 1.2
     }
    ]
   },
@@ -2114,10 +2114,10 @@
      "recipe": "along",
      "path": "flow",
      "spacing": 46,
-     "period_s": 0.7,
+     "period_s": 0.6,
      "shape": "ripple",
-     "size": 30,
-     "width": 6,
+     "size": 44,
+     "width": 8,
      "fade": 0.3,
      "opacity": 1,
      "color": "#FFFFFF",
@@ -2155,7 +2155,22 @@
   "A-DAU-NGHIENG": {
    "file": "assets/A-DAU-NGHIENG.svg",
    "kind": "diagram",
-   "motion": []
+   "motion": [
+    {
+     "layer": "ear",
+     "recipe": "twinkle",
+     "lo": 0.35,
+     "hi": 1,
+     "period_s": 0.7
+    },
+    {
+     "layer": "cord",
+     "recipe": "twinkle",
+     "lo": 0.1,
+     "hi": 1,
+     "period_s": 0.4
+    }
+   ]
   },
   "A-DUONG-KHI": {
    "file": "assets/A-DUONG-KHI.svg",
@@ -2164,11 +2179,11 @@
     {
      "recipe": "along",
      "path": "flow",
-     "spacing": 56,
-     "period_s": 0.7,
+     "spacing": 48,
+     "period_s": 0.6,
      "shape": "ripple",
-     "size": 34,
-     "width": 7,
+     "size": 54,
+     "width": 10,
      "fade": 0.3,
      "opacity": 1,
      "color": "#FFFFFF",
@@ -2184,10 +2199,10 @@
      "recipe": "along",
      "path": "flow",
      "spacing": 40,
-     "period_s": 0.7,
+     "period_s": 0.6,
      "shape": "ripple",
-     "size": 30,
-     "width": 7,
+     "size": 48,
+     "width": 10,
      "fade": 0.3,
      "opacity": 1,
      "color": "#FD8305",
@@ -2196,7 +2211,7 @@
     {
      "layer": "skull",
      "recipe": "twinkle",
-     "lo": 0.2,
+     "lo": 0.1,
      "hi": 1,
      "period_s": 0.5
     }
@@ -2279,10 +2294,10 @@
      "recipe": "along",
      "path": "flow",
      "spacing": 46,
-     "period_s": 0.7,
+     "period_s": 0.6,
      "shape": "ripple",
-     "size": 26,
-     "width": 6,
+     "size": 38,
+     "width": 8,
      "fade": 0.3,
      "opacity": 1,
      "color": "#FFFFFF",
@@ -2298,9 +2313,9 @@
     {
      "layer": "kids",
      "recipe": "bob",
-     "amp": 3,
+     "amp": 5,
      "ax": 0,
-     "period_s": 1.2
+     "period_s": 0.9
     }
    ]
   },
@@ -2351,16 +2366,23 @@
     {
      "layer": "boost",
      "recipe": "twinkle",
-     "lo": 0.25,
+     "lo": 0.15,
      "hi": 1,
-     "period_s": 0.7
+     "period_s": 0.6
     },
     {
      "layer": "arrow",
      "recipe": "bob",
-     "amp": 18,
+     "amp": 28,
      "ax": 0,
-     "period_s": 0.9
+     "period_s": 0.8
+    },
+    {
+     "layer": "level",
+     "recipe": "bob",
+     "amp": 10,
+     "ax": 0,
+     "period_s": 0.6
     }
    ]
   },
@@ -2391,16 +2413,23 @@
     {
      "layer": "lost",
      "recipe": "twinkle",
-     "lo": 0.15,
+     "lo": 0.1,
      "hi": 1,
-     "period_s": 0.7
+     "period_s": 0.6
     },
     {
      "layer": "arrow",
      "recipe": "bob",
-     "amp": 18,
+     "amp": 28,
      "ax": 0,
-     "period_s": 0.9
+     "period_s": 0.8
+    },
+    {
+     "layer": "level",
+     "recipe": "bob",
+     "amp": 10,
+     "ax": 0,
+     "period_s": 0.6
     },
     {
      "layer": "talk",
@@ -2574,9 +2603,16 @@
     {
      "layer": "hearts",
      "recipe": "bob",
-     "amp": 16,
-     "ax": 6,
-     "period_s": 1.6
+     "amp": 22,
+     "ax": 8,
+     "period_s": 1.4
+    },
+    {
+     "layer": "hearts",
+     "recipe": "twinkle",
+     "lo": 0.3,
+     "hi": 1,
+     "period_s": 0.7
     },
     {
      "layer": "kid",
@@ -2631,7 +2667,7 @@
    "motion": []
   }
  },
- "input_hash": "694cdb9b079ca7d1dbd7658af1a677061f8005ed3b07e796243916db4ba82dfa",
+ "input_hash": "7fdc4ff95d0966fe129edd3c66e6e466ae491e8c87c4ac786a05b910a8e543ea",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",
