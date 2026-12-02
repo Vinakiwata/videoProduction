@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 99,3 s trên giọng thật (nguồn lời: scratch = 24 đoạn giọng VieNeu Xuân Vĩnh đã xử lý) qua tờ khung mỗi 4 s (/tmp/g_am2.png, 1–97 s), đối chiếu timing.yaml. 27 khung. Hình khớp câu đang đọc ở mọi mốc: 1 s phòng ngủ ''Bạn bấm nghe lại…''; 5 s ''cao hơn, mỏng hơn''; 9 s phòng thu ''người dẫn chương trình phát thanh''; 13 s ''điện thoại không ghi sai'' (đang vào); 17 s mặt cắt đầu ''hai con đường''; 21 s ''1. qua không khí''; 25–29 s ''2. qua xương sọ''; 33 s cột âm ''xương cộng thêm âm trầm''; 37 s ''micro: mất phần trầm''; 41 s núm BASS; 45 s nhóm bạn ''người khác nghe như micro''; 49 s ''ồm như trong thùng phuy''; 53 s thanh ''to lên tới 20 dB''; 57 s tai giữa ''cơ nhỏ nhất''; 61–65 s ''giọng mình nhỏ đi khoảng 20 dB''; 69 s phòng chấm ''80 người''; 73 s ''có cả giọng của họ''; 77 s biểu đồ ''tự chấm hay hơn''; 81 s sóng rung, 85 s ''chỉ chưa quen'', 89 s nhóm bạn ''giọng bạn bè vẫn nghe'', 93 s ''bạn đã giật mình chưa?''; 97 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: ảnh bìa ''GIỌNG GHI ÂM SAO LẠ THẾ?'' → ''đây là giọng mình sao?'', ''cao hơn, mỏng hơn'', ''cả người dẫn phát thanh cũng sốc'', ''điện thoại không ghi sai'' → ''hai con đường'', ''1. qua không khí'', ''2. qua xương sọ'', ''xương cộng thêm âm trầm'', ''micro: mất phần trầm'', ''như vặn nhỏ nút bass'', ''người khác nghe như micro'' → ''thử: bịt tai rồi nói'', ''ồm như trong thùng phuy'', ''to lên tới 20 dB'', ''cơ nhỏ nhất cơ thể'', ''giọng mình nhỏ đi khoảng 20 dB'' → ''vì bất ngờ'', ''80 người chấm giọng'', ''có cả giọng của họ'', ''tự chấm hay hơn'', ''từ năm 1966'', ''lộ cả sự hồi hộp'', ''chỉ chưa quen'' → ''giọng bạn bè vẫn nghe'', ''bạn đã giật mình chưa?'', ''Cảm ơn bạn đã xem!''.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Đã có giọng thật: manifest.voice_source = scratch (24 đoạn, chọn từ 3 lượt mỗi câu, tổng 99,3 s, tốc độ trung vị 4,51 âm tiết/giây). Nghe theo lời: mạch ''Con đường thứ nhất/thứ hai'', ''Thử ngay'', ''Chưa hết'', ''Vậy sao'' rõ; số đọc thành chữ; không tên nước ngoài. Kiểm từng câu bằng đếm đỉnh âm tiết × 3 lượt: tỉ lệ 0,83–1,14 so với kịch bản, ba lượt mỗi câu đếm giống nhau (vd. S01-01 15/15/15, S02-07 16/16/15) nên không có câu sót chữ; chủ dự án nghe lại ở bản cuối.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (giọng thật): 0 s ảnh bìa (chữ vẽ sẵn, bạn nhỏ sốc khi nghe điện thoại, Khỉ thắc mắc, logo) + whoosh; 1 s phòng ngủ và câu đầu ''Bạn bấm nghe lại đoạn ghi âm của chính mình, và giật mình: đây là giọng mình sao?'' bắt đầu ngay + whoosh; 4,8 s ''cao hơn, mỏng hơn''. Móc là khoảnh khắc ai cũng từng trải, rồi người nổi tiếng cũng sốc và cú lật ''điện thoại không ghi sai'' ở 7,5–17,8 s.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 5 cảnh đúng kịch bản; mọi asset (7 cảnh, 19 sơ đồ/lớp phủ/icon) đã vẽ thử và ghép đúng ô bằng hình thật; lớp phủ dùng chung toạ độ bạn nhỏ và mặt cắt đầu.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: giọng thật (99,3 s; đoạn dài nhất S04-04 7,02 s, S01-03 6,3 s; ngắn nhất S05-03 2,8 s), ước tính trước đó 101,1 s lệch 1,8%. Đối chiếu từng chữ với độ dài câu thật: mọi chữ hiện ≥ 0,3 s/từ + 1 s (các chữ sát ngưỡng đã cho vào sớm hơn); design lint SẠCH. Timeline sẽ khoá trên chính giọng này.'
+  fix: ''
