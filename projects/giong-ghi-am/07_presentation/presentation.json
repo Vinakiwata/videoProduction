@@ -2198,11 +2198,11 @@
     {
      "recipe": "along",
      "path": "flow",
-     "spacing": 52,
+     "spacing": 46,
      "period_s": 0.6,
      "shape": "ripple",
-     "size": 24,
-     "width": 9,
+     "size": 30,
+     "width": 11,
      "fade": 0.3,
      "opacity": 1,
      "color": "#FD8305",
@@ -2211,9 +2211,16 @@
     {
      "layer": "skull",
      "recipe": "twinkle",
-     "lo": 0.1,
+     "lo": 0.0,
      "hi": 1,
      "period_s": 0.5
+    },
+    {
+     "layer": "hum",
+     "recipe": "twinkle",
+     "lo": 0.0,
+     "hi": 1,
+     "period_s": 0.4
     }
    ]
   },
@@ -2667,7 +2674,7 @@
    "motion": []
   }
  },
- "input_hash": "f7138f2e6262afd638469a925740a0dd66b52a41f42dca2b71f87ccedc604a2c",
+ "input_hash": "b283747e2dc98afbf4bdcf21236fe7356857c3099331fd4e3c0eb189a2c6d862",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",

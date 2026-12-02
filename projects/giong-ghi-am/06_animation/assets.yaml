@@ -157,6 +157,7 @@ assets:
   description: 'Lớp phủ trùng ô sơ đồ đầu: đường ẩn từ dây thanh ở cổ đi lên trong xương hàm, xương sọ tới ốc tai; vòng rung cam chạy dọc đường (along ripple) — con đường qua xương sọ'
   layers:
   - skull
+  - hum
   - bone
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
@@ -164,20 +165,25 @@ assets:
   motion:
   - recipe: along
     path: flow
-    spacing: 52
+    spacing: 46
     period_s: 0.6
     shape: ripple
-    size: 24
-    width: 9
+    size: 30
+    width: 11
     fade: 0.3
     opacity: 1
     color: '#FD8305'
     layer: bone
   - layer: skull
     recipe: twinkle
-    lo: 0.1
+    lo: 0.0
     hi: 1
     period_s: 0.5
+  - layer: hum
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.4
 - id: A-COT-TU-NGHE
   file: assets/A-COT-TU-NGHE.svg
   kind: diagram

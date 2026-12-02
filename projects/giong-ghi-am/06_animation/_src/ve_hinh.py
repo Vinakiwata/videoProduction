@@ -99,7 +99,8 @@ A["A-DAU-NGHIENG"] = svg(BV,
 AIR = f"M525 430 C600 450 600 575 500 590 C400 605 300 520 {EAR[0] + 8} {EAR[1] + 30}"
 BONE = f"M{CORD[0]} {CORD[1] - 14} C{CORD[0] - 10} 520 300 470 270 430 C245 400 226 378 {COCH[0]} {COCH[1] + 6}"
 A["A-DUONG-KHI"] = svg(BV, f'<path d="{AIR}" stroke="{W}" stroke-width="5" stroke-opacity="0.45" stroke-dasharray="4 14" fill="none"{RC}/>', g("air", flow(AIR)))
-A["A-DUONG-XUONG"] = svg(BV, g("skull", f'<path d="{SKULL}" stroke="{O}" stroke-width="10" fill="none"{RC}/><path d="{JAW}" stroke="{O}" stroke-width="9" fill="none"{RC}/>'),
+A["A-DUONG-XUONG"] = svg(BV, g("skull", f'<path d="{SKULL}" stroke="{O}" stroke-width="18" fill="none"{RC}/><path d="{JAW}" stroke="{O}" stroke-width="16" fill="none"{RC}/>'),
+                         g("hum", "".join(f'<circle cx="{c[0]}" cy="{c[1]}" r="{r}" fill="none" stroke="{Y}" stroke-width="6" stroke-opacity="{op}"/>' for c in (COCH, CORD) for r, op in ((34, 0.9), (54, 0.6), (74, 0.35)))),
                          f'<path d="{BONE}" stroke="{O}" stroke-width="5" stroke-opacity="0.5" stroke-dasharray="4 14" fill="none"{RC}/>', g("bone", flow(BONE)))
 
 # ---------- cột âm ----------
@@ -240,7 +241,7 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 180",
 
 LAYERS = {
     "A-SONG-MONG": ["wave"], "A-GIONG-AN": ["mine", "ask"], "A-THUNG-PHUY": ["barrel", "echo"], "A-DIEN-THOAI": ["waves", "phone", "check"],
-    "A-DAU-NGHIENG": ["head", "ear", "cord"], "A-DUONG-KHI": ["air"], "A-DUONG-XUONG": ["skull", "bone"],
+    "A-DAU-NGHIENG": ["head", "ear", "cord"], "A-DUONG-KHI": ["air"], "A-DUONG-XUONG": ["skull", "hum", "bone"],
     "A-COT-TU-NGHE": ["bars", "extra"], "A-COT-MICRO": ["bars", "lost"], "A-NUT-BASS": ["ticks", "knob", "arrow", "waves"],
     "A-DB-TANG": ["level", "boost", "arrow"], "A-DB-GIAM": ["level", "lost", "arrow", "talk"], "A-TAI-GIUA": ["muscle"],
     "A-HAI-GIONG": ["wave1", "wave2", "bolt"], "A-BIEU-DO-CHAM": ["tall", "star"], "A-SONG-EM": ["reel1", "reel2", "wave"],
@@ -253,7 +254,7 @@ MOTION = {
     "A-THUNG-PHUY": [TW("echo", 0.15, 0.45), {"layer": "barrel", "recipe": "bob", "amp": 4, "ax": 4, "period_s": 0.6}],
     "A-DIEN-THOAI": [TW("waves", 0.15, 0.7), {"layer": "check", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 1.2}],
     "A-DUONG-KHI": [dict(canh.RIP, layer="air", size=26, width=9, spacing=64, period_s=0.6)],
-    "A-DUONG-XUONG": [dict(canh.RIP, layer="bone", size=24, width=9, spacing=52, period_s=0.6, color=O), TW("skull", 0.1, 0.5)],
+    "A-DUONG-XUONG": [dict(canh.RIP, layer="bone", size=30, width=11, spacing=46, period_s=0.6, color=O), TW("skull", 0.0, 0.5), TW("hum", 0.0, 0.4)],
     "A-DAU-NGHIENG": [TW("ear", 0.35, 0.7), TW("cord", 0.1, 0.4)],
     "A-COT-TU-NGHE": [TW("extra", 0.2, 0.6), {"layer": "bars", "recipe": "bob", "amp": 6, "ax": 0, "period_s": 0.8}],
     "A-COT-MICRO": [TW("lost", 0.1, 0.6), {"layer": "bars", "recipe": "bob", "amp": 6, "ax": 0, "period_s": 0.8}],
