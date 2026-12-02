@@ -1,0 +1,667 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: phòng ngủ tường xanh nhạt; bạn nhỏ hoạt hình áo cam tóc hai búi cầm điện thoại trước mặt, mắt tròn miệng há ngạc nhiên; sóng âm trắng mỏng nhọn bật ra từ điện thoại;
+    dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''GIỌNG GHI ÂM'' vàng, ''SAO LẠ THẾ?'' trắng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-PHONG-NGHE
+  file: assets/A-PHONG-NGHE.svg
+  kind: scene
+  description: 'Phòng ngủ buổi tối nhìn thẳng: tường xanh nhạt, cửa sổ có trăng, kệ sách gỗ, giường chăn xanh; bạn nhỏ hoạt hình áo cam tóc hai búi ngồi trên giường, cầm điện thoại giơ lên trước mặt, mặt
+    ngạc nhiên miệng tròn; gợn sóng âm trắng chạy ra từ điện thoại (along ripple)'
+  layers:
+  - room
+  - kid
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - recipe: along
+    path: flow
+    spacing: 46
+    period_s: 0.7
+    shape: ripple
+    size: 30
+    width: 6
+    fade: 0.3
+    opacity: 1
+    color: '#FFFFFF'
+    layer: waves
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-SONG-MONG
+  file: assets/A-SONG-MONG.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh phòng ngủ: đường sóng âm trắng mảnh, đỉnh nhọn, dày đặc (âm cao, mỏng) chạy ngang từ điện thoại sang phải, nhấp nháy'
+  layers:
+  - wave
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave
+    recipe: twinkle
+    lo: 0.25
+    hi: 1
+    period_s: 0.35
+  - layer: wave
+    recipe: bob
+    amp: 0
+    ax: 10
+    period_s: 0.5
+- id: A-PHONG-THU
+  file: assets/A-PHONG-THU.svg
+  kind: scene
+  description: 'Phòng thu phát thanh nhìn thẳng: tường gỗ ốp tấm tiêu âm, biển đèn ''ON AIR'' đỏ cam nhấp nháy trên tường; bàn gỗ có micro phát thanh cổ điển lớn trên tay đỡ, tai nghe để cạnh, bàn trộn
+    âm nhỏ có đèn; gợn sóng trắng toả ra từ micro; không vẽ người (không chân dung)'
+  layers:
+  - room
+  - sign
+  - mic
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - recipe: along
+    path: flow
+    spacing: 46
+    period_s: 0.7
+    shape: ripple
+    size: 30
+    width: 6
+    fade: 0.3
+    opacity: 1
+    color: '#FFFFFF'
+    layer: waves
+  - layer: sign
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 1.0
+- id: A-DIEN-THOAI
+  file: assets/A-DIEN-THOAI.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): điện thoại lớn màu trắng, màn hình xanh có dạng sóng âm vàng; dấu tích xanh lá trong vòng tròn trắng ở góc trên phải (ghi đúng); ba vòng sóng trắng toả ra hai
+    bên nhấp nháy'
+  layers:
+  - waves
+  - phone
+  - check
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: waves
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.7
+  - layer: check
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-DAU-NGHIENG
+  file: assets/A-DAU-NGHIENG.svg
+  kind: diagram
+  description: 'Sơ đồ mặt cắt đầu bạn nhỏ nhìn nghiêng quay sang phải (viewBox 600×700): đầu trắng mờ viền trắng, xương sọ vàng nhạt, tai ngoài trắng ở giữa đầu, ốc tai cam nhỏ ngay trong tai, miệng hé
+    bên phải, dây thanh ở cổ; nửa dưới khung trống cho nhãn'
+  layers:
+  - head
+  - ear
+  - cord
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DUONG-KHI
+  file: assets/A-DUONG-KHI.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô sơ đồ đầu: đường cong ẩn từ miệng vòng ra phía trước rồi vào tai ngoài; gợn sóng trắng chạy dọc đường (along ripple) — con đường qua không khí'
+  layers:
+  - air
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - recipe: along
+    path: flow
+    spacing: 56
+    period_s: 0.7
+    shape: ripple
+    size: 34
+    width: 7
+    fade: 0.3
+    opacity: 1
+    color: '#FFFFFF'
+    layer: air
+- id: A-DUONG-XUONG
+  file: assets/A-DUONG-XUONG.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô sơ đồ đầu: đường ẩn từ dây thanh ở cổ đi lên trong xương hàm, xương sọ tới ốc tai; vòng rung cam chạy dọc đường (along ripple) — con đường qua xương sọ'
+  layers:
+  - skull
+  - bone
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - recipe: along
+    path: flow
+    spacing: 40
+    period_s: 0.7
+    shape: ripple
+    size: 30
+    width: 7
+    fade: 0.3
+    opacity: 1
+    color: '#FD8305'
+    layer: bone
+  - layer: skull
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+- id: A-COT-TU-NGHE
+  file: assets/A-COT-TU-NGHE.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): biểu tượng cái đầu nhỏ trắng góc trên trái; 8 cột âm trắng xếp ngang từ trầm (trái) tới cao (phải); 4 cột trái có thêm đoạn cam ở trên (phần trầm do xương cộng
+    thêm) nhấp nháy; đáy chừa trống cho nhãn ''trầm'', ''cao'''
+  layers:
+  - bars
+  - extra
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: extra
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: bars
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+- id: A-COT-MICRO
+  file: assets/A-COT-MICRO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): micro trắng góc trên trái; 8 cột âm trắng, 4 cột trái thấp hẳn, phần bị mất vẽ nét đứt cam nhấp nháy; đáy chừa trống cho nhãn ''trầm'', ''cao'''
+  layers:
+  - bars
+  - lost
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lost
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.6
+  - layer: bars
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+- id: A-NUT-BASS
+  file: assets/A-NUT-BASS.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): núm vặn tròn lớn màu trắng có vạch chỉ, vòng vạch mức quanh núm (vạch sáng vàng ít dần); mũi tên cong cam ngược chiều kim đồng hồ (vặn nhỏ) nhấp nháy; loa nhỏ
+    bên dưới có sóng trầm trắng thưa dần; chừa chỗ nhãn ''BASS'' dưới núm'
+  layers:
+  - ticks
+  - knob
+  - arrow
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.6
+  - layer: knob
+    recipe: rotate
+    center:
+    - 300
+    - 200
+    period_s: -16.0
+  - layer: waves
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.5
+- id: A-NHOM-BAN
+  file: assets/A-NHOM-BAN.svg
+  kind: scene
+  description: 'Công viên buổi chiều: trời xanh, cây xanh, bãi cỏ, ghế gỗ; ba bạn nhỏ hoạt hình ngồi trò chuyện — bạn giữa áo cam tóc hai búi đang nói (miệng mở), hai bạn hai bên (áo xanh dương tóc ngắn,
+    áo xanh lá) quay vào nghe, mỉm cười; gợn sóng âm trắng từ miệng bạn giữa lan sang hai bên (along ripple)'
+  layers:
+  - sky
+  - clouds
+  - park
+  - kids
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - recipe: along
+    path: flow
+    spacing: 46
+    period_s: 0.7
+    shape: ripple
+    size: 26
+    width: 6
+    fade: 0.3
+    opacity: 1
+    color: '#FFFFFF'
+    layer: waves
+  - layer: clouds
+    recipe: bob
+    amp: 3
+    ax: 20
+    period_s: 5.0
+  - layer: kids
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.2
+- id: A-BIT-TAI
+  file: assets/A-BIT-TAI.svg
+  kind: scene
+  description: 'Phòng ngủ như A-PHONG-NGHE: bạn nhỏ áo cam tóc hai búi ngồi trên giường, hai ngón trỏ bịt hai tai, miệng mở đang nói, mắt tròn ngạc nhiên; các vòng rung vàng cam đồng tâm quanh đầu nhấp
+    nháy'
+  layers:
+  - room
+  - kid
+  - rings
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rings
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.5
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 3
+    period_s: 0.6
+- id: A-THUNG-PHUY
+  file: assets/A-THUNG-PHUY.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh bịt tai: thùng phuy trong suốt viền trắng nét đứt bao quanh đầu bạn nhỏ, vài vòng tiếng vang cam bên trong thùng nhấp nháy'
+  layers:
+  - barrel
+  - echo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: echo
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.45
+  - layer: barrel
+    recipe: bob
+    amp: 4
+    ax: 4
+    period_s: 0.6
+- id: A-DB-TANG
+  file: assets/A-DB-TANG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần dưới trắng, phần trên cam nhô cao hơn (thêm 20 dB); mũi tên vàng chỉ lên bên phải nhấp nhô; đầu nhỏ có tai bịt (biểu tượng)
+    bên trái'
+  layers:
+  - boost
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: boost
+    recipe: twinkle
+    lo: 0.25
+    hi: 1
+    period_s: 0.7
+  - layer: arrow
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+- id: A-TAI-GIUA
+  file: assets/A-TAI-GIUA.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): vòng kính lúp vàng phóng to tai giữa: ống tai trắng từ trái vào, màng nhĩ hình bầu dục trắng, ba xương con trắng nối nhau, cơ tí hon cam gắn vào xương bàn đạp
+    đang co giãn (nhấp nháy); ốc tai cam xoắn bên phải'
+  layers:
+  - muscle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: muscle
+    recipe: twinkle
+    lo: 0.25
+    hi: 1
+    period_s: 0.5
+  - layer: muscle
+    recipe: bob
+    amp: 8
+    ax: 8
+    period_s: 0.5
+- id: A-DB-GIAM
+  file: assets/A-DB-GIAM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần trắng thấp xuống, phần bị bớt vẽ nét đứt cam (bớt 20 dB); mũi tên vàng chỉ xuống nhấp nhô; miệng nhỏ đang nói (biểu tượng)
+    bên trái'
+  layers:
+  - lost
+  - arrow
+  - talk
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lost
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.7
+  - layer: arrow
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+  - layer: talk
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.4
+- id: A-HAI-GIONG
+  file: assets/A-HAI-GIONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai thẻ bo tròn xếp dọc; thẻ trên có sóng âm vàng dày, thưa, trầm (giọng trong đầu); thẻ dưới có sóng trắng mảnh, dày đặc, nhọn (giọng ghi âm); tia chớp cam
+    ở giữa hai thẻ nhấp nháy (bất ngờ); bên trái mỗi thẻ có chỗ cho nhãn'
+  layers:
+  - wave1
+  - wave2
+  - bolt
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave1
+    recipe: bob
+    amp: 0
+    ax: 60
+    period_s: 2.4
+  - layer: wave2
+    recipe: bob
+    amp: 0
+    ax: 30
+    period_s: 1.0
+  - layer: bolt
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+- id: A-PHONG-CHAM
+  file: assets/A-PHONG-CHAM.svg
+  kind: scene
+  description: 'Phòng thí nghiệm tâm lý sáng sủa: tường xanh nhạt, bàn gỗ có máy tính xách tay; bạn trẻ hoạt hình áo xanh lá tóc ngắn đeo tai nghe lớn ngồi trước máy, tay cầm bút; màn hình có một hàng thanh
+    giọng nói và ngôi sao vàng chấm điểm; nốt nhạc trắng bay ra từ tai nghe (dập dềnh)'
+  layers:
+  - room
+  - kid
+  - desk
+  - notes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: notes
+    recipe: bob
+    amp: 14
+    ax: 6
+    period_s: 1.4
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.0
+- id: A-GIONG-AN
+  file: assets/A-GIONG-AN.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh phòng chấm: một thanh giọng trên màn hình được tô cam và có dấu hỏi vàng nhấp nháy bên cạnh (giọng của chính người nghe, được cài lén)'
+  layers:
+  - mine
+  - ask
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mine
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.6
+  - layer: ask
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.9
+- id: A-BIEU-DO-CHAM
+  file: assets/A-BIEU-DO-CHAM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai cột lớn bo đầu, cột trái trắng thấp hơn (người khác chấm), cột phải vàng cao hơn (tự chấm khi không nhận ra) có ngôi sao trắng trên đỉnh nhấp nháy; đường
+    đáy trắng; chừa chỗ nhãn dưới cột'
+  layers:
+  - tall
+  - star
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tall
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: star
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.6
+- id: A-SONG-EM
+  file: assets/A-SONG-EM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thẻ bo tròn có dạng sóng giọng nói trắng đều đặn chạy ngang (trôi), biểu tượng băng ghi âm cuộn đôi vàng ở trên'
+  layers:
+  - reel1
+  - reel2
+  - wave
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: reel1
+    recipe: rotate
+    center:
+    - 262
+    - 110
+    period_s: 1.6
+  - layer: reel2
+    recipe: rotate
+    center:
+    - 338
+    - 110
+    period_s: 1.6
+  - layer: wave
+    recipe: bob
+    amp: 0
+    ax: 60
+    period_s: 2.0
+- id: A-SONG-RUN
+  file: assets/A-SONG-RUN.svg
+  kind: diagram
+  description: Như A-SONG-EM nhưng giữa sóng có một đoạn rung lăn tăn màu cam được khoanh bằng vòng kính lúp vàng nhấp nháy (sự hồi hộp lộ ra)
+  layers:
+  - reel1
+  - reel2
+  - jitter
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: reel1
+    recipe: rotate
+    center:
+    - 262
+    - 110
+    period_s: 1.6
+  - layer: reel2
+    recipe: rotate
+    center:
+    - 338
+    - 110
+    period_s: 1.6
+  - layer: jitter
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.3
+  - layer: lens
+    recipe: bob
+    amp: 8
+    ax: 8
+    period_s: 1.2
+- id: A-PHONG-CUOI
+  file: assets/A-PHONG-CUOI.svg
+  kind: scene
+  description: Như A-PHONG-NGHE nhưng bạn nhỏ cầm điện thoại mỉm cười thoải mái, tim nhỏ cam bay lên từ điện thoại (dập dềnh)
+  layers:
+  - room
+  - kid
+  - hearts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hearts
+    recipe: bob
+    amp: 16
+    ax: 6
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — cơ nhỏ nhất cơ thể nằm trong tai
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — tự chấm giọng mình hay hơn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

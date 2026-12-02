@@ -219,7 +219,7 @@ def reel(cx, cy):
     return f'<circle cx="{cx}" cy="{cy}" r="20" fill="{W}"/>' + "".join(f'<path d="M{cx} {cy} L{cx + 14 * math.cos(math.radians(a)):.1f} {cy + 14 * math.sin(math.radians(a)):.1f}" stroke="{NV}" stroke-width="5"{RC}/>' for a in (0, 120, 240))
 
 
-CARD = f'<rect x="30" y="230" width="540" height="300" rx="24" fill="{N}" fill-opacity="0.35" stroke="{W}" stroke-width="7"/>'
+CARD = f'<rect x="30" y="230" width="540" height="300" rx="24" fill="{W}" fill-opacity="0.08" stroke="{W}" stroke-width="7"/>'
 A["A-SONG-EM"] = svg(BV, tape(300, 110), g("reel1", reel(262, 110)), g("reel2", reel(338, 110)), CARD,
     clip("c3", 30, 230, 540, 300, g("wave", f'<path d="{sine(-80, 680, 380, 70, 5)}" stroke="{W}" stroke-width="10" fill="none"{RC}/>')))
 JIT = "M250 380 " + " ".join(f"L{250 + i * 5} {380 + (-16 if i % 2 else 16) * (0.5 + 0.5 * ((i * 3) % 4) / 3):.1f}" for i in range(1, 21))
