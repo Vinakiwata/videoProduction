@@ -14,9 +14,9 @@
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-00 | 🔇 im lặng |  | Ảnh bìa: bạn nhỏ cầm điện thoại nghe lại ghi âm, mặt ngạc nhiên; sóng âm; chữ GIỌNG GHI ÂM SAO LẠ THẾ?; Khỉ thắc mắc |  | 1 |
 | 00:01.0 | S01-01 | 🎙️ giọng | Bạn bấm nghe lại đoạn ghi âm của chính mình, và giật mình: đây là giọng mình sao? | Bạn nhỏ trong phòng cầm điện thoại nghe lại, mặt ngạc nhiên | whoosh | 4 |
-| 00:05.0 | S01-02 | 🎙️ giọng | Nghe cao hơn, mỏng hơn, lạ hoắc. <sub>[SRC4, SRC5]</sub> | Sóng âm cao nhọn bay ra từ điện thoại |  | 1.6 |
-| 00:06.6 | S01-03 | 🎙️ giọng | Ngay cả một người dẫn chương trình phát thanh nổi tiếng nước Mỹ cũng kể: lần đầu nghe giọng mình trên sóng, bà thấy muốn bệnh. <sub>[SRC5]</sub> | Chiếc micro phát thanh cổ điển, đèn ON AIR; bạn nhỏ nhăn mặt |  | 5.8 |
-| 00:12.4 | S01-04 | 🎙️ giọng | Nhưng chiếc điện thoại không ghi sai đâu. Mọi người xung quanh vẫn nghe bạn đúng như thế. <sub>[SRC2]</sub> | Nhóm bạn đang trò chuyện, nghe bạn nhỏ nói; Khỉ ngạc nhiên |  | 4 |
+| 00:05.0 | S01-02 | 🎙️ giọng | Nghe cao hơn, mỏng hơn, lạ hoắc như giọng của ai khác. <sub>[SRC4, SRC5]</sub> | Sóng âm cao nhọn bay ra từ điện thoại |  | 2.7 |
+| 00:07.7 | S01-03 | 🎙️ giọng | Ngay cả một người dẫn chương trình phát thanh nổi tiếng nước Mỹ cũng kể: lần đầu nghe giọng mình trên sóng, bà thấy muốn bệnh. <sub>[SRC5]</sub> | Chiếc micro phát thanh cổ điển, đèn ON AIR; bạn nhỏ nhăn mặt |  | 5.8 |
+| 00:13.5 | S01-04 | 🎙️ giọng | Nhưng chiếc điện thoại không ghi sai đâu. Mọi người xung quanh vẫn nghe bạn đúng như thế. <sub>[SRC2]</sub> | Nhóm bạn đang trò chuyện, nghe bạn nhỏ nói; Khỉ ngạc nhiên |  | 4 |
 
 ## S02 · Hai con đường
 
@@ -24,13 +24,13 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:16.4 | S02-01 | 🎙️ giọng | Bí mật là: bạn nghe giọng mình bằng hai con đường cùng lúc. <sub>[SRC1]</sub> | Mặt cắt đầu nhìn nghiêng, hai đường nghe sáng lên | pop | 2.9 |
-| 00:19.3 | S02-02 | 🎙️ giọng | Con đường thứ nhất đi qua không khí: âm thanh bay ra từ miệng, vòng vào tai, làm rung màng nhĩ. <sub>[SRC2]</sub> | Sóng âm đi vòng từ miệng ra ngoài, vào tai |  | 4.7 |
-| 00:24.0 | S02-03 | 🎙️ giọng | Con đường thứ hai đi ngay bên trong đầu: dây thanh rung làm xương sọ rung theo, truyền thẳng vào tai trong. <sub>[SRC1, SRC3]</sub> | Rung lan từ cổ họng qua xương sọ vào tai trong |  | 4.9 |
-| 00:28.9 | S02-04 | 🎙️ giọng | Xương truyền âm trầm tốt hơn âm cao. Nên giọng bạn nghe trong đầu được cộng thêm phần trầm, ấm và dày. <sub>[SRC4, SRC3]</sub> | Biểu đồ cột: phần âm trầm được cộng thêm, cao lên |  | 4.9 |
-| 00:33.8 | S02-05 | 🎙️ giọng | Còn micro chỉ nghe được con đường qua không khí. Mất phần trầm ấy, giọng trong máy nghe cao và mỏng hơn. <sub>[SRC1, SRC5]</sub> | Micro chỉ nhận sóng không khí; cột âm trầm bị mất |  | 4.9 |
-| 00:38.7 | S02-06 | 🎙️ giọng | Giống như nghe một bài hát quen, rồi có ai đó vặn nhỏ nút âm trầm. | Núm vặn âm trầm quay xuống; sóng nhạc mỏng đi |  | 3.6 |
-| 00:42.3 | S02-07 | 🎙️ giọng | Và người khác cũng chỉ nghe bạn qua không khí, giống hệt chiếc micro. <sub>[SRC1, SRC2]</sub> | Bạn bè nghe sóng âm đi qua không khí từ bạn nhỏ |  | 3.2 |
+| 00:17.5 | S02-01 | 🎙️ giọng | Bí mật là: bạn nghe giọng mình bằng hai con đường cùng lúc. <sub>[SRC1]</sub> | Mặt cắt đầu nhìn nghiêng, hai đường nghe sáng lên | pop | 2.9 |
+| 00:20.4 | S02-02 | 🎙️ giọng | Con đường thứ nhất đi qua không khí: âm thanh bay ra từ miệng, vòng vào tai, làm rung màng nhĩ. <sub>[SRC2]</sub> | Sóng âm đi vòng từ miệng ra ngoài, vào tai |  | 4.7 |
+| 00:25.1 | S02-03 | 🎙️ giọng | Con đường thứ hai đi ngay bên trong đầu: dây thanh rung làm xương sọ rung theo, truyền thẳng vào tai trong. <sub>[SRC1, SRC3]</sub> | Rung lan từ cổ họng qua xương sọ vào tai trong |  | 4.9 |
+| 00:30.0 | S02-04 | 🎙️ giọng | Xương truyền âm trầm tốt hơn âm cao. Nên giọng bạn nghe trong đầu được cộng thêm phần trầm, ấm và dày. <sub>[SRC4, SRC3]</sub> | Biểu đồ cột: phần âm trầm được cộng thêm, cao lên |  | 4.9 |
+| 00:34.9 | S02-05 | 🎙️ giọng | Còn micro chỉ nghe được con đường qua không khí. Mất phần trầm ấy, giọng trong máy nghe cao và mỏng hơn. <sub>[SRC1, SRC5]</sub> | Micro chỉ nhận sóng không khí; cột âm trầm bị mất |  | 4.9 |
+| 00:39.8 | S02-06 | 🎙️ giọng | Giống như nghe một bài hát quen, rồi có ai đó vặn nhỏ nút âm trầm. | Núm vặn âm trầm quay xuống; sóng nhạc mỏng đi |  | 3.6 |
+| 00:43.4 | S02-07 | 🎙️ giọng | Và người khác cũng chỉ nghe bạn qua không khí, giống hệt chiếc micro. <sub>[SRC1, SRC2]</sub> | Bạn bè nghe sóng âm đi qua không khí từ bạn nhỏ |  | 3.2 |
 
 ## S03 · Thử ngay
 
@@ -38,11 +38,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:45.5 | S03-01 | 🎙️ giọng | Muốn nghe con đường bên trong? Thử ngay: bịt hai tai lại rồi nói. | Bạn nhỏ lấy ngón tay bịt hai tai, miệng nói | pop | 3.2 |
-| 00:48.7 | S03-02 | 🎙️ giọng | Giọng bạn bỗng ồm ồm, như đang nói trong thùng phuy. <sub>[SRC6]</sub> | Vòng rung trầm dày quanh đầu bạn nhỏ, hình thùng phuy |  | 2.5 |
-| 00:51.2 | S03-03 | 🎙️ giọng | Vì phần âm trầm đi qua xương bị giữ lại trong tai, to lên tới hai mươi đề xi ben. <sub>[SRC7, SRC6]</sub> | Ống tai bị bịt, sóng trầm dội lại to dần; thanh đo 20 dB |  | 4.5 |
-| 00:55.7 | S03-04 | 🎙️ giọng | Chưa hết: ngay trước khi bạn cất tiếng, cơ nhỏ nhất cơ thể nằm trong tai tự co lại. <sub>[SRC8, SRC9]</sub> | Phóng to tai giữa: cơ tí hon dài hơn một mi li mét co lại | click | 4.3 |
-| 01:00.0 | S03-05 | 🎙️ giọng | Nó làm giọng của chính bạn nhỏ đi khoảng hai mươi đề xi ben, để tai không bị chính mình làm chói. <sub>[SRC9]</sub> | Thanh âm lượng giọng mình hạ xuống |  | 4.9 |
+| 00:46.6 | S03-01 | 🎙️ giọng | Muốn nghe con đường bên trong? Thử ngay: bịt hai tai lại rồi nói. | Bạn nhỏ lấy ngón tay bịt hai tai, miệng nói | pop | 3.2 |
+| 00:49.8 | S03-02 | 🎙️ giọng | Giọng bạn bỗng ồm ồm, như đang nói trong thùng phuy. <sub>[SRC6]</sub> | Vòng rung trầm dày quanh đầu bạn nhỏ, hình thùng phuy |  | 2.5 |
+| 00:52.3 | S03-03 | 🎙️ giọng | Vì phần âm trầm đi qua xương bị giữ lại trong tai, to lên tới hai mươi đề xi ben. <sub>[SRC7, SRC6]</sub> | Ống tai bị bịt, sóng trầm dội lại to dần; thanh đo 20 dB |  | 4.5 |
+| 00:56.8 | S03-04 | 🎙️ giọng | Chưa hết: ngay trước khi bạn cất tiếng, cơ nhỏ nhất cơ thể nằm trong tai tự co lại. <sub>[SRC8, SRC9]</sub> | Phóng to tai giữa: cơ tí hon dài hơn một mi li mét co lại | click | 4.3 |
+| 01:01.1 | S03-05 | 🎙️ giọng | Nó làm giọng của chính bạn nhỏ đi khoảng hai mươi đề xi ben, để tai không bị chính mình làm chói. <sub>[SRC9]</sub> | Thanh âm lượng giọng mình hạ xuống |  | 4.9 |
 
 ## S04 · Tâm lý
 
@@ -50,11 +50,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:04.9 | S04-01 | 🎙️ giọng | Vậy sao nhiều người ghét giọng ghi âm của mình? Phần lớn là vì bất ngờ. <sub>[SRC12]</sub> | Dấu hỏi lớn; mặt bạn nhỏ nhăn rồi dịu lại |  | 3.6 |
-| 01:08.5 | S04-02 | 🎙️ giọng | Năm hai nghìn không trăm mười ba, các nhà tâm lý học cho tám mươi người chấm điểm nhiều giọng nói, có lén cài giọng của chính họ. <sub>[SRC10, SRC11]</sub> | Bạn nhỏ đeo tai nghe chấm sao cho các giọng; một giọng có dấu bí mật |  | 6.3 |
-| 01:14.8 | S04-03 | 🎙️ giọng | Khi không nhận ra, họ lại chấm giọng mình hay hơn mức người khác chấm. <sub>[SRC10, SRC11]</sub> | Hai cột: tự chấm cao hơn người khác chấm; Khỉ thích lắm | pop | 3.4 |
-| 01:18.2 | S04-04 | 🎙️ giọng | Từ năm một nghìn chín trăm sáu mươi sáu, các nhà nghiên cứu còn thấy bản ghi âm để lộ cả những điều ta không tự nghe ra, như sự hồi hộp trong giọng. <sub>[SRC13]</sub> | Sóng âm có đoạn run rẩy được khoanh vàng |  | 7.6 |
-| 01:25.8 | S04-05 | 🎙️ giọng | Nghĩa là ta không ghét giọng mình. Ta chỉ chưa quen với nó. <sub>[SRC12, SRC11]</sub> | Bạn nhỏ mỉm cười nghe lại điện thoại |  | 2.9 |
+| 01:06.0 | S04-01 | 🎙️ giọng | Vậy sao nhiều người ghét giọng ghi âm của mình? Phần lớn là vì bất ngờ. <sub>[SRC12]</sub> | Dấu hỏi lớn; mặt bạn nhỏ nhăn rồi dịu lại |  | 3.6 |
+| 01:09.6 | S04-02 | 🎙️ giọng | Năm hai nghìn không trăm mười ba, các nhà tâm lý học cho tám mươi người chấm điểm nhiều giọng nói, có lén cài giọng của chính họ. <sub>[SRC10, SRC11]</sub> | Bạn nhỏ đeo tai nghe chấm sao cho các giọng; một giọng có dấu bí mật |  | 6.3 |
+| 01:15.9 | S04-03 | 🎙️ giọng | Khi không nhận ra, họ lại chấm giọng mình hay hơn mức người khác chấm. <sub>[SRC10, SRC11]</sub> | Hai cột: tự chấm cao hơn người khác chấm; Khỉ thích lắm | pop | 3.4 |
+| 01:19.3 | S04-04 | 🎙️ giọng | Từ năm một nghìn chín trăm sáu mươi sáu, các nhà nghiên cứu còn thấy bản ghi âm để lộ cả những điều ta không tự nghe ra, như sự hồi hộp trong giọng. <sub>[SRC13]</sub> | Sóng âm có đoạn run rẩy được khoanh vàng |  | 7.6 |
+| 01:26.9 | S04-05 | 🎙️ giọng | Nghĩa là ta không ghét giọng mình. Ta chỉ chưa quen với nó. <sub>[SRC12, SRC11]</sub> | Bạn nhỏ mỉm cười nghe lại điện thoại |  | 2.9 |
 
 ## S05 · Kết
 
@@ -62,11 +62,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:28.7 | S05-01 | 🎙️ giọng | Lần sau nghe lại giọng ghi âm, hãy nhớ: đó chính là giọng bạn bè vẫn nghe mỗi ngày. <sub>[SRC2]</sub> | Nhóm bạn cười nói vui vẻ |  | 4.3 |
-| 01:33.0 | S05-02 | 🎙️ giọng | Bạn đã bao giờ giật mình vì giọng mình chưa? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận; Khỉ vui | pop | 3.6 |
-| 01:36.6 | S05-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới | click | 3.4 |
+| 01:29.8 | S05-01 | 🎙️ giọng | Lần sau nghe lại giọng ghi âm, hãy nhớ: đó chính là giọng bạn bè vẫn nghe mỗi ngày. <sub>[SRC2]</sub> | Nhóm bạn cười nói vui vẻ |  | 4.3 |
+| 01:34.1 | S05-02 | 🎙️ giọng | Bạn đã bao giờ giật mình vì giọng mình chưa? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận; Khỉ vui | pop | 3.6 |
+| 01:37.7 | S05-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới | click | 3.4 |
 
-**Tổng thời lượng: 100.0 giây**
+**Tổng thời lượng: 101.1 giây**
 
 ## Nguồn
 

@@ -1,0 +1,1396 @@
+meta:
+  title: Vì sao giọng bạn nghe qua ghi âm lại lạ thế?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật (kind scene) — phòng ngủ có bạn nhỏ nghe điện thoại, phòng thu phát thanh có micro và đèn ON AIR, nhóm bạn trò chuyện ở công viên, bạn nhỏ bịt tai, bạn nhỏ đeo tai nghe chấm giọng — bằng màu tự nhiên; người chỉ vẽ trong cảnh, kiểu hoạt hình dễ thương (mắt có đốm sáng, má hồng); sơ đồ (mặt cắt đầu nhìn nghiêng, cột âm, micro, núm vặn, tai giữa phóng to, thanh đề xi ben, biểu đồ, sóng âm) dùng bảng màu Khỉ Khám Phá, to kín khung trên nền xanh đậm #0B3D91; lớp phủ cảnh trùng toạ độ 540×960, lớp phủ sơ đồ trùng ô sơ đồ; mọi chữ trên tấm nền xanh đậm; không ảnh hay chân dung người thật, không logo hãng; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: phòng ngủ tường xanh nhạt; bạn nhỏ hoạt hình áo cam tóc hai búi cầm điện thoại trước mặt, mắt tròn miệng há ngạc nhiên; sóng âm trắng mỏng nhọn
+    bật ra từ điện thoại; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''GIỌNG GHI ÂM'' vàng, ''SAO LẠ THẾ?'' trắng'
+  colors: &id001
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#5B7DB1'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-PHONG-NGHE
+  kind: scene
+  description: 'Phòng ngủ buổi tối nhìn thẳng: tường xanh nhạt, cửa sổ có trăng, kệ sách gỗ, giường chăn xanh; bạn nhỏ hoạt hình áo cam tóc hai búi ngồi trên giường, cầm điện thoại giơ
+    lên trước mặt, mặt ngạc nhiên miệng tròn; gợn sóng âm trắng chạy ra từ điện thoại (along ripple)'
+  colors: *id001
+- id: A-SONG-MONG
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh phòng ngủ: đường sóng âm trắng mảnh, đỉnh nhọn, dày đặc (âm cao, mỏng) chạy ngang từ điện thoại sang phải, nhấp nháy'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-PHONG-THU
+  kind: scene
+  description: 'Phòng thu phát thanh nhìn thẳng: tường gỗ ốp tấm tiêu âm, biển đèn ''ON AIR'' đỏ cam nhấp nháy trên tường; bàn gỗ có micro phát thanh cổ điển lớn trên tay đỡ, tai nghe
+    để cạnh, bàn trộn âm nhỏ có đèn; gợn sóng trắng toả ra từ micro; không vẽ người (không chân dung)'
+  colors: *id001
+- id: A-DIEN-THOAI
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): điện thoại lớn màu trắng, màn hình xanh có dạng sóng âm vàng; dấu tích xanh lá trong vòng tròn trắng ở góc trên phải (ghi đúng); ba vòng
+    sóng trắng toả ra hai bên nhấp nháy'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#669F2D'
+  - '#0078E0'
+- id: A-DAU-NGHIENG
+  kind: diagram
+  description: 'Sơ đồ mặt cắt đầu bạn nhỏ nhìn nghiêng quay sang phải (viewBox 600×700): đầu trắng mờ viền trắng, xương sọ vàng nhạt, tai ngoài trắng ở giữa đầu, ốc tai cam nhỏ ngay
+    trong tai, miệng hé bên phải, dây thanh ở cổ; nửa dưới khung trống cho nhãn'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+  - '#0078E0'
+- id: A-DUONG-KHI
+  kind: diagram
+  description: 'Lớp phủ trùng ô sơ đồ đầu: đường cong ẩn từ miệng vòng ra phía trước rồi vào tai ngoài; gợn sóng trắng chạy dọc đường (along ripple) — con đường qua không khí'
+  colors:
+  - '#FFFFFF'
+- id: A-DUONG-XUONG
+  kind: diagram
+  description: 'Lớp phủ trùng ô sơ đồ đầu: đường ẩn từ dây thanh ở cổ đi lên trong xương hàm, xương sọ tới ốc tai; vòng rung cam chạy dọc đường (along ripple) — con đường qua xương sọ'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+- id: A-COT-TU-NGHE
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): biểu tượng cái đầu nhỏ trắng góc trên trái; 8 cột âm trắng xếp ngang từ trầm (trái) tới cao (phải); 4 cột trái có thêm đoạn cam ở trên (phần
+    trầm do xương cộng thêm) nhấp nháy; đáy chừa trống cho nhãn ''trầm'', ''cao'''
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-COT-MICRO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): micro trắng góc trên trái; 8 cột âm trắng, 4 cột trái thấp hẳn, phần bị mất vẽ nét đứt cam nhấp nháy; đáy chừa trống cho nhãn ''trầm'', ''cao'''
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-NUT-BASS
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): núm vặn tròn lớn màu trắng có vạch chỉ, vòng vạch mức quanh núm (vạch sáng vàng ít dần); mũi tên cong cam ngược chiều kim đồng hồ (vặn nhỏ)
+    nhấp nháy; loa nhỏ bên dưới có sóng trầm trắng thưa dần; chừa chỗ nhãn ''BASS'' dưới núm'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-NHOM-BAN
+  kind: scene
+  description: 'Công viên buổi chiều: trời xanh, cây xanh, bãi cỏ, ghế gỗ; ba bạn nhỏ hoạt hình ngồi trò chuyện — bạn giữa áo cam tóc hai búi đang nói (miệng mở), hai bạn hai bên (áo
+    xanh dương tóc ngắn, áo xanh lá) quay vào nghe, mỉm cười; gợn sóng âm trắng từ miệng bạn giữa lan sang hai bên (along ripple)'
+  colors: *id001
+- id: A-BIT-TAI
+  kind: scene
+  description: 'Phòng ngủ như A-PHONG-NGHE: bạn nhỏ áo cam tóc hai búi ngồi trên giường, hai ngón trỏ bịt hai tai, miệng mở đang nói, mắt tròn ngạc nhiên; các vòng rung vàng cam đồng
+    tâm quanh đầu nhấp nháy'
+  colors: *id001
+- id: A-THUNG-PHUY
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh bịt tai: thùng phuy trong suốt viền trắng nét đứt bao quanh đầu bạn nhỏ, vài vòng tiếng vang cam bên trong thùng nhấp nháy'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-DB-TANG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần dưới trắng, phần trên cam nhô cao hơn (thêm 20 dB); mũi tên vàng chỉ lên bên phải nhấp nhô; đầu nhỏ có
+    tai bịt (biểu tượng) bên trái'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-TAI-GIUA
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): vòng kính lúp vàng phóng to tai giữa: ống tai trắng từ trái vào, màng nhĩ hình bầu dục trắng, ba xương con trắng nối nhau, cơ tí hon cam
+    gắn vào xương bàn đạp đang co giãn (nhấp nháy); ốc tai cam xoắn bên phải'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-DB-GIAM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thanh đo âm lượng dọc bo tròn, phần trắng thấp xuống, phần bị bớt vẽ nét đứt cam (bớt 20 dB); mũi tên vàng chỉ xuống nhấp nhô; miệng nhỏ
+    đang nói (biểu tượng) bên trái'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-HAI-GIONG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai thẻ bo tròn xếp dọc; thẻ trên có sóng âm vàng dày, thưa, trầm (giọng trong đầu); thẻ dưới có sóng trắng mảnh, dày đặc, nhọn (giọng ghi
+    âm); tia chớp cam ở giữa hai thẻ nhấp nháy (bất ngờ); bên trái mỗi thẻ có chỗ cho nhãn'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+  - '#0078E0'
+- id: A-PHONG-CHAM
+  kind: scene
+  description: 'Phòng thí nghiệm tâm lý sáng sủa: tường xanh nhạt, bàn gỗ có máy tính xách tay; bạn trẻ hoạt hình áo xanh lá tóc ngắn đeo tai nghe lớn ngồi trước máy, tay cầm bút; màn
+    hình có một hàng thanh giọng nói và ngôi sao vàng chấm điểm; nốt nhạc trắng bay ra từ tai nghe (dập dềnh)'
+  colors: *id001
+- id: A-GIONG-AN
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh phòng chấm: một thanh giọng trên màn hình được tô cam và có dấu hỏi vàng nhấp nháy bên cạnh (giọng của chính người nghe, được cài lén)'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BIEU-DO-CHAM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai cột lớn bo đầu, cột trái trắng thấp hơn (người khác chấm), cột phải vàng cao hơn (tự chấm khi không nhận ra) có ngôi sao trắng trên đỉnh
+    nhấp nháy; đường đáy trắng; chừa chỗ nhãn dưới cột'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-SONG-EM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thẻ bo tròn có dạng sóng giọng nói trắng đều đặn chạy ngang (trôi), biểu tượng băng ghi âm cuộn đôi vàng ở trên'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#0078E0'
+- id: A-SONG-RUN
+  kind: diagram
+  description: Như A-SONG-EM nhưng giữa sóng có một đoạn rung lăn tăn màu cam được khoanh bằng vòng kính lúp vàng nhấp nháy (sự hồi hộp lộ ra)
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+  - '#0078E0'
+- id: A-PHONG-CUOI
+  kind: scene
+  description: Như A-PHONG-NGHE nhưng bạn nhỏ cầm điện thoại mỉm cười thoải mái, tim nhỏ cam bay lên từ điện thoại (dập dềnh)
+  colors: *id001
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — cơ nhỏ nhất cơ thể nằm trong tai
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — tự chấm giọng mình hay hơn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: giọng ghi âm sao lạ thế?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Ai cũng từng giật mình khi nghe lại giọng ghi âm của mình
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-NGHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: đây là giọng mình sao?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Gợn sóng âm chạy ra từ điện thoại.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Giọng trong máy nghe cao và mỏng hơn
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-NGHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-SONG-MONG
+    box: &id006
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    text: cao hơn, mỏng hơn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Cả người dẫn phát thanh nổi tiếng cũng sốc khi nghe giọng mình trên sóng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'cả người dẫn
+
+      phát thanh cũng sốc'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: 'Không vẽ chân dung người thật: chỉ micro, đèn ON AIR.'
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: 'Điện thoại không ghi sai: người khác nghe bạn đúng như thế'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'điện thoại
+
+      không ghi sai'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-DIEN-THOAI
+    box: &id005
+      x: 7
+      y: 24
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Bạn nghe giọng mình bằng hai con đường cùng lúc
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-DAU-NGHIENG
+    box: &id004
+      x: 7
+      y: 20
+      w: 76
+      h: 49.88
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-DUONG-KHI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  - id: e4
+    asset: A-DUONG-XUONG
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.6
+      dur_s: 0.3
+  - id: e5
+    text: hai con đường
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Đường 1: âm bay ra từ miệng, vòng qua không khí vào tai'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-DAU-NGHIENG
+    box: *id004
+  - id: e3
+    asset: A-DUONG-KHI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e4
+    text: 1. qua không khí
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Đường 2: dây thanh rung làm xương sọ rung, truyền thẳng vào tai trong'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-DAU-NGHIENG
+    box: *id004
+  - id: e3
+    asset: A-DUONG-XUONG
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e4
+    text: 2. qua xương sọ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Xương cộng thêm phần âm trầm cho giọng trong đầu
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'xương cộng thêm
+
+      âm trầm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-COT-TU-NGHE
+    box: *id005
+    enter:
+      anim: wipe
+      at: 0.05
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    text: trầm
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 9
+      y: 63.5
+      w: 34
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e5
+    text: cao
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 48
+      y: 63.5
+      w: 34
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: Micro chỉ thu đường không khí nên mất phần trầm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'micro: mất phần trầm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-COT-MICRO
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: trầm
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 9
+      y: 63.5
+      w: 34
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: cao
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 48
+      y: 63.5
+      w: 34
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Như vặn nhỏ nút âm trầm của một bài hát quen
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: như vặn nhỏ nút bass
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-NUT-BASS
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.1
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    text: BASS
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 27
+      y: 47
+      w: 36
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S02-07-a
+  segment: S02-07
+  span:
+  - 0
+  - 1
+  purpose: Người khác cũng chỉ nghe bạn qua không khí, như micro
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHOM-BAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'người khác nghe
+
+      như micro'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thử ngay: bịt hai tai rồi nói để nghe con đường bên trong'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIT-TAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'thử: bịt tai rồi nói'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Giọng bỗng ồm như nói trong thùng phuy
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIT-TAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-THUNG-PHUY
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.3
+      dur_s: 0.5
+      ease: back_out
+  - id: e2
+    text: 'ồm như trong
+
+      thùng phuy'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Âm trầm bị giữ trong tai, to lên tới 20 dB
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: to lên tới 20 dB
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e2
+    asset: A-DB-TANG
+    box: *id004
+    enter:
+      anim: wipe
+      at: 0.1
+      dur_s: 0.8
+      ease: ease_out
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Cơ nhỏ nhất cơ thể nằm trong tai, tự co lại trước khi cất tiếng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: cơ nhỏ nhất cơ thể
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-TAI-GIUA
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box: &id007
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: Nó làm giọng mình nhỏ đi khoảng 20 dB
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'giọng mình nhỏ đi
+
+      khoảng 20 dB'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-DB-GIAM
+    box: *id005
+    enter:
+      anim: wipe
+      at: 0.1
+      dur_s: 0.8
+      ease: ease_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Nhiều người ghét giọng ghi âm phần lớn vì bất ngờ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: vì bất ngờ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-GIONG
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: trong đầu
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 9
+      y: 21.5
+      w: 40
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: ghi âm
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 9
+      y: 47
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 0.55
+  purpose: Năm 2013, 80 người được cho chấm điểm nhiều giọng nói
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-CHAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 80 người chấm giọng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.55
+  - 1
+  purpose: Trong đó có lén cài giọng của chính họ
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-CHAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-GIONG-AN
+    box: *id006
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: có cả giọng của họ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Không nhận ra, họ chấm giọng mình hay hơn người khác chấm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: tự chấm hay hơn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e2
+    asset: A-BIEU-DO-CHAM
+    box: *id004
+    enter:
+      anim: wipe
+      at: 0.05
+      dur_s: 0.9
+      ease: ease_out
+  - id: e4
+    text: người khác
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 9
+      y: 63.5
+      w: 34
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e5
+    text: tự chấm
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 46
+      y: 63.5
+      w: 34
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e6
+    asset: A-KHI-THICH-LAM
+    box:
+      x: 58
+      y: 20
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e6
+    event: enter
+  notes: Khỉ giơ ngón cái (phản ứng 2) ở góc trên phải, trên cột thấp.
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 0.45
+  purpose: Từ năm 1966, các nhà nghiên cứu đã soi bản ghi âm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: từ năm 1966
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-SONG-EM
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-04-b
+  segment: S04-04
+  span:
+  - 0.45
+  - 1
+  purpose: Bản ghi âm để lộ cả sự hồi hộp mà ta không tự nghe ra
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: lộ cả sự hồi hộp
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e2
+    asset: A-SONG-RUN
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Ta không ghét giọng mình, chỉ chưa quen với nó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-CUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: chỉ chưa quen
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Giọng trong ghi âm chính là giọng bạn bè vẫn nghe mỗi ngày
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHOM-BAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: giọng bạn bè vẫn nghe
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Bạn đã giật mình vì giọng mình chưa? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-CUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: bạn đã giật mình chưa?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 22
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id007
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
