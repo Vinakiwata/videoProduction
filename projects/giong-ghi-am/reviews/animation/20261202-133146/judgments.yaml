@@ -1,0 +1,25 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 31 asset ở 41 chỗ (27 khung). assets.yaml đủ 31 mục (animation sync): 26 SVG vẽ bằng _src/ve_hinh.py và canh.py (7 cảnh: ảnh bìa, phòng ngủ nghe điện thoại, phòng thu, công viên nhóm bạn, bịt tai, phòng chấm giọng, phòng ngủ mỉm cười; 19 sơ đồ/lớp phủ/icon/nút), 5 PNG linh vật chép từ kênh. 24 asset có chuyển động theo lớp: gợn sóng chạy ra từ điện thoại, micro, miệng; đường không khí và đường xương có gợn sóng chạy dọc; xương sọ, vòng rung, phần trầm cộng thêm, phần trầm bị mất, tiếng vang thùng phuy, đèn ON AIR nhấp nháy; núm vặn quay ngược; mũi tên dB nhấp nhô; cơ tí hon co giãn; sóng giọng trôi ngang; cuộn băng quay; đoạn rung nhấp nháy dưới kính lúp; nốt nhạc, tim, mây dập dềnh. Ảnh bìa tĩnh (đúng luật khung 0).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: Đã xem assets_preview.png (31 hình, hai nền) và ghép thử cả 27 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png). Lớp phủ phòng ngủ dùng chung KID_X/KID_TOP/KID_S của canh.py nên sóng mảnh bật ra đúng điện thoại (345, 459) và thùng phuy bao đúng đầu (230, 454); đường không khí và đường xương dùng chung viewBox 600×700 với mặt cắt đầu nên đi đúng từ miệng vào tai, từ dây thanh lên ốc tai; giọng cài lén tô đúng hàng thứ ba trên màn hình; nhãn trầm/cao và BASS nằm đúng dưới cột, dưới núm. Tai giữa đã vẽ lại to hơn (ba xương con rõ, cơ tí hon là khối cam riêng, ốc tai trong kính lúp). Bạn nhỏ dùng chung figure() đẹp (mắt đốm sáng, má hồng, tóc có kiểu, viền da), thêm tư thế giơ điện thoại và hai tay bịt tai.
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chủ yếu fade của nhãn) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, draw ease_in_out, scale_in/wipe ease_out; vòng bob/pulse sine_in_out; không chuyển động tuyến tính cứng ngoài núm vặn quay, cuộn băng quay và gợn sóng chạy dọc đường — vốn là chuyển động đều.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa (sau bản render đầu, RND-A04 bắt khung mặt cắt đầu đứng 4,3 s: đã làm gợn sóng hai đường to hơn 48–54 px, tai và dây thanh nhấp nháy; mức trắng thanh dB nhấp nhô, mũi tên nhảy 28 px; gợn sóng cảnh to hơn 44 px; bạn nhỏ, nhóm bạn dập dềnh rõ hơn; tim bay vừa nhấp nhô vừa nhấp nháy): gợn sóng từ điện thoại (nghe lại ghi âm); sóng nhọn nhấp nháy (cao, mỏng); gợn sóng từ micro, đèn ON AIR (trên sóng phát thanh); dấu tích nhấp nhô (ghi đúng); gợn sóng trắng đi vòng ngoài vào tai và vòng cam đi trong xương (hai con đường); phần trầm cam nhấp nháy trên cột (xương cộng thêm); phần mất nét đứt nhấp nháy (micro mất phần trầm); núm vặn quay ngược, sóng loa yếu dần (vặn nhỏ âm trầm); gợn sóng từ miệng sang hai bạn (người khác nghe qua không khí); vòng rung quanh đầu bịt tai; tiếng vang trong thùng phuy; mũi tên dB lên/xuống; cơ tí hon co giãn; sóng trầm trôi chậm, sóng mảnh trôi nhanh, tia chớp (bất ngờ); dấu hỏi nhảy cạnh giọng của chính mình;
+    cột tự chấm nhấp nhô; đoạn rung dưới kính lúp (lộ sự hồi hộp); tim bay (đã quen).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient, nét tròn ở sóng, mũi tên, đường. Hình lặp lại dùng chung hàm: bedroom(), kid() cùng toạ độ cho 4 cảnh phòng ngủ; figure()/head()/face() cho mọi bạn nhỏ; flow() cho mọi đường gợn sóng (RIP dùng chung tham số); sine()/spiky() cho mọi dạng sóng; spiral() cho ốc tai; bars()/head_icon()/mic_icon() cho hai sơ đồ cột; meter() cho hai thanh dB; tape()/reel() cho băng ghi âm; bubble(), star(), cloud(). Icon/sơ đồ ≤ 4 màu nhận diện (ANI-A03 đạt sau khi bỏ màu nền thẻ thứ năm ở A-SONG-RUN); cảnh trong scene_colors.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 26 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

@@ -1,0 +1,498 @@
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: nền phòng em bé ấm màu kem, em bé hoạt hình ngồi giữa sàn gỗ ôm gấu bông; quanh bé là các khung ảnh ký ức nhỏ bay lên và mờ dần thành trắng; dấu hỏi vàng lớn; dải
+    trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''VÌ SAO BẠN'' trắng, ''KHÔNG NHỚ'' vàng, ''LÚC LÀ EM BÉ?'' trắng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-PHONG-BE
+  file: assets/A-PHONG-BE.svg
+  kind: scene
+  description: 'Phòng em bé nhìn ngang khung dọc: tường xanh nhạt có cửa sổ trời, sàn gỗ; nôi gỗ ở giữa (y 50–70 %), em bé ba tháng nằm ngửa mặc áo cam, một dải dây vàng nối cổ chân phải lên đồ chơi treo
+    nôi phía trên (ba con thú nhồi bông treo trên thanh ngang); lớp chân bé đạp (dập dềnh), lớp đồ chơi treo lắc (dập dềnh ngang)'
+  layers:
+  - room
+  - baby
+  - legs
+  - mobile
+  - crib
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: legs
+    recipe: bob
+    amp: 8
+    ax: 4
+    period_s: 0.8
+  - layer: mobile
+    recipe: bob
+    amp: 3
+    ax: 8
+    period_s: 0.8
+- id: A-PHONG-CHUP-NAO
+  file: assets/A-PHONG-CHUP-NAO.svg
+  kind: scene
+  description: 'Phòng chụp não nhìn ngang: máy chụp hình trụ trắng lớn có lỗ tròn, em bé nằm trên giường trượt trong lỗ, đeo tai nghe chống ồn cam, mắt nhìn màn hình nhỏ phía trên có hình con vật; bố mẹ
+    không hiện; đèn tường xanh; lớp màn hình nhấp nháy'
+  layers:
+  - room
+  - baby
+  - screen
+  - fish
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fish
+    recipe: bob
+    amp: 2
+    ax: 10
+    period_s: 1.6
+  - layer: baby
+    recipe: bob
+    amp: 1.5
+    ax: 0
+    period_s: 2.4
+- id: A-PHONG-KHACH
+  file: assets/A-PHONG-KHACH.svg
+  kind: scene
+  description: 'Phòng khách nhìn ngang: mẹ (tóc nâu, áo xanh) ngồi trên ghế sô pha, bé gái ba tuổi (áo cam) ngồi cạnh đang kể chuyện vung tay; trên bàn nhỏ có máy ghi âm; tranh hươu cao cổ trên tường; lớp
+    tay bé dập dềnh'
+  layers:
+  - room
+  - people
+  - wave
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave
+    recipe: bob
+    amp: 6
+    ax: 3
+    period_s: 0.9
+- id: A-BE-CHOI
+  file: assets/A-BE-CHOI.svg
+  kind: scene
+  description: 'Góc chơi nhìn ngang: bé trai khoảng hai tuổi (áo xanh lá) ngồi trên thảm trước một chiếc hộp đồ chơi lạ có cần gạt, đèn tròn nhiều màu và ống chui; sàn gỗ, kệ đồ chơi phía sau; lớp đèn nhấp
+    nháy'
+  layers:
+  - room
+  - kid
+  - lights
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lights
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: kid
+    recipe: bob
+    amp: 2
+    ax: 0
+    period_s: 1.6
+- id: A-THU-VIEN
+  file: assets/A-THU-VIEN.svg
+  kind: scene
+  description: 'Thư viện ấm áp nhìn ngang: các kệ gỗ cao đầy sách màu ở nền, đèn treo, bàn gỗ phía trước có cuốn sách mở và cây bút; vài cuốn sách trên kệ đang trượt đổi chỗ (lớp dập dềnh ngang)'
+  layers:
+  - room
+  - moving
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: moving
+    recipe: bob
+    amp: 3
+    ax: 14
+    period_s: 1.6
+- id: A-LICH
+  file: assets/A-LICH.svg
+  kind: icon
+  description: Tờ lịch bóc trắng có gáy xanh đậm và hai khoen vàng, các trang đang lật bay lên (lớp trang dập dềnh)
+  layers:
+  - page
+  - flying
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flying
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 0.8
+- id: A-KHUNG-KY-UC
+  file: assets/A-KHUNG-KY-UC.svg
+  kind: diagram
+  description: 'Dải 5 khung ảnh nối nhau trên một mũi tên thời gian (viewBox 800×300): ba khung đầu trắng trơn (0, 1, 2 tuổi — không có ký ức), hai khung sau có hình mặt trời và ngôi nhà nhỏ màu (3, 4 tuổi);
+    ba khung trắng nhấp nháy mờ'
+  layers:
+  - axis
+  - blank
+  - full
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blank
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.4
+- id: A-NAO-KHOA
+  file: assets/A-NAO-KHOA.svg
+  kind: diagram
+  description: Bộ não nhìn ngang màu hồng cam phẳng (viewBox 500×400) có một ngăn kéo nhỏ hé mở, khoá vàng, bên trong ánh sáng vàng le lói (lớp sáng nhấp nháy)
+  layers:
+  - brain
+  - drawer
+  - glow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.0
+- id: A-LICH-7
+  file: assets/A-LICH-7.svg
+  kind: icon
+  description: Tờ lịch nhỏ có 7 ô ngày, ô thứ 7 khoanh vàng
+  layers:
+  - page
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NAO-HHM
+  file: assets/A-NAO-HHM.svg
+  kind: diagram
+  description: Bộ não nhìn ngang (viewBox 600×450) màu cam nhạt, bên trong có hồi hải mã hình con cá ngựa màu vàng (lớp sáng nhấp nháy)
+  layers:
+  - brain
+  - glow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.0
+- id: A-ANH-LA
+  file: assets/A-ANH-LA.svg
+  kind: icon
+  description: Tấm ảnh vuông viền trắng có hình con cá xanh dương, bên cạnh dấu tích xanh lá lớn (lớp dấu tích riêng)
+  layers:
+  - photo
+  - check
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: check
+    recipe: twinkle
+    lo: 0.7
+    hi: 1
+    period_s: 1.2
+- id: A-COT-NHO
+  file: assets/A-COT-NHO.svg
+  kind: diagram
+  description: 'Biểu đồ hai cột (viewBox 600×500): cột vàng cao 60 % (5–7 tuổi) và cột cam thấp 40 % (8–9 tuổi), đường nền trắng, vạch 50 % đứt; các bong bóng ký ức nhỏ trên cột cam vỡ (lớp nhấp nháy)'
+  layers:
+  - axis
+  - bars
+  - pop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pop
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.9
+- id: A-DUONG-THOI-GIAN
+  file: assets/A-DUONG-THOI-GIAN.svg
+  kind: diagram
+  description: Trục thời gian ngang 3 → 9 tuổi (viewBox 800×300) với 7 chấm mốc; bong bóng ký ức trên mỗi mốc nhạt dần từ trái sang phải; mốc 7 tuổi to và vàng (lớp bong bóng dập dềnh)
+  layers:
+  - axis
+  - mem
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mem
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.8
+- id: A-TE-BAO-MOI
+  file: assets/A-TE-BAO-MOI.svg
+  kind: diagram
+  description: Cận cảnh hồi hải mã vàng (viewBox 600×450) với nhiều tế bào thần kinh mới màu trắng mọc ra, nhánh vươn dài (lớp tế bào mới nhấp nháy)
+  layers:
+  - hhm
+  - new
+  - sparks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: new
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+  - layer: sparks
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.2
+- id: A-CHUOT-CON
+  file: assets/A-CHUOT-CON.svg
+  kind: icon
+  description: Chuột con nhìn ngang màu trắng, tai và đuôi cam, mắt xanh đậm, ngồi trên mặt đất
+  layers:
+  - mouse
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MACH-CU
+  file: assets/A-MACH-CU.svg
+  kind: diagram
+  description: 'Mạch thần kinh (viewBox 500×400): các nút trắng nối nhau bằng đường xanh dương, ba điểm sáng vàng là ký ức; dây mới màu cam đan chéo vào giữa làm điểm sáng mờ (lớp điểm sáng nhấp nháy, lớp
+    dây mới dập dềnh)'
+  layers:
+  - net
+  - mem
+  - new
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mem
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 1.4
+  - layer: new
+    recipe: bob
+    amp: 4
+    ax: 4
+    period_s: 1.4
+- id: A-SACH-KHONG-TEN
+  file: assets/A-SACH-KHONG-TEN.svg
+  kind: diagram
+  description: 'Cận cảnh một ngăn kệ (viewBox 600×300): 9 cuốn sách gáy màu có vạch nhãn, một cuốn gáy trắng trơn không nhãn ở giữa; kính lúp vàng lướt ngang (lớp kính lúp dập dềnh ngang)'
+  layers:
+  - shelf
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 4
+    ax: 60
+    period_s: 2.4
+- id: A-BONG-TU
+  file: assets/A-BONG-TU.svg
+  kind: icon
+  description: Bong bóng lời trắng (viewBox 400×300) chứa nhiều vạch chữ màu — vốn từ đã lớn
+  layers:
+  - bubble
+  - words
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-BONG-TU-CU
+  file: assets/A-BONG-TU-CU.svg
+  kind: icon
+  description: Bong bóng lời trắng (viewBox 400×300) chỉ có 3 vạch chữ cũ xanh, các vạch mới cam bị gạch chéo
+  layers:
+  - bubble
+  - words
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-CHUOT-ANH-SANG
+  file: assets/A-CHUOT-ANH-SANG.svg
+  kind: diagram
+  description: Chuột trưởng thành nhìn ngang (viewBox 600×450) màu trắng, tai và đuôi vàng, não lộ hình bầu dục; tia sáng xanh dương từ trên chiếu vào một cụm tế bào vàng, một khung ảnh ký ức sáng lên phía
+    trên (lớp tia sáng và khung ảnh nhấp nháy)
+  layers:
+  - mouse
+  - beam
+  - memory
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: beam
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+  - layer: memory
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-DAM-DONG
+  file: assets/A-DAM-DONG.svg
+  kind: diagram
+  description: 'Hai hàng 10 người tí hon (viewBox 700×300): 6 người trắng, 4 người vàng có bong bóng em bé nhỏ trên đầu (lớp bong bóng dập dềnh)'
+  layers:
+  - crowd
+  - babies
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: babies
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 1.4
+- id: A-KY-UC-GHEP
+  file: assets/A-KY-UC-GHEP.svg
+  kind: diagram
+  description: 'Bong bóng suy nghĩ lớn (viewBox 500×400) ghép từ các mảnh: mảnh ảnh cũ viền trắng có hình em bé, mảnh bong bóng lời kể cam, mảnh ghép xanh; đường nối mảnh vàng (lớp mảnh dập dềnh)'
+  layers:
+  - cloud
+  - pieces
+  - seams
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pieces
+    recipe: bob
+    amp: 4
+    ax: 2
+    period_s: 1.6
+  - layer: seams
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.0
+- id: A-NAO-LON
+  file: assets/A-NAO-LON.svg
+  kind: diagram
+  description: Bộ não nhìn ngang (viewBox 600×450) màu cam nhạt to dần với vệt sáng vàng quanh viền (lớp vệt sáng nhấp nháy)
+  layers:
+  - ring
+  - brain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — ký ức có thể vẫn còn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — câu chốt
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''

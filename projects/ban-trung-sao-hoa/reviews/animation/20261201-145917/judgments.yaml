@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 32 asset ở 54 chỗ (26 khung). assets.yaml đủ 32 mục (animation sync): 27 SVG vẽ bằng _src/ve_hinh.py và canh.py (8 cảnh: ảnh bìa, hệ Mặt Trời quay, sơ đồ quỹ đạo cố định, bệ phóng, xe khách, sân bóng, ăng ten, bề mặt Sao Hỏa; 19 sơ đồ/lớp phủ/icon/nút), 5 PNG linh vật chép từ kênh. 20 asset có chuyển động theo lớp: Trái Đất và Sao Hỏa xoay quanh tâm Mặt Trời (Trái Đất nhanh hơn), sao và quầng nắng nhấp nháy, khói bệ phóng và mây dập dềnh, cây ngoài cửa xe trôi ngang lặp, bóng nảy, bóng chuyền chạy dọc đường cong, sóng ăng ten, bụi Sao Hỏa, Sao Hỏa lướt qua Trái Đất, chấm tàu chạy dọc elip, Sao Hỏa chạy tới chỗ hẹn, chớp lửa nắn đường, Sao Hỏa đuổi kịp, tín hiệu gợn sóng. Ảnh bìa tĩnh (đúng luật khung 0).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: Đã xem assets_preview.png (32 hình, hai nền) và ghép thử cả 26 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png). Lớp phủ dùng chung toạ độ sơ đồ quỹ đạo 540×960 của canh.py nên nửa elip bắt đầu đúng ở Trái Đất (130, 470), chạm quỹ đạo Sao Hỏa ở chỗ hẹn (485, 470), Mặt Trời ở tiêu điểm; dấu X đè đúng Sao Hỏa lúc phóng (đi trước 44°); tia góc qua tâm Mặt Trời; mũi tên lực hút chỉ vào Mặt Trời; vùng hạ cánh nằm trong lòng hố; tàu tự hành đặt bên trái để Khỉ không che; Sao Hỏa ở khung 9 phút lướt ngang trước mặt Trái Đất. Bốn bạn nhỏ dùng chung figure() đẹp (mắt đốm sáng, má hồng, tóc có kiểu, viền da).
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chủ yếu fade của nhãn) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, draw ease_in_out, scale_in/wipe ease_out; vòng bob/pulse sine_in_out; không chuyển động tuyến tính cứng ngoài xoay hành tinh, trôi ngang và chấm chạy dọc đường — vốn là chuyển động đều.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: hai hành tinh quay, Trái Đất nhanh hơn (cùng chạy); Sao Hỏa lướt qua Trái Đất (nhanh khủng khiếp); cây ngoài cửa xe lùi nhanh mà bóng vẫn nảy qua lại (cùng chuyển động thì dễ); chấm tàu chạy dọc nửa elip (thả trôi); đoạn cam +3 nhấp nháy, tàu nhích (chỉ thêm chút); Sao Hỏa chạy từ chỗ cũ tới chỗ hẹn (ngắm trước); bóng bay vào khoảng trống trước bạn đang chạy; mũi tên lực hút nhấp nháy; góc 45° vẽ dần; sóng ăng ten đi lên; tín hiệu gợn sóng về Trái Đất; đường lệch được nắn ở ba chớp lửa; chấm đích vùng hạ cánh nhấp nháy; Sao Hỏa nhích tới tàu có chấm vàng dẫn đường (đuổi kịp).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient (quầng sáng là các vòng tròn đục dần), nét tròn ở đường bay, mũi tên, tia. Hình lặp lại dùng chung hàm: sun_disc()/glow(), earth_disc(), mars_disc()/mars_o(), orbits(), pol() và elip_pt() cho mọi toạ độ quỹ đạo, craft(), rocket(), figure()/head()/face() cho bạn nhỏ, cloud(), stars(), badge() cho huy hiệu 1–2–3, bubble(). Icon/sơ đồ ≤ 4 màu nhận diện (ANI-A03 đạt); cảnh 7–16 màu trong scene_colors.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 27 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

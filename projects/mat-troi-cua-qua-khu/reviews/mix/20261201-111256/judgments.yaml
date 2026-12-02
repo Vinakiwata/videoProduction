@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 1,07 s (đoạn S01-01 bắt đầu khung 30 = 1,00 s + lặng đầu của file) và lời cuối ở 118,13 s, đuôi im tới 119,20 s. Video -c:v copy dài bằng tiếng (MIX-A03: 119,2 s, 3576 khung). 16 SFX đặt đúng khung (MIX-A05): 0,00 / 1,00 / 4,50 / 10,37 / 19,43 / 33,57 / 37,50 / 56,13 / 64,40 / 67,37 / 81,43 / 89,20 / 91,47 / 105,27 / 113,20 / 116,17 s, trùng cue hình đã kiểm ở cổng timeline và trình chiếu.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Không có âm nền khác: stem SFX chỉ có 16 tiếng ngắn. Đuôi 1 giây cuối −180 dBFS ở cả hai stem (im hẳn). Bản mix −14,0 LUFS, LRA 3,6 LU, đỉnh thực −1,3 dBFS (MIX-A02 đạt, ≤ −1 dBTP); SFX to nhất thấp hơn giọng (MIX-A08 đạt).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng cùng cửa sổ, dBFS): whoosh 0,00 −29,8 (ảnh bìa, chưa có lời); whoosh 1,00 −33,8/−20,3 (chữ đầu); pop 4,50 −34,5/−13,4 (đồng hồ); whoosh 10,37 −33,8/−18,9 (vào vũ trụ); pop 19,43 −34,5/−14,8 (''= 8 phút 20 giây''); click 33,57 −42,3/−12,5 (sơ đồ 2017); whoosh 37,50 −33,8/−16,2 (vào mặt cắt); pop 56,13 −34,5/−14,4 (''170.000 năm''); pop 64,40 −34,5/−17,2 (dấu hỏi); pop 67,37 −34,5/−14,5 (hạt ma); click 81,43 −42,3/−41,2 (núi, rơi vào chỗ ngừng); pop 89,20 −34,5/−13,8 (Khỉ thích lắm); whoosh 91,47 −33,8/−17,7 (hoàng hôn); pop 105,27 −34,5/−20,0 (mắt gạch chéo); pop 113,20 −30,5/−20,5 (Khỉ vui); click 116,17 −46,3/−20,6 (nút THEO DÕI). Khi trùng lời, SFX thấp hơn giọng 13–30 dB; không tiếng nào đè từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (−29,8 dB trong 0,4 s đầu), fade vào 10 ms, lời vào lúc 1,07 s; file giọng có lặng đầu ≥ 38 dB nên không cắt âm tiết ''Bạn''. 2 giây cuối: CTA kết thúc ở 118,13 s; đuôi 1 s cuối −180 dB, fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép các cue phụ đề 09 được 473 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (473 từ) — phụ đề hiện ''neutrino'' (chữ viết), giọng đọc ''nơ tri nô''. Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (0,40–0,58 s); đầu câu theo start_frame. Đọc lại cả 43 cụm: lần đầu thấy 4 chỗ ngắt xấu (''lõi Mặt / Trời'', ''năng / lượng'', ''đúng / bằng'', ''y / như'') → thêm luật NO_BREAK có test (test_split_lines_sun_past_phrases), dựng lại timeline và mix; nay không cụm nào ngắt giữa ''Mặt Trời'', ''năng lượng'', ''ki lô mét'', ''mi li mét'', ''chân trời''.'
+  fix: ''

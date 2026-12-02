@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 33 asset ở 53 chỗ (31 khung). assets.yaml đủ 33 mục (animation sync): 28 SVG vẽ bằng _src/ve_hinh.py và canh.py (8 cảnh: ảnh bìa, đồi chiều, vũ trụ, vũ trụ khi Mặt Trời tắt, bàn tay, núi có phòng thí nghiệm, hoàng hôn, trời đêm; 20 sơ đồ/lớp phủ/icon/nút), 5 PNG linh vật chép từ kênh (thắc mắc, ngạc nhiên, thích lắm, vui, logo). 25 asset có chuyển động theo lớp: quầng nắng, mây trôi, tia nắng, sao nhấp nháy, chuỗi chấm sáng/neutrino chạy dọc đường, mưa hạt qua bàn tay, hạt ma xuyên núi và quả cầu lóe, sóng gợn lan, quỹ đạo có chấm chạy, hai tín hiệu 2017 chạy song song, lõi nhấp nháy, chấm zíc zắc, người chen giữa đám đông, chấm đi lòng vòng, chấm trượt trục thời gian, kim đồng hồ quay ngược, tia khúc xạ, mặt biển lấp lánh, tay chỉ trời. Ảnh bìa tĩnh (đúng luật khung 0).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: Đã xem assets_preview.png (33 hình, hai nền nâu và xanh) và ghép thử cả 31 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png). Lớp phủ trùng toạ độ cảnh vũ trụ 540×960 nên chuỗi sáng nối đúng mép Mặt Trời tới Trái Đất, quỹ đạo đi qua Trái Đất, sóng lan từ tâm Mặt Trời; đường zíc zắc và tia neutrino nằm đúng trong mặt cắt; vòng Mặt Trời thật nằm ngay dưới Mặt Trời nhìn thấy, dưới chân trời; Khỉ ở ảnh bìa không che gì, ở S04-07 không che hai cột và nhãn; đồng hồ S01-02 ở trời trống bên trái, không đè đầu bạn nhỏ; ngón tay rút ngắn cho đúng tỉ lệ, vòng vàng khoanh đúng móng ngón trỏ. Bạn nhỏ dùng chung figure() đẹp (mắt đốm sáng, má hồng, tóc hai búi, viền da) ở 4 cảnh, bản quay lưng ở hoàng hôn.
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chủ yếu fade của nhãn) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, draw ease_in_out, scale_in/slide/drop/grow/wipe ease_out; vòng bob/pulse/shimmer sine_in_out; không chuyển động tuyến tính cứng ngoài chấm chạy dọc đường (along) và kim xoay (rotate) — vốn là chuyển động đều.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: kim đồng hồ quay ngược (Mặt Trời của quá khứ); chấm sáng chạy từ Mặt Trời xuống Trái Đất (ánh sáng cần thời gian); chuỗi sáng vẫn chạy khi Mặt Trời đã tắt (vẫn sáng 8 phút); chấm chạy dọc quỹ đạo (vẫn quay); sóng gợn lan cùng nhịp chuỗi sáng (lực hút cùng tốc độ); hai tín hiệu chạy song song chạm đích cùng lúc (LIGO 2017); lõi nhấp nháy; chấm vàng đi lòng vòng trong zíc zắc và chen giữa đám đông (vì sao lâu); chấm đi thẳng so với chấm lòng vòng; chấm trượt dài trên trục thời gian (rất lâu); hạt neutrino chạy thẳng ra trong khi chấm sáng còn kẹt; mưa hạt xuyên bàn tay; hạt ma xuyên núi vào quả cầu lóe; chấm chạy dọc tia khúc xạ cong, Mặt Trời nhìn thấy dập dềnh lên xuống (nâng hình lên) — thêm sau khi render lint bắt khung S05-03 ít chuyển động 4,9 s; mặt biển lấp lánh; tay chỉ trời.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient (quầng sáng là các vòng tròn đục dần), nét tròn ở mũi tên, kim, tia, đường đi. Hình lặp lại dùng chung hàm: sun_disc()/glow() cho mọi Mặt Trời, sun_section() cho mọi mặt cắt, earth() cho Trái Đất, stars() cho bầu trời sao, random_walk() cho hai đường lòng vòng, cloud(), hills(), figure()/head()/face() cho bạn nhỏ, figure_back() cho bản quay lưng, bubble() cho bong bóng. Icon/sơ đồ ≤ 4 màu nhận diện (ANI-A03 đạt); cảnh 4–14 màu trong scene_colors.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 28 SVG vector thuần (ANI-A02 đạt), mỗi SVG cắt theo viewBox. Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''
