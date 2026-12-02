@@ -326,3 +326,15 @@ def test_split_lines_mars_trajectory_phrases():
         j = " | ".join(tl.split_lines(t, 42))
         for bad in ("mỗi | giây", "theo | dõi", "uốn | cong", "gần | ba", "từ | con"):
             assert bad not in j, j
+
+
+def test_split_lines_recording_voice_phrases():
+    cases = [
+        "Ngay cả một người dẫn chương trình phát thanh nổi tiếng nước Mỹ cũng kể:",
+        "bạn nghe giọng mình bằng hai con đường cùng lúc.",
+        "Vậy sao nhiều người ghét giọng ghi âm của mình?",
+        "các nhà tâm lý học cho tám mươi người chấm điểm nhiều giọng nói,",
+    ]
+    out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
+    for bad, s in zip(["phát | thanh", "con | đường", "ghi | âm", "chấm | điểm"], out):
+        assert bad not in s, s
