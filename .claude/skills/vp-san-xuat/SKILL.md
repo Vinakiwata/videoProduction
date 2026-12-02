@@ -92,6 +92,8 @@ Mỗi công đoạn:
 - **Đo hoạt động hình trước khi chấm QC** (video bắn trúng Sao Hỏa 1/12/2026): đoạn 4–5,3 s ít chuyển động (sơ đồ có chấm nhỏ, thanh tốc độ, ăng ten) nên sửa ngay — thêm nhấp nháy cho dấu nhấn, chấm to hơn, vật nhích mạnh hơn — rồi render lại; cả video không còn đoạn ≥ 4 s.
 - **Sơ đồ quỹ đạo dùng một hệ toạ độ chung** (Mặt Trời, bán kính quỹ đạo, hàm `pol()`/`elip_pt()` trong `canh.py`) cho cảnh nền và mọi lớp phủ cùng cỡ 540×960: lớp phủ khớp tuyệt đối, đổi một số là cả bộ đổi theo. Hành tinh quay thật bằng `rotate` quanh tâm Mặt Trời (chu kỳ âm = ngược chiều kim đồng hồ). Trôi ngang lặp dùng `rise` với `dy: 0.01` (dy = 0 bị thay bằng mặc định).
 - **Chữ đăng không nêu điều video không nói** (vd. 'của NASA' khi lời đọc không nhắc NASA).
+- **Gợn sóng `along` + `shape: ripple`**: đường ẩn phải ghi `data-flow=""` (rỗng) thì cỡ lấy từ `size` của motion; ghi `data-flow="1"` là gợn rộng 1 px (vô hình) → khung tưởng có chuyển động nhưng QC đo là tĩnh. Cỡ hợp lý: 20–26 px, cách nhau 50–65 px.
+- **Đo hoạt động hình trước khi render cả bài**: chép `vp/js/render.mjs` sang /tmp, cho vòng lặp bắt đầu ở `spec.start`, render riêng đoạn nghi ngờ rồi chạy `final_tools.activity()` — mỗi lần render cả bài mất ~6 phút. Nét cam mảnh trên nền xanh đậm thường chỉ ~0,001: cần nét dày, vòng rung, nhấp nháy về 0.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 - **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.
