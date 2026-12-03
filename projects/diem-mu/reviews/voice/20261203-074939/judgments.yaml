@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm. (1) Tách theo câu: 34 câu trong 24 đoạn, mỗi câu 3 lượt tạo độc lập trên Mac (vieneu-mac), nhập đủ 102 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết của đoạn đã chọn so với số âm tiết kịch bản: 0,88–1,04 ở 23/24 đoạn; S03-01 0,81 — ba lượt đếm 13/13/12, dài 3,44–3,76 s, nên là bộ đếm gộp âm tiết đọc liền (''Mặt Trăng tròn''), không phải sót. (3) voice_manifest không ghi lỗi đoạn. Ghi rõ để chủ dự án nghe lại S03-01 và tên ''ma ri ốt'' ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'Tên nước ngoài duy nhất ''Mariotte'' áp cách đọc ''ma ri ốt'' (pronunciation_applied: Mariotte → ma ri ốt; bộ giọng gửi đi đã chứa ''nhà khoa học Pháp ma ri ốt''). Mọi số viết bằng chữ (''một triệu'', ''một phẩy năm mi li mét'', ''chín Mặt Trăng'', ''một nghìn sáu trăm sáu mươi''). Không ký hiệu; ''dấu cộng'' đọc thành chữ.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 24 đoạn. Đỉnh cao nhất −1,5 dBFS, không méo. Đầu đoạn: 10 ms đầu ≤ −48,6 dBFS, thấp hơn mức đoạn (−19,9…−14,9 dBFS RMS) ≥ 33,5 dB: không cắt chữ đầu. Cuối đoạn: 10 ms cuối thấp hơn mức đoạn ≥ 30 dB ở 23/24 đoạn; S03-02 26,0 dB (−41,5 dBFS) — 70 ms trước đó đã ở mức nền −46…−49 dBFS, tức là hơi thở cuối chứ không cụt chữ ''nhau''; timeline có 0,45 s lặng sau đó. Toàn bài −16,2 LUFS, LRA 2,3 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 116,8–130,1 Hz, trung vị 124,0 Hz, độ lệch 1,87 nửa cung. Tốc độ 3,94–5,01 âm tiết/giây, trung vị 4,47 (đã hiệu chỉnh vào hồ sơ kênh). Mọi đoạn chuẩn −16 LUFS.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: 17 đoạn có ngừng 0,32–0,54 s ở dấu phẩy/chấm/hỏi (S01-01 0,48 s sau ''Ngay lúc này,''; S02-04 0,42 s trước ''Đó là điểm mù.''; S03-02 0,42 s sau câu hỏi ''Vậy sao ta không thấy?''; S04-01 0,40 s giữa ''Giờ thử nhé.'', ''Nhắm mắt trái lại.''; S04-02 0,54 s; S04-04 0,52 s sau ''Thấy chưa?''; S05-04 0,46 s sau ''Còn bạch tuộc thì sao?''; S06-02 0,48 s trước ''Bình luận…''); câu một hơi như S06-03 lời kêu gọi không ngừng thừa. Lời dặn phép thử tách từng bước ngắn. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
