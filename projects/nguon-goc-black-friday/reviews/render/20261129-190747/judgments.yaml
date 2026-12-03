@@ -1,0 +1,18 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Nghiêm trọng] Lấy mẫu khung tại mỗi đầu cảnh — giống ảnh chụp từ web trình chiếu
+#   Trích khung ở đầu mỗi cảnh, so với ảnh chụp tương ứng từ 07_presentation (RND-A06 đã đo PSNR). Xem bằng mắt màu nhận diện, độ nét chữ, banding ở nền chuyển sắc.
+RND-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Bitrate đủ cao, không vỡ khối (blocking) ở cảnh chuyển động nhiều
+#   Xem chậm các cảnh chuyển động mạnh. Khuyến nghị CRF ≤ 18 cho bản master.
+RND-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""

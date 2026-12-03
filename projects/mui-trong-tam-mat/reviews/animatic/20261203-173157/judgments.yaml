@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 79,5 s (nguồn lời: ước tính theo âm tiết, 4,51 âm tiết/giây) qua tờ khung mỗi 4 s (/tmp/mt_atc.png, 1–77 s), đối chiếu timing.yaml. 22 khung. Hình khớp câu đang đọc ở mọi mốc: 1 s ''mũi đang trong tầm mắt''; 5 s bạn nhỏ ''nhắm một mắt''; 9 s ''khối mờ đó là mũi'' + Khỉ; 13 s ''đổi mắt''; 17 s ''mũi che 10 đến 15%''; 21–25 s hai mắt rồi vùng che; 29 s ''ghép lại: mũi trong suốt''; 33 s mặt nghiêng ''quá gần''; 37 s ''nhoè ở rìa''; 41 s ''luôn y nguyên''; 45 s ''não đoán trước''; 49 s kính; 53 s ''chú ý cho thế giới ngoài kia''; 57 s ''lấp bằng cảnh xung quanh''; 61 s ''giấu cả mạch máu''; 65 s ''chú ý là thấy''; 69 s ''xin lỗi nhé!''; 73 s bình luận; 77 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: ảnh bìa ''MŨI LUÔN TRONG TẦM MẮT?'' → ''mũi đang trong tầm mắt'' → ''nhắm một mắt'' → ''khối mờ đó là mũi'', ''đổi mắt: mũi đổi bên'', ''10 đến 15%'' → ''1. mỗi mắt một chỗ'', ''mắt này bị che, mắt kia thấy'', ''ghép lại: mũi trong suốt'' → ''2. quá gần để nhìn rõ'', ''nhoè ở rìa'' → ''3. luôn y nguyên'', ''não đoán trước'', ''dễ đoán: bị gạt đi'', ''chú ý cho thế giới ngoài kia'', ''lấp bằng cảnh xung quanh'', ''giấu cả mạch máu'' → ''chú ý là thấy'', ''xin lỗi nhé!'', câu hỏi bình luận, màn kết. Ba lý do đánh số giúp người tắt tiếng theo kịp.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Chưa có giọng thật: manifest.voice_source = estimate (bộ giọng 20 đoạn sẽ gửi chủ dự án — điểm dừng 1). Chỉ nghe kịch bản vẫn hiểu mạch: lời mời nhắm mắt rõ, có 1,5 s lặng để làm theo; số đọc thành chữ; không có tên nước ngoài. Sẽ duyệt lại cổng này trên giọng thật trước timeline.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (theo ước tính): 0 s ảnh bìa (chữ vẽ sẵn trong vùng an toàn, hai bóng mũi mờ, vòng khoanh, Khỉ thắc mắc, logo) + whoosh; 1 s góc nhìn căn phòng với ''Ngay lúc này, mũi bạn đang nằm trong tầm mắt, nhưng bạn không hề thấy nó'' + whoosh, vòng dấu hỏi bật ở chỗ mũi; 4,6 s ''Thử nhắm một mắt lại xem.'''
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 6 cảnh đúng kịch bản; mọi asset đã vẽ thật và ghép đúng ô (đã sửa hướng khối mũi cho đúng thực tế và vùng che của sơ đồ hai mắt); xem từng cảnh có người ở cỡ lớn bằng rsvg-convert (bài học cánh tay).'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: ước tính theo âm tiết (tổng 79,5 s trong ±15% của 90 s; timeline sẽ thêm nhịp thở). Điểm vào theo âm tiết đã khớp lời (xem C01); design lint SẠCH. Timeline chưa khoá: sẽ dựng lại animatic trên giọng thật rồi duyệt lại.'
+  fix: ''

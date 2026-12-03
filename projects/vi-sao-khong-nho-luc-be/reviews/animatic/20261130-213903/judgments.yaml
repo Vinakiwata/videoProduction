@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 96,1 s trên giọng thật (nguồn lời: scratch = giọng VieNeu từ bộ giọng của chủ dự án, 24 đoạn) qua tờ khung mỗi 4 s (/tmp/v_am.png, 1–93 s), đối chiếu timing.yaml. 25 khung. Hình khớp câu đang đọc ở mọi mốc: 1 s ''hơn 1.000 ngày đầu đời''; 5 s khung ký ức trắng; 9 s não khoá + Khỉ ngạc nhiên; 13–17 s đồ chơi treo nôi, ''1 tuần sau: vẫn nhớ''; 21 s phòng chụp não ''Science, 2025''; 25 s hồi hải mã + ảnh lạ; 29 s ''Memory, 2014''; 33–37 s biểu đồ 60/40; 41 s ''phai mạnh quanh 7 tuổi''; 45 s tế bào mới; 49 s chuột + mạch; 53 s thư viện; 57 s ''2. chưa có lời''; 61 s bong bóng từ cũ; 65 s sách không tên; 69 s ''chuột: ký ức quay lại''; 73 s 6.641 người; 77 s ký ức ghép; 81–85 s ''rồi sao nữa?''; 89 s bình luận; 93 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: ảnh bìa ''VÌ SAO BẠN KHÔNG NHỚ LÚC LÀ EM BÉ?'' → ''hơn 1.000 ngày đầu đời'' → ''không nhớ gì trước 3 tuổi'' → ''ký ức vẫn còn?'' → ''thí nghiệm đồ chơi treo nôi'', ''1 tuần sau: vẫn nhớ'' → ''Science, 2025: 26 em bé'' → ''hồi hải mã sáng = nhớ lâu'', ''từ 1 tuổi'' → ''Memory, 2014: ghi lời kể lúc 3 tuổi'' → ''5–7 tuổi: hơn 60%'', ''8–9 tuổi: dưới 40%'' → ''phai mạnh quanh 7 tuổi'' → ''1. não lớn quá nhanh'' → ''Science, 2014: chuột'', ''bớt tế bào mới: nhớ lâu hơn'' → ''vừa viết, vừa xếp lại'' → ''2. chưa có lời'' → ''không dùng từ mới để kể lại'' → ''sách không tên: không tìm ra'' → ''Science Advances, 2023'', ''chuột: ký ức quay lại'' → ''6.641 người'', ''gần 40%'' → ''ký ức ghép từ ảnh, lời kể'' → ''hỏi: “rồi sao nữa?”'' → ''không quên vì lười, vì não lớn quá nhanh'' → ''ký ức sớm nhất: mấy tuổi?'' → màn kết.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'manifest.voice_source = scratch: giọng thật VieNeu-TTS (Xuân Vĩnh +2,5 nửa cung) chủ dự án tạo từ bộ giọng, 37 câu × 3 lượt. Kiểm không cần nghe tai: đếm đỉnh âm tiết từng đoạn so với kịch bản (0,77–1,09; đoạn thấp là đọc liền, thời lượng khớp đủ chữ) — không sót câu, không lặp. Chỉ nghe vẫn hiểu mạch: mỗi câu có chủ thể, số đọc thành chữ.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (theo ước tính): 0 s ảnh bìa (chữ vẽ sẵn, em bé, khung ảnh mờ dần, Khỉ thắc mắc, logo) + whoosh; 1 s phòng em bé và câu đầu ''Hơn một nghìn ngày đầu đời…'' bắt đầu ngay, lịch bóc bật + whoosh khoảng 1,2 s; 4 s chuyển sang dải khung ký ức trắng ''không nhớ gì trước 3 tuổi''. Móc là nghịch lý về chính người xem; 7,5–12 s gỡ hiểu lầm ''Sai rồi'' và hứa ''ký ức vẫn còn''.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 6 cảnh đúng kịch bản; mọi asset (6 cảnh có người, 20 sơ đồ) đã vẽ thử và ghép đúng ô bằng hình thật; các sơ đồ đã phóng to hết bề rộng vùng an toàn.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: giọng thật (scratch), tổng 96,1 s, tốc độ trung vị 4,48 âm tiết/giây (đã hiệu chỉnh vào hồ sơ kênh, ước tính kịch bản 97,0 s). Điểm vào theo âm tiết đã khớp lời (xem C01); design lint SẠCH sau khi ước tính lại. Timeline sẽ khoá theo đúng các file này.'
+  fix: ''

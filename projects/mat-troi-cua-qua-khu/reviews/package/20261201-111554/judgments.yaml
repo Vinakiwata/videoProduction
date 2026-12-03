@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 199 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/m_th3.png): ''BẠN CHƯA TỪNG THẤY'' trắng, ''MẶT TRỜI'' vàng, ''CỦA HIỆN TẠI'' trắng trên dải xanh đậm viền vàng vẫn đọc rõ; bạn nhỏ hoạt hình vẫy tay trước Mặt Trời lớn, đồng hồ, Khỉ thắc mắc và logo — hiểu ngay chủ đề. Không ảnh thật, không ảnh thiên văn của NASA.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Bạn chưa bao giờ nhìn thấy Mặt Trời của hiện tại ☀️' dài 51 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng câu trên ảnh bìa; có từ khoá người ta gõ ('Mặt Trời', 'nhìn thấy'). Video trả lời đủ (ánh sáng 8 phút 20 giây, năng lượng hàng chục nghìn năm, neutrino, hoàng hôn) — không giật tít.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (4.905 ký tự cả tiêu đề, nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng đúng câu móc của video, rồi tóm tắt đúng thứ tự: 150 triệu km, 300.000 km/giây, bảy vòng rưỡi, 8 phút 20 giây → Mặt Trời biến mất vẫn sáng, vẫn quay, lực hút cùng tốc độ, đo năm 2017 → lõi 15 triệu độ, đi lòng vòng, 2 giây vs 170.000 năm, cũ hơn chữ viết → neutrino, 100 tỉ hạt qua móng tay, thí nghiệm dưới núi ở Ý 2014, như 100.000 năm trước → hoàng hôn đã lặn → nhắc an toàn → câu hỏi Mặt Trăng → lời kêu gọi giống trong video. Không câu lặp, chính tả đúng; 17 nguồn rút gọn không trùng tên. TikTok/Reels: 1 câu móc tò mò + emoji vừa phải, không hứa điều video không có. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thiên văn hay ảnh thí nghiệm thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về ánh sáng và Mặt Trời; chỉ nêu tên thí nghiệm, tạp chí làm dẫn chứng, không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn, có lời nhắc không nhìn thẳng Mặt Trời.'
+  fix: ''

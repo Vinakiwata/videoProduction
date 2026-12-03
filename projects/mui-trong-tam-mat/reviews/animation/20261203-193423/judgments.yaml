@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 30 asset ở 45 chỗ (33 khung). assets.yaml đủ 30 mục (animation sync): 25 SVG vẽ bằng _src/ve_hinh.py và canh.py (12 cảnh: ảnh bìa, 8 góc nhìn căn phòng, ngón tay, bạn nhỏ nhắm mắt, bạn nhỏ đeo kính; 13 sơ đồ/lớp phủ/icon/nút), 5 PNG linh vật chép từ kênh. 23 asset có chuyển động lớp; ảnh bìa (tĩnh 1 s), nút THEO DÕI (pulse ở storyboard) và linh vật không cần.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (30 hình, hai nền) và ghép thử cả 33 khung bằng hình thật theo box storyboard (/tmp/sx_ghep_big.png; hàng cuối công cụ ghép chụp thiếu nên xem riêng A-POV-CHAN và A-NGON-TAY bằng rsvg-convert). Mọi cảnh có người, mũi, ngón tay đều xem ở cỡ lớn (bài học cánh tay): đã sửa khối mũi từ cột thẳng đứng thành hình nêm ở góc dưới phía trong, mép chạy chéo xuống vào giữa — đúng như khi nhìn bằng một mắt; vùng che mắt phải ban đầu tràn đè lên mắt trái (đổi tia qua sườn mũi); quạt tầm nhìn tràn mép (thu bán kính, dời lên). Vòng dấu hỏi và hai vòng góc dưới trùng đúng chỗ mũi trong góc nhìn; nhãn ''mắt trái''/''mắt phải'' tính từ toạ độ mắt.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chủ yếu fade của chữ, pop của Khỉ và vòng khoanh) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in/wipe ease_out; ba ô 1-2-3 ghi back_out; vòng bob/pulse sine_in_out; chấm ánh sáng along tuyến tính liền mạch.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: căn phòng nhún nhẹ (người xem đang nhìn), khối mũi phập phồng mờ, cảnh trượt qua lại mà mũi đứng yên (mũi luôn y nguyên), mũi mờ hẳn rồi hiện lại (não lấp chỗ đó), quả bóng bay vòng có vòng sáng (điều bất ngờ), vết mờ đặc phập phồng; hai ngón tay nhoè lắc ngang; bạn nhỏ nhún, gọng kính mờ dần (bị gạt đi); vòng dấu hỏi và hai vòng góc dưới nhấp nháy; lát cam nhấp nháy (phần bị che); hai quạt tầm nhìn, hai vùng che nhấp nháy lệch nhịp; hai khung nhìn nhích lại và bóng mũi ghép mờ; vòng nhoè và vạch nhìn rõ nhấp nháy; quả bóng và dấu chấm than loé; dấu hỏi và sao ở ô 3; mạch máu mờ dần, chấm ánh sáng chạy; mạng mạch máu hiện rồi mờ dưới đèn khám nhấp nhô.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở tia, dây, đường. Ngoại lệ có chủ đích: khối mũi và ngón tay dùng dải chuyển màu vì đó là chính điều cần thấy (nhoè, gần hơn khoảng nhìn rõ) — không dùng bộ lọc nhoè (bài học video trước). Hình lặp lại dùng chung hàm: room() cho mọi góc nhìn, nose_blob() cho mọi khối mũi, pov() cho 8 biến thể, figure() cho bạn nhỏ (thêm nét mặt ''wink''), eye_top() và sector() cho sơ đồ mắt, frame() cho các khung nhìn ghép, vessel() đệ quy cho mạng mạch máu, star4() cho tia lấp lánh, flow() cho đường chấm chạy.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 25 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ; dải chuyển màu của mũi không thấy bậc ở tờ ghép. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 18 SVG thật + 5 PNG linh vật (/tmp/sx_ghep_big.png, cắt từng hàng) đủ 29 khung, mỗi khung một điểm nhìn chính: ảnh bìa nửa màu nửa xám với chấm giữa; hình thử phủ dần bản xám (lời hứa); mũi tên chỉ chấm đen; 8 khung phép thử chỉ có chấm nhìn + kim đếm giây + chữ đếm; ''chớp mắt!''; bản xám ''có thể bạn đã thấy''; hình thử nguyên màu + nhãn ''hình không đổi 1 điểm ảnh'' + Khỉ ngạc nhiên; bạn nhỏ cầm điện thoại gần mặt; sách cổ có con mắt; tế bào thần kinh nháy khi có tia chớp; cánh tay có mẩu giấy và vòng cảm giác; tín hiệu thưa dần lên não; con mắt rung + đường ngoằn ngoèo của điểm nhìn; cạnh sắc xê dịch, tế bào bừng sáng; so sánh cạnh sắc / cạnh mờ; mảng cam tan vào nền, mũi tên chỉ vào; thấu kính gắn mắt, hình mờ dần; bản xám → màu quay lại; bãi biển sắc nét + Khỉ thích lắm; bình luận + Khỉ vui; màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: hình thử mờ, nhạt, màu ở rìa chấm nhìn — đúng điều kiện làm hiệu ứng mạnh (Wikipedia SRC1); bản xám minh hoạ việc lấp bằng màu xung quanh (Anstis và cộng sự SRC6); mẩu giấy trên cánh tay là ví dụ thích nghi của SRC1; mắt rung nhẹ khi nhìn cố định, đường đi ngoằn ngoèo của điểm nhìn (SRC2, SRC3, SRC7); cạnh xê dịch kéo vùng nhận của tế bào qua vật làm tế bào phát xung (PNAS SRC3); thấu kính gắn mắt là cách làm hình đứng yên trên võng mạc trong thí nghiệm thập niên 1950 (SRC5). Không vẽ chân dung Troxler; năm 1804 là chữ thật.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '7 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào lời hứa (S01-01); pop ''chớp mắt!'' (S02-10, sau khi phép thử kết thúc); pop Khỉ ngạc nhiên (S03-02); pop Khỉ thích lắm (S05-02); pop Khỉ vui (S05-03); click nút THEO DÕI (S05-04). Suốt phép thử (S02-01 → S02-09) không có tiếng động. DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; hình thử và bản xám dựng bằng dải chuyển màu mềm (không bộ lọc nhoè — ghép thử lần đầu bằng bộ lọc thấy Chrome lộ ô vuông nên đã đổi) trong màu cảnh; người chỉ vẽ trong cảnh (bạn nhỏ cầm điện thoại, bạn nhỏ ở bãi biển) bằng figure(); sơ đồ dùng màu nhận diện ≤ 4 màu mỗi hình trên nền xanh đậm; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S03-02, thích lắm S05-02, vui S05-03) + ảnh bìa + logo cảnh kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, số: ''nhìn 20 giây, màu biến mất'', ''thử ngay!'', ''nhìn chấm đen'', ''20 giây'' / ''15 giây'' / ''10 giây'' / ''5 giây'', ''chớp mắt!'', ''màu nhạt dần, còn màn xám'', ''có thể bạn đã thấy'', ''màu mất trong đầu bạn'', ''hình không đổi 1 điểm ảnh'', ''chưa thấy? cầm gần hơn'', ''hiệu ứng Troxler, 1804'', ''thần kinh thích thay đổi'', ''mẩu giấy: lát sau quên mất'', ''không đổi: thôi báo'', ''mắt luôn rung nhẹ'', ''xê dịch: đánh thức'', ''sắc nét'' / ''mờ, ở rìa'', ''mờ, ở rìa: gần như không đổi'', ''não lấp bằng màu xung quanh'', ''hình đứng yên trên mắt: biến mất'', ''chớp mắt: màu quay lại'', ''mắt chuyển động mới thấy'', ''màu mất sau mấy giây?'', ''Cảm ơn bạn đã xem!''. Không dấu ''~'', không ký tự ''→''; ≤ 7 từ mỗi dòng; chữ hai dòng có ngắt cố định; DSN-A07 đạt với ước tính.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (18 SVG + 5 PNG) và ghép đúng ô: hình thử, bản xám, kim đếm giây và mũi tên dùng chung toạ độ 540×960 với chấm nhìn canh.FIX = (243, 420) nên kim quay đúng quanh chấm, mũi tên chỉ đúng chấm, bản xám phủ khít; ảnh bìa chia đôi đúng tại chấm; chữ đếm ở dải trên, không che chấm. Chuyển động theo công thức bộ dựng: kim quay 5 giây một vòng, mũi tên nhấp nhô, tròng mắt rung, chấm chạy dọc sợi trục và dọc đường đi của điểm nhìn, cạnh trượt qua lại, tế bào bừng sáng, mảng màu mờ dần, cảm giác quanh mẩu giấy mờ dần, tay đưa điện thoại lại gần, sóng gợn, bạn nhỏ vẫy tay.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: phong cảnh, sách, tế bào, con mắt, thấu kính vẽ chung chung không chữ, không logo; điện thoại không thương hiệu; không dùng ảnh minh hoạ Troxler có sẵn; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 95,7 s (4,51 âm tiết/giây, hiệu chỉnh từ giọng thật của chính video này), 29 khung. Ngoài phép thử, không khung nào quá 6 s: dài nhất S03-03 5,6 s (tay đưa điện thoại lại gần liên tục), S04-09 5,4 s (mắt và máy chiếu rung, hình đáy mắt mờ dần), S04-01 4,9 s (sách vào, tròng mắt đảo, sao lấp lánh). Phép thử (S02-02 → S02-09, khoảng 20 s trên giọng thật) cố ý giữ hình đứng yên — đó là điều kiện của hiệu ứng (brief ghi giả định); thay đổi có nghĩa vẫn có: kim đếm giây quay liên tục, chữ đếm đổi mỗi khoảng 5 s cùng lời ''còn … giây'' (khoảng lặng dài nhất 4 s), nên không có đoạn đứng hình hay lặng thông tin quá 5 s.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: hình thử giữ nguyên ô và toạ độ từ S01-01 tới S02-10, các khung phép thử cắt liền nhau (cut) nên người xem thấy một hình duy nhất; S03-01 bản xám → S03-02 hình màu → S05-01 bản xám chuyển lại hình màu (khép vòng ''chớp mắt: màu quay lại''); bãi biển sắc nét ở S05-02, S05-03 là phiên bản rõ nét của chính hình thử. Chuyển cảnh: cut trong phép thử, crossfade khi đổi ý.'
+  fix: ''

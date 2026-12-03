@@ -1,0 +1,44 @@
+TML-C03:
+  verdict: pass
+  evidence: 'Đối chiếu cue với giọng thật (đầu đoạn trong timeline và mốc phụ đề ngắt theo lặng thật). Không cue nào vào muộn quá 0,5 giây so với từ khoá:
+
+    - 2,67 s nhãn % + pop, 2,43 s chữ ''Black Friday = Thứ Sáu Đen'' — cue phụ đề ''giảm giá / Black Friday, nghĩa là Thứ Sáu Đen'' 2,07–5,73 s.
+
+    - 6,57 s mây đen, 6,93 s lịch đen đúng ''Nhưng màu đen…'' (6,33 s); 9,40 s Khỉ thắc mắc giữa câu hỏi ''Sao một ngày…'' (8,17–11,27 s).
+
+    - 15,63 s mực đỏ, 16,83 s mực đen đúng ''tiền lãi bằng mực đen'' (16,90 s).
+
+    - 21,20 s ô tháng cuối hoá đen đúng ''chuyển sang có lãi'' (cue 19,93–23,27 s).
+
+    - 27,43 s mốc ''1981'' + pop nhẹ đúng ''một nghìn chín trăm tám mươi mốt'' (26,53–29,80 s).
+
+    - 30,70 s mây sét + whoosh đầu S03-01; 36,97 s ngày tháng trên lịch cũ đúng ''hai mươi bốn tháng chín năm một nghìn tám trăm sáu mươi chín'' (36,50 s).
+
+    - 42,13 s đường giá lên đúng ''đẩy giá vàng lên cao''; 47,17 s giá sụp + whoosh đúng ''Giá sụp'' (46,93 s).
+
+    - 52,67 s nhãn ''Philadelphia'' trước tên thành phố; 59,33 s đoàn xe + whoosh đúng ''Hôm sau, người ngoại ô đổ về'' (59,20 s).
+
+    - 63,13 s bóng bầu dục đúng ''trận bóng bầu dục''; 65,70 s đám đông đúng ''vỉa hè chật ních'' (cue 65,30 s).
+
+    - 70,93 / 71,37 / 71,90 s ba biểu tượng đúng ''tắc đường, tai nạn và trộm vặt'' (cue 70,07–72,83 s).
+
+    - 74,53 s Khỉ ngạc nhiên + pop đúng ''một ngày tồi tệ''.
+
+    - 81,27 s dấu X + pop nhẹ đúng ''nhưng chẳng ai gọi theo'' (cue kết 82,70 s).
+
+    - 90,70 s quả địa cầu đúng ''rồi tới nhiều nước khác''.
+
+    - 97,60 s X tin đồn + pop nhẹ đúng ''Điều này cũng sai'' (97,37 s).
+
+    - 105,50 / 106,07 / 106,63 s ba biểu tượng đúng ''kẹt xe, chen lấn và những người cảnh sát''; 107,67 s Khỉ thích + pop cuối câu; 110,57 s nút + click giữa lời CTA.
+
+    11 SFX trong 113,7 s.'
+  fix: ''
+TML-C05:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh): không có gì cần giảm âm hay ghi giấy phép.'
+TML-C07:
+  verdict: pass
+  evidence: 'breath_s: giữa câu liền mạch 0,6 s (phần lớn đoạn); sau câu hỏi móc S01-02 1,0 s; sau các ý lớn S02-04 (lật lời giải thích sổ sách), S03-04 (giá vàng sụp), S05-03 (lan ra thế giới), S06-02 (bác tin đồn) 0,9 s; S04-05 breath 0 nối đoạn lặng S04-06 0,6 s để ''ngày tồi tệ'' ngấm; trước CTA 1,0 s; đuôi sau CTA 1,0 s. Phụ đề 39 cue, cắt đúng nhịp ngừng thật. Không ngắt giữa cụm: thêm vào luật ''nước Mỹ'', ''cái tên'', ''màu đen'', ''cảnh sát'', ''gắn với'', ''đô la'', số ''mốt/lăm'', ''tháng + số'', và không để dòng chỉ một từ ngắn (test mới). Còn một chỗ ngắt trong dãy số dài ''khoảng năm một nghìn chín trăm / tám mươi mốt'' do cụm dài hơn một dòng — vẫn đọc được. Tổng 113,73 s, trong ±15% của 100 s và dưới giới hạn cả ba nền tảng.'
+  fix: ''

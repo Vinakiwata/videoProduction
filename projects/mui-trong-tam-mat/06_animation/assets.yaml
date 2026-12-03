@@ -1,0 +1,540 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: góc nhìn căn phòng, hai khối mũi màu da nhoè mờ ở hai góc dưới, vòng nét đứt vàng khoanh chỗ giữa dưới; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800 trong
+    vùng an toàn: ''MŨI LUÔN'' trắng, ''TRONG TẦM MẮT?'' vàng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-POV
+  file: assets/A-POV.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; không thấy mũi (nhìn bằng hai mắt)'
+  layers:
+  - world
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: world
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.4
+- id: A-POV-TRAI
+  file: assets/A-POV-TRAI.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; khối mũi màu da nhoè hình nêm ở góc dưới trái, mép
+    mũi chạy chéo từ ngang tầm mắt ở rìa trái xuống dần vào giữa (nhìn bằng mắt phải)'
+  layers:
+  - world
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: world
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.4
+  - layer: nose
+    recipe: twinkle
+    lo: 0.75
+    hi: 1
+    period_s: 1.2
+- id: A-POV-PHAI
+  file: assets/A-POV-PHAI.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; khối mũi màu da nhoè hình nêm ở góc dưới phải (nhìn
+    bằng mắt trái) — đối xứng với A-POV-TRAI'
+  layers:
+  - world
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: world
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.4
+  - layer: nose
+    recipe: twinkle
+    lo: 0.75
+    hi: 1
+    period_s: 1.2
+- id: A-POV-TROI
+  file: assets/A-POV-TROI.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ vẽ rộng hơn khung, cả căn phòng trượt qua lại (mắt nhìn
+    đi chỗ khác); khối mũi màu da nhoè hình nêm ở góc dưới trái, mép mũi chạy chéo từ ngang tầm mắt ở rìa trái xuống dần vào giữa (nhìn bằng mắt phải) — mũi đứng yên đúng chỗ dù cảnh đổi'
+  layers:
+  - world
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: world
+    recipe: bob
+    amp: 0
+    ax: 70
+    period_s: 2.4
+- id: A-POV-LAP
+  file: assets/A-POV-LAP.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; khối mũi màu da nhoè hình nêm ở góc dưới trái, mép
+    mũi chạy chéo từ ngang tầm mắt ở rìa trái xuống dần vào giữa (nhìn bằng mắt phải) — khối mũi mờ dần cho tới khi chỉ còn căn phòng phía sau, rồi hiện lại (não lấp chỗ đó bằng cảnh xung quanh)'
+  layers:
+  - world
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nose
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 2.4
+- id: A-POV-BONG
+  file: assets/A-POV-BONG.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; một quả bóng cam có vòng sáng vàng bay qua phòng (điều
+    bất ngờ được chú ý), không thấy mũi'
+  layers:
+  - world
+  - ball
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ball
+    recipe: bob
+    amp: 60
+    ax: 140
+    period_s: 2.0
+- id: A-POV-MO
+  file: assets/A-POV-MO.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; hai khối mũi rất mờ ở hai góc dưới, hiện lên rồi nhạt
+    (khi chú ý mới thấy)'
+  layers:
+  - world
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nose
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.4
+- id: A-NHAM-MAT
+  file: assets/A-NHAM-MAT.svg
+  kind: scene
+  description: Bạn nhỏ áo cam tóc hai búi ngồi giữa phòng sáng, nhắm mắt trái, mắt phải mở, mỉm cười; cửa sổ trời xanh, chậu cây
+  layers:
+  - room
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-KINH
+  file: assets/A-KINH.svg
+  kind: scene
+  description: Bạn nhỏ áo xanh đeo kính gọng xanh đậm ngồi giữa phòng sáng; gọng kính mờ dần rồi hiện lại (não gạt gọng kính đi)
+  layers:
+  - room
+  - kid
+  - glasses
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glasses
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 2.4
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-VONG-MUI
+  file: assets/A-VONG-MUI.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ góc nhìn: vòng nét đứt vàng khoanh chỗ mũi ở giữa phía dưới, dấu hỏi vàng ở giữa vòng, nhấp nháy'
+  layers:
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-TAM-NHIN
+  file: assets/A-TAM-NHIN.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): một con mắt nhìn từ trên (lòng trắng, tròng xanh), tầm nhìn hình quạt trắng mờ phía trên; một lát cam ở phía mũi là phần bị mũi che (khoảng 10–15%), nhấp nháy;
+    mũi là hình nêm trắng cạnh mắt; con số là chữ thật đặt ngoài hình'
+  layers:
+  - block
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: block
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.9
+- id: A-HAI-MAT
+  file: assets/A-HAI-MAT.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai mắt nhìn từ trên xuống (mắt trái bên trái hình, mắt phải bên phải), mũi là hình nêm vàng ở giữa nhô lên trước; hai tầm nhìn hình quạt trắng mờ chồng lên
+    nhau'
+  layers:
+  - fans
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fans
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.6
+- id: A-VUNG-CHE
+  file: assets/A-VUNG-CHE.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-HAI-MAT: phần sau mũi bị che với mắt phải tô cam (nằm bên trái mũi), phần bị che với mắt trái tô trắng mờ (bên phải mũi); hai vùng nhấp nháy lệch nhịp — vùng mắt này bị
+    che lại nằm trong tầm nhìn mắt kia'
+  layers:
+  - cheR
+  - cheL
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cheR
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.6
+  - layer: cheL
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 2.0
+- id: A-GHEP
+  file: assets/A-GHEP.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai khung nhìn nhỏ phía trên — khung mắt trái có mũi cam ở mép phải, khung mắt phải có mũi cam ở mép trái, cùng ngôi nhà trắng — hai mũi tên vàng chập xuống
+    một khung lớn phía dưới: ngôi nhà rõ, mũi chỉ còn bóng rất mờ (trong suốt)'
+  layers:
+  - left
+  - right
+  - merge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: left
+    recipe: bob
+    amp: 0
+    ax: 12
+    period_s: 1.2
+  - layer: right
+    recipe: bob
+    amp: 0
+    ax: 12
+    period_s: 1.2
+  - layer: merge
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.6
+- id: A-MAT-NGHIENG
+  file: assets/A-MAT-NGHIENG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đầu nhìn nghiêng màu trắng quay sang phải, mắt nhỏ, mũi nhô ra sát mắt có vòng nét đứt cam (nhoè); vạch nét đứt vàng xa phía trước là khoảng gần nhất mắt nhìn
+    rõ, mũi tên vàng từ mắt tới vạch; nhãn là chữ thật'
+  layers:
+  - blur
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blur
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: line
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.2
+- id: A-NAO-DOAN
+  file: assets/A-NAO-DOAN.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bộ não trắng nếp xanh; bong bóng ý nghĩ có dấu tích vàng (đã đoán trước); quả bóng cam bay lượn và dấu chấm than vàng loé lên cạnh nó (điều bất ngờ)'
+  layers:
+  - ball
+  - bang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ball
+    recipe: bob
+    amp: 40
+    ax: 60
+    period_s: 1.4
+  - layer: bang
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.7
+- id: A-MAT-CAT
+  file: assets/A-MAT-CAT.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mặt cắt con mắt — vòng trắng, thuỷ tinh thể xanh bên trái, lớp tế bào bắt sáng là cung vàng bên phải; mạch máu cam uốn lượn nằm ngay trước lớp vàng, mờ dần rồi
+    hiện lại; chấm ánh sáng vàng chạy từ thuỷ tinh thể tới lớp bắt sáng'
+  layers:
+  - vessels
+  - light
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: vessels
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 2.0
+  - layer: light
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.6
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-HAI-GOC
+  file: assets/A-HAI-GOC.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ góc nhìn: hai vòng nét đứt vàng khoanh hai góc dưới (chỗ hai bóng mũi), nhấp nháy'
+  layers:
+  - rings
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rings
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-BA-LY-DO
+  file: assets/A-BA-LY-DO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ba ô số 1, 2, 3 xếp ngang; ô 1 và 2 trắng, ô 3 vàng nổi bật; dấu hỏi cam lớn dưới ô 3 nhấp nháy, sao trắng lấp lánh'
+  layers:
+  - q
+  - spark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: spark
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.6
+- id: A-MACH-BONG
+  file: assets/A-MACH-BONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đáy mắt là đĩa tròn vàng; mạng mạch máu xanh đậm phân nhánh như rễ cây hiện ra rồi mờ; đèn khám trắng chiếu lệch từ góc trên phải, nhấp nhô'
+  layers:
+  - tree
+  - lamp
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tree
+    recipe: twinkle
+    lo: 0.05
+    hi: 1
+    period_s: 2.0
+  - layer: lamp
+    recipe: bob
+    amp: 10
+    ax: 14
+    period_s: 1.4
+- id: A-NGON-TAY
+  file: assets/A-NGON-TAY.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; hai bóng mũi mờ ở hai góc dưới; một ngón tay đưa sát
+    mũi hiện thành hai bóng ngón tay màu da nhoè cạnh nhau ở giữa, lắc nhẹ'
+  layers:
+  - world
+  - noses
+  - fingerL
+  - fingerR
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fingerL
+    recipe: bob
+    amp: 0
+    ax: 16
+    period_s: 1.2
+  - layer: fingerR
+    recipe: bob
+    amp: 0
+    ax: 16
+    period_s: 1.2
+  - layer: world
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 2.4
+- id: A-POV-CHAN
+  file: assets/A-POV-CHAN.svg
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; một vết mờ màu da đặc, to, chắn kín nửa dưới giữa khung
+    (nếu não không giấu mũi)'
+  layers:
+  - world
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: world
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.4
+  - layer: nose
+    recipe: twinkle
+    lo: 0.8
+    hi: 1
+    period_s: 1.2
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — thấy mũi khi nhắm một mắt
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — xin lỗi vì giờ bạn sẽ để ý tới mũi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

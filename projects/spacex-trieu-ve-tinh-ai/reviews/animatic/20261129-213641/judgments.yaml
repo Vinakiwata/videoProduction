@@ -1,0 +1,25 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 99,8 s dựng trên giọng thật bản 2 (vieneu-mac) qua tờ khung 24 mốc (/tmp/sx_am4.png, 0,5–98 s), đối chiếu timing.yaml. 25 khung, 0,6–7,2 s mỗi khung. Hình khớp câu đang đọc ở mọi mốc: 3,5 s nhà kho bay lên đúng ''đưa cả trung tâm dữ liệu lên vũ trụ''; 7 s giấy phép + dấu đúng ''bật đèn xanh''; 10 s vành vệ tinh + ''SpaceX: 1 triệu vệ tinh'' đúng ''cho phép SpaceX phóng tới một triệu vệ tinh''; 14 s ổ khoá đúng ''bài toán khó nhất''; 18 s ''Starlink: 10.000''; 22 s ''× 100'' đúng ''gấp một trăm lần''; 25 s ''1 vệ tinh: 175 kW''; 28,5 s ''gấp đôi!'' đúng ''gấp đôi tất cả nhà máy điện''; 32 s đồng hồ điện ''AI rất đói điện''; 36 s hàng nhà ''100.000 hộ''; 41 s ngày đêm; 47 s vệ tinh nhỏ + ''AI đã chạy trên quỹ đạo'' (lời chào vào khoảng 47,8 s đúng ''Xin chào, người Trái Đất!''); 52 s nhiệt kế + Khỉ đúng ''Vũ trụ lạnh lắm''; 56,5 s ''Sai!'' + hai ô; 60 s phích; 64–68 s tản nhiệt rồi 4 sân; 72 s quỹ đạo; 77 s phản đối; 84 s mốc 2033 đúng lời; 88,5 s kế hoạch; 93 s ''giấc
+    mơ quá lớn?''; 98 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được từ hình và nhãn: ''1 TRIỆU VỆ TINH AI?!'' → nhà kho máy chủ bay lên ''máy tính… lên vũ trụ?!'' → giấy phép đóng dấu ''25/11/2026 — được phép'' → vành vệ tinh quanh Trái Đất ''SpaceX: 1 triệu vệ tinh'' → ổ khoá ''bài toán khó nhất?'' → khối ''Starlink: 10.000'' → lưới ''× 100'' → ''1 vệ tinh: 175 kW'' → một cụm nhà máy so hai cụm ''gấp đôi!'' → nhà kho + đồng hồ điện ''AI rất đói điện'' → hàng nhà ''= 100.000 hộ gia đình'' → ngày đêm ''nắng gần như liên tục'' → vệ tinh ''Xin chào, người Trái Đất!'' → nhiệt kế ''vũ trụ lạnh, dễ làm mát?'' → ''Sai!'' hai ô nhiệt → phích → tản nhiệt ''4 sân bóng rổ'' → quỹ đạo ''10.000 lần'' → biển phản đối → mốc 2026/2033/2040 → kế hoạch ''chưa duyệt'' → ''SpaceX'' / ''Amazon'' → cảm ơn, THEO DÕI.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  fix: ''
+  evidence: 'manifest.voice_source = scratch: giọng thật bản 2 VieNeu-TTS (Xuân Vĩnh +2,5 nửa cung) chủ dự án tạo từ bộ giọng, 34 câu × 3 lượt. Kiểm không cần nghe tai: đếm đỉnh âm tiết từng đoạn so với kịch bản 0,88–1,22; hai đoạn trên 1,1 (S02-01 1,15; S05-02 1,22) là do bộ đếm kịch bản tính ''Starlink'', ''internet'', ''Amazon'', ''Viasat'' là 1 âm tiết, còn cách đọc có 3 (''xơ ta linh'', ''in tơ nét'', ''a ma dôn'', ''vi a xát'') — đếm theo cách đọc thì S02-01_s2 19/19, S05-02_s1 13–14/15, s2 13–14/14: không sót, không lặp. Chỉ nghe vẫn hiểu mạch: mỗi câu nêu chủ thể, số đọc thành chữ, ''trí tuệ nhân tạo'' thay ''AI''. SpaceX đọc ''xơ pây ích'' (S01-02 28/29, S06-01 28/27).'
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (giọng thật): 0 s ảnh bìa + whoosh; 1,0 s lời vào ''Để trí tuệ nhân tạo thông minh hơn…'', chữ ''máy tính… lên vũ trụ?!''; khoảng 2,6 s nhà kho từ đáy khung bay vút lên + whoosh đúng ''đưa cả trung tâm dữ liệu lên vũ trụ''; khoảng 3,8 s Khỉ ngạc nhiên; 5,0 s giấy phép trượt lên đúng ''Và ngày hai mươi lăm…''. Móc là nghịch lý, theo sau là tin thật và bí mật để dành (11,4–16 s).'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 6 cảnh đúng kịch bản bản 2; mọi asset mới (ổ khoá, lưới 100, nhà máy điện, đồng hồ điện, hàng nhà, ô toả nhiệt dọc, phích nước có quai, dòng thời gian 3 mốc, chấm sáng) đã vẽ thử và ghép đúng ô bằng hình thật trước khi duyệt thiết kế; đã sửa nhà máy điện chìm nền, mũi tên nhiệt, đồng hồ điện che kim, ô phản đối và dòng thời gian cho đúng tỉ lệ viewBox.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: giọng thật bản 2 (scratch = bản xử lý từ bộ giọng của chủ dự án), tổng 99,8 s, tốc độ trung vị 4,56 âm tiết/giây (đã hiệu chỉnh, kịch bản ước tính lại 98,8 s). Điểm vào theo âm tiết đã khớp lời (xem C01); design lint vẫn SẠCH. Timeline sẽ khoá theo đúng các file này.'
+  fix: ''

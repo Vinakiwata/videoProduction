@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 12 khung từ MP4 ở 0,5 / 2,3 / 10 / 19,3 / 29,3 / 40,7 / 49 / 63,3 / 73,3 / 90 / 98,3 / 102 s (/tmp/d_rnd.png) và so với contact.png của 07 (112 khung mốc): khớp từng khung — ảnh bìa chữ vẽ sẵn, con mắt, kính lúp soi đáy mắt, Khỉ thắc mắc, logo; kính lúp soi mắt bạn nhỏ; cây cọ tô mảng tối; võng mạc phóng to có chấm sáng xuyên lớp dây; vòng khoanh ''điểm mù: 1,5 mm''; chín Mặt Trăng; tia phủ hai mắt; tấm thử với vòng quanh dấu cộng và gợi ý điện thoại; chấm tròn đang mờ; hai mẩu giấy trên tường đá; bạch tuộc + thẻ so sánh; khung tranh quanh khung cảnh. Chữ hai dòng ngắt đúng chỗ cố định. RND-A06 (PSNR độ sáng ≥ 40 dB) và RND-A04 đạt. Render đầu đo được 2 đoạn ít chuyển động ≥ 4 s (hai mắt 5,4 s, tấm thử 4,1 s): đã thêm chuyển động có nghĩa ở 06 (và gợi ý điện thoại từ S04-01 ở 02), đo lại bằng chính hàm QC trên bản render từng đoạn, rồi render lại; nay đoạn dài nhất 3,9 s. Render lần ba chỉ đổi chữ ảnh bìa (52/43 px trong vùng an toàn); đã xem lại khung 0.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3426 khung (114,2 s) = timeline (RND-A05), bitrate trung bình 0,81 Mb/s. Soi vùng cắt cỡ thật 700×700 ở đáy biển (97 s, /tmp/d_crop.png — bạch tuộc dập dềnh, bong bóng nổi, tia nắng nhấp nháy): mắt, đốm sáng, xúc tu sắc; bong bóng nét mảnh không vỡ khối; tia nắng bán trong suốt không dải màu.'
+  fix: ''
