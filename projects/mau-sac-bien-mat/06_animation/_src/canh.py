@@ -262,15 +262,39 @@ def cam_gan():
 
 
 # ---------- mẩu giấy trên cánh tay ----------
+def pill(x, y, length, w, ang):
+    """Ngón tay: hình viên thuốc gốc tại (x, y), dài length, quay ang độ."""
+    return f'<rect x="{x}" y="{y - w / 2:.1f}" width="{length}" height="{w}" rx="{w / 2:.1f}" transform="rotate({ang} {x} {y})"/>'
+
+
+def forearm_hand():
+    """Cẳng tay trái đặt ngang bàn, úp lòng bàn tay, nhìn từ trên xuống: cẳng tay thon dần về cổ tay,
+    mu bàn tay, ngón cái chếch lên, bốn ngón dài ngắn khác nhau. Vẽ viền một lượt rồi tô một lượt để liền khối."""
+    arm = 'M-30 512 C120 516 250 534 330 548 L330 616 C250 626 120 642 -30 652Z'
+    back = 'M318 548 C350 538 400 534 432 540 C446 556 448 612 434 630 C400 638 350 634 318 616Z'
+    thumb = pill(352, 552, 70, 26, -38)
+    fingers = (pill(424, 548, 70, 21, -6) + pill(428, 570, 80, 22, 0) + pill(428, 592, 74, 21, 4) + pill(422, 614, 58, 18, 10))
+    shapes = f'<path d="{arm}"/><path d="{back}"/>{thumb}{fingers}'
+    outline = f'<g fill="none" stroke="{DEEP}" stroke-opacity="0.35" stroke-width="6" stroke-linejoin="round">{shapes}</g>'
+    # khối da: tô màu đậm cả hình, rồi tô màu da lệch lên 8 px trong khuôn hình → mép dưới đậm theo đúng đường viền
+    fill = (f'<defs><clipPath id="tay">{shapes}</clipPath></defs><g fill="{SAND_D}">{shapes}</g>'
+            f'<g clip-path="url(#tay)"><g fill="{SKIN}" transform="translate(0 -8)">{shapes}</g></g>')
+    shade = ""
+    nails = "".join(f'<ellipse cx="{x}" cy="{y}" rx="7" ry="6" fill="{W}" fill-opacity="0.45"/>' for x, y in ((483, 541), (497, 570), (491, 597), (469, 624), (402, 512)))
+    knuckles = "".join(f'<path d="M{x} {y - 6} q4 6 0 12" stroke="{SAND_D}" stroke-width="3" fill="none" stroke-linecap="round"/>' for x, y in ((452, 546), (456, 570), (454, 593), (446, 615)))
+    sleeve = (f'<path d="M-30 500 L96 508 L104 660 L-30 668Z" fill="{ORANGE}"/>'
+              f'<path d="M86 506 L100 507 L108 660 L94 661Z" fill="{WOOD}" fill-opacity="0.25"/>')
+    return outline + fill + shade + nails + knuckles + sleeve
+
+
 def canh_tay():
-    table = f'<rect width="540" height="960" fill="{SKY}"/><rect y="380" width="540" height="580" fill="{WOOD}"/><rect y="380" width="540" height="16" fill="{WOOD_D}"/>'
-    arm = (f'<path d="M-20 560 L330 520 Q380 515 400 540 L400 610 Q380 630 330 625 L-20 650Z" fill="{SKIN}"{OUT}/>'
-           f'<ellipse cx="420" cy="575" rx="52" ry="44" fill="{SKIN}"{OUT}/>'
-           + "".join(f'<ellipse cx="{452 + k * 4}" cy="{540 + k * 22}" rx="24" ry="10" fill="{SKIN}"{OUT}/>' for k in range(4))
-           + f'<path d="M-20 548 L90 536 L100 664 L-20 676Z" fill="{ORANGE}"/>')
-    paper = f'<g transform="rotate(-12 240 568)"><rect x="210" y="545" width="64" height="44" rx="3" fill="{W}"/><path d="M220 560 L262 560 M220 572 L252 572" stroke="{GREY_L}" stroke-width="4"/></g>'
-    feel = "".join(f'<ellipse cx="242" cy="568" rx="{60 + k * 26}" ry="{36 + k * 16}" fill="none" stroke="{Y}" stroke-width="5" stroke-opacity="{0.9 - k * 0.25:.2f}"/>' for k in range(3))
-    return svg(VB, g("table", table, arm), g("paper", paper), g("feel", feel))
+    table = (f'<rect width="540" height="960" fill="{SKY}"/><rect y="380" width="540" height="580" fill="{WOOD}"/><rect y="380" width="540" height="16" fill="{WOOD_D}"/>'
+             + "".join(f'<path d="M0 {y} Q270 {y + 14} 540 {y}" stroke="{WOOD_D}" stroke-opacity="0.35" stroke-width="3" fill="none"/>' for y in (470, 730, 840)))
+    shadow = (f'<g fill="{DEEP}" fill-opacity="0.18" transform="translate(8 16)"><path d="M-30 512 C120 516 250 534 330 548 L330 616 C250 626 120 642 -30 652Z"/>'
+              f'<path d="M318 548 C350 538 400 534 432 540 C470 556 500 600 480 628 C400 638 350 634 318 616Z"/></g>')
+    paper = f'<g transform="rotate(-6 200 578)"><rect x="168" y="556" width="64" height="44" rx="3" fill="{W}"/><path d="M178 571 L220 571 M178 583 L210 583" stroke="{GREY_L}" stroke-width="4"/></g>'
+    feel = "".join(f'<ellipse cx="200" cy="578" rx="{58 + k * 28}" ry="{40 + k * 20}" fill="none" stroke="{Y}" stroke-width="6" stroke-opacity="{0.95 - k * 0.25:.2f}"/>' for k in range(3))
+    return svg(VB, g("table", table, shadow, forearm_hand()), g("paper", paper), g("feel", feel))
 
 
 # ---------- bãi biển sắc nét, bạn nhỏ nhìn quanh ----------
@@ -286,6 +310,6 @@ LAYERS = {"A-HINH-THU": ["img", "dot"], "A-HINH-XAM": ["img", "dot"], "A-ANH-BIA
           "A-CANH-TAY": ["table", "paper", "feel"], "A-BAI-BIEN": ["land", "waves", "kid"]}
 MOTION = {
     "A-CAM-GAN": [{"layer": "arm", "recipe": "bob", "amp": 10, "ax": 26, "period_s": 1.6}, {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.6}],
-    "A-CANH-TAY": [{"layer": "feel", "recipe": "twinkle", "lo": 0.0, "hi": 1, "period_s": 1.8}],
+    "A-CANH-TAY": [{"layer": "feel", "recipe": "twinkle", "lo": 0.0, "hi": 1, "period_s": 1.2}, {"layer": "paper", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.2}],
     "A-BAI-BIEN": [{"layer": "waves", "recipe": "bob", "amp": 3, "ax": 18, "period_s": 1.4}, {"layer": "kid", "recipe": "bob", "amp": 4, "ax": 10, "period_s": 1.6}],
 }

@@ -53,3 +53,6 @@
 | 2026-12-03T16:26:16+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261203-162615/report.md](timeline/20261203-162615/report.md) |
 | 2026-12-03T16:28:22+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261203-162759/report.md](final/20261203-162759/report.md) |
 | 2026-12-03T16:28:55+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261203-162853/report.md](package/20261203-162853/report.md) |
+| 2026-12-03T16:45:03+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-164501/report.md](animation/20261203-164501/report.md) |
+| 2026-12-03T16:45:05+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-164504/report.md](animation/20261203-164504/report.md) |
+| 2026-12-03T16:46:36+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261203-164635/report.md](presentation/20261203-164635/report.md) |
