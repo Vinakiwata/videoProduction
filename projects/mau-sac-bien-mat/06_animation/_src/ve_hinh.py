@@ -43,8 +43,9 @@ _w0, _w1 = pol(fx, fy, KR, -90), pol(fx, fy, KR, -60)
 _i0, _i1 = pol(fx, fy, 22, -90), pol(fx, fy, 22, -60)
 A["A-KIM-GIAY"] = svg(VB,
     f'<circle cx="{fx}" cy="{fy}" r="{KR}" fill="none" stroke="{W}" stroke-width="5" stroke-opacity="0.55"/>',
-    g("hand", f'<path d="M{_i0[0]:.1f} {_i0[1]:.1f} L{_w0[0]:.1f} {_w0[1]:.1f} A{KR} {KR} 0 0 1 {_w1[0]:.1f} {_w1[1]:.1f} L{_i1[0]:.1f} {_i1[1]:.1f} A22 22 0 0 0 {_i0[0]:.1f} {_i0[1]:.1f}Z" fill="{W}" fill-opacity="0.45"/>'
-              f'<path d="M{fx} {fy - 22} L{fx} {fy - KR}" stroke="{W}" stroke-width="9"{RC}/>'))
+    g("hand", f'<path d="M{_i0[0]:.1f} {_i0[1]:.1f} L{_w0[0]:.1f} {_w0[1]:.1f} A{KR} {KR} 0 0 1 {_w1[0]:.1f} {_w1[1]:.1f} L{_i1[0]:.1f} {_i1[1]:.1f} A22 22 0 0 0 {_i0[0]:.1f} {_i0[1]:.1f}Z" fill="{NV}" fill-opacity="0.35"/>'
+              f'<path d="M{fx} {fy - 22} L{fx} {fy - KR}" stroke="{NV}" stroke-width="16"{RC}/>'
+              f'<path d="M{fx} {fy - 22} L{fx} {fy - KR}" stroke="{W}" stroke-width="7"{RC}/>'))
 A["A-MUI-TEN-CHAM"] = svg(VB,
     g("arrow", f'<path d="M{fx + 170} {fy - 150} Q{fx + 120} {fy - 70} {fx + 40} {fy - 30}" stroke="{Y}" stroke-width="14" fill="none"{RC}/>'
                f'<path d="M{fx + 46} {fy - 64} L{fx + 34} {fy - 27} L{fx + 74} {fy - 22}" stroke="{Y}" stroke-width="14" fill="none"{RC}/>'))
