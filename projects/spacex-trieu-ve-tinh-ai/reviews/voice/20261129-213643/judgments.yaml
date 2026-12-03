@@ -1,0 +1,42 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ xem bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm.
+
+    (1) Tách theo câu: 34 câu, mỗi câu 3 lượt tạo độc lập. Số đỉnh âm tiết (năng lượng dải 300–2500 Hz) từng lượt khớp nhau và khớp số âm tiết theo cách đọc: vd. S02-01_s2 19/19/19 trên 19, S02-04_s2 17/17/17, S05-02_s2 14/13/13 trên 14, S04-02_s1 ''Sai!'' 1/2/1 trên 1.
+
+    (2) Đoạn đã chọn: tỉ lệ đỉnh/âm tiết 0,88–1,08 với các đoạn không có tên nước ngoài; S02-01 1,15 và S05-02 1,22 do bộ đếm kịch bản tính tên nước ngoài là 1 âm tiết (đếm theo cách đọc thì khớp).
+
+    (3) Tổng 99,8 s so với ước tính 98,9 s (lệch 0,9 %).
+
+    (4) Ba câu thử cách đọc SpaceX nhận về đủ (04_voice/thu_phat_am/, 3,76 / 3,68 / 3,12 s); chủ dự án không chọn lại nên giữ ''xơ pây ích''.
+
+    Chủ dự án sẽ nghe lại ở bản cuối (điểm dừng 2).'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'meta.pronunciation có 5 mục, viết rời âm tiết đúng vần Việt, doan_giong.json cho thấy đã áp đủ: SpaceX ''xơ pây ích'' (chủ dự án chọn sau góp ý ''đọc chữ SpaceX sai, chưa rõ''; thanh ngang ''xơ'' thay cho ''sờ'' nặng của bản cũ, ''ích'' đúng luật vần sau i), Starlink ''xơ ta linh'', Amazon ''a ma dôn'', Viasat ''vi a xát'', internet ''in tơ nét''. ''ki lô oát'', ''mê ga oát'' viết sẵn theo cách đọc; ''trí tuệ nhân tạo'' thay ''AI''. Mọi số viết bằng chữ (''mười nghìn'', ''một trăm bảy mươi lăm'', ''một nghìn sáu trăm mét vuông'', ''năm hai nghìn không trăm ba mươi ba''). Không còn ký hiệu hay viết tắt.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 20 đoạn.
+
+    - Đỉnh −1,47…−1,50 dBFS, không mẫu chạm 0 dBFS: không méo.
+
+    - Đầu đoạn: 10 ms đầu ≤ −56 dBFS ở 19 đoạn; S03-03 −46,5 dBFS, vẫn thấp hơn mức đoạn (−14,9) 31,6 dB — tiếng thở nhẹ trước ''Còn'', không cắt chữ.
+
+    - Cuối đoạn: 10 ms cuối ≤ −45 dBFS, thấp hơn mức đoạn ≥ 29 dB.
+
+    - Toàn bài −16,4 LUFS, LRA 2,1 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 120,3–133,3 Hz, trung vị bài 125,8 Hz, độ lệch 1,78 nửa cung (đồng đều hơn bản cũ 2,46). Tốc độ 4,0–5,1 âm tiết/giây (tính trên lời gốc); CTA S06-02 5,11 cùng kiểu các video trước. Mọi đoạn chuẩn −16 LUFS, đỉnh −1,5 dBTP.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: manifest ghi lặng giữa câu theo đúng dấu (câu 0,45 s, câu hỏi 0,55 s); vd. S06-01 0,52 s giữa ba câu (''…quá lớn?'', ''…hay Amazon?'', ''Bình luận…''), S04-02 ''Sai!'' tách riêng trước câu giải thích, S01-03 ngừng trước ''Khỉ để dành đến cuối nhé''; CTA một câu lặng 0,02 s. Câu hỏi ''Một triệu lớn cỡ nào?'', ''Vì sao phải lên tận vũ trụ?'', ''Nghe như viễn tưởng?'', ''đúng không?'' tách riêng tạo nhịp tò mò. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

@@ -1,0 +1,702 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: trời xanh nhạt có mây, mặt biển xanh ở giữa với con tàu hàng khổng lồ chở đầy container cam vàng nổi trên mặt nước (nhìn ngang, không tên, không logo); nửa dưới
+    là mặt cắt dưới nước xanh đậm dần, một cây đinh thép xám nhỏ đang chìm xuống đáy cát với chuỗi bọt; dải trên có chữ vẽ trong hình bằng font Be Vietnam Pro 800: ''TÀU 200.000 TẤN'' trắng viền đậm và
+    ''SAO KHÔNG CHÌM?!'' vàng cam khổng lồ viền đậm'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-BIEN
+  file: assets/A-BIEN.svg
+  kind: scene
+  description: 'Biển khơi khung dọc nhìn ngang: trời xanh nhạt với vài đám mây trắng (lớp mây trôi nhẹ), đường chân trời, mặt biển xanh từ y 56 % xuống, sóng nhỏ lăn tăn (lớp lấp lánh), vệt nắng trên nước'
+  layers:
+  - sky
+  - clouds
+  - sea
+  - glint
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 2
+    ax: 14
+    period_s: 6
+  - layer: waves
+    recipe: bob
+    amp: 3
+    ax: 8
+    period_s: 2.2
+  - layer: glint
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.8
+- id: A-BIEN-MAT-CAT
+  file: assets/A-BIEN-MAT-CAT.svg
+  kind: scene
+  description: 'Mặt cắt biển nhìn ngang như bể kính: dải trời xanh nhạt phía trên, mặt nước gợn sóng ở y 34 %, nước xanh đậm dần xuống sâu, đáy cát vàng có đá và rong ở y 82 %; bọt nhỏ nổi lên (lớp riêng),
+    tia sáng mờ dưới nước (lớp lấp lánh)'
+  layers:
+  - sky
+  - water
+  - rays
+  - bottom
+  - surf
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubbles
+    recipe: bob
+    amp: 10
+    ax: 3
+    period_s: 2.6
+  - layer: rays
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 3
+  - layer: surf
+    recipe: bob
+    amp: 2
+    ax: 10
+    period_s: 2.2
+- id: A-COC-NUOC
+  file: assets/A-COC-NUOC.svg
+  kind: diagram
+  description: Cốc thuỷ tinh trong suốt viền trắng đựng nước xanh dương, mặt nước gợn; bọt nhỏ nổi lên (lớp riêng)
+  layers:
+  - water
+  - glass
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubbles
+    recipe: bob
+    amp: 10
+    ax: 2
+    period_s: 1.6
+- id: A-DINH
+  file: assets/A-DINH.svg
+  kind: icon
+  description: Cây đinh thép trắng xám nhìn ngang, mũ tròn ở trên, mũi nhọn ở dưới, viền xanh đậm
+  layers:
+  - nail
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TAU-HANG
+  file: assets/A-TAU-HANG.svg
+  kind: illustration
+  description: 'Tàu hàng khổng lồ nhìn ngang (viewBox 800×240): thân xanh đậm, mũi nhọn bên phải, cabin trắng phía đuôi bên trái, các chồng container cam và vàng xếp kín boong; đường nước ở y 170 — không
+    tên tàu, không logo; lớp thân dập dềnh nhẹ'
+  layers:
+  - hull
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hull
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.6
+- id: A-LUOI-MAY-BAY
+  file: assets/A-LUOI-MAY-BAY.svg
+  kind: diagram
+  description: Tấm lưới 500 máy bay nhỏ màu trắng (20 cột × 25 hàng) trên nền xanh dương bo tròn, nhìn từ trên; lớp lấp lánh quét qua
+  layers:
+  - plate
+  - planes
+  - shine
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shine
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 2.0
+- id: A-TAU-XUYEN
+  file: assets/A-TAU-XUYEN.svg
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu như nhìn xuyên (viewBox 800×300): đường viền thân trắng, bên trong tô xanh đậm bí ẩn, dấu hỏi vàng lớn ở giữa lắc nhẹ (lớp riêng)'
+  layers:
+  - hull
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.6
+- id: A-TAU-KHOA
+  file: assets/A-TAU-KHOA.svg
+  kind: icon
+  description: Biểu tượng con tàu chở khách bốn ống khói nhỏ chúi mũi trên sóng, bên cạnh ổ khoá vàng — số phận Titanic sẽ mở ở cuối video; ổ khoá lắc nhẹ (lớp riêng)
+  layers:
+  - sea
+  - ship
+  - lock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lock
+    recipe: bob
+    amp: 4
+    ax: 4
+    period_s: 1.4
+  - layer: ship
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 2.2
+- id: A-THAN-TAU
+  file: assets/A-THAN-TAU.svg
+  kind: diagram
+  description: 'Mặt cắt ngang thân tàu hình chữ U (viewBox 460×340): vỏ thép xanh đậm viền trắng, bên trong rỗng màu xanh dương nhạt, ba chồng container cam trên boong; đường nước ở y 230'
+  layers:
+  - hull
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hull
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.6
+- id: A-LUC-DAY
+  file: assets/A-LUC-DAY.svg
+  kind: diagram
+  description: Năm mũi tên vàng đậm chĩa lên đáy tàu, mũi tên giữa to nhất (viewBox 460×300, đầu mũi tên ở mép trên); lớp nhấp nháy
+  layers:
+  - arr
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arr
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 1.0
+- id: A-CAN
+  file: assets/A-CAN.svg
+  kind: diagram
+  description: 'Cân hai đĩa (viewBox 600×400): trụ và đòn cân trắng nằm ngang cân bằng; đĩa trái là khối nước xanh dương hình đáy tàu, đĩa phải là mũi tên vàng chĩa lên; hai đĩa dập dềnh nhẹ (lớp riêng)'
+  layers:
+  - stand
+  - pans
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pans
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-KHOI-NUOC
+  file: assets/A-KHOI-NUOC.svg
+  kind: diagram
+  description: 'Khối hộp nước biển vẽ phối cảnh (viewBox 500×400): mặt trên gợn sóng xanh dương, mặt bên xanh đậm, viền trắng; sóng lấp lánh (lớp riêng)'
+  layers:
+  - box
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: waves
+    recipe: bob
+    amp: 2
+    ax: 6
+    period_s: 1.6
+- id: A-LUOI-BE-BOI
+  file: assets/A-LUOI-BE-BOI.svg
+  kind: diagram
+  description: 'Lưới 78 bể bơi nhỏ (6 cột × 13 hàng) nhìn từ trên: mỗi bể nền xanh dương viền trắng có các vạch làn; lớp lấp lánh mặt nước'
+  layers:
+  - pools
+  - shine
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shine
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.2
+- id: A-KHOI-THEP
+  file: assets/A-KHOI-THEP.svg
+  kind: illustration
+  description: 'Khối lập phương thép đặc phối cảnh (viewBox 300×300): mặt trên trắng, hai mặt bên xanh đậm và xanh dương, viền trắng'
+  layers:
+  - cube
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TAU-KHOANG
+  file: assets/A-TAU-KHOANG.svg
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu (viewBox 800×300, cùng dáng A-TAU-XUYEN): vỏ thép chỉ là đường viền trắng mỏng, các vách ngăn trắng chia khoang, mọi khoang tô xanh dương nhạt (không khí) với chấm sáng
+    lấp lánh (lớp riêng)'
+  layers:
+  - hull
+  - air
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: air
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.2
+- id: A-MAN-TAU
+  file: assets/A-MAN-TAU.svg
+  kind: diagram
+  description: 'Cận cảnh mạn tàu (viewBox 600×600): tấm thép xanh đậm có đinh tán, ký hiệu vạch tải trọng trắng — vòng tròn có gạch ngang ở giữa (y 330) và các vạch bậc thang bên phải'
+  layers:
+  - plate
+  - mark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MUC-NUOC
+  file: assets/A-MUC-NUOC.svg
+  kind: diagram
+  description: Dải nước biển xanh dương có mép trên gợn sóng trắng (viewBox 600×271), chồng phần dưới ô A-MAN-TAU; mép trên dừng đúng vạch giữa vòng tròn; lớp sóng dập dềnh
+  layers:
+  - water
+  - surf
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: surf
+    recipe: bob
+    amp: 2
+    ax: 10
+    period_s: 1.8
+- id: A-TAU-NGAP
+  file: assets/A-TAU-NGAP.svg
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu (viewBox 800×300, cùng dáng A-TAU-KHOANG) hơi chúi mũi 2,5°: các khoang xanh nhạt là không khí; chỉ khoang mũi thủng và ngập nước xanh đậm (lớp nước nhấp nháy), bọt
+    khí trắng thoát lên (lớp bọt dập dềnh); đường nước nét đứt trùng mặt nước của cảnh'
+  layers:
+  - hull
+  - water
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: water
+    recipe: twinkle
+    lo: 0.65
+    hi: 1
+    period_s: 1.4
+  - layer: bubbles
+    recipe: bob
+    amp: 10
+    ax: 3
+    period_s: 1.2
+- id: A-16-KHOANG
+  file: assets/A-16-KHOANG.svg
+  kind: diagram
+  description: 'Tàu chở khách bốn ống khói nhìn ngang (viewBox 800×340, không tên): thân chia 16 khoang bằng 15 vách trắng, 4 khoang mũi tô nước xanh dương mà tàu vẫn nằm ngang trên đường nước'
+  layers:
+  - ship
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-16-KHOANG-CHUI
+  file: assets/A-16-KHOANG-CHUI.svg
+  kind: diagram
+  description: 'Cùng tàu 16 khoang (viewBox 800×340): 5 khoang mũi ngập nước, mũi chúi nhẹ, tảng băng trắng bên phải; nước nhấp nháy (lớp riêng); đường nước nét đứt trùng mặt nước của cảnh'
+  layers:
+  - ship
+  - line
+  - ice
+  - water
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: water
+    recipe: bob
+    amp: 8
+    ax: 2
+    period_s: 1.2
+- id: A-CHAU-NUOC
+  file: assets/A-CHAU-NUOC.svg
+  kind: diagram
+  description: 'Chậu nước to nhìn ngang đặt trên bàn bếp (viewBox 600×400): thành chậu trắng, nước xanh dương mặt nước ở y 120, đáy ở y 360; gợn sóng (lớp riêng)'
+  layers:
+  - water
+  - basin
+  - surf
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: surf
+    recipe: bob
+    amp: 2
+    ax: 8
+    period_s: 1.8
+- id: A-VIEN-GIAY-BAC
+  file: assets/A-VIEN-GIAY-BAC.svg
+  kind: icon
+  description: Viên giấy bạc vo chặt tròn, mặt nhàu trắng xám có nếp gấp xanh dương
+  layers:
+  - ball
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THUYEN-GIAY-BAC
+  file: assets/A-THUYEN-GIAY-BAC.svg
+  kind: illustration
+  description: Chiếc thuyền gấp bằng giấy bạc trắng có nếp gấp xanh dương (viewBox 300×150, đường nước ở y 100), lòng thuyền rộng để chở đồng xu
+  layers:
+  - boat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DONG-XU
+  file: assets/A-DONG-XU.svg
+  kind: icon
+  description: Đồng xu vàng tròn nhìn nghiêng có viền nâu, không mệnh giá, không quốc huy
+  layers:
+  - coin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — tàu nặng bằng 500 máy bay mà vẫn nổi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái 'hay quá' — câu chốt nổi nhờ chiếm đủ nhiều nước
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui giơ tay — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-BAN-BEP
+  file: assets/A-BAN-BEP.svg
+  kind: scene
+  description: 'Góc bếp nhìn ngang khung dọc: tường gạch men sáng màu kem với ô cửa sổ thấy trời xanh, kệ gỗ có vài lọ; mặt bàn gỗ nâu ở y 54 % kéo xuống đáy khung, mép bàn đậm; vệt nắng từ cửa sổ (lớp
+    lấp lánh)'
+  layers:
+  - room
+  - table
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-AP-SUAT
+  file: assets/A-AP-SUAT.svg
+  kind: diagram
+  description: Các cặp mũi tên trắng chĩa vào nhau theo chiều ngang ở 4 độ sâu trong nước (viewBox 780×700), mũi tên dài và dày dần từ trên xuống — nước càng sâu ép càng mạnh; thước độ sâu vàng bên trái;
+    lớp mũi tên nhấp nháy
+  layers:
+  - ruler
+  - arrows
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: bob
+    amp: 0.001
+    ax: 8
+    period_s: 1.2
+- id: A-THUOC-16M
+  file: assets/A-THUOC-16M.svg
+  kind: diagram
+  description: 'Thước đo đứng vàng (viewBox 100×180) có hai gạch đầu: từ mặt nước tới đáy tàu, khớp mạn phải A-THAN-TAU'
+  layers:
+  - ruler
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-AP-TREN-DUOI
+  file: assets/A-AP-TREN-DUOI.svg
+  kind: diagram
+  description: 'Khớp ô A-THAN-TAU (viewBox 460×640): ba mũi tên trắng nhỏ chĩa xuống boong (không khí ép xuống), năm mũi tên vàng to chĩa lên đáy (nước ép lên); lớp nhấp nháy'
+  layers:
+  - down
+  - up
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: up
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.0
+  - layer: down
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-TAU-QUAN-TAI
+  file: assets/A-TAU-QUAN-TAI.svg
+  kind: illustration
+  description: 'Thuyền buồm gỗ ba cột thế kỷ 19 nhìn ngang (viewBox 600×400, đường nước y 300): thân gỗ nâu sẫm chất hàng chồng cao vàng tới tận boong, mạn chỉ nhô khỏi nước một chút, buồm trắng rách; sóng
+    trắng trùm qua boong (lớp sóng dập dềnh)'
+  layers:
+  - ship
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ship
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 2.2
+  - layer: waves
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.6
+- id: A-TAU-DU-TRU
+  file: assets/A-TAU-DU-TRU.svg
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu (viewBox 800×300, cùng dáng A-TAU-KHOANG): phần thân nằm trên đường nước tô vàng nhạt — sức nổi dự trữ; phần dưới xanh nhạt; lớp vàng nhấp nháy'
+  layers:
+  - hull
+  - reserve
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: reserve
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 1.2
+- id: A-TAU-MOT-KHOANG
+  file: assets/A-TAU-MOT-KHOANG.svg
+  kind: diagram
+  description: 'Mặt cắt dọc thân tàu không có vách ngăn (viewBox 800×300): một khoang lớn xanh nhạt, nước xanh đậm tràn vào từ lỗ thủng ở đáy mũi dâng lên khắp thân (lớp nước nhấp nháy), bọt khí trắng (lớp
+    dập dềnh)'
+  layers:
+  - hull
+  - water
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: water
+    recipe: twinkle
+    lo: 0.65
+    hi: 1
+    period_s: 1.4
+  - layer: bubbles
+    recipe: bob
+    amp: 10
+    ax: 3
+    period_s: 1.2
+- id: A-KHAY-DA
+  file: assets/A-KHAY-DA.svg
+  kind: illustration
+  description: 'Khay đá tủ lạnh nhìn chéo từ trên (viewBox 500×200) trên thẻ trắng bo tròn: 2 hàng × 7 ô, viền xanh đậm, một ô chứa nước xanh dương, các ô khác khô'
+  layers:
+  - card
+  - tray
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHAY-DA-NGHIENG
+  file: assets/A-KHAY-DA-NGHIENG.svg
+  kind: illustration
+  description: 'Cùng khay đá (viewBox 500×200) nghiêng 12°: nước xanh dương tràn qua mép vách từ ô đầu sang các ô kế tiếp, giọt nước ở mép; lớp nước nhấp nháy'
+  layers:
+  - card
+  - tray
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tray
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.4
+- id: A-THUYEN-MANH
+  file: assets/A-THUYEN-MANH.svg
+  kind: illustration
+  description: 'Thuyền mành Trung Hoa cổ nhìn ngang (viewBox 600×400, đường nước y 300): thân gỗ nâu cong, buồm cánh dơi có nẹp tre màu cam; thân cắt lộ các vách ngăn trắng chia 6 khoang; lớp thuyền dập
+    dềnh'
+  layers:
+  - boat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: boat
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.6
+- id: A-16-KHOANG-TRAN
+  file: assets/A-16-KHOANG-TRAN.svg
+  kind: diagram
+  description: 'Cùng tàu 16 khoang (viewBox 800×340) chúi mũi 12°: mũi chìm dưới đường nước, nước xanh dương tràn qua đỉnh vách từ khoang 5 sang 6, 7 (mũi tên trắng cong qua đỉnh vách); lớp nước nhấp nháy;
+    đường nước nét đứt trùng mặt nước của cảnh'
+  layers:
+  - ship
+  - line
+  - spill
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: spill
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+- id: A-CONG-UOC
+  file: assets/A-CONG-UOC.svg
+  kind: illustration
+  description: Cuộn giấy công ước màu kem viền vàng đậm mở ra (viewBox 500×400), các dòng chữ giả bằng vạch xanh đậm, con dấu sáp tròn cam; bên dưới biểu tượng tàu khách nhỏ có các vách kín nước cao (thân
+    trắng, vách xanh đậm)
+  layers:
+  - scroll
+  - seal
+  - ship
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: seal
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.4
+- id: A-HAI-LUC
+  file: assets/A-HAI-LUC.svg
+  kind: diagram
+  description: 'Hai mũi tên lực thẳng đứng khớp ô A-THAN-TAU (viewBox 460×640): mũi tên cam từ trên chĩa xuống boong (sức nặng), mũi tên vàng từ dưới chĩa lên đáy (lực đẩy), dài bằng nhau; lớp nhấp nháy'
+  layers:
+  - down
+  - up
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: down
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+  - layer: up
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

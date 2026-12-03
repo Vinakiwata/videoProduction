@@ -1,0 +1,44 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: tương quan chéo stem voice.wav với file từng đoạn (S01-01, S03-01, S06-02) cho lệch 0,0 ms. Video -c:v copy dài bằng tiếng (MIX-A03: 113,7 s). SFX đặt đúng khung (MIX-A05): 0,00 / 2,67 / 14,17 / 31,03 / 34,63 / 49,90 / 54,93 / 60,60 / 67,37 / 77,87 / 90,47 / 101,13 / 107,37 / 110,53 s, trùng cue hình đã kiểm ở cổng 05 và 07.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Không có âm nền khác: stem SFX chỉ có 14 tiếng ngắn. Đuôi 1 giây cuối −180 dBFS ở cả hai stem (im hẳn). Bản mix −14,0 LUFS, LRA 2,6 LU, đỉnh thực −2,0 dBFS; SFX to nhất thấp hơn giọng (MIX-A08 đạt).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng cùng cửa sổ):
+
+    - whoosh nhẹ 0,00 s: −29,3 dBFS (ảnh bìa, chưa có lời);
+
+    - pop nhẹ 2,67 s: −38,1 / −15,3 (dấu hỏi);
+
+    - pop 14,17 s: −34,0 / −21,3 (thẻ luật 4);
+
+    - click 31,03 s: −45,8 / −16,1 (đèn phanh đầu tiên);
+
+    - whoosh nhẹ 34,63 s: −33,3 / −13,8 (sóng tắc);
+
+    - pop nhẹ 49,90 s: −38,1 / −17,8 (''80% vẫn chạy'');
+
+    - pop 54,93 / 60,60 / 67,37 s: −34,0 / −14,0, −11,9, −13,1 (lật thẻ 1, 2, 3);
+
+    - pop 77,87 s: −34,0 / −15,1 (kiến rơi vào ổ gà);
+
+    - pop nhẹ 90,47 / 101,13 s: −38,1 / −14,0, −13,4;
+
+    - pop 107,37 s: −30,0 / −17,1 (Khỉ vui);
+
+    - click 110,53 s: −45,8 / −23,6 (nút THEO DÕI).
+
+    Khi có lời, SFX thấp hơn giọng 13–31 dB (12/13 tiếng đã hạ thêm vì trùng lời); có điểm nhấn nhưng không đè từ khoá. 14 SFX trong 113,7 s (≤ 5 mỗi 10 s).'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (0–0,3 s −29,3 dB), fade vào 10 ms, lời vào lúc 1,0 s (1–2 s −15,3 dB); file giọng có lặng đầu ≥ 34 dB nên không cắt âm tiết ''Bạn''. 2 giây cuối: CTA kết thúc khoảng 112,6 s (111–112 s −15,4 dB); đuôi 112,8–113,7 s −91 dB, fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép các cue phụ đề được 433 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (433 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (vd. 3,13 / 7,86 / 18,86 / 30,43 / 37,43 / 42,26 / 47,30 / 69,13 s); đầu câu theo start_frame. Không dòng nào ngắt giữa ''hai mươi hai chiếc'', ''nghìn con kiến'', ''sóng tắc'', ''cây số'', ''phần trăm'' (luật có test).'
+  fix: ''

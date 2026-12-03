@@ -1,0 +1,46 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Chặn] Mọi hoạt ảnh trong storyboard đã có, đúng mã cảnh
+#   Đối chiếu 02_design/storyboard.yaml với 06_animation/assets.yaml. Liệt kê cái thiếu.
+ANI-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Không lỗi hình — không vỡ nét, chi tiết thừa, vật thể xuyên nhau, hình méo
+#   Xem assets_preview.png (và mở từng SVG ở kích thước lớn khi cần). Ghi tên asset và lỗi.
+ANI-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Chuyển động tự nhiên (easing, có đà, có quán tính), không tuyến tính cứng
+#   Áp dụng nguyên lý hoạt hình (ease-in/out, anticipation, follow-through, squash & stretch khi hợp). Ghi asset chuyển động "máy móc".
+ANI-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Hoạt ảnh dễ hiểu, không gây hiểu sai hay rối mắt
+#   Một chuyển động chính mỗi lúc. Hướng chuyển động dẫn mắt tới điểm nhìn chính.
+ANI-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Đúng phong cách nét trong bộ nhận diện (màu đã đo tự động)
+#   Xem assets_preview.png. Nét tròn, phẳng, bóng đổ nhẹ, mức chi tiết đồng đều giữa các hình; hình nào lệch phong cách thì ghi lại.
+ANI-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Vector hoặc độ phân giải đủ cho 1080p, nền trong suốt khi cần chồng lớp
+#   Ảnh raster phải ≥ kích thước hiển thị × 2. Không dùng GIF làm thành phẩm.
+ANI-C06:
+  verdict: ""
+  evidence: ""
+  fix: ""

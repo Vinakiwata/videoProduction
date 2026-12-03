@@ -1,0 +1,282 @@
+meta:
+  title: Nhìn chằm chằm 20 giây, màu sắc sẽ biến mất
+  language: vi
+  target_duration_s: 100
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 100 giây, người xem đã tự thử hiệu ứng Troxler (nhìn chằm chằm vào một chấm 20 giây, các mảng màu mờ quanh nó nhạt dần) và giải thích lại được vì sao: tế bào thần kinh thôi báo tín hiệu khi thứ chúng nhận không đổi (thích nghi cảm giác, như mẩu giấy trên tay lúc sau không còn thấy), mắt luôn rung nhẹ để làm mới hình, nhưng ở rìa tầm nhìn với hình mờ, nhạt thì rung nhẹ gần như không đổi gì, nên tín hiệu tắt và não lấp chỗ đó bằng màu xung quanh; chớp mắt hay liếc đi là màu quay lại — rồi bình luận số giây mình thấy màu mất và bấm Theo dõi kênh.'
+  pronunciation:
+    Troxler: trốc xơ lơ
+sources:
+- id: SRC1
+  title: 'Wikipedia - Troxler''s fading: fixating a point makes an unchanging stimulus away from it fade; identified by Swiss physician Ignaz Paul Vital Troxler in 1804; enhanced if small, low contrast or blurred, and further from the fixation point; paper on the forearm example of neural adaptation'
+  url: https://en.wikipedia.org/wiki/Troxler%27s_fading
+  accessed: '2026-12-03'
+- id: SRC2
+  title: Martinez-Conde, Macknik, Troncoso & Dyar (2006), Neuron 49:297-305 - Microsaccades counteract visual fading during fixation
+  url: https://pubmed.ncbi.nlm.nih.gov/16423702/
+  accessed: '2026-12-03'
+- id: SRC3
+  title: Martinez-Conde, Macknik & Hubel (2002), PNAS - When images are stabilized on the retina, perception fades; small eye movements during fixation prevent this fading
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC129798/
+  accessed: '2026-12-03'
+- id: SRC4
+  title: 'Discover Magazine, NeuroQuest: Troxler Fading (2003) - fix your gaze for 20 seconds; neurons tune out unchanging input; involuntary eye movements keep vision clear'
+  url: https://discovermagazine.com/mind/neuroquest-43
+  accessed: '2026-12-03'
+- id: SRC5
+  title: 'Wikipedia - Stabilized images: early-1950s experiments (Ditchburn; Riggs, Ratliff, Cornsweet) showed images held still on the retina fade and disappear'
+  url: https://en.wikipedia.org/wiki/Stabilized_images
+  accessed: '2026-12-03'
+- id: SRC6
+  title: 'Anstis & Greenlee (2014), i-Perception - Contour erasure and filling-in: in Troxler fading a peripheral spot fades out and is filled in with the colours and textures of its surroundings'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4249993/
+  accessed: '2026-12-03'
+- id: SRC7
+  title: Martinez-Conde et al. (2013), Nature Reviews Neuroscience 14:83-96 - fixational eye movements thwart neural adaptation to unchanging stimuli and prevent and reverse perceptual fading
+  url: https://www.nature.com/articles/nrn3405
+  accessed: '2026-12-03'
+scenes:
+- id: S01
+  title: Móc
+  purpose: 'Hứa một điều lạ: nhìn 20 giây, màu sẽ biến mất — và mời thử ngay'
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: khung hình nửa màu nửa xám, chấm đen giữa, Khỉ thắc mắc'
+    on_screen_text: NHÌN 20 GIÂY, MÀU BIẾN MẤT?
+  - id: S01-01
+    kind: voice
+    text: Nhìn chằm chằm vào một chấm trong hai mươi giây, những mảng màu quanh nó sẽ nhạt dần rồi biến mất.
+    visual: Chấm đen giữa các mảng màu mờ; mảng màu nhạt dần (minh hoạ)
+    on_screen_text: nhìn 20 giây, màu biến mất
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 4.7
+  - id: S01-02
+    kind: voice
+    text: Đừng vội tin. Mình thử ngay nhé.
+    visual: Khỉ thắc mắc; chữ 'thử ngay'
+    on_screen_text: thử ngay!
+    est_duration_s: 1.6
+- id: S02
+  title: Phép thử 20 giây
+  purpose: Người xem tự nhìn chấm đen 20 giây trên hình mờ đứng yên
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Cầm điện thoại thật yên, nhìn đúng vào chấm đen ở giữa, cố đừng liếc đi chỗ khác.
+    visual: Hình thử hiện ra; mũi tên chỉ vào chấm đen
+    on_screen_text: nhìn chấm đen
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S02-02
+    kind: voice
+    text: Bắt đầu.
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 20 giây
+    est_duration_s: 0.5
+  - id: S02-03
+    kind: silent
+    est_duration_s: 4.4
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 20 giây
+  - id: S02-04
+    kind: voice
+    text: Còn mười lăm giây.
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 15 giây
+    est_duration_s: 0.9
+  - id: S02-05
+    kind: silent
+    est_duration_s: 4.1
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 15 giây
+  - id: S02-06
+    kind: voice
+    text: Còn mười giây. Cứ nhìn chấm đen.
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 10 giây
+    est_duration_s: 1.6
+  - id: S02-07
+    kind: silent
+    est_duration_s: 3.2
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 10 giây
+  - id: S02-08
+    kind: voice
+    text: Còn năm giây.
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 5 giây
+    est_duration_s: 0.7
+  - id: S02-09
+    kind: silent
+    est_duration_s: 4.3
+    visual: 'Hình thử đứng yên: phong cảnh hoàng hôn mờ, chấm đen giữa, kim đếm giây quay quanh chấm'
+    on_screen_text: 5 giây
+  - id: S02-10
+    kind: voice
+    text: Giờ chớp mắt, hoặc liếc đi chỗ khác.
+    visual: Chữ 'chớp mắt!'; hình thử vẫn y nguyên
+    on_screen_text: chớp mắt!
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 1.8
+- id: S03
+  title: Lộ kết quả
+  purpose: Hình không đổi — màu mất trong đầu người xem; chưa thấy cũng bình thường
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Với nhiều người, màu đã nhạt hẳn, có khi chỉ còn một màn xám.
+    visual: 'Hình thử bên cạnh bản xám nhạt: ''bạn có thể đã thấy thế này'''
+    on_screen_text: màu nhạt dần, còn màn xám
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 3.2
+  - id: S03-02
+    kind: voice
+    text: Nhưng hình không hề đổi một điểm ảnh nào. Màu chỉ mất trong đầu bạn.
+    visual: Hình thử nguyên màu, nhãn 'không đổi 1 điểm ảnh'; Khỉ ngạc nhiên
+    on_screen_text: màu mất trong đầu bạn
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 3.4
+  - id: S03-03
+    kind: voice
+    text: 'Nếu bạn chưa thấy, cũng bình thường: màn hình điện thoại nhỏ làm hiệu ứng yếu hơn, hãy cầm máy gần hơn rồi thử lại.'
+    visual: Điện thoại đưa lại gần mắt; nhãn 'cầm gần hơn'
+    on_screen_text: chưa thấy? cầm gần hơn
+    source_ids:
+    - SRC1
+    est_duration_s: 5.6
+- id: S04
+  title: Vì sao màu biến mất
+  purpose: Thần kinh thôi báo thứ không đổi; mắt rung nhẹ để làm mới, nhưng ở rìa với hình mờ thì vô hiệu, não lấp bằng màu xung quanh
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Hiện tượng này mang tên Troxler, một bác sĩ người Thụy Sĩ mô tả từ năm một nghìn tám trăm linh bốn.
+    visual: Cuốn sách cổ mở ra, năm 1804, con mắt vẽ trong sách
+    on_screen_text: hiệu ứng Troxler, 1804
+    source_ids:
+    - SRC1
+    est_duration_s: 4.9
+  - id: S04-02
+    kind: voice
+    text: 'Lý do đầu tiên: tế bào thần kinh chỉ thích sự thay đổi.'
+    visual: Tế bào thần kinh nháy sáng khi có thay đổi
+    on_screen_text: thần kinh thích thay đổi
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 2.9
+  - id: S04-03
+    kind: voice
+    text: Đặt một mẩu giấy lên cánh tay, lúc đầu bạn thấy rõ, lát sau gần như quên mất nó.
+    visual: Cánh tay có mẩu giấy; dấu cảm giác nhạt dần
+    on_screen_text: 'mẩu giấy: lát sau quên mất'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.3
+  - id: S04-04
+    kind: voice
+    text: Thứ gì cứ y nguyên, tế bào thần kinh dần thôi báo lên não.
+    visual: Tín hiệu từ tế bào tới não thưa dần rồi tắt
+    on_screen_text: không đổi → thôi báo
+    source_ids:
+    - SRC1
+    - SRC7
+    est_duration_s: 3.2
+  - id: S04-05
+    kind: voice
+    text: Mắt chống lại điều đó bằng cách luôn rung nhẹ, kể cả khi bạn nhìn chằm chằm.
+    visual: Con mắt phóng to, đường đi của điểm nhìn ngoằn ngoèo quanh chấm
+    on_screen_text: mắt luôn rung nhẹ
+    source_ids:
+    - SRC2
+    - SRC3
+    - SRC7
+    est_duration_s: 3.8
+  - id: S04-06
+    kind: voice
+    text: Mỗi lần rung, hình trong mắt xê dịch một chút, các tế bào lại được đánh thức.
+    visual: Cạnh sắc trượt qua một tế bào, tế bào nháy sáng
+    on_screen_text: xê dịch → đánh thức
+    source_ids:
+    - SRC3
+    - SRC7
+    est_duration_s: 3.8
+  - id: S04-07
+    kind: voice
+    text: Nhưng ở rìa tầm nhìn, với những mảng màu mờ và nhạt, xê dịch một chút gần như chẳng đổi gì.
+    visual: 'So sánh: cạnh sắc xê dịch thì tế bào nháy; mảng mờ xê dịch thì tế bào gần như im'
+    on_screen_text: 'mờ, ở rìa: gần như không đổi'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.7
+  - id: S04-08
+    kind: voice
+    text: Tín hiệu tắt dần, và não lấp chỗ đó bằng màu xung quanh, nên mảng màu như tan vào nền.
+    visual: Mảng màu tan vào nền xám xung quanh
+    on_screen_text: não lấp bằng màu xung quanh
+    source_ids:
+    - SRC6
+    - SRC1
+    est_duration_s: 4.5
+  - id: S04-09
+    kind: voice
+    text: 'Các nhà khoa học từng giữ cho hình đứng yên tuyệt đối trên mắt: chỉ sau vài giây, hình mờ dần rồi biến mất.'
+    visual: Thấu kính gắn lên mắt chiếu hình đi theo mắt; hình mờ dần
+    on_screen_text: 'hình đứng yên trên mắt: biến mất'
+    source_ids:
+    - SRC5
+    - SRC3
+    est_duration_s: 5.4
+- id: S05
+  title: Kết
+  purpose: Chớp mắt làm màu quay lại; mắt phải chuyển động mới thấy; mời bình luận, theo dõi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vì thế chỉ cần chớp mắt hay liếc đi, hình trong mắt đổi chỗ, và màu quay lại ngay.
+    visual: Mắt chớp; hình thử có màu trở lại
+    on_screen_text: 'chớp mắt: màu quay lại'
+    source_ids:
+    - SRC2
+    - SRC7
+    est_duration_s: 4.3
+  - id: S05-02
+    kind: voice
+    text: Đôi mắt phải luôn chuyển động, bạn mới nhìn thấy thế giới.
+    visual: Bạn nhỏ nhìn quanh cảnh bãi biển rõ nét đầy màu; Khỉ thích lắm
+    on_screen_text: mắt chuyển động mới thấy
+    source_ids:
+    - SRC3
+    - SRC7
+    est_duration_s: 2.7
+  - id: S05-03
+    kind: voice
+    text: Bạn thấy màu mất sau bao nhiêu giây? Bình luận cho Khỉ biết nhé!
+    visual: Bong bóng bình luận, Khỉ vui
+    on_screen_text: màu mất sau mấy giây?
+    sfx:
+    - pop
+    est_duration_s: 3.2
+  - id: S05-04
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.4
