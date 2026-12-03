@@ -70,3 +70,14 @@ def test_export_refuses_stale_package(packed, tmp_path):
     (packed / "11_package" / "youtube.txt").write_text("đã sửa tay", encoding="utf-8")
     with pytest.raises(ex.ExportError, match="package build"):
         ex.export(packed, check_gate=False, out_root=tmp_path / "san_pham")
+
+
+@NEED
+def test_export_includes_translated_subtitles(pproj, tmp_path):
+    pk.init(pproj)
+    _fill(pproj)
+    (pproj / "11_package" / "subtitles.en.srt").write_text("1\n00:00:00,500 --> 00:00:02,000\nHello.\n", encoding="utf-8")
+    pk.build(pproj, check_gate=False)
+    d = ex.export(pproj, check_gate=False, out_root=tmp_path / "san_pham")
+    with zipfile.ZipFile(d / f"{pproj.name}_goi_dang.zip") as f:
+        assert f"{pproj.name}/subtitles.en.srt" in f.namelist()

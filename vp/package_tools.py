@@ -182,7 +182,7 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 4. Đối tượng: "{kids_choice}" — {kids}
 5. Chi tiết khác → Thuộc tính → "AI use"/"Nội dung thay đổi hoặc tổng hợp": {ai_choice}.
 6. Quảng cáo trả phí: {paid}.
-7. Phụ đề: Phụ đề → Thêm ngôn ngữ {lang} → Tải tệp lên → subtitles.vi.srt (có thời gian).
+7. Phụ đề: Phụ đề → Thêm ngôn ngữ {lang} → Tải tệp lên → subtitles.vi.srt (có thời gian).{extra_subs}
 8. Danh mục: {cat}. Ngôn ngữ video: {lang}.
 
 ## TikTok
@@ -201,6 +201,40 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 - Xem lại video trên điện thoại một lần.
 {ai_final}
 """
+
+
+LANG_NAMES = {"en": "Tiếng Anh", "vi": "Tiếng Việt", "zh": "Tiếng Trung", "ja": "Tiếng Nhật", "ko": "Tiếng Hàn",
+              "fr": "Tiếng Pháp", "es": "Tiếng Tây Ban Nha"}
+
+
+def _srt_cues(text: str) -> list[tuple[str, str]]:
+    """(dòng thời gian, chữ) của từng cue trong một file .srt."""
+    out = []
+    for block in text.replace("\r\n", "\n").strip().split("\n\n"):
+        lines = block.strip().split("\n")
+        if len(lines) >= 2 and "-->" in lines[1]:
+            out.append((lines[1].strip(), "\n".join(lines[2:]).strip()))
+    return out
+
+
+def translations(project: Path) -> list[str]:
+    """Phụ đề dịch đặt tay ở 11_package/subtitles.<lang>.srt (lang ≠ vi): phải trùng từng mốc thời gian với bản
+    tiếng Việt của master, không cue nào trống. Trả về danh sách mã ngôn ngữ (sắp xếp)."""
+    out = Path(project) / DIR
+    vi = _srt_cues((Path(project) / "10_final" / "subtitles.srt").read_text(encoding="utf-8"))
+    langs = []
+    for f in sorted(out.glob("subtitles.*.srt")):
+        lang = f.name[len("subtitles."):-len(".srt")]
+        if lang == "vi":
+            continue
+        cues = _srt_cues(f.read_text(encoding="utf-8"))
+        if len(cues) != len(vi):
+            raise PackageError(f"{f.name} có {len(cues)} cue, bản tiếng Việt có {len(vi)} cue — dịch đủ từng cue.")
+        bad = [i + 1 for i, ((t, x), (tv, _)) in enumerate(zip(cues, vi)) if t != tv or not x]
+        if bad:
+            raise PackageError(f"{f.name}: cue {', '.join(map(str, bad[:5]))} lệch mốc thời gian hoặc trống so với bản tiếng Việt.")
+        langs.append(lang)
+    return langs
 
 
 def build(project: Path, check_gate: bool = True) -> Path:
@@ -227,6 +261,7 @@ def build(project: Path, check_gate: bool = True) -> Path:
     (out / "package_manifest.json").unlink(missing_ok=True)       # dựng hỏng giữa chừng → PKG-A07 trượt
     shutil.copyfile(master, out / "video.mp4")
     shutil.copyfile(srt, out / "subtitles.vi.srt")
+    langs = translations(project)
     export_thumbnail(thumb, out / "thumbnail.jpg")
     t = texts(project, meta)
     for k, v in t.items():
@@ -246,11 +281,14 @@ def build(project: Path, check_gate: bool = True) -> Path:
         ai_final=(f'- Kiểm tra nhãn AI đã bật trên cả 3 nền tảng và dòng "{ai}" có trong phần chữ.' if on and ai
                   else "- Kiểm tra lựa chọn nhãn AI đúng như trên."),
         cat={"Education": "Giáo dục"}.get(meta["youtube"].get("category"), meta["youtube"].get("category") or "Giáo dục"),
-        lang={"vi": "Tiếng Việt"}.get(meta.get("language"), meta.get("language") or "Tiếng Việt")), encoding="utf-8")
+        lang=LANG_NAMES.get(meta.get("language") or "vi", meta.get("language")),
+        extra_subs="".join(f"\n   Thêm ngôn ngữ {LANG_NAMES.get(x, x)} → Tải tệp lên → subtitles.{x}.srt." for x in langs)),
+        encoding="utf-8")
     files = ["video.mp4", "subtitles.vi.srt", "thumbnail.jpg", "youtube.txt", "tiktok.txt", "reels.txt", "UPLOAD.md", "metadata.yaml"]
+    files += [f"subtitles.{x}.srt" for x in langs]
     (out / "package_manifest.json").write_text(json.dumps({
         "master_sha256": sha256(master), "srt_sha256": sha256(srt), "thumbnail_src_sha256": sha256(thumb),
-        "files": {f: sha256(out / f) for f in files},
+        "translations": langs, "files": {f: sha256(out / f) for f in files},
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 

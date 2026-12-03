@@ -55,6 +55,8 @@ def export(project: Path, check_gate: bool = True, out_root: Path | None = None)
     if cur.status != "pass":
         raise ExportError(f"Gói không khớp bản hiện tại — chạy `python -m vp package build` rồi duyệt lại: {cur.evidence}")
 
+    langs = json.loads((pkg / "package_manifest.json").read_text(encoding="utf-8")).get("translations") or []
+    files = FILES + [f"subtitles.{x}.srt" for x in langs]
     name = project.name
     root = Path(out_root or ROOT)
     d = root / name
@@ -63,7 +65,7 @@ def export(project: Path, check_gate: bool = True, out_root: Path | None = None)
     tmp = d / f"{name}_goi_dang.tmp.zip"
     try:
         with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zf:
-            for f in FILES:
+            for f in files:
                 zi = zipfile.ZipInfo(f"{name}/{f}", date_time=ZIP_TIME)
                 zi.compress_type = zipfile.ZIP_STORED if f.endswith((".mp4", ".jpg")) else zipfile.ZIP_DEFLATED
                 zi.external_attr = 0o644 << 16

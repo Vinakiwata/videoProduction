@@ -10,6 +10,7 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 5. Chi tiết khác → Thuộc tính → "AI use"/"Nội dung thay đổi hoặc tổng hợp": chọn **Có** (giọng đọc do AI tạo — Luật Trí tuệ nhân tạo 134/2025/QH15).
 6. Quảng cáo trả phí: Không.
 7. Phụ đề: Phụ đề → Thêm ngôn ngữ Tiếng Việt → Tải tệp lên → subtitles.vi.srt (có thời gian).
+   Thêm ngôn ngữ Tiếng Anh → Tải tệp lên → subtitles.en.srt.
 8. Danh mục: Giáo dục. Ngôn ngữ video: Tiếng Việt.
 
 ## TikTok

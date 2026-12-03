@@ -18,6 +18,7 @@ Thiết kế: `docs/superpowers/specs/2026-11-29-tool-dong-goi-design.md`.
    - **Chú thích TikTok/Reels:** 1–2 câu ngắn, móc tò mò, có emoji vừa phải. Gợi ý "xem hết" chỉ khi câu trả lời thật sự ở cuối.
    - **Hashtag:** ≤ 5 mỗi nền tảng, trúng chủ đề và kênh (`#khoahoc`, `#khikhampha`). YouTube có `#shorts`.
    - Không tự viết nhãn AI, nguồn hay ghi công: tool tự nối.
+3b. **Phụ đề dịch (khi chủ dự án cần, ví dụ tiếng Anh):** viết `11_package/subtitles.<mã>.srt` (vd. `en`). Dịch từng cue theo nghĩa lời đọc; chép nguyên số cue và mốc thời gian từ `10_final/subtitles.srt`; mỗi dòng ≤ 48 ký tự, tối đa 2 dòng. `package build` kiểm: lệch mốc, thiếu cue hay cue trống thì dừng. File đạt sẽ được đưa vào manifest, UPLOAD.md và zip của `vp xuat`.
 4. `python -m vp package build projects/<dự án>`:
    - chép video và phụ đề từ `10_final`;
    - xuất `thumbnail.jpg` (khung ảnh bìa, < 2 MB);

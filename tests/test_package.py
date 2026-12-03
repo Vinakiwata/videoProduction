@@ -119,3 +119,41 @@ def test_short_sources_deduplicated(pproj):
     import yaml as _y
     t = pk.texts(pproj, _y.safe_load((pproj / "11_package" / "metadata.yaml").read_text(encoding="utf-8")))
     assert "Nguồn: NOAA, USGS." in t["tiktok"]
+
+
+SRT_EN = "1\n00:00:00,500 --> 00:00:02,000\nHello.\n"
+
+
+@NEED
+def test_build_includes_translated_subtitles(pproj):
+    """Phụ đề dịch đặt tay ở 11_package/subtitles.<lang>.srt: cùng mốc thời gian bản tiếng Việt → vào gói."""
+    pk.init(pproj)
+    _fill(pproj)
+    _w(pproj, "11_package/subtitles.en.srt", SRT_EN)
+    pk.build(pproj, check_gate=False)
+    d = pproj / "11_package"
+    import json as _j
+    m = _j.loads((d / "package_manifest.json").read_text(encoding="utf-8"))
+    assert "subtitles.en.srt" in m["files"] and m["translations"] == ["en"]
+    assert (d / "subtitles.en.srt").read_text(encoding="utf-8") == SRT_EN
+    up = (d / "UPLOAD.md").read_text(encoding="utf-8")
+    assert "subtitles.en.srt" in up and "Tiếng Anh" in up
+
+
+@NEED
+def test_build_rejects_translation_timing_mismatch(pproj):
+    pk.init(pproj)
+    _fill(pproj)
+    _w(pproj, "11_package/subtitles.en.srt", "1\n00:00:00,500 --> 00:00:02,100\nHello.\n")
+    with pytest.raises(pk.PackageError, match="subtitles.en.srt"):
+        pk.build(pproj, check_gate=False)
+
+
+@NEED
+def test_build_rejects_translation_missing_cue(pproj):
+    _w(pproj, "10_final/subtitles.srt", SRT + "\n2\n00:00:02,000 --> 00:00:03,000\nTạm biệt.\n")
+    pk.init(pproj)
+    _fill(pproj)
+    _w(pproj, "11_package/subtitles.en.srt", SRT_EN)
+    with pytest.raises(pk.PackageError, match="2 cue"):
+        pk.build(pproj, check_gate=False)
