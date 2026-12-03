@@ -79,5 +79,5 @@
 - **SRC3** Martinez-Conde, Macknik & Hubel (2002), PNAS - When images are stabilized on the retina, perception fades; small eye movements during fixation prevent this fading — https://pmc.ncbi.nlm.nih.gov/articles/PMC129798/
 - **SRC4** Discover Magazine, NeuroQuest: Troxler Fading (2003) - fix your gaze for 20 seconds; neurons tune out unchanging input; involuntary eye movements keep vision clear — https://discovermagazine.com/mind/neuroquest-43
 - **SRC5** Wikipedia - Stabilized images: early-1950s experiments (Ditchburn; Riggs, Ratliff, Cornsweet) showed images held still on the retina fade and disappear — https://en.wikipedia.org/wiki/Stabilized_images
-- **SRC6** Anstis, Greenlee, Spillmann et al., PMC4249993 - in Troxler fading a peripheral spot fades out and is filled in with the colours and textures of its surroundings — https://pmc.ncbi.nlm.nih.gov/articles/PMC4249993/
+- **SRC6** Anstis & Greenlee (2014), i-Perception - Contour erasure and filling-in: in Troxler fading a peripheral spot fades out and is filled in with the colours and textures of its surroundings — https://pmc.ncbi.nlm.nih.gov/articles/PMC4249993/
 - **SRC7** Martinez-Conde et al. (2013), Nature Reviews Neuroscience 14:83-96 - fixational eye movements thwart neural adaptation to unchanging stimuli and prevent and reverse perceptual fading — https://www.nature.com/articles/nrn3405
