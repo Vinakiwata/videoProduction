@@ -38,9 +38,13 @@ def bubble(x, y, w, h, fill=W):
 
 # ---------- lớp phủ hình thử ----------
 fx, fy = canh.FIX
+KR = 92                                  # bán kính kim đếm giây (đủ lớn để khung không bị coi là đứng hình)
+_w0, _w1 = pol(fx, fy, KR, -90), pol(fx, fy, KR, -60)
+_i0, _i1 = pol(fx, fy, 22, -90), pol(fx, fy, 22, -60)
 A["A-KIM-GIAY"] = svg(VB,
-    f'<circle cx="{fx}" cy="{fy}" r="44" fill="none" stroke="{W}" stroke-width="5" stroke-opacity="0.55"/>',
-    g("hand", f'<path d="M{fx} {fy - 22} L{fx} {fy - 44}" stroke="{W}" stroke-width="8"{RC}/><circle cx="{fx}" cy="{fy - 44}" r="7" fill="{W}"/>'))
+    f'<circle cx="{fx}" cy="{fy}" r="{KR}" fill="none" stroke="{W}" stroke-width="5" stroke-opacity="0.55"/>',
+    g("hand", f'<path d="M{_i0[0]:.1f} {_i0[1]:.1f} L{_w0[0]:.1f} {_w0[1]:.1f} A{KR} {KR} 0 0 1 {_w1[0]:.1f} {_w1[1]:.1f} L{_i1[0]:.1f} {_i1[1]:.1f} A22 22 0 0 0 {_i0[0]:.1f} {_i0[1]:.1f}Z" fill="{W}" fill-opacity="0.45"/>'
+              f'<path d="M{fx} {fy - 22} L{fx} {fy - KR}" stroke="{W}" stroke-width="9"{RC}/>'))
 A["A-MUI-TEN-CHAM"] = svg(VB,
     g("arrow", f'<path d="M{fx + 170} {fy - 150} Q{fx + 120} {fy - 70} {fx + 40} {fy - 30}" stroke="{Y}" stroke-width="14" fill="none"{RC}/>'
                f'<path d="M{fx + 46} {fy - 64} L{fx + 34} {fy - 27} L{fx + 74} {fy - 22}" stroke="{Y}" stroke-width="14" fill="none"{RC}/>'))
@@ -148,7 +152,7 @@ TW = lambda layer, lo=0.3, p=0.8, hi=1: {"layer": layer, "recipe": "twinkle", "l
 DOT = lambda layer, color=Y, r=9, sp=40, p=0.6: {"layer": layer, "recipe": "along", "path": "flow", "spacing": sp, "period_s": p, "shape": "dot", "r": r, "fade": 0.2, "opacity": 1, "color": color}
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 MOTION = {
-    "A-KIM-GIAY": [{"layer": "hand", "recipe": "rotate", "center": [fx, fy], "period_s": 5.0}],
+    "A-KIM-GIAY": [{"layer": "hand", "recipe": "rotate", "center": [fx, fy], "period_s": 2.5}],
     "A-MUI-TEN-CHAM": [BOB("arrow", 12, 12, 0.9)],
     "A-SACH-CO": [BOB("iris", 0, 14, 1.6), TW("spark", 0.1, 0.7)],
     "A-TE-BAO": [TW("zap", 0.0, 0.9), DOT("pulse", W, 12, 70, 0.5)],

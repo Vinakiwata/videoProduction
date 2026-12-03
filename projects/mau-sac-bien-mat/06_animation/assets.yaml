@@ -34,7 +34,8 @@ assets:
 - id: A-KIM-GIAY
   file: assets/A-KIM-GIAY.svg
   kind: diagram
-  description: 'Lớp phủ trùng toạ độ hình thử: vòng mảnh trắng mờ bán kính 44 quanh chấm nhìn và một kim ngắn trắng (từ bán kính 22 tới 44, không che chấm) quay đều một vòng mỗi 5 giây — đồng hồ đếm giờ'
+  description: 'Lớp phủ trùng toạ độ hình thử: vòng mảnh trắng mờ bán kính 92 quanh chấm nhìn, một kim trắng (từ bán kính 22 tới 92, không che chấm) kéo theo quạt trắng mờ 30 độ, quay đều một vòng mỗi 2,5
+    giây — đồng hồ đếm giờ; đủ lớn để khung phép thử không bị coi là đứng hình'
   layers:
   - hand
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -46,7 +47,7 @@ assets:
     center:
     - 243
     - 420
-    period_s: 5.0
+    period_s: 2.5
 - id: A-MUI-TEN-CHAM
   file: assets/A-MUI-TEN-CHAM.svg
   kind: diagram
