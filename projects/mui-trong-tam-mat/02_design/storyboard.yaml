@@ -154,6 +154,36 @@ assets:
   - '#0078E0'
   - '#FFC907'
   - '#FD8305'
+- id: A-HAI-GOC
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ góc nhìn: hai vòng nét đứt vàng khoanh hai góc dưới (chỗ hai bóng mũi), nhấp nháy'
+  colors:
+  - '#FFC907'
+- id: A-BA-LY-DO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ba ô số 1, 2, 3 xếp ngang; ô 1 và 2 trắng, ô 3 vàng nổi bật; dấu hỏi cam lớn dưới ô 3 nhấp nháy, sao trắng lấp lánh'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#0B3D91'
+  - '#FD8305'
+- id: A-MACH-BONG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đáy mắt là đĩa tròn vàng; mạng mạch máu xanh đậm phân nhánh như rễ cây hiện ra rồi mờ; đèn khám trắng chiếu lệch từ góc trên phải, nhấp nhô'
+  colors:
+  - '#FFC907'
+  - '#0B3D91'
+  - '#FFFFFF'
+- id: A-NGON-TAY
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; hai bóng mũi mờ ở hai góc dưới;
+    một ngón tay đưa sát mũi hiện thành hai bóng ngón tay màu da nhoè cạnh nhau ở giữa, lắc nhẹ'
+  colors: *id001
+- id: A-POV-CHAN
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; một vết mờ màu da đặc, to, chắn
+    kín nửa dưới giữa khung (nếu não không giấu mũi)'
+  colors: *id001
 - id: A-BINH-LUAN
   kind: icon
   description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
@@ -253,7 +283,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Ngay lúc này mũi đang trong tầm mắt mà bạn không thấy
+  purpose: Có một thứ chắn giữa tầm mắt suốt đời mà ta chưa từng thấy
   background: '#0B3D91'
   focal: e3
   camera:
@@ -271,20 +301,20 @@ shots:
       anim: shimmer
   - id: e3
     asset: A-VONG-MUI
-    box:
+    box: &id006
       x: 0
       y: 0
       w: 100
       h: 100
     enter:
       anim: pop
-      at: 0.5
+      at: 0.4
       dur_s: 0.4
       ease: back_out
   - id: e2
-    text: 'mũi đang
+    text: 'chắn giữa tầm mắt
 
-      trong tầm mắt'
+      suốt đời'
     style: label
     font_px: 64
     color: '#FFC907'
@@ -303,6 +333,41 @@ shots:
     event: enter
 - id: S01-02-a
   segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Nó ở đây ngay lúc này; cuối video sẽ khó quên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: nó ở đây ngay lúc này
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
   span:
   - 0
   - 1
@@ -327,17 +392,13 @@ shots:
     style: label
     font_px: 64
     color: '#FFC907'
-    box: &id003
-      x: 7
-      y: 12
-      w: 76
-      h: 6
+    box: *id003
     enter:
       anim: fade
       at: 0.0
       dur_s: 0.3
-- id: S01-03-a
-  segment: S01-03
+- id: S01-04-a
+  segment: S01-04
   span:
   - 0
   - 1
@@ -429,7 +490,7 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    text: 'đổi mắt: mũi đổi bên'
+    text: mũi đổi bên!
     style: label
     font_px: 64
     color: '#FFC907'
@@ -443,7 +504,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Mũi che 10–15% tầm nhìn mỗi mắt — sao bình thường biến mất?
+  purpose: Mũi che 10–15% tầm nhìn mỗi mắt — sao biến mất?
   background: '#0B3D91'
   focal: e2
   camera:
@@ -464,7 +525,7 @@ shots:
       dur_s: 0.3
   - id: e2
     asset: A-TAM-NHIN
-    box: &id006
+    box: &id007
       x: 7
       y: 22
       w: 76
@@ -474,12 +535,117 @@ shots:
       at: 0.0
       dur_s: 0.5
       ease: ease_out
-- id: S03-01-a
-  segment: S03-01
+- id: S02-04-a
+  segment: S02-04
   span:
   - 0
   - 1
-  purpose: 'Lý do 1: mỗi mắt thấy mũi ở một chỗ khác'
+  purpose: 'Phép thử hai: mở hai mắt, để ý hai góc dưới'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-HAI-GOC
+    box: *id006
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: để ý hai góc dưới
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: Chừa thời gian để người xem để ý
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-POV
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-HAI-GOC
+    box: *id006
+  - id: e2
+    text: để ý hai góc dưới
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Hai bóng mũi mờ, trong suốt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-HAI-GOC
+    box: *id006
+  - id: e2
+    text: 'hai bóng mũi
+
+      trong suốt'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S02-07-a
+  segment: S02-07
+  span:
+  - 0
+  - 1
+  purpose: Ba lý do, lý do cuối kỳ lạ nhất
   background: '#0B3D91'
   focal: e2
   camera:
@@ -487,18 +653,52 @@ shots:
   transition_in: crossfade
   elements:
   - id: e3
-    text: 1. mỗi mắt một chỗ
+    text: '3 lý do:
+
+      cái cuối lạ nhất'
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id003
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-BA-LY-DO
+    box: *id007
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do 1: mũi đứng giữa hai mắt'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '1. mũi đứng
+
+      giữa hai mắt'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
     enter:
       anim: fade
       at: 0.05
       dur_s: 0.3
   - id: e2
     asset: A-HAI-MAT
-    box: *id006
+    box: *id007
     enter:
       anim: scale_in
       at: 0.0
@@ -537,19 +737,78 @@ shots:
   span:
   - 0
   - 1
+  purpose: Hai bóng mũi là hình mũi của hai mắt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: hai bóng, hai mắt
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  - id: e3
+    text: mắt phải thấy
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 62
+      w: 38
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: mắt trái thấy
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45
+      y: 62
+      w: 38
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
   purpose: Chỗ mắt này bị che thì mắt kia thấy
   background: '#0B3D91'
   focal: e3
   camera:
     move: static
-  transition_in: cut
+  transition_in: crossfade
   elements:
   - id: e2
     asset: A-HAI-MAT
-    box: *id006
+    box: *id007
   - id: e3
     asset: A-VUNG-CHE
-    box: *id006
+    box: *id007
     enter:
       anim: fade
       at: 0.05
@@ -593,10 +852,10 @@ shots:
     box: *id005
     enter:
       anim: fade
-      at: 0.3
+      at: 0.0
       dur_s: 0.3
-- id: S03-03-a
-  segment: S03-03
+- id: S03-04-a
+  segment: S03-04
   span:
   - 0
   - 1
@@ -621,12 +880,45 @@ shots:
       dur_s: 0.3
   - id: e2
     asset: A-GHEP
-    box: *id006
+    box: *id007
     enter:
       anim: wipe
       at: 0.0
       dur_s: 0.5
       ease: ease_out
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: 'Một mắt vẫn mờ nhạt: còn lý do khác'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-TRAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'một mắt:
+
+      vẫn mờ nhạt?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
 - id: S04-01-a
   segment: S04-01
   span:
@@ -651,7 +943,7 @@ shots:
       dur_s: 0.3
   - id: e2
     asset: A-MAT-NGHIENG
-    box: *id006
+    box: *id007
     enter:
       anim: scale_in
       at: 0.0
@@ -676,7 +968,40 @@ shots:
   span:
   - 0
   - 1
-  purpose: Mũi chỉ là khối nhoè ở rìa, không giống vật thật
+  purpose: 'Ngón tay sát mũi: nhoè, tách đôi'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NGON-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'ngón tay sát mũi:
+
+      nhoè, tách đôi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Mũi luôn nhoè, không giống vật thật
   background: '#0B3D91'
   focal: e0
   camera:
@@ -704,29 +1029,20 @@ shots:
       anim: fade
       at: 0.1
       dur_s: 0.3
-- id: S05-01-a
-  segment: S05-01
+- id: S04-04-a
+  segment: S04-04
   span:
   - 0
   - 1
-  purpose: 'Lý do 3: mũi luôn ở đúng chỗ'
+  purpose: Lý do thứ ba làm các nhà khoa học tò mò nhất
   background: '#0B3D91'
-  focal: e0
+  focal: e2
   camera:
     move: static
   transition_in: crossfade
   elements:
-  - id: e0
-    asset: A-POV-TROI
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-    loop:
-      anim: shimmer
-  - id: e2
-    text: 3. luôn y nguyên
+  - id: e3
+    text: 'lý do 3: lạ nhất'
     style: label
     font_px: 64
     color: '#FFC907'
@@ -735,12 +1051,20 @@ shots:
       anim: fade
       at: 0.05
       dur_s: 0.3
-- id: S05-02-a
-  segment: S05-02
+  - id: e2
+    asset: A-BA-LY-DO
+    box: *id007
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+- id: S05-01-a
+  segment: S05-01
   span:
   - 0
   - 1
-  purpose: Não đoán trước thế giới, chỉ chú ý điều bất ngờ
+  purpose: Não đoán trước bạn sắp thấy gì
   background: '#0B3D91'
   focal: e2
   camera:
@@ -748,62 +1072,31 @@ shots:
   transition_in: crossfade
   elements:
   - id: e3
-    text: 'não đoán trước,
+    text: 'não đoán trước
 
-      chú ý điều lạ'
+      bạn sắp thấy gì'
     style: label
     font_px: 64
     color: '#FFC907'
     box: *id005
     enter:
       anim: fade
-      at: 0.2
+      at: 0.1
       dur_s: 0.3
   - id: e2
     asset: A-NAO-DOAN
-    box: *id006
+    box: *id007
     enter:
       anim: scale_in
       at: 0.0
       dur_s: 0.5
       ease: ease_out
-- id: S05-03-a
-  segment: S05-03
+- id: S05-02-a
+  segment: S05-02
   span:
   - 0
   - 1
-  purpose: Mũi dễ đoán nên bị gạt đi, như gọng kính
-  background: '#0B3D91'
-  focal: e0
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e0
-    asset: A-KINH
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-    loop:
-      anim: shimmer
-  - id: e2
-    text: 'dễ đoán: bị gạt đi'
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box: *id003
-    enter:
-      anim: fade
-      at: 0.1
-      dur_s: 0.3
-- id: S05-04-a
-  segment: S05-04
-  span:
-  - 0
-  - 1
-  purpose: Chú ý dành cho thế giới ngoài kia
+  purpose: Chỉ điều bất ngờ mới được chú ý
   background: '#0B3D91'
   focal: e0
   camera:
@@ -820,9 +1113,9 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    text: 'chú ý cho
+    text: 'chỉ điều bất ngờ
 
-      thế giới ngoài kia'
+      được chú ý'
     style: label
     font_px: 64
     color: '#FFC907'
@@ -831,12 +1124,74 @@ shots:
       anim: fade
       at: 0.1
       dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mũi luôn ở đúng chỗ: dễ đoán nhất'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'mũi: dễ đoán nhất'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Não gạt mũi đi như gọng kính
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KINH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: bị gạt đi như gọng kính
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
 - id: S05-05-a
   segment: S05-05
   span:
   - 0
   - 1
-  purpose: Như điểm mù, não lấp chỗ mũi bằng cảnh xung quanh
+  purpose: Não lấp chỗ mũi bằng cảnh phía sau, như điểm mù
   background: '#0B3D91'
   focal: e0
   camera:
@@ -853,16 +1208,14 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    text: 'lấp bằng
-
-      cảnh xung quanh'
+    text: lấp bằng cảnh phía sau
     style: label
     font_px: 64
     color: '#FFC907'
-    box: *id005
+    box: *id003
     enter:
       anim: fade
-      at: 0.15
+      at: 0.1
       dur_s: 0.3
 - id: S05-06-a
   segment: S05-06
@@ -886,11 +1239,11 @@ shots:
     box: *id005
     enter:
       anim: fade
-      at: 0.15
+      at: 0.1
       dur_s: 0.3
   - id: e2
     asset: A-MAT-CAT
-    box: *id006
+    box: *id007
     enter:
       anim: scale_in
       at: 0.0
@@ -908,7 +1261,72 @@ shots:
       h: 4.2
     enter:
       anim: fade
-      at: 0.45
+      at: 0.4
+      dur_s: 0.3
+- id: S05-07-a
+  segment: S05-07
+  span:
+  - 0
+  - 1
+  purpose: 'Khám mắt: bóng mạch máu hiện ra'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'khám mắt: bóng
+
+      mạch máu hiện ra'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-MACH-BONG
+    box: *id007
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S05-08-a
+  segment: S05-08
+  span:
+  - 0
+  - 1
+  purpose: 'Nếu não không giấu: vết mờ suốt đời'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-CHAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'không giấu:
+
+      vết mờ suốt đời'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.1
       dur_s: 0.3
 - id: S06-01-a
   segment: S06-01
@@ -946,7 +1364,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Xin lỗi, giờ bạn sẽ để ý tới mũi một lúc
+  purpose: 'Khỉ đã hứa: giờ bạn sẽ thấy mũi thêm một lúc'
   background: '#0B3D91'
   focal: e4
   camera:
@@ -963,21 +1381,21 @@ shots:
     loop:
       anim: shimmer
   - id: e2
-    text: xin lỗi nhé!
+    text: Khỉ đã hứa rồi!
     style: label
     font_px: 64
     color: '#FFC907'
     box: *id003
     enter:
       anim: fade
-      at: 0.0
+      at: 0.3
       dur_s: 0.3
   - id: e4
     asset: A-KHI-THICH-LAM
     box: *id004
     enter:
       anim: pop
-      at: 0.3
+      at: 0.45
       dur_s: 0.4
       ease: back_out
   sfx:

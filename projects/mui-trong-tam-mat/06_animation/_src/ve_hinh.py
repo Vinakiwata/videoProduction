@@ -129,6 +129,35 @@ A["A-MAT-CAT"] = svg(BV,
     g("vessels", f'<path d="M440 180 Q470 260 450 330 Q430 410 455 520 M452 260 Q480 300 470 350" stroke="{O}" stroke-width="10" fill="none"{RC}/>'),
     g("light", flow(RAYS)))
 
+# ---------- hai vòng khoanh hai góc dưới ----------
+A["A-HAI-GOC"] = svg(VB, g("rings", f'<ellipse cx="80" cy="700" rx="95" ry="130" fill="none" stroke="{Y}" stroke-width="9" stroke-dasharray="22 14"{RC}/>'
+                                    f'<ellipse cx="420" cy="700" rx="95" ry="130" fill="none" stroke="{Y}" stroke-width="9" stroke-dasharray="22 14"{RC}/>'))
+
+# ---------- ba lý do ----------
+def box(x, y, num, hi=False):
+    return (f'<rect x="{x}" y="{y}" width="150" height="150" rx="24" fill="{Y if hi else W}" fill-opacity="{1 if hi else 0.9}"/>'
+            f'<text x="{x + 75}" y="{y + 108}" font-family="{FONT}" font-size="96" font-weight="800" text-anchor="middle" fill="{NV}">{num}</text>')
+
+
+A["A-BA-LY-DO"] = svg(BV, box(40, 120, "1"), box(225, 120, "2"), box(410, 120, "3", True),
+    g("q", f'<text x="485" y="470" font-family="{FONT}" font-size="200" font-weight="800" text-anchor="middle" fill="{O}">?</text>'),
+    g("spark", star4(560, 110, 22, W) + star4(400, 100, 16, W) + star4(580, 300, 14, W)))
+
+# ---------- bóng mạch máu khi khám mắt ----------
+def vessel(x, y, ang, n, ln, w):
+    if n == 0 or ln < 18:
+        return ""
+    x2, y2 = pol(x, y, ln, ang)
+    out = f'<path d="M{x:.0f} {y:.0f} L{x2:.0f} {y2:.0f}" stroke="{NV}" stroke-width="{w:.1f}"{RC}/>'
+    return out + vessel(x2, y2, ang - 28, n - 1, ln * 0.72, w * 0.7) + vessel(x2, y2, ang + 24, n - 1, ln * 0.7, w * 0.7)
+
+
+A["A-MACH-BONG"] = svg(BV,
+    f'<circle cx="300" cy="370" r="250" fill="{Y}" fill-opacity="0.85"/>',
+    g("tree", vessel(380, 370, 200, 5, 110, 12) + vessel(380, 370, 150, 5, 100, 11) + vessel(380, 370, 250, 4, 90, 10)),
+    g("lamp", f'<path d="M560 80 L470 200" stroke="{W}" stroke-width="10"{RC}/><circle cx="560" cy="80" r="26" fill="{W}"/>'
+              f'<path d="M470 200 L250 330 M470 200 L330 470" stroke="{W}" stroke-width="5" stroke-opacity="0.6" stroke-dasharray="14 12"/>'))
+
 A["A-BINH-LUAN"] = svg("0 0 400 225", g("bubble", bubble(40, 20, 320, 150)),
     g("dots", *[f'<circle cx="{x}" cy="95" r="16" fill="{NV}"/>' for x in (150, 200, 250)]),
     g("heart", f'<path d="M330 30 C330 14 354 12 356 30 C358 12 382 14 380 32 C378 48 356 58 356 66 C356 58 332 48 330 30Z" fill="{O}"/>'))
@@ -137,13 +166,15 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 180",
     g("button", f'<rect x="10" y="14" width="490" height="140" rx="70" fill="{Y}"/>'),
     g("label", f'<text x="255" y="104" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">THEO DÕI</text>'))
 
-LAYERS = {"A-VONG-MUI": ["ring"], "A-TAM-NHIN": ["block"], "A-HAI-MAT": ["fans"], "A-VUNG-CHE": ["cheR", "cheL"], "A-GHEP": ["left", "right", "merge"],
+LAYERS = {"A-HAI-GOC": ["rings"], "A-BA-LY-DO": ["q", "spark"], "A-MACH-BONG": ["tree", "lamp"], "A-VONG-MUI": ["ring"], "A-TAM-NHIN": ["block"], "A-HAI-MAT": ["fans"], "A-VUNG-CHE": ["cheR", "cheL"], "A-GHEP": ["left", "right", "merge"],
           "A-MAT-NGHIENG": ["blur", "line"], "A-NAO-DOAN": ["ball", "bang"], "A-MAT-CAT": ["vessels", "light"],
           "A-BINH-LUAN": ["bubble", "dots", "heart"], "A-NUT-THEO-DOI": ["button", "label"]}
 TW = lambda layer, lo=0.3, p=0.8, hi=1: {"layer": layer, "recipe": "twinkle", "lo": lo, "hi": hi, "period_s": p}
 DOT = lambda layer, color=Y, r=9, sp=40, p=0.6: {"layer": layer, "recipe": "along", "path": "flow", "spacing": sp, "period_s": p, "shape": "dot", "r": r, "fade": 0.2, "opacity": 1, "color": color}
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 MOTION = {
+    "A-HAI-GOC": [TW("rings", 0.2, 0.9)], "A-BA-LY-DO": [TW("q", 0.2, 0.7), TW("spark", 0.0, 0.6)],
+    "A-MACH-BONG": [TW("tree", 0.05, 2.0), BOB("lamp", 10, 14, 1.4)],
     "A-VONG-MUI": [TW("ring", 0.2, 0.9)],
     "A-TAM-NHIN": [TW("block", 0.35, 0.9)],
     "A-HAI-MAT": [TW("fans", 0.5, 1.6)],

@@ -1,9 +1,9 @@
 meta:
   title: Mũi bạn luôn trong tầm mắt, nhưng bạn không thấy nó
   language: vi
-  target_duration_s: 90
+  target_duration_s: 120
   audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
-  goal: 'Sau khoảng 90 giây, người xem đã tự nhắm từng mắt để thấy mũi mình (một khối mờ ở mép tầm nhìn, đổi bên khi đổi mắt) và giải thích lại được ba lý do não giấu mũi khi mở cả hai mắt: mỗi mắt thấy mũi ở một chỗ khác nên khi ghép hai hình mũi trở nên trong suốt; mũi quá gần nên luôn nhoè ở rìa tầm nhìn; mũi luôn y nguyên, dễ đoán nên não gạt đi như gọng kính, giống cách não lấp điểm mù — và biết rằng chỉ cần chú ý là lại thấy mũi; rồi bình luận bộ phận nào não hay giấu và bấm Theo dõi kênh.'
+  goal: 'Sau khoảng 120 giây, người xem đã tự làm ba phép thử (nhắm từng mắt thấy mũi đổi bên; mở hai mắt để ý thấy hai bóng mũi trong suốt; đưa ngón tay sát mũi thấy nhoè và tách đôi) và giải thích lại được ba lý do não giấu mũi: mũi đứng giữa hai mắt nên mỗi mắt thấy một chỗ, ghép hai hình thì mũi trong suốt; mũi quá gần nên luôn nhoè ở rìa; mũi luôn y nguyên, dễ đoán nên não — vốn đoán trước thế giới — gạt đi như gọng kính và lấp như điểm mù, như cách nó giấu cả mạch máu trong mắt; biết chú ý là lại thấy mũi; xem tới cuối vì lời hứa ở đầu video; rồi bình luận thứ não hay giấu và bấm Theo dõi kênh.'
   pronunciation: {}
 sources:
 - id: SRC1
@@ -25,208 +25,297 @@ sources:
 scenes:
 - id: S01
   title: Móc
-  purpose: Mũi đang nằm ngay trong tầm mắt mà ta không thấy — mời thử
+  purpose: Có một thứ chắn giữa tầm mắt suốt đời mà ta không thấy — hứa cuối video sẽ khó quên nó — mời thử
   segments:
   - id: S01-00
     kind: silent
     est_duration_s: 1.0
-    visual: 'Ảnh bìa: góc nhìn từ mắt có bóng mũi mờ ở giữa dưới, Khỉ thắc mắc'
+    visual: 'Ảnh bìa: góc nhìn từ mắt có hai bóng mũi mờ, vòng khoanh, Khỉ thắc mắc'
     on_screen_text: MŨI LUÔN TRONG TẦM MẮT?
   - id: S01-01
     kind: voice
-    text: Ngay lúc này, mũi bạn đang nằm trong tầm mắt, nhưng bạn không hề thấy nó.
-    visual: Góc nhìn từ mắt ra căn phòng; một vòng sáng khoanh chỗ mũi ở giữa dưới, nhưng chỗ đó trống
-    on_screen_text: mũi đang trong tầm mắt
+    text: Có một thứ chắn ngay giữa tầm mắt bạn suốt cả đời, mà bạn gần như chưa từng nhìn thấy.
+    visual: Góc nhìn từ mắt ra căn phòng; vòng dấu hỏi khoanh chỗ giữa phía dưới
+    on_screen_text: chắn giữa tầm mắt suốt đời
     sfx:
     - whoosh
     source_ids:
     - SRC1
     - SRC4
-    est_duration_s: 3.6
+    est_duration_s: 4.5
   - id: S01-02
     kind: voice
+    text: Nó ở đó ngay lúc này. Và đến cuối video, bạn sẽ khó quên được nó.
+    visual: Hai bóng mờ thoáng hiện ở hai góc dưới rồi tan
+    on_screen_text: nó ở đây ngay lúc này
+    source_ids:
+    - SRC1
+    est_duration_s: 3.6
+  - id: S01-03
+    kind: voice
     text: Thử nhắm một mắt lại xem.
-    visual: Bạn nhỏ nhắm một mắt; mắt kia mở
+    visual: Bạn nhỏ nhắm một mắt
     on_screen_text: nhắm một mắt
     source_ids:
     - SRC2
     est_duration_s: 1.4
-  - id: S01-03
+  - id: S01-04
     kind: silent
     est_duration_s: 1.5
     visual: Bạn nhỏ vẫn nhắm một mắt; chừa thời gian cho người xem làm theo
     on_screen_text: nhắm một mắt
 - id: S02
-  title: Phép thử
-  purpose: Nhắm từng mắt thì thấy mũi, đổi mắt thì mũi đổi bên; mũi che 10–15% tầm nhìn mỗi mắt
+  title: Ba phép thử
+  purpose: Nhắm từng mắt thấy mũi đổi bên; mũi che 10–15%; mở hai mắt để ý thấy hai bóng mũi trong suốt — có ba lý do
   segments:
   - id: S02-01
     kind: voice
-    text: 'Thấy chưa? Một khối mờ màu da hiện ra ở mép tầm nhìn: đó là mũi bạn.'
-    visual: 'Góc nhìn một mắt: khối mũi mờ màu da hiện ở mép trái'
+    text: 'Thấy chưa? Một khối mờ màu da ở mép tầm nhìn: chính là mũi bạn.'
+    visual: 'Góc nhìn một mắt: khối mũi nhoè ở góc dưới trái'
     on_screen_text: khối mờ đó là mũi
     sfx:
     - pop
     source_ids:
     - SRC2
     - SRC1
-    est_duration_s: 3.8
+    est_duration_s: 3.4
   - id: S02-02
     kind: voice
-    text: 'Giờ đổi mắt: nhắm mắt kia lại, mũi nhảy sang phía bên kia.'
-    visual: 'Góc nhìn mắt kia: khối mũi chuyển sang mép phải'
+    text: Đổi mắt đi. Mũi nhảy sang phía bên kia.
+    visual: Khối mũi chuyển sang góc dưới phải
     on_screen_text: 'đổi mắt: mũi đổi bên'
     source_ids:
     - SRC1
     - SRC3
-    est_duration_s: 2.9
+    est_duration_s: 2.0
   - id: S02-03
     kind: voice
-    text: Mũi che khoảng mười tới mười lăm phần trăm tầm nhìn của mỗi mắt. Vậy sao bình thường nó biến mất?
+    text: Nó che khoảng mười tới mười lăm phần trăm tầm nhìn của mỗi mắt. To cỡ đó, sao bình thường lại biến mất?
     visual: Tầm nhìn một mắt hình quạt, phần bị mũi che tô cam
     on_screen_text: mũi che 10 đến 15% tầm nhìn
     source_ids:
     - SRC1
     - SRC3
-    est_duration_s: 4.7
+    est_duration_s: 5.1
+  - id: S02-04
+    kind: voice
+    text: 'Phép thử thứ hai: mở cả hai mắt, nhìn thẳng, để ý thật kỹ hai góc dưới.'
+    visual: Góc nhìn hai mắt, hai vòng nét đứt khoanh hai góc dưới
+    on_screen_text: để ý hai góc dưới
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S02-05
+    kind: silent
+    est_duration_s: 1.5
+    visual: Hai vòng nét đứt vẫn khoanh hai góc dưới; chừa thời gian cho người xem để ý
+    on_screen_text: để ý hai góc dưới
+  - id: S02-06
+    kind: voice
+    text: Có thể bạn sẽ thấy hai cái bóng mũi mờ, mỗi bên một cái, trong như thủy tinh.
+    visual: Hai bóng mũi rất mờ hiện ở hai góc dưới
+    on_screen_text: hai bóng mũi trong suốt
+    source_ids:
+    - SRC1
+    - SRC3
+    - SRC4
+    est_duration_s: 4.0
+  - id: S02-07
+    kind: voice
+    text: Vì sao lại thế? Có ba lý do, và lý do cuối cùng kỳ lạ nhất.
+    visual: Ba ô số 1, 2, 3; ô số 3 có dấu hỏi nhấp nháy
+    on_screen_text: '3 lý do: cái cuối kỳ lạ nhất'
+    est_duration_s: 3.6
 - id: S03
   title: 'Lý do 1: hai mắt ghép hình'
-  purpose: Mỗi mắt thấy mũi một chỗ; chỗ mắt này bị che thì mắt kia thấy, não ghép lại nên mũi trong suốt
+  purpose: Mũi đứng giữa hai mắt nên mỗi mắt thấy một chỗ — đó là hai bóng vừa thấy; ghép lại thì trong suốt; nhưng một mắt vẫn mờ nhạt nên còn lý do khác
   segments:
   - id: S03-01
     kind: voice
-    text: 'Lý do thứ nhất: mỗi mắt thấy mũi ở một chỗ khác nhau.'
+    text: 'Lý do thứ nhất nằm ở chính vị trí của mũi: nó đứng giữa hai mắt.'
     visual: Hai mắt nhìn từ trên xuống, mũi ở giữa, hai tầm nhìn hình quạt
-    on_screen_text: 1. mỗi mắt một chỗ
+    on_screen_text: 1. mũi đứng giữa hai mắt
     source_ids:
     - SRC1
-    est_duration_s: 2.9
+    est_duration_s: 3.6
   - id: S03-02
     kind: voice
-    text: Mắt phải thấy mũi bên trái, mắt trái thấy mũi bên phải. Chỗ mắt này bị che, mắt kia lại nhìn thấy rõ.
-    visual: Vùng bị mũi che của từng mắt tô cam; phần đó lại nằm trong tầm nhìn mắt kia
-    on_screen_text: mắt này bị che, mắt kia thấy
+    text: Mắt phải thấy mũi ở bên trái, mắt trái thấy mũi ở bên phải. Đó chính là hai cái bóng bạn vừa thấy.
+    visual: 'Góc nhìn hai mắt: bóng trái ghi ''mắt phải thấy'', bóng phải ghi ''mắt trái thấy'''
+    on_screen_text: hai bóng = hai mắt
     source_ids:
     - SRC1
     - SRC3
     est_duration_s: 5.1
   - id: S03-03
     kind: voice
-    text: Não ghép hai hình lại, và mũi trở nên trong suốt, như thể ta nhìn xuyên qua nó.
-    visual: Hai khung nhìn trái phải chập lại thành một, khối mũi mờ dần thành trong suốt
+    text: Chỗ mắt này bị mũi che, mắt kia lại nhìn thấy rõ phía sau.
+    visual: Vùng bị mũi che của từng mắt tô màu; phần đó nằm trong tầm nhìn mắt kia
+    on_screen_text: mắt này bị che, mắt kia thấy
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.2
+  - id: S03-04
+    kind: voice
+    text: Não ghép hai hình, giữ phần nhìn rõ, nên mũi gần như trong suốt.
+    visual: Hai khung nhìn chập thành một, mũi chỉ còn bóng mờ
     on_screen_text: 'ghép lại: mũi trong suốt'
     source_ids:
     - SRC1
     - SRC3
     - SRC4
-    est_duration_s: 4.0
+    est_duration_s: 3.2
+  - id: S03-05
+    kind: voice
+    text: Nhưng khi nhắm một mắt, chẳng còn gì để ghép, mũi vẫn mờ nhạt. Vậy còn lý do khác.
+    visual: Góc nhìn một mắt, khối mũi mờ nhạt, dấu hỏi
+    on_screen_text: 'một mắt: vẫn mờ nhạt?'
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 4.3
 - id: S04
   title: 'Lý do 2: quá gần, quá mờ'
-  purpose: Mũi gần hơn khoảng mắt nhìn rõ nên luôn nhoè ở rìa, không giống vật thật
+  purpose: Mũi gần hơn khoảng mắt nhìn rõ — như ngón tay sát mũi thì nhoè và tách đôi — nên não coi nó không phải vật cần để ý; lý do 3 còn lạ hơn
   segments:
   - id: S04-01
     kind: voice
-    text: 'Lý do thứ hai: mũi ở quá gần, gần hơn cả khoảng cách gần nhất mà mắt nhìn rõ được.'
-    visual: 'Mặt nghiêng: mắt, mũi sát mắt; vạch khoảng nhìn rõ gần nhất nằm xa hơn mũi'
+    text: 'Lý do thứ hai: mũi ở quá gần, gần hơn cả khoảng cách gần nhất mà mắt có thể nhìn rõ.'
+    visual: 'Mặt nghiêng: mũi sát mắt, vạch khoảng nhìn rõ gần nhất xa hơn'
     on_screen_text: 2. quá gần để nhìn rõ
     source_ids:
     - SRC3
     - SRC1
-    est_duration_s: 4.5
+    est_duration_s: 4.7
   - id: S04-02
     kind: voice
-    text: Nên nó chỉ là một khối nhoè ở rìa tầm nhìn, chẳng giống một vật thật ngoài kia.
-    visual: 'Góc nhìn: đồ vật ngoài kia sắc nét, khối mũi nhoè ở rìa'
+    text: 'Thử đưa một ngón tay lại sát mũi: nó nhoè đi, rồi tách làm hai.'
+    visual: 'Góc nhìn: ngón tay sát mũi nhoè, tách đôi'
+    on_screen_text: 'ngón tay sát mũi: nhoè, tách đôi'
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 3.4
+  - id: S04-03
+    kind: voice
+    text: Mũi lúc nào cũng nhoè như thế, chẳng giống một vật thật ngoài kia.
+    visual: 'Góc nhìn một mắt: đồ vật sắc nét, khối mũi nhoè ở rìa'
     on_screen_text: 'nhoè ở rìa: không giống vật'
     source_ids:
     - SRC3
     - SRC1
-    est_duration_s: 4.0
+    est_duration_s: 3.2
+  - id: S04-04
+    kind: voice
+    text: Nhưng lý do thứ ba mới làm các nhà khoa học tò mò nhất.
+    visual: Dấu hỏi lớn nhấp nháy, số 3
+    on_screen_text: 'lý do 3: lạ nhất'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.2
 - id: S05
-  title: 'Lý do 3: luôn y nguyên'
-  purpose: Mũi luôn ở đúng chỗ, dễ đoán; não đoán trước thế giới, gạt thứ dễ đoán như gọng kính, lấp như điểm mù
+  title: 'Lý do 3: não đoán trước thế giới'
+  purpose: Não đoán trước và bỏ qua điều đúng như đoán; mũi là thứ dễ đoán nhất nên bị gạt đi như gọng kính, lấp như điểm mù; não giấu cả mạch máu — bóng của chúng hiện khi khám mắt; nếu không giấu thì vết mờ suốt đời
   segments:
   - id: S05-01
     kind: voice
-    text: 'Lý do thứ ba: mũi lúc nào cũng ở đúng chỗ đó, chẳng bao giờ đổi.'
-    visual: Nhiều khung cảnh lướt qua, khối mũi luôn ở cùng một chỗ
-    on_screen_text: 3. luôn y nguyên
+    text: Mắt bạn không chép lại thế giới như máy ảnh. Não liên tục đoán trước bạn sắp thấy gì.
+    visual: Bộ não với bong bóng dự đoán có dấu tích
+    on_screen_text: não đoán trước bạn sắp thấy gì
     source_ids:
+    - SRC2
     - SRC1
-    est_duration_s: 3.6
+    est_duration_s: 4.3
   - id: S05-02
     kind: voice
-    text: Não không chép lại mọi thứ như máy ảnh. Nó đoán trước thế giới, và chỉ chú ý tới điều bất ngờ.
-    visual: Bộ não với bong bóng dự đoán; dấu chấm than sáng khi có vật lạ bay vào
-    on_screen_text: não đoán trước, chú ý điều lạ
+    text: Thứ gì đúng như đoán, nó bỏ qua. Chỉ điều bất ngờ mới được chú ý.
+    visual: Quả bóng bất ngờ bay qua phòng được khoanh sáng
+    on_screen_text: chỉ điều bất ngờ được chú ý
     source_ids:
     - SRC2
     - SRC1
-    est_duration_s: 4.9
+    est_duration_s: 3.6
   - id: S05-03
     kind: voice
-    text: Mũi thì quá dễ đoán, nên bị gạt sang một bên, giống gọng kính với người đeo kính lâu ngày.
-    visual: Bạn nhỏ đeo kính; gọng kính mờ đi
-    on_screen_text: 'dễ đoán: bị gạt đi'
+    text: Mà mũi thì luôn ở đúng chỗ đó, từ ngày bạn chào đời. Không có gì dễ đoán hơn.
+    visual: Căn phòng trượt qua lại, khối mũi vẫn đứng yên một chỗ
+    on_screen_text: 'mũi: dễ đoán nhất'
     source_ids:
     - SRC1
-    - SRC3
-    est_duration_s: 4.5
+    est_duration_s: 4.3
   - id: S05-04
     kind: voice
-    text: Nhờ vậy, sự chú ý dành hết cho thế giới ngoài kia, chứ không vướng vào chính khuôn mặt mình.
-    visual: 'Góc nhìn: quả bóng bay tới được khoanh sáng, chỗ mũi mờ đi'
-    on_screen_text: chú ý cho thế giới ngoài kia
+    text: Nên não gạt nó sang một bên, giống gọng kính với người đeo kính lâu ngày.
+    visual: Bạn nhỏ đeo kính; gọng kính mờ dần
+    on_screen_text: bị gạt đi như gọng kính
     source_ids:
-    - SRC2
+    - SRC1
     - SRC3
-    est_duration_s: 4.5
+    est_duration_s: 3.6
   - id: S05-05
     kind: voice
-    text: Giống cách não lấp điểm mù, nó lặng lẽ thay chỗ đó bằng những gì xung quanh.
-    visual: Chỗ mũi trong góc nhìn được lấp bằng nền phía sau
-    on_screen_text: lấp bằng cảnh xung quanh
+    text: Rồi lặng lẽ lấp chỗ đó bằng cảnh phía sau, như cách nó vẫn lấp điểm mù trong mắt bạn.
+    visual: Khối mũi mờ dần, lộ căn phòng phía sau
+    on_screen_text: lấp bằng cảnh phía sau
     source_ids:
     - SRC2
     - SRC1
-    est_duration_s: 3.8
+    est_duration_s: 4.5
   - id: S05-06
     kind: voice
-    text: Não còn giấu cả những mạch máu nằm ngay trước lớp tế bào bắt sáng trong mắt bạn.
-    visual: 'Mặt cắt mắt: mạch máu đỏ nằm trước lớp tế bào bắt sáng, mờ dần'
+    text: Não còn giấu cả những mạch máu nằm ngay trước lớp tế bào bắt sáng trong mắt.
+    visual: 'Mặt cắt mắt: mạch máu nằm trước lớp tế bào bắt sáng, mờ dần'
     on_screen_text: giấu cả mạch máu trong mắt
     source_ids:
     - SRC2
+    est_duration_s: 3.8
+  - id: S05-07
+    kind: voice
+    text: Lúc khám mắt, đèn chiếu lệch làm bóng của chúng hiện ra, thành những đường ngoằn ngoèo tối.
+    visual: Ánh đèn khám mắt; những đường ngoằn ngoèo tối như rễ cây hiện ra rồi mờ
+    on_screen_text: 'khám mắt: bóng mạch máu hiện ra'
+    source_ids:
+    - SRC2
     est_duration_s: 4.0
+  - id: S05-08
+    kind: voice
+    text: Nếu không giấu, bạn sẽ thấy một vết mờ to giữa mọi khung cảnh, suốt đời.
+    visual: Góc nhìn có vết mờ màu da đặc chắn giữa phía dưới
+    on_screen_text: 'không giấu: vết mờ suốt đời'
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.6
 - id: S06
   title: Kết
-  purpose: 'Mũi không bị xoá hẳn: chú ý là thấy; mời bình luận, theo dõi'
+  purpose: 'Mũi không bị xoá hẳn: chú ý là thấy — trả lời hứa ở đầu; mời bình luận, theo dõi'
   segments:
   - id: S06-01
     kind: voice
-    text: Nhưng mũi không bị xóa hẳn. Chỉ cần bạn chú ý, như lúc này, nó lại hiện ra.
-    visual: Khối mũi hiện lại mờ mờ trong góc nhìn hai mắt
+    text: Nhưng mũi chưa bao giờ bị xóa hẳn. Chỉ cần bạn chú ý, nó lại hiện ra.
+    visual: Hai bóng mũi mờ hiện lại trong góc nhìn hai mắt
     on_screen_text: chú ý là thấy
     source_ids:
     - SRC1
     - SRC2
-    est_duration_s: 4.0
+    est_duration_s: 3.8
   - id: S06-02
     kind: voice
-    text: Xin lỗi nhé, giờ bạn sẽ để ý tới mũi mình thêm một lúc đấy!
-    visual: Khỉ cười; mũi nhấp nháy trong góc nhìn
-    on_screen_text: xin lỗi nhé!
+    text: 'Như lúc này đây. Khỉ đã hứa rồi mà: giờ bạn sẽ thấy mũi mình thêm một lúc đấy!'
+    visual: Khỉ cười; hai bóng mũi nhấp nháy
+    on_screen_text: Khỉ đã hứa rồi!
     sfx:
     - pop
-    est_duration_s: 3.4
+    est_duration_s: 4.3
   - id: S06-03
     kind: voice
-    text: Bạn còn biết bộ phận nào não hay giấu đi nữa không? Bình luận cho Khỉ biết nhé!
+    text: Bạn còn biết thứ gì não hay giấu đi nữa không? Bình luận cho Khỉ biết nhé!
     visual: Bong bóng bình luận, Khỉ vui
     on_screen_text: não còn giấu gì nữa?
     sfx:
     - pop
-    est_duration_s: 4.0
+    est_duration_s: 3.8
   - id: S06-04
     kind: voice
     text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!

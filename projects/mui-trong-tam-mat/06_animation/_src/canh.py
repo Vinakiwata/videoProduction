@@ -286,3 +286,31 @@ MOTION = {
     "A-POV-TROI": [B("world", 0, 70, 2.4)], "A-POV-LAP": [T("nose", 0.0, 2.4)], "A-POV-BONG": [B("ball", 60, 140, 2.0)],
     "A-POV-MO": [T("nose", 0.3, 1.4)], "A-NHAM-MAT": [B("kid", 6, 0, 1.4)], "A-KINH": [T("glasses", 0.1, 2.4), B("kid", 4, 0, 1.6)],
 }
+
+
+# ---------- ngón tay sát mũi: nhoè, tách đôi ----------
+def finger(cx, op, gid):
+    return (f'<defs><linearGradient id="{gid}" x1="0" x2="1"><stop offset="0" stop-color="{SKIN}" stop-opacity="0"/>'
+            f'<stop offset="0.3" stop-color="{SKIN}" stop-opacity="{op}"/><stop offset="0.7" stop-color="{SKIN}" stop-opacity="{op}"/>'
+            f'<stop offset="1" stop-color="{SKIN}" stop-opacity="0"/></linearGradient></defs>'
+            f'<rect x="{cx - 70}" y="380" width="140" height="640" rx="70" fill="url(#{gid})"/>'
+            f'<ellipse cx="{cx}" cy="420" rx="40" ry="30" fill="{W}" fill-opacity="{op * 0.25:.2f}"/>')
+
+
+def ngon_tay():
+    return svg(VB, g("world", room()), g("noses", nose_blob("L", 0.45, "g") + nose_blob("R", 0.45, "g")),
+               g("fingerL", finger(200, 0.78, "fa")), g("fingerR", finger(290, 0.78, "fb")))
+
+
+# ---------- nếu não không giấu: vết mờ đặc giữa khung ----------
+def pov_chan():
+    blob = (f'<defs><radialGradient id="ch"><stop offset="0" stop-color="{SKIN}"/><stop offset="0.6" stop-color="{SKIN}" stop-opacity="0.95"/>'
+            f'<stop offset="1" stop-color="{SKIN}" stop-opacity="0"/></radialGradient></defs>'
+            f'<ellipse cx="270" cy="900" rx="330" ry="420" fill="url(#ch)"/>')
+    return svg(VB, g("world", room()), g("nose", nose_blob("L", 1.0, "c") + nose_blob("R", 1.0, "c") + blob))
+
+
+S.update({"A-NGON-TAY": ngon_tay(), "A-POV-CHAN": pov_chan()})
+LAYERS.update({"A-NGON-TAY": ["world", "noses", "fingerL", "fingerR"], "A-POV-CHAN": ["world", "nose"]})
+MOTION.update({"A-NGON-TAY": [B("fingerL", 0, 16, 1.2), B("fingerR", 0, 16, 1.2), B("world", 4, 6, 2.4)],
+               "A-POV-CHAN": [B("world", 6, 10, 2.4), T("nose", 0.8, 1.2)]})

@@ -1,5 +1,7 @@
 # Nghiên cứu — Mũi bạn luôn trong tầm mắt, nhưng bạn không thấy nó
 
+Bản làm lại theo yêu cầu chủ dự án (3/12/2026): chi tiết hơn, gây tò mò — thêm hai phép thử, bóng mạch máu khi khám mắt, câu nhử giữa các lý do.
+
 Tra ngày 3/12/2026. Mỗi khẳng định → nguồn → ý trong nguồn (diễn đạt lại).
 
 | Khẳng định trong kịch bản | Đoạn | Nguồn | Ý trong nguồn |
@@ -17,8 +19,13 @@ Tra ngày 3/12/2026. Mỗi khẳng định → nguồn → ý trong nguồn (di�
 | Giống cách não lấp điểm mù | S05-05 | SRC2 | Live Science: ở điểm mù, não lấp chỗ trống bằng manh mối từ xung quanh |
 | Não giấu cả mạch máu nằm trước lớp tế bào bắt sáng | S05-06 | SRC2 | Mạch máu nằm trước tế bào cảm quang thường bị não triệt đi; chỉ thấy được (thành vệt tối) khi khám mắt |
 | Không bị xoá hẳn: chú ý là thấy | S06-01 | SRC1, SRC2 | Bài tổng quan: sự ẩn đi là chọn lọc của chú ý, không phải xoá hoàn toàn; Live Science: tập trung vào mũi thì nhận ra nó |
+| Mở hai mắt và để ý kỹ có thể thấy hai bóng mũi mờ, trong suốt, mỗi bên một cái — chính là hình mũi của từng mắt | S02-04 → S02-06, S03-02 | SRC1, SRC3, SRC4 | Mũi nằm ở vị trí khác nhau trong mỗi mắt và là vật cản trong suốt; chú ý vào thì thấy được (SRC1). IFLScience: vật cản trông trong suốt vì mắt kia thấy phía sau. Scientific American: mũi là thứ nửa trong suốt. Lời đọc dùng "có thể bạn sẽ thấy" vì không phải ai cũng nhận ra ngay |
+| Ngón tay sát mũi thì nhoè và tách đôi | S04-02 | SRC3, SRC1 | Vật trong khoảng lấy nét tối thiểu thì nhoè (SRC3); vật rất gần rơi vào hai vị trí khác nhau trên hai mắt — không tương ứng hai mắt — nên thấy thành hai (SRC1). Người xem tự kiểm được ngay |
+| Lúc khám mắt, đèn chiếu lệch làm bóng mạch máu hiện ra thành đường ngoằn ngoèo tối | S05-07 | SRC2 | Live Science: mạch máu trước tế bào cảm quang bình thường bị não triệt đi, nhưng có thể thấy thành những vệt tối ngoằn ngoèo khi khám mắt vì chúng đổ bóng |
+| Nếu không giấu, sẽ thấy một vết mờ giữa mọi khung cảnh suốt đời | S05-08 | SRC2, SRC3 | Bỏ qua thứ không đổi giúp dành tài nguyên cho thế giới bên ngoài; Webster: chú ý tới mũi sẽ là bất lợi lớn |
 
 ## Đã cân nhắc và bỏ
+
 - Không nêu khoảng nhìn rõ gần nhất bằng số (khác nhau nhiều theo tuổi).
 - Không dùng thuật ngữ "xử lý dự đoán", "cạnh tranh hai mắt" trong lời đọc.
 - Bỏ ý "mũi giúp ta tiến hoá" của các trang tổng hợp: không có nguồn bình duyệt.
