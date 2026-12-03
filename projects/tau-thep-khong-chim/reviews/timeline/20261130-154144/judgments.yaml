@@ -1,0 +1,30 @@
+TML-C03:
+  verdict: pass
+  evidence: 'Đối chiếu cue với giọng thật (đầu đoạn trong timeline, mốc phụ đề ngắt theo lặng thật). Không cue nào vào muộn quá 0,5 giây so với từ khoá:
+
+    - 0 s ảnh bìa + whoosh; 1,00 s lời ''Thả một cây đinh thép'' bắt đầu, đinh rơi + bubble trong câu.
+
+    - 3,93 s tàu trượt vào, ''hơn 200.000 tấn'' bật trong cue ''nặng hơn hai trăm nghìn tấn''; lưới 500 máy bay + Khỉ ngạc nhiên trong cue ''bằng năm trăm chiếc máy bay… lại nổi bồng bềnh''.
+
+    - 11,5 s ''bí mật bên trong thân tàu''; ổ khoá Titanic + ''Titanic?'' trong cue ''số phận của Titanic''.
+
+    - 16,7 s áp suất; 20,5 s ''đáy tàu sâu 16 m'', ''16 tấn mỗi m²'' bật trong cue ''mười sáu tấn''; 25,1 s mũi tên trên/dưới, ''= lực đẩy'' trong cue ''Đó là lực đẩy.''.
+
+    - 30,3 s cân Ác-si-mét; 35,9 s tàu chìm dần → hai lực bằng nhau.
+
+    - 42,9 s khối nước, ''195.000 m³''; 47,4 s lưới bể; 49,8 s khối thép, rơi trong cue ''nên chìm''; 55,9 s khoang không khí; 61,5 s câu chốt + Khỉ thích lắm.
+
+    - 65,2 s thuyền quan tài; 71,3 s vạch tải trọng, nước dâng trong cue ''Nước chạm vạch là phải dừng''; 77,4 s sức nổi dự trữ.
+
+    - 82,2 s khoang ngập; 87,5 s vách + khay đá trong cue ''giống khay đá''; 92,3 s khoang mũi; 97,2 s thuyền mành; 101 s 16 khoang → chúi trong cue ''Tảng băng làm thủng''; 106,3 s nước tràn vách, khay nghiêng trong cue ''như khay đá bị nghiêng''; 113,3 s công ước.
+
+    - 119,3 s giấy bạc chìm → thuyền + đồng xu; 125,1 s bình luận + Khỉ vui; 129,7 s màn kết + CTA.'
+  fix: ''
+TML-C05:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh): không có gì cần giảm âm hay ghi giấy phép.'
+TML-C07:
+  verdict: pass
+  evidence: 'breath_s: giữa câu liền mạch 0,6 s; 0,9 s sau các ý lớn S01-03 (bí mật + Titanic), S02-05 (tàu nổi), S03-05 (câu chốt), S04-03 (sức nổi dự trữ), S05-07 (công ước); 0,7 s trước câu kêu gọi; đuôi sau CTA 1,0 s. Phụ đề 123 cue, cắt đúng nhịp ngừng thật. Không ngắt giữa cụm: thêm vào luật ''nhiều lớp nước'', ''cạnh hai mươi'', ''gọi là'', ''nhiều khoang'', ''khoang kín nước'', ''số phận của'', ''gần một'' (test mới test_split_lines_ship_compartment_phrases, 21 test timeline xanh). Tổng 133,7 s (4010 khung @ 30 fps) — giọng 116,0 s + nhịp thở + ảnh bìa + đuôi; dưới giới hạn 180 s của Shorts/Reels, trong ±25% đích 110 s của brief.'
+  fix: ''

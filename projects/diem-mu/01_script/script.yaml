@@ -1,0 +1,287 @@
+meta:
+  title: Mắt bạn có một lỗ thủng, và não đang giấu nó đi
+  language: vi
+  target_duration_s: 110
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 110 giây, người xem giải thích lại được vì sao mỗi mắt có một điểm mù: dây thần kinh của võng mạc nằm phía trước lớp tế bào bắt sáng, khoảng một triệu sợi gom lại chui ra sau mắt qua đĩa thị rộng chừng 1,5 mm, nơi không có tế bào bắt sáng; biết điểm mù không nhỏ (che gần chín Mặt Trăng tròn); biết vì sao ta không nhận ra — hai mắt che cho nhau và não tự tô vào bằng màu, đường nét xung quanh; tự tìm thấy điểm mù của mình bằng phép thử ngay trên màn hình; biết Mariotte phát hiện nó những năm 1660 và bạch tuộc không có điểm mù — rồi bình luận và bấm Theo dõi kênh.'
+  pronunciation:
+    Mariotte: ma ri ốt
+sources:
+- id: SRC1
+  title: 'Britannica - Blind spot: there are no photoreceptors (rods or cones) in the optic disk, so no image is detected there'
+  url: https://www.britannica.com/science/blind-spot
+  accessed: '2026-12-03'
+- id: SRC2
+  title: 'Britannica - Optic nerve: carries impulses from more than one million retinal ganglion cells; begins at the optic disk, 1.5 mm in diameter'
+  url: https://www.britannica.com/EBchecked/topic/430325/optic-nerve
+  accessed: '2026-12-03'
+- id: SRC3
+  title: 'National Geographic (Ed Yong, 2009) - Living optic fibres bypass the retina''s incompetent design: nerves lie in front of the sensors, the optic nerve passes through a hole in the retina; octopus wiring connects from behind, no blind spot'
+  url: https://www.nationalgeographic.com/science/article/living-optic-fibres-bypass-the-retinas-incompetent-design
+  accessed: '2026-12-03'
+- id: SRC4
+  title: 'Wikipedia - Blind spot (vision): about 12–15° temporal, 7.5° high and 5.5° wide; the brain interpolates from surrounding detail and the other eye; Mariotte presented it to the court of Louis XIV; cephalopods have none'
+  url: https://en.wikipedia.org/wiki/Blind_spot_(vision)
+  accessed: '2026-12-03'
+- id: SRC5
+  title: 'Scientific American - Mind the Gap: the brain fills in the blind spot with surrounding colour and completes lines; the blind spot is almost the size of nine full moons'
+  url: https://www.scientificamerican.com/article/mind-the-gap/
+  accessed: '2026-12-03'
+- id: SRC6
+  title: 'The Ophthalmologist - Visualizing the blind spot: first described by Edme Mariotte in the 1660s; an absolute scotoma in each eye''s field, yet no defect in the binocular field'
+  url: https://theophthalmologist.com/subspecialties/visualizing-the-blind-spot
+  accessed: '2026-12-03'
+- id: SRC7
+  title: 'Linda Hall Library - Scientist of the Day: Edmé Mariotte attached two paper spots to a wall, covered one eye, backed away, and one spot disappeared'
+  url: https://lindahall.org/about/news/scientist-of-the-day/edme-mariotte
+  accessed: '2026-12-03'
+- id: SRC8
+  title: 'Wikipedia - Optic disc: the optic disc carries 1–1.2 million nerve fibres from the eye toward the brain; no rods or cones overlie it'
+  url: https://en.wikipedia.org/wiki/Optic_disc
+  accessed: '2026-12-03'
+- id: SRC9
+  title: Hanke & Kelber (2020), The Eye of the Common Octopus, Frontiers in Physiology 10:1637 - the octopus retina is everted rather than inverted
+  url: https://www.frontiersin.org/articles/10.3389/fphys.2019.01637/full
+  accessed: '2026-12-03'
+scenes:
+- id: S01
+  title: Móc
+  purpose: Mỗi mắt có một chỗ không nhìn thấy gì, nhưng não giấu nó đi
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: con mắt lớn, giữa võng mạc có một lỗ đen; chữ MẮT BẠN CÓ MỘT LỖ THỦNG; Khỉ thắc mắc'
+    on_screen_text: MẮT BẠN CÓ MỘT LỖ THỦNG?
+  - id: S01-01
+    kind: voice
+    text: Ngay lúc này, trong mỗi mắt bạn có một chỗ hoàn toàn không nhìn thấy gì.
+    visual: Bạn nhỏ trong phòng nhìn thẳng ra; vòng tròn soi vào con mắt
+    on_screen_text: mỗi mắt có một chỗ mù
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 3.6
+  - id: S01-02
+    kind: voice
+    text: Nó không hề nhỏ, vậy mà cả đời bạn chưa từng thấy một lỗ đen nào trước mắt.
+    visual: 'Khung cảnh bạn nhỏ nhìn: phòng đầy đủ, không có lỗ đen nào'
+    on_screen_text: nhưng bạn chưa từng thấy
+    source_ids:
+    - SRC5
+    est_duration_s: 4.1
+  - id: S01-03
+    kind: voice
+    text: Vì bộ não đang lặng lẽ giấu nó đi. Lát nữa, bạn sẽ tự tìm thấy nó ngay trên màn hình này.
+    visual: Một mảng tối trong khung nhìn được cọ tô kín lại
+    on_screen_text: não đang giấu nó
+    source_ids:
+    - SRC5
+    est_duration_s: 5.0
+- id: S02
+  title: Vì sao có lỗ
+  purpose: Dây thần kinh nằm phía trước võng mạc nên phải chui ra qua một chỗ không có tế bào bắt sáng
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Đáy mắt được lót một lớp màng gọi là võng mạc, phủ dày tế bào bắt sáng.
+    visual: Mặt cắt con mắt; lớp võng mạc ở đáy sáng lên với hàng tế bào nhỏ
+    on_screen_text: 'võng mạc: lớp bắt sáng'
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 3.9
+  - id: S02-02
+    kind: voice
+    text: Lạ là dây thần kinh của chúng lại nằm phía trước, chắn giữa ánh sáng và tế bào.
+    visual: 'Phóng to võng mạc: tia sáng đi qua lớp dây thần kinh rồi mới tới tế bào'
+    on_screen_text: dây thần kinh nằm phía trước
+    source_ids:
+    - SRC3
+    est_duration_s: 4.1
+  - id: S02-03
+    kind: voice
+    text: Khoảng một triệu sợi dây ấy gom lại thành một bó, rồi chui xuyên qua võng mạc để ra sau mắt, đi lên não.
+    visual: Các sợi dây chạy gom về một điểm rồi chui ra sau thành dây thần kinh thị giác
+    on_screen_text: 1 triệu sợi chui ra sau
+    source_ids:
+    - SRC2
+    - SRC8
+    est_duration_s: 5.4
+  - id: S02-04
+    kind: voice
+    text: Chỗ chui ra rộng chừng một phẩy năm mi li mét, và không có một tế bào bắt sáng nào. Đó là điểm mù.
+    visual: Chỗ dây chui ra được khoanh lại, không có tế bào; nhãn điểm mù
+    on_screen_text: 'điểm mù: 1,5 mm'
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 5.4
+  - id: S02-05
+    kind: voice
+    text: Giống như một chiếc máy ảnh đi dây điện phía trước cảm biến, rồi khoét một lỗ để luồn dây ra sau.
+    visual: 'Máy ảnh nhìn trong: dây điện đi trước cảm biến rồi luồn qua lỗ'
+    on_screen_text: như dây đi trước cảm biến
+    source_ids:
+    - SRC3
+    est_duration_s: 5.0
+- id: S03
+  title: To cỡ nào, sao không thấy
+  purpose: Điểm mù đủ che gần chín Mặt Trăng; hai mắt che cho nhau và não tô vào
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhìn lên bầu trời, vùng mù ấy đủ rộng để che gần chín Mặt Trăng tròn.
+    visual: Bầu trời đêm, một vùng mù che gần chín Mặt Trăng
+    on_screen_text: che gần 9 Mặt Trăng
+    source_ids:
+    - SRC5
+    est_duration_s: 3.6
+  - id: S03-02
+    kind: voice
+    text: Vậy sao ta không thấy? Thứ nhất, hai mắt che cho nhau.
+    visual: Hai con mắt nhìn ra, hai vùng nhìn chồng lên nhau
+    on_screen_text: 1. hai mắt che cho nhau
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 2.7
+  - id: S03-03
+    kind: voice
+    text: Điểm mù của mắt trái lệch về bên trái, của mắt phải lệch về bên phải. Chỗ mắt này không thấy, mắt kia vẫn thấy.
+    visual: Hai điểm mù ở hai bên; vùng của mắt kia phủ lên chỗ mù
+    on_screen_text: chỗ này mù, mắt kia thấy
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 5.6
+  - id: S03-04
+    kind: voice
+    text: Thứ hai, kể cả khi nhắm một mắt, não vẫn tô kín chỗ trống bằng màu và đường nét xung quanh.
+    visual: Chỗ trống trong khung nhìn được tô kín bằng màu nền
+    on_screen_text: 2. não tô vào
+    source_ids:
+    - SRC5
+    - SRC4
+    est_duration_s: 4.7
+  - id: S03-05
+    kind: voice
+    text: Một đường thẳng đi qua điểm mù vẫn được nối liền, như chưa từng bị đứt.
+    visual: Đường thẳng bị đứt ở điểm mù được nối liền lại
+    on_screen_text: đường thẳng vẫn liền
+    source_ids:
+    - SRC5
+    est_duration_s: 3.6
+- id: S04
+  title: Thử ngay
+  purpose: Người xem tự tìm thấy điểm mù của mình trên màn hình
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Giờ thử nhé. Nhắm mắt trái lại. Dùng mắt phải nhìn chằm chằm vào dấu cộng.
+    visual: 'Màn thử: dấu cộng bên trái, chấm tròn bên phải trên nền trắng'
+    on_screen_text: nhắm mắt trái, nhìn dấu +
+    sfx:
+    - pop
+    source_ids:
+    - SRC4
+    est_duration_s: 3.6
+  - id: S04-02
+    kind: voice
+    text: Rồi từ từ đưa điện thoại lại gần mặt, đừng rời mắt khỏi dấu cộng.
+    visual: Màn thử giữ nguyên; mũi tên nhỏ gợi ý đưa lại gần
+    on_screen_text: đưa điện thoại lại gần
+    source_ids:
+    - SRC4
+    est_duration_s: 3.4
+  - id: S04-03
+    kind: silent
+    est_duration_s: 3.0
+    visual: Màn thử giữ nguyên để người xem làm
+    on_screen_text: ''
+  - id: S04-04
+    kind: voice
+    text: Thấy chưa? Ở một khoảng cách nào đó, chấm tròn bên phải biến mất.
+    visual: Màn thử; chấm tròn mờ dần rồi biến mất
+    on_screen_text: chấm tròn biến mất!
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.2
+  - id: S04-05
+    kind: voice
+    text: Và chỗ đó không thành lỗ đen, mà thành đúng màu nền. Đó là não đang tô vào.
+    visual: Chỗ chấm tròn được tô bằng màu nền
+    on_screen_text: não tô bằng màu nền
+    source_ids:
+    - SRC5
+    est_duration_s: 4.1
+- id: S05
+  title: Mariotte và bạch tuộc
+  purpose: Điểm mù giấu kỹ tới những năm 1660 mới được phát hiện; bạch tuộc không có điểm mù
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Điểm mù giấu kỹ đến mức mãi tới những năm một nghìn sáu trăm sáu mươi, nhà khoa học Pháp Mariotte mới phát hiện ra.
+    visual: Căn phòng xưa có nến và giấy bút; năm 1660
+    on_screen_text: Mariotte, những năm 1660
+    source_ids:
+    - SRC6
+    - SRC4
+    est_duration_s: 5.6
+  - id: S05-02
+    kind: voice
+    text: Ông dán hai mẩu giấy lên tường, nhắm một mắt, lùi dần ra xa, và một mẩu giấy biến mất.
+    visual: Bức tường có hai mẩu giấy tròn, một mẩu biến mất
+    on_screen_text: hai mẩu giấy trên tường
+    source_ids:
+    - SRC7
+    est_duration_s: 4.5
+  - id: S05-03
+    kind: voice
+    text: Ông còn mang thí nghiệm ấy trình diễn trước triều đình vua Pháp.
+    visual: Phòng lớn kiểu cung điện, rèm và đèn chùm, hai mẩu giấy trên tường
+    on_screen_text: trình diễn trước triều đình
+    source_ids:
+    - SRC4
+    est_duration_s: 3.0
+  - id: S05-04
+    kind: voice
+    text: Còn bạch tuộc thì sao? Mắt chúng nối dây thần kinh từ phía sau, nên không có điểm mù.
+    visual: Bạch tuộc dưới biển; mặt cắt mắt bạch tuộc với dây đi phía sau, không có lỗ
+    on_screen_text: 'bạch tuộc: không điểm mù'
+    source_ids:
+    - SRC3
+    - SRC9
+    est_duration_s: 4.3
+- id: S06
+  title: Kết
+  purpose: Chốt ý, mời bình luận, kêu gọi theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Vậy thứ bạn thấy không hẳn là thế giới, mà là bức tranh não vẽ lại, kể cả những chỗ mắt không nhìn thấy.
+    visual: Bạn nhỏ nhìn ra cửa sổ; khung cảnh như một bức tranh đang được vẽ
+    on_screen_text: bức tranh não vẽ lại
+    source_ids:
+    - SRC5
+    est_duration_s: 5.4
+  - id: S06-02
+    kind: voice
+    text: Chấm tròn có biến mất với bạn không? Bình luận cho Khỉ biết nhé!
+    visual: Bong bóng bình luận, Khỉ vui
+    on_screen_text: chấm có biến mất không?
+    sfx:
+    - pop
+    est_duration_s: 3.2
+  - id: S06-03
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.4

@@ -1,0 +1,1439 @@
+meta:
+  title: Hành tinh chạy 24 km/giây, sao tên lửa vẫn bắn trúng?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật (kind scene) — hệ Mặt Trời nhìn từ trên có hành tinh quay thật, sơ đồ quỹ đạo cố định, bệ phóng tên lửa, trong xe khách, sân bóng, ăng ten chảo lúc chiều, bề mặt Sao Hỏa — bằng màu tự nhiên; người chỉ vẽ trong cảnh, kiểu hoạt hình dễ thương (mắt có đốm sáng, má hồng); đường bay, góc, số bí mật, thanh tốc độ, chữ, nút dùng bảng màu Khỉ Khám Phá; lớp phủ trùng toạ độ cảnh 540×960; khung giải thích nền xanh đậm #0B3D91, sơ đồ to kín khung; mọi chữ trên tấm nền xanh đậm; không ảnh thật, không logo NASA; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: vũ trụ xanh đen có sao; Sao Hỏa lớn màu cam lao sang phải có vệt tốc độ trắng phía sau và vòng bia ngắm vàng trên mặt; tên lửa trắng sọc cam
+    bay lên từ dưới trái theo đường chấm cong tới Sao Hỏa; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''24 KM/GIÂY'' vàng, ''SAO TÊN LỬA'' trắng, ''VẪN BẮN TRÚNG?'' trắng'
+  colors: &id001
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#B4B4BC'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-HE-MAT-TROI
+  kind: scene
+  description: 'Hệ Mặt Trời nhìn từ trên, khung dọc: nền vũ trụ xanh đen có sao nhấp nháy; Mặt Trời vàng cam ở giữa có quầng sáng; hai quỹ đạo tròn mảnh (Trái Đất trong, Sao Hỏa ngoài);
+    Trái Đất xanh và Sao Hỏa cam quay quanh Mặt Trời ngược chiều kim đồng hồ — Trái Đất quay nhanh hơn (lớp xoay quanh tâm Mặt Trời)'
+  colors: *id001
+- id: A-HE-HOHMANN
+  kind: scene
+  description: 'Như A-HE-MAT-TROI nhưng đứng yên để làm nền sơ đồ: Mặt Trời ở giữa, hai quỹ đạo, Trái Đất đứng ở bên trái quỹ đạo trong; sao nhấp nháy, quầng Mặt Trời nhấp nháy'
+  colors: *id001
+- id: A-BE-PHONG
+  kind: scene
+  description: 'Bệ phóng lúc bình minh: trời xanh chuyển vàng cam ở chân trời, biển xa, tháp phóng thép xám, tên lửa trắng sọc cam đứng thẳng, hơi lạnh trắng bốc quanh chân (lớp mây
+    khói dập dềnh), mây trôi'
+  colors: *id001
+- id: A-XE-KHACH
+  kind: scene
+  description: 'Trong xe khách nhìn ngang: thành xe xanh, hai hàng ghế, cửa sổ lớn thấy cây xanh và cột điện lùi nhanh (lớp trôi ngang liên tục, bị cắt trong khung cửa); hai bạn nhỏ
+    hoạt hình (áo cam tóc hai búi, áo xanh lá tóc ngắn) ngồi đối diện ném quả bóng cho nhau (lớp bóng nảy qua lại)'
+  colors: *id001
+- id: A-SAN-BONG
+  kind: scene
+  description: 'Sân bóng cỏ sọc xanh nhìn chéo: bạn nhỏ áo cam bên trái vừa chuyền bóng; bạn nhỏ áo xanh bên phải đang chạy (lớp dập dềnh); quả bóng trắng bay theo đường cong nét đứt
+    tới dấu X vàng ở khoảng trống phía trước bạn đang chạy (chấm chạy dọc đường)'
+  colors: *id001
+- id: A-ANG-TEN
+  kind: scene
+  description: Ba ăng ten chảo khổng lồ màu trắng xám trên đồi lúc chiều, trời cam tím; sóng tín hiệu trắng đi lên trời từ ăng ten lớn nhất (gợn sóng chạy dọc đường)
+  colors: *id001
+- id: A-SAO-HOA-MAT
+  kind: scene
+  description: 'Bề mặt Sao Hỏa: trời vàng cát nhạt, mặt đất cam nâu có đá; một hố lớn tròn ở giữa có vành nhô lên; tàu tự hành sáu bánh giản lược (thân trắng, cột camera) đứng bên trái
+    vành hố; Mặt Trời nhỏ mờ; bụi bay nhẹ (lớp dập dềnh)'
+  colors: *id001
+- id: A-SO-SANH-9-PHUT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất lớn xanh có mây trắng ở giữa; Sao Hỏa nhỏ cam có vệt tốc độ lướt ngang qua trước mặt Trái Đất từ trái sang phải (lớp trôi ngang
+    lặp); đồng hồ nhỏ vàng góc trên phải'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-SO-1
+  kind: icon
+  description: Huy hiệu tròn vàng viền trắng, số 1 màu xanh đậm ở giữa
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-SO-2
+  kind: icon
+  description: Huy hiệu tròn vàng viền trắng, số 2 màu xanh đậm ở giữa
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-SO-3
+  kind: icon
+  description: Huy hiệu tròn vàng viền trắng, số 3 màu xanh đậm ở giữa
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-THANH-TOC-DO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): Trái Đất xanh có mũi tên chạy ở trên; thanh dài xanh dương (Trái Đất 30 km/giây) nối tiếp một đoạn ngắn cam (+3 km/giây) nhấp nháy; tàu trắng
+    nhỏ phía trên đoạn cam, lửa vàng ở đuôi'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-DUONG-ELIP
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ sơ đồ quỹ đạo 540×960: nửa elip vàng nét liền từ Trái Đất (trái) vòng xuống dưới tới quỹ đạo Sao Hỏa (phải); chấm tàu trắng chạy dọc đường'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DUONG-THANG-GACH
+  kind: diagram
+  description: 'Lớp phủ: đường thẳng nét đứt trắng từ Trái Đất tới chỗ hẹn bên phải, có dấu gạch chéo cam lớn ở giữa'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-SAO-HOA-NAY
+  kind: diagram
+  description: 'Lớp phủ: Sao Hỏa cam nằm trên quỹ đạo ngoài ở phía dưới bên trái (chỗ lúc phóng, đi trước Trái Đất 45°), viền vàng nhấp nháy'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DAU-X
+  kind: diagram
+  description: 'Lớp phủ: dấu X cam lớn đè lên chỗ Sao Hỏa đang đứng lúc phóng'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NGAM-TRUOC
+  kind: diagram
+  description: 'Lớp phủ: bóng mờ Sao Hỏa nét đứt ở chỗ hẹn bên phải (chỗ nó sẽ tới), vòng bia vàng nhấp nháy, mũi tên cong nét đứt trắng chỉ Sao Hỏa sẽ chạy từ chỗ cũ tới chỗ hẹn'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LUC-HUT
+  kind: diagram
+  description: 'Lớp phủ: bốn mũi tên trắng ngắn từ các điểm trên nửa elip chỉ vào Mặt Trời (lực hút), nhấp nháy'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-GOC-45
+  kind: diagram
+  description: 'Lớp phủ: hai tia trắng từ tâm Mặt Trời tới Trái Đất và tới Sao Hỏa lúc phóng, cung tròn vàng giữa hai tia (góc 45°)'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-TIN-HIEU
+  kind: diagram
+  description: 'Lớp phủ: tàu trắng ở giữa nửa elip, gợn sóng tín hiệu trắng chạy từ tàu về Trái Đất (along ripple)'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-NAN-DUONG
+  kind: diagram
+  description: 'Lớp phủ: nửa elip vàng làm đường chuẩn; đường bay trắng hơi lệch ra rồi được nắn về ở ba chỗ có chớp lửa cam (nhấp nháy); chấm tàu chạy dọc'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-DUOI-KIP
+  kind: diagram
+  description: 'Lớp phủ: tàu trắng đang tới chỗ hẹn bên phải; Sao Hỏa cam ở ngay phía sau trên quỹ đạo, có vệt tốc độ và mũi tên vàng chỉ tới tàu (Sao Hỏa đuổi kịp, lớp Sao Hỏa nhích
+    dần)'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-VUNG-HA-CANH
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh bề mặt Sao Hỏa: elip nét đứt vàng (vùng hạ cánh) nằm trong lòng hố, chấm đích ở giữa nhấp nháy'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BA-THE
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ba thẻ ngang bo tròn xếp dọc, mỗi thẻ có huy hiệu số vàng 1, 2, 3 ở trái và biểu tượng nhỏ trắng (hai hành tinh cùng chạy, bia ngắm, cờ lê
+    nắn đường) ở phải; chữ thật đặt giữa thẻ'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — vẫn hạ cánh trúng hố 45 km
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — vùng hạ cánh chỉ chừng 8 km
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: 24 km/giây, sao vẫn bắn trúng?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Sao Hỏa lao quanh Mặt Trời 24 km mỗi giây
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-MAT-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 24 km mỗi giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+  notes: Hai hành tinh quay quanh Mặt Trời.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Chưa đầy 9 phút băng qua bề rộng Trái Đất
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: chưa đầy 9 phút
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-SO-SANH-9-PHUT
+    box: &id004
+      x: 7
+      y: 20
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Vẫn đưa tàu xuống đúng hố rộng 45 km — làm sao bắn trúng?
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SAO-HOA-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: hố rộng 45 km
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e3
+    text: làm sao bắn trúng?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id007
+      x: 7
+      y: 69.5
+      w: 76
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 58
+      y: 52
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Bí mật 1: chính chúng ta cũng đang chạy'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-MAT-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: cùng chạy
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-SO-1
+    box: &id006
+      x: 62
+      y: 20
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Trái Đất gần 30 km/giây, nhanh hơn Sao Hỏa
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HE-MAT-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'Trái Đất:
+
+      gần 30 km/giây'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: Trái Đất quay nhanh hơn, vượt góc so với Sao Hỏa.
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Tên lửa trên bệ phóng đã chạy sẵn cùng Trái Đất
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BE-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: tên lửa đã chạy sẵn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Như ném bóng trên xe khách đang chạy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-XE-KHACH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: như ném bóng trên xe
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  notes: Cây ngoài cửa lùi nhanh, bóng vẫn nảy qua lại dễ dàng.
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: 'Không đuổi từ số không: đẩy thêm rồi thả trôi'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-DUONG-ELIP
+    box: &id005
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: draw
+      at: 0.4
+      dur_s: 1.4
+      ease: ease_out
+  - id: e2
+    text: chỉ cần đẩy thêm
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Nhanh hơn Trái Đất chừng 3 km/giây là đủ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'chỉ thêm khoảng
+
+      3 km/giây'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THANH-TOC-DO
+    box: *id004
+    enter:
+      anim: wipe
+      at: 0.05
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    text: 'Trái Đất: 30'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 53
+      w: 50
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: + 3
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 60
+      y: 53
+      w: 23
+      h: 4.2
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Bí mật 2: không ai ngắm chỗ Sao Hỏa đang đứng'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-SAO-HOA-NAY
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    text: 'bí mật 2: ngắm trước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-SO-2
+    box: *id006
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    asset: A-DAU-X
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Ngắm vào chỗ Sao Hỏa sẽ tới sau gần 7 tháng
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-SAO-HOA-NAY
+    box: *id005
+  - id: e4
+    asset: A-NGAM-TRUOC
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e2
+    text: ngắm chỗ nó sẽ tới
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Như chuyền bóng vào khoảng trống trước bạn đang chạy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SAN-BONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: như chuyền bóng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: 'Không bay thẳng: lượn nửa elip, tốn ít nhiên liệu nhất'
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-DUONG-THANG-GACH
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    asset: A-DUONG-ELIP
+    box: *id005
+    enter:
+      anim: draw
+      at: 0.4
+      dur_s: 1.6
+      ease: ease_out
+  - id: e2
+    text: 'không bay thẳng:
+
+      lượn nửa elip'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: Gần như tắt máy, Mặt Trời uốn cong đường bay
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e4
+    asset: A-DUONG-ELIP
+    box: *id005
+  - id: e3
+    asset: A-LUC-HUT
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+  - id: e2
+    text: 'tắt máy,
+
+      Mặt Trời uốn cong'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-06-a
+  segment: S03-06
+  span:
+  - 0
+  - 1
+  purpose: Perseverance bay cong 472 triệu km trong 203 ngày
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e4
+    asset: A-DUONG-ELIP
+    box: *id005
+  - id: e2
+    text: 472 triệu km
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e3
+    text: 203 ngày
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id007
+    enter:
+      anim: pop
+      at: 0.65
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S03-07-a
+  segment: S03-07
+  span:
+  - 0
+  - 1
+  purpose: Lúc phóng Sao Hỏa đi trước 45°; 26 tháng mới có một lần
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e5
+    asset: A-SAO-HOA-NAY
+    box: *id005
+  - id: e4
+    asset: A-GOC-45
+    box: *id005
+    enter:
+      anim: draw
+      at: 0.1
+      dur_s: 0.8
+      ease: ease_out
+  - id: e2
+    text: đi trước 45°
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e3
+    text: 26 tháng một lần
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id007
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Bí mật 3: bắn rồi vẫn còn sửa được'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ANG-TEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: nắn đường
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-SO-3
+    box: *id006
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Ăng ten khổng lồ theo dõi tàu liên tục
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANG-TEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: ăng ten theo dõi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  notes: Sóng tín hiệu chạy lên trời.
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Nửa đường, tín hiệu mất hơn 2 phút mới về
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e4
+    asset: A-DUONG-ELIP
+    box: *id005
+  - id: e3
+    asset: A-TIN-HIEU
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e2
+    text: 'tín hiệu: hơn 2 phút'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Perseverance chỉ đốt động cơ nhỏ 3 lần để nắn đường
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-NAN-DUONG
+    box: *id005
+    enter:
+      anim: draw
+      at: 0.2
+      dur_s: 1.2
+      ease: ease_out
+  - id: e2
+    text: 3 lần nắn đường
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e3
+    event: enter
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Sau gần nửa tỉ km, vùng hạ cánh chỉ chừng 8 km
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SAO-HOA-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-VUNG-HA-CANH
+    box: *id005
+    enter:
+      anim: scale_in
+      at: 0.4
+      dur_s: 0.5
+      ease: back_out
+  - id: e2
+    text: 'vùng hạ cánh:
+
+      chừng 8 km'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-THICH-LAM
+    box: &id008
+      x: 58
+      y: 60
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ giơ ngón cái (phản ứng 2).
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: Chặng cuối, Sao Hỏa chạy nhanh hơn, đuổi kịp tàu từ phía sau
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-HOHMANN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e4
+    asset: A-DUONG-ELIP
+    box: *id005
+  - id: e3
+    asset: A-DUOI-KIP
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e2
+    text: Sao Hỏa đuổi kịp tàu!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Bí quyết: cùng chạy, ngắm trước, nắn đường'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BA-THE
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: cùng chạy
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 30
+      y: 26.7
+      w: 53
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    text: ngắm trước
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 30
+      y: 42.3
+      w: 53
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: nắn đường
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 30
+      y: 58.0
+      w: 53
+      h: 5.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Bạn sẽ gửi gì lên Sao Hỏa? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE-MAT-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: bạn sẽ gửi gì?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 22
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id008
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

@@ -1,0 +1,90 @@
+# Tool 9 — Mix giọng + nhạc + SFX, ghép với hình, gắn phụ đề.
+# Thiết kế: docs/superpowers/specs/2026-11-28-tool-mix-design.md (v3 chủ dự án duyệt 28/11/2026)
+stage: mix
+version: 3
+title: Kiểm duyệt mix âm thanh & ghép video
+artifacts: [09_mix, 05_timeline/timeline.yaml, 08_render/manifest.json, '@channels/khi-kham-pha/sfx.yaml']
+items:
+  - id: MIX-A01
+    group: Cấu trúc
+    title: Có video đã ghép và phụ đề
+    severity: chan
+    method: auto
+    check: file_exists
+    params: {paths: [09_mix/video.mp4, 09_mix/subtitles.srt]}
+  - id: MIX-A02
+    group: Kỹ thuật
+    title: Độ to chuẩn YouTube −14 LUFS ±1, đỉnh thực ≤ −1 dBTP
+    severity: chan
+    method: auto
+    check: audio_loudness
+    params: {path: 09_mix/video.mp4, target_lufs: -14, tolerance: 1.0, max_true_peak: -1.0}
+  - id: MIX-A03
+    group: Kỹ thuật
+    title: Hình và tiếng dài bằng nhau (lệch ≤ 1 khung)
+    severity: chan
+    method: auto
+    check: av_duration_match
+    params: {path: 09_mix/video.mp4, max_diff_s: 0.034}
+  - id: MIX-A04
+    group: Kỹ thuật
+    title: Định dạng video giữ nguyên sau khi ghép
+    severity: chan
+    method: auto
+    check: video_format
+    params: {path: 09_mix/video.mp4, format_from: 00_brief/brief.yaml, fps: 30, codec: h264, pix_fmt: yuv420p}
+  - id: MIX-A05
+    group: Đồng bộ
+    title: Mọi SFX của timeline có trong bản mix đúng khung (không thiếu, không thừa)
+    severity: chan
+    method: auto
+    check: mix_sfx_placed
+  - id: MIX-A06
+    group: Phụ đề
+    title: Phụ đề 09 trùng phụ đề timeline 05
+    severity: chan
+    method: auto
+    check: mix_subtitles_match
+  - id: MIX-A07
+    group: Cấu trúc
+    title: Bản mix dựng từ đúng video 08 và timeline hiện tại
+    severity: chan
+    method: auto
+    check: mix_from_current
+  - id: MIX-A08
+    group: Âm thanh
+    title: SFX không to hơn giọng (to nhất ≤ giọng − 3 LU, đo từ stems)
+    severity: nghiem_trong
+    method: auto
+    check: mix_sfx_below_voice
+    params: {margin_lu: 3}
+  - id: MIX-C01
+    group: Đồng bộ
+    title: Giọng khớp hình tại mọi điểm neo (lệch ≤ 2 khung)
+    severity: chan
+    method: ai
+    guidance: Kiểm tra từng cue neo trong timeline (đầu câu, từ khoá, SFX). Ghi mốc lệch.
+  - id: MIX-C02
+    group: Âm thanh
+    title: Giọng luôn rõ hơn nhạc nền (nhạc thấp hơn giọng ≥ 12 dB khi có lời)
+    severity: chan
+    method: ai
+    guidance: Nghe toàn bộ video bằng tai nghe và loa điện thoại. Ghi đoạn bị nhạc lấn giọng. Khi timeline không có nhạc (music rỗng), chấm đạt với bằng chứng "không dùng nhạc nền" và xác nhận không có âm nền nào khác lấn giọng.
+  - id: MIX-C03
+    group: Âm thanh
+    title: SFX đúng lúc, đúng độ to, không giật tai
+    severity: nghiem_trong
+    method: ai
+    guidance: SFX không được to hơn giọng. Không có tiếng click hay pop do cắt ghép sai. Nghe 09_mix/sfx_preview.wav (từng tiếng động riêng) rồi nghe từng mốc SFX trong video; tiếng phải nghe ra đúng tên (pop, lách tách, róc rách…).
+  - id: MIX-C04
+    group: Âm thanh
+    title: Đầu/cuối video không có tiếng bị cắt cụt, có fade hợp lý
+    severity: nghiem_trong
+    method: ai
+    guidance: Nghe 2 giây đầu và 2 giây cuối.
+  - id: MIX-C05
+    group: Phụ đề
+    title: Phụ đề khớp tiếng (lệch ≤ 0,2 giây) và đúng chính tả
+    severity: nghiem_trong
+    method: ai
+    guidance: Kiểm tra ngẫu nhiên ít nhất 10 dòng, cùng dòng đầu và dòng cuối.

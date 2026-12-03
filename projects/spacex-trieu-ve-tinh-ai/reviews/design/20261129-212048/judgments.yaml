@@ -1,0 +1,83 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng hình SVG thật (/tmp/sx_ghep.png, vẽ từ _src/ve_hinh.py bản 2) từng khung (25 khung), mỗi khung một điểm nhìn chính:
+
+    - S01-00 ảnh bìa ''1 TRIỆU''; S01-01 nhà kho máy chủ bay lên giữa trời sao; S01-02-a con dấu trên giấy phép; S01-02-b vành vệ tinh dày quanh Trái Đất + ''SpaceX: 1 triệu vệ tinh''; S01-03 ổ khoá dấu hỏi.
+
+    - S02-01 khối Starlink lớn; S02-02/03 lưới 100 khối + ''× 100''; S02-04-a vệ tinh ''175 kW''; S02-04-b một cụm nhà máy điện trên, hai cụm dưới, ''gấp đôi!''.
+
+    - S03-01 đồng hồ điện quay; S03-02 hai hàng nhà nối dây vào nhà kho; S03-03 Trái Đất ngày–đêm; S03-04 lời chào ''Xin chào, người Trái Đất!''.
+
+    - S04-01 nhiệt kế + Khỉ thắc mắc; S04-02 ''Sai!'' + hai ô trên–dưới (nhiệt được mang đi / nhiệt bị kẹt quanh chip nóng); S04-03 mặt cắt phích nước có quai, hơi bốc, mũi tên dội lại; S04-04 tấm tản nhiệt rồi 4 sân bóng rổ.
+
+    - S05-01 quỹ đạo đan chéo; S05-02 ba biển phản đối + câu chê; S05-03 dòng thời gian 3 mốc chấm sáng; S05-04 tờ kế hoạch + đồng hồ cát; S06-01 Trái Đất + ''SpaceX'' / ''Amazon''; S06-02 màn kết.
+
+    Không khung rối; nửa dưới các khung sơ đồ có chữ hoặc hình phụ, nền vũ trụ dùng cho 13/25 khung.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và đúng nguồn:
+
+    - Nhà kho bay lên = ''đưa cả trung tâm dữ liệu lên vũ trụ''.
+
+    - Giấy phép + dấu, ''25/11/2026 — được phép'' (TechCrunch, Via Satellite); ''SpaceX: 1 triệu vệ tinh''.
+
+    - Ổ khoá dấu hỏi = bí mật để dành, mở ở S04-01 (làm mát — WEF).
+
+    - Khối Starlink 10.000 (Scientific American) → lưới 10 × 10 = ''× 100'' (đúng phép chia).
+
+    - 175 kW (Via Satellite); 87.600 MW (EVN) so 175.000 MW: một cụm so hai cụm = gấp đôi (175.000 / 87.600 = 2,0).
+
+    - Đồng hồ điện quay = ''rất đói điện''; hai hàng nhà = ''100.000 hộ'' (IEA); giọt nước = nước làm mát.
+
+    - Ngày–đêm (Scientific American); lời chào của vệ tinh thử (GeekWire), nhãn ''AI đã chạy trên quỹ đạo'' không nói ''tự học''.
+
+    - Ô trên quạt + nước mang nhiệt đi, ô dưới nhiệt dội quanh chip = chân không không mang nhiệt đi (WEF); phích = lớp chân không giữ nhiệt (vật lý phổ thông); tản nhiệt + 4 sân = 1 MW ~1.600 m² (WEF; 420 m²/sân).
+
+    - ''10.000 lần'' (McDowell); ba biển, câu chê ''chỉ là tham vọng'' (TechCrunch); mốc 2026/2033/2040 (Via Satellite); kế hoạch rác chưa duyệt.
+
+    Không hình nào gây hiểu sai (nhà kho bay là ẩn dụ được lời giải thích ngay bằng tin thật).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '7 SFX, mỗi cái gắn một hành động và một ý: whoosh nhẹ khung 0 (ảnh bìa); whoosh nhẹ khi nhà kho bay vút lên; pop khi con dấu đóng; pop khi ''× 100'' bật; pop nhẹ khi ''gấp đôi!'' bật; pop khi lời chào ''Xin chào, người Trái Đất!'' bật; pop nhẹ khi Khỉ thắc mắc; pop nhẹ khi ''Sai!''; pop nhẹ khi câu chê bật; pop khi Khỉ vui; click khi nút THEO DÕI — tổng 11 tiếng, DSN-A09 đạt (≤ 5/10 s). Không đặt đè từ khoá: tiếng rơi đúng lúc hình xuất hiện, phần lớn ở cuối cụm từ.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: minh hoạ phẳng, nét tròn, bóng đổ nhẹ (ổ khoá, nhà máy, phích, kế hoạch); cảnh vũ trụ (kind scene) bằng scene_colors, sao nhấp nháy theo lớp; Trái Đất, vệ tinh, sơ đồ, chữ, nút dùng màu nhận diện (≤ 4 màu mỗi hình); khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền; tên lửa, vệ tinh, nhà máy điện chung chung không logo; không chân dung người thật.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn hoặc số, ≤ 6 từ mỗi dòng: ''máy tính… lên vũ trụ?!'', ''25/11/2026 — được phép'', ''SpaceX: 1 triệu vệ tinh'', ''bài toán khó nhất?'', ''1 triệu lớn cỡ nào?'', ''Starlink: 10.000'', ''× 100'', ''1 vệ tinh: 175 kW'', ''cả Việt Nam: 87.600 MW'', ''1 triệu vệ tinh: 175.000 MW'', ''gấp đôi!'', ''AI rất đói điện'', ''= 100.000 hộ gia đình'', ''nắng gần như liên tục'', ''AI đã chạy trên quỹ đạo'', ''“Xin chào, / người Trái Đất!”'', ''vũ trụ lạnh, dễ làm mát?'', ''Sai!'', ''chân không: nhiệt bị kẹt'', ''giống cái phích nước'', ''toả nhiệt bằng tấm rất lớn'', ''1 MW cần khoảng 1.600 m²'', ''bằng 4 sân bóng rổ'', ''bay sát nhau tăng / tới 10.000 lần'', ''3 bên phản đối'', ''Amazon: “chỉ là tham vọng”'', ''giấy phép có điều kiện'', ''2026: cấp phép'', ''2033: vệ tinh đầu'', ''2040: đủ 1 triệu'', ''kế hoạch rác: chưa duyệt'', ''giấc mơ quá lớn?'', ''SpaceX'', ''Amazon'', ''Cảm ơn bạn / đã xem!''. Chỉ lời chào trích nguyên vì chính câu chào là chi tiết. Không ký
+    tự ngoài font (''×'', ''²'', ''…'', ngoặc kép cong đều có trong Be Vietnam Pro).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG phẳng (_src/ve_hinh.py + canh.py bản 2, 29 hình SVG + 4 PNG linh vật) và ghép đúng ô (/tmp/sx_ghep.png). Chuyển động đều có công thức của bộ dựng: nhà kho slide_up + bob; ổ khoá lắc (bob có ax); lưới 100 lấp lánh (twinkle); hơi nhà máy bốc (bob), tia sét nhấp nháy; kim đồng hồ điện quay (rotate); cửa sổ nhà sáng tắt (twinkle); quạt quay, sóng nhiệt nhấp nháy; hơi phích bốc, mũi tên nhiệt nhấp nháy; vệ tinh chạy dọc ranh giới (bob); vệ tinh chạy vòng, vòng cảnh báo (rotate, twinkle); đồng hồ cát nhún; chấm mốc đập (twinkle); camera zoom_in ở 7 khung.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: tên lửa, vệ tinh, nhà máy điện chung chung, không logo SpaceX, Starlink, EVN hay hãng nào; biển phản đối không logo; chữ ''SpaceX'', ''Amazon'' chỉ là phần tử chữ trong font kênh, không phải logo; Trái Đất giản lược tự vẽ; nút THEO DÕI tự thiết kế; Khỉ và logo là của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 98,9 s, không khung nào dài quá 5 s mà không đổi:
+
+    - S05-03 7,5 s: dòng thời gian vẽ 0,02; chấm + nhãn mốc vào 0,05 / 0,45 / 0,70; chấm đập suốt; camera tiến 8 %.
+
+    - S03-04 6,6 s: chữ 0,2; vệ tinh bay vào 0,25; lời chào 0,62; vệ tinh dập dềnh.
+
+    - S03-02 6,0 s: nhà 0,25; chữ 0,3; giọt nước 0,75; cửa sổ sáng tắt.
+
+    - S06-01 6,0 s: Trái Đất 0; chữ 0,15; SpaceX 0,62; Amazon 0,74; bình luận 0,82; Khỉ 0,85.
+
+    - S05-01 5,3 s, S05-02 5,1 s: quỹ đạo quay + cảnh báo nhấp nháy; biển 0,05, câu chê 0,5.
+
+    - Khung dài cũ (S04-04 7,7 s) đã tách đôi bằng cut, sân bóng rổ mọc ở giữa khung sau.
+
+    Các khung còn lại 1,6–4,7 s, mỗi khung ≥ 2 thay đổi.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: Trái Đất + vành vệ tinh dày ở S01-02-b và S06-01 (mở–kết cùng hình); nhà kho máy chủ ở S01-01 (bay lên) rồi S03-01 → S03-02 (cut, thêm nhà và giọt nước); khối trắng Starlink → lưới khối vàng cùng kiểu cube() rồi giữ qua đoạn lặng S02-03; vệ tinh cùng asset ở S02-04-a và S03-04; ổ khoá S01-03 được nhắc lại bằng lời ở S04-01; tấm tản nhiệt giữ nguyên ô qua S04-04-a → b. Hướng đọc từ trên xuống: một cụm điện trên, hai cụm dưới; dòng thời gian từ trên (2026) xuống (2040).'
+  fix: ''

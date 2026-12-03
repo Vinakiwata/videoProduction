@@ -1,0 +1,38 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm.
+
+    (1) Tách theo câu: 37 câu trong 26 đoạn, mỗi câu 3 lượt tạo độc lập trên Mac (vieneu-mac), nhập đủ 111 file.
+
+    (2) Đếm đỉnh âm tiết của đoạn đã chọn so với số âm tiết kịch bản: 0,90–1,11 ở 25/26 đoạn; ba đoạn 1,09–1,11 (S01-03, S02-04, S05-05) đúng là đoạn có ''ti ta ních''/''Ác si mét'' — chữ viết 1 từ nhưng đọc 3 âm tiết; S01-01 0,80 (8/10) là câu ngắn đọc liền, thời lượng 2,32 s = 4,31 âm tiết/giây, bình thường. Không sót câu, không lặp.
+
+    (3) voice_manifest không ghi lỗi đoạn nào; spoken_text áp đúng cách đọc.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'meta.pronunciation áp đúng: ''Ác-si-mét'' → ''Ác si mét'' (S02-04), ''Olympic'' → ''ô lim pích'' (S03-02), ''Titanic'' → ''ti ta ních'' (S01-03, S05-05) — cách đọc đã dùng ở bản trước. Mọi số viết bằng chữ (''mười sáu mét'', ''mười sáu tấn'', ''một trăm năm mươi năm trước'', ''thế kỷ mười chín'', ''gần một nghìn năm''…). Không ký hiệu.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 26 đoạn.
+
+    - Đỉnh −1,52…−1,48 dBFS, không mẫu chạm 0 dBFS: không méo.
+
+    - Đầu đoạn: 10 ms đầu −180…−52,6 dBFS, thấp hơn mức đoạn (−17,4…−14,5 dBFS RMS) ≥ 37 dB: không cắt chữ đầu, không tiếng bụp.
+
+    - Cuối đoạn: 10 ms cuối −180…−44,2 dBFS, thấp hơn mức đoạn ≥ 28,8 dB.
+
+    - Toàn bài −16,5 LUFS, LRA 2,2 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 115,5–130,1 Hz, trung vị bài 124,8 Hz, độ lệch 2,06 nửa cung. Tốc độ 3,86–5,08 âm tiết/giây, trung vị 4,38 (đã hiệu chỉnh vào hồ sơ kênh); chậm nhất là đoạn thí nghiệm S06-01 và câu có nhiều dấu phẩy S05-06 — hợp chỗ cần chậm. Mọi đoạn chuẩn −16 LUFS, đỉnh −1,5 dBTP.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: 13 đoạn có ngừng 0,42–0,58 s ở dấu chấm/câu hỏi (vd. S04-01 0,52 s sau ''Nhưng chất hàng quá tay thì sao?'', S05-01 0,52 s sau ''Vậy tàu chìm khi nào?'', S05-02 0,58 s, S06-02 0,56 s trước ''Bình luận cho Khỉ biết nhé!''); câu một hơi như CTA S06-03 không ngừng. Câu ngắn ''Tệ hơn,'', ''Đó là lực đẩy.'' tạo nhấn. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

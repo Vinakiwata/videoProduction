@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/th_big.png): ''MẮT BẠN CÓ'' trắng và ''MỘT LỖ THỦNG?'' vàng trên dải xanh đậm viền vàng vẫn đọc rõ, nằm trong vùng an toàn (đã thu nhỏ dải chữ sau khi bản đầu chạm mép phải); con mắt lớn và kính lúp soi đáy mắt có lỗ nhạt, Khỉ thắc mắc và logo — hiểu ngay chủ đề. Không ảnh thật.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Mắt bạn có một lỗ thủng, và não đang giấu nó đi 👁️' dài 50 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng ý câu trên ảnh bìa; video trả lời đủ (lỗ là chỗ dây thần kinh chui ra, não giấu bằng hai mắt và tô màu, người xem tự tìm thấy) — 'lỗ thủng' được giải thích ngay, không giật tít gây hoảng.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (3.670 ký tự cả tiêu đề, nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng đúng câu móc của video, rồi tóm tắt đúng thứ tự các ý trong video với đúng con số (khoảng một triệu sợi, 1,5 mm, gần chín Mặt Trăng, những năm 1660), hướng dẫn phép thử đúng như video, Mariotte và bạch tuộc đúng lời đọc (không thêm chuyện đồng xu) → câu hỏi bình luận → lời kêu gọi giống trong video. Không câu lặp, chính tả đúng; 9 nguồn rút gọn không trùng tên. TikTok/Reels: 1 câu móc + emoji vừa phải; ''gần 9 Mặt Trăng'' và phép thử đều có trong video. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về mắt và não; máy ảnh, điện thoại vẽ chung chung không hãng; không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn; điểm mù được nói rõ là bình thường ở mọi người.'
+  fix: ''

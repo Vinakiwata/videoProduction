@@ -1,0 +1,2763 @@
+{
+ "version": 2,
+ "canvas": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "total_frames": 3412,
+ "fonts": {
+  "title": "Be Vietnam Pro",
+  "body": "Be Vietnam Pro"
+ },
+ "text_plate": {
+  "color": "#0B3D91",
+  "opacity": 0.9,
+  "always": true
+ },
+ "safe_margins": {
+  "top": 220,
+  "bottom": 461,
+  "left": 65,
+  "right": 173,
+  "by": {
+   "top": "reels",
+   "bottom": "youtube_shorts",
+   "left": "youtube_shorts",
+   "right": "youtube_shorts"
+  }
+ },
+ "platforms": [
+  {
+   "id": "youtube_shorts",
+   "name": "YouTube Shorts",
+   "ui_zones": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 154,
+     "label": "Thanh tìm kiếm và menu"
+    },
+    {
+     "x": 0,
+     "y": 1459,
+     "w": 1080,
+     "h": 461,
+     "label": "Kênh, nút Đăng ký, tiêu đề, thanh tiến trình"
+    },
+    {
+     "x": 907,
+     "y": 154,
+     "w": 173,
+     "h": 1305,
+     "label": "Cột Thích/Không thích/Bình luận/Chia sẻ/Remix"
+    }
+   ]
+  },
+  {
+   "id": "tiktok",
+   "name": "TikTok",
+   "ui_zones": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 108,
+     "label": "Tab Following/For You, tìm kiếm"
+    },
+    {
+     "x": 0,
+     "y": 1600,
+     "w": 1080,
+     "h": 320,
+     "label": "Chú thích, tên tài khoản, nhạc"
+    },
+    {
+     "x": 960,
+     "y": 108,
+     "w": 120,
+     "h": 1492,
+     "label": "Cột nút: ảnh đại diện, tim, bình luận, lưu, chia sẻ"
+    }
+   ]
+  },
+  {
+   "id": "reels",
+   "name": "Instagram/Facebook Reels",
+   "ui_zones": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 220,
+     "label": "Tài khoản, nút Follow, camera"
+    },
+    {
+     "x": 0,
+     "y": 1500,
+     "w": 1080,
+     "h": 420,
+     "label": "Chú thích, nhạc, tên tài khoản"
+    },
+    {
+     "x": 996,
+     "y": 220,
+     "w": 84,
+     "h": 1280,
+     "label": "Cột nút: thích, bình luận, chia sẻ, âm thanh"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01-00-a",
+   "segment": "S01-00",
+   "start": 0,
+   "end": 30,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-MUA-SAM",
+     "file": "assets/A-PHO-MUA-SAM.svg",
+     "kind": "scene",
+     "layer_motion": true
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 14.5
+     },
+     "text": "Vì sao gọi là\nThứ Sáu ĐEN?",
+     "style": "title",
+     "font_px": 84,
+     "color": "#FFC907"
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 12.0,
+      "y": 32.0,
+      "w": 40.0,
+      "h": 24.75
+     },
+     "asset": "A-LICH-DEN",
+     "file": "assets/A-LICH-DEN.svg",
+     "kind": "illustration",
+     "layer_motion": false
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 56.0,
+      "y": 57.0,
+      "w": 28.0,
+      "h": 15.75
+     },
+     "asset": "A-KHI-THAC-MAC",
+     "file": "assets/A-KHI-THAC-MAC.png",
+     "kind": "mascot",
+     "layer_motion": false
+    }
+   ]
+  },
+  {
+   "id": "S01-01-a",
+   "segment": "S01-01",
+   "start": 30,
+   "end": 190,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-MUA-SAM",
+     "file": "assets/A-PHO-MUA-SAM.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 30,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 10.0,
+      "y": 50.0,
+      "w": 40.0,
+      "h": 18.0
+     },
+     "asset": "A-TUI-MUA-SAM",
+     "file": "assets/A-TUI-MUA-SAM.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "slide_up",
+      "start": 58,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 56.0,
+      "y": 30.0,
+      "w": 22.0,
+      "h": 12.4
+     },
+     "asset": "A-NHAN-GIAM",
+     "file": "assets/A-NHAN-GIAM.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 80,
+      "dur": 12,
+      "ease": "back_out"
+     },
+     "loop": {
+      "anim": "bob",
+      "start": 80,
+      "period": 48
+     }
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 10.5
+     },
+     "text": "Black Friday\n= Thứ Sáu Đen",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 73,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S01-02-a",
+   "segment": "S01-02",
+   "start": 190,
+   "end": 368,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-MUA-SAM",
+     "file": "assets/A-PHO-MUA-SAM.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 190,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 10.0,
+      "y": 17.0,
+      "w": 70.0,
+      "h": 19.7
+     },
+     "asset": "A-MAY-DEN",
+     "file": "assets/A-MAY-DEN.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "slide_down",
+      "start": 197,
+      "dur": 18,
+      "ease": "ease_out"
+     },
+     "loop": {
+      "anim": "bob",
+      "start": 197,
+      "period": 72
+     }
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 25.0,
+      "y": 34.0,
+      "w": 40.0,
+      "h": 24.75
+     },
+     "asset": "A-LICH-DEN",
+     "file": "assets/A-LICH-DEN.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 208,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 56.0,
+      "y": 57.0,
+      "w": 28.0,
+      "h": 15.75
+     },
+     "asset": "A-KHI-THAC-MAC",
+     "file": "assets/A-KHI-THAC-MAC.png",
+     "kind": "mascot",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 282,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 4,
+     "box": {
+      "x": 7.0,
+      "y": 62.0,
+      "w": 60.0,
+      "h": 6.0
+     },
+     "text": "Sao lại \"đen\"?",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 257,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02-01-a",
+   "segment": "S02-01",
+   "start": 368,
+   "end": 445,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "zoom_through",
+    "frames": 10
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 26.0,
+      "w": 76.0,
+      "h": 27.8
+     },
+     "asset": "A-SO-SACH",
+     "file": "assets/A-SO-SACH.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "scale_in",
+      "start": 368,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "chuyện sổ sách?",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 373,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02-02-a",
+   "segment": "S02-02",
+   "start": 445,
+   "end": 560,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 26.0,
+      "w": 76.0,
+      "h": 27.8
+     },
+     "asset": "A-SO-SACH",
+     "file": "assets/A-SO-SACH.svg",
+     "kind": "illustration",
+     "layer_motion": false
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 26.0,
+      "w": 76.0,
+      "h": 27.8
+     },
+     "asset": "A-MUC-DO",
+     "file": "assets/A-MUC-DO.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "draw",
+      "start": 469,
+      "dur": 18,
+      "ease": "ease_in_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 26.0,
+      "w": 76.0,
+      "h": 27.8
+     },
+     "asset": "A-MUC-DEN",
+     "file": "assets/A-MUC-DEN.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "draw",
+      "start": 505,
+      "dur": 18,
+      "ease": "ease_in_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "lỗ = đỏ, lãi = đen",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 460,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02-03-a",
+   "segment": "S02-03",
+   "start": 560,
+   "end": 716,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 32.0,
+      "w": 76.0,
+      "h": 21.4
+     },
+     "asset": "A-THANH-NAM",
+     "file": "assets/A-THANH-NAM.svg",
+     "kind": "diagram",
+     "layer_motion": true,
+     "enter": {
+      "anim": "slide_right",
+      "start": 563,
+      "dur": 24,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 32.0,
+      "w": 76.0,
+      "h": 21.4
+     },
+     "asset": "A-NGAY-DEN",
+     "file": "assets/A-NGAY-DEN.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 636,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "từ đỏ sang đen",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 629,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02-04-a",
+   "segment": "S02-04",
+   "start": 716,
+   "end": 921,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 44.0,
+      "y": 35.0,
+      "w": 40.0,
+      "h": 14.6
+     },
+     "asset": "A-SO-SACH",
+     "file": "assets/A-SO-SACH.svg",
+     "kind": "illustration",
+     "layer_motion": false
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 14.0,
+      "y": 26.0,
+      "w": 12.0,
+      "h": 40.5
+     },
+     "asset": "A-TRUC-DOC",
+     "file": "assets/A-TRUC-DOC.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "draw",
+      "start": 766,
+      "dur": 24,
+      "ease": "ease_in_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 28.0,
+      "y": 25.5,
+      "w": 54.0,
+      "h": 5.0
+     },
+     "text": "1961: đã có tên",
+     "style": "label",
+     "font_px": 56,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 773,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 28.0,
+      "y": 62.0,
+      "w": 54.0,
+      "h": 5.0
+     },
+     "text": "1981: sổ sách",
+     "style": "label",
+     "font_px": 56,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 823,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e6",
+     "z": 4,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "sớm nhất khoảng 1981",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 805,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03-01-a",
+   "segment": "S03-01",
+   "start": 921,
+   "end": 1051,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 9.0,
+      "y": 22.0,
+      "w": 72.0,
+      "h": 33.75
+     },
+     "asset": "A-MAY-SET",
+     "file": "assets/A-MAY-SET.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "scale_in",
+      "start": 921,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "đen = tai hoạ",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 938,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03-02-a",
+   "segment": "S03-02",
+   "start": 1051,
+   "end": 1236,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "zoom_in",
+    "amount": 0.06
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 6.0,
+      "y": 44.0,
+      "w": 78.0,
+      "h": 27.4
+     },
+     "asset": "A-SAN-GIAO-DICH",
+     "file": "assets/A-SAN-GIAO-DICH.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "fade",
+      "start": 1051,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 25.0,
+      "y": 18.0,
+      "w": 40.0,
+      "h": 24.75
+     },
+     "asset": "A-LICH-CO",
+     "file": "assets/A-LICH-CO.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "drop",
+      "start": 1071,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 29.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "Thứ Sáu 24/9/1869",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 1109,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03-03-a",
+   "segment": "S03-03",
+   "start": 1236,
+   "end": 1346,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 8.0,
+      "y": 58.0,
+      "w": 34.0,
+      "h": 14.3
+     },
+     "asset": "A-VANG-CHONG",
+     "file": "assets/A-VANG-CHONG.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "grow",
+      "start": 1241,
+      "dur": 18,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 30.0,
+      "w": 76.0,
+      "h": 26.7
+     },
+     "asset": "A-GIA-LEN",
+     "file": "assets/A-GIA-LEN.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "draw",
+      "start": 1264,
+      "dur": 24,
+      "ease": "ease_in_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "gom vàng, đẩy giá",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 1250,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03-04-a",
+   "segment": "S03-04",
+   "start": 1346,
+   "end": 1526,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 30.0,
+      "w": 76.0,
+      "h": 26.7
+     },
+     "asset": "A-GIA-LEN",
+     "file": "assets/A-GIA-LEN.svg",
+     "kind": "diagram",
+     "layer_motion": false
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 52.0,
+      "y": 58.0,
+      "w": 30.0,
+      "h": 15.2
+     },
+     "asset": "A-TUI-VANG",
+     "file": "assets/A-TUI-VANG.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "drop",
+      "start": 1354,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 30.0,
+      "w": 76.0,
+      "h": 26.7
+     },
+     "asset": "A-GIA-SUP",
+     "file": "assets/A-GIA-SUP.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "draw",
+      "start": 1415,
+      "dur": 15,
+      "ease": "ease_in"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 32.0,
+      "y": 31.8,
+      "w": 18.0,
+      "h": 5.0
+     },
+     "text": "163",
+     "style": "label",
+     "font_px": 56,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 1407,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e6",
+     "z": 4,
+     "box": {
+      "x": 60.0,
+      "y": 45.0,
+      "w": 16.0,
+      "h": 5.0
+     },
+     "text": "133",
+     "style": "label",
+     "font_px": 56,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 1430,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e7",
+     "z": 5,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "giá vàng sụp",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 1422,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-01-a",
+   "segment": "S04-01",
+   "start": 1526,
+   "end": 1698,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 28.0,
+      "w": 76.0,
+      "h": 26.7
+     },
+     "asset": "A-BAN-DO-MY",
+     "file": "assets/A-BAN-DO-MY.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "scale_in",
+      "start": 1534,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 58.0,
+      "w": 76.0,
+      "h": 11.5
+     },
+     "text": "Philadelphia,\nthập niên 1950–1960",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 1580,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-02-a",
+   "segment": "S04-02",
+   "start": 1698,
+   "end": 1776,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 22.0,
+      "w": 76.0,
+      "h": 36.6
+     },
+     "asset": "A-LICH-THANG-11",
+     "file": "assets/A-LICH-THANG-11.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "scale_in",
+      "start": 1698,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "ngày sau Lễ Tạ ơn",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 1702,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-02-b",
+   "segment": "S04-02",
+   "start": 1776,
+   "end": 1873,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "zoom_through",
+    "frames": 10
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-1960",
+     "file": "assets/A-PHO-1960.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 1776,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 6.0,
+      "y": 55.0,
+      "w": 78.0,
+      "h": 11.0
+     },
+     "asset": "A-DOAN-XE",
+     "file": "assets/A-DOAN-XE.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "slide_right",
+      "start": 1780,
+      "dur": 30,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-03-a",
+   "segment": "S04-03",
+   "start": 1873,
+   "end": 2070,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-1960",
+     "file": "assets/A-PHO-1960.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 1873,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 6.0,
+      "y": 55.0,
+      "w": 78.0,
+      "h": 11.0
+     },
+     "asset": "A-DOAN-XE",
+     "file": "assets/A-DOAN-XE.svg",
+     "kind": "illustration",
+     "layer_motion": false
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 60.0,
+      "y": 20.0,
+      "w": 16.0,
+      "h": 5.85
+     },
+     "asset": "A-BONG-BAU-DUC",
+     "file": "assets/A-BONG-BAU-DUC.svg",
+     "kind": "icon",
+     "layer_motion": true,
+     "enter": {
+      "anim": "slide_right",
+      "start": 1894,
+      "dur": 18,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 6.0,
+      "y": 66.0,
+      "w": 78.0,
+      "h": 13.2
+     },
+     "asset": "A-DAM-DONG",
+     "file": "assets/A-DAM-DONG.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "slide_up",
+      "start": 1971,
+      "dur": 15,
+      "ease": "ease_out"
+     },
+     "loop": {
+      "anim": "bob",
+      "start": 1971,
+      "period": 42
+     }
+    },
+    {
+     "id": "e5",
+     "z": 4,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "kẹt cứng, chật ních",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 1966,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-04-a",
+   "segment": "S04-04",
+   "start": 2070,
+   "end": 2203,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 8.0,
+      "y": 21.0,
+      "w": 40.0,
+      "h": 18.0
+     },
+     "asset": "A-MU-CANH-SAT",
+     "file": "assets/A-MU-CANH-SAT.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2073,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 56.0,
+      "y": 22.0,
+      "w": 26.0,
+      "h": 14.6
+     },
+     "asset": "A-DONG-HO-CA",
+     "file": "assets/A-DONG-HO-CA.svg",
+     "kind": "icon",
+     "layer_motion": true,
+     "enter": {
+      "anim": "pop",
+      "start": 2093,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 44.0,
+      "w": 24.0,
+      "h": 13.5
+     },
+     "asset": "A-ICON-TAC",
+     "file": "assets/A-ICON-TAC.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2128,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 33.0,
+      "y": 44.0,
+      "w": 24.0,
+      "h": 13.5
+     },
+     "asset": "A-ICON-VA-CHAM",
+     "file": "assets/A-ICON-VA-CHAM.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2141,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e6",
+     "z": 4,
+     "box": {
+      "x": 59.0,
+      "y": 44.0,
+      "w": 24.0,
+      "h": 13.5
+     },
+     "asset": "A-ICON-TROM",
+     "file": "assets/A-ICON-TROM.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2157,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e7",
+     "z": 5,
+     "box": {
+      "x": 7.0,
+      "y": 62.0,
+      "w": 76.0,
+      "h": 10.0
+     },
+     "text": "tắc đường, tai nạn,\ntrộm vặt",
+     "style": "label",
+     "font_px": 60,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2099,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-05-a",
+   "segment": "S04-05",
+   "start": 2203,
+   "end": 2285,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-1960",
+     "file": "assets/A-PHO-1960.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 2203,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 12.0,
+      "y": 30.0,
+      "w": 40.0,
+      "h": 24.75
+     },
+     "asset": "A-LICH-DEN",
+     "file": "assets/A-LICH-DEN.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2203,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 7.0
+     },
+     "text": "Black Friday",
+     "style": "title",
+     "font_px": 80,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2207,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 7.0,
+      "y": 58.0,
+      "w": 50.0,
+      "h": 6.0
+     },
+     "text": "= ngày tồi tệ",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 2232,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 4,
+     "box": {
+      "x": 56.0,
+      "y": 57.0,
+      "w": 28.0,
+      "h": 15.75
+     },
+     "asset": "A-KHI-NGAC-NHIEN",
+     "file": "assets/A-KHI-NGAC-NHIEN.png",
+     "kind": "mascot",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2236,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04-06-a",
+   "segment": "S04-06",
+   "start": 2285,
+   "end": 2303,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-1960",
+     "file": "assets/A-PHO-1960.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 2285,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 12.0,
+      "y": 30.0,
+      "w": 40.0,
+      "h": 24.75
+     },
+     "asset": "A-LICH-DEN",
+     "file": "assets/A-LICH-DEN.svg",
+     "kind": "illustration",
+     "layer_motion": false
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 7.0
+     },
+     "text": "Black Friday",
+     "style": "title",
+     "font_px": 80,
+     "color": "#FFC907"
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 7.0,
+      "y": 58.0,
+      "w": 50.0,
+      "h": 6.0
+     },
+     "text": "= ngày tồi tệ",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFFFFF"
+    },
+    {
+     "id": "e5",
+     "z": 4,
+     "box": {
+      "x": 56.0,
+      "y": 57.0,
+      "w": 28.0,
+      "h": 15.75
+     },
+     "asset": "A-KHI-NGAC-NHIEN",
+     "file": "assets/A-KHI-NGAC-NHIEN.png",
+     "kind": "mascot",
+     "layer_motion": false
+    }
+   ]
+  },
+  {
+   "id": "S05-01-a",
+   "segment": "S05-01",
+   "start": 2303,
+   "end": 2499,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e0",
+     "z": 0,
+     "box": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 100.0,
+      "h": 100.0
+     },
+     "asset": "A-PHO-1960",
+     "file": "assets/A-PHO-1960.svg",
+     "kind": "scene",
+     "layer_motion": true,
+     "loop": {
+      "anim": "shimmer",
+      "start": 2303,
+      "period": 45
+     }
+    },
+    {
+     "id": "e2",
+     "z": 1,
+     "box": {
+      "x": 10.0,
+      "y": 22.0,
+      "w": 70.0,
+      "h": 20.25
+     },
+     "asset": "A-BIEN-TREO",
+     "file": "assets/A-BIEN-TREO.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "drop",
+      "start": 2356,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 2,
+     "box": {
+      "x": 12.0,
+      "y": 26.0,
+      "w": 58.0,
+      "h": 10.0
+     },
+     "text": "\"Big Friday\":\nthất bại",
+     "style": "label",
+     "font_px": 56,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2371,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 3,
+     "box": {
+      "x": 68.0,
+      "y": 19.0,
+      "w": 16.0,
+      "h": 9.0
+     },
+     "asset": "A-SAI-X",
+     "file": "assets/A-SAI-X.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2438,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05-02-a",
+   "segment": "S05-02",
+   "start": 2499,
+   "end": 2634,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 26.0,
+      "w": 76.0,
+      "h": 27.8
+     },
+     "asset": "A-SO-SACH",
+     "file": "assets/A-SO-SACH.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "scale_in",
+      "start": 2499,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 54.0,
+      "y": 22.0,
+      "w": 30.0,
+      "h": 11.25
+     },
+     "asset": "A-NO",
+     "file": "assets/A-NO.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "pop",
+      "start": 2546,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 7.0,
+      "y": 58.0,
+      "w": 76.0,
+      "h": 10.5
+     },
+     "text": "một câu chuyện\nđẹp hơn",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2534,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05-03-a",
+   "segment": "S05-03",
+   "start": 2634,
+   "end": 2802,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 7.0,
+      "y": 28.0,
+      "w": 76.0,
+      "h": 26.7
+     },
+     "asset": "A-BAN-DO-MY",
+     "file": "assets/A-BAN-DO-MY.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "fade",
+      "start": 2634,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 28.0,
+      "w": 76.0,
+      "h": 26.7
+     },
+     "asset": "A-CHAM-LAN",
+     "file": "assets/A-CHAM-LAN.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "scale_in",
+      "start": 2645,
+      "dur": 24,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 33.0,
+      "y": 57.0,
+      "w": 26.0,
+      "h": 14.6
+     },
+     "asset": "A-QUA-DIA-CAU",
+     "file": "assets/A-QUA-DIA-CAU.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "pop",
+      "start": 2721,
+      "dur": 12,
+      "ease": "back_out"
+     },
+     "loop": {
+      "anim": "bob",
+      "start": 2721,
+      "period": 60
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 10.5
+     },
+     "text": "lan khắp nước Mỹ,\nrồi ra thế giới",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2662,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06-01-a",
+   "segment": "S06-01",
+   "start": 2802,
+   "end": 2921,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 19.0,
+      "y": 20.0,
+      "w": 52.0,
+      "h": 35.1
+     },
+     "asset": "A-TIN-DON",
+     "file": "assets/A-TIN-DON.svg",
+     "kind": "illustration",
+     "layer_motion": true,
+     "enter": {
+      "anim": "slide_up",
+      "start": 2807,
+      "dur": 15,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 56.0,
+      "w": 76.0,
+      "h": 6.0
+     },
+     "text": "lời đồn",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2822,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06-02-a",
+   "segment": "S06-02",
+   "start": 2921,
+   "end": 3093,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "cut",
+    "frames": 0
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 60.0,
+      "y": 36.0,
+      "w": 22.0,
+      "h": 12.4
+     },
+     "asset": "A-SAI-X",
+     "file": "assets/A-SAI-X.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 2928,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 14.0,
+      "y": 26.0,
+      "w": 12.0,
+      "h": 40.5
+     },
+     "asset": "A-TRUC-DOC",
+     "file": "assets/A-TRUC-DOC.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "draw",
+      "start": 2965,
+      "dur": 24,
+      "ease": "ease_in_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 28.0,
+      "y": 24.0,
+      "w": 55.0,
+      "h": 8.0
+     },
+     "text": "1865:\nbỏ chế độ nô lệ",
+     "style": "label",
+     "font_px": 52,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 2970,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 28.0,
+      "y": 60.5,
+      "w": 55.0,
+      "h": 8.0
+     },
+     "text": "1961:\ntên Black Friday",
+     "style": "label",
+     "font_px": 52,
+     "color": "#FFFFFF",
+     "enter": {
+      "anim": "fade",
+      "start": 3001,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e6",
+     "z": 4,
+     "box": {
+      "x": 7.0,
+      "y": 70.0,
+      "w": 76.0,
+      "h": 5.5
+     },
+     "text": "cách nhau gần 100 năm",
+     "style": "label",
+     "font_px": 60,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 2986,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07-01-a",
+   "segment": "S07-01",
+   "start": 3093,
+   "end": 3282,
+   "background": "#0B3D91",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e2",
+     "z": 0,
+     "box": {
+      "x": 25.0,
+      "y": 24.0,
+      "w": 30.0,
+      "h": 18.6
+     },
+     "asset": "A-LICH-DEN",
+     "file": "assets/A-LICH-DEN.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3096,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 8.0,
+      "y": 46.0,
+      "w": 22.0,
+      "h": 12.4
+     },
+     "asset": "A-ICON-TAC",
+     "file": "assets/A-ICON-TAC.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3165,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e4",
+     "z": 2,
+     "box": {
+      "x": 33.0,
+      "y": 46.0,
+      "w": 22.0,
+      "h": 12.4
+     },
+     "asset": "A-ICON-DONG",
+     "file": "assets/A-ICON-DONG.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3182,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 60.0,
+      "y": 47.0,
+      "w": 22.0,
+      "h": 9.9
+     },
+     "asset": "A-MU-CANH-SAT",
+     "file": "assets/A-MU-CANH-SAT.svg",
+     "kind": "icon",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3199,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e6",
+     "z": 4,
+     "box": {
+      "x": 60.0,
+      "y": 28.0,
+      "w": 22.0,
+      "h": 8.0
+     },
+     "asset": "A-SO-SACH",
+     "file": "assets/A-SO-SACH.svg",
+     "kind": "illustration",
+     "layer_motion": false,
+     "enter": {
+      "anim": "fade",
+      "start": 3119,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e7",
+     "z": 5,
+     "box": {
+      "x": 64.0,
+      "y": 28.0,
+      "w": 14.0,
+      "h": 7.9
+     },
+     "asset": "A-SAI-X",
+     "file": "assets/A-SAI-X.svg",
+     "kind": "diagram",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3131,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e8",
+     "z": 6,
+     "box": {
+      "x": 7.0,
+      "y": 12.0,
+      "w": 76.0,
+      "h": 10.5
+     },
+     "text": "đen vì kẹt xe,\nkhông vì tiền lãi",
+     "style": "label",
+     "font_px": 64,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 3119,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e9",
+     "z": 7,
+     "box": {
+      "x": 56.0,
+      "y": 57.0,
+      "w": 28.0,
+      "h": 15.75
+     },
+     "asset": "A-KHI-THICH",
+     "file": "assets/A-KHI-THICH.png",
+     "kind": "mascot",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3230,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07-02-a",
+   "segment": "S07-02",
+   "start": 3282,
+   "end": 3412,
+   "background": "#0078E0",
+   "camera": {
+    "move": "static"
+   },
+   "transition": {
+    "type": "crossfade",
+    "frames": 8
+   },
+   "elements": [
+    {
+     "id": "e4",
+     "z": 0,
+     "box": {
+      "x": 17.0,
+      "y": 13.0,
+      "w": 50.0,
+      "h": 28.1
+     },
+     "asset": "A-KHI-LOGO",
+     "file": "assets/A-KHI-LOGO.png",
+     "kind": "mascot",
+     "layer_motion": false,
+     "enter": {
+      "anim": "scale_in",
+      "start": 3282,
+      "dur": 12,
+      "ease": "back_out"
+     }
+    },
+    {
+     "id": "e3",
+     "z": 1,
+     "box": {
+      "x": 7.0,
+      "y": 44.0,
+      "w": 76.0,
+      "h": 14.5
+     },
+     "text": "Cảm ơn bạn\nđã xem!",
+     "style": "title",
+     "font_px": 96,
+     "color": "#FFC907",
+     "enter": {
+      "anim": "fade",
+      "start": 3292,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    },
+    {
+     "id": "e1",
+     "z": 2,
+     "box": {
+      "x": 19.0,
+      "y": 62.0,
+      "w": 46.0,
+      "h": 9.0
+     },
+     "asset": "A-NUT-DANG-KY",
+     "file": "assets/A-NUT-DANG-KY.svg",
+     "kind": "ui",
+     "layer_motion": false,
+     "enter": {
+      "anim": "pop",
+      "start": 3317,
+      "dur": 12,
+      "ease": "back_out"
+     },
+     "loop": {
+      "anim": "pulse",
+      "start": 3317,
+      "period": 36
+     }
+    },
+    {
+     "id": "e5",
+     "z": 3,
+     "box": {
+      "x": 7.0,
+      "y": 96.0,
+      "w": 76.0,
+      "h": 2.6
+     },
+     "text": "Giọng đọc tạo bằng AI",
+     "style": "label",
+     "font_px": 30,
+     "color": "#FFFFFF",
+     "safe_exempt": true,
+     "enter": {
+      "anim": "fade",
+      "start": 3292,
+      "dur": 9,
+      "ease": "ease_out"
+     }
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "A-PHO-MUA-SAM": {
+   "file": "assets/A-PHO-MUA-SAM.svg",
+   "kind": "scene",
+   "motion": [
+    {
+     "layer": "clouds",
+     "recipe": "bob",
+     "amp": 1,
+     "ax": 6,
+     "period_s": 6
+    },
+    {
+     "layer": "bunting",
+     "recipe": "bob",
+     "amp": 3,
+     "period_s": 1.8
+    }
+   ]
+  },
+  "A-PHO-1960": {
+   "file": "assets/A-PHO-1960.svg",
+   "kind": "scene",
+   "motion": [
+    {
+     "layer": "clouds",
+     "recipe": "bob",
+     "amp": 1,
+     "ax": 6,
+     "period_s": 7
+    },
+    {
+     "layer": "redlight",
+     "recipe": "twinkle",
+     "lo": 0.35,
+     "hi": 1,
+     "period_s": 1.0
+    }
+   ]
+  },
+  "A-LICH-DEN": {
+   "file": "assets/A-LICH-DEN.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-TUI-MUA-SAM": {
+   "file": "assets/A-TUI-MUA-SAM.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-NHAN-GIAM": {
+   "file": "assets/A-NHAN-GIAM.svg",
+   "kind": "icon",
+   "motion": []
+  },
+  "A-MAY-DEN": {
+   "file": "assets/A-MAY-DEN.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "rain",
+     "recipe": "twinkle",
+     "lo": 0.3,
+     "hi": 1,
+     "period_s": 0.5
+    }
+   ]
+  },
+  "A-SO-SACH": {
+   "file": "assets/A-SO-SACH.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-MUC-DO": {
+   "file": "assets/A-MUC-DO.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-MUC-DEN": {
+   "file": "assets/A-MUC-DEN.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-THANH-NAM": {
+   "file": "assets/A-THANH-NAM.svg",
+   "kind": "diagram",
+   "motion": [
+    {
+     "layer": "arrow",
+     "recipe": "bob",
+     "amp": 0.01,
+     "ax": 10,
+     "period_s": 1.2
+    }
+   ]
+  },
+  "A-NGAY-DEN": {
+   "file": "assets/A-NGAY-DEN.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-TRUC-DOC": {
+   "file": "assets/A-TRUC-DOC.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-MAY-SET": {
+   "file": "assets/A-MAY-SET.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "bolt",
+     "recipe": "twinkle",
+     "lo": 0.2,
+     "hi": 1,
+     "period_s": 0.7
+    }
+   ]
+  },
+  "A-SAN-GIAO-DICH": {
+   "file": "assets/A-SAN-GIAO-DICH.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "flag",
+     "recipe": "bob",
+     "amp": 4,
+     "ax": 6,
+     "period_s": 1.4
+    },
+    {
+     "layer": "medal",
+     "recipe": "twinkle",
+     "lo": 0.45,
+     "hi": 1,
+     "period_s": 1.2
+    }
+   ]
+  },
+  "A-LICH-CO": {
+   "file": "assets/A-LICH-CO.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-VANG-CHONG": {
+   "file": "assets/A-VANG-CHONG.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "sparkle",
+     "recipe": "twinkle",
+     "lo": 0.2,
+     "hi": 1,
+     "period_s": 0.9
+    }
+   ]
+  },
+  "A-GIA-LEN": {
+   "file": "assets/A-GIA-LEN.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-GIA-SUP": {
+   "file": "assets/A-GIA-SUP.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-TUI-VANG": {
+   "file": "assets/A-TUI-VANG.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-BAN-DO-MY": {
+   "file": "assets/A-BAN-DO-MY.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "ring",
+     "recipe": "twinkle",
+     "lo": 0.15,
+     "hi": 1,
+     "period_s": 1.0
+    }
+   ]
+  },
+  "A-CHAM-LAN": {
+   "file": "assets/A-CHAM-LAN.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-QUA-DIA-CAU": {
+   "file": "assets/A-QUA-DIA-CAU.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "dots",
+     "recipe": "twinkle",
+     "lo": 0.4,
+     "hi": 1,
+     "period_s": 1.1
+    }
+   ]
+  },
+  "A-LICH-THANG-11": {
+   "file": "assets/A-LICH-THANG-11.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-DOAN-XE": {
+   "file": "assets/A-DOAN-XE.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-BONG-BAU-DUC": {
+   "file": "assets/A-BONG-BAU-DUC.svg",
+   "kind": "icon",
+   "motion": [
+    {
+     "layer": "wind",
+     "recipe": "twinkle",
+     "lo": 0.3,
+     "hi": 1,
+     "period_s": 0.4
+    }
+   ]
+  },
+  "A-DAM-DONG": {
+   "file": "assets/A-DAM-DONG.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-MU-CANH-SAT": {
+   "file": "assets/A-MU-CANH-SAT.svg",
+   "kind": "icon",
+   "motion": []
+  },
+  "A-ICON-TAC": {
+   "file": "assets/A-ICON-TAC.svg",
+   "kind": "icon",
+   "motion": []
+  },
+  "A-ICON-VA-CHAM": {
+   "file": "assets/A-ICON-VA-CHAM.svg",
+   "kind": "icon",
+   "motion": []
+  },
+  "A-ICON-TROM": {
+   "file": "assets/A-ICON-TROM.svg",
+   "kind": "icon",
+   "motion": []
+  },
+  "A-ICON-DONG": {
+   "file": "assets/A-ICON-DONG.svg",
+   "kind": "icon",
+   "motion": []
+  },
+  "A-DONG-HO-CA": {
+   "file": "assets/A-DONG-HO-CA.svg",
+   "kind": "icon",
+   "motion": [
+    {
+     "layer": "hand",
+     "recipe": "rotate",
+     "center": [
+      100,
+      100
+     ],
+     "period_s": 0.8
+    }
+   ]
+  },
+  "A-BIEN-TREO": {
+   "file": "assets/A-BIEN-TREO.svg",
+   "kind": "illustration",
+   "motion": []
+  },
+  "A-SAI-X": {
+   "file": "assets/A-SAI-X.svg",
+   "kind": "diagram",
+   "motion": []
+  },
+  "A-NO": {
+   "file": "assets/A-NO.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "sparkle",
+     "recipe": "twinkle",
+     "lo": 0.2,
+     "hi": 1,
+     "period_s": 0.8
+    }
+   ]
+  },
+  "A-TIN-DON": {
+   "file": "assets/A-TIN-DON.svg",
+   "kind": "illustration",
+   "motion": [
+    {
+     "layer": "dots",
+     "recipe": "twinkle",
+     "lo": 0.3,
+     "hi": 1,
+     "period_s": 0.8
+    }
+   ]
+  },
+  "A-NUT-DANG-KY": {
+   "file": "assets/A-NUT-DANG-KY.svg",
+   "kind": "ui",
+   "motion": []
+  },
+  "A-KHI-THAC-MAC": {
+   "file": "assets/A-KHI-THAC-MAC.png",
+   "kind": "mascot",
+   "motion": []
+  },
+  "A-KHI-NGAC-NHIEN": {
+   "file": "assets/A-KHI-NGAC-NHIEN.png",
+   "kind": "mascot",
+   "motion": []
+  },
+  "A-KHI-THICH": {
+   "file": "assets/A-KHI-THICH.png",
+   "kind": "mascot",
+   "motion": []
+  },
+  "A-KHI-LOGO": {
+   "file": "assets/A-KHI-LOGO.png",
+   "kind": "mascot",
+   "motion": []
+  }
+ },
+ "input_hash": "8f92178fc33547ebc5af33525b76e318fbb57c2b35018d44887f178a579aae11",
+ "font_files": [
+  "BeVietnamPro-Bold.ttf",
+  "BeVietnamPro-ExtraBold.ttf",
+  "BeVietnamPro-Medium.ttf",
+  "BeVietnamPro-Regular.ttf"
+ ]
+}
