@@ -29,7 +29,8 @@ NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), 
             ("mặt", "trời"), ("năng", "lượng"), ("đúng", "bằng"), ("y", "như"),
             ("mỗi", "giây"), ("theo", "dõi"), ("uốn", "cong"), ("gần", "ba"), ("từ", "con"),
             ("phát", "thanh"), ("con", "đường"), ("ghi", "âm"), ("chấm", "điểm"),
-            ("phẩy", "năm"), ("đường", "nét"), ("chín", "mặt")}
+            ("phẩy", "năm"), ("đường", "nét"), ("chín", "mặt"),
+            ("hiệu", "ứng"), ("đứng", "yên")}
 NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm"}
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam",
               "chiếc", "con", "xe", "cây", "người", "vệ", "sân", "em"}   # cả lượng từ: 'hai mươi hai / chiếc' khó đọc
@@ -141,6 +142,16 @@ def _group_lines(lines: list[str], max_lines: int, too_short=None) -> list[list[
     for c in cuts:
         out.append(lines[prev:c]); prev = c
     return out
+
+
+def _subtitle_limit(segs: list[dict], i: int) -> int:
+    """Khung muộn nhất phụ đề của đoạn i được kéo tới: hết đoạn đó, hoặc hết các đoạn im lặng ngay sau nó."""
+    end = segs[i]["end_frame"]
+    for s in segs[i + 1:]:
+        if s["kind"] != "silent":
+            break
+        end = s["end_frame"]
+    return end
 
 
 def _subtitle_cues(seg: dict, fps: float, max_chars: int, max_lines: int, min_frames: int,
@@ -286,11 +297,11 @@ def build(project: Path, breath: float = 0.60, breath_scene: float = 0.90, quest
 
     srt, k = [], 1
     vfile = {v["segment"]: v["file"] for v in voice_track}
-    for sg in segs:
+    for si, sg in enumerate(segs):
         if sg["kind"] != "voice":
             continue
         pz = voice_pauses(project / vfile[sg["id"]], sg["start_frame"], fps) if sg["id"] in vfile else None
-        for c in _subtitle_cues(sg, fps, max_chars, max_lines, round(min_sub_s * fps), pauses=pz):
+        for c in _subtitle_cues({**sg, "end_frame": _subtitle_limit(segs, si)}, fps, max_chars, max_lines, round(min_sub_s * fps), pauses=pz):
             srt += [str(k), f"{_srt_time(c['start'], fps)} --> {_srt_time(c['end'], fps)}", *c["lines"], ""]
             k += 1
     (out / "subtitles.srt").write_text("\n".join(srt), encoding="utf-8")

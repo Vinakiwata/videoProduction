@@ -349,3 +349,24 @@ def test_split_lines_blind_spot_phrases():
     out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
     for bad, s in zip(["phẩy | năm", "đường | nét", "chín | Mặt"], out):
         assert bad not in s, s
+
+
+def test_split_lines_troxler_phrases():
+    cases = [
+        "màn hình điện thoại nhỏ làm hiệu ứng yếu hơn,",
+        "Các nhà khoa học từng giữ cho hình đứng yên tuyệt đối trên mắt: chỉ sau vài giây,",
+    ]
+    out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
+    for bad, s in zip(["hiệu | ứng", "đứng | yên"], out):
+        assert bad not in s, s
+
+
+def test_short_cue_extends_into_following_silence():
+    """Lời đếm ngắn ('Bắt đầu.') theo sau là đoạn im lặng: phụ đề được kéo vào khoảng lặng cho đủ 1 giây."""
+    segs = [{"id": "A", "kind": "voice", "start_frame": 0, "speech_end_frame": 17, "end_frame": 17, "text": "Bắt đầu."},
+            {"id": "B", "kind": "silent", "start_frame": 17, "end_frame": 150},
+            {"id": "C", "kind": "voice", "start_frame": 150, "speech_end_frame": 177, "end_frame": 189, "text": "Còn mười lăm giây."}]
+    assert tl._subtitle_limit(segs, 0) == 150
+    assert tl._subtitle_limit(segs, 2) == 189
+    cues = tl._subtitle_cues({**segs[0], "end_frame": tl._subtitle_limit(segs, 0)}, 30, 42, 2, 30)
+    assert cues[-1]["end"] - cues[-1]["start"] >= 30
