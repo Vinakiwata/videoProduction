@@ -55,7 +55,7 @@ def eye(cx, cy, rx, ry, iris_r, pupil=NV, iris=N):
 A["A-SACH-CO"] = svg(BV,
     f'<path d="M40 250 L300 220 L560 250 L560 590 L300 560 L40 590Z" fill="{D}"/>',
     f'<path d="M60 240 Q180 210 296 236 L296 548 Q180 524 60 552Z" fill="{W}"/><path d="M304 236 Q420 210 540 240 L540 552 Q420 524 304 548Z" fill="{W}"/>',
-    eye(178, 380, 90, 44, 30),
+    eye(178, 380, 90, 44, 30, pupil=D),
     "".join(f'<path d="M340 {300 + k * 38} L{500 - (k % 2) * 40} {300 + k * 38}" stroke="{N}" stroke-width="8" stroke-opacity="0.5"{RC}/>' for k in range(6)),
     g("spark", star4(80, 170, 22, Y) + star4(520, 150, 18, Y) + star4(300, 120, 26, Y)))
 

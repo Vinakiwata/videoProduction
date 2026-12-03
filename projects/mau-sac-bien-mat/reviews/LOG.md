@@ -23,3 +23,8 @@
 | 2026-12-03T15:05:17+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261203-150515/report.md](voice/20261203-150515/report.md) |
 | 2026-12-03T15:06:20+07:00 | timeline | ❌ KHÔNG ĐẠT | 84 | TML-A03 | [timeline/20261203-150618/report.md](timeline/20261203-150618/report.md) |
 | 2026-12-03T15:07:42+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261203-150727/report.md](timeline/20261203-150727/report.md) |
+| 2026-12-03T15:08:30+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261203-150829/report.md](script/20261203-150829/report.md) |
+| 2026-12-03T15:08:34+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261203-150831/report.md](design/20261203-150831/report.md) |
+| 2026-12-03T15:08:45+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261203-150843/report.md](animatic/20261203-150843/report.md) |
+| 2026-12-03T15:08:55+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261203-150854/report.md](timeline/20261203-150854/report.md) |
+| 2026-12-03T15:09:29+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-150927/report.md](animation/20261203-150927/report.md) |
