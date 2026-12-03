@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 25 khung từ MP4 (scale in_color_matrix=bt709) ở 0,5 / 3 / 8 / 13,5 / 18 / 24 / 27 / 32 / 38 / 43 / 48 / 52 / 57 / 63 / 68 / 72 / 78 / 82 / 86 / 91 / 95 / 100 / 106 / 110 / 113 s, xếp thành /tmp/k_rs.png rồi so với contact.png của 07. Khớp từng khung: ảnh bìa, phố kẹt + dấu hỏi, dòng kiến, thẻ úp đang bật (13,5 s), đường đua, biển 30, xe dồn cục, cột xe + đồng hồ bấm giờ + ''phanh mạnh hơn'', sóng + đèn phanh to dần (38 s), kính lúp, cầu kiến, cột 80%, thẻ 1 + hàng kiến, thẻ 2 + ba làn, thẻ 3 + kiến chờ, đèn điều tiết, thẻ 4 + kiến trong ổ gà, ba ổ gà, biểu đồ 30%, ''nhường một chút'', hai xe máy, vòng đua xe xanh, bốn thẻ, màn kết + nhãn AI. Chữ hai dòng ngắt đúng storyboard (''kiến: gần như / không tắc'', ''4. lấp ổ gà / bằng thân mình!'', ''1 xe chạy đều: / hết sóng tắc'', ''Cảm ơn bạn / đã xem!''). Không còn dòng kiến hay xe tràn ra ngoài ô. RND-A06 PSNR độ sáng ≥ 40 dB ở mọi khung mốc.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 3411 khung (113,7 s), bitrate trung bình 1,45 Mb/s (nhiều kiến chuyển động trên nền đất có chi tiết). Soi vùng cắt cỡ thật 700×500 ở cảnh nhiều chi tiết chuyển động nhất (7 s, S01-02: hai dòng kiến chạy ngược chiều trên đất cát, lá, sỏi, /tmp/k_crop.png): chân và râu kiến sắc nét, mép lá và đốm đất sạch, không vỡ khối, không nhoè. Phố kẹt (nhiều cửa sổ nhỏ, đèn phanh nhấp nháy) và ba làn kiến cũng không vỡ khối. RND-A04 đạt: không đoạn đứng hình > 4 giây.'
+  fix: ''

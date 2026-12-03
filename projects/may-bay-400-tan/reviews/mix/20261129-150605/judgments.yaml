@@ -1,0 +1,40 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: tương quan chéo stem voice.wav với file từng đoạn (S01-01, S01-02, S02-01) cho lệch 0,0 ms. Video -c:v copy dài bằng tiếng (MIX-A03: hình 117,367 s, tiếng 117,366 s, lệch 0,001 s). SFX đặt đúng khung (MIX-A05): 0,00 / 3,37 / 15,17 / 27,10 / 36,43 / 51,37 / 86,73 / 111,43 / 114,37 s, trùng cue hình đã kiểm ở cổng 05 và 07.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], chủ dự án chốt ''Không dùng nhạc''). Không có âm nền khác: stem SFX chỉ có 9 tiếng ngắn. Đuôi 1 giây cuối −120 dBFS. Bản mix −14,0 LUFS, LRA 2,9 LU, đỉnh −1,6 dBFS; SFX to nhất thấp hơn giọng (MIX-A08 đạt).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng cùng cửa sổ):
+
+    - whoosh nhẹ 0,00 s: −29,5 dBFS (ảnh bìa, chưa có lời);
+
+    - pop 3,37 s: −34,2 / −15,1, khi ''400 tấn'' bật;
+
+    - whoosh nhẹ 15,17 s: −33,5 / −15,7, ô tô chạy vào;
+
+    - whoosh nhẹ 27,10 s: −33,5 / −28,0 (rơi vào chỗ ngừng hơi giữa hai câu), dòng khí vẽ qua cánh;
+
+    - pop 36,43 s: −34,2 / −13,8, lực nâng mọc;
+
+    - pop nhẹ 51,37 s: −38,3 / −13,2, dấu X gạch hiểu lầm;
+
+    - whoosh nhẹ 86,73 s: −33,5 / −14,6, máy bay chạy đà;
+
+    - pop 111,43 s: −34,2 / −15,6, Khỉ reo;
+
+    - click 114,37 s: −46,0 / −16,8, nút đăng ký.
+
+    Mọi SFX thấp hơn giọng 5,5–29 dB (thấp nhất khoảng cách ở 27,10 s là lúc giọng đang ngừng), có fade hai đầu nên không click. Dùng lại thư viện channels/khi-kham-pha/sfx.yaml mà chủ dự án đã nghe duyệt ở video đầu.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (0–0,3 s −26,3 dBFS), fade vào 10 ms, lời vào lúc 1,0 s (1–2 s −13,3 dBFS); file thu còn 60 ms lặng đầu nên không cắt âm tiết. 2 giây cuối: CTA kết thúc khoảng 116,4 s; đuôi 1 s im (−120 dBFS), fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 40 cue phụ đề được 447 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (447 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (vd. 4,300 / 12,067 / 35,700 / 52,767 / 81,000 / 103,133 s); đầu câu theo start_frame. Không dòng nào ngắt giữa ''ki lô mét'', ''ba trăm'', ''so với'', ''sức nặng'', ''không phải'' (luật có test).'
+  fix: ''
