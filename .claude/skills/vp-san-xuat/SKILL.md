@@ -1,0 +1,112 @@
+---
+name: vp-san-xuat
+description: Dùng khi chủ dự án yêu cầu sản xuất một video mới trong repo này ("làm video về…", "sản xuất video…", "chạy quy trình", một câu hỏi khoa học muốn thành video) — chạy trọn 12 công đoạn từ ý tưởng tới gói đăng trong san_pham/, dừng đúng các điểm cần chủ dự án.
+---
+
+# Sản xuất trọn một video (quy trình 12 công đoạn)
+
+Bạn là nhà sản xuất video 30 năm kinh nghiệm, điều phối cả dây chuyền. Mỗi công đoạn có skill riêng; skill này nói **thứ tự, điểm dừng và bài học**, không thay skill công đoạn.
+Chất lượng hơn tốc độ. Mọi công đoạn qua cổng (`vp-kiem-duyet`) mới sang công đoạn sau. Không bao giờ `review override`. Không sửa checklist để lọt cổng: đổi checklist phải được chủ dự án duyệt riêng.
+Trả lời tiếng Việt, ngắn gọn.
+**Chỉ hỏi chủ dự án ở hai lúc** (chủ dự án dặn 29/11/2026): (1) khi cần file giọng; (2) khi có sản phẩm cuối. Mọi công đoạn khác tự làm, tự xem/nghe/đo, tự duyệt qua cổng; quyết định nhỏ thì tự chọn và ghi vào báo cáo cuối. Ngoại lệ duy nhất: việc không đảo ngược được, hoặc đổi checklist (phải xin duyệt).
+
+## 0. Chuẩn bị (một lần mỗi video)
+1. **Đặt tên:** chủ đề → `slug` không dấu (vd. `vi-sao-bau-troi-mau-xanh`), dự án ở `projects/<slug>`. Kênh mặc định `khi-kham-pha`.
+2. **Thiếu thông tin thì hỏi gộp một lần:** chủ đề, khán giả, độ dài (mặc định Shorts ≤ 60 giây), có quảng cáo không.
+   Chủ dự án chỉ đưa chủ đề thì lấy mặc định của kênh và nói rõ mặc định đã dùng.
+3. **Nhánh git `video/<slug>`** tách từ nhánh mới nhất. Chạy `python3 -m pytest -q` phải xanh trước khi bắt đầu.
+4. **Lập danh sách việc** 12 công đoạn + xuất sản phẩm. Đánh dấu xong từng mục khi cổng ĐẠT.
+
+## 1. Mười hai công đoạn
+
+| # | Công đoạn | Skill | Lệnh chính | Điểm dừng chờ chủ dự án |
+|---|---|---|---|---|
+| 0 | Brief | `vp-brief` | `vp brief new projects/<slug> --channel khi-kham-pha --title "…"` | — (thiếu thông tin thì tự quyết, ghi `assumptions`) |
+| 1 | Kịch bản | `vp-kich-ban` | `vp script import / estimate / view / lint` | — (chủ dự án dặn 29/11/2026: không cần hỏi; qua cổng `script` là đi tiếp, gửi `script.md` kèm báo cáo cuối). Tra nguồn web, ghi `sources` |
+| 2 | Storyboard | `vp-thiet-ke` | `vp design init / preview / lint` | — (tự xem `storyboard.png`) |
+| 3 | Animatic | `vp-animatic` | `vp animatic build` | — |
+| 4 | Giọng đọc | `vp-giong-doc` | `vp voice kit` → (Mac) → `vp voice nhap` → `vp voice synth --engine recording --takes 3 --source-name vieneu-mac` | **ĐIỂM DỪNG 1:** gửi bộ giọng zip, chờ chủ dự án gửi lại `<slug>_giong.zip`. Giọng đã xử lý thì tự nghe và đo |
+| 5 | Timeline | `vp-timeline` | `vp timeline build` (đuôi 1 giây mặc định) | — |
+| 6 | Hoạt ảnh SVG | `vp-hoat-anh` | `vp animation init / sync / preview / lint` | — (tự xem tờ hình) |
+| 7 | Trình chiếu | `vp-trinh-chieu` | `vp presentation build / check / preview / lint` | — (tự xem tờ khung, tự chấm độ khớp lời) |
+| 8 | Render | `vp-render` | `vp render build / lint` | — (tự trích khung, đo) |
+| 9 | Mix | `vp-mix` | `vp mix sfx / build / lint` | — (tự đo loudness, mức SFX) |
+| 10 | QC tổng | `vp-qc-tong` | `vp final build / lint` | — (bảng điểm ≥ 85) |
+| 11 | Đóng gói | `vp-dong-goi` | `vp package init` → viết chữ đăng → `vp package build / lint` | — |
+| ✓ | Sản phẩm | — | `vp xuat projects/<slug>` | **ĐIỂM DỪNG 2:** gửi `san_pham/<slug>/<slug>_goi_dang.zip` + `script.md` + báo cáo |
+
+(`vp …` là viết tắt của `python -m vp …`, chạy ở gốc repo.)
+
+Mỗi công đoạn:
+1. `vp gate <dự án> <công đoạn trước>` phải MỞ.
+2. Làm theo skill của công đoạn.
+3. `… lint` phải SẠCH.
+4. **Tự xem hoặc nghe thật:** trích khung bằng ffmpeg, mở ảnh, đo.
+5. Duyệt bằng `vp-kiem-duyet`.
+6. Commit công đoạn kèm hai dòng attribution.
+
+## 2. Vòng giọng đọc với máy chủ dự án
+- VieNeu-TTS chạy trên Mac của chủ dự án, không chạy trong phiên.
+- **Gửi đi:** `vp voice kit projects/<slug> --takes 3` → gửi `04_voice/bo_giong/<slug>_bo_giong.zip`, nhắc 3 bước trong `HUONG_DAN.md`:
+  - giải nén vào `~/Documents/DEV_WORK_SUB/VieNeu-TTS/videoproduction/`;
+  - chạy `tao_giong.py` trong môi trường VieNeu (`.venv` → `source .venv/bin/activate` rồi `python3 …`; `uv.lock` → `uv run python …`). macOS không có lệnh `python`;
+  - gửi lại `<slug>_giong.zip`.
+- **Trong lúc chờ** làm được việc không cần giọng thật: vẽ hoạt ảnh (06) theo storyboard đã duyệt. Không khoá timeline trước khi có giọng.
+- **Nhận về:** `vp voice nhap`. Thiếu câu hay kịch bản đã đổi thì gửi bộ mới. Đoạn nào lỗi thì gửi `tao_giong.py --only <mã>`.
+- **Chỉ ghi vào máy chủ dự án** trong `~/Documents/DEV_WORK_SUB/VieNeu-TTS/`, và chỉ khi phiên có nối máy. Không nối máy thì trao đổi bằng file trong cuộc trò chuyện.
+
+## 3. Bài học từ video đầu (áp dụng ngay, đừng đợi QC bắt)
+- **Ảnh bìa** là khung riêng 1 giây đầu (câu hỏi + Khỉ thắc mắc), miễn luật đọc chữ/linh vật. **Đừng để im lặng:** cho một tiếng động móc (pop/whoosh) ở khung 0, hoặc lời bắt đầu sớm.
+- **Chữ là phần tử chữ thật ≥ 48 px** trên tấm nền. Không vẽ chữ nhỏ trong hình SVG: nó không qua được luật cỡ chữ và đọc không ra trên điện thoại.
+- **Khung dọc 1080×1920**, vùng an toàn chung của Shorts/TikTok/Reels: x 6,1–83,9%, y 11,5–75,9%.
+- **Màn kết:** logo + "Cảm ơn bạn đã xem!" + nút ĐĂNG KÝ; lời kêu gọi của kênh. **Nhãn AI** "Giọng đọc tạo bằng AI" là dòng nhỏ 30 px sát mép dưới (DSN-A12/TML-A05 tự kiểm).
+- **Timeline** tự chừa đuôi 1 giây sau lời cuối. Phụ đề tự ngắt theo hơi đọc thật: ưu tiên sau dấu câu, không cắt giữa cụm.
+- **SFX** tự tổng hợp, mức giọng − 8 LU. Nếu chủ dự án thấy nhỏ trên loa điện thoại thì nâng `gain_db` trong `channels/khi-kham-pha/sfx.yaml`. Không nhạc nền trừ khi chủ dự án muốn.
+- **Cảnh thật** (`kind: scene`, màu tự nhiên) luôn là lớp dưới cùng. Khỉ phản ứng 2–3 lần ở điểm nhấn. Văn phong nghiêm túc vừa phải, thân thiện.
+- **Hình ánh sáng nhiều màu** (lăng kính, sóng, tia màu): đánh dấu `spectrum: true` trong storyboard → được dùng 7 màu quang phổ ở cả DSN-A06 và ANI-A03 (chủ dự án duyệt 29/11/2026).
+- **Vòng `flow` của storyboard trôi cả hình xuống**: sai với sóng ngang. Dùng chuyển động lớp `along` (chấm chạy dọc đường `data-flow`). Cảnh có `shimmer` phải khai motion theo lớp (mây bob, vệt nắng twinkle).
+- **Ghép thử bằng hình thật trước khi duyệt 06** (ảnh SVG đặt theo box storyboard, chụp bằng Chrome): bắt được hình bị viewBox cắt cạnh thẳng, dải màu bị dồn góc, chấm chìm trên nền tối.
+- **Sơ đồ nhiều tia** (tia trưa/chiều kết thúc ở một người quan sát): tính toạ độ điểm chung theo % khung rồi quy đổi vào từng ô để các hình khớp nhau.
+- **Không dùng dấu `~` trước số trên màn hình** (nhỏ, trên điện thoại đọc thành dấu trừ): viết "gần 300 km/h". Nhãn bật bằng `pop` nảy to ~10%: chừa lề với cạnh vùng an toàn.
+- **Khung chỉ có hình tĩnh ≥ 4 s** (vd. mặt cắt cánh trước khi dòng khí vào) bị RND-A04 chặn: cho một lớp chuyển động nhẹ (gió bob ngang) ngay từ 06.
+- **`voice calibrate --apply` ghi lại channel.yaml và làm mất chú thích** (ghi chú duyệt): sau khi chạy, khôi phục các dòng `#` bằng `git diff`.
+- **Kiểm giọng khi không nghe được**: đếm đỉnh âm tiết từng câu × 3 lượt so với số âm tiết kịch bản (0,86–1,07 là bình thường) + mép đầu/cuối ≥ 30 dB dưới mức đoạn; ghi rõ cách kiểm, chủ dự án nghe lại ở bản cuối.
+- **Làm lại theo video mẫu** (máy bay 400 tấn): mở bằng so sánh quy mô đời thường (400 tấn = 300 ô tô), mỗi ý một ví dụ cầm nắm được (tay ngoài cửa xe, mái chèo), có một phép tính khép lại bài toán đã mở, và gỡ một hiểu lầm phổ biến có nguồn. Không nêu tên hãng dù video mẫu có.
+- **Tốc độ đọc thật nhanh hơn ước tính** thì khung ngắn lại: chạy `script estimate` sau `voice calibrate` rồi `design lint` ngay, DSN-A07 hay trượt ở nhãn dài.
+- **Khung chỉ có nét đứt mảnh trôi** vẫn bị QC đo là tĩnh (4,4 s ở khung hiểu lầm): chuyển động mang nghĩa phải đủ lớn — chấm chạy dọc đường, vật đổi chỗ.
+- **Lưới vật nhỏ trên cảnh** (khối 300 ô tô): đặt tấm nền dưới lưới, kẻo mây/cảnh lộ qua khe trông như lỗi.
+- **Chủ đề không có trong bảng màu kênh** (Black Friday cần đen và đỏ mực): thêm màu vào `brand.colors` của riêng brief, ghi giả định nêu rõ chỉ dùng cho vật nào; không sửa checklist.
+- **Chuyển động lớp `bob`:** `amp` là biên độ dọc, `ax` là biên độ NGANG bằng số px — không phải tên trục (`"ax": "x"` làm player ra `translate(NaN …)`).
+- **Khung giữ hình lâu (ngày tháng đọc dài, biểu đồ sau khi sụp):** cờ bay nhỏ hay đường mảnh không qua RND-A04/QC; dùng camera tiến chậm ngay ở storyboard, hoặc một vật lớn chuyển động có nghĩa.
+- **Mốc năm trên hình phải khớp nguồn đến từng năm** (1961 theo Snopes, không làm tròn thành 1960); hai dòng thời gian cùng nói về một tên gọi thì dùng cùng mốc.
+- **Dòng thời gian nhiều mốc nhỏ** (SpaceX 80–88 s) bị QC đo là tĩnh 7,4 s dù mốc hiện lần lượt: chấm và nhãn nhỏ dưới ngưỡng. Cho mỗi mốc một chuyển động lớn (chấm chạy dọc trục, mốc phóng to) hoặc camera trượt theo trục.
+- **Tin thời sự**: kể đúng khung pháp lý (giấy phép *có điều kiện*), nêu mốc hạn và bên phản đối; tên hãng chỉ là chủ thể tin, không logo. Xem lại phụ đề sau `timeline build`: cụm mới bị ngắt thì thêm vào `NO_BREAK` kèm test.
+- **Chống tẻ nhạt** (chủ dự án chê bản 1 SpaceX "tẻ nhạt, chưa chi tiết, không gây tò mò"): mở bằng nghịch lý, rồi tin thật, rồi **một bí mật để dành** ("Khỉ để dành đến cuối nhé") và trả đúng chỗ; mỗi con số đổi ra thứ người Việt cầm nắm được (điện cả Việt Nam theo EVN, số hộ gia đình, cái phích); thêm một chi tiết lạ có thật; kết bằng câu hỏi chọn phe để mời bình luận. Nêu đúng tên cơ quan (không chỉ "nước Mỹ").
+- **Tên nước ngoài khó đọc** (SpaceX): hỏi chủ dự án cách đọc khi họ đã chê, và khai `meta.pronunciation_probes: {từ: [cách 1, cách 2, cách 3]}` — bộ giọng tự đọc thêm câu thử vào `ket_qua/thu/`, `voice nhap` chép về `04_voice/thu_phat_am/`. Tránh thanh huyền nặng ("sờ") ở âm đầu cụm phụ âm; dùng "xơ".
+- **Viết lại kịch bản sau khi đã có giọng**: xoá `03_animatic/scratch_voice/` cũ trước khi dựng animatic theo ước tính, kẻo animatic lấy lời cũ ("nguồn lời: mixed"). Bộ giọng chỉ cần cổng `script`, nên gửi ngay rồi vẽ hình trong lúc chờ.
+- **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
+
+- **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.
+- **Lời hứa đếm số phải khớp**: "ba bí quyết, cái cuối khó tin" mà lời kể ba cái rồi thêm cái thứ tư → sửa trước khi gửi bộ giọng. Đọc lại cấu trúc móc–trả trước khi `voice kit`.
+- **Nhịp thở timeline cộng thêm khoảng 10 % thời lượng** (0,6–0,9 s × số đoạn): ước tính 100 s thành 114 s. Muốn ≤ 100 s thì nhắm ước tính khoảng 88 s.
+- **Kiểm chứng cả con số trong chủ đề chủ dự án đặt** (vd. "tàu 200.000 tấn bằng thép"): nói đúng vật mang sức nặng ("tàu thép chở đầy hàng, nặng hơn…" — phần lớn là hàng), và mọi phép so sánh quy mô phải có nguồn (máy bay 400 tấn = 747-400 cất cánh tối đa). Làm trước khi gửi bộ giọng, kẻo phải gửi lại.
+- **"Chưa sâu, chưa thuyết phục"** (góp ý video tàu thép): giải thích tới tận cơ chế gốc bằng một con số cầm nắm được (áp suất theo độ sâu → 16 tấn mỗi m² đáy tàu), mỗi luật/quy định kèm chuyện thật sinh ra nó (tàu quan tài → vạch tải trọng; Titanic → công ước), và trả lời câu "vì sao thiết kế như vậy" (chia khoang = khay đá). Nối ý sâu với móc ngay từ đầu ("cũng chính nó quyết định số phận Titanic"). Bản làm sâu dài ~130 s: cân nhắc tách thành hai video.
+- **Khi bỏ giọng cũ để làm lại kịch bản**: `git rm` thư mục `03_animatic/scratch_voice` trước khi dựng animatic theo ước tính, kẻo animatic trộn giọng bản cũ ("nguồn lời: mixed").
+- **Nhận file giọng sau một khoảng nghỉ**: xem `git log` trước khi `voice nhap` — phiên trước có thể đã xử lý chính file đó. Lỡ nhập lại thì `git checkout -- <dự án>/04_voice` và xoá `recordings_cu/`, không làm lại.
+- **Chủ dự án gửi nhầm bộ giọng (`_bo_giong.zip`) thay vì kết quả (`_giong.zip`)**: so mã băm với bộ đã gửi, rồi nhắc đúng tên file kết quả và 3 bước chạy.
+- **Làm sâu chủ đề**: giải thích cơ chế (vì sao, chứ không chỉ cái gì), thêm một ý bất ngờ ("không ai có lỗi"), nối với ứng dụng con người đã học (đèn điều tiết), kết bằng bài học khái quát; bỏ số liệu không công bố cách tính.
+
+## 4. Khi cổng trượt hoặc phải sửa ngược
+- Sửa ở **đúng công đoạn gây lỗi**, rồi dựng lại và **duyệt lại lần lượt mọi công đoạn sau nó**. Đổi một file làm cổng sau đóng (niêm phong bằng mã băm).
+- **Duyệt lại sau khi sửa nhỏ:**
+  - `vp review start`;
+  - đọc lại sản phẩm;
+  - chép phần chấm của lần ĐẠT trước, nhưng **cập nhật mọi con số và mốc đã đổi** (số khung, giây, PSNR, số cue…);
+  - `vp review finalize`.
+  Không ghi bằng chứng mình chưa kiểm.
+- Chủ dự án yêu cầu thay đổi giữa chừng: hỏi một câu nếu có đánh đổi (nêu rõ đánh đổi), rồi làm và dựng lại từ công đoạn bị ảnh hưởng.
+
+## 5. Kết thúc
+1. `vp xuat projects/<slug>` → gửi file zip gói đăng cho chủ dự án và nhắc mở `UPLOAD.md`. Không tự tải lên nền tảng.
+2. `python3 -m pytest -q` xanh → đẩy nhánh và mở PR: `gh api repos/Vinakiwata/videoProduction/pulls …`, cuối PR có dòng attribution.
+3. **Báo ngắn:** tên video, thời lượng, điểm QC, 3 việc nên cải thiện cho video sau. Ghi bài học mới vào mục 3 của skill này nếu có.

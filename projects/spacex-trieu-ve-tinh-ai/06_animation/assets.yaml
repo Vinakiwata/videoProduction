@@ -1,0 +1,515 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: bầu trời sao đen xanh; Trái Đất khổng lồ nhìn từ quỹ đạo chiếm nửa dưới (đại dương xanh, lục địa xanh lá, mây trắng), viền khí quyển xanh sáng và Mặt Trời lóe ở
+    mép trái; bốn dòng sông ánh sáng do hàng nghìn chấm vệ tinh vàng–trắng uốn theo đường chân trời; một vệ tinh lớn (cánh pin xanh đậm, lõi chip vàng) nghiêng ở tiền cảnh bên phải; chữ vẽ trong hình bằng
+    font Be Vietnam Pro 800: ''1 TRIỆU'' vàng viền xanh đêm khổng lồ, ''VỆ TINH AI?!'' trắng viền đậm — không logo hãng'
+  layers:
+  - sky
+  - stars
+  - earth
+  - rim
+  - streams
+  - sun
+  - satellite
+  - glints
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-VU-TRU
+  file: assets/A-VU-TRU.svg
+  kind: scene
+  description: 'Bầu trời đêm vũ trụ khung dọc: nền xanh đêm thẫm nhạt dần thành xanh tím ở hai góc, dải Ngân Hà mờ chéo khung, hàng trăm ngôi sao trắng và vàng nhỏ nhấp nháy (lớp riêng), vài sao lớn hình
+    chữ thập'
+  layers:
+  - sky
+  - milky
+  - stars
+  - twinkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: twinkle
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 1.6
+  - layer: milky
+    recipe: bob
+    amp: 1
+    ax: 4
+    period_s: 8
+- id: A-TRAI-DAT
+  file: assets/A-TRAI-DAT.svg
+  kind: illustration
+  description: 'Trái Đất tròn lớn nhìn từ vũ trụ: đại dương xanh dương, lục địa xanh lá giản lược, mây trắng mỏng, viền khí quyển xanh nhạt phát sáng quanh mép'
+  layers:
+  - glow
+  - ocean
+  - land
+  - clouds
+  - night
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-VE-TINH-DAY
+  file: assets/A-VE-TINH-DAY.svg
+  kind: diagram
+  description: 'Vành đai vệ tinh DÀY ĐẶC quanh Trái Đất: hàng nghìn chấm vàng và trắng xếp thành nhiều vòng elip nghiêng, lấp lánh (lớp riêng) — tượng trưng 1 triệu vệ tinh; khớp đúng Trái Đất khi chồng
+    cùng ô'
+  layers:
+  - glow
+  - belt
+  - sparkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sparkle
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-TEN-LUA
+  file: assets/A-TEN-LUA.svg
+  kind: illustration
+  description: Tên lửa trắng thon dài đang bay thẳng lên, mũi nhọn, vây nhỏ ở đuôi, lửa cam vàng và khói trắng phụt dưới đuôi (lửa nhấp nháy, lớp riêng) — không logo, không chữ
+  layers:
+  - flame
+  - body
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flame
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 0.25
+- id: A-GIAY-PHEP
+  file: assets/A-GIAY-PHEP.svg
+  kind: illustration
+  description: Tờ giấy phép trắng có viền xanh đậm, dòng kẻ chữ giả màu xanh nhạt (không chữ thật), ô chữ ký và một ngôi sao vàng ở góc
+  layers:
+  - paper
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DAU-PHEP
+  file: assets/A-DAU-PHEP.svg
+  kind: icon
+  description: Con dấu tròn xanh lá có dấu tích trắng lớn ở giữa, viền răng cưa — 'được phép'
+  layers:
+  - stamp
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-VE-TINH
+  file: assets/A-VE-TINH.svg
+  kind: illustration
+  description: 'Vệ tinh trung tâm dữ liệu vẽ chung chung nhìn chéo: khối máy tính hình hộp ở giữa (có đèn xanh nhấp nháy), hai cánh pin mặt trời xanh đậm kẻ ô trắng dang hai bên, một tấm tản nhiệt trắng
+    gấp nếp phía dưới; không logo'
+  layers:
+  - wings
+  - radiator
+  - box
+  - lights
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lights
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-NHA-KHO-MAY-CHU
+  file: assets/A-NHA-KHO-MAY-CHU.svg
+  kind: illustration
+  description: 'Nhà kho trung tâm dữ liệu cắt ngang: mái xám, bên trong 3 dãy tủ máy chủ xanh đậm với đèn xanh và vàng nhấp nháy (lớp riêng), quạt làm mát trên mái quay (lớp riêng)'
+  layers:
+  - shell
+  - racks
+  - leds
+  - fan
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leds
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+  - layer: fan
+    recipe: rotate
+    center:
+    - 400
+    - 120
+    period_s: 1.0
+- id: A-O-KHOA
+  file: assets/A-O-KHOA.svg
+  kind: icon
+  description: Ổ khoá lớn màu vàng, quai trắng, giữa thân khoá có dấu hỏi xanh đậm — 'bí mật để dành'; thân khoá lắc nhẹ (lớp riêng)
+  layers:
+  - lock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lock
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.2
+- id: A-KHOI-NHO
+  file: assets/A-KHOI-NHO.svg
+  kind: diagram
+  description: Một khối lập phương màu trắng viền vàng — Starlink, khoảng 10.000 vệ tinh
+  layers:
+  - cube
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-LUOI-100
+  file: assets/A-LUOI-100.svg
+  kind: diagram
+  description: Lưới vuông 10 × 10 = 100 khối lập phương vàng giống hệt khối Starlink — 1 triệu vệ tinh; các hàng lấp lánh lần lượt (lớp riêng)
+  layers:
+  - cubes
+  - sparkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sparkle
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.8
+- id: A-NHA-MAY-DIEN
+  file: assets/A-NHA-MAY-DIEN.svg
+  kind: illustration
+  description: 'Một cụm nhà máy điện giản lược nhìn nghiêng: hai tháp làm mát trắng có hơi nước bốc lên (lớp riêng), nhà máy xanh đậm, cột điện vàng có tia sét — đại diện ''toàn bộ nhà máy điện Việt Nam'''
+  layers:
+  - ground
+  - plant
+  - pylon
+  - steam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: steam
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: pylon
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 0.6
+- id: A-DONG-HO-DIEN
+  file: assets/A-DONG-HO-DIEN.svg
+  kind: icon
+  description: Đồng hồ điện tròn nền trắng, mặt số xanh đậm, kim vàng quay tít (lớp riêng) và tia sét vàng nhỏ
+  layers:
+  - disc
+  - glyph
+  - needle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: needle
+    recipe: rotate
+    center:
+    - 100
+    - 108
+    period_s: 0.6
+- id: A-DAY-NHA
+  file: assets/A-DAY-NHA.svg
+  kind: illustration
+  description: Hai hàng nhà nhỏ mái cam tường trắng cửa sổ vàng sáng (lớp riêng nhấp nháy), dây điện vàng nối lên phía trên — 'cả trăm nghìn hộ gia đình'
+  layers:
+  - wires
+  - houses
+  - windows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: windows
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.1
+- id: A-GIOT-NUOC
+  file: assets/A-GIOT-NUOC.svg
+  kind: icon
+  description: Ba giọt nước xanh dương lớn rơi vào ống làm mát trắng — tốn nước (giọt rơi, lớp riêng)
+  layers:
+  - pipe
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drops
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+- id: A-NGAY-DEM
+  file: assets/A-NGAY-DEM.svg
+  kind: diagram
+  description: Trái Đất nửa sáng (xanh) nửa tối (xanh đậm) với đường ranh giới ngày–đêm thẳng đứng; Mặt Trời vàng ở bên trái chiếu tia; quỹ đạo vệ tinh chạy dọc ranh giới, vệ tinh với tấm pin luôn sáng
+    vàng hướng về Mặt Trời (vệ tinh chạy dọc quỹ đạo)
+  layers:
+  - sun
+  - earth
+  - sat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sat
+    recipe: bob
+    amp: 120
+    ax: 0
+    period_s: 5
+- id: A-NHIET-KE
+  file: assets/A-NHIET-KE.svg
+  kind: icon
+  description: Nhiệt kế trắng lớn, bầu xanh, vạch chia, cột chất lỏng xanh dương ở giữa; dấu hỏi vàng bên cạnh
+  layers:
+  - tube
+  - liquid
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TOA-NHIET
+  file: assets/A-TOA-NHIET.svg
+  kind: diagram
+  description: 'Hai ô so sánh xếp trên–dưới: ô trên ''Trái Đất'' — chip với quạt quay và dòng nước xanh mang nhiệt đi (mũi tên ra ngoài); ô dưới ''vũ trụ'' nền tối — chip đỏ cam nóng, các vòng sóng nhiệt
+    cam dội lại quanh chip vì không có gì mang đi (sóng đập, lớp riêng)'
+  layers:
+  - panels
+  - earthside
+  - fan
+  - spaceside
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fan
+    recipe: rotate
+    center:
+    - 390
+    - 150
+    period_s: 0.8
+  - layer: waves
+    recipe: twinkle
+    lo: 0.25
+    hi: 1
+    period_s: 0.8
+- id: A-PHICH-NUOC
+  file: assets/A-PHICH-NUOC.svg
+  kind: diagram
+  description: 'Mặt cắt cái phích nước: vỏ ngoài xanh, ruột thuỷ tinh trắng hai lớp, khe chân không giữa hai lớp (chấm mờ), nước nóng cam bên trong có hơi bốc lên ở miệng (lớp riêng), mũi tên nhiệt cam
+    dội ngược vào trong ở thành phích'
+  layers:
+  - shell
+  - vacuum
+  - glass
+  - water
+  - arrows
+  - steam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: steam
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.9
+- id: A-SO-SANH-TAN-NHIET
+  file: assets/A-SO-SANH-TAN-NHIET.svg
+  kind: diagram
+  description: Tủ máy chủ nhỏ (1 MW) đặt cạnh một tấm tản nhiệt trắng khổng lồ kẻ ô ở phía trên; nửa dưới để trống chỗ cho bốn sân bóng rổ
+  layers:
+  - rack
+  - radiator
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-SAN-BONG-RO-4
+  file: assets/A-SAN-BONG-RO-4.svg
+  kind: diagram
+  description: Bốn sân bóng rổ nhìn từ trên (nền cam đất, vạch trắng, vòng giữa) xếp 2 × 2, đặt ngay dưới tấm tản nhiệt để so diện tích; khớp khi chồng cùng ô với A-SO-SANH-TAN-NHIET
+  layers:
+  - courts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-VA-CHAM
+  file: assets/A-VA-CHAM.svg
+  kind: diagram
+  description: Nhiều quỹ đạo elip trắng mảnh giao nhau quanh một Trái Đất nhỏ ở giữa, vệ tinh vàng trên các quỹ đạo chạy vòng (lớp riêng); vài cặp vệ tinh bay sát có vòng cảnh báo cam nhấp nháy (lớp riêng)
+  layers:
+  - orbits
+  - earth
+  - sats
+  - warn
+  - debris
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: warn
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.6
+  - layer: sats
+    recipe: rotate
+    center:
+    - 300
+    - 300
+    period_s: 30
+- id: A-PHAN-DOI
+  file: assets/A-PHAN-DOI.svg
+  kind: illustration
+  description: Ba tấm biển phản đối giơ cao bằng ba cánh tay (dáng giản lược), mỗi biển có dấu chấm than lớn (vẽ bằng hình) — không logo, không chữ
+  layers:
+  - signs
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KE-HOACH
+  file: assets/A-KE-HOACH.svg
+  kind: illustration
+  description: Tờ kế hoạch trắng có hình vệ tinh nhỏ và mũi tên đi ra xa, bên cạnh đồng hồ cát vàng — 'chưa duyệt, còn chờ'
+  layers:
+  - paper
+  - hourglass
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hourglass
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-DONG-THOI-GIAN
+  file: assets/A-DONG-THOI-GIAN.svg
+  kind: diagram
+  description: 'Dòng thời gian thẳng đứng: đường trắng dọc với 3 vòng tròn trắng rỗng cách đều (mốc 2026, 2033, 2040); số năm đặt bằng phần tử chữ bên phải'
+  layers:
+  - axis
+  - rings
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-CHAM-SANG
+  file: assets/A-CHAM-SANG.svg
+  kind: icon
+  description: Chấm tròn vàng sáng có quầng vàng mờ toả ra (lớp riêng đập nhẹ) — đánh dấu mốc đang được nhắc
+  layers:
+  - halo
+  - core
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: halo
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — ảnh bìa và lúc nghe 'đưa cả trung tâm dữ liệu lên vũ trụ'
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — 'vũ trụ lạnh, chắc làm mát dễ?'
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui giơ tay — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

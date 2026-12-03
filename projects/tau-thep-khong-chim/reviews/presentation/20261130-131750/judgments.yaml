@@ -1,0 +1,34 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Khung dọc 1080×1920. So check/contact.png (108 khung mốc) với 02_design/frames và ảnh ghép hình thật: vị trí, lớp và nền khớp storyboard.
+
+    - S01: ảnh bìa đủ từ khung 0 (''TÀU 200.000 TẤN / SAO KHÔNG / CHÌM?!'', tàu nổi, đinh chìm, Khỉ thắc mắc, logo); cốc nước + đinh rơi chạm đáy; tàu trượt vào biển + ''hơn 200.000 tấn''; lưới 500 máy bay + Khỉ ngạc nhiên; thân tàu bí ẩn trên mặt cắt biển; tàu nghiêng có ổ khoá.
+
+    - S02: thân tàu hạ xuống nước, mũi tên dạt nước; mũi tên lực đẩy vàng; cân hai đĩa + hai nhãn; tàu hạ dần + lực đẩy mọc; hai mũi tên bằng nhau + ''bằng nhau: tàu nổi''.
+
+    - S03: khối nước + ''195.000 m³'' + ''78 bể bơi Olympic'' nối sang lưới bể bơi; khối thép nổi rồi rơi xuống đáy cạnh tàu; khoang không khí wipe vào + hai dòng chữ; câu chốt + Khỉ thích lắm.
+
+    - S04: vạch tải trọng, nước dâng tới vạch, ''tới vạch: dừng''; cửa sông.
+
+    - S05: khoang mũi ngập; tàu 16 khoang ngang chuyển sang chúi có tảng băng (đã thay dải nước mờ chữ nhật bằng bọt khí ở mũi); viên giấy bạc chìm; thuyền nổi + ba đồng xu.
+
+    - S06: bình luận + Khỉ vui; màn kết logo, ''Cảm ơn bạn đã xem!'', nút THEO DÕI, nhãn AI sát mép dưới.
+
+    Không khung giữa/cuối nào trống (PRS-A04 đạt), lỗi JS 0.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: '24 khung hình: crossfade 18, cut 6, đúng storyboard (timeline transition_in). Khung chuyển cảnh mờ dần sạch trong contact.png; các cut (S01-02-a→b cùng biển và tàu, S02-01→S02-02 và S02-04-a→b cùng mặt cắt tàu, S03-01→S03-02 cùng dòng ''78 bể bơi Olympic'', S05-03-a→b cùng chậu nước) giữ nguyên nền và đối tượng chung, chỉ thêm lớp; không giật, không khung kẹt hai cảnh.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026, ''chỉ hỏi tôi 2 lúc'') và sẽ xem bản cuối. Người duyệt chấm bằng cách đối chiếu khung mốc với giọng thật (timeline + phụ đề ngắt theo lặng thật): đinh chạm nước 1,7 s trong cue ''Thả một cây đinh thép… nó chìm ngay''; tàu trượt vào 3,9 s đúng ''Vậy mà một con tàu thép''; lưới máy bay 7,5 s đúng ''bằng năm trăm chiếc máy bay'' (7,57 s); ổ khoá 13,8 s đúng ''Và cuối video''; tàu hạ xuống 17,2 s đúng ''Khi tàu hạ xuống nước''; cân 25,9 s trong ''Ác-si-mét đã tìm ra lực đẩy ấy bằng đúng''; hai lực bằng nhau 32,5 s đúng ''Tới khi lực đẩy bằng sức nặng''; ''195.000 m³'' 38,4 s đúng ''chừng một trăm chín mươi lăm nghìn''; khối thép rơi 48,0 s trong ''…nên chìm''; ''tới vạch: dừng'' 61,3 s đúng ''Chất hàng tới vạch ấy''; tàu chúi 77,7 s đúng ''Tảng băng làm thủng''; thuyền 83,0 s đúng ''Gấp chính miếng ấy''; Khỉ vui 89,8 s đúng ''Bình luận cho Khỉ biết nhé''. Lệch ≤ 0,5 s ở mọi mốc.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'check_manifest.fonts: trình duyệt nạp ''Be Vietnam Pro 700'' và ''800'', font nhúng base64 (OFL). Xem các khung chữ: ''đinh thép: chìm'', ''hơn 200.000 tấn'', ''= 500 máy bay 400 tấn'', ''bí mật trong thân tàu'', ''cuối video: khi nào chìm?'', ''Ác-si-mét tìm ra'', ''nước bị chiếm chỗ'', ''sâu hơn: đẩy mạnh hơn'', ''bằng nhau: tàu nổi'', ''195.000 m³'' (ký tự ³ có trong font), ''78 bể bơi Olympic'', ''thép đặc: cạnh 29 m'', ''trung bình: nhẹ hơn nước'', ''nổi nhờ chiếm đủ nhiều nước'', ''vạch tải trọng'', ''nước ngọt: chìm sâu hơn'', ''nước chiếm chỗ không khí'', ''16 khoang, chịu được 4 / thủng 5 khoang: chìm'', ''gấp thuyền: nổi'', ''chở được bao nhiêu xu?'' — dấu tiếng Việt đủ, không ký tự thay thế, chữ trong tấm nền xanh đậm, không tràn (vp.measure sạch). contact_ui.png (giao diện nền tảng che nhiều nhất): không chữ, Khỉ, nút nào bị che.'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần (DSN-A11): ngạc nhiên ở S01-02 (tàu nặng bằng 500 máy bay mà nổi), thích lắm ở S03-05 (câu chốt), vui ở S06-01 (mời bình luận); ảnh bìa không tính. Màn kết có logo Khỉ Khám Phá. PNG giữ tỉ lệ, không phóng quá cỡ (≤ 281/512 px, logo 540/1024 px). Khỉ ở góc phải dưới trên mặt nước, không che tàu hay chữ, luôn trong vùng an toàn. Nền và chữ theo brand (#0B3D91, #0078E0, chữ vàng #FFC907/trắng).'
+  fix: ''

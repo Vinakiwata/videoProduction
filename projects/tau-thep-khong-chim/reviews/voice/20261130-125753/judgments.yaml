@@ -1,0 +1,38 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm.
+
+    (1) Tách theo câu: 28 câu, mỗi câu 3 lượt tạo độc lập; dây chuyền chọn lượt gần tốc độ kênh và cao độ trung vị.
+
+    (2) Đếm đỉnh âm tiết (300–2500 Hz) của đoạn đã chọn so với số âm tiết kịch bản: 0,90–1,08 ở 18/19 đoạn (vd. S01-02 27/28, S02-04 26/26, S06-01 17/17, S06-02 15/15); S03-03 19/25 nhưng ba lượt dài 6,08/5,76/5,68 s, đoạn chọn 5,66 s = 4,42 âm tiết/giây đúng tốc độ kênh với đủ 25 âm tiết — bộ đếm gộp cụm số đọc liền, không phải sót chữ.
+
+    (3) Tổng 82,4 s (ước tính 84,7 s): đọc đủ, không lặp câu.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: meta.pronunciation khai 'Ác-si-mét' → 'Ác si mét', 'Olympic' → 'ô lim pích', 'Titanic' → 'ti ta ních' (viết rời âm tiết, vần ních/pích đúng chính tả); bộ giọng có câu thử phát âm hai cách cho Titanic và Olympic (4 file trong 04_voice/thu_phat_am) — giữ cách thứ nhất, chủ dự án nghe bản cuối, đổi được bằng một dòng. Mọi số viết bằng chữ ('hai trăm nghìn', 'một trăm chín mươi lăm nghìn', 'bảy mươi tám', 'hai mươi chín', 'mười sáu'). Không ký hiệu.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 19 đoạn.
+
+    - Đỉnh −1,52…−1,50 dBFS, không mẫu chạm 0 dBFS: không méo.
+
+    - Đầu đoạn: 10 ms đầu −101,3…−58,1 dBFS, thấp hơn mức đoạn (−19,2…−14,8) ≥ 42,7 dB: không cắt chữ đầu, không tiếng bụp.
+
+    - Cuối đoạn: 10 ms cuối −89,7…−43,8 dBFS; thấp nhất cách mức đoạn 27,8 dB ở S02-04 (''…và nổi.'') và 31 dB ở S04-01 (''…phải dừng.'') — đường bao giảm dần (−14 → −39 → −48 dB trong 200/100/50 ms cuối) là đuôi âm mũi tắt tự nhiên, không cắt cụt; timeline thêm nhịp thở sau đó.
+
+    - Toàn bài −16,4 LUFS, LRA 2,0 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: 'Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Độ lệch cao độ giữa các đoạn 2,12 nửa cung (manifest pitch_spread_semitones). Tốc độ 3,89–5,23 âm tiết/giây; cân tốc độ chỉ chỉnh 4 đoạn: S03-01 chậm lại 0,90 (chuỗi số dài ''một trăm chín mươi lăm nghìn mét khối''), S06-02 CTA 0,91 (cùng kiểu CTA các video trước), S04-02 1,0025 và S05-03 1,029. Mọi đoạn chuẩn −16 LUFS, đỉnh −1,5 dBTP.'
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: câu hai vế có ngừng ở dấu chấm/phẩy (lặng giữa câu S04-02 0,52 s, S05-01 0,52 s ở ''Vậy tàu chìm khi nào?'', S06-01 0,52 s trước ''Bình luận cho Khỉ biết nhé!'', S04-01 0,44 s trước ''Chất hàng tới vạch ấy''); câu một hơi như S03-02, S06-02 lặng 0,02–0,04 s. Câu ngắn ''Bạn thử nhé.'' tách riêng. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: pass
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
+  fix: ''
