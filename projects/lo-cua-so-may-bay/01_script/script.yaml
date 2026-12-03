@@ -1,0 +1,275 @@
+meta:
+  title: Cửa sổ máy bay có một lỗ thủng, và nó giúp bạn an toàn
+  language: vi
+  target_duration_s: 110
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 110 giây, người xem giải thích lại được vì sao cửa sổ máy bay có một lỗ nhỏ: ở độ cao bay, khoang được giữ áp suất cao hơn bên ngoài nên mỗi ô bằng tờ A4 bị đẩy ra với lực hơn ba trăm ki lô gam, lặp lại mỗi chuyến; sau các tai nạn Comet năm 1954 cửa sổ được bo tròn và thiết kế theo nguyên tắc luôn có dự phòng; cửa sổ có ba lớp (trong chống xước, giữa dự phòng, ngoài chịu lực); lỗ trên lớp giữa cân bằng áp suất hai bên lớp giữa nên toàn bộ lực dồn lên lớp ngoài, giữ lớp giữa nguyên sức để gánh thay nếu lớp ngoài hỏng, và cho hơi ẩm thoát ra để kính đỡ mờ — rồi lần tới bay sẽ tìm lỗ đó, bình luận chi tiết lạ trên máy bay và bấm Theo dõi kênh.'
+  pronunciation:
+    A bốn: a bốn
+sources:
+- id: SRC1
+  title: 'Gizmodo/io9 - Why Is There A Hole In Airplane Windows? (Boeing 737 maintenance manual; Marlowe Moncur, GKN Aerospace): outer pane is the primary structural window and normally bears all cabin pressurization stress; middle pane is a fail-safe that holds pressure if the outer pane fails; inner scratch pane is non-structural; breather hole equalizes pressure between cabin and the air gap so pressure acts only on the outer pane; air-gap design meant to prevent fogging and frosting'
+  url: https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371
+  accessed: '2026-12-03'
+- id: SRC2
+  title: Fortune (2015), citing pilot Mark Vanhoenacker in Slate - breather hole in the middle pane regulates pressure on the windows and releases moisture so the window stays mostly fog-free
+  url: https://fortune.com/2015/06/01/airplane-window-holes/
+  accessed: '2026-12-03'
+- id: SRC3
+  title: 'IFLScience - Why is there a tiny hole in airplane windows: hole lets cabin air into the gap so pressure is on the outer pane, the strongest; if the outer pane fails the middle pane takes over'
+  url: https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433
+  accessed: '2026-12-03'
+- id: SRC4
+  title: '14 CFR 25.775 Windshields and windows (d): window panels must withstand maximum cabin pressure differential loads after any single failure in the installation'
+  url: https://www.law.cornell.edu/cfr/text/14/25.775
+  accessed: '2026-12-03'
+- id: SRC5
+  title: 'EASA CS 25.841 / FAA 14 CFR 25.841: pressurised cabins must provide a cabin pressure altitude of not more than 2438 m (8000 ft) at maximum operating altitude'
+  url: https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=29
+  accessed: '2026-12-03'
+- id: SRC6
+  title: 'AOPA - Turbine pilot: pressure pointers (a typical jet in the 30,000-foot range maintains a maximum pressure differential of 8 to 9 psi)'
+  url: https://www.aopa.org/news-and-media/all-news/2008/february/pilot/turbine-pilot-pressure-pointers
+  accessed: '2026-12-03'
+- id: SRC7
+  title: 'FAA Lessons Learned - de Havilland DH-106 Comet 1: in-flight breakups, fuselage fatigue at window corners from repeated pressurization'
+  url: https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV
+  accessed: '2026-12-03'
+- id: SRC8
+  title: 'Business Insider - Why airplane windows have tiny holes (asked the FAA): three panes; bleed hole balances pressure between cabin and air gap; outer pane takes the pressure, middle pane is a fail-safe'
+  url: https://www.businessinsider.in/why-airplane-windows-have-tiny-holes/articleshow/62060678.cms
+  accessed: '2026-12-03'
+scenes:
+- id: S01
+  title: Móc
+  purpose: Cửa sổ máy bay có một lỗ thủng nhỏ — nghe đáng sợ nhưng nó giữ bạn an toàn, lý do khéo hơn bạn nghĩ
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: cửa sổ máy bay nhìn từ trong, kính lúp soi lỗ nhỏ ở mép dưới, Khỉ thắc mắc'
+    on_screen_text: CỬA SỔ MÁY BAY BỊ THỦNG?
+  - id: S01-01
+    kind: voice
+    text: Lần tới ngồi cạnh cửa sổ máy bay, hãy nhìn sát mép dưới tấm kính. Bạn sẽ thấy một lỗ thủng nhỏ xíu.
+    visual: Cửa sổ máy bay nhìn từ ghế, mây trôi ngoài kia; vòng sáng khoanh lỗ nhỏ ở mép dưới
+    on_screen_text: một lỗ thủng nhỏ xíu
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC8
+    est_duration_s: 5.2
+  - id: S01-02
+    kind: voice
+    text: Ở độ cao mười cây số, một lỗ thủng trên cửa sổ nghe thật đáng sợ. Nhưng chính nó đang giữ bạn an toàn, theo một cách khéo hơn bạn nghĩ.
+    visual: Máy bay nhỏ giữa bầu trời cao, mặt đất xa tít bên dưới
+    on_screen_text: lỗ thủng giữ bạn an toàn?
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 7.0
+- id: S02
+  title: Cửa sổ phải chịu gì
+  purpose: Khoang được bơm khí nên đẩy cửa sổ ra hơn 300 kg mỗi ô A4, lặp lại mỗi chuyến; tai nạn Comet dạy phải bo tròn và luôn có dự phòng
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Trước hết, hãy xem cửa sổ phải chịu gì. Ở độ cao bay, không khí ngoài kia loãng tới mức không thở nổi.
+    visual: Bầu trời xanh thẫm ở độ cao bay, ít chấm không khí thưa
+    on_screen_text: 'ngoài kia: không khí loãng'
+    source_ids:
+    - SRC5
+    est_duration_s: 5.2
+  - id: S02-02
+    kind: voice
+    text: Nên máy bay bơm khí vào khoang, giữ cho bạn như đang đứng trên một ngọn núi cao khoảng hai nghìn bốn trăm mét.
+    visual: Ngọn núi có cờ trên đỉnh, nhãn độ cao
+    on_screen_text: như trên núi cao 2 400 m
+    source_ids:
+    - SRC5
+    est_duration_s: 5.4
+  - id: S02-03
+    kind: voice
+    text: Không khí trong khoang đẩy ra mạnh hơn hẳn bên ngoài đẩy vào. Mỗi ô bằng một tờ giấy A bốn bị đẩy ra với lực bằng sức nặng của hơn ba trăm ki lô gam.
+    visual: 'Mặt cắt thân máy bay: mũi tên lớn đẩy ra, mũi tên nhỏ đẩy vào; tờ A4 bị một khối nặng đẩy'
+    on_screen_text: 'mỗi tờ A4: hơn 300 kg'
+    sfx:
+    - pop
+    source_ids:
+    - SRC6
+    - SRC5
+    est_duration_s: 8.1
+  - id: S02-04
+    kind: voice
+    text: Và lực ấy lặp lại sau mỗi lần cất cánh, hạ cánh.
+    visual: Đường bay lên xuống lặp lại, thân máy bay phồng lên xẹp xuống
+    on_screen_text: lặp lại mỗi chuyến bay
+    source_ids:
+    - SRC7
+    est_duration_s: 2.7
+  - id: S02-05
+    kind: voice
+    text: Năm một nghìn chín trăm năm mươi tư, những chiếc Comet, máy bay phản lực chở khách đầu tiên, vỡ giữa trời vì vết nứt lan ra từ góc những ô cửa vuông.
+    visual: Ô cửa vuông có vết nứt lan từ các góc
+    on_screen_text: '1954: nứt từ góc cửa vuông'
+    source_ids:
+    - SRC7
+    est_duration_s: 7.4
+  - id: S02-06
+    kind: voice
+    text: Từ đó, cửa sổ máy bay luôn bo tròn. Và mọi thứ phải được thiết kế để nếu một phần hỏng, vẫn còn dự phòng. Đó chính là chìa khóa của lỗ thủng.
+    visual: Ô cửa bo tròn có dấu tích; hai cột cùng đỡ, một cột nứt thì cột kia vẫn giữ
+    on_screen_text: luôn phải có dự phòng
+    source_ids:
+    - SRC7
+    - SRC4
+    est_duration_s: 7.4
+- id: S03
+  title: Ba lớp kính
+  purpose: 'Cửa sổ có ba lớp: trong chống xước, ngoài chịu lực chính, giữa cũng đủ chắc — và lỗ nằm trên lớp giữa'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Cửa sổ máy bay thật ra có ba lớp nhựa trong.
+    visual: Cửa sổ tách ra thành ba lớp xếp cạnh nhau
+    on_screen_text: 3 lớp nhựa trong
+    source_ids:
+    - SRC1
+    - SRC8
+    est_duration_s: 2.5
+  - id: S03-02
+    kind: voice
+    text: Lớp trong cùng, chỗ bạn chạm tay vào, chỉ để chống xước. Nó không chịu lực.
+    visual: Lớp trong cùng sáng lên, ngón tay chạm vào
+    on_screen_text: 'lớp trong: chống xước'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.6
+  - id: S03-03
+    kind: voice
+    text: Lớp ngoài cùng là lớp chính, gánh toàn bộ lực ép.
+    visual: Lớp ngoài cùng sáng lên, mũi tên lực ép
+    on_screen_text: 'lớp ngoài: gánh lực ép'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.5
+  - id: S03-04
+    kind: voice
+    text: Lớp giữa cũng đủ chắc để tự gánh lực ấy. Và lỗ thủng nằm chính trên lớp giữa này.
+    visual: Lớp giữa sáng lên, lỗ nhỏ được khoanh
+    on_screen_text: lỗ ở lớp giữa
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.3
+  - id: S03-05
+    kind: voice
+    text: Vậy sao lại khoan thủng một lớp quan trọng như thế?
+    visual: Dấu hỏi lớn trên lớp giữa
+    on_screen_text: sao lại khoan thủng?
+    est_duration_s: 2.5
+- id: S04
+  title: Lỗ thủng làm gì
+  purpose: Lỗ cân bằng áp suất hai bên lớp giữa nên lực dồn lên lớp ngoài; lớp giữa thành dự phòng nguyên sức; nếu lớp ngoài hỏng, lớp giữa gánh thay; còn cho hơi ẩm thoát
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Giữa lớp giữa và lớp ngoài có một khe không khí mỏng.
+    visual: 'Mặt cắt: khe không khí giữa lớp giữa và lớp ngoài'
+    on_screen_text: khe không khí mỏng
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+  - id: S04-02
+    kind: voice
+    text: Lỗ thủng nối khe đó với khoang máy bay, nên áp suất hai bên lớp giữa luôn bằng nhau.
+    visual: Chấm không khí đi qua lỗ vào khe; mũi tên hai bên lớp giữa bằng nhau
+    on_screen_text: 'hai bên lớp giữa: bằng nhau'
+    source_ids:
+    - SRC1
+    - SRC8
+    est_duration_s: 4.3
+  - id: S04-03
+    kind: voice
+    text: Không bị đẩy bên nào, lớp giữa được nghỉ. Toàn bộ lực ép dồn hết lên lớp ngoài.
+    visual: Mũi tên lớn dồn lên lớp ngoài; lớp giữa thảnh thơi
+    on_screen_text: lực dồn lên lớp ngoài
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.1
+  - id: S04-04
+    kind: voice
+    text: Nhờ vậy, lớp giữa là một tấm khiên dự phòng còn nguyên sức, chờ sẵn.
+    visual: Lớp giữa như tấm khiên sáng lên
+    on_screen_text: 'lớp giữa: khiên dự phòng'
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC8
+    est_duration_s: 3.4
+  - id: S04-05
+    kind: voice
+    text: Nếu lớp ngoài nứt, lớp giữa lập tức gánh thay, đủ để máy bay xuống thấp hơn và bay tiếp an toàn.
+    visual: Lớp ngoài nứt; mũi tên lực chuyển sang lớp giữa; máy bay hạ độ cao
+    on_screen_text: 'lớp ngoài nứt: lớp giữa gánh'
+    source_ids:
+    - SRC1
+    - SRC3
+    - SRC4
+    est_duration_s: 5.0
+  - id: S04-06
+    kind: voice
+    text: 'Nói cách khác, lỗ thủng quyết định trước: nếu có lớp nào hỏng, đó phải là lớp ngoài.'
+    visual: Lớp ngoài được đánh dấu chịu trước; lớp giữa an toàn phía sau
+    on_screen_text: quyết định trước lớp nào chịu
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 4.1
+  - id: S04-07
+    kind: voice
+    text: 'Lỗ còn một việc nữa: cho hơi ẩm trong khe thoát ra, để kính đỡ đọng sương, bạn mới ngắm được mây.'
+    visual: Hơi ẩm thoát qua lỗ, lớp sương trên kính tan dần, mây hiện ra
+    on_screen_text: 'cho hơi ẩm thoát: kính đỡ mờ'
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 5.0
+- id: S05
+  title: Kết
+  purpose: Lỗ được khoan có chủ đích; lần tới bay hãy tìm nó; mời bình luận, theo dõi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy lỗ thủng nhỏ xíu ấy không phải lỗi. Người ta khoan nó có chủ đích, để mọi chuyện, kể cả khi hỏng, đều diễn ra theo đúng kế hoạch.
+    visual: Cửa sổ máy bay, lỗ nhỏ có vòng sáng và dấu tích
+    on_screen_text: khoan có chủ đích
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 6.8
+  - id: S05-02
+    kind: voice
+    text: Lần tới bay, nhớ tìm nó nhé. Giờ bạn đã biết nó đang làm gì rồi.
+    visual: Bạn nhỏ ngồi cạnh cửa sổ máy bay chỉ tay vào lỗ
+    on_screen_text: 'lần tới bay: tìm nó nhé!'
+    est_duration_s: 3.6
+  - id: S05-03
+    kind: voice
+    text: Bạn từng để ý chi tiết lạ nào khác trên máy bay? Bình luận cho Khỉ biết nhé!
+    visual: Bong bóng bình luận, Khỉ vui
+    on_screen_text: chi tiết lạ nào nữa?
+    sfx:
+    - pop
+    est_duration_s: 4.1
+  - id: S05-04
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.4
