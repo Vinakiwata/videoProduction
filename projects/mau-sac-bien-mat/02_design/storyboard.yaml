@@ -1,0 +1,1325 @@
+meta:
+  title: Nhìn chằm chằm 20 giây, màu sắc sẽ biến mất
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Hình thử là phong cảnh bãi biển hoàng hôn bị nhoè mạnh, màu nhạt (màu cảnh), chấm nhìn trắng viền xanh đậm ở x 45 %, y 43,75 % — đứng yên tuyệt đối suốt phép thử; bản xám cùng bố cục. Cảnh thật (bạn nhỏ cầm điện thoại, cánh tay có mẩu giấy, bãi biển sắc nét) bằng màu tự nhiên; sơ đồ (sách cổ, tế bào thần kinh, con mắt, cạnh sắc và cạnh mờ, thấu kính) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; không chân dung người thật; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: hình thử chia đôi dọc tại chấm nhìn — nửa trái nhoè có màu (hoàng hôn), nửa phải cùng hình nhưng xám nhạt; vạch trắng phân cách; chấm nhìn giữa;
+    dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800 trong vùng an toàn: ''NHÌN 20 GIÂY,'' trắng, ''MÀU BIẾN MẤT?'' vàng'
+  colors: &id001
+  - '#FF7A2F'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#1F7FC4'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#6B4A2E'
+  - '#0A2A66'
+  - '#FFFFFF'
+- id: A-HINH-THU
+  kind: scene
+  description: 'Hình thử toàn khung: phong cảnh bãi biển lúc hoàng hôn bị nhoè rất mạnh (bộ lọc nhoè SVG), màu nhạt như phủ sương — trời cam và kem, Mặt Trời kem, biển xanh, cát vàng,
+    hai tán dừa xanh ở hai mép dưới; không có đường nét sắc nào; chấm nhìn tròn xanh đậm viền trắng ở (243, 420) trên khung 540×960, không nhoè; hình đứng yên hoàn toàn'
+  colors: *id001
+- id: A-HINH-XAM
+  kind: scene
+  description: Cùng bố cục hình thử nhưng toàn xám nhạt gần như đều màu (điều người xem có thể đã thấy khi màu nhạt hết); chấm nhìn giữ nguyên
+  colors:
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#6B4A2E'
+  - '#0A2A66'
+  - '#FFFFFF'
+- id: A-KIM-GIAY
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ hình thử: vòng mảnh trắng mờ bán kính 44 quanh chấm nhìn và một kim ngắn trắng (từ bán kính 22 tới 44, không che chấm) quay đều một vòng mỗi 5 giây
+    — đồng hồ đếm giờ'
+  colors:
+  - '#FFFFFF'
+- id: A-MUI-TEN-CHAM
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ hình thử: mũi tên cong vàng dày từ góc trên phải chỉ vào chấm nhìn, nhấp nhô'
+  colors:
+  - '#FFC907'
+- id: A-CAM-GAN
+  kind: scene
+  description: 'Phòng sáng: tường xanh nhạt, cửa sổ trời xanh, chậu cây, bàn gỗ; bạn nhỏ áo cam tóc hai búi mắt tròn, tay phải cầm điện thoại sát gần mặt, tay đưa điện thoại lại gần
+    rồi ra xa'
+  colors:
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#145A9E'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#6B4A2E'
+  - '#0A2A66'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#1F7FC4'
+  - '#5E5E66'
+- id: A-SACH-CO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): cuốn sách cổ mở, bìa nâu gỗ, hai trang trắng; trang trái vẽ con mắt (tròng xanh, đồng tử xanh đậm) đảo qua lại, trang phải các dòng chữ giả
+    là vạch xanh mờ; ba ngôi sao vàng lấp lánh phía trên; năm 1804 là chữ thật đặt ngoài hình'
+  colors:
+  - '#5E270E'
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+- id: A-TE-BAO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tế bào thần kinh vàng (thân tròn nhân cam, các nhánh) với sợi trục uốn sang phải; tia chớp trắng ''thay đổi'' bên trái nháy lên, vòng trắng
+    quanh thân tế bào; chấm trắng chạy dọc sợi trục (tế bào báo tín hiệu)'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-TIN-HIEU
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tế bào thần kinh vàng góc dưới trái, đường nét đứt trắng mờ đi lên bộ não trắng góc trên phải; chấm vàng thưa thớt chạy lên não, não sáng
+    rồi mờ (tín hiệu thưa dần)'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#0078E0'
+- id: A-MAT-RUNG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): con mắt to phía trên (lòng trắng, tròng xanh, đồng tử xanh đậm) rung nhẹ liên tục; ô phóng to phía dưới: chấm nhìn vàng và đường đi ngoằn
+    ngoèo vàng của điểm nhìn quanh nó, chấm trắng chạy theo đường đó'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-CANH-SAC
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ô vuông nửa trái trắng, nửa phải xanh với cạnh thẳng sắc ở giữa; cạnh trượt qua lại một chút; vòng tròn cam là một tế bào ngay tại cạnh,
+    bừng sáng vàng mỗi lần cạnh trượt qua'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-SAC-MO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai ô xếp trên dưới; ô trên cạnh sắc trắng–xanh trượt qua lại, tế bào cam bừng sáng mạnh; ô dưới là dải chuyển màu mờ trắng sang xanh cũng
+    trượt đúng chừng ấy, tế bào cam chỉ loé rất yếu; nhãn là chữ thật đặt bên trái mỗi ô'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-TAN-NEN
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mảng màu cam nhoè giữa một ô nền nhạt, mờ dần rồi hiện lại (tan vào nền); sáu mũi tên trắng từ vùng xung quanh chỉ vào giữa (não lấp bằng
+    màu xung quanh); chấm nhìn vàng giữa'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-THAU-KINH
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): con mắt nhìn nghiêng (nhãn cầu trắng, tròng xanh phía trước) có thấu kính vàng áp sát và máy chiếu nhỏ cam gắn vào; tia chiếu nét đứt vàng
+    vào đáy mắt, hình cam ở đáy mắt mờ dần; cả mắt và máy chiếu rung cùng nhau (hình không xê dịch trên mắt)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-CANH-TAY
+  kind: scene
+  description: Mặt bàn gỗ nhìn chéo, cánh tay áo cam đặt ngang bàn, mẩu giấy trắng nhỏ nằm trên da cánh tay; vòng cảm giác vàng quanh mẩu giấy mờ dần rồi tắt
+  colors:
+  - '#8AA6CF'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#B4B4BC'
+  - '#0A2A66'
+  - '#FFC907'
+- id: A-BAI-BIEN
+  kind: scene
+  description: 'Bãi biển hoàng hôn sắc nét đầy màu (cùng bố cục hình thử nhưng rõ nét): trời cam, Mặt Trời vàng, mây trắng, biển xanh có sóng trắng gợn, cát vàng, dừa xanh; bạn nhỏ áo
+    cam đứng giữa vẫy tay, nhìn quanh'
+  colors:
+  - '#FF7A2F'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#1F7FC4'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#6B4A2E'
+  - '#0A2A66'
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#2F7A3A'
+  - '#145A9E'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — hình không hề đổi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — mắt phải chuyển động mới thấy
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: nhìn 20 giây, màu biến mất?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box: &id005
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ trong vùng an toàn; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lời hứa: nhìn chấm 20 giây, các mảng màu sẽ nhạt rồi biến mất'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-HINH-XAM
+    box: &id002
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 1.6
+      ease: ease_in_out
+  - id: e2
+    text: 'nhìn 20 giây,
+
+      màu biến mất'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id004
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Minh hoạ trước điều sẽ xảy ra: bản xám phủ dần lên hình thử.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Mời người xem tự thử ngay
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-MUI-TEN-CHAM
+    box: *id002
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: thử ngay!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Cầm máy yên, nhìn đúng chấm đen ở giữa
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-MUI-TEN-CHAM
+    box: *id002
+    exit:
+      anim: fade
+      at: 0.85
+      dur_s: 0.3
+      ease: ease_in
+  - id: e2
+    text: nhìn chấm đen
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Bắt đầu đếm 20 giây
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 20 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Người xem nhìn chấm; kim đếm giây quay
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 20 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Còn 15 giây
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 15 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: Tiếp tục nhìn chấm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 15 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Còn 10 giây, cứ nhìn chấm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 10 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-07-a
+  segment: S02-07
+  span:
+  - 0
+  - 1
+  purpose: Tiếp tục nhìn chấm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 10 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-08-a
+  segment: S02-08
+  span:
+  - 0
+  - 1
+  purpose: Còn 5 giây
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 5 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-09-a
+  segment: S02-09
+  span:
+  - 0
+  - 1
+  purpose: Những giây cuối, lặng không tiếng động
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KIM-GIAY
+    box: *id002
+  - id: e2
+    text: 5 giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+  notes: 'Phép thử: hình thử đứng yên tuyệt đối, cùng ô với khung trước nên cắt liền không thấy nối; chỉ kim đếm giây quay và chữ đếm đổi. Không tiếng động.'
+- id: S02-10-a
+  segment: S02-10
+  span:
+  - 0
+  - 1
+  purpose: 'Chớp mắt hoặc liếc đi: màu trở lại'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    text: chớp mắt!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Nhiều người đã thấy màu nhạt hẳn, còn màn xám
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HINH-XAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'màu nhạt dần,
+
+      còn màn xám'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: có thể bạn đã thấy
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 9
+      y: 60
+      w: 50
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Hình không đổi một điểm ảnh — màu mất trong đầu bạn
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HINH-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: màu mất trong đầu bạn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e3
+    text: hình không đổi 1 điểm ảnh
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 9
+      y: 52
+      w: 66
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: 'Chưa thấy cũng bình thường: cầm máy gần hơn rồi thử lại'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CAM-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'chưa thấy?
+
+      cầm gần hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Hiện tượng Troxler, bác sĩ Thụy Sĩ mô tả năm 1804
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: hiệu ứng Troxler, 1804
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e2
+    asset: A-SACH-CO
+    box: &id006
+      x: 7
+      y: 20
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  notes: Không vẽ chân dung Troxler.
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Tế bào thần kinh chỉ thích thay đổi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: thần kinh thích thay đổi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-TE-BAO
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mẩu giấy trên tay: lúc đầu thấy rõ, lát sau quên mất'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CANH-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'mẩu giấy:
+
+      lát sau quên mất'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Thứ gì không đổi, tế bào thôi báo lên não
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'không đổi: thôi báo'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-TIN-HIEU
+    box: *id006
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Mắt luôn rung nhẹ, kể cả khi nhìn chằm chằm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: mắt luôn rung nhẹ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAT-RUNG
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: Mỗi lần rung, hình xê dịch và đánh thức tế bào
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'xê dịch: đánh thức'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e2
+    asset: A-CANH-SAC
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-07-a
+  segment: S04-07
+  span:
+  - 0
+  - 1
+  purpose: Ở rìa, mảng mờ nhạt xê dịch gần như không đổi gì
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'mờ, ở rìa:
+
+      gần như không đổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-SAC-MO
+    box: *id006
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: sắc nét
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 9
+      y: 23
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e5
+    text: mờ, ở rìa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 9
+      y: 46
+      w: 32
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S04-08-a
+  segment: S04-08
+  span:
+  - 0
+  - 1
+  purpose: Tín hiệu tắt, não lấp bằng màu xung quanh
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'não lấp bằng
+
+      màu xung quanh'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e2
+    asset: A-TAN-NEN
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-09-a
+  segment: S04-09
+  span:
+  - 0
+  - 1
+  purpose: 'Giữ hình đứng yên trên mắt: vài giây sau hình biến mất'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'hình đứng yên
+
+      trên mắt: biến mất'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-THAU-KINH
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chớp mắt, liếc đi: hình đổi chỗ, màu quay lại'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HINH-XAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-HINH-THU
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.8
+      ease: ease_out
+  - id: e2
+    text: 'chớp mắt: màu quay lại'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Mắt phải luôn chuyển động mới nhìn thấy thế giới
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAI-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'mắt chuyển động
+
+      mới thấy'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-THICH-LAM
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khỉ thích lắm (phản ứng 2).
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Bạn thấy màu mất sau mấy giây? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAI-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: 'màu mất sau
+
+      mấy giây?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 22
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
