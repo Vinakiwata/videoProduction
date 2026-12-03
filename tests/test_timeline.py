@@ -382,3 +382,14 @@ def test_split_lines_nose_phrases():
     out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
     for bad, s in zip(["có | thể", "khoa | học", "đeo | kính", "giấu | đi"], out):
         assert bad not in s, s
+
+
+def test_split_lines_window_phrases():
+    cases = [
+        "Vậy sao lại khoan thủng một lớp quan trọng như thế?",
+        "giữ cho bạn như đang đứng trên một ngọn núi cao khoảng hai nghìn bốn trăm mét.",
+        "Cửa sổ máy bay thật ra có ba lớp nhựa trong.",
+    ]
+    out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
+    for bad, s in zip(["quan | trọng", "ngọn | núi", "ba | lớp"], out):
+        assert bad not in s, s

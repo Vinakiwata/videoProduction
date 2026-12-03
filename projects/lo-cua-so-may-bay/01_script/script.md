@@ -70,11 +70,11 @@
 
 ## Nguồn
 
-- **SRC1** Gizmodo/io9 - Why Is There A Hole In Airplane Windows? (Boeing 737 maintenance manual; Marlowe Moncur, GKN Aerospace): outer pane is the primary structural window and normally bears all cabin pressurization stress; middle pane is a fail-safe that holds pressure if the outer pane fails; inner scratch pane is non-structural; breather hole equalizes pressure between cabin and the air gap so pressure acts only on the outer pane; air-gap design meant to prevent fogging and frosting — https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371
-- **SRC2** Fortune (2015), citing pilot Mark Vanhoenacker in Slate - breather hole in the middle pane regulates pressure on the windows and releases moisture so the window stays mostly fog-free — https://fortune.com/2015/06/01/airplane-window-holes/
-- **SRC3** IFLScience - Why is there a tiny hole in airplane windows: hole lets cabin air into the gap so pressure is on the outer pane, the strongest; if the outer pane fails the middle pane takes over — https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433
-- **SRC4** 14 CFR 25.775 Windshields and windows (d): window panels must withstand maximum cabin pressure differential loads after any single failure in the installation — https://www.law.cornell.edu/cfr/text/14/25.775
-- **SRC5** EASA CS 25.841 / FAA 14 CFR 25.841: pressurised cabins must provide a cabin pressure altitude of not more than 2438 m (8000 ft) at maximum operating altitude — https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=29
-- **SRC6** AOPA - Turbine pilot: pressure pointers (a typical jet in the 30,000-foot range maintains a maximum pressure differential of 8 to 9 psi) — https://www.aopa.org/news-and-media/all-news/2008/february/pilot/turbine-pilot-pressure-pointers
-- **SRC7** FAA Lessons Learned - de Havilland DH-106 Comet 1: in-flight breakups, fuselage fatigue at window corners from repeated pressurization — https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV
-- **SRC8** Business Insider - Why airplane windows have tiny holes (asked the FAA): three panes; bleed hole balances pressure between cabin and air gap; outer pane takes the pressure, middle pane is a fail-safe — https://www.businessinsider.in/why-airplane-windows-have-tiny-holes/articleshow/62060678.cms
+- **SRC1** Gizmodo - Why Is There A Hole In Airplane Windows? — https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371
+- **SRC2** Fortune - Why airplane windows have holes (2015) — https://fortune.com/2015/06/01/airplane-window-holes/
+- **SRC3** IFLScience - Why is there a tiny hole in airplane windows? — https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433
+- **SRC4** FAA 14 CFR 25.775 - Windshields and windows — https://www.law.cornell.edu/cfr/text/14/25.775
+- **SRC5** EASA CS 25.841 - Pressurised cabins — https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=29
+- **SRC6** AOPA - Turbine pilot: pressure pointers — https://www.aopa.org/news-and-media/all-news/2008/february/pilot/turbine-pilot-pressure-pointers
+- **SRC7** FAA Lessons Learned - de Havilland DH-106 Comet 1 — https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV
+- **SRC8** Business Insider - Why airplane windows have tiny holes — https://www.businessinsider.in/why-airplane-windows-have-tiny-holes/articleshow/62060678.cms
