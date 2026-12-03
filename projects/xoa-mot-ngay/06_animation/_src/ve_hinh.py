@@ -163,6 +163,86 @@ A["A-CAN"] = svg(BV,
               f'<rect x="452" y="342" width="76" height="58" rx="8" fill="none" stroke="{W}" stroke-width="6" stroke-dasharray="10 8"/>'),
     g("check", f'<circle cx="300" cy="160" r="40" fill="{G}"/><path d="M282 160 L296 176 L320 144" stroke="{W}" stroke-width="10" fill="none"{RC}/>'))
 
+# ---------- địa cầu quay ----------
+GC, GR = (300, 340), 220
+CONT = (f'<path d="M150 200 Q210 170 250 210 Q240 280 190 300 Q150 280 150 200Z"/><path d="M210 330 Q250 320 260 380 Q240 460 210 470 Q190 420 210 330Z"/>'
+        f'<path d="M330 210 Q380 190 420 220 Q440 280 400 330 Q360 340 340 300 Q320 260 330 210Z"/><path d="M380 380 Q430 370 450 410 Q430 450 390 440Z"/>'
+        f'<path d="M470 230 Q520 220 540 270 Q520 300 480 290Z"/>')
+A["A-DIA-CAU"] = svg(BV,
+    g("sunr", "".join(f'<path d="M{70 + 46 * math.cos(math.radians(a)):.0f} {110 + 46 * math.sin(math.radians(a)):.0f} L{70 + 66 * math.cos(math.radians(a)):.0f} {110 + 66 * math.sin(math.radians(a)):.0f}" stroke="{Y}" stroke-width="8"{RC}/>' for a in range(0, 360, 45))),
+    f'<circle cx="70" cy="110" r="36" fill="{Y}"/>',
+    f'<defs><clipPath id="glb"><circle cx="{GC[0]}" cy="{GC[1]}" r="{GR}"/></clipPath></defs>',
+    f'<circle cx="{GC[0]}" cy="{GC[1]}" r="{GR}" fill="{N}"/>',
+    f'<g clip-path="url(#glb)">' + g("land", f'<g fill="{W}" fill-opacity="0.45">{CONT}<g transform="translate(-440 0)">{CONT}</g><g transform="translate(440 0)">{CONT}</g></g>')
+    + f'<path d="M{GC[0]} {GC[1] - GR} A{GR} {GR} 0 0 1 {GC[0]} {GC[1] + GR}Z" fill="{NV}" fill-opacity="0.6"/></g>',
+    f'<circle cx="{GC[0]}" cy="{GC[1]}" r="{GR}" fill="none" stroke="{W}" stroke-width="6"/>',
+    g("arrow", f'<path d="M190 600 Q300 650 410 600" stroke="{W}" stroke-width="10" fill="none"{RC}/><path d="M386 588 L410 600 L392 622" stroke="{W}" stroke-width="10" fill="none"{RC}/>'))
+
+# ---------- vòng 24 lát ----------
+VC, VR = (300, 340), 230
+A["A-VONG-24"] = svg(BV,
+    f'<circle cx="{VC[0]}" cy="{VC[1]}" r="{VR}" fill="{W}" fill-opacity="0.08" stroke="{W}" stroke-width="8"/>',
+    "".join(f'<path d="M{VC[0]} {VC[1]} L{pol(*VC, VR, a)[0]:.1f} {pol(*VC, VR, a)[1]:.1f}" stroke="{W}" stroke-width="3" stroke-opacity="0.6"/>' for a in range(0, 360, 15)),
+    g("slice", f'<path d="M{VC[0]} {VC[1]} L{pol(*VC, VR, -90)[0]:.1f} {pol(*VC, VR, -90)[1]:.1f} A{VR} {VR} 0 0 1 {pol(*VC, VR, -75)[0]:.1f} {pol(*VC, VR, -75)[1]:.1f}Z" fill="{Y}"/>'
+               f'<path d="M{pol(*VC, 90, -90)[0]:.1f} {pol(*VC, 90, -90)[1]:.1f} A90 90 0 0 1 {pol(*VC, 90, -75)[0]:.1f} {pol(*VC, 90, -75)[1]:.1f}" stroke="{O}" stroke-width="10" fill="none"/>'),
+    f'<circle cx="{VC[0]}" cy="{VC[1]}" r="12" fill="{W}"/>')
+
+# ---------- bản đồ thế giới có dải múi giờ ----------
+WCONT = [("M40 180 Q120 150 210 190 Q200 260 150 300 Q90 290 60 250Z"), ("M150 310 Q200 300 230 340 Q220 420 185 460 Q160 400 150 310Z"),
+         ("M285 190 Q320 175 345 200 Q335 235 300 240 Q280 220 285 190Z"), ("M280 250 Q340 240 380 270 Q370 360 330 410 Q300 360 280 250Z"),
+         ("M340 170 Q450 150 560 190 Q560 260 520 300 Q480 330 440 310 Q400 290 360 260 Q340 220 340 170Z"),
+         ("M425 290 Q445 290 450 330 Q440 345 430 330Z"), ("M465 300 Q490 300 495 335 Q480 340 470 325Z"), ("M480 390 Q530 375 560 400 Q555 450 505 450 Q480 430 480 390Z")]
+wland = lambda op=0.4: "".join(f'<path d="{p}" fill="{W}" fill-opacity="{op}"/>' for p in WCONT)
+A["A-BAN-DO-TG"] = svg(BV,
+    "".join(f'<rect x="{k * 25}" y="60" width="25" height="580" fill="{N}" fill-opacity="{0.4 if k % 2 else 0.15}"/>' for k in range(24)),
+    wland(),
+    f'<circle cx="475" cy="300" r="9" fill="{Y}"/>',
+    g("sweep", f'<rect x="288" y="60" width="25" height="580" fill="{Y}" fill-opacity="0.35"/>'))
+A["A-DONG-TAY"] = svg(BV,
+    g("zero", f'<path d="M300 60 L300 640" stroke="{Y}" stroke-width="8"{RC}/>'),
+    g("east", f'<path d="M320 580 L470 580 M440 556 L470 580 L440 604" stroke="{O}" stroke-width="14" fill="none"{RC}/><circle cx="500" cy="580" r="24" fill="{O}"/><path d="M500 566 L500 594 M486 580 L514 580" stroke="{W}" stroke-width="7"{RC}/>'),
+    g("west", f'<path d="M280 580 L130 580 M160 556 L130 580 L160 604" stroke="{W}" stroke-width="14" fill="none"{RC}/><circle cx="100" cy="580" r="24" fill="{W}"/><path d="M86 580 L114 580" stroke="{NV}" stroke-width="7"{RC}/>'))
+A["A-TQ-MOT"] = svg(BV,
+    "".join(f'<rect x="{400 + k * 25}" y="200" width="25" height="100" fill="{W}" fill-opacity="{0.35 if k % 2 else 0.15}"/>' for k in range(5)),
+    g("one", f'<rect x="400" y="200" width="125" height="100" rx="10" fill="{O}" fill-opacity="0.75" stroke="{W}" stroke-width="5"/>'))
+
+
+# ---------- đồng hồ cho ví dụ giờ ----------
+def clock(cx, cy, r, hour_deg, min_deg, sid, arc_to=None):
+    out = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{W}" stroke="{Y}" stroke-width="14"/>'
+    if arc_to is not None:
+        x1, y1 = pol(cx, cy, r - 14, -90)
+        x2, y2 = pol(cx, cy, r - 14, arc_to - 90)
+        big = 1 if arc_to > 180 else 0
+        out += g(f"arc{sid}", f'<path d="M{cx} {cy} L{x1:.1f} {y1:.1f} A{r - 14} {r - 14} 0 {big} 1 {x2:.1f} {y2:.1f}Z" fill="{O}" fill-opacity="0.45"/>')
+    out += "".join(f'<path d="M{pol(cx, cy, r - 22, a)[0]:.1f} {pol(cx, cy, r - 22, a)[1]:.1f} L{pol(cx, cy, r - 8, a)[0]:.1f} {pol(cx, cy, r - 8, a)[1]:.1f}" stroke="{NV}" stroke-width="{8 if a % 90 == 0 else 4}"{RC}/>' for a in range(0, 360, 30))
+    hx, hy = pol(cx, cy, r * 0.5, hour_deg - 90)
+    mx, my = pol(cx, cy, r * 0.75, min_deg - 90)
+    out += f'<path d="M{cx} {cy} L{hx:.1f} {hy:.1f}" stroke="{NV}" stroke-width="14"{RC}/><path d="M{cx} {cy} L{mx:.1f} {my:.1f}" stroke="{NV}" stroke-width="8"{RC}/>'
+    out += g(f"sec{sid}", f'<path d="M{cx} {cy + 16} L{cx} {cy - r * 0.8:.0f}" stroke="{O}" stroke-width="4"{RC}/>') + f'<circle cx="{cx}" cy="{cy}" r="9" fill="{O}"/>'
+    return out
+
+
+A["A-HAI-DONG-HO"] = svg(BV, clock(430, 200, 120, 150, 0, 1), clock(430, 520, 120, 0, 0, 2),
+    g("arrow", f'<path d="M290 230 Q250 360 290 490 M268 466 L290 490 L306 462" stroke="{O}" stroke-width="12" fill="none"{RC}/>'))
+A["A-DONG-HO-LECH"] = svg(BV, clock(430, 200, 120, 165, 180, 1, 180), clock(430, 520, 120, 172.5, 270, 2, 270))
+
+# ---------- địa cầu: đi hai hướng gặp nhau ----------
+EC2, ER2 = (300, 330), 200
+EAST = f"M300 390 Q440 380 500 330 Q470 285 320 272"
+WEST = f"M300 390 Q160 380 100 330 Q130 285 280 272"
+A["A-DIA-CAU-VONG"] = svg(BV,
+    f'<circle cx="{EC2[0]}" cy="{EC2[1]}" r="{ER2}" fill="{N}" stroke="{W}" stroke-width="6"/>',
+    f'<ellipse cx="300" cy="330" rx="200" ry="60" fill="none" stroke="{W}" stroke-width="4" stroke-opacity="0.35" stroke-dasharray="10 10"/>',
+    f'<path d="M300 130 Q220 330 300 530 M300 130 Q380 330 300 530" stroke="{W}" stroke-width="3" stroke-opacity="0.3" fill="none"/>',
+    f'<path d="M300 390 Q440 380 500 330" stroke="{O}" stroke-width="12" fill="none"{RC}/><path d="M500 330 Q470 285 320 272" stroke="{O}" stroke-width="10" fill="none" stroke-dasharray="14 12"{RC}/>',
+    f'<path d="M300 390 Q160 380 100 330" stroke="{W}" stroke-width="12" fill="none"{RC}/><path d="M100 330 Q130 285 280 272" stroke="{W}" stroke-width="10" fill="none" stroke-dasharray="14 12"{RC}/>',
+    f'<circle cx="300" cy="390" r="16" fill="{Y}"/>',
+    g("eastd", flow(EAST)), g("westd", flow(WEST)))
+A["A-GAP-NHAU"] = svg(BV,
+    g("burst", "".join(f'<path d="M{pol(300, 270, 18, a)[0]:.1f} {pol(300, 270, 18, a)[1]:.1f} L{pol(300, 270, 48, a)[0]:.1f} {pol(300, 270, 48, a)[1]:.1f}" stroke="{Y}" stroke-width="7"{RC}/>' for a in range(0, 360, 30)) + f'<circle cx="300" cy="270" r="14" fill="{Y}"/>'),
+    g("line", f'<path d="M300 110 L300 250" stroke="{W}" stroke-width="7" stroke-dasharray="12 10"{RC}/>'))
+
 # ---------- bình luận, nút ----------
 A["A-BINH-LUAN"] = svg("0 0 400 225", g("bubble", bubble(40, 20, 320, 150)),
     g("dots", *[f'<circle cx="{x}" cy="95" r="16" fill="{NV}"/>' for x in (150, 200, 250)]),
@@ -173,6 +253,8 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 180",
     g("label", f'<text x="255" y="104" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">THEO DÕI</text>'))
 
 LAYERS = {
+    "A-DIA-CAU": ["sunr", "land", "arrow"], "A-VONG-24": ["slice"], "A-BAN-DO-TG": ["sweep"], "A-DONG-TAY": ["zero", "east", "west"], "A-TQ-MOT": ["one"],
+    "A-HAI-DONG-HO": ["sec1", "sec2", "arrow"], "A-DONG-HO-LECH": ["arc1", "sec1", "arc2", "sec2"], "A-DIA-CAU-VONG": ["eastd", "westd"], "A-GAP-NHAU": ["burst", "line"],
     "A-ZZZ": ["z"], "A-PHAO-HOA": ["b1", "b2"], "A-LICH-GACH": ["page", "fly"], "A-BUT-VIET": ["pen", "spark"], "A-BAN-DO": ["samoa"],
     "A-DUONG-CU": ["line", "dots"], "A-MUI-TEN-TAY": ["arrow", "plus"], "A-SAMOA-DONG": ["band", "ring"], "A-UC-NZ": ["land", "arrow"],
     "A-DUONG-MOI": ["dots", "ring"], "A-TOKELAU": ["ring"], "A-PHILIPPINES": ["ring", "cal"], "A-BA-O": ["cross", "jump"],
@@ -184,6 +266,15 @@ TW = lambda layer, lo=0.3, p=0.8: {"layer": layer, "recipe": "twinkle", "lo": lo
 DOT = lambda layer, color=Y, r=9, sp=40, p=0.6: {"layer": layer, "recipe": "along", "path": "flow", "spacing": sp, "period_s": p, "shape": "dot", "r": r, "fade": 0.2, "opacity": 1, "color": color}
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 MOTION = {
+    "A-DIA-CAU": [BOB("land", 0, 80, 4.0), TW("sunr", 0.2, 0.7), BOB("arrow", 0, 20, 1.0)],
+    "A-VONG-24": [{"layer": "slice", "recipe": "rotate", "center": list(VC), "period_s": 6.0}],
+    "A-BAN-DO-TG": [BOB("sweep", 0, 280, 6.0)],
+    "A-DONG-TAY": [TW("zero", 0.4, 0.7), BOB("east", 0, 24, 0.8), BOB("west", 0, 24, 0.8)],
+    "A-TQ-MOT": [TW("one", 0.15, 0.7)],
+    "A-HAI-DONG-HO": [{"layer": "sec1", "recipe": "rotate", "center": [430, 200], "period_s": 2.0}, {"layer": "sec2", "recipe": "rotate", "center": [430, 520], "period_s": 2.0}, BOB("arrow", 12, 0, 0.8)],
+    "A-DONG-HO-LECH": [TW("arc1", 0.2, 0.8), TW("arc2", 0.2, 0.8), {"layer": "sec1", "recipe": "rotate", "center": [430, 200], "period_s": 2.0}, {"layer": "sec2", "recipe": "rotate", "center": [430, 520], "period_s": 2.0}],
+    "A-DIA-CAU-VONG": [DOT("eastd", O, 11, 44), DOT("westd", W, 11, 44)],
+    "A-GAP-NHAU": [TW("burst", 0.0, 0.5), TW("line", 0.3, 0.7)],
     "A-PHAO-HOA": [TW("b1", 0.0, 0.7), TW("b2", 0.0, 0.55)],
     "A-ZZZ": [BOB("z", 18, 8, 1.4), TW("z", 0.2, 1.4)],
     "A-LICH-GACH": [TW("page", 0.55, 0.6), BOB("fly", 16, 20, 1.0)],

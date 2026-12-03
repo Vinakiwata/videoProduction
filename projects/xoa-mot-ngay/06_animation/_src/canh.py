@@ -377,3 +377,47 @@ MOTION = {
     "A-BEN-CANG-XUA": [{"layer": "ship", "recipe": "bob", "amp": 8, "ax": 6, "period_s": 2.0}, {"layer": "glints", "recipe": "twinkle", "lo": 0.1, "hi": 1, "period_s": 0.6},
                        {"layer": "palms", "recipe": "bob", "amp": 2, "ax": 6, "period_s": 1.8}],
 }
+
+
+# ---------- hai nơi: trưa và nửa đêm ----------
+def hai_noi():
+    day = (f'<rect width="540" height="480" fill="{SKY_2}"/>' + cloud(110, 270, 0.5)
+           + f'<rect y="420" width="540" height="60" fill="{LEAF_L}"/>'
+           + f'<rect x="80" y="330" width="120" height="90" fill="{SAND}"/><path d="M66 334 L140 280 L214 334Z" fill="{ORANGE}"/><rect x="124" y="370" width="30" height="50" fill="{WOOD}"/>'
+           + tree(480, 420, 0.7, LEAF_D))
+    sun = f'<circle cx="420" cy="290" r="38" fill="{Y}"/>' + "".join(
+        f'<path d="M{420 + 50 * math.cos(math.radians(a)):.0f} {290 + 50 * math.sin(math.radians(a)):.0f} L{420 + 70 * math.cos(math.radians(a)):.0f} {290 + 70 * math.sin(math.radians(a)):.0f}" stroke="{Y}" stroke-width="7" stroke-linecap="round"/>' for a in range(0, 360, 45))
+    night = (f'<rect y="480" width="540" height="480" fill="{DEEP}"/>' + f'<rect y="880" width="540" height="80" fill="{BLUE_D}"/>'
+             + f'<circle cx="430" cy="570" r="30" fill="{SAND}"/><circle cx="443" cy="560" r="26" fill="{DEEP}"/>'
+             + f'<rect x="60" y="760" width="150" height="120" fill="{WOOD_D}"/><path d="M46 764 L135 700 L224 764Z" fill="{WOOD}"/><rect x="90" y="790" width="40" height="34" fill="{Y}"/>')
+    stars = "".join(f'<circle cx="{(k * 83) % 520 + 10}" cy="{(k * 47) % 200 + 510}" r="{1.5 + k % 2}" fill="{W}"/>' for k in range(18))
+    k1 = figure(300, 290, 0.8, ORANGE, BLUE_D, HAIR, "girl", "sofa", "wave", mood="smile")
+    k2 = figure(350, 700, 0.9, BLUE, BLUE_D, HAIR, "boy", "sofa", "lap", mood="sleep")
+    line = f'<rect y="476" width="540" height="8" fill="{W}"/>'
+    return svg(VB, g("day", day), g("sun", sun), g("kid1", k1[0], k1[2], k1[1]), g("night", night), g("stars", stars), g("kid2", k2[0], k2[1], k2[2]), g("line", line))
+
+
+# ---------- đài thiên văn (không người) ----------
+def dai_thien_van():
+    sky = f'<rect width="540" height="960" fill="{SKY_2}"/>'
+    clouds = cloud(110, 280, 0.55) + cloud(430, 250, 0.45)
+    hill = f'<path d="M-20 600 Q270 520 560 600 L560 960 L-20 960Z" fill="{LEAF_L}"/><path d="M-20 760 Q270 700 560 760 L560 960 L-20 960Z" fill="{LEAF}"/>'
+    trees = tree(60, 560, 0.9, LEAF_D) + tree(490, 570, 0.8, LEAF_D)
+    bld = (f'<rect x="140" y="430" width="260" height="170" fill="{WOOD}"/><rect x="130" y="420" width="280" height="16" fill="{SAND_D}"/>'
+           + "".join(f'<rect x="{165 + k * 56}" y="470" width="30" height="50" rx="14" fill="{SAND}"/>' for k in range(4))
+           + f'<rect x="250" y="540" width="40" height="60" fill="{WOOD_D}"/>'
+           + f'<path d="M270 420 A70 70 0 0 1 410 420Z" fill="{GREY_L}"/><path d="M330 352 L338 352 L345 420 L323 420Z" fill="{GREY}"/>'
+           + f'<rect x="166" y="330" width="40" height="90" fill="{WOOD_D}"/><path d="M186 330 L186 270" stroke="{GREY_D}" stroke-width="6"/>')
+    ball = f'<circle cx="186" cy="262" r="20" fill="{ORANGE}"/>'
+    line = f'<path d="M262 600 L238 960 L262 960 L282 600Z" fill="{Y}"/>'
+    return svg(VB, g("sky", sky), g("clouds", clouds), g("land", hill, trees, bld), g("ball", ball), g("line", line))
+
+
+S.update({"A-HAI-NOI": hai_noi(), "A-DAI-THIEN-VAN": dai_thien_van()})
+LAYERS.update({"A-HAI-NOI": ["day", "sun", "kid1", "night", "stars", "kid2", "line"], "A-DAI-THIEN-VAN": ["sky", "clouds", "land", "ball", "line"]})
+MOTION.update({
+    "A-HAI-NOI": [{"layer": "sun", "recipe": "twinkle", "lo": 0.5, "hi": 1, "period_s": 0.8}, {"layer": "kid1", "recipe": "bob", "amp": 8, "ax": 0, "period_s": 0.8},
+                  {"layer": "stars", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 0.9}, {"layer": "kid2", "recipe": "bob", "amp": 4, "ax": 0, "period_s": 2.0}],
+    "A-DAI-THIEN-VAN": [{"layer": "clouds", "recipe": "bob", "amp": 2, "ax": 24, "period_s": 4.0}, {"layer": "ball", "recipe": "bob", "amp": 30, "ax": 0, "period_s": 2.0},
+                        {"layer": "line", "recipe": "twinkle", "lo": 0.35, "hi": 1, "period_s": 0.8}],
+})
