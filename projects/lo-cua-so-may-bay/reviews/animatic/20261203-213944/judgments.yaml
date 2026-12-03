@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 108,9 s dựng trên giọng thật (nguồn lời: scratch = 24 đoạn vieneu-mac đã xử lý) qua tờ khung mỗi 4 s (/tmp/lc_atc2.png, 1–105 s), đối chiếu timing.yaml. 31 khung, ngắn nhất S02-06-c 1,9 s (''chìa khoá!'', 2 từ), dài nhất S02-01-a 5,7 s (chữ vào ở 1,7 s, máy bay nhún, mây trôi). Hình khớp câu đang đọc ở mọi mốc: 1–5 s ''nhìn sát mép dưới: một lỗ thủng nhỏ''; 9 s ''nhưng nó giữ bạn an toàn''; 13–17 s không khí loãng; 21 s núi + 2.400 m; 25 s mặt cắt thân máy bay; 29 s tờ A4 ''hơn 300 kg'' + Khỉ; 33 s Comet; 37 s ''nứt từ góc ô cửa vuông''; 41 s ''luôn bo tròn''; 45 s ''một phần hỏng: vẫn còn dự phòng''; 49 s ''3 lớp nhựa trong''; 53 s lớp trong; 57 s lớp giữa; 61 s ''sao lại khoan thủng?''; 65–69 s lỗ nối khe với khoang; 73 s lực dồn lớp ngoài; 74,1 s khiên + Khỉ; 77–81 s ''lớp ngoài nứt: lớp giữa gánh thay''; 85 s ''nếu hỏng: lớp ngoài trước''; 89 s hơi ẩm; 93–97 s ''khoan có chủ đích''; 101 s ''lần tới bay: tìm nó!''; 102 s bình luận; 105,9 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được và có câu nhử bằng chữ: ''một lỗ thủng nhỏ'' → ''cao 10 km mà cửa sổ thủng?'' → ''nhưng nó giữ bạn an toàn'' (lời hứa) → không khí loãng, núi 2.400 m, ''hơn 300 kg'', lặp lại, Comet nứt góc → ''chìa khoá!'' → 3 lớp → ''sao lại khoan thủng?'' (câu nhử thứ hai) → khe khí, bằng nhau, lực dồn lớp ngoài → khiên dự phòng → ''lớp ngoài nứt: lớp giữa gánh thay'' → ''nếu hỏng: lớp ngoài trước'' → hơi ẩm → ''không phải lỗi!'' → ''lần tới bay: tìm nó!'' → bình luận → theo dõi.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Giọng thật đã có (vieneu-mac, Xuân Vĩnh +2,5 nửa cung, 3 lượt mỗi câu, 108,9 s, trung vị 4,47 âm tiết/giây). Kiểm bằng đếm đỉnh âm tiết từng đoạn so với kịch bản: 22/24 đoạn tỉ lệ 0,86–1,08; S02-04 0,75 và S03-05 0,82 nhưng thời lượng và tốc độ bình thường (2,64 s ở 4,55 âm tiết/giây; 2,20 s ở 5,01) — các âm nối liền (''lặp lại'', ''cất cánh, hạ cánh'') gộp đỉnh, không thiếu chữ. Chỉ nghe vẫn hiểu mạch; ''a bốn'', ''cô mét'' và các số đọc thành chữ.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (giọng thật): 0 s ảnh bìa (chữ ''CỬA SỔ MÁY BAY / BỊ THỦNG?'' vẽ sẵn trong vùng an toàn, kính lúp soi lỗ, Khỉ thắc mắc, logo) + whoosh; 1 s cửa sổ cận với lời mời ''Lần tới ngồi cạnh cửa sổ máy bay, hãy nhìn sát mép dưới tấm kính'' + whoosh, vòng vàng bật khoanh lỗ ở khoảng 4,6 s (70 % của khung 5,2 s) đúng lúc lời ''một lỗ thủng nhỏ xíu''; 6,2 s lời nghịch lý ''một lỗ thủng trên cửa sổ nghe thật đáng sợ'' rồi lời hứa ''chính nó đang giữ bạn an toàn''.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 5 cảnh đúng kịch bản đã duyệt (móc → cửa sổ chịu gì → ba lớp → lỗ làm gì → kết); mọi asset đã vẽ thật và ghép đúng ô (design ĐẠT); cảnh bạn nhỏ và sơ đồ chu kỳ bay đã xem riêng ở cỡ lớn và sửa (tay chỉ gần lỗ; mặt cắt thân có ghế để không giống mặt trời).'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: giọng thật (scratch_voice), tổng 108,9 s trong ±15% của 110 s; script estimate lại ở 4,47 âm tiết/giây (không đổi), design lint SẠCH với thời lượng mới. Timeline sẽ thêm nhịp thở 0,4 s/0,8 s.'
+  fix: ''

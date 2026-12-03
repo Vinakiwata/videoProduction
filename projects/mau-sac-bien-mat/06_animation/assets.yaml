@@ -1,0 +1,423 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: hình thử chia đôi dọc tại chấm nhìn — nửa trái nhoè có màu (hoàng hôn), nửa phải cùng hình nhưng xám nhạt; vạch trắng phân cách; chấm nhìn giữa; dải trên có chữ
+    vẽ trong hình bằng Be Vietnam Pro 800 trong vùng an toàn: ''NHÌN 20 GIÂY,'' trắng, ''MÀU BIẾN MẤT?'' vàng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HINH-THU
+  file: assets/A-HINH-THU.svg
+  kind: scene
+  description: 'Hình thử toàn khung: phong cảnh bãi biển lúc hoàng hôn bị nhoè rất mạnh (dựng bằng dải chuyển màu mềm, không bộ lọc nhoè), màu nhạt như phủ sương — trời cam và kem, Mặt Trời kem, biển xanh,
+    cát vàng, hai tán dừa xanh ở hai mép dưới; không có đường nét sắc nào; chấm nhìn tròn xanh đậm viền trắng ở (243, 420) trên khung 540×960, không nhoè; hình đứng yên hoàn toàn'
+  layers:
+  - img
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HINH-XAM
+  file: assets/A-HINH-XAM.svg
+  kind: scene
+  description: Cùng bố cục hình thử nhưng toàn xám nhạt gần như đều màu (điều người xem có thể đã thấy khi màu nhạt hết); chấm nhìn giữ nguyên
+  layers:
+  - img
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KIM-GIAY
+  file: assets/A-KIM-GIAY.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ hình thử: vòng mảnh trắng mờ bán kính 92 quanh chấm nhìn, một kim trắng viền xanh đậm (từ bán kính 22 tới 92, không che chấm) kéo theo quạt xanh đậm mờ 30 độ, quay đều
+    một vòng mỗi 2,5 giây — đồng hồ đếm giờ; đủ lớn để khung phép thử không bị coi là đứng hình'
+  layers:
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: rotate
+    center:
+    - 243
+    - 420
+    period_s: 2.5
+- id: A-MUI-TEN-CHAM
+  file: assets/A-MUI-TEN-CHAM.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ hình thử: mũi tên cong vàng dày từ góc trên phải chỉ vào chấm nhìn, nhấp nhô'
+  layers:
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: bob
+    amp: 12
+    ax: 12
+    period_s: 0.9
+- id: A-CAM-GAN
+  file: assets/A-CAM-GAN.svg
+  kind: scene
+  description: 'Phòng sáng: tường xanh nhạt, cửa sổ trời xanh, chậu cây, bàn gỗ; bạn nhỏ áo cam tóc hai búi mắt tròn, tay phải cầm điện thoại sát gần mặt, tay đưa điện thoại lại gần rồi ra xa'
+  layers:
+  - room
+  - kid
+  - arm
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arm
+    recipe: bob
+    amp: 10
+    ax: 26
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-SACH-CO
+  file: assets/A-SACH-CO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): cuốn sách cổ mở, bìa nâu gỗ, hai trang trắng; trang trái vẽ con mắt (tròng xanh, đồng tử xanh đậm) đảo qua lại, trang phải các dòng chữ giả là vạch xanh mờ;
+    ba ngôi sao vàng lấp lánh phía trên; năm 1804 là chữ thật đặt ngoài hình'
+  layers:
+  - iris
+  - spark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: iris
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 1.6
+  - layer: spark
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.7
+- id: A-TE-BAO
+  file: assets/A-TE-BAO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tế bào thần kinh vàng (thân tròn nhân cam, các nhánh) với sợi trục uốn sang phải; tia chớp trắng ''thay đổi'' bên trái nháy lên, vòng trắng quanh thân tế bào;
+    chấm trắng chạy dọc sợi trục (tế bào báo tín hiệu)'
+  layers:
+  - zap
+  - pulse
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: zap
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.9
+  - layer: pulse
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.5
+    shape: dot
+    r: 12
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+- id: A-TIN-HIEU
+  file: assets/A-TIN-HIEU.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tế bào thần kinh vàng góc dưới trái, đường nét đứt trắng mờ đi lên bộ não trắng góc trên phải; chấm vàng thưa thớt chạy lên não, não sáng rồi mờ (tín hiệu thưa
+    dần)'
+  layers:
+  - brain
+  - sig
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: brain
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 2.4
+  - layer: sig
+    recipe: along
+    path: flow
+    spacing: 140
+    period_s: 1.6
+    shape: dot
+    r: 12
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-MAT-RUNG
+  file: assets/A-MAT-RUNG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): con mắt to phía trên (lòng trắng, tròng xanh, đồng tử xanh đậm) rung nhẹ liên tục; ô phóng to phía dưới: chấm nhìn vàng và đường đi ngoằn ngoèo vàng của điểm
+    nhìn quanh nó, chấm trắng chạy theo đường đó'
+  layers:
+  - iris
+  - trace
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: iris
+    recipe: bob
+    amp: 4
+    ax: 5
+    period_s: 0.35
+  - layer: trace
+    recipe: along
+    path: flow
+    spacing: 400
+    period_s: 3.0
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+- id: A-CANH-SAC
+  file: assets/A-CANH-SAC.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ô vuông nửa trái trắng, nửa phải xanh với cạnh thẳng sắc ở giữa; cạnh trượt qua lại một chút; vòng tròn cam là một tế bào ngay tại cạnh, bừng sáng vàng mỗi lần
+    cạnh trượt qua'
+  layers:
+  - edge
+  - flash
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: edge
+    recipe: bob
+    amp: 0
+    ax: 26
+    period_s: 1.2
+  - layer: flash
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.6
+- id: A-SAC-MO
+  file: assets/A-SAC-MO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai ô xếp trên dưới; ô trên cạnh sắc trắng–xanh trượt qua lại, tế bào cam bừng sáng mạnh; ô dưới là dải chuyển màu mờ trắng sang xanh cũng trượt đúng chừng ấy,
+    tế bào cam chỉ loé rất yếu; nhãn là chữ thật đặt bên trái mỗi ô'
+  layers:
+  - edge1
+  - edge2
+  - flash1
+  - flash2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: edge1
+    recipe: bob
+    amp: 0
+    ax: 26
+    period_s: 1.2
+  - layer: edge2
+    recipe: bob
+    amp: 0
+    ax: 26
+    period_s: 1.2
+  - layer: flash1
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.6
+  - layer: flash2
+    recipe: twinkle
+    lo: 0.0
+    hi: 0.18
+    period_s: 0.6
+- id: A-TAN-NEN
+  file: assets/A-TAN-NEN.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mảng màu cam nhoè giữa một ô nền nhạt, mờ dần rồi hiện lại (tan vào nền); sáu mũi tên trắng từ vùng xung quanh chỉ vào giữa (não lấp bằng màu xung quanh); chấm
+    nhìn vàng giữa'
+  layers:
+  - blob
+  - fill
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blob
+    recipe: twinkle
+    lo: 0.05
+    hi: 1
+    period_s: 3.0
+  - layer: fill
+    recipe: twinkle
+    lo: 0.25
+    hi: 1
+    period_s: 1.0
+- id: A-THAU-KINH
+  file: assets/A-THAU-KINH.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): con mắt nhìn nghiêng (nhãn cầu trắng, tròng xanh phía trước) có thấu kính vàng áp sát và máy chiếu nhỏ cam gắn vào; tia chiếu nét đứt vàng vào đáy mắt, hình
+    cam ở đáy mắt mờ dần; cả mắt và máy chiếu rung cùng nhau (hình không xê dịch trên mắt)'
+  layers:
+  - eye
+  - pic
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eye
+    recipe: bob
+    amp: 10
+    ax: 14
+    period_s: 0.5
+  - layer: pic
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 3.0
+- id: A-CANH-TAY
+  file: assets/A-CANH-TAY.svg
+  kind: scene
+  description: Mặt bàn gỗ nhìn chéo, cánh tay áo cam đặt ngang bàn, mẩu giấy trắng nhỏ nằm trên da cánh tay; vòng cảm giác vàng quanh mẩu giấy mờ dần rồi tắt
+  layers:
+  - table
+  - paper
+  - feel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: feel
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.2
+  - layer: paper
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.2
+- id: A-BAI-BIEN
+  file: assets/A-BAI-BIEN.svg
+  kind: scene
+  description: 'Bãi biển hoàng hôn sắc nét đầy màu (cùng bố cục hình thử nhưng rõ nét): trời cam, Mặt Trời vàng, mây trắng, biển xanh có sóng trắng gợn, cát vàng, dừa xanh; bạn nhỏ áo cam đứng giữa vẫy
+    tay, nhìn quanh'
+  layers:
+  - land
+  - waves
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: waves
+    recipe: bob
+    amp: 3
+    ax: 18
+    period_s: 1.4
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 10
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — hình không hề đổi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — mắt phải chuyển động mới thấy
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

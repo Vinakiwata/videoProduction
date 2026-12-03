@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 1,01 s (đoạn S01-01 bắt đầu khung 30) và lời cuối ở 119,97 s, đuôi im tới 121,0 s. Video -c:v copy dài bằng tiếng (MIX-A03: 121,0 s, 3630 khung). 6 SFX đặt đúng khung (MIX-A05): 0,00 / 1,00 / 31,27 / 81,83 / 114,53 / 117,90 s, trùng cue hình đã kiểm ở cổng timeline và trình chiếu.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Không âm nền khác: stem SFX chỉ có 6 tiếng ngắn. Đuôi 1 giây cuối: giọng im, SFX im. Bản mix −14,0 LUFS, LRA 2,6 LU, đỉnh −1,3 dBFS (MIX-A02 đạt); SFX to nhất thấp hơn giọng (MIX-A08 đạt).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −29,7 (ảnh bìa, chưa có lời); whoosh 1,00 −33,7/−14,7 (câu móc); pop 31,27 −34,4/−17,7 (Khỉ ngạc nhiên); pop 81,83 −30,4/−14,5 (tấm khiên bật vào); pop 114,53 −34,4/−16,6 (Khỉ vui); click 117,90 −46,2/−22,9 (nút THEO DÕI). Khi trùng lời, SFX thấp hơn giọng 16–23 dB; không tiếng nào đè từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (−29,7 dB trong 0,4 s đầu), fade vào 10 ms, lời vào lúc 1,01 s; file giọng có lặng đầu ≥ 39,6 dB dưới mức đoạn nên không cắt âm tiết ''Lần''. 2 giây cuối: CTA kết thúc ở 119,97 s; đuôi 1,03 s cuối im, fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 42 cue phụ đề được 488 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (488 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật. Đọc lại cả 74 dòng: đã thêm 3 cụm không ngắt (quan trọng, ngọn núi, ba lớp) kèm test; không dòng nào ngắt giữa từ ghép.'
+  fix: ''

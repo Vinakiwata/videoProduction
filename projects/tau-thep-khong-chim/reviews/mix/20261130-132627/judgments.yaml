@@ -1,0 +1,34 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời bắt đầu ở 1,0 s (khung 30) đúng start_frame S01-01, lời cuối tắt ở 94,81 s đúng speech_end S06-02 (94,9 s). Video -c:v copy dài bằng tiếng (MIX-A03: 95,9 s). SFX đặt đúng khung (MIX-A05): 0,00 / 1,70 / 3,90 / 7,50 / 11,27 / 17,23 / 25,87 / 33,23 / 40,90 / 47,97 / 56,23 / 61,27 / 70,30 / 77,70 / 81,43 / 85,17 / 89,80 / 92,77 s, trùng cue hình đã kiểm ở cổng 05 và 07.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Không có âm nền khác: stem SFX chỉ có 18 tiếng ngắn. Đuôi 1 giây cuối im hẳn ở cả hai stem. Bản mix −14,0 LUFS, LRA 2,7 LU, đỉnh −1,5 dBFS; SFX to nhất thấp hơn giọng (MIX-A08 đạt). Tiếng mới ''bubble'' (công thức bubble có sẵn, 0,7 s, gain −3 dB, seed 7) thêm vào kho sfx.yaml của kênh; 5 file SFX đều bắt đầu và kết thúc ở 0 (không click hai đầu).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng cùng cửa sổ):
+
+    - whoosh nhẹ 0,00 s: −29,5 dBFS (ảnh bìa, chưa có lời);
+
+    - bubble 1,70 / 47,97 / 70,30 / 81,43 s: −31,5 / −14,3, −11,8, −15,7, −16,1 (đinh, khối thép, nước tràn, giấy bạc chìm);
+
+    - whoosh nhẹ 3,90 / 17,23 s: −33,5 / −14,7, −16,2 (tàu trượt vào, tàu hạ xuống);
+
+    - pop 7,50 s: −30,2 / −22,9 (lưới máy bay); pop 40,90 / 56,23 / 85,17 s: −34,2 / −18,9, −22,9, −21,9; pop 89,80 s: −30,2 / −16,6 (Khỉ vui);
+
+    - pop nhẹ 25,87 s: −38,3 / −14,4 (cân);
+
+    - click 11,27 / 61,27 / 77,70 s: −42,0 / −12,7, −21,1, −20,8; click 33,23 / 92,77 s: −46,0 / −16,0, −21,5.
+
+    Khi có lời, SFX thấp hơn giọng 7–29 dB (hạ thêm 4 dB vì trùng lời); bubble là tiếng to nhất nhưng vẫn dưới giọng ≥ 15 dB; không đè từ khoá số (số bật bằng hình).'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (0–0,3 s −28,7 dB), fade vào 10 ms, lời vào lúc 1,0 s (1–2 s −16,5 dB); file giọng có lặng đầu ≥ 42 dB nên không cắt âm tiết ''Thả''. 2 giây cuối: CTA tắt ở 94,81 s; đuôi 94,9–95,9 s im hẳn, fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép các khối phụ đề được 358 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (358 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (vd. 7,57 / 13,80 / 18,57 / 25,47 / 32,57 / 38,20 / 47,23 / 50,87 / 61,37 / 71,77 / 83,00 s); đầu câu theo start_frame. Không dòng nào ngắt giữa ''bên trong'', ''hai bên'', ''bao nhiêu'', ''mét khối'', ''máy bay'', ''sức nặng'', ''lực đẩy'', ''không khí'' (luật có test).'
+  fix: ''

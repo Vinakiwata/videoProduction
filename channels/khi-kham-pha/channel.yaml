@@ -1,0 +1,89 @@
+name: Khỉ Khám Phá
+channel: youtube_shorts
+format:
+  width: 1080
+  height: 1920
+  fps: 30
+platforms:
+- youtube_shorts
+- tiktok
+- reels
+default_duration_s: 60
+tone: Thân thiện, rõ ràng, nghiêm túc vừa phải; gọi "bạn"; giải thích chính xác, không dùng tiếng lóng; Khỉ là người dẫn, xuất hiện ở lời mời cuối
+cta: Đăng ký kênh để Khỉ khám phá cùng bạn thêm nhiều hiện tượng khoa học
+audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+brand:
+  # Nhãn nội dung AI bắt buộc (Luật Trí tuệ nhân tạo 134/2025/QH15): giọng VieNeu-TTS là giọng AI. Chủ dự án duyệt 29/11/2026.
+  # 29/11/2026: chủ dự án chọn dòng nhỏ, không nổi bật, sát mép dưới khung (dưới vùng an toàn; nhãn trong mô tả + công tắc AI khi tải lên ở Tool 11).
+  ai_disclosure: {text: Giọng đọc tạo bằng AI, font_px: 30, where: bottom_edge}
+  # Bảng màu quang phổ (chủ dự án duyệt 29/11/2026): 7 màu cầu vồng CHỈ cho hình minh hoạ ánh sáng (asset spectrum: true).
+  spectrum_colors: ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#3949AB', '#8E24AA']
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#5E270E'
+  - '#FD8305'
+  - '#669F2D'
+  - '#0B3D91'
+  fonts:
+  - Be Vietnam Pro
+  voice: 'VieNeu-TTS v3 Turbo: Xuân Vĩnh'
+  style: 'Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh hoạ vẽ như phong cảnh thật bằng màu tự nhiên trong scene_colors; icon, chữ, nút dùng bảng màu Khỉ Khám Phá (xanh dương, vàng, trắng, nâu gỗ, cam, xanh lá). Khung giải thích nền xanh đậm #0B3D91 (chủ dự án chọn 28/11/2026, giữ cảm giác của kênh trước); mọi chữ đặt trên tấm nền xanh đậm. Linh vật Khỉ (PNG gốc của bộ nhận diện) phản ứng 2–3 lần ở điểm nhấn và có mặt ở cảnh kết'
+  scene_colors:
+  - '#4A98D6'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#5B7DB1'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#0A2A66'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#FF7A2F'
+  slogan: Khám phá thế giới · Học hỏi mỗi ngày · Cùng Khỉ nhé!
+  logo: channels/khi-kham-pha/brand/mascot/logo.png
+  mascot:
+    name: Khỉ
+    dir: channels/khi-kham-pha/brand/mascot
+    expressions:
+    - id: tham-hoi
+      file: tham_hoi.png
+      use: Đặt câu hỏi, nêu nghịch lý, suy nghĩ
+    - id: vui-mung
+      file: vui_mung.png
+      use: Kết video, mời đăng ký, ăn mừng
+    - id: thich-lam
+      file: thich_lam.png
+      use: Tán thành, tóm tắt đúng, 'hay quá'
+    - id: doc-sach
+      file: doc_sach.png
+      use: Giải thích, dẫn kiến thức, nguồn tư liệu
+    - id: ngac-nhien
+      file: ngac_nhien.png
+      use: Lộ đáp án bất ngờ, con số gây sốc
+    - id: ngau
+      file: ngau.png
+      use: Mẹo hay, kết luận tự tin
+    - id: yeu-trai-dat
+      file: yeu_trai_dat.png
+      use: Thiên nhiên, Trái Đất, quy mô hành tinh, thời gian rất dài
+    - id: logo
+      file: logo.png
+      use: Logo tròn của kênh — cảnh kết
+  voice_pitch_semitones: 2.5
+voice_profile:
+  syllables_per_second: 4.47
+  calibrated: true
+  calibrated_from: lo-cua-so-may-bay (vieneu-mac, Xuân Vĩnh)
+notes: 'Bộ nhận diện do chủ dự án cung cấp ngày 28/11/2026 (ảnh tổng 1536x1024, tên file cho thấy tạo bằng ChatGPT). Linh vật cắt từ ảnh tổng: mỗi biểu cảm gốc chỉ khoảng 150–200 px, đã phóng lên 512 px, nên chỉ đặt Khỉ ở cỡ vừa (≤ 30% chiều cao khung); nên thay bằng ảnh gốc độ phân giải cao khi có. Vì hình tạo bằng AI, phải gắn nhãn nội dung AI khi đăng (Luật AI 134/2025/QH15), cùng với nhãn giọng AI. Màu đo tương phản: chữ trắng trên xanh dương #0078E0 chỉ 4,41:1 nên mọi chữ đặt trên tấm nền. Khung giải thích nền xanh đậm #0B3D91, chủ dự án chọn sau khi so sánh với nền nâu gỗ (28/11/2026). Giọng (28/11/2026): Xuân Vĩnh nâng +2,5 nửa cung (rubberband, dịch formant) cho giống bạn nam ~15 tuổi; chủ dự án chọn sau khi nghe 9 giọng và 4 mức tông. Tốc độ đọc cần hiệu chỉnh lại sau lần tạo giọng đầu tiên. Văn phong (28/11/2026): sau khi thử bản dí dỏm, chủ dự án chọn lời văn nghiêm túc vừa phải.'

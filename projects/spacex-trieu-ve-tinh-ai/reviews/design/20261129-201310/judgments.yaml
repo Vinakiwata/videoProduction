@@ -1,0 +1,90 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng hình SVG thật (/tmp/sx_ghep.png) từng khung (21 khung), mỗi khung một điểm nhìn chính:
+
+    - S01-00: chữ ''1 TRIỆU'' vàng viền đậm vẽ trong tranh ảnh bìa (làm lại sau góp ý của chủ dự án: Trái Đất nhìn từ quỹ đạo, dòng sông ánh sáng vệ tinh, vệ tinh lớn tiền cảnh; dựng thử bằng Chrome có font nhận diện); S01-01-a: con dấu tích xanh trên giấy phép; S01-01-b: vành đai vệ tinh bung quanh Trái Đất; S01-02: chip AI cạnh wifi bị gạch;
+
+    - S02-01: lớp vệ tinh thưa; S02-02/03: lưới 60 khối cạnh 1 khối; S02-04: dải quỹ đạo vàng;
+
+    - S03-01/02: nhà kho máy chủ rồi cột điện, giọt nước; S03-03: vệ tinh trên ranh giới ngày đêm; S03-04: vệ tinh và tia laser;
+
+    - S04-01: nhiệt kế + Khỉ; S04-02: hai ô toả nhiệt; S04-03: tấm tản nhiệt và 4 sân bóng rổ; S04-04: quỹ đạo giao nhau có vòng cảnh báo; S04-05: tờ kế hoạch + đồng hồ cát;
+
+    - S05-01: dòng thời gian 5 mốc; S05-02: ba ô câu hỏi; S06-01: Trái Đất phủ vệ tinh + bong bóng bình luận; S06-02: nút THEO DÕI.
+
+    Phần tử phụ (nhãn, Khỉ, số) vào sau và nhỏ hơn.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và đúng nguồn:
+
+    - Giấy phép + dấu tích xanh, ngày 25/11/2026 (TechCrunch, Al Jazeera); vành đai vệ tinh bung quanh Trái Đất.
+
+    - Wifi bị gạch → chip AI: ''không phải để phát internet mà làm trung tâm dữ liệu''.
+
+    - Lớp vệ tinh thưa = 17.000 (CBC); 1 khối vs lưới 10 × 6 = 60 khối = ''gần 60 lần'' (1.000.000/17.000 ≈ 59).
+
+    - Dải quỹ đạo vẽ đúng tỉ lệ bán kính Trái Đất: 500 km và 1.002 km = 1 + 500/6371 và 1 + 1002/6371 của bán kính vẽ (Via Satellite).
+
+    - Nhà kho cắt ngang có tủ máy, quạt; cột điện + giọt nước = tốn điện, tốn nước (WEF).
+
+    - Trái Đất nửa ngày nửa đêm, vệ tinh chạy dọc đường ranh giới, pin vàng luôn hướng Mặt Trời (Scientific American: quỹ đạo bình minh–hoàng hôn).
+
+    - Vệ tinh có khối máy tính, cánh pin, tản nhiệt; tia laser nối các vệ tinh (Via Satellite, TechCrunch).
+
+    - Toả nhiệt: Trái Đất có quạt và nước mang nhiệt; vũ trụ chỉ có sóng bức xạ từ tấm tản nhiệt (WEF).
+
+    - Tấm tản nhiệt 620 × 290 đơn vị đặt trên 4 sân bóng rổ cùng bề rộng, tổng diện tích gần bằng nhau (1.600 m² ≈ 3,8 sân 420 m²).
+
+    - Quỹ đạo giao nhau, vòng cảnh báo nơi vệ tinh bay sát (McDowell, Scientific American).
+
+    - Ba biển phản đối không logo; kế hoạch vệ tinh hết hạn + đồng hồ cát = chưa duyệt (TechCrunch).
+
+    - Dòng thời gian 2026 → 2033 → 2035 (10%) → 2038 (50%) → 2040 (Via Satellite).
+
+    Điểm vào theo vị trí âm tiết: dấu phép 0,6 khung a (''cho phép''); vành đai 0,2 khung b (''một triệu vệ tinh''); wifi gạch 0,08, chip 0,4; lớp vệ tinh thưa 0,45 (''mười bảy nghìn''); lưới 0,25; Khỉ ngạc nhiên 0,55; điện thoại hỏi 0,55 (''mỗi khi bạn đặt câu hỏi''); cột điện 0,1, giọt nước 0,5; laser 0,68 (''tia la de''); Khỉ thắc mắc 0,4 (''không hề lạnh''); sân bóng rổ 0,62; kế hoạch 0,5; mốc 2033 0,3, 2040 0,74; ba ô câu hỏi 0,48; bình luận 0,55; Khỉ vui 0,75.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '7 SFX, mỗi cái gắn một hành động và một ý: whoosh nhẹ khung 0 (ảnh bìa); pop khi con dấu ''được phép'' đóng; pop khi Khỉ ngạc nhiên ''gần 60 lần''; pop nhẹ khi Khỉ thắc mắc ''cái bẫy''; pop nhẹ khi tờ kế hoạch ''chưa duyệt'' rơi xuống; pop khi Khỉ vui mời bình luận; click khi nút THEO DÕI. DSN-A09 đạt (≤ 5/10 s). Mức SFX dưới giọng, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: minh hoạ phẳng, nét tròn, bóng đổ nhẹ; cảnh vũ trụ (kind scene) bằng scene_colors, sao nhấp nháy theo lớp; Trái Đất, vệ tinh, sơ đồ, chữ, nút dùng 7 màu nhận diện; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền; tên lửa, vệ tinh chung chung không logo; không chân dung người thật; Khỉ PNG gốc 3 lần + logo ở ảnh bìa và màn kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn hoặc số, ≤ 5 từ mỗi dòng: ''1 TRIỆU'', ''VỆ TINH AI?!'', ''TIN NÓNG'', ''25/11/2026 — được phép'', ''trung tâm dữ liệu AI / trên trời'', ''hiện có khoảng 17.000'', ''17.000'', ''1 triệu'', ''gấp gần 60 lần'', ''Starmind, 500–1.000 km'', ''nhà kho đầy máy tính'', ''tốn điện, tốn nước'', ''nắng gần như liên tục'', ''khoảng 175 kW mỗi vệ tinh'', ''vũ trụ không "lạnh"?'', ''chỉ toả nhiệt bằng bức xạ'', ''1 MW cần khoảng 1.600 m²'', ''bay sát nhau tăng / tới 10.000 lần'', ''kế hoạch rác: chưa duyệt'', ''mốc hạn của giấy phép'', 5 mốc năm, ''được phép, / chưa chắc làm được'', ''Bạn nghĩ sao? / Bình luận nhé!''. Không chép nguyên câu lời đọc, không dấu ''~'', không ký tự ngoài font.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG phẳng (_src/ve_hinh.py + canh.py, 32 hình, gồm tranh ảnh bìa A-ANH-BIA vẽ chữ bằng font Be Vietnam Pro 800) và ghép đúng ô. Chuyển động: sao và vệt Ngân Hà (twinkle, bob); vành đai vệ tinh lấp lánh; lửa tên lửa nhấp nháy; đèn vệ tinh và đèn tủ máy nhấp nháy; quạt nhà kho và quạt ô toả nhiệt quay (rotate); vệ tinh trên dải quỹ đạo và trên quỹ đạo giao nhau quay quanh tâm Trái Đất (rotate chậm); vệ tinh chạy lên xuống dọc ranh giới ngày đêm (bob); tia laser trôi (dashflow); giọt nước, đồng hồ cát nhún (bob). Không 3D, không ảnh chụp.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: tên lửa và vệ tinh chung chung, không logo SpaceX hay hãng nào; biển phản đối không logo Amazon, Viasat hay hội nào; Trái Đất giản lược tự vẽ; nút THEO DÕI tự thiết kế, không logo nền tảng; Khỉ và logo là của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Không khung nào dài quá 5 s mà không đổi (theo ước tính 93,6 s):
+
+    - S05-01-a 7,5 s: dòng thời gian vẽ 0,02–0,15; 5 mốc vào 0,02 / 0,3 / 0,48 / 0,6 / 0,74;
+
+    - S04-05-a 6,6 s: biển 0,05, kế hoạch 0,5, chữ 0,58, đồng hồ cát nhún suốt;
+
+    - S04-02-a 6,4 s: hai ô 0, chữ 0,5, quạt quay và sóng nhấp nháy suốt;
+
+    - S05-02-a 6,2 s: chữ 0,05, ba ô 0,48;
+
+    - S04-03-a 6,0 s: tản nhiệt 0, chữ 0,25, sân 0,62;
+
+    - S03-03-a 5,8 s và S06-01-a 5,8 s có chuyển động lặp (vệ tinh chạy dọc ranh giới; vệ tinh lấp lánh, bong bóng nhún) và 2–4 lượt vào;
+
+    - S01-01 4,9 s chia 2 khung ở 0,55.
+
+    Các khung khác 0,6–5,5 s.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: Trái Đất + lớp vệ tinh cùng ô (x 13, y 28, w 64) ở S01-01-b, S02-01, S06-01 (thưa → dày → dày lấp lánh ở kết); vệ tinh Starmind cùng ô ở S01-02 và S03-04; nhà kho cùng ô qua S03-01 → S03-02 (cut, thêm cột điện/giọt nước); lưới 60 khối giữ nguyên qua đoạn lặng S02-03; tờ giấy (giấy phép S01, kế hoạch S04-05) cùng kiểu vẽ; dòng thời gian dọc thời gian đi từ trên xuống; tên lửa luôn bay lên bên phải.'
+  fix: ''
