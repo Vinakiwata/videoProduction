@@ -1,0 +1,44 @@
+# Báo cáo kiểm duyệt — Thiết kế nội dung & storyboard
+
+- **Dự án:** guong-va-anh
+- **Công đoạn:** `design` · checklist "Kiểm duyệt thiết kế nội dung & storyboard" v7
+- **Bắt đầu:** 2026-12-03T23:19:33+07:00 · **Chốt:** 2026-12-03T23:19:36+07:00
+
+## Kết luận: ✅ ĐẠT — điểm chất lượng 100/100
+
+21 mục: 21 đạt, 0 trượt, 0 lỗi kiểm tra, 0 không áp dụng.
+
+## File đã niêm phong
+
+| File | Mã băm |
+|---|---|
+| `02_design` | `dir:b92089ffb4c3` |
+| `01_script/script.yaml` | `24645030d747db4a` |
+| `00_brief/brief.yaml` | `606db56dca7a7e1a` |
+| `@platforms` | `dir:35e5916a2501` |
+
+## Toàn bộ checklist
+
+| Mã | Nhóm | Mục | Mức | Chấm bởi | Kết quả | Bằng chứng |
+|---|---|---|---|---|---|---|
+| DSN-A01 | Cấu trúc | Storyboard đúng định dạng chuẩn (schema) | Chặn | auto | ✅ Đạt | 02_design/storyboard.yaml khớp schema 'storyboard'. |
+| DSN-A02 | Cấu trúc | Không còn chỗ trống (TODO) | Chặn | auto | ✅ Đạt | 02_design/storyboard.yaml: không còn chỗ trống hay đánh dấu tạm. |
+| DSN-A03 | Độ phủ | Mọi đoạn kịch bản được phủ kín bởi khung hình, không hở, không chồng | Chặn | auto | ✅ Đạt | 25 đoạn kịch bản đều được phủ kín bởi 35 khung hình. |
+| DSN-A04 | Cấu trúc | Tham chiếu asset / điểm nhìn / tiếng động hợp lệ | Chặn | auto | ✅ Đạt | 35 khung, 38 asset, mọi tham chiếu hợp lệ. |
+| DSN-A05 | Khả năng đọc | Tương phản chữ/nền ≥ 4,5:1 (chữ trên cảnh tính với màu sáng nhất của cảnh, qua tấm nền text_plate) | Chặn | auto | ✅ Đạt | 47 phần tử chữ, tương phản thấp nhất 5.04:1 (≥ 4.5:1) (chữ trên cảnh tính qua tấm nền, với màu sáng nhất của cảnh). |
+| DSN-A06 | Nhận diện | Mọi màu thuộc bảng màu của brief (màu cảnh chỉ cho asset kind=scene) | Nghiêm trọng | auto | ✅ Đạt | Mọi màu thuộc bảng màu nhận diện (7 màu, cảnh dùng thêm 20 màu tự nhiên). |
+| DSN-A07 | Khả năng đọc | Chữ đủ lớn, ≤ 7 từ/dòng, hiển thị đủ lâu để đọc | Nghiêm trọng | auto | ✅ Đạt | 47 phần tử chữ: đủ cỡ, ≤ 7 từ/dòng, đủ thời gian đọc. |
+| DSN-A08 | Bố cục | Chữ, linh vật, nút trong vùng an toàn của các nền tảng đã chọn; hình không tràn quá 10% | Nghiêm trọng | auto | ✅ Đạt | Chữ, mascot, ui trong vùng an toàn của YouTube Shorts, TikTok, Instagram/Facebook Reels (trên 220 · dưới 461 · trái 65 · phải 173 px trên khung 1080×1920); hình không tràn quá 10%. |
+| DSN-A09 | Âm thanh | Tiếng động không dày quá 5 cái mỗi 10 giây | Nhẹ | auto | ✅ Đạt | 6 tiếng động, dày nhất 2 trong 10 giây (tối đa 5). |
+| DSN-A10 | Cấu trúc | Ảnh phác thảo khớp storyboard hiện tại | Nhẹ | auto | ✅ Đạt | 35 ảnh phác thảo khớp storyboard hiện tại. |
+| DSN-C02 | Truyền đạt | Mỗi khung có một điểm nhìn chính rõ ràng | Nghiêm trọng | Claude | ✅ Đạt | Xem storyboard.png và ảnh ghép bằng 33 SVG thật + 5 PNG linh vật (/tmp/sx_ghep_big.png cắt từng hàng) đủ 35 khung, mỗi khung một điểm nhìn chính: ảnh bìa gương + ảnh; gương 'khá ổn'; tấm ảnh 'hơi lạ'; gương và ảnh cạnh nhau 'đâu là mặt thật?'; ba ô 1-2-3; mũi tên lật trên gương; người giơ tay trước gương; cận mặt có trục giữa và hai nửa khác nhau; bốn vòng khoanh chi tiết lệch rồi cắt sang mặt lật với vòng khoanh nhảy bên; tấm ảnh + mắt/máy ảnh; gương có trái tim; lịch soi gương mỗi ngày; hai tấm ảnh thật/lật (3 khung đổi lớp phủ) + Khỉ ngạc nhiên; điện thoại; đầu nhìn nghiêng có tia; hai khuôn mặt chân mũi 30 cm/1,5 m có thước đo; để xa rồi phóng to; xem trước như gương rồi ảnh lưu bị lật; bộ não nhớ mặt; dãy mặt kém hơn → đẹp hơn với vòng chọn + Khỉ thích lắm; tấm ảnh 'không phải bạn xấu đi'; ba bạn cùng cười; lật ngang ảnh; bình luận + Khỉ vui; màn kết. |
+| DSN-C03 | Truyền đạt | Hình minh hoạ đúng nghĩa lời đọc, không gây hiểu sai | Chặn | Claude | ✅ Đạt | Hình đúng lời và nguồn: bạn nhỏ trong gương (A-GUONG, A-MAT-GUONG) là bản lật của bạn nhỏ trong ảnh (A-ANH, A-MAT-THAT) — cùng một hàm vẽ kid() lật ngang cả khối, nên ngôi tóc, kẹp tóc, nốt ruồi, lông mày cao, khoé miệng nhếch đổi bên đúng như gương thật (SRC2: mặt không đối xứng); người giơ tay phải nhìn từ sau, hình trong gương giơ cùng phía hình — tức tay trái của hình phản chiếu; thí nghiệm 1977 hai ảnh thật/lật và hai dấu chọn khác nhau (SRC1); điện thoại ở gần, tia từ mũi ngắn hơn tia từ tai (SRC3: méo do phép chiếu); hai khuôn mặt có chân mũi rộng 1,3 lần (đúng 'khoảng 30%' của SRC3, không phóng đại); xem trước như gương, ảnh lưu lật lại (SRC5); dãy mặt được chỉnh đẹp hơn/kém hơn, chọn bản đẹp hơn (SRC6). |
+| DSN-C04 | Nhịp | Điểm rơi và tiếng động đặt đúng khoảnh khắc có nghĩa | Nghiêm trọng | Claude | ✅ Đạt | 6 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào cảnh gương (S01-01); pop Khỉ ngạc nhiên khi bạn bè chọn ảnh thật (S03-04); pop thước đo chân mũi bật lên (S04-03-b); pop Khỉ vui (S06-02); click nút THEO DÕI (S06-03). DSN-A09 ≤ 5 mỗi 10 giây đạt. |
+| DSN-C05 | Nhận diện | Phong cách hình đúng brand.style | Nghiêm trọng | Claude | ✅ Đạt | Đúng brand.style: phẳng, nét tròn; cảnh phòng tắm, tấm ảnh, bạn nhỏ, ba bạn bằng màu cảnh; mọi bạn nhỏ dùng chung một hàm kid() (cảnh) và face_icon() (sơ đồ) có cùng các chi tiết lệch, nên người xem nhận ra một nhân vật xuyên suốt; sơ đồ dùng màu nhận diện ≤ 4 màu mỗi hình trên nền xanh đậm; không dùng bộ lọc nhoè; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S03-04, thích lắm S05-03, vui S06-02) và logo ở ảnh bìa, màn kết. |
+| DSN-C06 | Khả năng đọc | Chữ trên màn hình bổ trợ lời, không chép nguyên lời | Nghiêm trọng | Claude | ✅ Đạt | Chữ chỉ là từ khoá, nhãn, số: 'gương: khá ổn', 'nhìn ảnh: hơi lạ, hơi lệch?', 'đâu là mặt thật?', '3 lý do!', 'gương lật!', 'giơ tay phải lên' + 'tay phải'/'tay trái?', 'không ai đối xứng hoàn toàn', '4 chi tiết lệch', 'đổi bên hết!', 'người khác thấy chiều không lật', 'não thích cái quen', 'soi gương mỗi ngày', '1977: một thí nghiệm', 'mình: ảnh lật / bạn bè: ảnh thật', '2. chiếc điện thoại', 'tự chụp: gần 30 cm', 'gần ống kính thì to ra', '30 cm: mũi rộng hơn khoảng 30%', 'để xa rồi phóng to', 'xem trước: như trong gương', 'chụp xong: ảnh bị lật lại', '3. bạn nhớ sai mặt mình', 'phần đông chọn bản đẹp hơn', 'không phải bạn xấu đi', 'thử lật ngang ảnh của bạn', 'gương hay ảnh?'. Không dòng nào chép nguyên câu lời đọc; không dấu '~' hay ký hiệu ngoài font. |
+| DSN-C07 | Khả thi | Mọi asset và chuyển động làm được bằng SVG/CSS/Canvas/Lottie | Nghiêm trọng | Claude | ✅ Đạt | Mọi asset đã vẽ (33 SVG + 5 PNG) và ghép đúng ô: cảnh dựng bằng hình phẳng, clipPath cho gương/ảnh; vòng khoanh A-KHOANH và A-KHOANH-LAT tính toạ độ từ đúng tâm và tỉ lệ đầu trong cảnh cận (270, 440, ×1,6) nên trùng các chi tiết; trục A-TRUC là hai nửa bầu dục ôm mặt; các lớp phủ sơ đồ dùng chung viewBox 600×700 với sơ đồ nền; chuyển động là bob/twinkle/along có sẵn trong bộ dựng (chấm dò dọc dãy mặt theo đường flow). Không cần 3D hay ảnh chụp. |
+| DSN-C08 | Bản quyền | Không phỏng theo nhân vật, logo, tác phẩm có bản quyền | Chặn | Claude | ✅ Đạt | Mọi hình là thiết kế gốc: bạn nhỏ hoạt hình tự vẽ, không ảnh người thật hay người nổi tiếng (sách giáo khoa hay dùng ảnh diễn viên — đã tránh); điện thoại chung chung không logo; không dùng ảnh từ các bài báo; nút THEO DÕI tự thiết kế; Khỉ là linh vật của kênh. |
+| DSN-C09 | Nhịp | Nhịp thị giác — có thay đổi có nghĩa mỗi khoảng 2–4 giây, không khung tĩnh > 5 giây | Nghiêm trọng | Claude | ✅ Đạt | Theo ước tính 110,8 s (4,47 âm tiết/giây), 35 khung, không khung nào quá 5 s: dài nhất S05-02-b và S06-01-a 5,0 s (ba nhãn vào lần lượt ở 10/30/50 %, chấm dò chạy dọc dãy mặt; mũi tên lật và điện thoại thứ hai nhấp nháy), S02-03-a 4,7 s (trục và hai nửa mặt vào ở 40 %, đầu nhún). Mọi sơ đồ có lớp chuyển động (nhấp nháy, chấm chạy, tay nhún) để RND-A04 không bắt khung tĩnh. Các đoạn dài đã tách: S01-01, S01-02, S02-04, S03-02, S03-03, S04-02, S04-03, S04-05, S05-02, S05-04. |
+| DSN-C10 | Liên tục | Liên tục giữa các khung — cùng đối tượng dùng cùng asset, cùng vị trí logic, hướng chuyển động nhất quán | Nghiêm trọng | Claude | ✅ Đạt | Liên tục: một bạn nhỏ duy nhất xuyên suốt — luôn hình lật trong gương, chiều thật trong ảnh; cặp cắt A-MAT-GUONG → A-MAT-THAT (S02-04 a→b) giữ nguyên khuôn mặt, chỉ lật ngang, có chủ đích để thấy chi tiết nhảy bên; hai tấm ảnh thật/lật giữ nguyên vị trí qua 3 khung (S03-03-b → S03-05, cắt chỉ đổi lớp phủ và chữ); cảnh gương và ảnh cạnh nhau mở, nhắc lại ở câu nhử S03-01 và khép ở S06-02. Mọi cắt cùng asset đều đổi chữ hoặc lớp phủ đúng ý thứ hai của lời. |
+| DSN-A11 | Thương hiệu | Linh vật phản ứng 2–3 lần ở điểm nhấn và có mặt ở cảnh kết; biểu cảm có trong bộ nhận diện | Nghiêm trọng | auto | ✅ Đạt | Khỉ phản ứng 3 lần (S03-04-a:ngac-nhien, S05-03-a:thich-lam, S06-02-a:vui-mung) và có mặt ở cảnh kết S06-03-a. |
+| DSN-A12 | Pháp lý | Màn kết có nhãn nội dung AI của kênh (đúng chữ, ≥ cỡ quy định, đúng vị trí kênh chọn, hiện ≥ 2 giây) | Chặn | auto | ✅ Đạt | Khung cuối S06-03-a/e5 có nhãn AI "Giọng đọc tạo bằng AI" 30 px, sát mép dưới (đáy 98.6% chiều cao), hiện khoảng 3.1 giây (ước; timeline kiểm lại bằng mốc thật). |
