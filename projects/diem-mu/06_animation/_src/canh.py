@@ -311,9 +311,9 @@ def anh_bia():
               + "".join(f'<path d="M{mx - 24} {my} Q{mx - 24 + 60 * math.cos(math.radians(a))} {my + 40 * math.sin(math.radians(a))} {mx - 24 + 100 * math.cos(math.radians(a)):.1f} {my + 90 * math.sin(math.radians(a)):.1f}" stroke="{WOOD}" stroke-width="5" fill="none"/>' for a in (-60, -20, 20, 60, 150, 200))
               + f'<circle cx="{mx - 24}" cy="{my}" r="24" fill="{SAND}"/>'
               + f'<circle cx="{mx}" cy="{my}" r="{mr}" fill="none" stroke="{Y}" stroke-width="14"/><path d="M{mx + 64} {my + 62} L{mx + 120} {my + 118}" stroke="{Y}" stroke-width="20" stroke-linecap="round"/>')
-    band = (f'<rect x="20" y="118" width="500" height="200" rx="22" fill="{NAVY}" fill-opacity="0.94" stroke="{Y}" stroke-width="5"/>'
-            f'<text x="270" y="204" font-family="{FONT}" font-size="62" font-weight="800" text-anchor="middle" fill="{W}">MẮT BẠN CÓ</text>'
-            f'<text x="270" y="282" font-family="{FONT}" font-size="58" font-weight="800" text-anchor="middle" fill="{Y}">MỘT LỖ THỦNG?</text>')
+    band = (f'<rect x="34" y="118" width="420" height="200" rx="22" fill="{NAVY}" fill-opacity="0.94" stroke="{Y}" stroke-width="5"/>'   # trong vùng an toàn x 33–453
+            f'<text x="244" y="204" font-family="{FONT}" font-size="52" font-weight="800" text-anchor="middle" fill="{W}">MẮT BẠN CÓ</text>'
+            f'<text x="244" y="280" font-family="{FONT}" font-size="43" font-weight="800" text-anchor="middle" fill="{Y}">MỘT LỖ THỦNG?</text>')
     return svg(VB, g("picture", bg, eye, retina), g("title", band))
 
 
