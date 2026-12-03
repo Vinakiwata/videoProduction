@@ -58,7 +58,7 @@ def sector(c, r, a0, a1, **kw):
 A["A-TAM-NHIN"] = svg(BV,
     sector(EC, 360, -175, -5, fill=W, fill_opacity="0.16", stroke=W, stroke_width="4"),
     g("block", sector(EC, 360, -175, -153, fill=O, fill_opacity="0.85")),
-    f'<path d="M250 600 L222 566 L248 520 Z" fill="{Y}"/>',
+    f'<path d="M250 600 L222 566 L248 520 Z" fill="{W}"/>',
     eye_top(*EC))
 
 # ---------- hai mắt nhìn từ trên ----------
