@@ -1,0 +1,671 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: tường gạch men xanh nhạt; bên trái gương bầu dục khung gỗ có bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên, nốt ruồi một
+    bên má, một bên lông mày cao hơn, khoé miệng nhếch một bên, áo cam (hình lật); bên phải tấm ảnh in viền trắng nghiêng nhẹ có cùng bạn nhỏ ở chiều thật (kẹp tóc, nốt ruồi đổi bên); mũi tên vàng cong
+    nối gương sang ảnh; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800 trong vùng an toàn: ''GƯƠNG HAY ẢNH:'' trắng, ''ĐÂU LÀ MẶT THẬT?'' vàng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-GUONG
+  file: assets/A-GUONG.svg
+  kind: scene
+  description: Phòng tắm tường gạch men xanh nhạt, gương bầu dục lớn khung gỗ; trong gương là bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên, nốt ruồi một bên má,
+    một bên lông mày cao hơn, khoé miệng nhếch một bên, áo cam đang mỉm cười (hình lật như gương thật); kệ gỗ dưới gương có cốc bàn chải xanh và chậu cây; vệt sáng trên mặt gương lấp lánh
+  layers:
+  - wall
+  - glint
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glint
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.6
+- id: A-ANH
+  file: assets/A-ANH.svg
+  kind: scene
+  description: Tấm ảnh in viền trắng nghiêng nhẹ, một bàn tay cầm góc ảnh; trong ảnh là cùng bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên, nốt ruồi một bên má,
+    một bên lông mày cao hơn, khoé miệng nhếch một bên, áo cam ở chiều thật (kẹp tóc, nốt ruồi, ngôi tóc nằm phía ngược với trong gương), nền trời xanh có mây và cỏ; tường kem, mặt bàn gỗ; tấm ảnh nhún
+    nhẹ
+  layers:
+  - wall
+  - photo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: photo
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 1.8
+- id: A-GUONG-ANH
+  file: assets/A-GUONG-ANH.svg
+  kind: scene
+  description: 'Tường gạch men: gương bầu dục nhỏ bên trái (bạn nhỏ hình lật) và tấm ảnh in bên phải (bạn nhỏ chiều thật) đặt cạnh nhau để so; vệt sáng gương lấp lánh, tấm ảnh nhún nhẹ'
+  layers:
+  - wall
+  - glint
+  - photo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glint
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.6
+  - layer: photo
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.8
+- id: A-MAT-GUONG
+  file: assets/A-MAT-GUONG.svg
+  kind: scene
+  description: Cận mặt bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên, nốt ruồi một bên má, một bên lông mày cao hơn, khoé miệng nhếch một bên, áo cam to giữa khung,
+    ở chiều như trong gương (kẹp tóc và lông mày cao bên phải ảnh, nốt ruồi bên trái ảnh); nền xanh nhạt; đầu nhún nhẹ
+  layers:
+  - wall
+  - face
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: face
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 2.0
+- id: A-MAT-THAT
+  file: assets/A-MAT-THAT.svg
+  kind: scene
+  description: Cùng cận mặt như A-MAT-GUONG nhưng lật ngang về chiều thật (kẹp tóc và lông mày cao bên trái ảnh, nốt ruồi bên phải ảnh) — để cắt thẳng từ A-MAT-GUONG thấy mọi chi tiết nhảy sang bên kia
+  layers:
+  - wall
+  - face
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: face
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 2.0
+- id: A-BAN-BE
+  file: assets/A-BAN-BE.svg
+  kind: scene
+  description: Bạn nhỏ (chiều thật) đứng giữa hai người bạn — một bạn trai áo xanh dương, một bạn gái áo xanh lá — cả ba mỉm cười; tường kem, chậu cây; hai bạn nhún nhẹ
+  layers:
+  - wall
+  - friends
+  - me
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: friends
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+  - layer: me
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.8
+- id: A-BA-LY-DO
+  file: assets/A-BA-LY-DO.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ba ô số 1, 2, 3 xếp ngang; ô 1 và 2 trắng, ô 3 vàng nổi bật; dấu hỏi cam lớn dưới ô 3 nhấp nháy, sao trắng lấp lánh'
+  layers:
+  - q
+  - spark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: spark
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.6
+- id: A-MUI-TEN-LAT
+  file: assets/A-MUI-TEN-LAT.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-GUONG: mũi tên vàng cong hai đầu nằm ngang trên đỉnh gương (lật trái phải), nhích qua lại'
+  layers:
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 0.9
+- id: A-GIO-TAY
+  file: assets/A-GIO-TAY.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bên trái một bạn nhỏ nhìn từ sau lưng (đầu tóc nâu, áo cam) giơ tay phải (bên phải hình); bên phải khung gương trắng, trong gương bạn nhỏ quay mặt ra giơ tay
+    ở cùng phía hình — tức là tay trái của hình trong gương; hai bàn tay nhún nhẹ; nhãn là chữ thật đặt ngoài hình'
+  layers:
+  - armL
+  - armR
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: armL
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.9
+  - layer: armR
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.9
+- id: A-TRUC
+  file: assets/A-TRUC.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-MAT-GUONG: đường nét đứt vàng dọc giữa mặt; nửa trái tô trắng mờ, nửa phải tô vàng mờ, nhấp nháy lệch nhịp (hai nửa không giống nhau)'
+  layers:
+  - left
+  - right
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: left
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 1.2
+  - layer: right
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 1.6
+  - layer: line
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+- id: A-KHOANH
+  file: assets/A-KHOANH.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-MAT-GUONG: bốn vòng nét đứt vàng khoanh đúng ngôi tóc + kẹp tóc, lông mày cao hơn, nốt ruồi, khoé miệng nhếch; nhấp nháy'
+  layers:
+  - rings
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rings
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-KHOANH-LAT
+  file: assets/A-KHOANH-LAT.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-MAT-THAT: bốn vòng khoanh của A-KHOANH lật ngang sang phía bên kia, đúng các chi tiết sau khi lật'
+  layers:
+  - rings
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rings
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-MAT-VA-MAY
+  file: assets/A-MAT-VA-MAY.svg
+  kind: icon
+  description: 'Dải icon trên tấm nền xanh đậm (viewBox 600×180): con mắt trắng và máy ảnh trắng, mũi tên vàng chỉ sang phải (người khác và máy ảnh nhìn vào bạn), mũi tên nhích'
+  layers:
+  - icons
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 0.8
+- id: A-TIM
+  file: assets/A-TIM.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-GUONG: trái tim cam cạnh mép trên phải của gương, hai sao vàng nhỏ, tim nảy nhẹ (thích bản trong gương)'
+  layers:
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+- id: A-LICH
+  file: assets/A-LICH.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tờ lịch có thanh đầu cam và 21 ô ngày trắng, mỗi ô có icon gương bầu dục xanh và dấu tích vàng nhấp nháy (ngày nào cũng soi gương)'
+  layers:
+  - cal
+  - marks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cal
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.3
+  - layer: marks
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.0
+- id: A-HAI-ANH
+  file: assets/A-HAI-ANH.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai tấm ảnh viền trắng cạnh nhau, mỗi tấm có khuôn mặt bạn nhỏ dạng icon (da trắng, tóc nâu, nét xanh đậm, nốt ruồi): trái chiều thật, phải lật như gương; nhãn
+    là chữ thật đặt ngoài hình'
+  layers:
+  - p1
+  - p2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: p1
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.3
+  - layer: p2
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+- id: A-CHON
+  file: assets/A-CHON.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-HAI-ANH: hai dấu tích vàng trong vòng tròn dưới hai tấm ảnh, nhấp nháy'
+  layers:
+  - ticks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ticks
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+- id: A-NOI
+  file: assets/A-NOI.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-HAI-ANH: icon gương trắng phía trên ảnh lật và icon con mắt phía trên ảnh thật, nối xuống bằng nét đứt vàng; nhấp nháy'
+  layers:
+  - links
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: links
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+- id: A-DIEN-THOAI
+  file: assets/A-DIEN-THOAI.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bàn tay nâu cầm điện thoại trắng màn hình xanh, các ngón ôm cạnh máy; vòng vàng quanh camera trước nhấp nháy cùng tia lấp lánh'
+  layers:
+  - hold
+  - cam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hold
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 1.2
+  - layer: cam
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.7
+- id: A-TIA
+  file: assets/A-TIA.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đầu nhìn nghiêng màu trắng tóc nâu quay sang trái, mũi nhô ra; điện thoại cam đặt gần trước mặt bên trái; mũi tên vàng hai đầu đo khoảng cách điện thoại – mũi,
+    nhích nhẹ; con số là chữ thật đặt ngoài hình'
+  layers:
+  - dist
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dist
+    recipe: bob
+    amp: 0
+    ax: 8
+    period_s: 1.0
+- id: A-TIA-SANG
+  file: assets/A-TIA-SANG.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-TIA: hai tia nét đứt cam từ chóp mũi và từ tai về ống kính (tia từ mũi ngắn hơn nhiều), vòng vàng khoanh mũi; nhấp nháy'
+  layers:
+  - rays
+  - nose
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: nose
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.1
+- id: A-SO-SANH
+  file: assets/A-SO-SANH.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai khuôn mặt bạn nhỏ dạng icon cạnh nhau — trái chụp ở 30 cm có chân mũi rộng hơn khoảng 30%, phải chụp ở 1,5 m mũi bình thường; nhãn là chữ thật đặt ngoài
+    hình'
+  layers:
+  - near
+  - far
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: near
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+  - layer: far
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.5
+- id: A-DO
+  file: assets/A-DO.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-SO-SANH: hai thước đo cam có vạch hai đầu ngay dưới chân mũi của hai khuôn mặt (thước trái dài hơn), nhấp nháy'
+  layers:
+  - bars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.8
+- id: A-XA-RA
+  file: assets/A-XA-RA.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): khuôn mặt icon ở góc dưới trái, điện thoại trắng ở xa phía trên phải, mũi tên vàng hai đầu dài nối hai bên (để xa); trên màn hình điện thoại kính lúp vàng có
+    dấu cộng nhấp nháy (phóng to)'
+  layers:
+  - zoom
+  - dash
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: zoom
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+  - layer: dash
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 1.3
+- id: A-XEM-TRUOC
+  file: assets/A-XEM-TRUOC.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): điện thoại bên trái, màn hình xem trước có khuôn mặt icon lật như gương'
+  layers:
+  - ph
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ph
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.3
+- id: A-ANH-LUU
+  file: assets/A-ANH-LUU.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-XEM-TRUOC: mũi tên trắng sang phải và điện thoại thứ hai bên phải có ảnh lưu — khuôn mặt đã bị lật về chiều thật (ngôi tóc, nốt ruồi đổi bên); mũi tên nhích, điện thoại
+    thứ hai nhấp nháy nhẹ'
+  layers:
+  - arrow
+  - saved
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: bob
+    amp: 0
+    ax: 12
+    period_s: 0.8
+  - layer: saved
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+- id: A-NAO-MAT
+  file: assets/A-NAO-MAT.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bộ não trắng nếp xanh; bong bóng ý nghĩ tròn xanh có khuôn mặt bạn nhỏ icon, bong bóng nhún nhẹ'
+  layers:
+  - bubble
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubble
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+- id: A-DAY-MAT
+  file: assets/A-DAY-MAT.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): dãy năm khuôn mặt icon cùng một bạn nhỏ từ kém tươi (miệng thẳng) tới tươi đẹp hơn (sao vàng lấp lánh), mặt thật ở giữa có vòng nét đứt trắng; chấm vàng chạy
+    dọc bên dưới dãy (dò chọn); nhãn là chữ thật đặt ngoài hình'
+  layers:
+  - row
+  - spark
+  - ptr
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: row
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: spark
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.7
+  - layer: ptr
+    recipe: along
+    path: flow
+    spacing: 120
+    period_s: 1.2
+    shape: dot
+    r: 14
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-CHON-DEP
+  file: assets/A-CHON-DEP.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-DAY-MAT: vòng vàng dày khoanh khuôn mặt thứ tư (bản đẹp hơn) cùng mũi tên vàng chỉ lên và sao trắng lấp lánh, nhấp nháy'
+  layers:
+  - pick
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pick
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-LAT-ANH
+  file: assets/A-LAT-ANH.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): điện thoại trái có ảnh tự chụp chiều thật, hai mũi tên trắng cong (lật ngang), điện thoại phải có ảnh đã lật như gương và dấu tích; mũi tên và điện thoại phải
+    nhấp nháy'
+  layers:
+  - flip
+  - after
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flip
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: after
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.4
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — bạn bè lại chọn ảnh thật
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — não tô đẹp mặt mình
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

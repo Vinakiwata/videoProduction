@@ -26,7 +26,7 @@
 | 00:12.7 | S02-02 | 🎙️ giọng | Hãy giơ tay phải lên. Người trong gương lại giống như đang giơ tay trái. | Bạn nhỏ giơ tay phải, hình trong gương giơ tay ở phía đối diện; nhãn phải/trái |  | 3.4 |
 | 00:16.1 | S02-03 | 🎙️ giọng | Nếu khuôn mặt đối xứng hoàn toàn, lật cũng chẳng sao. Nhưng không ai có khuôn mặt đối xứng hoàn toàn. <sub>[SRC2]</sub> | Khuôn mặt có đường kẻ dọc giữa; hai nửa khác nhau sáng lên |  | 4.7 |
 | 00:20.8 | S02-04 | 🎙️ giọng | Ngôi tóc, nốt ruồi, một bên lông mày cao hơn, nụ cười lệch về một phía, tất cả đều đổi bên. <sub>[SRC2]</sub> | Lần lượt khoanh ngôi tóc, nốt ruồi, lông mày, khoé miệng; mặt lật ngang, các vòng khoanh nhảy sang bên kia |  | 4.7 |
-| 00:25.5 | S02-05 | 🎙️ giọng | Còn người khác, và máy ảnh, luôn thấy bạn ở chiều không lật. <sub>[SRC1, SRC2]</sub> | Bạn bè và máy ảnh nhìn bạn nhỏ; tấm ảnh ở chiều thật |  | 3 |
+| 00:25.5 | S02-05 | 🎙️ giọng | Còn người khác, và máy ảnh, luôn thấy bạn ở chiều không lật. <sub>[SRC1, SRC2]</sub> | Bạn bè và máy ảnh nhìn bạn nhỏ; tấm ảnh ở chiều thật |  | 2.9 |
 
 ## S03 · Vì sao ta thích bản trong gương
 
@@ -34,11 +34,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:28.5 | S03-01 | 🎙️ giọng | Nhưng chỉ là lật thôi, sao lại thấy lạ đến vậy? | Hai khuôn mặt lật của nhau, dấu hỏi |  | 2.5 |
-| 00:31.0 | S03-02 | 🎙️ giọng | Vì não thích những gì nó đã quen. Bạn soi gương mỗi ngày, nên bản lật đã thành gương mặt quen thuộc của bạn. <sub>[SRC1, SRC2]</sub> | Lịch các ngày lật nhanh, mỗi ngày một lần soi gương; trái tim cạnh hình trong gương |  | 5.4 |
-| 00:36.4 | S03-03 | 🎙️ giọng | Năm một nghìn chín trăm bảy mươi bảy, các nhà khoa học cho người tham gia xem hai tấm ảnh của chính họ: một tấm thật, một tấm lật như gương. <sub>[SRC1]</sub> | Hai tấm ảnh cạnh nhau: ảnh thật và ảnh lật, nhãn |  | 7 |
-| 00:43.4 | S03-04 | 🎙️ giọng | Đa số chọn tấm lật. Còn bạn bè của họ lại chọn tấm thật. <sub>[SRC1]</sub> | Dấu tích hiện dưới ảnh lật (người tham gia), dấu tích khác dưới ảnh thật (bạn bè) | pop | 3.2 |
-| 00:46.6 | S03-05 | 🎙️ giọng | Mỗi người thích đúng phiên bản mà mình hay nhìn thấy nhất. <sub>[SRC1]</sub> | Gương nối với người tham gia, ảnh thật nối với bạn bè |  | 2.7 |
+| 00:28.4 | S03-01 | 🎙️ giọng | Nhưng chỉ là lật thôi, sao lại thấy lạ đến vậy? | Hai khuôn mặt lật của nhau, dấu hỏi |  | 2.5 |
+| 00:30.9 | S03-02 | 🎙️ giọng | Vì não thích những gì nó đã quen. Bạn soi gương mỗi ngày, nên bản lật đã thành gương mặt quen thuộc của bạn. <sub>[SRC1, SRC2]</sub> | Lịch các ngày lật nhanh, mỗi ngày một lần soi gương; trái tim cạnh hình trong gương |  | 5.4 |
+| 00:36.3 | S03-03 | 🎙️ giọng | Năm một nghìn chín trăm bảy mươi bảy, các nhà khoa học cho người tham gia xem hai tấm ảnh của chính họ: một tấm thật, một tấm lật như gương. <sub>[SRC1]</sub> | Hai tấm ảnh cạnh nhau: ảnh thật và ảnh lật, nhãn |  | 6.9 |
+| 00:43.2 | S03-04 | 🎙️ giọng | Đa số chọn tấm lật. Còn bạn bè của họ lại chọn tấm thật. <sub>[SRC1]</sub> | Dấu tích hiện dưới ảnh lật (người tham gia), dấu tích khác dưới ảnh thật (bạn bè) | pop | 3.2 |
+| 00:46.4 | S03-05 | 🎙️ giọng | Mỗi người thích đúng phiên bản mà mình hay nhìn thấy nhất. <sub>[SRC1]</sub> | Gương nối với người tham gia, ảnh thật nối với bạn bè |  | 2.7 |
 
 ## S04 · Chiếc điện thoại
 
@@ -46,11 +46,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:49.3 | S04-01 | 🎙️ giọng | Lý do thứ hai nằm ngay trong tay bạn: chiếc điện thoại. | Bàn tay cầm điện thoại, camera trước sáng lên |  | 2.7 |
-| 00:52.0 | S04-02 | 🎙️ giọng | Khi tự chụp, điện thoại chỉ cách mặt khoảng ba mươi xăng ti mét. Phần nào gần ống kính hơn, như cái mũi, sẽ trông to ra. <sub>[SRC3, SRC4]</sub> | Sơ đồ nhìn ngang: điện thoại gần mặt, tia từ mũi và tai về ống kính; mũi phình to |  | 6.1 |
-| 00:58.1 | S04-03 | 🎙️ giọng | Một nghiên cứu năm hai nghìn không trăm mười tám tính được: ở khoảng cách đó, chân mũi trông rộng hơn khoảng ba mươi phần trăm so với khi chụp từ một mét rưỡi. <sub>[SRC3]</sub> | Hai khuôn mặt: chụp ở 30 cm mũi rộng, chụp ở 1,5 m mũi bình thường; vạch đo chân mũi | pop | 7.7 |
-| 01:05.8 | S04-04 | 🎙️ giọng | Muốn ảnh giống mặt thật hơn, hãy để điện thoại xa ra rồi phóng to. <sub>[SRC3, SRC4]</sub> | Cánh tay duỗi xa, điện thoại phóng to khung hình; khuôn mặt cân đối lại |  | 3.4 |
-| 01:09.2 | S04-05 | 🎙️ giọng | Còn một bẫy nữa. Có những điện thoại hiện hình xem trước như gương, nhưng bấm chụp xong, ảnh lưu lại bị lật về chiều thật. Vừa thấy quen, chụp xong đã thấy lạ. <sub>[SRC5]</sub> | Màn hình xem trước như gương; bấm chụp, ảnh lật ngang, ngôi tóc nhảy sang bên kia |  | 7.7 |
+| 00:49.1 | S04-01 | 🎙️ giọng | Lý do thứ hai nằm ngay trong tay bạn: chiếc điện thoại. | Bàn tay cầm điện thoại, camera trước sáng lên |  | 2.7 |
+| 00:51.8 | S04-02 | 🎙️ giọng | Khi tự chụp, điện thoại chỉ cách mặt khoảng ba mươi xăng ti mét. Phần nào gần ống kính hơn, như cái mũi, sẽ trông to ra. <sub>[SRC3, SRC4]</sub> | Sơ đồ nhìn ngang: điện thoại gần mặt, tia từ mũi và tai về ống kính; mũi phình to |  | 6 |
+| 00:57.8 | S04-03 | 🎙️ giọng | Một nghiên cứu năm hai nghìn không trăm mười tám tính được: ở khoảng cách đó, chân mũi trông rộng hơn khoảng ba mươi phần trăm so với khi chụp từ một mét rưỡi. <sub>[SRC3]</sub> | Hai khuôn mặt: chụp ở 30 cm mũi rộng, chụp ở 1,5 m mũi bình thường; vạch đo chân mũi | pop | 7.6 |
+| 01:05.4 | S04-04 | 🎙️ giọng | Muốn ảnh giống mặt thật hơn, hãy để điện thoại xa ra rồi phóng to. <sub>[SRC3, SRC4]</sub> | Cánh tay duỗi xa, điện thoại phóng to khung hình; khuôn mặt cân đối lại |  | 3.4 |
+| 01:08.8 | S04-05 | 🎙️ giọng | Còn một bẫy nữa. Có những điện thoại hiện hình xem trước như gương, nhưng bấm chụp xong, ảnh lưu lại bị lật về chiều thật. Vừa thấy quen, chụp xong đã thấy lạ. <sub>[SRC5]</sub> | Màn hình xem trước như gương; bấm chụp, ảnh lật ngang, ngôi tóc nhảy sang bên kia |  | 7.6 |
 
 ## S05 · Lý do bất ngờ nhất
 
@@ -58,10 +58,10 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:16.9 | S05-01 | 🎙️ giọng | Và lý do thứ ba, bất ngờ nhất: chính bạn đang nhớ sai gương mặt mình. | Ô số 3 mở ra; bộ não có bong bóng ý nghĩ là khuôn mặt |  | 3.6 |
-| 01:20.5 | S05-02 | 🎙️ giọng | Trong một thí nghiệm năm hai nghìn không trăm lẻ tám, người tham gia xem nhiều bản ảnh mặt mình, có bản được chỉnh đẹp hơn, có bản kém hơn, rồi chọn đâu là mặt thật. <sub>[SRC6]</sub> | Một dãy khuôn mặt từ kém đẹp tới đẹp hơn, mặt thật ở giữa; con trỏ dò qua dãy |  | 8.1 |
-| 01:28.6 | S05-03 | 🎙️ giọng | Phần đông chọn bản đã được làm đẹp hơn. Não lặng lẽ tô đẹp gương mặt của chính mình. <sub>[SRC6]</sub> | Con trỏ dừng ở bản đẹp hơn, lấp lánh; Khỉ giơ ngón cái |  | 4.3 |
-| 01:32.9 | S05-04 | 🎙️ giọng | Nên khi tấm ảnh trông lạ, đó không phải vì bạn xấu đi. Bạn chỉ đang nhìn mình theo chiều mà người khác vẫn thấy mỗi ngày. <sub>[SRC1, SRC6]</sub> | Tấm ảnh thật; bạn bè quanh bạn nhỏ mỉm cười |  | 6.1 |
+| 01:16.4 | S05-01 | 🎙️ giọng | Và lý do thứ ba, bất ngờ nhất: chính bạn đang nhớ sai gương mặt mình. | Ô số 3 mở ra; bộ não có bong bóng ý nghĩ là khuôn mặt |  | 3.6 |
+| 01:20.0 | S05-02 | 🎙️ giọng | Trong một thí nghiệm năm hai nghìn không trăm lẻ tám, người tham gia xem nhiều bản ảnh mặt mình, có bản được chỉnh đẹp hơn, có bản kém hơn, rồi chọn đâu là mặt thật. <sub>[SRC6]</sub> | Một dãy khuôn mặt từ kém đẹp tới đẹp hơn, mặt thật ở giữa; con trỏ dò qua dãy |  | 8 |
+| 01:28.0 | S05-03 | 🎙️ giọng | Phần đông chọn bản đã được làm đẹp hơn. Não lặng lẽ tô đẹp gương mặt của chính mình. <sub>[SRC6]</sub> | Con trỏ dừng ở bản đẹp hơn, lấp lánh; Khỉ giơ ngón cái |  | 4.3 |
+| 01:32.3 | S05-04 | 🎙️ giọng | Nên khi tấm ảnh trông lạ, đó không phải vì bạn xấu đi. Bạn chỉ đang nhìn mình theo chiều mà người khác vẫn thấy mỗi ngày. <sub>[SRC1, SRC6]</sub> | Tấm ảnh thật; bạn bè quanh bạn nhỏ mỉm cười |  | 6 |
 
 ## S06 · Kết
 
@@ -69,11 +69,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:39.0 | S06-01 | 🎙️ giọng | Thử ngay nhé: mở một tấm ảnh tự chụp rồi lật ngang. Rất có thể bạn sẽ thấy nó quen hơn hẳn. <sub>[SRC1]</sub> | Điện thoại mở ảnh, nút lật ngang, ảnh lật lại thành như gương; dấu tích |  | 5 |
-| 01:44.0 | S06-02 | 🎙️ giọng | Bạn thích mình trong gương hay trong ảnh hơn? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận giữa gương và ảnh, Khỉ vui | pop | 3.4 |
-| 01:47.4 | S06-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.4 |
+| 01:38.3 | S06-01 | 🎙️ giọng | Thử ngay nhé: mở một tấm ảnh tự chụp rồi lật ngang. Rất có thể bạn sẽ thấy nó quen hơn hẳn. <sub>[SRC1]</sub> | Điện thoại mở ảnh, nút lật ngang, ảnh lật lại thành như gương; dấu tích |  | 4.9 |
+| 01:43.2 | S06-02 | 🎙️ giọng | Bạn thích mình trong gương hay trong ảnh hơn? Bình luận cho Khỉ biết nhé! | Bong bóng bình luận giữa gương và ảnh, Khỉ vui | pop | 3.4 |
+| 01:46.6 | S06-03 | 🎙️ giọng | Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.4 |
 
-**Tổng thời lượng: 110.8 giây**
+**Tổng thời lượng: 110.0 giây**
 
 ## Nguồn
 

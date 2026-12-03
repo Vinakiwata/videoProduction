@@ -393,3 +393,16 @@ def test_split_lines_window_phrases():
     out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
     for bad, s in zip(["quan | trọng", "ngọn | núi", "ba | lớp"], out):
         assert bad not in s, s
+
+
+def test_split_lines_mirror_phrases():
+    cases = [
+        "Nhưng không ai có khuôn mặt đối xứng hoàn toàn.",
+        "nên bản lật đã thành gương mặt quen thuộc của bạn.",
+        "Có những điện thoại hiện hình xem trước như gương, nhưng bấm chụp xong,",
+        "năm hai nghìn không trăm mười tám tính được: ở khoảng cách đó,",
+        "Bạn chỉ đang nhìn mình theo chiều mà người khác vẫn thấy mỗi ngày.",
+    ]
+    out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
+    for bad, s in zip(["đối | xứng", "quen | thuộc", "xem | trước", "tính | được", "người | khác"], out):
+        assert bad not in s, s

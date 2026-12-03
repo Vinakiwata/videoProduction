@@ -104,6 +104,9 @@ Mỗi công đoạn:
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 - **`sources[].title` viết ngắn dạng "Tổ chức - Tên bài"**, tóm tắt để ở `note`: gói đăng TikTok/Reels lấy phần trước " - " làm tên nguồn. Sửa tiêu đề nguồn sau khi đã render thì cổng script → timeline và final hết hiệu lực (render, mix vẫn mở; dựng lại animatic/timeline ra cùng byte).
 - **Hình sơ đồ tròn có tia mũi tên** (mặt cắt thân máy bay) dễ đọc thành mặt trời; thêm hai chấm thì thành mặt cười. Thêm chi tiết nhận ra được ngay (sàn, ghế) và xem lại ở cỡ lớn.
+- **Mỗi sơ đồ phải tự có một lớp chuyển động lớn** (nhún 10–12 px cả khối hoặc từng phần), kể cả sơ đồ nền được phủ thêm lớp: chỉ nhấp nháy nét mảnh (thước đo, tia) vẫn bị freezedetect −60 dB coi là đứng hình (video gương: 4,23 s, phải render lại).
+- **Phụ đề tiếng Anh** (chủ dự án yêu cầu 03/12/2026): viết `11_package/subtitles.en.srt` cho mỗi video trước `package build` (xem skill `vp-dong-goi`).
+- **Nhân vật để minh hoạ lật trái phải**: vẽ một hàm nhân vật có chi tiết lệch rõ (ngôi tóc, kẹp tóc, nốt ruồi, lông mày, khoé miệng) và lật cả khối bằng `scale(-1 1)`; tính vòng khoanh từ cùng toạ độ gốc để khớp ở cả hai chiều.
 - **Mặt cắt nhiều lớp mỏng** (ba lớp kính): một hình nền dùng chung viewBox + các lớp phủ (viền sáng, nứt, khe, dấu hỏi) để giữ vị trí qua nhiều khung; nhãn hai dòng ≥ 17 % bề rộng mới không tràn.
 
 - **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.

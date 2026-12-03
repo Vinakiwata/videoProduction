@@ -127,7 +127,7 @@ A["A-GIO-TAY"] = svg(BV,
 # ---------- lịch: ngày nào cũng soi gương ----------
 cells = "".join(f'<rect x="{90 + c * 62}" y="{250 + rr * 120}" width="52" height="100" rx="10" fill="{W}"/>'
                 f'<ellipse cx="{116 + c * 62}" cy="{300 + rr * 120}" rx="16" ry="24" fill="none" stroke="{N}" stroke-width="6"/>' for rr in range(3) for c in range(7))
-A["A-LICH"] = svg(BV, f'<rect x="70" y="150" width="460" height="80" rx="16" fill="{O}"/>' + cells,
+A["A-LICH"] = svg(BV, g("cal", f'<rect x="70" y="150" width="460" height="80" rx="16" fill="{O}"/>' + cells),
     g("marks", "".join(f'<path d="M{104 + c * 62} {302 + rr * 120} L{114 + c * 62} {314 + rr * 120} L{132 + c * 62} {288 + rr * 120}" stroke="{Y}" stroke-width="7" fill="none"{RC}/>' for rr in range(3) for c in range(7))))
 
 # ---------- hai tấm ảnh: thật và lật ----------
@@ -136,17 +136,17 @@ def photo(x, y, flip, w=230, h=290):
             + face_icon(x + w / 2, y + 14 + (h - 70) * 0.52, 62, flip))
 
 
-A["A-HAI-ANH"] = svg(BV, photo(40, 170, False), photo(330, 170, True))
+A["A-HAI-ANH"] = svg(BV, g("p1", photo(40, 170, False)), g("p2", photo(330, 170, True)))
 A["A-CHON"] = svg(BV, g("ticks", "".join(f'<circle cx="{cx}" cy="530" r="44" fill="{Y}"/><path d="M{cx - 20} 530 L{cx - 4} 548 L{cx + 22} 512" stroke="{NV}" stroke-width="10" fill="none"{RC}/>' for cx in (155, 445))))
 A["A-NOI"] = svg(BV, g("links",
     f'<ellipse cx="445" cy="85" rx="34" ry="46" fill="none" stroke="{W}" stroke-width="9"/><path d="M445 135 L445 165" stroke="{Y}" stroke-width="8" stroke-dasharray="12 10"{RC}/>'
     f'<path d="M105 85 Q155 40 205 85 Q155 130 105 85Z" fill="{W}"/><circle cx="155" cy="85" r="18" fill="{NV}"/><path d="M155 120 L155 165" stroke="{Y}" stroke-width="8" stroke-dasharray="12 10"{RC}/>'))
 
 # ---------- điện thoại: tự chụp ----------
-A["A-DIEN-THOAI"] = svg(BV, phone(190, 110, 220, 440),
+A["A-DIEN-THOAI"] = svg(BV, g("hold", phone(190, 110, 220, 440) +
     f'<path d="M230 700 L235 560 Q236 520 270 515 L400 515 Q432 518 430 560 L420 700Z" fill="{D}"/>'
     + "".join(f'<rect x="388" y="{y}" width="52" height="40" rx="20" fill="{D}"/>' for y in (330, 380, 430, 478))
-    + f'<path d="M238 560 Q190 520 180 440" stroke="{D}" stroke-width="40" fill="none"{RC}/>',
+    + f'<path d="M238 560 Q190 520 180 440" stroke="{D}" stroke-width="40" fill="none"{RC}/>'),
     g("cam", f'<circle cx="300" cy="130" r="20" fill="none" stroke="{Y}" stroke-width="7"/>' + star4(345, 95, 18, Y)))
 
 # ---------- sơ đồ nhìn ngang: gần ống kính thì to ra ----------
@@ -159,8 +159,8 @@ A["A-TIA-SANG"] = svg(BV, g("rays", f'<path d="M214 352 L108 350 M420 330 L108 3
     g("nose", f'<circle cx="228" cy="355" r="38" fill="none" stroke="{Y}" stroke-width="9"/>'))
 
 # ---------- so mặt chụp gần và chụp xa ----------
-A["A-SO-SANH"] = svg(BV, face_icon(160, 330, 105, nose=1.3), face_icon(440, 330, 105, nose=1.0))
-A["A-DO"] = svg(BV, g("bars", "".join(f'<path d="M{cx - w:.0f} 392 L{cx + w:.0f} 392 M{cx - w:.0f} 378 L{cx - w:.0f} 406 M{cx + w:.0f} 378 L{cx + w:.0f} 406" stroke="{O}" stroke-width="7"{RC}/>'
+A["A-SO-SANH"] = svg(BV, g("near", face_icon(160, 330, 105, nose=1.3)), g("far", face_icon(440, 330, 105, nose=1.0)))
+A["A-DO"] = svg(BV, g("bars", "".join(f'<path d="M{cx - w:.0f} 392 L{cx + w:.0f} 392 M{cx - w:.0f} 378 L{cx - w:.0f} 406 M{cx + w:.0f} 378 L{cx + w:.0f} 406" stroke="{O}" stroke-width="11"{RC}/>'
                                        for cx, w in ((160, 105 * 0.18 * 1.3), (440, 105 * 0.18)))))
 
 # ---------- để xa rồi phóng to ----------
@@ -171,7 +171,7 @@ A["A-XA-RA"] = svg(BV, face_icon(130, 520, 80),
     g("dash", arrow(220, 450, 390, 330, Y, 9, 20) + arrow(390, 330, 220, 450, Y, 9, 20)))
 
 # ---------- xem trước như gương, ảnh lưu thì lật ----------
-A["A-XEM-TRUOC"] = svg(BV, phone(40, 120, 220, 460), face_icon(150, 330, 72, True))
+A["A-XEM-TRUOC"] = svg(BV, g("ph", phone(40, 120, 220, 460) + face_icon(150, 330, 72, True)))
 A["A-ANH-LUU"] = svg(BV, g("arrow", arrow(272, 350, 332, 350, W, 12, 22)), g("saved", phone(340, 120, 220, 460) + face_icon(450, 330, 72, False)))
 A["A-LAT-ANH"] = svg(BV, phone(40, 120, 220, 460), face_icon(150, 330, 72, False),
     g("flip", f'<path d="M270 300 Q300 260 330 300" stroke="{W}" stroke-width="9" fill="none"{RC}/>' + arrow(318, 286, 332, 302, W, 9, 16)
@@ -189,7 +189,7 @@ A["A-NAO-MAT"] = svg(BV,
 # ---------- dãy mặt: kém hơn → đẹp hơn ----------
 XS = (70, 185, 300, 415, 530)
 row = "".join(face_icon(x, 330, 46, mood="flat" if i < 2 else "smile") for i, x in enumerate(XS))
-A["A-DAY-MAT"] = svg(BV, row, f'<circle cx="300" cy="330" r="66" fill="none" stroke="{W}" stroke-width="6" stroke-dasharray="12 10"/>',
+A["A-DAY-MAT"] = svg(BV, g("row", row), f'<circle cx="300" cy="330" r="66" fill="none" stroke="{W}" stroke-width="6" stroke-dasharray="12 10"/>',
     g("spark", star4(395, 255, 14, Y) + star4(440, 262, 10, Y) + star4(510, 250, 18, Y) + star4(560, 270, 12, Y)),
     g("ptr", flow("M70 450 L530 450")))
 A["A-CHON-DEP"] = svg(BV, g("pick", f'<circle cx="415" cy="330" r="70" fill="none" stroke="{Y}" stroke-width="10"/>'
@@ -205,10 +205,10 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 180",
     g("label", f'<text x="255" y="104" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">THEO DÕI</text>'))
 
 LAYERS = {"A-BA-LY-DO": ["q", "spark"], "A-MUI-TEN-LAT": ["arrow"], "A-TIM": ["heart"], "A-KHOANH": ["rings"], "A-KHOANH-LAT": ["rings"],
-          "A-TRUC": ["left", "right", "line"], "A-MAT-VA-MAY": ["icons", "arrow"], "A-GIO-TAY": ["armL", "armR"], "A-LICH": ["marks"],
-          "A-CHON": ["ticks"], "A-NOI": ["links"], "A-DIEN-THOAI": ["cam"], "A-TIA": ["dist"], "A-TIA-SANG": ["rays", "nose"], "A-DO": ["bars"],
+          "A-TRUC": ["left", "right", "line"], "A-MAT-VA-MAY": ["icons", "arrow"], "A-GIO-TAY": ["armL", "armR"], "A-LICH": ["cal", "marks"],
+          "A-CHON": ["ticks"], "A-NOI": ["links"], "A-DIEN-THOAI": ["hold", "cam"], "A-TIA": ["dist"], "A-TIA-SANG": ["rays", "nose"], "A-DO": ["bars"], "A-HAI-ANH": ["p1", "p2"], "A-SO-SANH": ["near", "far"], "A-XEM-TRUOC": ["ph"],
           "A-XA-RA": ["zoom", "dash"], "A-ANH-LUU": ["arrow", "saved"], "A-LAT-ANH": ["flip", "after"], "A-NAO-MAT": ["bubble"],
-          "A-DAY-MAT": ["spark", "ptr"], "A-CHON-DEP": ["pick"], "A-BINH-LUAN": ["bubble", "dots", "heart"], "A-NUT-THEO-DOI": ["button", "label"]}
+          "A-DAY-MAT": ["row", "spark", "ptr"], "A-CHON-DEP": ["pick"], "A-BINH-LUAN": ["bubble", "dots", "heart"], "A-NUT-THEO-DOI": ["button", "label"]}
 TW = lambda layer, lo=0.3, p=0.8, hi=1: {"layer": layer, "recipe": "twinkle", "lo": lo, "hi": hi, "period_s": p}
 DOT = lambda layer, color=Y, r=9, sp=40, p=0.6: {"layer": layer, "recipe": "along", "path": "flow", "spacing": sp, "period_s": p, "shape": "dot", "r": r, "fade": 0.2, "opacity": 1, "color": color}
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
@@ -219,16 +219,16 @@ MOTION = {
     "A-TRUC": [TW("left", 0.1, 1.2), TW("right", 0.1, 1.6), TW("line", 0.4, 0.8)],
     "A-MAT-VA-MAY": [BOB("arrow", 0, 14, 0.8)],
     "A-GIO-TAY": [BOB("armL", 10, 0, 0.9), BOB("armR", 10, 0, 0.9)],
-    "A-LICH": [TW("marks", 0.0, 1.0)],
+    "A-LICH": [BOB("cal", 12, 0, 1.3), TW("marks", 0.0, 1.0)],
     "A-CHON": [TW("ticks", 0.4, 0.8)], "A-NOI": [TW("links", 0.3, 1.0)],
-    "A-DIEN-THOAI": [TW("cam", 0.1, 0.7)],
+    "A-DIEN-THOAI": [BOB("hold", 12, 6, 1.2), TW("cam", 0.1, 0.7)],
     "A-TIA": [BOB("dist", 0, 8, 1.0)], "A-TIA-SANG": [TW("rays", 0.2, 0.8), TW("nose", 0.2, 1.1)],
-    "A-DO": [TW("bars", 0.2, 0.8)],
+    "A-DO": [TW("bars", 0.0, 0.8)], "A-HAI-ANH": [BOB("p1", 12, 0, 1.3), BOB("p2", 12, 0, 1.6)], "A-SO-SANH": [BOB("near", 12, 0, 1.2), BOB("far", 12, 0, 1.5)], "A-XEM-TRUOC": [BOB("ph", 12, 0, 1.3)],
     "A-XA-RA": [TW("zoom", 0.2, 0.9), TW("dash", 0.1, 1.3)],
     "A-ANH-LUU": [BOB("arrow", 0, 12, 0.8), TW("saved", 0.6, 1.2)],
     "A-LAT-ANH": [TW("flip", 0.2, 0.8), TW("after", 0.5, 1.4)],
     "A-NAO-MAT": [BOB("bubble", 10, 0, 1.4)],
-    "A-DAY-MAT": [TW("spark", 0.0, 0.7), DOT("ptr", Y, 14, 120, 1.2)],
+    "A-DAY-MAT": [BOB("row", 10, 0, 1.2), TW("spark", 0.0, 0.7), DOT("ptr", Y, 14, 120, 1.2)],
     "A-CHON-DEP": [TW("pick", 0.3, 0.8)],
     "A-BINH-LUAN": [TW("heart", 0.5, 1.0)],
 }
