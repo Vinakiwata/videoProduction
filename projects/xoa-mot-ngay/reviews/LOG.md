@@ -1,0 +1,6 @@
+# Nhật ký kiểm duyệt — xoa-mot-ngay
+
+| Thời gian | Công đoạn | Kết quả | Điểm | Mục trượt | Báo cáo |
+|---|---|---|---|---|---|
+| 2026-12-03T11:16:54+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261203-111653/report.md](brief/20261203-111653/report.md) |
+| 2026-12-03T11:17:40+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261203-111738/report.md](script/20261203-111738/report.md) |
