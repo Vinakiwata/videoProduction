@@ -1,0 +1,237 @@
+meta:
+  title: Mũi bạn luôn trong tầm mắt, nhưng bạn không thấy nó
+  language: vi
+  target_duration_s: 90
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 90 giây, người xem đã tự nhắm từng mắt để thấy mũi mình (một khối mờ ở mép tầm nhìn, đổi bên khi đổi mắt) và giải thích lại được ba lý do não giấu mũi khi mở cả hai mắt: mỗi mắt thấy mũi ở một chỗ khác nên khi ghép hai hình mũi trở nên trong suốt; mũi quá gần nên luôn nhoè ở rìa tầm nhìn; mũi luôn y nguyên, dễ đoán nên não gạt đi như gọng kính, giống cách não lấp điểm mù — và biết rằng chỉ cần chú ý là lại thấy mũi; rồi bình luận bộ phận nào não hay giấu và bấm Theo dõi kênh.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: 'Quiroga Rodríguez, E. (2026). The invisible artifact: Understanding human perception of own nose in binocular vision. Neuropsychologia 225, 109413 - the nose fills roughly 10–15% of each monocular visual field; filtered using lack of binocular correspondence, constancy and irrelevance; perfectly predictable so ''explained away''; blur and peripheral location; transparent obstruction; visible when one eye is closed or attention is directed to it'
+  url: https://doi.org/10.1016/j.neuropsychologia.2026.109413
+  accessed: '2026-12-03'
+- id: SRC2
+  title: 'Live Science - Why don''t you usually see your nose? (Michael Webster, University of Nevada, Reno): vision is a prediction; the brain cancels information about your own body; close one eye to see a blur in peripheral vision; blind spot filled in from surroundings'
+  url: https://www.livescience.com/health/why-dont-you-usually-see-your-nose
+  accessed: '2026-12-03'
+- id: SRC3
+  title: IFLScience (2026) - Why don't we see our own noses all the time? The nose sits within the eye's minimum focusing distance so it is a diffuse blur; it blocks about 15% of each eye's field but the other eye sees past it so it looks transparent; the brain deprioritizes unchanging input such as glasses frames
+  url: https://www.iflscience.com/why-dont-we-see-our-own-noses-all-the-time-83313
+  accessed: '2026-12-03'
+- id: SRC4
+  title: 'Scientific American - Your Hidden Censor: What Your Mind Will Not Let You See (unconscious selective attention; the nose as a half-transparent thing almost never seen without a mirror)'
+  url: https://www.scientificamerican.com/article/your-hidden-censor-what-your-mind-will-not-let-you-see/
+  accessed: '2026-12-03'
+scenes:
+- id: S01
+  title: Móc
+  purpose: Mũi đang nằm ngay trong tầm mắt mà ta không thấy — mời thử
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: góc nhìn từ mắt có bóng mũi mờ ở giữa dưới, Khỉ thắc mắc'
+    on_screen_text: MŨI LUÔN TRONG TẦM MẮT?
+  - id: S01-01
+    kind: voice
+    text: Ngay lúc này, mũi bạn đang nằm trong tầm mắt, nhưng bạn không hề thấy nó.
+    visual: Góc nhìn từ mắt ra căn phòng; một vòng sáng khoanh chỗ mũi ở giữa dưới, nhưng chỗ đó trống
+    on_screen_text: mũi đang trong tầm mắt
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.6
+  - id: S01-02
+    kind: voice
+    text: Thử nhắm một mắt lại xem.
+    visual: Bạn nhỏ nhắm một mắt; mắt kia mở
+    on_screen_text: nhắm một mắt
+    source_ids:
+    - SRC2
+    est_duration_s: 1.4
+  - id: S01-03
+    kind: silent
+    est_duration_s: 1.5
+    visual: Bạn nhỏ vẫn nhắm một mắt; chừa thời gian cho người xem làm theo
+    on_screen_text: nhắm một mắt
+- id: S02
+  title: Phép thử
+  purpose: Nhắm từng mắt thì thấy mũi, đổi mắt thì mũi đổi bên; mũi che 10–15% tầm nhìn mỗi mắt
+  segments:
+  - id: S02-01
+    kind: voice
+    text: 'Thấy chưa? Một khối mờ màu da hiện ra ở mép tầm nhìn: đó là mũi bạn.'
+    visual: 'Góc nhìn một mắt: khối mũi mờ màu da hiện ở mép trái'
+    on_screen_text: khối mờ đó là mũi
+    sfx:
+    - pop
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 3.8
+  - id: S02-02
+    kind: voice
+    text: 'Giờ đổi mắt: nhắm mắt kia lại, mũi nhảy sang phía bên kia.'
+    visual: 'Góc nhìn mắt kia: khối mũi chuyển sang mép phải'
+    on_screen_text: 'đổi mắt: mũi đổi bên'
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.9
+  - id: S02-03
+    kind: voice
+    text: Mũi che khoảng mười tới mười lăm phần trăm tầm nhìn của mỗi mắt. Vậy sao bình thường nó biến mất?
+    visual: Tầm nhìn một mắt hình quạt, phần bị mũi che tô cam
+    on_screen_text: mũi che 10 đến 15% tầm nhìn
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.7
+- id: S03
+  title: 'Lý do 1: hai mắt ghép hình'
+  purpose: Mỗi mắt thấy mũi một chỗ; chỗ mắt này bị che thì mắt kia thấy, não ghép lại nên mũi trong suốt
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Lý do thứ nhất: mỗi mắt thấy mũi ở một chỗ khác nhau.'
+    visual: Hai mắt nhìn từ trên xuống, mũi ở giữa, hai tầm nhìn hình quạt
+    on_screen_text: 1. mỗi mắt một chỗ
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S03-02
+    kind: voice
+    text: Mắt phải thấy mũi bên trái, mắt trái thấy mũi bên phải. Chỗ mắt này bị che, mắt kia lại nhìn thấy rõ.
+    visual: Vùng bị mũi che của từng mắt tô cam; phần đó lại nằm trong tầm nhìn mắt kia
+    on_screen_text: mắt này bị che, mắt kia thấy
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 5.1
+  - id: S03-03
+    kind: voice
+    text: Não ghép hai hình lại, và mũi trở nên trong suốt, như thể ta nhìn xuyên qua nó.
+    visual: Hai khung nhìn trái phải chập lại thành một, khối mũi mờ dần thành trong suốt
+    on_screen_text: 'ghép lại: mũi trong suốt'
+    source_ids:
+    - SRC1
+    - SRC3
+    - SRC4
+    est_duration_s: 4.0
+- id: S04
+  title: 'Lý do 2: quá gần, quá mờ'
+  purpose: Mũi gần hơn khoảng mắt nhìn rõ nên luôn nhoè ở rìa, không giống vật thật
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lý do thứ hai: mũi ở quá gần, gần hơn cả khoảng cách gần nhất mà mắt nhìn rõ được.'
+    visual: 'Mặt nghiêng: mắt, mũi sát mắt; vạch khoảng nhìn rõ gần nhất nằm xa hơn mũi'
+    on_screen_text: 2. quá gần để nhìn rõ
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 4.5
+  - id: S04-02
+    kind: voice
+    text: Nên nó chỉ là một khối nhoè ở rìa tầm nhìn, chẳng giống một vật thật ngoài kia.
+    visual: 'Góc nhìn: đồ vật ngoài kia sắc nét, khối mũi nhoè ở rìa'
+    on_screen_text: 'nhoè ở rìa: không giống vật'
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 4.0
+- id: S05
+  title: 'Lý do 3: luôn y nguyên'
+  purpose: Mũi luôn ở đúng chỗ, dễ đoán; não đoán trước thế giới, gạt thứ dễ đoán như gọng kính, lấp như điểm mù
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Lý do thứ ba: mũi lúc nào cũng ở đúng chỗ đó, chẳng bao giờ đổi.'
+    visual: Nhiều khung cảnh lướt qua, khối mũi luôn ở cùng một chỗ
+    on_screen_text: 3. luôn y nguyên
+    source_ids:
+    - SRC1
+    est_duration_s: 3.6
+  - id: S05-02
+    kind: voice
+    text: Não không chép lại mọi thứ như máy ảnh. Nó đoán trước thế giới, và chỉ chú ý tới điều bất ngờ.
+    visual: Bộ não với bong bóng dự đoán; dấu chấm than sáng khi có vật lạ bay vào
+    on_screen_text: não đoán trước, chú ý điều lạ
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 4.9
+  - id: S05-03
+    kind: voice
+    text: Mũi thì quá dễ đoán, nên bị gạt sang một bên, giống gọng kính với người đeo kính lâu ngày.
+    visual: Bạn nhỏ đeo kính; gọng kính mờ đi
+    on_screen_text: 'dễ đoán: bị gạt đi'
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.5
+  - id: S05-04
+    kind: voice
+    text: Nhờ vậy, sự chú ý dành hết cho thế giới ngoài kia, chứ không vướng vào chính khuôn mặt mình.
+    visual: 'Góc nhìn: quả bóng bay tới được khoanh sáng, chỗ mũi mờ đi'
+    on_screen_text: chú ý cho thế giới ngoài kia
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.5
+  - id: S05-05
+    kind: voice
+    text: Giống cách não lấp điểm mù, nó lặng lẽ thay chỗ đó bằng những gì xung quanh.
+    visual: Chỗ mũi trong góc nhìn được lấp bằng nền phía sau
+    on_screen_text: lấp bằng cảnh xung quanh
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 3.8
+  - id: S05-06
+    kind: voice
+    text: Não còn giấu cả những mạch máu nằm ngay trước lớp tế bào bắt sáng trong mắt bạn.
+    visual: 'Mặt cắt mắt: mạch máu đỏ nằm trước lớp tế bào bắt sáng, mờ dần'
+    on_screen_text: giấu cả mạch máu trong mắt
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+- id: S06
+  title: Kết
+  purpose: 'Mũi không bị xoá hẳn: chú ý là thấy; mời bình luận, theo dõi'
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Nhưng mũi không bị xóa hẳn. Chỉ cần bạn chú ý, như lúc này, nó lại hiện ra.
+    visual: Khối mũi hiện lại mờ mờ trong góc nhìn hai mắt
+    on_screen_text: chú ý là thấy
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.0
+  - id: S06-02
+    kind: voice
+    text: Xin lỗi nhé, giờ bạn sẽ để ý tới mũi mình thêm một lúc đấy!
+    visual: Khỉ cười; mũi nhấp nháy trong góc nhìn
+    on_screen_text: xin lỗi nhé!
+    sfx:
+    - pop
+    est_duration_s: 3.4
+  - id: S06-03
+    kind: voice
+    text: Bạn còn biết bộ phận nào não hay giấu đi nữa không? Bình luận cho Khỉ biết nhé!
+    visual: Bong bóng bình luận, Khỉ vui
+    on_screen_text: não còn giấu gì nữa?
+    sfx:
+    - pop
+    est_duration_s: 4.0
+  - id: S06-04
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.4
