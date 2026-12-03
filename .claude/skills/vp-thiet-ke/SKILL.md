@@ -53,3 +53,22 @@ python -m vp design lint    projects/<dự án>   # phải báo SẠCH
 ## 5. Giao duyệt
 Tự đi qua các mục `ai` trong `checklists/design.yaml`, sửa trước những gì chắc chắn sẽ trượt.
 Sau đó dùng skill `vp-kiem-duyet` cho công đoạn `design`. Người duyệt phải **xem ảnh phác thảo**, không chỉ đọc YAML.
+
+## Cảnh chân thật (luật từ 28/11/2026)
+- **Cảnh minh hoạ** (sông, biển, núi, đá, đáy biển, bản đồ…) dùng `kind: scene`:
+  - Mô tả như phong cảnh thật: sông có núi, cây và dòng sông uốn lượn; biển là bãi biển.
+  - Chỉ dùng màu trong `scene_palette`.
+  - Đặt phủ cả khung `box {x: 0, y: 0, w: 100, h: 100}` và luôn là **phần tử đầu tiên** của khung, tức lớp dưới cùng.
+- **Icon, chữ, nút** chỉ dùng `palette` (4 màu nhận diện).
+- Mọi chữ nằm trên cảnh có `text_plate` (đặt một lần ở đầu file). DSN-A05 đo tương phản với màu sáng nhất của cảnh.
+- **Vị trí phần tử theo vị trí thật trong cảnh**, ví dụ:
+  - hơi nước bốc lên từ mặt biển;
+  - muối nằm dưới mặt nước;
+  - khoáng chất bay ra từ miệng núi lửa.
+
+## Linh vật của kênh (luật từ 28/11/2026)
+- Nếu `brand.mascot` có trong brief, thêm asset `kind: mascot`, `expression: <id>`. Chọn biểu cảm theo cột `use`.
+- Khỉ **phản ứng 2–3 lần** ở điểm nhấn thật: nêu câu hỏi, lộ đáp án, quy mô, mẹo. Cùng một Khỉ kéo dài qua khung nối tiếp chỉ tính 1 lần.
+- **Cảnh kết bắt buộc có Khỉ** (thêm logo nếu có). DSN-A11 kiểm cả hai luật.
+- Đặt Khỉ ở góc hoặc cạnh, không che nội dung chính. Cỡ ≤ 44% chiều cao, vì PNG chỉ 512 px.
+- Mọi chữ có tấm nền khi `text_plate.always: true`.

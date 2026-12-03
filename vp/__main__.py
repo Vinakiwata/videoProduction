@@ -14,6 +14,7 @@
   design init|view|preview|lint <dự án>        Tool 3: storyboard, bản đọc, ảnh phác thảo, kiểm nhanh
   voice synth <dự án> [--engine vieneu|recording] [--takes N] [--only S01-01,..]   tạo/nhập giọng, đo, manifest
   voice calibrate <dự án> [--apply] · voice to-animatic <dự án>
+  animation init|sync|preview|lint <dự án>     Tool 6: danh mục hình (SVG + linh vật PNG), tờ xem trước, kiểm nhanh
   timeline build <dự án> [--breath 0.6 --breath-scene 0.9]        khoá thời gian theo khung + phụ đề
   animatic build <dự án> [--fps 15]            animatic: khung theo mốc thời gian + phụ đề + tiếng động nháp
 """
@@ -25,7 +26,7 @@ from pathlib import Path
 import yaml
 
 from vp import brief as brief_tool
-from vp import animatic, design_tools, review, script_tools, stages, timeline, voice
+from vp import animatic, animation_tools, design_tools, review, script_tools, stages, timeline, voice
 from vp.project import create_project
 from vp.checklist import ChecklistError
 
@@ -133,7 +134,7 @@ def cmd_voice(a):
             eng = voice.RecordingEngine(p, name=a.source_name or "recording")
         only = set(a.only.split(",")) if a.only else None
         man = voice.synth_all(p, eng, takes=a.takes or (2 if a.engine == "vieneu" else 1), only=only, tempo=a.tempo,
-                               pause_sentence=a.pause_sentence, pause_question=a.pause_question)
+                               pause_sentence=a.pause_sentence, pause_question=a.pause_question, even_speed=a.even_speed)
         for e in man["segments"]:
             print(f"  {e['id']}: {e['duration_s']:.2f}s, {e['sps']} âm tiết/giây, lặng giữa câu {e['max_gap_s']}s")
         print(f"Tổng {man['total_s']:.1f}s; tốc độ trung vị {man['measured_sps_median']} âm tiết/giây ({man['engine']}, {man['voice']})")
@@ -152,6 +153,18 @@ def cmd_timeline(a):
     t = _y.safe_load(out.read_text(encoding="utf-8"))
     print(f"Đã khoá timeline {out}: {t['total_frames']} khung = {t['total_s']}s @ {t['fps']:g} fps, "
           f"{len(t['shots'])} khung hình, {len(t['cues'])} cue, {len(t['sfx'])} SFX; phụ đề 05_timeline/subtitles.srt")
+
+
+def cmd_animation(a):
+    p = Path(a.project)
+    if a.action == "init":
+        print(f"Đã tạo danh mục hình {animation_tools.init(p, force=a.force)}")
+    elif a.action == "sync":
+        print(f"Đã khớp danh mục hình với storyboard {animation_tools.sync(p)}")
+    elif a.action == "preview":
+        print(f"Đã dựng tờ xem trước {animation_tools.preview(p)}")
+    elif a.action == "lint":
+        _print_lint(animation_tools.lint(p))
 
 
 def cmd_gate(a):
@@ -197,6 +210,8 @@ def main(argv=None):
     vo.add_argument("--tempo", type=float, default=1.0, help="<1 làm chậm giọng, giữ cao độ (vd. 0.9)")
     vo.add_argument("--pause-sentence", type=float, default=0.45, help="khoảng ngắt sau câu kết thúc bằng dấu chấm (giây)")
     vo.add_argument("--pause-question", type=float, default=0.55, help="khoảng ngắt sau câu hỏi/cảm thán (giây)")
+    vo.add_argument("--even-speed", type=float, default=0.12,
+                    help="cân tốc độ: đoạn lệch quá ±tỉ lệ này so với trung vị được chỉnh nhẹ (tối đa ±10%%, giữ cao độ); 0 = tắt")
     vo.add_argument("--source-name", help="Tên nguồn ghi vào manifest khi dùng file có sẵn (vd. vieneu-mac)")
     vo.set_defaults(fn=cmd_voice)
     tlp = sub.add_parser("timeline"); tlp.add_argument("action", choices=["build"]); tlp.add_argument("project")
@@ -204,12 +219,15 @@ def main(argv=None):
     tlp.add_argument("--breath-scene", type=float, default=0.90, help="ngắt khi sang cảnh mới (giây)")
     tlp.add_argument("--question-extra", type=float, default=0.10, help="cộng thêm sau câu hỏi/cảm thán (giây)")
     tlp.set_defaults(fn=cmd_timeline)
+    an = sub.add_parser("animation"); an.add_argument("action", choices=["init", "sync", "preview", "lint"])
+    an.add_argument("project"); an.add_argument("--force", action="store_true"); an.set_defaults(fn=cmd_animation)
     s = sub.add_parser("status"); s.add_argument("project"); s.set_defaults(fn=cmd_status)
     a = ap.parse_args(argv)
     try:
         a.fn(a)
     except (review.ReviewError, ChecklistError, brief_tool.BriefError, script_tools.ScriptToolError,
-            design_tools.DesignToolError, animatic.AnimaticError, voice.VoiceError, timeline.TimelineError) as e:
+            design_tools.DesignToolError, animatic.AnimaticError, voice.VoiceError, timeline.TimelineError,
+            animation_tools.AnimationToolError) as e:
         sys.exit(f"LỖI: {e}")
 
 
