@@ -28,7 +28,8 @@ NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), 
             ("khoảnh", "khắc"), ("bào", "thần"), ("thần", "kinh"), ("không", "tên"), ("nhiều", "chi"), ("chi", "tiết"), ("tế", "bào"),
             ("mặt", "trời"), ("năng", "lượng"), ("đúng", "bằng"), ("y", "như"),
             ("mỗi", "giây"), ("theo", "dõi"), ("uốn", "cong"), ("gần", "ba"), ("từ", "con"),
-            ("phát", "thanh"), ("con", "đường"), ("ghi", "âm"), ("chấm", "điểm")}
+            ("phát", "thanh"), ("con", "đường"), ("ghi", "âm"), ("chấm", "điểm"),
+            ("phẩy", "năm"), ("đường", "nét"), ("chín", "mặt")}
 NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm"}
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam",
               "chiếc", "con", "xe", "cây", "người", "vệ", "sân", "em"}   # cả lượng từ: 'hai mươi hai / chiếc' khó đọc

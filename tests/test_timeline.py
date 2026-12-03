@@ -338,3 +338,14 @@ def test_split_lines_recording_voice_phrases():
     out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
     for bad, s in zip(["phát | thanh", "con | đường", "ghi | âm", "chấm | điểm"], out):
         assert bad not in s, s
+
+
+def test_split_lines_blind_spot_phrases():
+    cases = [
+        "Chỗ chui ra rộng chừng một phẩy năm mi li mét,",
+        "não vẫn tô kín chỗ trống bằng màu và đường nét xung quanh.",
+        "vùng mù ấy đủ rộng để che gần chín Mặt Trăng tròn.",
+    ]
+    out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
+    for bad, s in zip(["phẩy | năm", "đường | nét", "chín | Mặt"], out):
+        assert bad not in s, s
