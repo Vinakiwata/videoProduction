@@ -28,3 +28,4 @@
 | 2026-12-03T15:08:45+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261203-150843/report.md](animatic/20261203-150843/report.md) |
 | 2026-12-03T15:08:55+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261203-150854/report.md](timeline/20261203-150854/report.md) |
 | 2026-12-03T15:09:29+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-150927/report.md](animation/20261203-150927/report.md) |
+| 2026-12-03T15:11:34+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261203-151133/report.md](presentation/20261203-151133/report.md) |
