@@ -134,9 +134,10 @@ assets:
   - '#FFC907'
 - id: A-THE-THU
   kind: diagram
-  description: 'Tấm thử điểm mù: hình chữ nhật bo góc màu trắng đặc, không chi tiết (viewBox 600×415)'
+  description: 'Tấm thử điểm mù: hình chữ nhật bo góc màu trắng đặc (viewBox 600×415); quanh dấu cộng có vòng nét đứt xanh đậm nhỏ quay chậm nhắc chỗ nhìn, xa chấm tròn'
   colors:
   - '#FFFFFF'
+  - '#0B3D91'
 - id: A-DAU-CONG
   kind: icon
   description: Dấu cộng xanh đậm nét dày, vuông
@@ -888,6 +889,18 @@ shots:
       anim: fade
       at: 0.0
       dur_s: 0.3
+  - id: e5
+    asset: A-GOI-Y
+    box: &id010
+      x: 24
+      y: 59
+      w: 44
+      h: 15
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
   sfx:
   - name: pop
     target: e4
@@ -927,16 +940,7 @@ shots:
       dur_s: 0.3
   - id: e5
     asset: A-GOI-Y
-    box: &id010
-      x: 24
-      y: 59
-      w: 44
-      h: 15
-    enter:
-      anim: pop
-      at: 0.1
-      dur_s: 0.4
-      ease: back_out
+    box: *id010
   notes: 'Tấm thử: dấu cộng tâm x 13 %, chấm tròn tâm x 76 %, cùng y 40,4 % — cách nhau 63 % bề ngang (≈ 4,4 cm trên điện thoại rộng 7 cm), điểm mù lệch 15° nên chấm biến mất khi mắt
     cách màn hình ≈ 16 cm. Không đặt gì chuyển động gần chấm tròn.'
 - id: S04-03-a

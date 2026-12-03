@@ -260,7 +260,7 @@ def phong_xua():
               f'<path d="M150 598 L260 590 L262 600 L150 600Z" fill="{SAND}"/>'
               f'<path d="M180 590 Q230 520 250 480 Q240 540 196 592Z" fill="{W}"/><path d="M196 592 L250 482" stroke="{GREY}" stroke-width="2"/>'
               f'<rect x="440" y="520" width="34" height="80" rx="4" fill="{SAND}"/><rect x="430" y="596" width="54" height="8" rx="3" fill="{GREY_D}"/>')
-    glow = f'<circle cx="457" cy="500" r="120" fill="{Y}" fill-opacity="0.22"/><circle cx="457" cy="500" r="70" fill="{Y}" fill-opacity="0.25"/>'
+    glow = f'<circle cx="457" cy="500" r="160" fill="{Y}" fill-opacity="0.22"/><circle cx="457" cy="500" r="95" fill="{Y}" fill-opacity="0.28"/>'
     flame = f'<path d="M457 470 Q446 492 452 506 Q457 514 462 506 Q468 492 457 470Z" fill="{ORANGE}"/><path d="M457 486 Q452 498 455 506 Q457 510 459 506 Q462 498 457 486Z" fill="{Y}"/>'
     return svg(VB, g("room", wall, win, table, things), g("glow", glow), g("flame", flame))
 
@@ -332,8 +332,8 @@ MOTION = {
                      {"layer": "hands", "recipe": "rotate", "center": [460, 290], "period_s": 6.0}],
     "A-BAU-TROI": [{"layer": "stars", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.9},
                    {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 1.6}],
-    "A-PHONG-XUA": [{"layer": "glow", "recipe": "twinkle", "lo": 0.35, "hi": 1, "period_s": 0.5},
-                    {"layer": "flame", "recipe": "bob", "amp": 5, "ax": 3, "period_s": 0.4}],
+    "A-PHONG-XUA": [{"layer": "glow", "recipe": "twinkle", "lo": 0.0, "hi": 1, "period_s": 0.5},
+                    {"layer": "flame", "recipe": "bob", "amp": 6, "ax": 4, "period_s": 0.4}],
     "A-CUNG-DIEN": [{"layer": "lights", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.7}],
     "A-DAY-BIEN": [{"layer": "rays", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 1.2},
                    {"layer": "weed", "recipe": "bob", "amp": 2, "ax": 12, "period_s": 1.8},

@@ -1138,7 +1138,7 @@
      "asset": "A-THE-THU",
      "file": "assets/A-THE-THU.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e2",
@@ -1187,6 +1187,26 @@
       "dur": 9,
       "ease": "ease_out"
      }
+    },
+    {
+     "id": "e5",
+     "z": 4,
+     "box": {
+      "x": 24.0,
+      "y": 59.0,
+      "w": 44.0,
+      "h": 15.0
+     },
+     "asset": "A-GOI-Y",
+     "file": "assets/A-GOI-Y.svg",
+     "kind": "icon",
+     "layer_motion": true,
+     "enter": {
+      "anim": "pop",
+      "start": 1880,
+      "dur": 12,
+      "ease": "back_out"
+     }
     }
    ]
   },
@@ -1216,7 +1236,7 @@
      "asset": "A-THE-THU",
      "file": "assets/A-THE-THU.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e2",
@@ -1278,13 +1298,7 @@
      "asset": "A-GOI-Y",
      "file": "assets/A-GOI-Y.svg",
      "kind": "icon",
-     "layer_motion": true,
-     "enter": {
-      "anim": "pop",
-      "start": 1980,
-      "dur": 12,
-      "ease": "back_out"
-     }
+     "layer_motion": true
     }
    ]
   },
@@ -1314,7 +1328,7 @@
      "asset": "A-THE-THU",
      "file": "assets/A-THE-THU.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e2",
@@ -1406,7 +1420,7 @@
      "asset": "A-THE-THU",
      "file": "assets/A-THE-THU.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e2",
@@ -1490,7 +1504,7 @@
      "asset": "A-THE-THU",
      "file": "assets/A-THE-THU.svg",
      "kind": "diagram",
-     "layer_motion": false
+     "layer_motion": true
     },
     {
      "id": "e2",
@@ -2412,7 +2426,7 @@
     {
      "layer": "spots",
      "recipe": "twinkle",
-     "lo": 0.2,
+     "lo": 0.0,
      "hi": 1,
      "period_s": 0.6
     }
@@ -2425,16 +2439,16 @@
     {
      "layer": "beams",
      "recipe": "twinkle",
-     "lo": 0.2,
+     "lo": 0.0,
      "hi": 1,
-     "period_s": 0.7
+     "period_s": 0.6
     },
     {
      "layer": "checks",
      "recipe": "bob",
-     "amp": 10,
+     "amp": 18,
      "ax": 0,
-     "period_s": 0.9
+     "period_s": 0.8
     }
    ]
   },
@@ -2447,7 +2461,7 @@
      "recipe": "twinkle",
      "lo": 0.0,
      "hi": 1,
-     "period_s": 0.8
+     "period_s": 0.7
     },
     {
      "layer": "spark",
@@ -2455,13 +2469,37 @@
      "lo": 0.0,
      "hi": 1,
      "period_s": 0.5
+    },
+    {
+     "layer": "oval",
+     "recipe": "twinkle",
+     "lo": 0.2,
+     "hi": 1,
+     "period_s": 0.6
     }
    ]
   },
   "A-THE-THU": {
    "file": "assets/A-THE-THU.svg",
    "kind": "diagram",
-   "motion": []
+   "motion": [
+    {
+     "layer": "aim",
+     "recipe": "rotate",
+     "center": [
+      51,
+      186
+     ],
+     "period_s": 3.0
+    },
+    {
+     "layer": "aim",
+     "recipe": "twinkle",
+     "lo": 0.0,
+     "hi": 1,
+     "period_s": 0.6
+    }
+   ]
   },
   "A-DAU-CONG": {
    "file": "assets/A-DAU-CONG.svg",
@@ -2520,15 +2558,15 @@
     {
      "layer": "glow",
      "recipe": "twinkle",
-     "lo": 0.35,
+     "lo": 0.0,
      "hi": 1,
      "period_s": 0.5
     },
     {
      "layer": "flame",
      "recipe": "bob",
-     "amp": 5,
-     "ax": 3,
+     "amp": 6,
+     "ax": 4,
      "period_s": 0.4
     }
    ]
@@ -2674,7 +2712,7 @@
    "motion": []
   }
  },
- "input_hash": "7c05a45c2f6cc7a53321f5d6224200901a20ecf27209e52a89f60ff2dd1069bf",
+ "input_hash": "2725c95f1549bf31e2a6e1903b64873d37b8209843480b79194af6a908e60cc4",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",

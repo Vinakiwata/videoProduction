@@ -310,7 +310,7 @@ assets:
   motion:
   - layer: spots
     recipe: twinkle
-    lo: 0.2
+    lo: 0.0
     hi: 1
     period_s: 0.6
 - id: A-PHU-CHE
@@ -326,19 +326,20 @@ assets:
   motion:
   - layer: beams
     recipe: twinkle
-    lo: 0.2
+    lo: 0.0
     hi: 1
-    period_s: 0.7
+    period_s: 0.6
   - layer: checks
     recipe: bob
-    amp: 10
+    amp: 18
     ax: 0
-    period_s: 0.9
+    period_s: 0.8
 - id: A-DUONG-THANG
   file: assets/A-DUONG-THANG.svg
   kind: diagram
   description: 'Sơ đồ cao (viewBox 600×700): biểu tượng con mắt trắng nhỏ ở trên; đường thẳng trắng dày chạy ngang qua vùng bầu dục nét đứt cam (điểm mù); đoạn trong vùng mù vẽ màu vàng nhấp nháy (não nối liền)'
   layers:
+  - oval
   - fill
   - spark
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -349,20 +350,38 @@ assets:
     recipe: twinkle
     lo: 0.0
     hi: 1
-    period_s: 0.8
+    period_s: 0.7
   - layer: spark
     recipe: twinkle
     lo: 0.0
     hi: 1
     period_s: 0.5
+  - layer: oval
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
 - id: A-THE-THU
   file: assets/A-THE-THU.svg
   kind: diagram
-  description: 'Tấm thử điểm mù: hình chữ nhật bo góc màu trắng đặc, không chi tiết (viewBox 600×415)'
-  layers: []
+  description: 'Tấm thử điểm mù: hình chữ nhật bo góc màu trắng đặc (viewBox 600×415); quanh dấu cộng có vòng nét đứt xanh đậm nhỏ quay chậm nhắc chỗ nhìn, xa chấm tròn'
+  layers:
+  - aim
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: aim
+    recipe: rotate
+    center:
+    - 51
+    - 186
+    period_s: 3.0
+  - layer: aim
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.6
 - id: A-DAU-CONG
   file: assets/A-DAU-CONG.svg
   kind: icon
@@ -435,13 +454,13 @@ assets:
   motion:
   - layer: glow
     recipe: twinkle
-    lo: 0.35
+    lo: 0.0
     hi: 1
     period_s: 0.5
   - layer: flame
     recipe: bob
-    amp: 5
-    ax: 3
+    amp: 6
+    ax: 4
     period_s: 0.4
 - id: A-GIAY-TRAI
   file: assets/A-GIAY-TRAI.svg

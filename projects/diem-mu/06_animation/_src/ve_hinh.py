@@ -141,19 +141,20 @@ A["A-HAI-MAT"] = svg(BV, fan(LE, -160, -20), fan(RE_, -160, -20),
     "".join(f'<circle cx="{c[0]}" cy="{c[1]}" r="36" fill="{W}"/><circle cx="{c[0]}" cy="{c[1] - 14}" r="14" fill="{Y}"/>' for c in (LE, RE_)),
     g("spots", "".join(f'<ellipse cx="{x}" cy="{y}" rx="26" ry="34" fill="{O}"/>' for x, y in (SPL, SPR))))
 A["A-PHU-CHE"] = svg(BV,
-    g("beams", "".join(f'<path d="M{c[0]} {c[1] - 30} L{s[0] - 30} {s[1] + 6} L{s[0] + 30} {s[1] - 6}Z" fill="{Y}" fill-opacity="0.35"/>' for c, s in ((RE_, SPL), (LE, SPR)))),
+    g("beams", "".join(f'<path d="M{c[0]} {c[1] - 30} L{s[0] - 52} {s[1] + 10} L{s[0] + 52} {s[1] - 10}Z" fill="{Y}" fill-opacity="0.5"/>' for c, s in ((RE_, SPL), (LE, SPR)))),
     g("checks", "".join(f'<circle cx="{s[0] + dx}" cy="{s[1] - 56}" r="24" fill="{Y}"/><path d="M{s[0] + dx - 11} {s[1] - 56} L{s[0] + dx - 2} {s[1] - 46} L{s[0] + dx + 12} {s[1] - 66}" stroke="{W}" stroke-width="6" fill="none"{RC}/>' for s, dx in ((SPL, 40), (SPR, -40)))))
 
 # ---------- đường thẳng qua điểm mù ----------
 A["A-DUONG-THANG"] = svg(BV,
     f'<path d="M210 130 Q300 60 390 130 Q300 200 210 130Z" fill="{W}"/><circle cx="300" cy="130" r="28" fill="{Y}"/><circle cx="300" cy="130" r="12" fill="{NV}"/>',
-    f'<ellipse cx="300" cy="400" rx="100" ry="130" fill="{O}" fill-opacity="0.15" stroke="{O}" stroke-width="7" stroke-dasharray="14 10"/>',
+    g("oval", f'<ellipse cx="300" cy="400" rx="100" ry="130" fill="{O}" fill-opacity="0.25" stroke="{O}" stroke-width="9" stroke-dasharray="14 10"/>'),
     f'<path d="M40 400 L200 400 M400 400 L560 400" stroke="{W}" stroke-width="22"{RC}/>',
     g("fill", f'<path d="M200 400 L400 400" stroke="{Y}" stroke-width="22"{RC}/>'),
     g("spark", star4(300, 330, 18, Y) + star4(360, 470, 14, W) + star4(240, 470, 12, W)))
 
 # ---------- màn thử ----------
-A["A-THE-THU"] = svg("0 0 600 415", f'<rect x="0" y="0" width="600" height="415" rx="30" fill="{W}"/>')
+A["A-THE-THU"] = svg("0 0 600 415", f'<rect x="0" y="0" width="600" height="415" rx="30" fill="{W}"/>',
+    g("aim", f'<circle cx="51" cy="186" r="46" fill="{NV}" fill-opacity="0.22"/><circle cx="51" cy="186" r="42" fill="none" stroke="{NV}" stroke-width="9" stroke-dasharray="12 9"/>'))   # vòng nhắc nhìn dấu cộng (tâm dấu cộng 13 %, 40,45 %); xa chấm tròn
 A["A-DAU-CONG"] = svg("0 0 100 100", f'<path d="M50 10 L50 90 M10 50 L90 50" stroke="{NV}" stroke-width="16"/>')
 A["A-CHAM-TRON"] = svg("0 0 100 100", f'<circle cx="50" cy="50" r="38" fill="{NV}"/>')
 A["A-GOI-Y"] = svg("0 0 440 270",
@@ -189,8 +190,8 @@ LAYERS = {
     "A-KINH-LUP": ["disc"], "A-MANG-TOI": ["patch", "ring"], "A-CO-TO": ["brush", "spark"], "A-KHUNG-TRANH": ["frame", "brush", "spark"],
     "A-CHIN-TRANG": ["moons"], "A-MAT-CAT": ["retina", "rays"], "A-VONG-MAC-ZOOM": ["nerve", "rods", "light"],
     "A-BO-DAY": ["cells", "bundle", "fibers"], "A-DIA-THI": ["ring"], "A-MAY-ANH": ["sensor", "wires", "rays"],
-    "A-HAI-MAT": ["spots"], "A-PHU-CHE": ["beams", "checks"], "A-DUONG-THANG": ["fill", "spark"],
-    "A-GOI-Y": ["arrow", "phone"], "A-CO-TO-NHO": ["brush", "spark"], "A-MAT-BACH-TUOC": ["check"],
+    "A-HAI-MAT": ["spots"], "A-PHU-CHE": ["beams", "checks"], "A-DUONG-THANG": ["oval", "fill", "spark"],
+    "A-GOI-Y": ["arrow", "phone"], "A-THE-THU": ["aim"], "A-CO-TO-NHO": ["brush", "spark"], "A-MAT-BACH-TUOC": ["check"],
     "A-BINH-LUAN": ["bubble", "dots", "heart"], "A-NUT-THEO-DOI": ["button", "label"],
 }
 TW = lambda layer, lo=0.3, p=0.8: {"layer": layer, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
@@ -206,9 +207,10 @@ MOTION = {
     "A-BO-DAY": [DOT("fibers", W, 9, 36, 0.7), TW("bundle", 0.45, 0.7)],
     "A-DIA-THI": [TW("ring", 0.2, 0.5)],
     "A-MAY-ANH": [DOT("wires", Y, 9, 40), DOT("rays", W, 8, 46), TW("sensor", 0.5, 0.8)],
-    "A-HAI-MAT": [TW("spots", 0.2, 0.6)],
-    "A-PHU-CHE": [TW("beams", 0.2, 0.7), {"layer": "checks", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 0.9}],
-    "A-DUONG-THANG": [TW("fill", 0.0, 0.8), TW("spark", 0.0, 0.5)],
+    "A-HAI-MAT": [TW("spots", 0.0, 0.6)],
+    "A-PHU-CHE": [TW("beams", 0.0, 0.6), {"layer": "checks", "recipe": "bob", "amp": 18, "ax": 0, "period_s": 0.8}],
+    "A-DUONG-THANG": [TW("fill", 0.0, 0.7), TW("spark", 0.0, 0.5), TW("oval", 0.2, 0.6)],
+    "A-THE-THU": [{"layer": "aim", "recipe": "rotate", "center": [51, 186], "period_s": 3.0}, TW("aim", 0.0, 0.6)],
     "A-GOI-Y": [{"layer": "phone", "recipe": "bob", "amp": 0, "ax": 70, "period_s": 1.6}, TW("arrow", 0.3, 0.8)],
     "A-CO-TO-NHO": [{"layer": "brush", "recipe": "bob", "amp": 6, "ax": 14, "period_s": 0.6}, TW("spark", 0.1, 0.5)],
     "A-MAT-BACH-TUOC": [{"layer": "check", "recipe": "bob", "amp": 8, "ax": 0, "period_s": 1.0}],

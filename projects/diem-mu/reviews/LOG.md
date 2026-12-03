@@ -15,3 +15,11 @@
 | 2026-12-03T07:51:10+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261203-075109/report.md](timeline/20261203-075109/report.md) |
 | 2026-12-03T07:51:44+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-075143/report.md](animation/20261203-075143/report.md) |
 | 2026-12-03T07:52:44+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261203-075243/report.md](presentation/20261203-075243/report.md) |
+| 2026-12-03T08:00:36+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-080035/report.md](animation/20261203-080035/report.md) |
+| 2026-12-03T08:02:10+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-080208/report.md](animation/20261203-080208/report.md) |
+| 2026-12-03T08:02:49+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-080248/report.md](animation/20261203-080248/report.md) |
+| 2026-12-03T08:03:41+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261203-080339/report.md](design/20261203-080339/report.md) |
+| 2026-12-03T08:03:51+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261203-080350/report.md](animatic/20261203-080350/report.md) |
+| 2026-12-03T08:03:55+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261203-080354/report.md](timeline/20261203-080354/report.md) |
+| 2026-12-03T08:03:59+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261203-080357/report.md](animation/20261203-080357/report.md) |
+| 2026-12-03T08:04:51+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261203-080449/report.md](presentation/20261203-080449/report.md) |
