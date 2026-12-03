@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **11** video.
+Tổng cộng: **12** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="diem-mu/thumbnail.jpg" width="60"> | **Mắt bạn có một lỗ thủng, và não đang giấu nó đi** (`diem-mu`) | 114,2 giây | 87/100 | 12/12 | 2026-12-03 | [diem-mu_goi_dang.zip](diem-mu/diem-mu_goi_dang.zip) (14,2 MB) |
 | <img src="giong-ghi-am/thumbnail.jpg" width="60"> | **Vì sao giọng bạn nghe qua ghi âm lại lạ thế?** (`giong-ghi-am`) | 112,6 giây | 87/100 | 12/12 | 2026-12-02 | [giong-ghi-am_goi_dang.zip](giong-ghi-am/giong-ghi-am_goi_dang.zip) (14,6 MB) |
 | <img src="ban-trung-sao-hoa/thumbnail.jpg" width="60"> | **Hành tinh chạy 24 km/giây, sao tên lửa vẫn bắn trúng?** (`ban-trung-sao-hoa`) | 111,4 giây | 89/100 | 12/12 | 2026-12-01 | [ban-trung-sao-hoa_goi_dang.zip](ban-trung-sao-hoa/ban-trung-sao-hoa_goi_dang.zip) (12,7 MB) |
 | <img src="mat-troi-cua-qua-khu/thumbnail.jpg" width="60"> | **Bạn chưa bao giờ nhìn thấy Mặt Trời của hiện tại** (`mat-troi-cua-qua-khu`) | 119,2 giây | 88/100 | 12/12 | 2026-12-01 | [mat-troi-cua-qua-khu_goi_dang.zip](mat-troi-cua-qua-khu/mat-troi-cua-qua-khu_goi_dang.zip) (14,6 MB) |

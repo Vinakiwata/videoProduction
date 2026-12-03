@@ -94,6 +94,8 @@ Mỗi công đoạn:
 - **Chữ đăng không nêu điều video không nói** (vd. 'của NASA' khi lời đọc không nhắc NASA).
 - **Gợn sóng `along` + `shape: ripple`**: đường ẩn phải ghi `data-flow=""` (rỗng) thì cỡ lấy từ `size` của motion; ghi `data-flow="1"` là gợn rộng 1 px (vô hình) → khung tưởng có chuyển động nhưng QC đo là tĩnh. Cỡ hợp lý: 20–26 px, cách nhau 50–65 px.
 - **Đo hoạt động hình trước khi render cả bài**: chép `vp/js/render.mjs` sang /tmp, cho vòng lặp bắt đầu ở `spec.start`, render riêng đoạn nghi ngờ rồi chạy `final_tools.activity()` — mỗi lần render cả bài mất ~6 phút. Nét cam mảnh trên nền xanh đậm thường chỉ ~0,001: cần nét dày, vòng rung, nhấp nháy về 0.
+- **Video có phép thử người xem tự làm** (điểm mù, ảo giác): đặt vật thử trong vùng an toàn, tính khoảng cách nhìn từ bề ngang màn hình (≈ 7 cm), chừa 3 s lặng không SFX; vật thử phải đứng yên nên lấy chuyển động từ chỗ khác (gợi ý cách làm trượt qua lại) — vòng nhỏ quay quanh điểm nhìn không đủ ngưỡng QC.
+- **Ảnh bìa vẽ chữ trong SVG**: dải chữ phải nằm trong vùng an toàn chia 2 (x 33–453 trên 540) — thu về 108×192 để soát trước khi render.
 - **Kiểm sự thật** bằng nguồn uy tín (USGS, NOAA, Britannica, cơ quan khoa học), ghi `sources`. Mô tả đăng phải khớp đúng các ý trong video.
 
 - **Lớp trôi lặp (rise/fall) có bản sao nằm ngoài viewBox**: SVG nhúng vào trang không tự cắt, dòng kiến/xe tràn khỏi ô. Bọc nội dung mỗi SVG trong clipPath đúng viewBox (id riêng từng hình) ngay ở script vẽ.
