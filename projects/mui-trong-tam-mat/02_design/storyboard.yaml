@@ -1,0 +1,1119 @@
+meta:
+  title: Mũi bạn luôn trong tầm mắt, nhưng bạn không thấy nó
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Góc nhìn từ mắt (POV) là căn phòng sắc nét bằng màu tự nhiên; mũi trong góc nhìn là khối màu da nhoè hình nêm ở góc dưới phía trong (mép trái khi mắt phải mở, mép phải khi mắt trái mở), dựng bằng dải chuyển màu; bạn nhỏ hoạt hình nhắm một mắt và bạn nhỏ đeo kính; sơ đồ (tầm nhìn hình quạt, hai mắt nhìn từ trên, ghép hai khung nhìn, mặt nghiêng, bộ não, mặt cắt mắt) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; không người thật; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: góc nhìn căn phòng, hai khối mũi màu da nhoè mờ ở hai góc dưới, vòng nét đứt vàng khoanh chỗ giữa dưới; dải trên có chữ vẽ trong hình bằng Be
+    Vietnam Pro 800 trong vùng an toàn: ''MŨI LUÔN'' trắng, ''TRONG TẦM MẮT?'' vàng'
+  colors: &id001
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#2F7A3A'
+  - '#E3BC78'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#F2D49B'
+  - '#5AA84C'
+- id: A-POV
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; không thấy mũi (nhìn bằng hai mắt)'
+  colors: *id001
+- id: A-POV-TRAI
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; khối mũi màu da nhoè hình nêm ở
+    góc dưới trái, mép mũi chạy chéo từ ngang tầm mắt ở rìa trái xuống dần vào giữa (nhìn bằng mắt phải)'
+  colors: *id001
+- id: A-POV-PHAI
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; khối mũi màu da nhoè hình nêm ở
+    góc dưới phải (nhìn bằng mắt trái) — đối xứng với A-POV-TRAI'
+  colors: *id001
+- id: A-POV-TROI
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ vẽ rộng hơn khung, cả căn phòng
+    trượt qua lại (mắt nhìn đi chỗ khác); khối mũi màu da nhoè hình nêm ở góc dưới trái, mép mũi chạy chéo từ ngang tầm mắt ở rìa trái xuống dần vào giữa (nhìn bằng mắt phải) — mũi đứng
+    yên đúng chỗ dù cảnh đổi'
+  colors: *id001
+- id: A-POV-LAP
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; khối mũi màu da nhoè hình nêm ở
+    góc dưới trái, mép mũi chạy chéo từ ngang tầm mắt ở rìa trái xuống dần vào giữa (nhìn bằng mắt phải) — khối mũi mờ dần cho tới khi chỉ còn căn phòng phía sau, rồi hiện lại (não lấp
+    chỗ đó bằng cảnh xung quanh)'
+  colors: *id001
+- id: A-POV-BONG
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; một quả bóng cam có vòng sáng vàng
+    bay qua phòng (điều bất ngờ được chú ý), không thấy mũi'
+  colors: *id001
+- id: A-POV-MO
+  kind: scene
+  description: 'Góc nhìn từ mắt ra căn phòng sắc nét: tường xanh nhạt, cửa sổ trời xanh có mây, kệ sách, bàn có màn hình nhỏ và đèn, chậu cây, sàn gỗ; hai khối mũi rất mờ ở hai góc dưới,
+    hiện lên rồi nhạt (khi chú ý mới thấy)'
+  colors: *id001
+- id: A-NHAM-MAT
+  kind: scene
+  description: Bạn nhỏ áo cam tóc hai búi ngồi giữa phòng sáng, nhắm mắt trái, mắt phải mở, mỉm cười; cửa sổ trời xanh, chậu cây
+  colors: &id002
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#2F7A3A'
+  - '#E3BC78'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#F2D49B'
+  - '#5AA84C'
+  - '#0A2A66'
+  - '#FFC907'
+- id: A-KINH
+  kind: scene
+  description: Bạn nhỏ áo xanh đeo kính gọng xanh đậm ngồi giữa phòng sáng; gọng kính mờ dần rồi hiện lại (não gạt gọng kính đi)
+  colors: *id002
+- id: A-VONG-MUI
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ góc nhìn: vòng nét đứt vàng khoanh chỗ mũi ở giữa phía dưới, dấu hỏi vàng ở giữa vòng, nhấp nháy'
+  colors:
+  - '#FFC907'
+- id: A-TAM-NHIN
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): một con mắt nhìn từ trên (lòng trắng, tròng xanh), tầm nhìn hình quạt trắng mờ phía trên; một lát cam ở phía mũi là phần bị mũi che (khoảng
+    10–15%), nhấp nháy; mũi là hình nêm vàng cạnh mắt; con số là chữ thật đặt ngoài hình'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FD8305'
+- id: A-HAI-MAT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai mắt nhìn từ trên xuống (mắt trái bên trái hình, mắt phải bên phải), mũi là hình nêm vàng ở giữa nhô lên trước; hai tầm nhìn hình quạt
+    trắng mờ chồng lên nhau'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-VUNG-CHE
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-HAI-MAT: phần sau mũi bị che với mắt phải tô cam (nằm bên trái mũi), phần bị che với mắt trái tô trắng mờ (bên phải mũi); hai vùng nhấp nháy lệch nhịp
+    — vùng mắt này bị che lại nằm trong tầm nhìn mắt kia'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-GHEP
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai khung nhìn nhỏ phía trên — khung mắt trái có mũi cam ở mép phải, khung mắt phải có mũi cam ở mép trái, cùng ngôi nhà trắng — hai mũi
+    tên vàng chập xuống một khung lớn phía dưới: ngôi nhà rõ, mũi chỉ còn bóng rất mờ (trong suốt)'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-MAT-NGHIENG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đầu nhìn nghiêng màu trắng quay sang phải, mắt nhỏ, mũi nhô ra sát mắt có vòng nét đứt cam (nhoè); vạch nét đứt vàng xa phía trước là khoảng
+    gần nhất mắt nhìn rõ, mũi tên vàng từ mắt tới vạch; nhãn là chữ thật'
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-NAO-DOAN
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bộ não trắng nếp xanh; bong bóng ý nghĩ có dấu tích vàng (đã đoán trước); quả bóng cam bay lượn và dấu chấm than vàng loé lên cạnh nó (điều
+    bất ngờ)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-MAT-CAT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mặt cắt con mắt — vòng trắng, thuỷ tinh thể xanh bên trái, lớp tế bào bắt sáng là cung vàng bên phải; mạch máu cam uốn lượn nằm ngay trước
+    lớp vàng, mờ dần rồi hiện lại; chấm ánh sáng vàng chạy từ thuỷ tinh thể tới lớp bắt sáng'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — thấy mũi khi nhắm một mắt
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — xin lỗi vì giờ bạn sẽ để ý tới mũi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: mũi luôn trong tầm mắt?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box: &id004
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ trong vùng an toàn; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Ngay lúc này mũi đang trong tầm mắt mà bạn không thấy
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-VONG-MUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: 'mũi đang
+
+      trong tầm mắt'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id005
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Thử nhắm một mắt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHAM-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: nhắm một mắt
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Chừa thời gian cho người xem nhắm mắt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHAM-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: nhắm một mắt
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Khối mờ ở mép tầm nhìn chính là mũi
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-TRAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: khối mờ đó là mũi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box: *id004
+    enter:
+      anim: pop
+      at: 0.55
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Đổi mắt thì mũi nhảy sang phía bên kia
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-PHAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'đổi mắt: mũi đổi bên'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Mũi che 10–15% tầm nhìn mỗi mắt — sao bình thường biến mất?
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'mũi che 10 đến 15%
+
+      tầm nhìn mỗi mắt'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-TAM-NHIN
+    box: &id006
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do 1: mỗi mắt thấy mũi ở một chỗ khác'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 1. mỗi mắt một chỗ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-MAT
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: mắt trái
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 20.6
+      y: 67.2
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e5
+    text: mắt phải
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 43.4
+      y: 67.2
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Chỗ mắt này bị che thì mắt kia thấy
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-HAI-MAT
+    box: *id006
+  - id: e3
+    asset: A-VUNG-CHE
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: mắt trái
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 20.6
+      y: 67.2
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e5
+    text: mắt phải
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 43.4
+      y: 67.2
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    text: 'mắt này bị che,
+
+      mắt kia thấy'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Não ghép hai hình, mũi thành trong suốt
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'ghép lại:
+
+      mũi trong suốt'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-GHEP
+    box: *id006
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do 2: mũi quá gần để mắt nhìn rõ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 2. quá gần để nhìn rõ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAT-NGHIENG
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: nhìn rõ từ đây
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 35.7
+      y: 70.8
+      w: 44
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Mũi chỉ là khối nhoè ở rìa, không giống vật thật
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-TRAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'nhoè ở rìa:
+
+      không giống vật'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do 3: mũi luôn ở đúng chỗ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 3. luôn y nguyên
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Não đoán trước thế giới, chỉ chú ý điều bất ngờ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'não đoán trước,
+
+      chú ý điều lạ'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-DOAN
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Mũi dễ đoán nên bị gạt đi, như gọng kính
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KINH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'dễ đoán: bị gạt đi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Chú ý dành cho thế giới ngoài kia
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-BONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'chú ý cho
+
+      thế giới ngoài kia'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: Như điểm mù, não lấp chỗ mũi bằng cảnh xung quanh
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-LAP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'lấp bằng
+
+      cảnh xung quanh'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0
+  - 1
+  purpose: Não giấu cả mạch máu trước lớp bắt sáng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'giấu cả mạch máu
+
+      trong mắt'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAT-CAT
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: mạch máu
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 44.2
+      y: 68.0
+      w: 32
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: 'Mũi không bị xoá hẳn: chú ý là thấy'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: chú ý là thấy
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Xin lỗi, giờ bạn sẽ để ý tới mũi một lúc
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-POV-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: xin lỗi nhé!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    asset: A-KHI-THICH-LAM
+    box: *id004
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khỉ thích lắm (phản ứng 2).
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: Não còn giấu gì nữa? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POV
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: não còn giấu gì nữa?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 22
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id004
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S06-04-a
+  segment: S06-04
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
