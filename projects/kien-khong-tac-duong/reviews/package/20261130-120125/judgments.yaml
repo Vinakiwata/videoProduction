@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 291 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/k_th.png): ''KIẾN KHÔNG'' và ''KẸT XE?!'' vàng trên dải xanh đậm viền vàng vẫn đọc rõ, ''VÌ SAO'' trắng đọc được; nửa trên đường kiến nâu trên đất vàng, nửa dưới hàng xe kẹt — đối lập nhận ra ngay; Khỉ thắc mắc và logo ở góc. Không logo hãng xe.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Vì sao kiến không bao giờ tắc đường, nhưng chúng ta thì có? 🐜' dài 61 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng câu hỏi 'VÌ SAO KIẾN KHÔNG KẸT XE?!' của ảnh bìa; có từ khoá người ta gõ ('kiến', 'tắc đường'). Video trả lời đúng câu hỏi, và nói rõ 'gần như không bao giờ' trong lời và mô tả.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem. Mô tả mở bằng đúng câu móc của video, rồi tóm tắt đúng thứ tự: vì sao ta tắc (22 xe, 30 km/h, chậm một nhịp, sóng ngược 15 km/h, tắc đường ma, không ai có lỗi) → kiến chạy ở 80% → luật 1–4 (không ích kỷ, 3 làn nhờ quy tắc rẽ, đông thì chờ = đèn điều tiết, lấp ổ gà, mồi giảm tới 30%) → bài học + xe tự lái → câu hỏi chọn luật → lời ''Theo dõi kênh…'' giống CTA. Mọi con số trùng kịch bản. 15 nguồn có link, tên rút gọn không trùng. Chú thích TikTok và Reels ngắn, emoji vừa phải, có câu hỏi bình luận và ''Theo dõi Khỉ''; gợi ''luật cuối khó tin'' đúng nội dung cuối video. Hashtag 3–5 mỗi nền tảng, trúng chủ đề (#khoahoc, #kien, #giaothong) và kênh (#khikhampha), YouTube có #shorts. Không lỗi chính tả, không câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels, dẫn Luật Trí tuệ nhân tạo 134/2025/QH15. Hình là minh hoạ 2D tự vẽ, không giả người thật hay ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  fix: ''
+  evidence: 'brief.is_advertising = false: video khoa học về hành vi kiến và giao thông; không nhắc sản phẩm, hãng xe, ứng dụng hay nhà tài trợ; xe vẽ chung chung không logo. metadata paid_promotion: false, UPLOAD.md ''Quảng cáo trả phí: Không''.'
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, không có gì không phù hợp (bóng ma vẽ dễ thương, chỉ minh hoạ tên gọi).'
+  fix: ''
