@@ -370,3 +370,15 @@ def test_short_cue_extends_into_following_silence():
     assert tl._subtitle_limit(segs, 2) == 189
     cues = tl._subtitle_cues({**segs[0], "end_frame": tl._subtitle_limit(segs, 0)}, 30, 42, 2, 30)
     assert cues[-1]["end"] - cues[-1]["start"] >= 30
+
+
+def test_split_lines_nose_phrases():
+    cases = [
+        "gần hơn cả khoảng cách gần nhất mà mắt có thể nhìn rõ.",
+        "Nhưng lý do thứ ba mới làm các nhà khoa học tò mò nhất.",
+        "giống gọng kính với người đeo kính lâu ngày.",
+        "Bạn còn biết thứ gì não hay giấu đi nữa không?",
+    ]
+    out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
+    for bad, s in zip(["có | thể", "khoa | học", "đeo | kính", "giấu | đi"], out):
+        assert bad not in s, s
