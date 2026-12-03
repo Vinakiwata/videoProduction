@@ -1,0 +1,259 @@
+meta:
+  title: Vì sao mặt bạn trong gương và trong ảnh lại khác nhau
+  language: vi
+  target_duration_s: 110
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 110 giây, người xem giải thích lại được vì sao mặt mình trong gương và trong ảnh trông khác nhau: gương lật trái phải mà khuôn mặt không đối xứng hoàn toàn; ta quen và thích bản trong gương (hiệu ứng tiếp xúc đơn thuần — thí nghiệm năm 1977: bản thân chọn ảnh lật, bạn bè chọn ảnh thật); ảnh tự chụp ở khoảng 30 cm làm mũi trông rộng hơn khoảng 30% so với chụp từ 1,5 m; màn hình camera trước hiện như gương nhưng ảnh lưu lại có thể không lật; và não còn hay nhớ mặt mình đẹp hơn thật — rồi tự làm phép thử lật ảnh, bình luận bản mình thích và bấm Theo dõi kênh.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: JPSP - Reversed facial images and the mere-exposure hypothesis (Mita, Dermer, Knight 1977)
+  url: https://psycnet.apa.org/doi/10.1037/0022-3514.35.8.597
+  accessed: '2026-12-03'
+  note: participants preferred mirror-reversed photographs of their own faces; their close friends and lovers preferred the true (non-reversed) photographs — mere-exposure effect
+- id: SRC2
+  title: Frontiers in Psychology - Left-right facial orientation of familiar faces (Amestoy et al. 2010)
+  url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2010.00039/full
+  accessed: '2026-12-03'
+  note: human faces are not symmetrical; summarises Mita et al. 1977; adult-like preference for the mirror image of one's own face emerges by 5–7 years
+- id: SRC3
+  title: 'JAMA Facial Plastic Surgery - Nasal distortions in short-distance photographs: the selfie effect (Ward et al. 2018)'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5876805
+  accessed: '2026-12-03'
+  note: at about 12 inches (30 cm) the nasal base appears about 30% wider (men; 29% women) and the nasal tip 7% wider than at 5 feet (1.5 m), a standard portrait distance; distortion due to projection at short distance
+- id: SRC4
+  title: Rutgers University - Selfies drive self-image and may lead many to seek plastic surgery (2018)
+  url: https://www.rutgers.edu/news/selfies-drive-self-image-and-may-lead-many-seek-plastic-surgery
+  accessed: '2026-12-03'
+  note: 'press release for Ward et al.: smartphones at close range act like ''portable funhouse mirrors''; 5 feet gives more proportional facial features'
+- id: SRC5
+  title: MacRumors - How to stop iPhone flipping selfie shots
+  url: https://www.macrumors.com/how-to/stop-iphone-flipping-selfie-shots/
+  accessed: '2026-12-03'
+  note: the camera preview of the front camera is mirrored, but the saved selfie is flipped back so it is the inverse of what the preview showed; a setting can keep it mirrored
+- id: SRC6
+  title: 'Personality and Social Psychology Bulletin - Mirror, mirror on the wall: enhancement in self-recognition (Epley & Whitchurch 2008)'
+  url: https://journals.sagepub.com/doi/10.1177/0146167208318601
+  accessed: '2026-12-03'
+  note: participants' photos were morphed to be more or less attractive; people recognized their own face as more physically attractive than it actually is (selected/recognized enhanced versions as themselves)
+scenes:
+- id: S01
+  title: Móc
+  purpose: Ai cũng từng thấy mặt mình trong ảnh lạ hơn trong gương — vậy đâu là mặt thật? Có ba lý do, lý do thứ ba bất ngờ nhất
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: bạn nhỏ soi gương và tấm ảnh của bạn ấy cạnh nhau, ngôi tóc và nốt ruồi đổi bên, Khỉ thắc mắc'
+    on_screen_text: 'GƯƠNG HAY ẢNH: ĐÂU LÀ MẶT THẬT?'
+  - id: S01-01
+    kind: voice
+    text: Soi gương, bạn thấy mình khá ổn. Nhưng nhìn tấm ảnh bạn bè chụp, bạn lại thấy mặt mình hơi lạ, hơi lệch.
+    visual: Bạn nhỏ mỉm cười trước gương; rồi cầm tấm ảnh của mình, nhíu mày
+    on_screen_text: sao ảnh mình lạ thế?
+    sfx:
+    - whoosh
+    est_duration_s: 5.2
+  - id: S01-02
+    kind: voice
+    text: Vậy đâu mới là gương mặt thật của bạn? Có ba lý do, và lý do thứ ba khá bất ngờ.
+    visual: Gương và tấm ảnh đặt cạnh nhau, dấu hỏi lớn ở giữa; ba ô 1, 2, 3, ô 3 có dấu hỏi
+    on_screen_text: đâu là mặt thật?
+    est_duration_s: 4.7
+- id: S02
+  title: Gương lật trái phải
+  purpose: Gương lật trái phải; mặt không đối xứng hoàn toàn nên mọi chi tiết lệch đổi bên; người khác và máy ảnh thấy bạn ở chiều không lật
+  segments:
+  - id: S02-01
+    kind: voice
+    text: 'Lý do thứ nhất: gương lật trái phải.'
+    visual: Bạn nhỏ và hình trong gương, mũi tên hai chiều trái phải
+    on_screen_text: 1. gương lật trái phải
+    source_ids:
+    - SRC2
+    est_duration_s: 1.8
+  - id: S02-02
+    kind: voice
+    text: Hãy giơ tay phải lên. Người trong gương lại giống như đang giơ tay trái.
+    visual: Bạn nhỏ giơ tay phải, hình trong gương giơ tay ở phía đối diện; nhãn phải/trái
+    on_screen_text: thử giơ tay phải
+    est_duration_s: 3.4
+  - id: S02-03
+    kind: voice
+    text: Nếu khuôn mặt đối xứng hoàn toàn, lật cũng chẳng sao. Nhưng không ai có khuôn mặt đối xứng hoàn toàn.
+    visual: Khuôn mặt có đường kẻ dọc giữa; hai nửa khác nhau sáng lên
+    on_screen_text: không ai đối xứng hoàn toàn
+    source_ids:
+    - SRC2
+    est_duration_s: 4.7
+  - id: S02-04
+    kind: voice
+    text: Ngôi tóc, nốt ruồi, một bên lông mày cao hơn, nụ cười lệch về một phía, tất cả đều đổi bên.
+    visual: Lần lượt khoanh ngôi tóc, nốt ruồi, lông mày, khoé miệng; mặt lật ngang, các vòng khoanh nhảy sang bên kia
+    on_screen_text: mọi chi tiết lệch đổi bên
+    source_ids:
+    - SRC2
+    est_duration_s: 4.7
+  - id: S02-05
+    kind: voice
+    text: Còn người khác, và máy ảnh, luôn thấy bạn ở chiều không lật.
+    visual: Bạn bè và máy ảnh nhìn bạn nhỏ; tấm ảnh ở chiều thật
+    on_screen_text: người khác thấy chiều không lật
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.0
+- id: S03
+  title: Vì sao ta thích bản trong gương
+  purpose: 'Não thích cái quen; ta quen bản lật trong gương; thí nghiệm 1977: tự mình chọn ảnh lật, bạn bè chọn ảnh thật'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng chỉ là lật thôi, sao lại thấy lạ đến vậy?
+    visual: Hai khuôn mặt lật của nhau, dấu hỏi
+    on_screen_text: chỉ lật thôi, sao lạ thế?
+    est_duration_s: 2.5
+  - id: S03-02
+    kind: voice
+    text: Vì não thích những gì nó đã quen. Bạn soi gương mỗi ngày, nên bản lật đã thành gương mặt quen thuộc của bạn.
+    visual: Lịch các ngày lật nhanh, mỗi ngày một lần soi gương; trái tim cạnh hình trong gương
+    on_screen_text: não thích cái đã quen
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 5.4
+  - id: S03-03
+    kind: voice
+    text: 'Năm một nghìn chín trăm bảy mươi bảy, các nhà khoa học cho người tham gia xem hai tấm ảnh của chính họ: một tấm thật, một tấm lật như gương.'
+    visual: 'Hai tấm ảnh cạnh nhau: ảnh thật và ảnh lật, nhãn'
+    on_screen_text: '1977: ảnh thật hay ảnh lật?'
+    source_ids:
+    - SRC1
+    est_duration_s: 7.0
+  - id: S03-04
+    kind: voice
+    text: Đa số chọn tấm lật. Còn bạn bè của họ lại chọn tấm thật.
+    visual: Dấu tích hiện dưới ảnh lật (người tham gia), dấu tích khác dưới ảnh thật (bạn bè)
+    on_screen_text: 'tự mình: ảnh lật · bạn bè: ảnh thật'
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 3.2
+  - id: S03-05
+    kind: voice
+    text: Mỗi người thích đúng phiên bản mà mình hay nhìn thấy nhất.
+    visual: Gương nối với người tham gia, ảnh thật nối với bạn bè
+    on_screen_text: thích bản mình hay thấy
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+- id: S04
+  title: Chiếc điện thoại
+  purpose: 'Ảnh tự chụp gần làm phần gần ống kính to ra: ở 30 cm chân mũi rộng hơn khoảng 30% so với 1,5 m; camera trước hiện như gương nhưng ảnh lưu có thể bị lật'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lý do thứ hai nằm ngay trong tay bạn: chiếc điện thoại.'
+    visual: Bàn tay cầm điện thoại, camera trước sáng lên
+    on_screen_text: 2. chiếc điện thoại
+    est_duration_s: 2.7
+  - id: S04-02
+    kind: voice
+    text: Khi tự chụp, điện thoại chỉ cách mặt khoảng ba mươi xăng ti mét. Phần nào gần ống kính hơn, như cái mũi, sẽ trông to ra.
+    visual: 'Sơ đồ nhìn ngang: điện thoại gần mặt, tia từ mũi và tai về ống kính; mũi phình to'
+    on_screen_text: gần ống kính thì to ra
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 6.1
+  - id: S04-03
+    kind: voice
+    text: 'Một nghiên cứu năm hai nghìn không trăm mười tám tính được: ở khoảng cách đó, chân mũi trông rộng hơn khoảng ba mươi phần trăm so với khi chụp từ một mét rưỡi.'
+    visual: 'Hai khuôn mặt: chụp ở 30 cm mũi rộng, chụp ở 1,5 m mũi bình thường; vạch đo chân mũi'
+    on_screen_text: '30 cm: mũi rộng hơn khoảng 30%'
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    est_duration_s: 7.7
+  - id: S04-04
+    kind: voice
+    text: Muốn ảnh giống mặt thật hơn, hãy để điện thoại xa ra rồi phóng to.
+    visual: Cánh tay duỗi xa, điện thoại phóng to khung hình; khuôn mặt cân đối lại
+    on_screen_text: để xa rồi phóng to
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 3.4
+  - id: S04-05
+    kind: voice
+    text: Còn một bẫy nữa. Có những điện thoại hiện hình xem trước như gương, nhưng bấm chụp xong, ảnh lưu lại bị lật về chiều thật. Vừa thấy quen, chụp xong đã thấy lạ.
+    visual: Màn hình xem trước như gương; bấm chụp, ảnh lật ngang, ngôi tóc nhảy sang bên kia
+    on_screen_text: xem trước như gương, ảnh lưu thì lật
+    source_ids:
+    - SRC5
+    est_duration_s: 7.7
+- id: S05
+  title: Lý do bất ngờ nhất
+  purpose: 'Não nhớ mặt mình đẹp hơn thật: người ta chọn bản đã làm đẹp là mặt mình; nên ảnh lạ không có nghĩa là bạn xấu đi'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Và lý do thứ ba, bất ngờ nhất: chính bạn đang nhớ sai gương mặt mình.'
+    visual: Ô số 3 mở ra; bộ não có bong bóng ý nghĩ là khuôn mặt
+    on_screen_text: 3. bạn nhớ sai mặt mình
+    est_duration_s: 3.6
+  - id: S05-02
+    kind: voice
+    text: Trong một thí nghiệm năm hai nghìn không trăm lẻ tám, người tham gia xem nhiều bản ảnh mặt mình, có bản được chỉnh đẹp hơn, có bản kém hơn, rồi chọn đâu là mặt thật.
+    visual: Một dãy khuôn mặt từ kém đẹp tới đẹp hơn, mặt thật ở giữa; con trỏ dò qua dãy
+    on_screen_text: '2008: đâu là mặt thật?'
+    source_ids:
+    - SRC6
+    est_duration_s: 8.1
+  - id: S05-03
+    kind: voice
+    text: Phần đông chọn bản đã được làm đẹp hơn. Não lặng lẽ tô đẹp gương mặt của chính mình.
+    visual: Con trỏ dừng ở bản đẹp hơn, lấp lánh; Khỉ giơ ngón cái
+    on_screen_text: não tô đẹp mặt mình
+    source_ids:
+    - SRC6
+    est_duration_s: 4.3
+  - id: S05-04
+    kind: voice
+    text: Nên khi tấm ảnh trông lạ, đó không phải vì bạn xấu đi. Bạn chỉ đang nhìn mình theo chiều mà người khác vẫn thấy mỗi ngày.
+    visual: Tấm ảnh thật; bạn bè quanh bạn nhỏ mỉm cười
+    on_screen_text: ảnh lạ không phải bạn xấu đi
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 6.1
+- id: S06
+  title: Kết
+  purpose: Phép thử lật ảnh; mời bình luận; theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: 'Thử ngay nhé: mở một tấm ảnh tự chụp rồi lật ngang. Rất có thể bạn sẽ thấy nó quen hơn hẳn.'
+    visual: Điện thoại mở ảnh, nút lật ngang, ảnh lật lại thành như gương; dấu tích
+    on_screen_text: thử lật ngang ảnh của bạn
+    source_ids:
+    - SRC1
+    est_duration_s: 5.0
+  - id: S06-02
+    kind: voice
+    text: Bạn thích mình trong gương hay trong ảnh hơn? Bình luận cho Khỉ biết nhé!
+    visual: Bong bóng bình luận giữa gương và ảnh, Khỉ vui
+    on_screen_text: gương hay ảnh?
+    sfx:
+    - pop
+    est_duration_s: 3.4
+  - id: S06-03
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.4
