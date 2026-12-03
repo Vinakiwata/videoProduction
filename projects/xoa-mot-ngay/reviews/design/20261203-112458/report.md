@@ -1,0 +1,44 @@
+# Báo cáo kiểm duyệt — Thiết kế nội dung & storyboard
+
+- **Dự án:** xoa-mot-ngay
+- **Công đoạn:** `design` · checklist "Kiểm duyệt thiết kế nội dung & storyboard" v7
+- **Bắt đầu:** 2026-12-03T11:24:58+07:00 · **Chốt:** 2026-12-03T11:25:00+07:00
+
+## Kết luận: ✅ ĐẠT — điểm chất lượng 100/100
+
+21 mục: 21 đạt, 0 trượt, 0 lỗi kiểm tra, 0 không áp dụng.
+
+## File đã niêm phong
+
+| File | Mã băm |
+|---|---|
+| `02_design` | `dir:e6e36b19103d` |
+| `01_script/script.yaml` | `ade7faea95517f42` |
+| `00_brief/brief.yaml` | `7647225fa0d0db78` |
+| `@platforms` | `dir:35e5916a2501` |
+
+## Toàn bộ checklist
+
+| Mã | Nhóm | Mục | Mức | Chấm bởi | Kết quả | Bằng chứng |
+|---|---|---|---|---|---|---|
+| DSN-A01 | Cấu trúc | Storyboard đúng định dạng chuẩn (schema) | Chặn | auto | ✅ Đạt | 02_design/storyboard.yaml khớp schema 'storyboard'. |
+| DSN-A02 | Cấu trúc | Không còn chỗ trống (TODO) | Chặn | auto | ✅ Đạt | 02_design/storyboard.yaml: không còn chỗ trống hay đánh dấu tạm. |
+| DSN-A03 | Độ phủ | Mọi đoạn kịch bản được phủ kín bởi khung hình, không hở, không chồng | Chặn | auto | ✅ Đạt | 26 đoạn kịch bản đều được phủ kín bởi 26 khung hình. |
+| DSN-A04 | Cấu trúc | Tham chiếu asset / điểm nhìn / tiếng động hợp lệ | Chặn | auto | ✅ Đạt | 26 khung, 34 asset, mọi tham chiếu hợp lệ. Asset chưa dùng: A-UC-NZ. |
+| DSN-A05 | Khả năng đọc | Tương phản chữ/nền ≥ 4,5:1 (chữ trên cảnh tính với màu sáng nhất của cảnh, qua tấm nền text_plate) | Chặn | auto | ✅ Đạt | 44 phần tử chữ, tương phản thấp nhất 5.04:1 (≥ 4.5:1) (chữ trên cảnh tính qua tấm nền, với màu sáng nhất của cảnh). |
+| DSN-A06 | Nhận diện | Mọi màu thuộc bảng màu của brief (màu cảnh chỉ cho asset kind=scene) | Nghiêm trọng | auto | ✅ Đạt | Mọi màu thuộc bảng màu nhận diện (7 màu, cảnh dùng thêm 20 màu tự nhiên). |
+| DSN-A07 | Khả năng đọc | Chữ đủ lớn, ≤ 7 từ/dòng, hiển thị đủ lâu để đọc | Nghiêm trọng | auto | ✅ Đạt | 44 phần tử chữ: đủ cỡ, ≤ 7 từ/dòng, đủ thời gian đọc. |
+| DSN-A08 | Bố cục | Chữ, linh vật, nút trong vùng an toàn của các nền tảng đã chọn; hình không tràn quá 10% | Nghiêm trọng | auto | ✅ Đạt | Chữ, mascot, ui trong vùng an toàn của YouTube Shorts, TikTok, Instagram/Facebook Reels (trên 220 · dưới 461 · trái 65 · phải 173 px trên khung 1080×1920); hình không tràn quá 10%. |
+| DSN-A09 | Âm thanh | Tiếng động không dày quá 5 cái mỗi 10 giây | Nhẹ | auto | ✅ Đạt | 10 tiếng động, dày nhất 3 trong 10 giây (tối đa 5). |
+| DSN-A10 | Cấu trúc | Ảnh phác thảo khớp storyboard hiện tại | Nhẹ | auto | ✅ Đạt | 26 ảnh phác thảo khớp storyboard hiện tại. |
+| DSN-C02 | Truyền đạt | Mỗi khung có một điểm nhìn chính rõ ràng | Nghiêm trọng | Claude | ✅ Đạt | Xem storyboard.png và ảnh ghép bằng 29 SVG thật + 5 PNG linh vật (/tmp/sx_ghep.png, _src/ve_hinh.py + canh.py) từng khung (26 khung), mỗi khung một điểm nhìn chính: ảnh bìa tờ lịch 30 bị gạch; bạn nhỏ ngủ (Z bay); bạn nhỏ thức dậy, lịch bị gạch; bản đồ có Samoa; đảo nhiệt đới; tháp đồng hồ và đám đông; pháo hoa; ba ô 29·trống·31 + Khỉ ngạc nhiên; đường đổi ngày được vẽ; mũi tên sang tây +1; Samoa cùng phía Mỹ; bến cảng container; hai lịch tuần lệch nhau; đường mới vòng qua Samoa; đồng hồ chạy với chữ 'thứ Sáu' mờ đi; cửa hàng trao lương + Khỉ thích lắm; bàn sinh nhật; Tokelau; tờ lịch cũ bay; bến cảng xưa thuyền buồm; hai tờ 4/7; cán cân; Philippines; cây bút sửa lịch; bình luận + Khỉ vui; màn kết. Chuỗi bản đồ được xen cảnh bến cảng và sơ đồ lịch tuần (bài học video trước). |
+| DSN-C03 | Truyền đạt | Hình minh hoạ đúng nghĩa lời đọc, không gây hiểu sai | Chặn | Claude | ✅ Đạt | Hình đúng lời và nguồn: 29 → 31/12/2011, Samoa đổi sang phía tây (Wikipedia SRC1); tháp đồng hồ ở Apia lúc nửa đêm, lệch gần trọn ngày với Úc và New Zealand (EarthSky SRC2); hai ngày làm việc không trùng (thứ Hai New Zealand khi Samoa còn Chủ nhật, thứ Sáu Samoa khi New Zealand đã thứ Bảy — đúng lời Thủ tướng SRC3 và AFP SRC11); trả lương (Al Jazeera SRC4); Tokelau ba đảo san hô ở phía bắc Samoa (timeanddate SRC5); 4/7/1892 hai lần (Britannica SRC6, Utrecht SRC7); Philippines (SRC8). Đường đổi ngày mới đi giữa Samoa và Samoa thuộc Mỹ. Bản đồ chỉ hình khối đất liền giản lược, không ranh giới, không cờ; không vẽ Thủ tướng hay nhà vua. |
+| DSN-C04 | Nhịp | Điểm rơi và tiếng động đặt đúng khoảnh khắc có nghĩa | Nghiêm trọng | Claude | ✅ Đạt | 10 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào phòng ngủ (S01-01); pop tờ lịch bị gạch (S01-02); pop pháo hoa (S02-03); pop Khỉ ngạc nhiên (S02-04); whoosh đường đổi ngày mới (S03-06); pop Khỉ thích lắm (S04-02); pop tờ 4/7 thứ hai (S05-03); pop Khỉ vui (S06-02); click nút THEO DÕI (S06-03). DSN-A09 ≤ 5 mỗi 10 giây đạt. |
+| DSN-C05 | Nhận diện | Phong cách hình đúng brand.style | Nghiêm trọng | Claude | ✅ Đạt | Đúng brand.style: phẳng, nét tròn; người chỉ vẽ trong cảnh (bạn nhỏ trong phòng, đám đông 4 bạn trẻ, chủ quán và nhân viên, bạn nhỏ ở bàn sinh nhật) bằng figure() đẹp đã chỉnh (mắt có đốm sáng, má hồng, tóc có kiểu, viền da); 9 cảnh màu tự nhiên trong scene_colors; bản đồ, sơ đồ, lớp phủ, chữ, nút dùng màu nhận diện ≤ 4 màu mỗi hình; mọi chữ (số ngày, tên nước) là phần tử chữ thật trên tấm nền xanh đậm; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S02-04, thích lắm S04-02, vui S06-02) + ảnh bìa + logo cảnh kết (DSN-A11 ĐẠT). |
+| DSN-C06 | Khả năng đọc | Chữ trên màn hình bổ trợ lời, không chép nguyên lời | Nghiêm trọng | Claude | ✅ Đạt | Chữ chỉ là từ khoá, nhãn, số: 'ngủ thứ Năm, dậy thứ Bảy', 'xóa luôn thứ Sáu', 'Samoa, cuối năm 2011', 'Samoa: 186 nghìn dân', 'nửa đêm 29/12', 'nhảy sang 31/12', 'không có ngày 30/12', '29'/'31', 'đường đổi ngày quốc tế', 'sang phía tây: +1 ngày', 'Samoa ở phía Mỹ', 'Mỹ', 'Úc, New Zealand: lệch gần 1 ngày', 'mất 2 ngày làm việc mỗi tuần', 'New Zealand'/'Samoa', 'tự chọn sang phía tây', 'giờ vẫn liền, chỉ mất tên ngày', 'thứ Sáu', 'vẫn được trả lương', 'không có sinh nhật 30/12', 'Tokelau nhảy theo', 'Samoa không mất trắng', 'năm 1892', '4/7 hai lần liền', '119 năm sau: trả lại', '+1 ngày 1892'/'−1 ngày 2011', 'Philippines bỏ 31/12/1844', 'lịch là quy ước', 'bạn xóa ngày nào?', 'Cảm ơn bạn đã xem!'. Không dấu '~' (đã đổi '~186' thành '186'); ≤ 7 từ mỗi dòng; chữ hai dòng có ngắt dòng cố định; DSN-A07 đạt với ước tính. |
+| DSN-C07 | Khả thi | Mọi asset và chuyển động làm được bằng SVG/CSS/Canvas/Lottie | Nghiêm trọng | Claude | ✅ Đạt | Mọi asset đã vẽ (29 SVG + 5 PNG) và ghép đúng ô (/tmp/sx_ghep.png): lớp phủ phòng ngủ dùng chung HEAD_C và CAL của canh.py nên chữ Z bay cạnh đầu, tờ lịch phóng to đúng chỗ lịch tường, cây bút viết đúng lên lịch; pháo hoa quanh tháp đồng hồ; mọi lớp phủ bản đồ dùng chung viewBox 600×700 (Samoa (400, 380), Tokelau (395, 318), Philippines (186, 258)) và nhãn tên nước tính từ cùng toạ độ (hàm mp() trong sb.py); số 29/31 và 4/7 đặt giữa thân ô lịch. Chuyển động theo công thức bộ dựng: chấm sáng chạy dọc đường đổi ngày, mũi tên trượt, vòng sáng nhấp nháy, kim đồng hồ quay, pháo hoa nhấp nháy xen kẽ, đám đông nhún, thuyền dập dềnh, móc cẩu lên xuống, bóng bay, ngọn nến, cán cân nhún, tờ lịch cũ bay. |
+| DSN-C08 | Bản quyền | Không phỏng theo nhân vật, logo, tác phẩm có bản quyền | Chặn | Claude | ✅ Đạt | Mọi hình là thiết kế gốc: tháp đồng hồ, tàu container, thuyền buồm, cửa hàng vẽ chung chung không chữ, không logo; người hoạt hình chung chung; không chân dung Thủ tướng hay vua Samoa, không cờ; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh. |
+| DSN-C09 | Nhịp | Nhịp thị giác — có thay đổi có nghĩa mỗi khoảng 2–4 giây, không khung tĩnh > 5 giây | Nghiêm trọng | Claude | ✅ Đạt | Theo ước tính 100,4 s (4,47 âm tiết/giây), không khung nào dài quá 6 s mà không đổi: dài nhất S05-05 5,6 s (vòng Philippines vào 0,35, chữ 0,4), S03-05 5,2 s (sơ đồ lịch tuần vẽ ra, hai ô gạch nhấp nháy), S04-02 và S06-01 5,0 s (phong bì nhún, Khỉ vào 0,45; cây bút viết). Cứ 2–4 giây có thay đổi có nghĩa. |
+| DSN-C10 | Liên tục | Liên tục giữa các khung — cùng đối tượng dùng cùng asset, cùng vị trí logic, hướng chuyển động nhất quán | Nghiêm trọng | Claude | ✅ Đạt | Liên tục: phòng ngủ cùng bố cục ở đêm (S01-01) và sáng (S01-02, S06-01, S06-02) — mở đầu và kết thúc cùng căn phòng; bản đồ cùng toạ độ ở S01-03, S03-01→S03-03, S03-06, S04-04, S05-05 (đường cũ giữ nguyên qua các cut, rồi mờ đi khi đường mới vào); quảng trường S02-02 → S02-03 thêm pháo hoa. Chuyển cảnh: cut trong cùng cảnh, crossfade khi đổi ý. |
+| DSN-A11 | Thương hiệu | Linh vật phản ứng 2–3 lần ở điểm nhấn và có mặt ở cảnh kết; biểu cảm có trong bộ nhận diện | Nghiêm trọng | auto | ✅ Đạt | Khỉ phản ứng 3 lần (S02-04-a:ngac-nhien, S04-02-a:thich-lam, S06-02-a:vui-mung) và có mặt ở cảnh kết S06-03-a. |
+| DSN-A12 | Pháp lý | Màn kết có nhãn nội dung AI của kênh (đúng chữ, ≥ cỡ quy định, đúng vị trí kênh chọn, hiện ≥ 2 giây) | Chặn | auto | ✅ Đạt | Khung cuối S06-03-a/e5 có nhãn AI "Giọng đọc tạo bằng AI" 30 px, sát mép dưới (đáy 98.6% chiều cao), hiện khoảng 3.1 giây (ước; timeline kiểm lại bằng mốc thật). |

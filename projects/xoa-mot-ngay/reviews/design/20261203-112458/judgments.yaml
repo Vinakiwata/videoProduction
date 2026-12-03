@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 29 SVG thật + 5 PNG linh vật (/tmp/sx_ghep.png, _src/ve_hinh.py + canh.py) từng khung (26 khung), mỗi khung một điểm nhìn chính: ảnh bìa tờ lịch 30 bị gạch; bạn nhỏ ngủ (Z bay); bạn nhỏ thức dậy, lịch bị gạch; bản đồ có Samoa; đảo nhiệt đới; tháp đồng hồ và đám đông; pháo hoa; ba ô 29·trống·31 + Khỉ ngạc nhiên; đường đổi ngày được vẽ; mũi tên sang tây +1; Samoa cùng phía Mỹ; bến cảng container; hai lịch tuần lệch nhau; đường mới vòng qua Samoa; đồng hồ chạy với chữ ''thứ Sáu'' mờ đi; cửa hàng trao lương + Khỉ thích lắm; bàn sinh nhật; Tokelau; tờ lịch cũ bay; bến cảng xưa thuyền buồm; hai tờ 4/7; cán cân; Philippines; cây bút sửa lịch; bình luận + Khỉ vui; màn kết. Chuỗi bản đồ được xen cảnh bến cảng và sơ đồ lịch tuần (bài học video trước).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: 29 → 31/12/2011, Samoa đổi sang phía tây (Wikipedia SRC1); tháp đồng hồ ở Apia lúc nửa đêm, lệch gần trọn ngày với Úc và New Zealand (EarthSky SRC2); hai ngày làm việc không trùng (thứ Hai New Zealand khi Samoa còn Chủ nhật, thứ Sáu Samoa khi New Zealand đã thứ Bảy — đúng lời Thủ tướng SRC3 và AFP SRC11); trả lương (Al Jazeera SRC4); Tokelau ba đảo san hô ở phía bắc Samoa (timeanddate SRC5); 4/7/1892 hai lần (Britannica SRC6, Utrecht SRC7); Philippines (SRC8). Đường đổi ngày mới đi giữa Samoa và Samoa thuộc Mỹ. Bản đồ chỉ hình khối đất liền giản lược, không ranh giới, không cờ; không vẽ Thủ tướng hay nhà vua.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '10 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào phòng ngủ (S01-01); pop tờ lịch bị gạch (S01-02); pop pháo hoa (S02-03); pop Khỉ ngạc nhiên (S02-04); whoosh đường đổi ngày mới (S03-06); pop Khỉ thích lắm (S04-02); pop tờ 4/7 thứ hai (S05-03); pop Khỉ vui (S06-02); click nút THEO DÕI (S06-03). DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; người chỉ vẽ trong cảnh (bạn nhỏ trong phòng, đám đông 4 bạn trẻ, chủ quán và nhân viên, bạn nhỏ ở bàn sinh nhật) bằng figure() đẹp đã chỉnh (mắt có đốm sáng, má hồng, tóc có kiểu, viền da); 9 cảnh màu tự nhiên trong scene_colors; bản đồ, sơ đồ, lớp phủ, chữ, nút dùng màu nhận diện ≤ 4 màu mỗi hình; mọi chữ (số ngày, tên nước) là phần tử chữ thật trên tấm nền xanh đậm; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S02-04, thích lắm S04-02, vui S06-02) + ảnh bìa + logo cảnh kết (DSN-A11 ĐẠT).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, số: ''ngủ thứ Năm, dậy thứ Bảy'', ''xóa luôn thứ Sáu'', ''Samoa, cuối năm 2011'', ''Samoa: 186 nghìn dân'', ''nửa đêm 29/12'', ''nhảy sang 31/12'', ''không có ngày 30/12'', ''29''/''31'', ''đường đổi ngày quốc tế'', ''sang phía tây: +1 ngày'', ''Samoa ở phía Mỹ'', ''Mỹ'', ''Úc, New Zealand: lệch gần 1 ngày'', ''mất 2 ngày làm việc mỗi tuần'', ''New Zealand''/''Samoa'', ''tự chọn sang phía tây'', ''giờ vẫn liền, chỉ mất tên ngày'', ''thứ Sáu'', ''vẫn được trả lương'', ''không có sinh nhật 30/12'', ''Tokelau nhảy theo'', ''Samoa không mất trắng'', ''năm 1892'', ''4/7 hai lần liền'', ''119 năm sau: trả lại'', ''+1 ngày 1892''/''−1 ngày 2011'', ''Philippines bỏ 31/12/1844'', ''lịch là quy ước'', ''bạn xóa ngày nào?'', ''Cảm ơn bạn đã xem!''. Không dấu ''~'' (đã đổi ''~186'' thành ''186''); ≤ 7 từ mỗi dòng; chữ hai dòng có ngắt dòng cố định; DSN-A07 đạt với ước tính.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (29 SVG + 5 PNG) và ghép đúng ô (/tmp/sx_ghep.png): lớp phủ phòng ngủ dùng chung HEAD_C và CAL của canh.py nên chữ Z bay cạnh đầu, tờ lịch phóng to đúng chỗ lịch tường, cây bút viết đúng lên lịch; pháo hoa quanh tháp đồng hồ; mọi lớp phủ bản đồ dùng chung viewBox 600×700 (Samoa (400, 380), Tokelau (395, 318), Philippines (186, 258)) và nhãn tên nước tính từ cùng toạ độ (hàm mp() trong sb.py); số 29/31 và 4/7 đặt giữa thân ô lịch. Chuyển động theo công thức bộ dựng: chấm sáng chạy dọc đường đổi ngày, mũi tên trượt, vòng sáng nhấp nháy, kim đồng hồ quay, pháo hoa nhấp nháy xen kẽ, đám đông nhún, thuyền dập dềnh, móc cẩu lên xuống, bóng bay, ngọn nến, cán cân nhún, tờ lịch cũ bay.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: tháp đồng hồ, tàu container, thuyền buồm, cửa hàng vẽ chung chung không chữ, không logo; người hoạt hình chung chung; không chân dung Thủ tướng hay vua Samoa, không cờ; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 100,4 s (4,47 âm tiết/giây), không khung nào dài quá 6 s mà không đổi: dài nhất S05-05 5,6 s (vòng Philippines vào 0,35, chữ 0,4), S03-05 5,2 s (sơ đồ lịch tuần vẽ ra, hai ô gạch nhấp nháy), S04-02 và S06-01 5,0 s (phong bì nhún, Khỉ vào 0,45; cây bút viết). Cứ 2–4 giây có thay đổi có nghĩa.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: phòng ngủ cùng bố cục ở đêm (S01-01) và sáng (S01-02, S06-01, S06-02) — mở đầu và kết thúc cùng căn phòng; bản đồ cùng toạ độ ở S01-03, S03-01→S03-03, S03-06, S04-04, S05-05 (đường cũ giữ nguyên qua các cut, rồi mờ đi khi đường mới vào); quảng trường S02-02 → S02-03 thêm pháo hoa. Chuyển cảnh: cut trong cùng cảnh, crossfade khi đổi ý.'
+  fix: ''

@@ -1,0 +1,1542 @@
+meta:
+  title: Có nước từng xóa mất 1 ngày khỏi lịch
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật (kind scene) — phòng ngủ đêm và sáng có bạn nhỏ, đảo nhiệt đới có làng ven biển, quảng trường tháp đồng hồ ban đêm có mọi người đón giao thừa, bến cảng container, cửa hàng có người nhận lương, bữa sinh nhật, bến cảng xưa có thuyền buồm — bằng màu tự nhiên; người chỉ vẽ trong cảnh, kiểu hoạt hình dễ thương; không chân dung người thật, không cờ; bản đồ Thái Bình Dương giản lược (chỉ hình khối đất liền, không ranh giới) và các sơ đồ lịch, đồng hồ, cán cân dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; số ngày và tên nước là phần tử chữ thật (không vẽ chữ nhỏ trong hình); lớp phủ cảnh trùng toạ độ 540×960, lớp phủ bản đồ trùng ô bản đồ; mọi chữ trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: nền giấy kem; tờ lịch treo tường lớn (gáy xoắn, dải đầu cam) có ô số 30 bị gạch chéo cam đậm; bên cạnh tờ 29 và 31 nhỏ hơn bay lệch; dải trên
+    có chữ vẽ trong hình bằng Be Vietnam Pro 800 trong vùng an toàn: ''CÓ NƯỚC XÓA'' trắng, ''MẤT 1 NGÀY?'' vàng; số 29, 30, 31 vẽ to trên tờ lịch'
+  colors: &id001
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#5B7DB1'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-PHONG-NGU
+  kind: scene
+  description: 'Phòng ngủ ban đêm: tường xanh tối, cửa sổ có trăng sao, giường chăn xanh, đèn ngủ vàng; bạn nhỏ hoạt hình áo cam tóc hai búi ngồi tựa gối, mắt nhắm ngủ; lịch treo tường
+    bên phải (tờ trắng, dải đầu cam)'
+  colors: *id001
+- id: A-ZZZ
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ phòng ngủ: ba chữ Z trắng to nhỏ dần bay lên cạnh đầu bạn nhỏ'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-PHONG-SANG
+  kind: scene
+  description: 'Cùng phòng ngủ buổi sáng: tường xanh nhạt, cửa sổ trời xanh mặt trời, rèm vén; bạn nhỏ áo cam ngồi dậy mắt tròn ngạc nhiên; lịch treo tường bên phải cùng chỗ'
+  colors: *id001
+- id: A-LICH-GACH
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ phòng sáng: tờ lịch trên tường phóng to, giữa tờ có dấu gạch chéo cam đậm nhấp nháy; một tờ lịch nhỏ bay ra khỏi cửa sổ'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-BUT-VIET
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ phòng sáng: bạn nhỏ cầm cây bút vàng to đang viết lên tờ lịch, vài vệt sửa cam và ngôi sao lấp lánh'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#5E270E'
+- id: A-BAN-DO
+  kind: diagram
+  description: 'Sơ đồ bản đồ Thái Bình Dương giản lược (viewBox 600×700) trên nền xanh đậm: khối đất châu Á góc trên trái, quần đảo Philippines nhỏ ngay dưới, châu Úc góc dưới trái,
+    New Zealand hai đảo dài phía dưới giữa, châu Mỹ mép phải trên; Samoa là chấm vàng giữa biển (400, 380), Samoa thuộc Mỹ chấm trắng nhỏ ngay phía đông (432, 388), Tokelau ba chấm nhỏ
+    phía bắc (392, 322); đất liền trắng mờ, không ranh giới, không chữ'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#0078E0'
+- id: A-DUONG-CU
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: đường đổi ngày nét đứt vàng chạy dọc từ trên xuống giữa biển, uốn cong sang trái quanh Samoa (Samoa ở phía đông đường), có chấm sáng chạy dọc'
+  colors:
+  - '#FFC907'
+- id: A-MUI-TEN-TAY
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: mũi tên cam to đi từ phía đông qua đường đổi ngày sang phía tây, nhấp nhô; dấu cộng trong vòng tròn vàng'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SAMOA-DONG
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: vòng sáng vàng quanh Samoa và một dải mờ trắng nối sang châu Mỹ (cùng ngày với nước Mỹ), nhấp nháy'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-UC-NZ
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: Úc và New Zealand tô cam mờ nhấp nháy; mũi tên hai chiều trắng giữa Samoa và New Zealand cắt qua đường đổi ngày'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-DUONG-MOI
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: đường đổi ngày mới nét liền vàng uốn sang phải vòng qua phía đông Samoa (giữa Samoa và Samoa thuộc Mỹ); Samoa nhảy sang phía tây, vòng sáng nhấp
+    nháy'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TOKELAU
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: vòng sáng cam quanh ba chấm Tokelau, mũi tên nhỏ cùng hướng với Samoa'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-PHILIPPINES
+  kind: diagram
+  description: 'Lớp phủ trùng ô bản đồ: vòng sáng cam quanh quần đảo Philippines, tờ lịch nhỏ bị gạch chéo bên cạnh'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#FFC907'
+- id: A-DAO-SAMOA
+  kind: scene
+  description: 'Quốc đảo nhiệt đới ban ngày: biển xanh, núi lửa phủ rừng xanh, bờ cát, hàng dừa, những ngôi nhà mái lá tròn không vách kiểu đảo Thái Bình Dương, thuyền độc mộc trên mặt
+    nước'
+  colors: *id001
+- id: A-THAP-DONG-HO
+  kind: scene
+  description: 'Quảng trường thủ đô ban đêm: tháp đồng hồ trắng có mái nhọn và mặt đồng hồ sáng, cây dừa hai bên, đám đông bạn trẻ hoạt hình (4 người áo nhiều màu) quay lên nhìn tháp,
+    có người giơ tay reo'
+  colors: *id001
+- id: A-PHAO-HOA
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ quảng trường: các chùm pháo hoa vàng, cam, trắng nổ trên trời quanh tháp đồng hồ, nhấp nháy'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-BA-O
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ba ô lịch lớn xếp ngang (dải đầu cam, thân trắng); ô giữa chỉ còn viền nét đứt cam, rỗng, có dấu gạch chéo nhấp nháy; mũi tên vàng cong nhảy
+    từ ô trái sang ô phải qua đầu ô giữa; số ngày là chữ thật đặt lên ô'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-BEN-CANG
+  kind: scene
+  description: 'Bến cảng hiện đại ban ngày: tàu hàng lớn chở container nhiều màu, cần cẩu, chồng container trên bến, biển xanh, trời có mây; không chữ, không logo'
+  colors: *id001
+- id: A-LICH-TUAN
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai dải 7 ô ngày; dải trên (New Zealand) và dải dưới (Samoa) lệch nhau một ô; ngày làm việc tô vàng, cuối tuần viền trắng; hai ô không trùng
+    (thứ Hai bên New Zealand khi Samoa còn Chủ nhật, thứ Sáu Samoa khi New Zealand đã thứ Bảy) gạch cam nhấp nháy; vạch nối các ô trùng'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-DONG-HO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đồng hồ treo tường tròn lớn trắng viền vàng, kim giờ, kim phút và kim giây cam quay liên tục; mũi tên tròn quanh mặt đồng hồ (thời gian vẫn
+    chạy)'
+  colors:
+  - '#FFFFFF'
+  - '#FFC907'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-CUA-HANG
+  kind: scene
+  description: 'Cửa hàng tạp hoá nhỏ ở đảo: kệ hàng nhiều màu, quầy gỗ, quạt trần; chủ quán hoạt hình tóc ngắn áo xanh đưa phong bì lương cho cô nhân viên áo cam đang mỉm cười'
+  colors: *id001
+- id: A-SINH-NHAT
+  kind: scene
+  description: 'Phòng khách buổi tối ấm áp: bàn có bánh sinh nhật nhiều tầng với nến số 30 đã cháy dở, bóng bay, dây cờ tam giác; bạn nhỏ áo xanh lá ngồi chống cằm, mặt bối rối; lịch
+    tường bên cạnh'
+  colors: *id001
+- id: A-TO-LICH-CU
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tờ lịch cũ ố vàng, mép cong, bay chéo lên với vệt gió trắng, lắc nhẹ'
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-BEN-CANG-XUA
+  kind: scene
+  description: 'Bến cảng gỗ thế kỷ 19 ở đảo nhiệt đới: thuyền buồm hai cột căng buồm trắng, cầu tàu gỗ, thùng gỗ và bao hàng chất đống, hàng dừa, núi xanh phía sau, hoàng hôn cam; không
+    vẽ người, không cờ'
+  colors: *id001
+- id: A-HAI-TO-47
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai tờ lịch giống hệt đặt cạnh nhau (dải đầu cam, thân trắng), dấu bằng vàng ở giữa nhấp nháy, ngôi sao lấp lánh; ngày là chữ thật đặt lên
+    tờ'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-CAN
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): cán cân vàng hai đĩa cân bằng; đĩa trái có khối cam ''thêm một ngày'', đĩa phải có khối trắng viền nét đứt ''bớt một ngày''; dấu tích xanh
+    lá trên đỉnh nhấp nháy; nhãn là chữ thật dưới đĩa'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+  - '#FFFFFF'
+  - '#669F2D'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — ngày 30/12 không tồn tại
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — vẫn được trả lương
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: có nước xóa mất 1 ngày?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 7
+      y: 66
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ trong vùng an toàn; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: Đi ngủ tối thứ Năm, thức dậy đã là thứ Bảy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-NGU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-ZZZ
+    box: &id002
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    text: 'ngủ thứ Năm,
+
+      dậy thứ Bảy'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id006
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Cả đất nước xóa ngày thứ Sáu khỏi lịch
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-LICH-GACH
+    box: *id002
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: xóa luôn thứ Sáu
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Chuyện có thật ở Samoa cuối năm 2011
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: Samoa, cuối năm 2011
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-BAN-DO
+    box: &id004
+      x: 7
+      y: 20
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45.7
+      y: 50.3
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Samoa là quốc đảo nhỏ giữa Nam Thái Bình Dương
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAO-SAMOA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'Samoa: 186 nghìn dân'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Nửa đêm 29/12, mọi người tụ quanh tháp đồng hồ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THAP-DONG-HO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: nửa đêm 29/12
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Mười hai giờ, lịch nhảy sang 31/12
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-THAP-DONG-HO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-PHAO-HOA
+    box: *id002
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: nhảy sang 31/12
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Thứ Sáu 30/12/2011 chưa từng tồn tại ở Samoa
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: không có ngày 30/12
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    asset: A-BA-O
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e4
+    text: '29'
+    style: label
+    font_px: 96
+    color: '#FFFFFF'
+    box:
+      x: 9.9
+      y: 44.2
+      w: 22
+      h: 7.8
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e5
+    text: '31'
+    style: label
+    font_px: 96
+    color: '#FFFFFF'
+    box:
+      x: 58.1
+      y: 44.2
+      w: 22
+      h: 7.8
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e6
+    asset: A-KHI-NGAC-NHIEN
+    box: &id007
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e6
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1). Ô 30 để trống — không đặt số.
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Vì đường đổi ngày quốc tế giữa Thái Bình Dương
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BAN-DO
+    box: &id005
+      x: 7
+      y: 24
+      w: 76
+      h: 49.88
+  - id: e3
+    asset: A-DUONG-CU
+    box: *id005
+    enter:
+      anim: wipe
+      at: 0.35
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    text: 'đường đổi ngày
+
+      quốc tế'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e5
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45.7
+      y: 54.3
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Đi qua đường về phía tây, lịch cộng thêm một ngày
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BAN-DO
+    box: *id005
+  - id: e6
+    asset: A-DUONG-CU
+    box: *id005
+  - id: e3
+    asset: A-MUI-TEN-TAY
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: 'sang phía tây:
+
+      +1 ngày'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45.7
+      y: 54.3
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Samoa ở phía đông đường, cùng ngày với Mỹ
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BAN-DO
+    box: *id005
+  - id: e6
+    asset: A-DUONG-CU
+    box: *id005
+  - id: e3
+    asset: A-SAMOA-DONG
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e4
+    text: Samoa ở phía Mỹ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45.7
+      y: 54.3
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    text: Mỹ
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 70.0
+      y: 41.5
+      w: 12
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Bạn làm ăn lớn nhất là Úc và New Zealand, lệch gần một ngày
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BEN-CANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'Úc, New Zealand:
+
+      lệch gần 1 ngày'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  notes: Xen cảnh bến cảng (buôn bán) giữa chuỗi bản đồ.
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: Lịch tuần lệch nhau, mất 2 ngày làm việc chung mỗi tuần
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'mất 2 ngày
+
+      làm việc mỗi tuần'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-LICH-TUAN
+    box: *id004
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.6
+      ease: ease_out
+  - id: e4
+    text: New Zealand
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 9
+      y: 26
+      w: 40
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e5
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 9
+      y: 42
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S03-06-a
+  segment: S03-06
+  span:
+  - 0
+  - 1
+  purpose: Đường không do hiệp ước cố định; Samoa tự chọn sang phía tây
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BAN-DO
+    box: *id005
+  - id: e6
+    asset: A-DUONG-CU
+    box: *id005
+    exit:
+      anim: fade
+      at: 0.55
+      dur_s: 0.5
+      ease: ease_in
+  - id: e3
+    asset: A-DUONG-MOI
+    box: *id005
+    enter:
+      anim: wipe
+      at: 0.55
+      dur_s: 0.7
+      ease: ease_out
+  - id: e4
+    text: 'tự chọn
+
+      sang phía tây'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e5
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45.7
+      y: 54.3
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e3
+    event: enter
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Đồng hồ chạy liền, chỉ tên thứ Sáu bị bỏ qua
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'giờ vẫn liền,
+
+      chỉ mất tên ngày'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-DONG-HO
+    box: *id005
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: thứ Sáu
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 30
+      y: 66
+      w: 30
+      h: 5.4
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+    exit:
+      anim: fade
+      at: 0.6
+      dur_s: 0.4
+      ease: ease_in
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Vẫn được trả lương cho ngày không tồn tại
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-HANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: vẫn được trả lương
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e3
+    asset: A-KHI-THICH-LAM
+    box:
+      x: 58
+      y: 21
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+  notes: Khỉ thích lắm (phản ứng 2).
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Ai sinh 30/12 năm ấy không có đúng ngày sinh nhật
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SINH-NHAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'không có sinh nhật
+
+      30/12'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Tokelau bên cạnh cũng nhảy theo
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BAN-DO
+    box: *id004
+  - id: e3
+    asset: A-TOKELAU
+    box: *id004
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: Tokelau nhảy theo
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: Samoa
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 45.7
+      y: 50.3
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    text: Tokelau
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 44.7
+      y: 34.9
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Samoa không hề mất trắng ngày ấy
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'Samoa
+
+      không mất trắng'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-TO-LICH-CU
+    box: *id005
+    enter:
+      anim: slide_up
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Năm 1892, thương nhân Mỹ thuyết phục chuyển sang phía Mỹ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BEN-CANG-XUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: năm 1892
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Samoa sống ngày 4/7 hai lần liền
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 4/7 hai lần liền
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-TO-47
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    text: 4/7
+    style: label
+    font_px: 96
+    color: '#FFFFFF'
+    box:
+      x: 13.0
+      y: 45.3
+      w: 26
+      h: 7.8
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  - id: e5
+    text: 4/7
+    style: label
+    font_px: 96
+    color: '#FFFFFF'
+    box:
+      x: 51.0
+      y: 45.3
+      w: 26
+      h: 7.8
+    enter:
+      anim: fade
+      at: 0.6
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e5
+    event: enter
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 119 năm sau, Samoa trả lại ngày đã có thêm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '119 năm sau: trả lại'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e2
+    asset: A-CAN
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: '+1 ngày
+
+      1892'
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 12
+      y: 53
+      w: 28
+      h: 7.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e5
+    text: '−1 ngày
+
+      2011'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 50
+      y: 53
+      w: 28
+      h: 7.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: Philippines cũng từng bỏ ngày 31/12/1844
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BAN-DO
+    box: *id005
+  - id: e3
+    asset: A-PHILIPPINES
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: 'Philippines
+
+      bỏ 31/12/1844'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id006
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  - id: e5
+    text: Philippines
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 15.6
+      y: 45.0
+      w: 30
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Lịch là quy ước con người đặt ra
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-BUT-VIET
+    box: *id002
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: lịch là quy ước
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Nếu được xóa một ngày, bạn chọn ngày nào? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: bạn xóa ngày nào?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 22
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id007
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
