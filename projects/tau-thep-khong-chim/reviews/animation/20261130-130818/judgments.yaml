@@ -1,0 +1,36 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 35 asset ở 63 chỗ (24 khung). assets.yaml đủ 35 mục, hiệu tập hợp mã bằng rỗng: 30 SVG vẽ bằng _src/ve_hinh.py và canh.py, 5 PNG linh vật chép từ kênh (thắc mắc, ngạc nhiên, thích lắm, vui, logo). 21 asset có chuyển động theo lớp: biển (mây trôi, sóng, vệt nắng), mặt cắt dưới nước (bọt, tia sáng, gợn mặt nước), cửa sông (sóng), cốc nước (bọt), tàu hàng và thân tàu (dập dềnh), lưới máy bay (vệt sáng), dấu hỏi, ổ khoá, khoang không khí lấp lánh, khoang ngập và bọt, mũi tên dạt nước, lực đẩy và hai lực nhấp nháy, đĩa cân, sóng khối nước, lưới bể bơi, mép nước vạch tải trọng, tàu chúi (bọt khí ở mũi dập dềnh — thay dải nước mờ chữ nhật trông như khối lạ khi xem tờ khung 07), chậu nước, tim bình luận.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (35 hình, hai nền nâu và xanh) và ghép thử cả 24 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png).
+
+    - Ảnh bìa: dải xanh đậm viền vàng chữ ''TÀU 200.000 TẤN / SAO KHÔNG / CHÌM?!'', tàu hàng nổi trên mặt biển, cây đinh chìm dưới nước có bọt và mũi tên vàng; Khỉ và logo đặt chỗ trống.
+
+    - Tàu hàng: thân xanh đậm, cabin trắng, chồng container cam/vàng, đường nước khớp mặt biển 56 % của A-BIEN và A-CUA-SONG.
+
+    - Mặt cắt ngang thân tàu: đường nước nét đứt trùng mặt nước 34 % của A-BIEN-MAT-CAT; mũi tên dạt nước nằm đúng hai mạn (mạn ở x 190/590 trong viewBox 780×200 — mô tả storyboard ghi 160/620 là ước lượng ban đầu, hình đã tính lại từ toạ độ thân tàu); mũi tên lực đẩy chạm sát đáy; hai lực dài bằng nhau.
+
+    - Mặt cắt dọc (bí ẩn/khoang/ngập) cùng dáng, đường nước trùng mặt nước của cảnh. Mép nước A-MUC-NUOC dừng đúng vạch giữa vòng tròn tải trọng.
+
+    - Tàu 16 khoang: 4 khoang mũi xanh vẫn ngang; bản chúi 5 khoang ngập, có tảng băng.
+
+    - Chậu nước, viên giấy bạc, thuyền và ba đồng xu nằm đúng mặt nước và đáy chậu.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: '8 lượt vào của asset không ghi ease (fade nền cốc, cảnh, khoang ngập…); motion_defaults (chép từ hồ sơ đã duyệt của kênh, may-bay-400-tan) phủ hết: fade ease_out, pop back_out, drop ease_in, scale_in/slide ease_out; vòng bob/pulse/shimmer sine_in_out. Không có chuyển động tuyến tính cứng.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: đinh rơi chìm; tàu trượt vào rồi dập dềnh (nổi); lưới máy bay bật (quy mô); dấu hỏi lắc trong thân tàu (bí mật); ổ khoá lắc (lời hứa); tàu hạ xuống, mũi tên dạt nước; lực đẩy mọc từ dưới lên; cân bật, đĩa dập dềnh; tàu hạ chậm cùng lực đẩy lớn dần → hai lực bằng nhau; khối nước + số bật; lưới bể bơi; khối thép rơi xuống đáy cạnh tàu nổi (hình dạng quyết định); khoang không khí lấp lánh (đáp án); nước dâng tới vạch tải trọng; tàu vào cửa sông; nước tràn khoang mũi, bọt thoát; tàu ngang chuyển sang chúi; giấy bạc chìm → thuyền nổi, đồng xu rơi vào; bình luận nảy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient (nước sâu dần bằng các mảng phẳng chồng nhau), nét tròn ở mũi tên, dấu hỏi, ổ khoá, rong biển. Bóng đổ nhẹ #0B3D91 25% cho cốc, tàu hàng, mặt cắt dọc, cân, khối nước, tàu khoá, chậu, bình luận. Hình lặp lại dùng chung hàm: ship_side() cho tàu hàng ở ảnh bìa và A-TAU-HANG; section() cho ba mặt cắt dọc; liner() cho hai trạng thái tàu 16 khoang; arrow_v()/arrow_h() cho mọi mũi tên; cloud(), ripples() cho mọi cảnh. Icon/sơ đồ ≤ 4 màu nhận diện; cảnh ≤ 16 màu (ANI-A03 đạt).'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 30 SVG vector thuần (ANI-A02 đạt), mỗi file cắt theo viewBox để lớp chuyển động không tràn ô. Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt). Script đặt sys.dont_write_bytecode, không có __pycache__ trong 06_animation.
+  fix: ''

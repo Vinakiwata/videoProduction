@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 198 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/th_big.png): ''GIỌNG GHI ÂM'' vàng to, ''SAO LẠ THẾ?'' trắng trên dải xanh đậm viền vàng vẫn đọc rõ; bạn nhỏ ngạc nhiên cầm điện thoại có sóng âm nhọn, Khỉ thắc mắc và logo — hiểu ngay chủ đề. Không ảnh thật, không logo hãng.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Vì sao giọng bạn nghe qua ghi âm lại lạ thế? 🎙️' dài 47 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng ý câu trên ảnh bìa; có từ khoá người ta gõ ('giọng', 'ghi âm', 'lạ'). Video trả lời đủ (hai con đường, bịt tai, cơ nhỏ nhất, vì bất ngờ) — không giật tít.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (4.495 ký tự cả tiêu đề, nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng đúng câu móc của video, rồi tóm tắt đúng thứ tự các ý trong video với đúng con số (tới 20 đề xi ben, khoảng 20 đề xi ben, năm 2013, 80 người, năm 1966) và cú lật ''điện thoại không ghi sai'' → câu hỏi bình luận → lời kêu gọi giống trong video; không nêu tên người dẫn chương trình hay điều video không nói. Không câu lặp, chính tả đúng; 13 nguồn rút gọn không trùng tên. TikTok/Reels: 1 câu móc + emoji vừa phải; ''thử bịt hai tai'' và ''cơ tí hon trong tai'' đều có trong video. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về âm thanh và giọng nói; điện thoại, micro, tai nghe vẽ chung chung không hãng; không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn.'
+  fix: ''

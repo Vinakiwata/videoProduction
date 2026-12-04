@@ -1,0 +1,73 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Nghiêm trọng] Mỗi khung có một điểm nhìn chính rõ ràng
+#   Xem ảnh phác thảo từng khung (02_design/frames/*.png, điểm nhìn chính có viền vàng và dấu ★).
+#   Người xem phải biết nhìn vào đâu trong 0,5 giây: focal lớn nhất, hoặc tương phản nhất, hoặc chuyển động.
+#   Khung có hơn 2 thứ cùng tranh sự chú ý là TRƯỢT. Ghi mã khung.
+DSN-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Hình minh hoạ đúng nghĩa lời đọc, không gây hiểu sai
+#   Đặt lời đọc của từng đoạn (ghi dưới mỗi ô trong storyboard.png) cạnh hình. Hình phải đúng về khoa học/sự thật
+#   (tỉ lệ, hướng, thứ tự nhân quả), và xuất hiện đúng lúc lời nói tới nó (enter.at). Hình nói khác lời là TRƯỢT.
+DSN-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Điểm rơi và tiếng động đặt đúng khoảnh khắc có nghĩa
+#   Mỗi SFX gắn với một hành động trên hình và một ý trong lời. Không dùng SFX trang trí vô nghĩa, không SFX đè lên từ khoá đang được nói.
+DSN-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Phong cách hình đúng brand.style
+#   Màu đã đo tự động. Ở đây xét mô tả asset và bố cục có theo đúng style trong brief không (ví dụ flat, nét tròn, ≤ 4 màu mỗi khung).
+DSN-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Chữ trên màn hình bổ trợ lời, không chép nguyên lời
+#   Chữ chỉ là từ khoá hoặc nhãn. Chữ chép lại cả câu lời đọc là TRƯỢT, vì người xem phải vừa đọc vừa nghe cùng một thứ.
+DSN-C06:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Mọi asset và chuyển động làm được bằng SVG/CSS/Canvas/Lottie
+#   Đọc mô tả từng asset. Không yêu cầu 3D, ảnh chụp, video quay thật. Hiệu ứng phức tạp (morph, draw) phải có mô tả đủ để dựng.
+#   Ghi asset nào khó hoặc mơ hồ.
+DSN-C07:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Không phỏng theo nhân vật, logo, tác phẩm có bản quyền
+#   Mọi nhân vật, biểu tượng là thiết kế gốc. Nút đăng ký, chuông… phải tự thiết kế, không dùng logo YouTube.
+DSN-C08:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Nhịp thị giác — có thay đổi có nghĩa mỗi khoảng 2–4 giây, không khung tĩnh > 5 giây
+#   Dựa vào thời lượng ghi dưới mỗi ô và các mốc enter/loop/camera. Một khung dài hơn 5 giây thì phải có
+#   chuyển động mới, phần tử mới hoặc camera di chuyển bên trong. Ghi khung "chết".
+DSN-C09:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Liên tục giữa các khung — cùng đối tượng dùng cùng asset, cùng vị trí logic, hướng chuyển động nhất quán
+#   Xem các khung liền nhau. Một đối tượng xuyên suốt (ví dụ dòng sông) không đổi asset hay nhảy vị trí vô lý.
+#   Dòng chảy thời gian và nhân quả đi một hướng (ví dụ trái → phải). Cắt (cut) giữa hai khung giống hệt nhau mà không có lý do là TRƯỢT.
+DSN-C10:
+  verdict: ""
+  evidence: ""
+  fix: ""

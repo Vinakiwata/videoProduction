@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 12 khung từ MP4 ở 0,5 / 6 / 11 / 26 / 34 / 44 / 47 / 53 / 62 / 75 / 92 / 96 s (/tmp/br_all.png) và so với contact.png của 07 (116 khung mốc): khớp từng khung — ảnh bìa chữ vẽ sẵn, Sao Hỏa có vệt tốc độ và bia ngắm, tên lửa, Khỉ thắc mắc, logo; Sao Hỏa lướt ngang trước Trái Đất + đồng hồ ''chưa đầy 9 phút''; hố + tàu tự hành + Khỉ ngạc nhiên ''làm sao bắn trúng?''; xe khách hai bạn nhỏ với quả bóng giữa, cây ngoài cửa; nửa elip có chấm tàu ''chỉ cần đẩy thêm''; chỗ hẹn có bia và Sao Hỏa chạy tới; sân bóng chuyền vào dấu X; đường thẳng gạch + nửa elip; ''472 triệu km''; ăng ten có sóng; vùng hạ cánh + Khỉ thích lắm; ''Sao Hỏa đuổi kịp tàu!''. RND-A06 (PSNR độ sáng ≥ 40 dB ở mọi khung mốc) và RND-A04 (không đứng hình > 4 s) đạt ngay lần render đầu.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3342 khung (111,4 s) = timeline (RND-A05), bitrate trung bình 0,72 Mb/s (render lại sau khi tăng chuyển động ở ba khung). Soi vùng cắt cỡ thật 700×700 ở xe khách (26 s, /tmp/br_crop.png — cây ngoài cửa đang trôi, mặt hai bạn nhỏ): viền mắt, đốm sáng, má hồng sắc; cây trôi không vỡ khối; cảnh sao (hệ Mặt Trời) chấm nhỏ còn rõ, không nhoè.'
+  fix: ''

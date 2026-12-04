@@ -1,0 +1,9 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 ở 0,5 / 3,2 / 10 / 16 / 23,3 / 33,3 / 41,7 / 46,7 / 60 / 71,7 / 76,7 / 86,7 / 93,3 / 96,7 / 100 / 104 s (/tmp/ms_rnd.png) và so với contact.png của 07 (123 khung mốc): khớp từng khung — ảnh bìa nửa màu nửa xám, chữ vẽ sẵn, Khỉ thắc mắc, logo; lời hứa; mũi tên chỉ chấm; phép thử với kim viền xanh đậm quanh chấm và chữ ''20 giây'' / ''10 giây''; ''chớp mắt!''; nhãn ''hình không đổi 1 điểm ảnh'' + Khỉ ngạc nhiên; bạn nhỏ cầm điện thoại; mẩu giấy; cạnh sắc; sắc / mờ (tế bào ô dưới chỉ loé yếu); thấu kính; màu quay lại; bãi biển + Khỉ thích lắm; bình luận + Khỉ vui; màn kết có nhãn AI. Chữ hai dòng ngắt đúng chỗ cố định. RND-A06 (PSNR độ sáng ≥ 40 dB) và RND-A04 đạt. Hai lần render trước bị RND-A04 chặn ở phép thử (đứng hình 10 s rồi 4,9 s vì kim trắng quá nhỏ, quá nhạt trên nền kem); đã đổi kim viền xanh đậm bán kính 92 và đo bằng render thử trước khi render lại. Render lần 4 sau khi chủ dự án báo cánh tay phi thực tế: cánh tay vẽ lại (xem khung 61 s, /tmp/ms_arm.png
+    — cẳng tay thon về cổ tay, mu bàn tay, ngón cái, bốn ngón khác độ dài) và thêm mẩu giấy nhấp nhẹ. freezedetect −60 dB: đoạn tĩnh dài nhất 3,23 s (bản xám 36,3 s); đoạn cánh tay không còn đứng hình; trong phép thử không đoạn nào ≥ 2 s.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3164 khung (105,47 s) = timeline (RND-A05), bitrate trung bình 0,61 Mb/s. Soi vùng cắt cỡ thật 700×700 quanh chấm nhìn ở 16 s (/tmp/ms_crop.png — hình thử dải chuyển màu + kim quay): dải chuyển màu trời–biển mịn, không thấy bậc màu hay vỡ khối; kim và quạt mờ nét sạch, chấm nhìn tròn đều.'
+  fix: ''

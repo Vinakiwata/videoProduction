@@ -1,0 +1,179 @@
+meta:
+  title: Đạp xe 20 phút, não bạn bật 'chế độ học' 🧠🚴
+  language: vi
+  target_duration_s: 55
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 55 giây, người xem giải thích lại được vì sao vận động như đạp xe khoảng 20 phút có thể giúp học tốt hơn: máu lên não nhiều hơn và cơ thể tiết BDNF (như phân bón cho kết nối thần kinh); dẫn được 3 thí nghiệm (20 phút đi bộ nhanh giúp trẻ tập trung và đọc hiểu tốt hơn; học từ vựng nhanh hơn 20% sau chạy nước rút; vận động 4 tiếng sau khi học giúp nhớ lâu hơn); áp dụng được công thức đạp xe vừa sức 20 phút rồi học — và bình luận ''20 phút'' nếu sẽ thử, bấm Theo dõi.'
+  pronunciation:
+    BDNF: bê đê en ép
+sources:
+- id: SRC1
+  title: Neuroscience - The effect of acute treadmill walking on cognitive control and academic achievement in preadolescent children (Hillman et al. 2009)
+  url: https://pubmed.ncbi.nlm.nih.gov/19356688/
+  accessed: '2026-12-04'
+  note: '20 children ~9.5 years; 20 minutes treadmill walking at 60% of estimated maximum heart rate vs rest; after walking: better accuracy on attention (flanker) task, larger P3 brain response, better academic test performance, largest effect in reading comprehension (University of Illinois news release)'
+- id: SRC2
+  title: Neurobiology of Learning and Memory - High impact running improves learning (Winter et al. 2007)
+  url: https://cris.uni-muenster.de/portal/en/publication/21610319
+  accessed: '2026-12-04'
+  note: 27 healthy adults; vocabulary learning was 20 percent faster after intense anaerobic sprints than after low-impact running or rest; strongest increases in BDNF and catecholamines
+- id: SRC3
+  title: Current Biology - Physical exercise performed four hours after learning improves memory retention (van Dongen et al. 2016)
+  url: https://pubmed.ncbi.nlm.nih.gov/27321998/
+  accessed: '2026-12-04'
+  note: 72 participants; 35 minutes interval training on an exercise bike; exercise 4 hours, but not immediately, after learning improved retention of picture-location associations tested 48 hours later, compared with no-exercise group
+- id: SRC4
+  title: Frontiers in Aging Neuroscience - Acute cardiovascular exercise, memory and neurotrophic factors (Kuhne et al. 2021)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8630591
+  accessed: '2026-12-04'
+  note: cycling bout vs stretching after vocabulary learning; cycling increased BDNF; BDNF increase and memory tended to be positively related in the cycling group
+- id: SRC5
+  title: 'American University - To the Point: How exactly does exercise affect our brain function?'
+  url: https://american.edu/cas/news/To-the-Point-Exercise-Brain-Function.cfm
+  accessed: '2026-12-04'
+  note: exercise increases proteins that help brain cells, notably BDNF, which acts like a fertilizer; exercise helps build blood vessels so the brain gets oxygen and nutrients; exercise creates connections between brain cells
+- id: SRC6
+  title: Frontiers in Molecular Neuroscience - Molecular mechanisms underlying physical exercise-induced brain BDNF overproduction (2023)
+  url: https://frontiersin.org/articles/10.3389/fnmol.2023.1275924/full
+  accessed: '2026-12-04'
+  note: consensus that BDNF is the crucial molecule for positive exercise effects on the brain; mechanisms include elevation of cerebral blood flow during exercise
+- id: SRC7
+  title: Medicine & Science in Sports & Exercise - The effect of acute exercise on serum BDNF levels and cognitive function (Ferris et al. 2007)
+  url: https://pubmed.ncbi.nlm.nih.gov/17414812/
+  accessed: '2026-12-04'
+  note: '30-minute rides: no significant BDNF change at low intensity (20% below ventilatory threshold); BDNF response related to intensity — supports advice to ride at a moderate, somewhat hard effort rather than very easy'
+scenes:
+- id: S01
+  title: Móc
+  purpose: 'Ngay giây đầu: lời hứa cụ thể — 20 phút đạp xe có thể giúp học nhanh hơn — và đây là điều khoa học đo được'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Hai mươi phút đạp xe có thể giúp bạn học nhanh hơn.
+    visual: 'Khung 0: bạn nhỏ đang đạp xe trong công viên, bánh xe quay, cây lướt qua; bộ não sáng lên phía trên; chữ móc hiện sẵn'
+    on_screen_text: 'đạp xe 20 phút: não bật chế độ học'
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.7
+  - id: S01-02
+    kind: voice
+    text: 'Không phải mẹo truyền miệng: các nhà khoa học đã đo được điều này.'
+    visual: Bộ não có công tắc gạt sang BẬT, tia sáng; đồng hồ bấm giờ 20 phút
+    on_screen_text: khoa học đo được
+    source_ids:
+    - SRC1
+    - SRC2
+    - SRC3
+    est_duration_s: 3.1
+- id: S02
+  title: Chuyện gì xảy ra trong não
+  purpose: Đạp xe đưa nhiều máu và ô xy lên não; cơ thể tiết BDNF như phân bón giúp kết nối thần kinh mới mọc ra
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Khi bạn đạp xe, tim đập nhanh hơn, đưa nhiều máu và ô xy lên não hơn.
+    visual: Trái tim đập, dòng chấm máu chạy theo mạch lên bộ não
+    on_screen_text: máu và ô xy lên não
+    source_ids:
+    - SRC5
+    - SRC6
+    est_duration_s: 3.8
+  - id: S02-02
+    kind: voice
+    text: Cơ thể còn tiết ra BDNF, một chất được ví như phân bón cho tế bào não.
+    visual: Hai tế bào thần kinh; giọt phân bón vàng rơi xuống
+    on_screen_text: 'BDNF: phân bón cho não'
+    source_ids:
+    - SRC4
+    - SRC5
+    - SRC6
+    est_duration_s: 3.8
+  - id: S02-03
+    kind: voice
+    text: Nó giúp các kết nối thần kinh mới mọc ra, đúng thứ não cần để ghi nhớ.
+    visual: Nhánh mới mọc nối hai tế bào, chỗ nối loé sáng
+    on_screen_text: kết nối mới để ghi nhớ
+    source_ids:
+    - SRC5
+    - SRC6
+    est_duration_s: 3.8
+- id: S03
+  title: Ba thí nghiệm
+  purpose: 'Bằng chứng: 20 phút đi bộ nhanh giúp trẻ tập trung, đọc hiểu tốt hơn; từ vựng nhanh hơn 20% sau chạy nước rút; đạp xe 4 tiếng sau khi học giúp nhớ lâu hơn'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Một thí nghiệm cho trẻ em đi bộ nhanh hai mươi phút. Sau đó các em tập trung tốt hơn và làm bài đọc hiểu tốt hơn.
+    visual: Đồng hồ 20 phút; cột 'nghỉ' và cột 'đi bộ 20 phút' — cột sau cao hơn, quyển sách
+    on_screen_text: '20 phút đi bộ: đọc hiểu tốt hơn'
+    source_ids:
+    - SRC1
+    est_duration_s: 6.0
+  - id: S03-02
+    kind: voice
+    text: 'Một thí nghiệm khác: sau vài lần chạy nước rút, người lớn học từ mới nhanh hơn hai mươi phần trăm.'
+    visual: 'Hai thanh tiến độ học từ vựng: ''nghỉ'' và ''chạy nước rút'' — thanh sau về đích sớm hơn, nhãn nhanh hơn 20%'
+    on_screen_text: học từ mới nhanh hơn 20%
+    source_ids:
+    - SRC2
+    est_duration_s: 4.7
+  - id: S03-03
+    kind: voice
+    text: 'Bất ngờ nhất: đạp xe bốn tiếng sau khi học lại giúp nhớ bài lâu hơn là đạp ngay sau đó.'
+    visual: 'Dòng thời gian: quyển sách → đồng hồ 4 tiếng → xe đạp → bộ não giữ bài có dấu tích; dòng đạp ngay sau học mờ hơn; Khỉ ngạc nhiên'
+    on_screen_text: 'đạp sau 4 tiếng: nhớ lâu hơn'
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    est_duration_s: 4.7
+- id: S04
+  title: Công thức
+  purpose: 'Áp dụng ngay: đạp vừa sức 20 phút (thở nhanh nhưng vẫn nói được) rồi học; học sáng thì chiều đạp thêm; hiệu quả mỗi người một khác'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Vậy công thức là: đạp xe vừa sức khoảng hai mươi phút, thở nhanh nhưng vẫn nói được, rồi ngồi vào học.'
+    visual: 'Công thức bằng icon: xe đạp + 20 phút → quyển sách; bạn nhỏ ngồi học; Khỉ đọc sách'
+    on_screen_text: đạp 20 phút rồi học
+    source_ids:
+    - SRC1
+    - SRC7
+    est_duration_s: 4.9
+  - id: S04-02
+    kind: voice
+    text: Học buổi sáng thì chiều đạp thêm một vòng, để não cất bài kỹ hơn.
+    visual: Mặt trời buổi sáng với quyển sách, mặt trời buổi chiều với xe đạp
+    on_screen_text: sáng học, chiều đạp
+    source_ids:
+    - SRC3
+    est_duration_s: 3.3
+  - id: S04-03
+    kind: voice
+    text: Hiệu quả mỗi người một khác, nhưng ít nhất bạn còn khoẻ hơn.
+    visual: Bạn nhỏ đạp xe vui vẻ, trái tim khoẻ
+    on_screen_text: mỗi người một khác
+    est_duration_s: 2.9
+- id: S05
+  title: Kết
+  purpose: Lời kêu gọi bình luận dễ ('20 phút') và theo dõi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Mai bạn có thử không? Bình luận hai mươi phút để Khỉ biết nhé!
+    visual: Bong bóng bình luận '20 phút', Khỉ vui
+    on_screen_text: 'bình luận: 20 phút'
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S05-02
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.3

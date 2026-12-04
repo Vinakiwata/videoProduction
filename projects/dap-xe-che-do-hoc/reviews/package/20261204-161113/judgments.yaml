@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05) — khung 0 là cảnh động có chữ móc, đúng luật ''móc 2 giây''. Thu về 108×192 rồi xem (/tmp/dx/thumb_small.png): ''đạp xe 20 phút: não bật chế độ học'' vàng trên tấm nền xanh đậm vẫn đọc được, nằm trong vùng an toàn; bạn nhỏ đội mũ bảo hiểm đạp xe, bong bóng não. Không ảnh thật, không người nổi tiếng, không hãng xe.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube "Đạp xe 20 phút, não bạn bật 'chế độ học' 🧠🚴" dài 43 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; có từ khoá người ta gõ tìm ('đạp xe', 'não', 'học'); trùng chữ móc trên ảnh bìa; video trả lời đủ bằng cơ chế + ba thí nghiệm + công thức — không hứa quá ('có thể giúp', có câu 'mỗi người một khác').
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.658 ký tự cả nguồn, hashtag; dưới 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: máu và ô xy; BDNF và kết nối mới; thí nghiệm đi bộ nhanh 20 phút (ghi rõ đi bộ, không phải đạp xe); chạy nước rút → từ mới nhanh hơn 20%; đạp 4 tiếng sau khi học; công thức ''vẫn nói được'', sáng học chiều đạp; ''mỗi người một khác'' → câu hỏi bình luận với từ khoá dễ gõ "20 phút" → lời kêu gọi giống trong video. 7 nguồn đủ tên và đường dẫn; tên rút gọn ở TikTok/Reels không trùng nhau. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts. Chú thích TikTok/Reels 1–2 câu, có emoji vừa phải và lời mời bình luận "20 phút". Phụ đề tiếng Anh subtitles.en.srt 18 cue trùng mốc tiếng Việt (package build kiểm), UPLOAD.md có bước thêm tiếng Anh. Không lỗi chính tả, không câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về vận động và trí nhớ; xe đạp, mũ bảo hiểm vẽ chung chung, không nêu hãng trong lời hay hình; không sản phẩm, thương hiệu, ứng dụng hay nhà tài trợ; không khuyên thực phẩm chức năng. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung an toàn: nhân vật đội mũ bảo hiểm, cường độ ''vừa sức, vẫn nói được''.'
+  fix: ''

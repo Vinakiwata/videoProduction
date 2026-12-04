@@ -1,0 +1,36 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: tương quan chéo stem voice.wav với file từng đoạn (S01-01, S03-03, S06-02) cho lệch 0,0 ms. Video -c:v copy dài bằng tiếng (MIX-A03: 105,53 s). SFX đặt đúng khung (MIX-A05): 0,00 / 2,57 / 19,93 / 49,87 / 75,70 / 99,20 / 102,33 s, trùng cue hình đã kiểm ở cổng 05 và 07.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Không có âm nền khác: stem SFX chỉ có 7 tiếng ngắn. Đuôi 1 giây cuối −180 dBFS ở cả hai stem (im hẳn). Bản mix −14,0 LUFS, LRA 2,4 LU, đỉnh thực −2,1 dBFS; SFX to nhất thấp hơn giọng (MIX-A08 đạt).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng cùng cửa sổ):
+
+    - whoosh nhẹ 0,00 s: −29,3 dBFS (ảnh bìa, chưa có lời);
+
+    - pop 2,57 s: −30,0 / −14,1, con dấu đóng xuống giấy phép;
+
+    - pop 19,93 s: −34,0 / −12,4 (đã hạ vì trùng lời), Khỉ ngạc nhiên ở ''sáu mươi lần'';
+
+    - pop nhẹ 49,87 s: −34,1 / −16,8, Khỉ thắc mắc;
+
+    - pop nhẹ 75,70 s: −38,1 / −15,5, kế hoạch hiện ra;
+
+    - pop 99,20 s: −30,0 / −20,9, Khỉ vui mời bình luận;
+
+    - click 102,33 s: −45,8 / −18,0, nút THEO DÕI.
+
+    Khi có lời, SFX thấp hơn giọng 9–28 dB; có điểm nhấn nhưng không đè từ khoá. Tổng 7 SFX trong 105,5 s (thưa, ≤ 5 mỗi 10 s).'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (0–0,3 s −29,3 dB), fade vào 10 ms, lời vào lúc 1,0 s (1–2 s −14,7 dB); file giọng có lặng đầu nên không cắt âm tiết ''Ngày''. 2 giây cuối: CTA kết thúc khoảng 104,5 s (103,5–104,5 s −16,0 dB); đuôi 104,6–105,53 s −91 dB, fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 37 cue phụ đề được 415 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (415 từ) — phụ đề dùng chữ gốc ''SpaceX'', ''Starmind'', ''Amazon'', ''Viasat'', ''internet'', ''chip'', không phải cách đọc. Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (vd. 2,400 / 7,967 / 29,467 / 38,333 / 45,767 / 77,333 s); đầu câu theo start_frame. Không dòng nào ngắt giữa ''mỗi khi'', ''ranh giới'', ''ngày và đêm'', ''hai nghìn không trăm'', ''ki lô mét'' (luật có test).'
+  fix: ''

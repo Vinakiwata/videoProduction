@@ -1,0 +1,20 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Khung dọc 1080×1920. So check/contact.png (131 khung mốc chụp hai lượt xuôi rồi ngược, không lệch — determinism mismatch rỗng) với 02_design/frames và ảnh ghép hình thật: vị trí, lớp và nền khớp storyboard. S01: ảnh bìa đủ từ khung 0; đồi chiều + ''chưa từng thấy''; đồng hồ quay ngược ''8 phút trước''; ''hơi ấm'' + Khỉ ngạc nhiên. S02: vũ trụ ''150 triệu km'' → chuỗi sáng → phép chia + ''= 8 phút 20 giây''; Mặt Trời tắt còn vòng nét đứt, chuỗi sáng vẫn chạy; quỹ đạo; sóng lan; LIGO 2017. S03: mặt cắt ''chặng cuối'', ''lõi: 15 triệu độ'', zíc zắc; đám đông; đi thẳng/lòng vòng; trục thời gian. S04: dấu hỏi; hạt ma; tia neutrino; chuỗi neutrino; bàn tay; núi Borexino; hai cột + nhãn + Khỉ thích lắm. S05: hoàng hôn; vòng Mặt Trời thật; khúc xạ; mắt gạch chéo. S06: trời đêm; bình luận + Khỉ vui; màn kết logo, nút, nhãn AI.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: '31 khung hình: crossfade 19, cut 12, đúng storyboard (timeline transition_in). Khung chuyển cảnh mờ dần sạch trong contact.png; các cut nối trong cùng cảnh (đồi chiều S01-01→S01-03, vũ trụ S02-01→S02-03 và S02-04→S02-05, mặt cắt S03-01→S03-03 và S04-01→S04-03, hoàng hôn S05-01→S05-02, trời đêm S06-01→S06-02) giữ nguyên nền và đối tượng chung, chỉ thêm lớp; không giật, không khung kẹt hai cảnh.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026, ''chỉ hỏi tôi 2 lúc'') và sẽ xem bản cuối. Người duyệt chấm bằng cách đối chiếu khung mốc với giọng thật (timeline + phụ đề ngắt theo lặng thật): đồng hồ 4,50 s trong ''Mặt Trời bạn thấy lúc này là Mặt Trời của tám phút trước''; Khỉ ngạc nhiên 8,23 s trước ''hàng chục nghìn năm''; chuỗi sáng 14,10 s đúng ''Ánh sáng đi…''; quỹ đạo 26,67 s trong ''Trái Đất cũng vẫn quay quanh''; sóng lan 30,57 s đúng ''lực hút''; ''170.000 năm'' 56,13 s đúng lúc ''Đi lòng vòng''; hạt ma 67,37 s trước ''hạt ma''; hai cột và nhãn 87,4–88,5 s, Khỉ thích lắm 89,20 s trong ''y như một trăm nghìn năm trước''; vòng Mặt Trời thật 95,93 s trước ''thật ra nó đã lặn''; bình luận 112,70 s và Khỉ vui 113,20 s quanh ''Bình luận cho Khỉ biết nhé''. Không cue nào muộn hơn lời > 0,5 s.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'check_manifest.fonts: trình duyệt nạp ''Be Vietnam Pro 700'' và ''800'', font nhúng base64 (OFL). Xem các khung chữ: dấu tiếng Việt đủ (''chưa từng thấy'', ''hơi ấm: hàng chục nghìn năm'', ''vẫn quay thêm 8 phút'', ''lực hút: tốc độ ánh sáng'', ''chưa tới 1 mm đã va'', ''cũ hơn cả chữ viết'', ''hạt ma: neutrino'', ''sâu dưới lòng núi, Ý'', ''không khí bẻ cong, nâng hình lên'', ''đừng nhìn thẳng Mặt Trời''…), ký hiệu ''÷'', ''='', ''+'', ''/'' và dấu chấm phân cách nghìn hiển thị đúng font; không ô vuông thiếu chữ; console không lỗi (errors rỗng).'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần (DSN-A11): ngạc nhiên ở S01-03 (hơi ấm hàng chục nghìn năm), thích lắm ở S04-07 (lõi vẫn sáng như 100.000 năm trước), vui ở S06-02 (mời bình luận); ảnh bìa không tính. Màn kết có logo Khỉ Khám Phá. PNG giữ tỉ lệ, không phóng quá cỡ (≤ 281/512 px, logo 540/1024 px). Khỉ ở góc phải dưới, không che bạn nhỏ, hai cột hay bong bóng, luôn trong vùng an toàn. Nền và chữ theo brand (#0B3D91, #0078E0, chữ vàng #FFC907 và trắng trên tấm nền xanh đậm).'
+  fix: ''

@@ -1,0 +1,292 @@
+meta:
+  title: Vì sao giọng bạn nghe qua ghi âm lại lạ thế?
+  language: vi
+  target_duration_s: 110
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 110 giây, người xem giải thích lại được vì sao giọng mình nghe qua ghi âm lại cao và mỏng hơn: ta nghe giọng mình bằng hai đường — qua không khí và qua xương sọ, mà xương truyền âm trầm tốt hơn nên giọng trong đầu trầm, dày hơn, còn micro chỉ thu đường không khí; tự kiểm chứng bằng cách bịt tai rồi nói (âm trầm qua xương to lên tới 20 dB); biết thêm cơ nhỏ nhất cơ thể co lại làm giọng mình nhỏ đi khoảng 20 dB khi nói; và biết nghiên cứu năm 2013 cho thấy khi không nhận ra, người ta chấm giọng mình hay hơn — ta chỉ chưa quen, chứ không ghét giọng mình — rồi bình luận và bấm Theo dõi kênh.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: 'Scientific American - Why does my voice sound so different when it is recorded? (T. E. Hullar, Washington University School of Medicine): two paths, the head enhances lower-frequency vibrations'
+  url: https://scientificamerican.com/article/why-does-my-voice-sound-different
+  accessed: '2026-12-02'
+- id: SRC2
+  title: 'Popular Science / The Conversation - Why your voice sounds weird on recordings (voice surgeon): air conduction path; yes, you do sound like that'
+  url: https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/
+  accessed: '2026-12-02'
+- id: SRC3
+  title: 'Popular Science (2009) - Ben Hornsby, Vanderbilt University: vocal folds vibrate skin, skull and oral cavities; bone vibrations give a deeper sound no one else hears'
+  url: https://www.popsci.com/scitech/article/2009-06/why-your-voice-sounds-different-recordings/
+  accessed: '2026-12-02'
+- id: SRC4
+  title: 'Wikipedia - Bone conduction: the skull conducts lower frequencies better than air, so a recording of one''s own voice sounds higher'
+  url: https://en.wikipedia.org/wiki/Bone_conduction
+  accessed: '2026-12-02'
+- id: SRC5
+  title: WHYY - Why do our recorded voices sound strange to us? The acoustical difference is primarily a boost in the low frequencies
+  url: https://whyy.org/segments/why-do-our-recorded-voices-sound-strange-to-us/
+  accessed: '2026-12-02'
+- id: SRC6
+  title: 'École de technologie supérieure (ÉTS Montréal) - When earplugs become annoying: the occlusion effect, voice sounds booming, like talking with your head in a barrel'
+  url: https://etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect
+  accessed: '2026-12-02'
+- id: SRC7
+  title: BBC Science Focus - Why do earplugs amplify internal noises? A measurable amplification of up to 20 decibels
+  url: https://www.sciencefocus.com/the-human-body/why-do-earplugs-amplify-internal-noises
+  accessed: '2026-12-02'
+- id: SRC8
+  title: 'Wikipedia - Stapedius muscle: the smallest skeletal muscle in the human body, just over one millimetre'
+  url: https://en.wikipedia.org/wiki/Stapedius
+  accessed: '2026-12-02'
+- id: SRC9
+  title: 'Wikipedia - Acoustic reflex: the vocalization-induced stapedius reflex reduces sound intensity reaching the inner ear by about 20 dB; invoked just prior to vocalization'
+  url: https://en.wikipedia.org/wiki/Acoustic_reflex
+  accessed: '2026-12-02'
+- id: SRC10
+  title: 'Hughes & Harrison (2013), I like my voice better: Self-enhancement bias in perceptions of voice attractiveness, Perception 42(9):941–949 - 80 participants, not told their own voices were included'
+  url: https://pure.psu.edu/en/publications/i-like-my-voice-better-self-enhancement-bias-in-perceptions-of-vo/
+  accessed: '2026-12-02'
+- id: SRC11
+  title: ScienceDaily / Albright College (12/9/2013) - People unknowingly rated their own recorded voice as more attractive than others rated it
+  url: https://sciencedaily.com/releases/2013/09/130912112733.htm
+  accessed: '2026-12-02'
+- id: SRC12
+  title: 'Discover Magazine - Why the sound of your voice makes you cringe: dislike of our own voices might be more based in surprise than actual aversion'
+  url: https://www.discovermagazine.com/why-the-sound-of-your-voice-makes-you-cringe-42563
+  accessed: '2026-12-02'
+- id: SRC13
+  title: 'Wikipedia - Voice confrontation: Holzman & Rousey (1966) concluded recordings reveal extra-linguistic cues such as anxiety that are only perceivable through recordings'
+  url: https://en.wikipedia.org/wiki/Voice_confrontation
+  accessed: '2026-12-02'
+scenes:
+- id: S01
+  title: Móc
+  purpose: Ai cũng giật mình khi nghe giọng ghi âm; điện thoại không ghi sai
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ảnh bìa: bạn nhỏ cầm điện thoại nghe lại ghi âm, mặt ngạc nhiên; sóng âm; chữ GIỌNG GHI ÂM SAO LẠ THẾ?; Khỉ thắc mắc'
+    on_screen_text: GIỌNG GHI ÂM SAO LẠ THẾ?
+  - id: S01-01
+    kind: voice
+    text: 'Bạn bấm nghe lại đoạn ghi âm của chính mình, và giật mình: đây là giọng mình sao?'
+    visual: Bạn nhỏ trong phòng cầm điện thoại nghe lại, mặt ngạc nhiên
+    on_screen_text: đây là giọng mình sao?
+    sfx:
+    - whoosh
+    est_duration_s: 4.0
+  - id: S01-02
+    kind: voice
+    text: Nghe cao hơn, mỏng hơn, lạ hoắc như giọng của ai khác.
+    visual: Sóng âm cao nhọn bay ra từ điện thoại
+    on_screen_text: cao hơn, mỏng hơn
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 2.7
+  - id: S01-03
+    kind: voice
+    text: 'Ngay cả một người dẫn chương trình phát thanh nổi tiếng nước Mỹ cũng kể: lần đầu nghe giọng mình trên sóng, bà thấy muốn bệnh.'
+    visual: Chiếc micro phát thanh cổ điển, đèn ON AIR; bạn nhỏ nhăn mặt
+    on_screen_text: cả người dẫn phát thanh cũng sốc
+    source_ids:
+    - SRC5
+    est_duration_s: 5.8
+  - id: S01-04
+    kind: voice
+    text: Nhưng chiếc điện thoại không ghi sai đâu. Mọi người xung quanh vẫn nghe bạn đúng như thế.
+    visual: Nhóm bạn đang trò chuyện, nghe bạn nhỏ nói; Khỉ ngạc nhiên
+    on_screen_text: điện thoại không ghi sai
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+- id: S02
+  title: Hai con đường
+  purpose: Ta nghe giọng mình qua không khí và qua xương sọ; xương thêm phần trầm; micro chỉ thu không khí
+  segments:
+  - id: S02-01
+    kind: voice
+    text: 'Bí mật là: bạn nghe giọng mình bằng hai con đường cùng lúc.'
+    visual: Mặt cắt đầu nhìn nghiêng, hai đường nghe sáng lên
+    on_screen_text: hai con đường
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S02-02
+    kind: voice
+    text: 'Con đường thứ nhất đi qua không khí: âm thanh bay ra từ miệng, vòng vào tai, làm rung màng nhĩ.'
+    visual: Sóng âm đi vòng từ miệng ra ngoài, vào tai
+    on_screen_text: 1. qua không khí
+    source_ids:
+    - SRC2
+    est_duration_s: 4.7
+  - id: S02-03
+    kind: voice
+    text: 'Con đường thứ hai đi ngay bên trong đầu: dây thanh rung làm xương sọ rung theo, truyền thẳng vào tai trong.'
+    visual: Rung lan từ cổ họng qua xương sọ vào tai trong
+    on_screen_text: 2. qua xương sọ
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.9
+  - id: S02-04
+    kind: voice
+    text: Xương truyền âm trầm tốt hơn âm cao. Nên giọng bạn nghe trong đầu được cộng thêm phần trầm, ấm và dày.
+    visual: 'Biểu đồ cột: phần âm trầm được cộng thêm, cao lên'
+    on_screen_text: xương cộng thêm âm trầm
+    source_ids:
+    - SRC4
+    - SRC3
+    est_duration_s: 4.9
+  - id: S02-05
+    kind: voice
+    text: Còn micro chỉ nghe được con đường qua không khí. Mất phần trầm ấy, giọng trong máy nghe cao và mỏng hơn.
+    visual: Micro chỉ nhận sóng không khí; cột âm trầm bị mất
+    on_screen_text: 'micro: mất phần trầm'
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 4.9
+  - id: S02-06
+    kind: voice
+    text: Giống như nghe một bài hát quen, rồi có ai đó vặn nhỏ nút âm trầm.
+    visual: Núm vặn âm trầm quay xuống; sóng nhạc mỏng đi
+    on_screen_text: như vặn nhỏ nút bass
+    est_duration_s: 3.6
+  - id: S02-07
+    kind: voice
+    text: Và người khác cũng chỉ nghe bạn qua không khí, giống hệt chiếc micro.
+    visual: Bạn bè nghe sóng âm đi qua không khí từ bạn nhỏ
+    on_screen_text: người khác nghe như micro
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.2
+- id: S03
+  title: Thử ngay
+  purpose: Tự cảm nhận đường qua xương bằng cách bịt tai; cơ nhỏ nhất cơ thể làm giọng mình nhỏ đi
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Muốn nghe con đường bên trong? Thử ngay: bịt hai tai lại rồi nói.'
+    visual: Bạn nhỏ lấy ngón tay bịt hai tai, miệng nói
+    on_screen_text: 'thử: bịt tai rồi nói'
+    sfx:
+    - pop
+    est_duration_s: 3.2
+  - id: S03-02
+    kind: voice
+    text: Giọng bạn bỗng ồm ồm, như đang nói trong thùng phuy.
+    visual: Vòng rung trầm dày quanh đầu bạn nhỏ, hình thùng phuy
+    on_screen_text: ồm như trong thùng phuy
+    source_ids:
+    - SRC6
+    est_duration_s: 2.5
+  - id: S03-03
+    kind: voice
+    text: Vì phần âm trầm đi qua xương bị giữ lại trong tai, to lên tới hai mươi đề xi ben.
+    visual: Ống tai bị bịt, sóng trầm dội lại to dần; thanh đo 20 dB
+    on_screen_text: to lên tới 20 dB
+    source_ids:
+    - SRC7
+    - SRC6
+    est_duration_s: 4.5
+  - id: S03-04
+    kind: voice
+    text: 'Chưa hết: ngay trước khi bạn cất tiếng, cơ nhỏ nhất cơ thể nằm trong tai tự co lại.'
+    visual: 'Phóng to tai giữa: cơ tí hon dài hơn một mi li mét co lại'
+    on_screen_text: cơ nhỏ nhất cơ thể
+    sfx:
+    - click
+    source_ids:
+    - SRC8
+    - SRC9
+    est_duration_s: 4.3
+  - id: S03-05
+    kind: voice
+    text: Nó làm giọng của chính bạn nhỏ đi khoảng hai mươi đề xi ben, để tai không bị chính mình làm chói.
+    visual: Thanh âm lượng giọng mình hạ xuống
+    on_screen_text: giọng mình nhỏ đi khoảng 20 dB
+    source_ids:
+    - SRC9
+    est_duration_s: 4.9
+- id: S04
+  title: Tâm lý
+  purpose: 'Ta không ghét giọng mình, chỉ chưa quen: nghiên cứu 2013'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Vậy sao nhiều người ghét giọng ghi âm của mình? Phần lớn là vì bất ngờ.
+    visual: Dấu hỏi lớn; mặt bạn nhỏ nhăn rồi dịu lại
+    on_screen_text: vì bất ngờ
+    source_ids:
+    - SRC12
+    est_duration_s: 3.6
+  - id: S04-02
+    kind: voice
+    text: Năm hai nghìn không trăm mười ba, các nhà tâm lý học cho tám mươi người chấm điểm nhiều giọng nói, có lén cài giọng của chính họ.
+    visual: Bạn nhỏ đeo tai nghe chấm sao cho các giọng; một giọng có dấu bí mật
+    on_screen_text: 80 người chấm giọng
+    source_ids:
+    - SRC10
+    - SRC11
+    est_duration_s: 6.3
+  - id: S04-03
+    kind: voice
+    text: Khi không nhận ra, họ lại chấm giọng mình hay hơn mức người khác chấm.
+    visual: 'Hai cột: tự chấm cao hơn người khác chấm; Khỉ thích lắm'
+    on_screen_text: tự chấm hay hơn
+    sfx:
+    - pop
+    source_ids:
+    - SRC10
+    - SRC11
+    est_duration_s: 3.4
+  - id: S04-04
+    kind: voice
+    text: Từ năm một nghìn chín trăm sáu mươi sáu, các nhà nghiên cứu còn thấy bản ghi âm để lộ cả những điều ta không tự nghe ra, như sự hồi hộp trong giọng.
+    visual: Sóng âm có đoạn run rẩy được khoanh vàng
+    on_screen_text: lộ cả sự hồi hộp
+    source_ids:
+    - SRC13
+    est_duration_s: 7.6
+  - id: S04-05
+    kind: voice
+    text: Nghĩa là ta không ghét giọng mình. Ta chỉ chưa quen với nó.
+    visual: Bạn nhỏ mỉm cười nghe lại điện thoại
+    on_screen_text: chỉ chưa quen
+    source_ids:
+    - SRC12
+    - SRC11
+    est_duration_s: 2.9
+- id: S05
+  title: Kết
+  purpose: Chốt ý, mời bình luận, kêu gọi theo dõi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Lần sau nghe lại giọng ghi âm, hãy nhớ: đó chính là giọng bạn bè vẫn nghe mỗi ngày.'
+    visual: Nhóm bạn cười nói vui vẻ
+    on_screen_text: giọng bạn bè vẫn nghe
+    source_ids:
+    - SRC2
+    est_duration_s: 4.3
+  - id: S05-02
+    kind: voice
+    text: Bạn đã bao giờ giật mình vì giọng mình chưa? Bình luận cho Khỉ biết nhé!
+    visual: Bong bóng bình luận; Khỉ vui
+    on_screen_text: bạn đã giật mình chưa?
+    sfx:
+    - pop
+    est_duration_s: 3.6
+  - id: S05-03
+    kind: voice
+    text: Theo dõi kênh để Khỉ khám phá cùng bạn thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, nút THEO DÕI nảy, nhãn AI sát mép dưới'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.4

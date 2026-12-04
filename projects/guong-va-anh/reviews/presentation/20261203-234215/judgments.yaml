@@ -1,0 +1,20 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Khung dọc 1080×1920. So check/contact.png (153 khung mốc chụp hai lượt xuôi rồi ngược, không lệch, 0 lỗi JS) với 02_design/frames và ảnh ghép hình thật: vị trí, lớp và nền khớp storyboard. S01: ảnh bìa đủ từ khung 0 (chữ, gương + ảnh, Khỉ, logo); gương ''khá ổn''; tấm ảnh ''hơi lạ''; gương + ảnh ''đâu là mặt thật?''; ba ô 1-2-3. S02: mũi tên lật trên gương; người giơ tay trước gương + nhãn; mặt cận với trục và hai nửa; bốn vòng khoanh rồi cắt sang mặt lật với vòng nhảy bên; tấm ảnh + mắt/máy ảnh. S03: gương + ảnh ''lật thôi, sao lạ?''; gương có trái tim; lịch; hai ảnh thật/lật, nhãn, dấu chọn + Khỉ ngạc nhiên, đường nối mắt/gương. S04: điện thoại; đầu nghiêng + 30 cm, tia; hai mặt + 30 cm / 1,5 m, thước đo; để xa rồi phóng to; xem trước rồi ảnh lưu lật. S05: bộ não; dãy mặt + nhãn, vòng chọn + Khỉ thích lắm; tấm ảnh ''không phải bạn xấu đi''; ba bạn. S06: lật ảnh; gương + ảnh + bình luận + Khỉ vui; màn kết.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: 35 khung hình theo storyboard (crossfade khi đổi ý, cut khi cùng hình chỉ đổi lớp phủ). Khung chuyển cảnh mờ dần sạch trong contact.png; các cut nối cùng hình (S02-04 a→b mặt gương → mặt thật có chủ đích; S03-03-b → S03-05 hai tấm ảnh; S04-02 a→b, S04-03 a→b, S04-05 a→b, S05-02-b → S05-03 chỉ thêm lớp phủ và đổi chữ) không chớp ở chỗ nối.
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026) và sẽ xem bản cuối. Người duyệt đối chiếu khung mốc với giọng thật (timeline + phụ đề): cắt sang tấm ảnh 3,37 s ở ''Nhưng nhìn tấm ảnh''; mũi tên lật 12,37 s; nhãn ''tay trái?'' 16,17 s; trục 20,1 s ở ''không ai''; vòng khoanh 23,43 s ở ''Ngôi tóc''; mặt lật 26,13 s; trái tim 35,83 s; lịch 37,6 s; ''ảnh lật'' 45,33 s; Khỉ ngạc nhiên 49,37 s ở ''bạn bè… chọn tấm thật''; tia 60,53 s; thước đo 67,67 s ở ''chân mũi trông rộng hơn''; ảnh lưu lật 79,43 s ở ''bấm chụp xong''; Khỉ thích lắm 99,87 s; ba bạn 104,77 s; Khỉ vui 116,0 s; màn kết 118,2 s. Sau render đầu RND-A04 bắt khung so mũi đứng 4,23 s — đã thêm chuyển động lớp ở cổng 06 (khuôn mặt, ảnh, điện thoại, lịch, dãy mặt nhún) và dựng lại trang; đo lại bằng freezedetect ở bản render mới.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'check_manifest.fonts: trình duyệt nạp ''Be Vietnam Pro 700'' và ''800'', font nhúng base64 (OFL). Xem các khung chữ: dấu tiếng Việt đủ (''gương: khá ổn'', ''nhìn ảnh: hơi lạ, hơi lệch?'', ''không ai đối xứng hoàn toàn'', ''đổi bên hết!'', ''người khác thấy chiều không lật'', ''não thích cái quen'', ''mình: ảnh lật / bạn bè: ảnh thật'', ''tự chụp: gần 30 cm'', ''gần ống kính thì to ra'', ''30 cm: mũi rộng hơn khoảng 30%'', ''chụp xong: ảnh bị lật lại'', ''3. bạn nhớ sai mặt mình'', ''phần đông chọn bản đẹp hơn'', ''không phải bạn xấu đi''), ký hiệu '':'', '','', ''!'', ''?'', ''%'', số ''30 cm'', ''1,5 m'', ''1977'', ''2018'', ''2008'' đúng font; không ô vuông; chữ hai dòng ngắt đúng storyboard; không chữ tràn tấm nền (vp.measure sạch).'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần (DSN-A11): ngạc nhiên S03-04 (bạn bè chọn ảnh thật), thích lắm S05-03 (não tô đẹp mặt mình), vui S06-02 (mời bình luận); ảnh bìa không tính. Màn kết có logo. PNG giữ tỉ lệ (≤ 281/512 px, logo 540/1024 px). Khỉ ở góc dưới phải, không che gương, ảnh, dấu chọn hay dãy mặt, luôn trong vùng an toàn. Nền và chữ theo brand (#0B3D91, #0078E0, chữ vàng #FFC907 và trắng trên tấm nền xanh đậm).'
+  fix: ''
