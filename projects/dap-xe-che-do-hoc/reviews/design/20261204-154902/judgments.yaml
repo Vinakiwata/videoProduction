@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 15 SVG thật + 4 PNG linh vật (/tmp/sx_ghep_big.png) đủ 15 khung, mỗi khung một điểm nhìn chính: khung móc bạn nhỏ đạp xe (bánh quay, cây trôi) + bong bóng bộ não sáng + chữ ''đạp xe 20 phút: não bật chế độ học''; não có công tắc BẬT; tim bơm máu lên não; hai tế bào thần kinh và giọt BDNF; nhánh nối mới; đồng hồ 20 phút; hai cột nghỉ/đi bộ; hai thanh học từ (thanh dưới về đích sớm); hai dòng thời gian 4 tiếng + Khỉ ngạc nhiên; công thức icon; bạn nhỏ học bài + Khỉ ngầu; sáng học/chiều đạp; đạp xe ''mỗi người một khác''; bong bóng ''20 phút'' + Khỉ vui; màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: chấm máu chạy từ tim lên não (SRC5, SRC6); giọt BDNF rơi xuống tế bào, nhánh nối mới mọc (SRC4–SRC6: phân bón, kết nối); đồng hồ quạt một phần ba = 20 phút và cột ''đi bộ'' cao hơn ''nghỉ'' — ghi đúng đi bộ nhanh (SRC1), không vẽ con số tự đặt; thanh ''chạy nước rút'' về đích ở 80% chiều dài = nhanh hơn 20% (SRC2); dòng thời gian sách → 4 tiếng → xe đạp → não có dấu tích, dòng đạp ngay mờ đi (SRC3); bạn nhỏ đội mũ bảo hiểm (an toàn).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX, mỗi cái gắn một hành động: whoosh khung móc (S01-01, cùng lúc lời vào); pop Khỉ ngạc nhiên (S03-03); pop Khỉ vui ở lời mời bình luận (S05-01); click nút THEO DÕI (S05-02). DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; bạn nhỏ dùng chung hàm kid() của kênh; xe đạp, bánh xe, công viên, bàn học vẽ cảnh màu tự nhiên; sơ đồ ≤ 4 màu nhận diện trên nền xanh đậm, dùng chung hàm brain(), bike_icon(), book_icon(), clock_icon(); không bộ lọc nhoè; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S03-03, ngầu S04-01-b, vui S05-01) và logo ở màn kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, số: ''đạp xe 20 phút: não bật chế độ học'', ''khoa học đo được'', ''máu và ô xy lên não'', ''BDNF: phân bón cho não'', ''kết nối mới để ghi nhớ'', ''20 phút đi bộ nhanh'', ''tập trung hơn, đọc hiểu tốt hơn'' + ''nghỉ''/''đi bộ'', ''học từ mới nhanh hơn 20%'' + ''nghỉ''/''chạy nước rút'', ''đạp sau 4 tiếng: nhớ lâu hơn'', ''đạp 20 phút rồi học'', ''vẫn nói được'', ''sáng học, chiều đạp'' + ''sáng''/''chiều'', ''mỗi người một khác'', ''mai thử không?'', ''20 phút'' (từ khoá người xem gõ vào bình luận). Không chép nguyên câu lời đọc; không ký hiệu ngoài font.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (15 SVG bằng _src/canh.py và ve_hinh.py + 4 PNG) và ghép đúng ô; bong bóng não tính theo toạ độ đầu bạn nhỏ trong cảnh đạp xe; chuyển động là rotate (bánh xe, đùi đĩa, kim đồng hồ), rise (cây, vạch đường trôi liền mạch: cây cách 90 px, vạch cách 120 px chia hết chu kỳ), fall (giọt BDNF), along (chấm máu, chấm học từ), bob/twinkle — đều có sẵn trong bộ dựng; mọi sơ đồ có một lớp chuyển động lớn.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: bạn nhỏ hoạt hình của kênh, xe đạp chung chung không logo hãng; không dùng ảnh từ bài báo; nút THEO DÕI tự thiết kế; Khỉ là linh vật của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 50,5 s (4,5 âm tiết/giây), 15 khung, không khung nào quá 5 s: dài nhất S03-02-a và S03-03-a 4,7 s (hai chấm chạy đua trên hai thanh; dấu tích nhún, Khỉ bật ở 45 %); ngắn nhất S04-01-b 2,2 s. Khung móc: lời vào từ 0 s, khung 0 đã đầy chuyển động (bánh quay, cây trôi, vạch đường chạy, não nhấp nháy); cắt sang não bật công tắc ở giây 2,7. Các đoạn dài đã tách: S03-01, S04-01.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một bạn nhỏ xuyên suốt — đạp xe mở bài, ngồi học ở phần công thức, đạp xe lại ở ''mỗi người một khác'', ngồi học ở lời mời bình luận; bộ não cùng một hình ở móc, công tắc, tim, dòng thời gian; hai tế bào giữ nguyên vị trí qua 2 khung (S02-02 → S02-03, cắt chỉ thêm nhánh nối); dòng chảy trái → phải cho thời gian (sách → 4 tiếng → xe → não), trên → dưới cho công thức (đạp → học).'
+  fix: ''
