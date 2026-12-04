@@ -1,0 +1,62 @@
+{
+  "stages": {
+    "brief": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/brief/20261204-165357",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "00_brief/brief.yaml": "c0fe847b84e940ee14bdbcd56888ca6b8d365e85196b141992757727803c6dac"
+        },
+        "finalized_at": "2026-12-04T16:53:58+07:00",
+        "override": null
+      }
+    },
+    "script": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/script/20261204-165443",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "01_script/script.yaml": "d59570ab9d57247a1b1bc22fcea0ec3d2cc54f33ef516879c24a97ca51d3228c",
+          "00_brief/brief.yaml": "c0fe847b84e940ee14bdbcd56888ca6b8d365e85196b141992757727803c6dac"
+        },
+        "finalized_at": "2026-12-04T16:54:45+07:00",
+        "override": null
+      }
+    },
+    "design": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/design/20261204-170211",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "02_design": "dir:38bf80fed4921fafd00f6df0a92a016ec16b347246f8c9f23c70bd73cc5a6b45",
+          "01_script/script.yaml": "d59570ab9d57247a1b1bc22fcea0ec3d2cc54f33ef516879c24a97ca51d3228c",
+          "00_brief/brief.yaml": "c0fe847b84e940ee14bdbcd56888ca6b8d365e85196b141992757727803c6dac",
+          "@platforms": "dir:35e5916a25014f0460e15ae564196830cb97c45a6fda87c402ac227ec55553ac"
+        },
+        "finalized_at": "2026-12-04T17:02:14+07:00",
+        "override": null
+      }
+    },
+    "animatic": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/animatic/20261204-170245",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "03_animatic": "dir:f8e3e1d444225524a7ad8f365ea34df8ee5fa61f1392eafcaa76b24b2af0de21",
+          "02_design/storyboard.yaml": "3e5ff2d72f25cc9c1bb7d92e91ddb5ea179d409a9190544f222b1606c4216db0",
+          "01_script/script.yaml": "d59570ab9d57247a1b1bc22fcea0ec3d2cc54f33ef516879c24a97ca51d3228c"
+        },
+        "finalized_at": "2026-12-04T17:02:47+07:00",
+        "override": null
+      }
+    }
+  }
+}
