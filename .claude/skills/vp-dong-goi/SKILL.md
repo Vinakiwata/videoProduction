@@ -13,7 +13,7 @@ Thiết kế: `docs/superpowers/specs/2026-11-29-tool-dong-goi-design.md`.
    - Điền sẵn: dành cho trẻ em theo `brief.audience`, khai báo AI theo `brand.ai_disclosure`, quảng cáo theo `brief.is_advertising`.
    - Lệnh này không ghi đè bản đã sửa.
 3. **Viết chữ đăng** (thay mọi `TODO`):
-   - **Tiêu đề YouTube ≤ 70 ký tự:** câu hỏi hoặc nghịch lý mà video trả lời, có từ khoá người ta sẽ gõ tìm. Trùng câu hỏi của ảnh bìa. Không hứa điều video không có.
+   - **Tiêu đề YouTube ≤ 70 ký tự:** câu khẳng định bất ngờ mà video chứng minh (sự thật lạ về "bạn", hoặc con số lớn + nghịch lý), có từ khoá người ta sẽ gõ tìm. Trùng chữ móc của ảnh bìa và câu đầu. Không mở đầu bằng "Vì sao" (số liệu kênh: 34,5% so với 46,7%, xem `channels/khi-kham-pha/analytics.yaml`). Không hứa điều video không có.
    - **Mô tả YouTube:** 1 câu móc → tóm tắt đúng từng ý chính của video theo thứ tự → lời kêu gọi đăng ký giống trong video.
    - **Chú thích TikTok/Reels:** 1–2 câu ngắn, móc tò mò, có emoji vừa phải. Gợi ý "xem hết" chỉ khi câu trả lời thật sự ở cuối.
    - **Hashtag:** ≤ 5 mỗi nền tảng, trúng chủ đề và kênh (`#khoahoc`, `#khikhampha`). YouTube có `#shorts`.
