@@ -155,3 +155,30 @@ def pronunciation_format(project: Path, params: dict) -> CheckResult:
     if bad:
         return _fmt(bad, "Cách đọc sai định dạng — viết rời từng âm tiết, vd. 'các bô ních':")
     return CheckResult("pass", f"{len(pr)} mục phát âm đúng định dạng (âm tiết viết rời)." if pr else "Không có mục phát âm.")
+
+
+@register("script_hook")
+def hook(project: Path, params: dict) -> CheckResult:
+    """Móc 2 giây (chủ dự án duyệt 04/12/2026 sau khi tỉ lệ 'ở lại xem' Shorts chỉ 40,5%):
+    lời phải vào ngay (không mở bằng khung im lặng/ảnh bìa tĩnh) và câu đầu ngắn, chứa điều bất ngờ."""
+    s = load_yaml(project, params["path"])
+    max_lead = float(params.get("max_lead_silence_s", 0.3))
+    max_syl = int(params.get("max_first_sentence_syllables", 12))
+    lead, first = 0.0, None
+    bad = []
+    for _, seg in segments(s):
+        if seg.get("kind") == "voice":
+            first = seg
+            break
+        lead += float(seg.get("est_duration_s", 0))
+        if lead > max_lead:
+            bad.append(f"{seg['id']}: {seg.get('kind')} {lead:g}s trước lời đầu (tối đa {max_lead:g}s) — bỏ ảnh bìa tĩnh ở đầu, cho lời vào ngay")
+    if first is None:
+        return CheckResult("fail", "Không có đoạn giọng nào.")
+    sentence = re.split(r"(?<=[.!?…])\s", spoken(first["text"]).strip(), maxsplit=1)[0]
+    n = syllables(sentence)
+    if n > max_syl:
+        bad.append(f"{first['id']}: câu đầu {n} âm tiết (tối đa {max_syl}) — đưa điều bất ngờ lên câu đầu, ngắn gọn: \"{sentence}\"")
+    if bad:
+        return _fmt(bad, "Móc 2 giây chưa đạt:")
+    return CheckResult("pass", f"Lời vào sau {lead:g}s; câu đầu {first['id']} {n} âm tiết: \"{sentence}\".")

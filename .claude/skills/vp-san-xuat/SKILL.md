@@ -56,7 +56,8 @@ Mỗi công đoạn:
 - **Chỉ ghi vào máy chủ dự án** trong `~/Documents/DEV_WORK_SUB/VieNeu-TTS/`, và chỉ khi phiên có nối máy. Không nối máy thì trao đổi bằng file trong cuộc trò chuyện.
 
 ## 3. Bài học từ video đầu (áp dụng ngay, đừng đợi QC bắt)
-- **Ảnh bìa** là khung riêng 1 giây đầu (câu hỏi + Khỉ thắc mắc), miễn luật đọc chữ/linh vật. **Đừng để im lặng:** cho một tiếng động móc (pop/whoosh) ở khung 0, hoặc lời bắt đầu sớm.
+- **Móc 2 giây (thay luật ảnh bìa cũ, 04/12/2026):** Shorts của kênh chỉ 40,5% người ở lại xem (28 ngày) — chỉ số này đo vài giây đầu. **Không mở bằng ảnh bìa tĩnh im lặng.** Lời vào từ 0 s; câu đầu ≤ 12 âm tiết và chính là điều bất ngờ (vd. "Gương mặt bạn thấy mỗi ngày, người khác chưa từng thấy."); câu hai trả lời/hứa trước giây 5. Khung 0 là cảnh nhận ra ngay, đang chuyển động, chữ móc ≥ 80 px và Khỉ hiện sẵn (không enter) — khung này kiêm ảnh đại diện (`thumb: true`). Có thay đổi hình lớn trong 3 giây đầu. Kiểm bằng `run_check("script_hook", …)` (vp/checks/script.py) cho tới khi chủ dự án duyệt đưa vào checklist.
+- **Độ dài mặc định 45–60 s**, một mạch ý; lời kêu gọi gộp một câu. Video 110–122 s trước đây quá dài cho Shorts.
 - **Chữ là phần tử chữ thật ≥ 48 px** trên tấm nền. Không vẽ chữ nhỏ trong hình SVG: nó không qua được luật cỡ chữ và đọc không ra trên điện thoại.
 - **Khung dọc 1080×1920**, vùng an toàn chung của Shorts/TikTok/Reels: x 6,1–83,9%, y 11,5–75,9%.
 - **Màn kết:** logo + "Cảm ơn bạn đã xem!" + nút ĐĂNG KÝ; lời kêu gọi của kênh. **Nhãn AI** "Giọng đọc tạo bằng AI" là dòng nhỏ 30 px sát mép dưới (DSN-A12/TML-A05 tự kiểm).

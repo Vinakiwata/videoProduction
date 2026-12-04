@@ -115,3 +115,28 @@ def test_pronunciation_orthography(project, good_script):
     assert r.status == "fail" and "ních" in r.evidence
     good_script["meta"]["pronunciation"] = {"cacbonic": "các bô ních", "benzen": "ben den"}
     assert run_check("script_pronunciation_format", _with(project, good_script), {"path": P}).status == "pass"
+
+
+HOOK = {"path": P, "max_lead_silence_s": 0.3, "max_first_sentence_syllables": 12}
+
+
+def test_hook_passes_short_first_sentence(project, good_script):
+    s = copy.deepcopy(good_script)
+    s["scenes"][0]["segments"][0]["text"] = "Mặt bạn trong gương là mặt giả. Người khác chưa từng thấy nó."
+    r = run_check("script_hook", _with(project, s), HOOK)
+    assert r.status == "pass" and "7 âm tiết" in r.evidence
+
+
+def test_hook_fails_silent_cover_first(project, good_script):
+    s = copy.deepcopy(good_script)
+    s["scenes"][0]["segments"][0]["text"] = "Mặt bạn trong gương là mặt giả."
+    s["scenes"][0]["segments"].insert(0, {"id": "S01-00", "kind": "silent", "est_duration_s": 1.0, "visual": "ảnh bìa"})
+    r = run_check("script_hook", _with(project, s), HOOK)
+    assert r.status == "fail" and "S01-00" in r.evidence
+
+
+def test_hook_fails_long_first_sentence(project, good_script):
+    s = copy.deepcopy(good_script)
+    s["scenes"][0]["segments"][0]["text"] = "Lần tới ngồi cạnh cửa sổ máy bay, hãy nhìn sát mép dưới tấm kính nhé."
+    r = run_check("script_hook", _with(project, s), HOOK)
+    assert r.status == "fail" and "16 âm tiết" in r.evidence
