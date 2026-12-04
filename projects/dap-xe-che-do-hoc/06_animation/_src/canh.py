@@ -294,7 +294,7 @@ SEAT, HEADT = (210, 555), (348, 572)
 def wheel(cx, cy, r):
     spokes = "".join(f'<path d="M{cx} {cy} L{cx + r * 0.86 * math.cos(math.radians(a)):.1f} {cy + r * 0.86 * math.sin(math.radians(a)):.1f}" stroke="{GREY_L}" stroke-width="4"/>' for a in range(0, 360, 30))
     return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{DEEP}" stroke-width="14"/>'
-            f'<circle cx="{cx}" cy="{cy}" r="{r - 9}" fill="none" stroke="{GREY}" stroke-width="4"/>' + spokes
+            f'<circle cx="{cx}" cy="{cy}" r="{r - 9}" fill="none" stroke="{GREY_L}" stroke-width="4"/>' + spokes
             + f'<path d="M{cx} {cy - r * 0.86:.1f} L{cx} {cy - r * 0.5:.1f}" stroke="{Y}" stroke-width="6"/>'       # vạch màu để thấy bánh quay
             + f'<circle cx="{cx}" cy="{cy}" r="10" fill="{GREY_D}"/>')
 
@@ -330,7 +330,7 @@ def park(trees_layer=True):
     hills = (f'<path d="M0 600 Q140 470 290 560 Q410 480 540 560 L540 760 L0 760Z" fill="{LEAF_L}"/>'
              f'<path d="M0 650 Q200 590 540 640 L540 760 L0 760Z" fill="{LEAF}"/>')
     trees = "".join(tree(x, 610, 0.8, LEAF_D if k % 2 else LEAF) for k, x in enumerate(range(45, 540, 90)))
-    road = (f'<rect y="745" width="540" height="215" fill="{GREY_D}"/><rect y="745" width="540" height="14" fill="{GREY}"/>')
+    road = (f'<rect y="745" width="540" height="215" fill="{GREY_D}"/><rect y="745" width="540" height="14" fill="{GREY_L}"/>')
     lane = "".join(f'<rect x="{x}" y="850" width="60" height="12" rx="6" fill="{W}"/>' for x in range(0, 540, 120))
     return sky + hills, trees, road, lane
 
@@ -338,7 +338,7 @@ def park(trees_layer=True):
 def dap_xe():
     bg, trees, road, lane = park()
     back_leg, legs, upper = rider()
-    crank = f'<g><path d="M{BB[0]} {BB[1] - 30} L{BB[0]} {BB[1] + 30}" stroke="{GREY_D}" stroke-width="9" stroke-linecap="round"/><circle cx="{BB[0]}" cy="{BB[1]}" r="18" fill="{GREY}"/></g>'
+    crank = f'<g><path d="M{BB[0]} {BB[1] - 30} L{BB[0]} {BB[1] + 30}" stroke="{GREY_D}" stroke-width="9" stroke-linecap="round"/><circle cx="{BB[0]}" cy="{BB[1]}" r="18" fill="{GREY_L}"/></g>'
     shadow = f'<ellipse cx="248" cy="782" rx="190" ry="12" fill="{DEEP}" fill-opacity="0.25"/>'
     return svg(VB, g("bg", bg), g("trees", trees), road, g("lane", lane), shadow,
                g("wheelR", wheel(RW, WY, WR)), g("wheelF", wheel(FW, WY, WR)), back_leg, bike_frame(), g("crank", crank),

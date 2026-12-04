@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **16** video.
+Tổng cộng: **17** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="dap-xe-che-do-hoc/thumbnail.jpg" width="60"> | **Đạp xe 20 phút, não bạn bật 'chế độ học' 🧠🚴** (`dap-xe-che-do-hoc`) | 56,5 giây | 86/100 | 12/12 | 2026-12-04 | [dap-xe-che-do-hoc_goi_dang.zip](dap-xe-che-do-hoc/dap-xe-che-do-hoc_goi_dang.zip) (7,9 MB) |
 | <img src="guong-va-anh/thumbnail.jpg" width="60"> | **Vì sao mặt bạn trong gương và trong ảnh lại khác nhau** (`guong-va-anh`) | 122,2 giây | 87/100 | 12/12 | 2026-12-03 | [guong-va-anh_goi_dang.zip](guong-va-anh/guong-va-anh_goi_dang.zip) (15,3 MB) |
 | <img src="lo-cua-so-may-bay/thumbnail.jpg" width="60"> | **Cửa sổ máy bay có một lỗ thủng, và nó giúp bạn an toàn** (`lo-cua-so-may-bay`) | 121,0 giây | 87/100 | 12/12 | 2026-12-03 | [lo-cua-so-may-bay_goi_dang.zip](lo-cua-so-may-bay/lo-cua-so-may-bay_goi_dang.zip) (10,1 MB) |
 | <img src="mui-trong-tam-mat/thumbnail.jpg" width="60"> | **Mũi bạn luôn trong tầm mắt, nhưng bạn không thấy nó** (`mui-trong-tam-mat`) | 128,0 giây | 88/100 | 12/12 | 2026-12-03 | [mui-trong-tam-mat_goi_dang.zip](mui-trong-tam-mat/mui-trong-tam-mat_goi_dang.zip) (20,5 MB) |

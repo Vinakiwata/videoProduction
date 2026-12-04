@@ -406,3 +406,8 @@ def test_split_lines_mirror_phrases():
     out = [" | ".join(tl.split_lines(t, 42)) for t in cases]
     for bad, s in zip(["đối | xứng", "quen | thuộc", "xem | trước", "tính | được", "người | khác"], out):
         assert bad not in s, s
+
+
+def test_split_lines_bike_phrases():
+    s = " | ".join(tl.split_lines("đạp xe bốn tiếng sau khi học lại giúp nhớ bài lâu hơn là đạp ngay sau đó.", 42))
+    assert "nhớ | bài" not in s, s
