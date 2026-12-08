@@ -21,3 +21,5 @@
 | 2026-12-08T18:13:45+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261208-181343/report.md](animation/20261208-181343/report.md) |
 | 2026-12-08T18:14:53+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261208-181452/report.md](presentation/20261208-181452/report.md) |
 | 2026-12-08T18:32:29+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261208-183012/report.md](render/20261208-183012/report.md) |
+| 2026-12-08T18:33:32+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261208-183306/report.md](mix/20261208-183306/report.md) |
+| 2026-12-08T18:36:31+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261208-183531/report.md](final/20261208-183531/report.md) |
