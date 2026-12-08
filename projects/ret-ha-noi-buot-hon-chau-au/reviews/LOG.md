@@ -1,0 +1,35 @@
+# Nhật ký kiểm duyệt — ret-ha-noi-buot-hon-chau-au
+
+| Thời gian | Công đoạn | Kết quả | Điểm | Mục trượt | Báo cáo |
+|---|---|---|---|---|---|
+| 2026-12-08T17:13:35+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261208-171321/report.md](brief/20261208-171321/report.md) |
+| 2026-12-08T17:28:22+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261208-172812/report.md](brief/20261208-172812/report.md) |
+| 2026-12-08T17:29:19+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261208-172838/report.md](script/20261208-172838/report.md) |
+| 2026-12-08T17:38:34+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261208-173813/report.md](design/20261208-173813/report.md) |
+| 2026-12-08T17:39:24+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261208-173921/report.md](design/20261208-173921/report.md) |
+| 2026-12-08T17:39:57+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261208-173956/report.md](animatic/20261208-173956/report.md) |
+| 2026-12-08T17:41:00+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261208-174058/report.md](animatic/20261208-174058/report.md) |
+| 2026-12-08T17:41:39+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261208-174100/report.md](voice/20261208-174100/report.md) |
+| 2026-12-08T17:43:05+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261208-174256/report.md](timeline/20261208-174256/report.md) |
+| 2026-12-08T17:46:57+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261208-174642/report.md](animation/20261208-174642/report.md) |
+| 2026-12-08T17:49:02+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261208-174859/report.md](design/20261208-174859/report.md) |
+| 2026-12-08T17:49:19+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261208-174917/report.md](animatic/20261208-174917/report.md) |
+| 2026-12-08T17:49:22+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261208-174920/report.md](voice/20261208-174920/report.md) |
+| 2026-12-08T17:49:26+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261208-174924/report.md](timeline/20261208-174924/report.md) |
+| 2026-12-08T17:49:32+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261208-174930/report.md](animation/20261208-174930/report.md) |
+| 2026-12-08T17:51:15+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261208-175054/report.md](presentation/20261208-175054/report.md) |
+| 2026-12-08T18:13:45+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261208-181343/report.md](animation/20261208-181343/report.md) |
+| 2026-12-08T18:14:53+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261208-181452/report.md](presentation/20261208-181452/report.md) |
+| 2026-12-08T18:32:29+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261208-183012/report.md](render/20261208-183012/report.md) |
+| 2026-12-08T18:33:32+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261208-183306/report.md](mix/20261208-183306/report.md) |
+| 2026-12-08T18:36:31+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261208-183531/report.md](final/20261208-183531/report.md) |
+| 2026-12-08T18:38:01+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261208-183759/report.md](design/20261208-183759/report.md) |
+| 2026-12-08T18:38:17+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261208-183815/report.md](animatic/20261208-183815/report.md) |
+| 2026-12-08T18:38:20+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261208-183817/report.md](voice/20261208-183817/report.md) |
+| 2026-12-08T18:38:23+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261208-183822/report.md](timeline/20261208-183822/report.md) |
+| 2026-12-08T18:38:27+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261208-183826/report.md](animation/20261208-183826/report.md) |
+| 2026-12-08T18:39:29+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261208-183928/report.md](presentation/20261208-183928/report.md) |
+| 2026-12-08T18:56:57+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261208-185449/report.md](render/20261208-185449/report.md) |
+| 2026-12-08T18:57:37+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261208-185729/report.md](mix/20261208-185729/report.md) |
+| 2026-12-08T19:00:14+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261208-185939/report.md](final/20261208-185939/report.md) |
+| 2026-12-08T19:00:29+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261208-190028/report.md](package/20261208-190028/report.md) |

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: "Trích 14 khung từ MP4 (scale in_color_matrix=bt709) ở 0,5 / 2,4 / 5,5 / 8 / 13 / 17,5 / 22,3 / 27 / 31,2 / 35,7 / 40,5 / 45,3 / 51,5 / 56 s, xếp thành /tmp/rnd2/sheet.png rồi so với contact.png của 07. Khớp từng khung: ảnh bìa, máy bay trên đường băng, '400 tấn', mặt cắt cánh, dòng khí, lực nâng, áp suất, cột x1/x4, 'gần 300 km/h', máy bay nhìn trên + ô tạ, động cơ, bốn lực, màn kết với nhãn AI. Màu nhận diện đúng (nền #0B3D91, chữ vàng #FFC907, trời xanh tự nhiên). Chữ nét, 'Máy bay / 400 tấn / sao bay được?' ba dòng đúng storyboard. RND-A06: PSNR độ sáng thấp nhất 46,9 dB (khung 1660), trung bình 49,1 dB. RND-A04 đạt sau khi thêm chuyển động gió cho S02-01 (trước đó đứng hình 4,0 s từ 8,4 s)."
+  fix: ""
+RND-C03:
+  verdict: pass
+  evidence: "CRF 18, H.264 yuv420p BT.709, 1721 khung, bitrate trung bình 0,57 Mb/s (nhiều mảng phẳng). Soi vùng cắt cỡ thật 700×500 ở cảnh nhiều hạt chuyển động nhất (22,3 s, S03-01-a: hạt áp suất chạy trên/dưới cánh, /tmp/rnd2/crop.png): chấm tròn, đường dòng mảnh 3 px và viền vàng cánh đều sạch, không vỡ khối, không nhoè quanh chấm trắng trên nền xanh đậm. Các cảnh có vạch đường băng trôi (33–38 s) và khí phụt động cơ (43–47 s) cũng không vỡ khối."
+  fix: ""

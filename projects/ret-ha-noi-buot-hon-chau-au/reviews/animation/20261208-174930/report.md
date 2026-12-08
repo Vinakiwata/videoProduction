@@ -1,0 +1,35 @@
+# Báo cáo kiểm duyệt — Hoạt ảnh 2D
+
+- **Dự án:** ret-ha-noi-buot-hon-chau-au
+- **Công đoạn:** `animation` · checklist "Kiểm duyệt hoạt ảnh 2D" v4
+- **Bắt đầu:** 2026-12-08T17:49:30+07:00 · **Chốt:** 2026-12-08T17:49:32+07:00
+
+## Kết luận: ✅ ĐẠT — điểm chất lượng 100/100
+
+13 mục: 13 đạt, 0 trượt, 0 lỗi kiểm tra, 0 không áp dụng.
+
+## File đã niêm phong
+
+| File | Mã băm |
+|---|---|
+| `06_animation` | `dir:763b279b0ee0` |
+| `02_design/storyboard.yaml` | `dde897b665ee88f7` |
+| `05_timeline/timeline.yaml` | `a18a1ef0b078aa9b` |
+
+## Toàn bộ checklist
+
+| Mã | Nhóm | Mục | Mức | Chấm bởi | Kết quả | Bằng chứng |
+|---|---|---|---|---|---|---|
+| ANI-A01 | Cấu trúc | Đủ hình cho mọi asset của storyboard, mỗi hình có nguồn và giấy phép | Chặn | auto | ✅ Đạt | 30 hình đủ file, có nguồn và giấy phép, khớp thư viện storyboard. |
+| ANI-A02 | Kỹ thuật | SVG hợp lệ — có viewBox, không ảnh/script/nguồn ngoài, chữ đúng font | Chặn | auto | ✅ Đạt | 25 file SVG hợp lệ, có viewBox, không ảnh/script/nguồn ngoài, chữ đúng font. |
+| ANI-A03 | Nhận diện | Icon/chữ/nút chỉ dùng màu nhận diện (≤ 4 màu); cảnh chỉ dùng bảng màu cảnh đã duyệt (≤ 16 màu) | Nghiêm trọng | auto | ✅ Đạt | Icon/chữ/nút chỉ dùng màu nhận diện, nhiều nhất 2 màu/hình (≤ 4); 24 cảnh dùng màu tự nhiên đã duyệt, nhiều nhất 13 màu/cảnh (≤ 16). |
+| ANI-A04 | Kỹ thuật | Có đủ các lớp tách để làm chuyển động | Chặn | auto | ✅ Đạt | 52 lớp khai báo đều có trong file SVG. |
+| ANI-A05 | An toàn thị giác | Không nhấp nháy nhanh — chu kỳ sáng/tối ≥ 0,4 giây (WCAG 2.3.1) | Chặn | auto | ✅ Đạt | 1 vòng lặp sáng/tối đều có chu kỳ ≥ 0.4s (≤ 2.5 lần/giây). |
+| ANI-A06 | Cấu trúc | Tờ xem trước khớp các file SVG hiện tại | Nhẹ | auto | ✅ Đạt | Tờ xem trước khớp các file SVG hiện tại. |
+| ANI-A07 | Thương hiệu | Linh vật PNG nền trong suốt, trùng bản gốc của kênh, không phóng to quá cỡ file | Nghiêm trọng | auto | ✅ Đạt | 5 hình linh vật: PNG nền trong suốt, trùng bản gốc của kênh, không phóng to quá cỡ file. |
+| ANI-C01 | Độ phủ | Mọi hoạt ảnh trong storyboard đã có, đúng mã cảnh | Chặn | Claude | ✅ Đạt | assets.yaml có đủ 30 asset của storyboard: 24 cảnh SVG vẽ bằng _src/ve_hinh.py, 5 PNG Khỉ chép từ kho kênh (ANI-A07), nút A-NUT-DANG-KY; mã file trùng mã storyboard; tờ assets_preview.png hiện đủ 30 ô. |
+| ANI-C02 | Chất lượng hình | Không lỗi hình — không vỡ nét, chi tiết thừa, vật thể xuyên nhau, hình méo | Chặn | Claude | ✅ Đạt | Xem tờ xem trước và từng hình ở 480 px (rsvg-convert): đã sửa bàn tay thí nghiệm từ khối chữ nhật thành bàn tay có ngón cái tách, 4 ngón dài ngắn khác nhau và găng len có đường dệt; sơ đồ 3 lớp vẽ thành 3 áo lồng nhau có tay áo; mưa trong A-NHA-HN đã cắt gọn trong khung cửa (trước đó mưa rơi cả trong nhà). Mọi SVG bọc clipPath 960×540, không tràn. |
+| ANI-C03 | Chất lượng chuyển động | Chuyển động tự nhiên (easing, có đà, có quán tính), không tuyến tính cứng | Nghiêm trọng | Claude | ✅ Đạt | Chuyển động lớp dùng bob (sin, có đà), twinkle, rotate cánh quạt, fall/rise lặp cho mưa, tuyết, gió (lặp liền mạch nên tuyến tính là đúng bản chất trôi); enter của storyboard có ease back_out/ease_out. |
+| ANI-C04 | Truyền đạt | Hoạt ảnh dễ hiểu, không gây hiểu sai hay rối mắt | Chặn | Claude | ✅ Đạt | Mỗi cảnh một ý rõ: hộp ấm 34 viên bi vs hộp lạnh 3 viên; hai thanh dẫn nhiệt gần bằng nhau; sợi len khô có túi khí trắng vs ẩm có giọt xanh + mũi tên nhiệt cam thoát ra; bản đồ có đường gió nét đứt chạy từ Xi-bia qua biển vào Bắc Bộ; đồng hồ 24 giờ phủ kín vs lát 30 phút. |
+| ANI-C05 | Nhận diện | Đúng phong cách nét trong bộ nhận diện (màu đã đo tự động) | Nghiêm trọng | Claude | ✅ Đạt | Phẳng, nét tròn (stroke-linecap/linejoin round), bóng đổ #0A2A66 25%; cảnh dùng màu scene_colors (ANI-A03 sạch); nút vàng #FFC907 chữ nâu #5E270E font Be Vietnam Pro; Khỉ là PNG gốc. |
+| ANI-C06 | Kỹ thuật | Vector hoặc độ phân giải đủ cho 1080p, nền trong suốt khi cần chồng lớp | Nghiêm trọng | Claude | ✅ Đạt | 24 cảnh + nút là SVG vector (viewBox 960×540 phóng 2× ra 1920×1080 không vỡ); PNG Khỉ 512 px hiển thị ở 14% bề rộng = 269 px, nhỏ hơn gốc; PNG nền trong suốt để chồng lên cảnh. |

@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 20 asset (13 khung). assets.yaml đủ 20 mục (animation sync): 16 SVG vẽ bằng _src/canh.py và ve_hinh.py (3 cảnh: biển nông, đáy biển đang bò, biển sâu lạnh; 13 sơ đồ/lớp phủ/icon/nút), 4 PNG linh vật chép từ kênh. Mọi asset trừ linh vật và nút THEO DÕI (pulse ở storyboard) đều có chuyển động lớp.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (20 hình, hai nền) và ghép thử cả 13 khung bằng hình thật theo box storyboard (/tmp/sx_ghep.png). Sửa sau khi xem: tay bạch tuộc đổi hướng cuộn ra ngoài và dài hơn (lần đầu cuộn vào trong thành một cụm); đáy biển sâu thành đá sẫm; sơ đồ tim lớn thêm mắt và tay cuộn đầu để đọc ra bạch tuộc (lần đầu giống sứa); bong bóng ống nghiệm cắt trong lòng ống (lần đầu tràn ra giá); nhiệt kế dời lên trên tay bạch tuộc; Khỉ vui dời khỏi mắt bạch tuộc ở khung lời mời. Ba tim lớp phủ tính theo cùng toạ độ thân bạch tuộc trong cảnh (OX, OY).'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, lớp phủ fade) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in/wipe/slide ease_out; tim lớn và giọt Cu ghi back_out; bong bóng, đá, tuyết biển trôi đều (rise/fall tuyến tính, đúng loại cho phép); chấm máu và chấm nhịp tim along tuyến tính; tia nước dashflow.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: bạch tuộc nhún 12 px, rong lắc, bong bóng nổi, ba tim đập (sống, ba tim); tim lớn mờ tỏ có dấu hỏi (ngừng?); chấm trắng vào mang, chấm xanh ra khỏi mang, hai tim mang đập (lấy ô xy); chấm xanh chạy ra tám tay, tim lớn đập mạnh (bơm khắp cơ thể); tim người và ba tim đập lệch nhịp (so sánh); bạch tuộc vọt lên 16 px, tia nước chạy, mũi tên ép đẩy qua lại (áp lực); chấm vàng chạy dọc nhịp tim qua đoạn phẳng, đá và rong trôi khi bạch tuộc bò; giọt máu nhún, bong bóng loé; hồng cầu nhún, hạt ô xy lắc; bong bóng ô xy nổi trong ống xanh; tuyết biển rơi, nhiệt kế nhún; tim cam nhấp nháy ở bong bóng bình luận.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường và mũi tên. Không dùng bộ lọc nhoè. Hình lặp lại dùng chung hàm: octopus() và arm() cho bạch tuộc ở cả ba cảnh; heart() cho mọi trái tim (lớp phủ, hai tim mang, tim lớn, so sánh, nhịp tim); octo_icon() cho sơ đồ phun nước; arrow(), bubbles(), weed(), rock(), flow() dùng chung.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 16 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 24% × 1080 = 259 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

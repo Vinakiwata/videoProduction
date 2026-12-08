@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 50,5 s (nguồn lời: ước tính theo âm tiết, 4,5 âm tiết/giây) qua tờ khung mỗi 3 s (/tmp/dx_atc.png), đối chiếu timing.yaml. 15 khung. Hình khớp câu đang đọc: 0 s đạp xe + ''đạp xe 20 phút: não bật chế độ học''; 2,7 s não bật công tắc ''khoa học đo được''; 5,9 s tim và máu lên não; 9,7 s BDNF phân bón; 13,5 s kết nối mới; 17,3 s đồng hồ ''20 phút đi bộ nhanh''; 20,0 s hai cột ''tập trung hơn, đọc hiểu tốt hơn''; 23,3 s hai thanh ''học từ mới nhanh hơn 20%''; 28,0 s dòng thời gian 4 tiếng + Khỉ; 32,7 s công thức; 35,4 s bạn nhỏ học ''vẫn nói được'' + Khỉ; 37,6 s sáng học/chiều đạp; 41,0 s ''mỗi người một khác''; 43,9 s ''20 phút'' bình luận + Khỉ; 47,1 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: ''đạp xe 20 phút: não bật chế độ học'' → ''khoa học đo được'' → máu lên não → BDNF phân bón → kết nối mới → ba thí nghiệm có số (20 phút, 20%, 4 tiếng) → ''đạp 20 phút rồi học'' → ''vẫn nói được'' → ''sáng học, chiều đạp'' → ''mỗi người một khác'' → ''mai thử không? 20 phút'' → theo dõi.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Chưa có giọng thật: manifest.voice_source = estimate (bộ giọng 13 đoạn sẽ gửi chủ dự án — điểm dừng 1). Chỉ nghe kịch bản vẫn hiểu mạch: câu đầu là lời hứa có con số; BDNF đọc ''bê đê en ép'' theo meta.pronunciation và được giải thích ngay; số đọc thành chữ. Sẽ duyệt lại cổng này trên giọng thật.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (theo ước tính): không ảnh bìa tĩnh — khung 0 đã là bạn nhỏ đạp xe (bánh quay, cây và vạch đường trôi), bong bóng não sáng và chữ móc 72 px; lời ''Hai mươi phút đạp xe có thể giúp bạn học nhanh hơn.'' vào từ 0 s cùng whoosh; 2,7 s cắt sang não bật công tắc đúng lời ''các nhà khoa học đã đo được điều này''.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 5 cảnh đúng kịch bản đã duyệt (móc → trong não → ba thí nghiệm → công thức → kết); mọi asset đã vẽ thật và ghép đúng ô (design ĐẠT); bong bóng não đã dời để không đè chữ móc và đầu bạn nhỏ.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: ước tính theo âm tiết (tổng 50,5 s trong ±15% của 55 s; timeline thêm nhịp thở sẽ về gần 55 s). Điểm vào theo âm tiết đã khớp lời; design lint SẠCH. Timeline chưa khoá: sẽ dựng lại animatic trên giọng thật rồi duyệt lại.'
+  fix: ''

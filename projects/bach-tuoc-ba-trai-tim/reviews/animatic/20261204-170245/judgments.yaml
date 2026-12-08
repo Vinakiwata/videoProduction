@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 44,3 s (nguồn lời: ước tính theo âm tiết, 4,55 âm tiết/giây) qua tờ khung mỗi 3 s (/tmp/bt/atc.png), đối chiếu timing.yaml. 13 khung. Hình khớp câu đang đọc: 0 s bạch tuộc + ''bạch tuộc: 3 trái tim, máu màu xanh''; 2,2 s ''1 tim ngừng khi bơi?''; 4,9 s hai tim mang + nhãn ''mang'', ''tim mang''; 8,5 s tim lớn bơm khắp cơ thể; 12,5 s ''chia việc cho 3 tim'' tim người/ba tim; 16,3 s phun nước, áp lực tăng; 20,5 s ''tim ngừng, nên thích bò'' + Khỉ; 23,6 s giọt ''Cu''; 25,0 s hồng cầu ''Fe''; 28,1 s hai ống nghiệm + Khỉ; 33,0 s biển sâu lạnh; 37,2 s ''bạn muốn mấy trái tim?'' + ''3? 8? 100?'' + Khỉ; 41,0 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: bạch tuộc có ba tim → một tim có dấu hỏi → hai tim cạnh mang → tim lớn bơm ra tay → người 4 ngăn / bạch tuộc 3 tim → phun nước bị ép → tim ngừng, bò dưới đáy → Cu màu xanh → Fe màu đỏ → ống có / thiếu ô xy → biển lạnh → hỏi mấy trái tim → theo dõi.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Chưa có giọng thật: manifest.voice_source = estimate (bộ giọng 13 đoạn sẽ gửi chủ dự án — điểm dừng 1). Chỉ nghe kịch bản vẫn hiểu mạch: câu đầu là hai sự thật lạ, câu hai mở vòng tò mò được trả ở 20 s; không thuật ngữ nước ngoài; số đọc thành chữ. Sẽ duyệt lại cổng này trên giọng thật.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (theo ước tính): không ảnh bìa tĩnh — khung 0 đã là bạch tuộc đang bơi (nhún, rong lắc, bong bóng), ba tim đập và chữ móc 72 px; lời ''Bạch tuộc có ba trái tim, và máu màu xanh.'' vào từ 0 s cùng whoosh; 2,2 s tim lớn hoá trắng mờ có dấu hỏi đúng lời ''một trái tim ngừng đập mỗi khi nó bơi''.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 5 cảnh đúng kịch bản đã duyệt (móc → ba tim chia việc → tim ngừng khi bơi → máu xanh → kết); mọi asset đã vẽ thật và ghép đúng ô (design ĐẠT); Khỉ vui đã dời khỏi bạch tuộc ở khung lời mời.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: ước tính theo âm tiết (tổng 44,3 s trong ±15% của 48 s; timeline thêm nhịp thở sẽ về gần 48–50 s). Điểm vào theo âm tiết đã khớp lời; design lint SẠCH. Timeline chưa khoá: sẽ dựng lại animatic trên giọng thật rồi duyệt lại.'
+  fix: ''

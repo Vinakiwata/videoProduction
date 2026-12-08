@@ -1,0 +1,39 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Chặn] Bố cục từng khung hình khớp storyboard (vị trí, thứ tự lớp, nền)
+#   Đối chiếu check/contact.png với 02_design/frames/*.png từng mã khung hình. Xem thêm check/contact_ui.png (chồng giao diện nền tảng che nhiều nhất) — Khỉ, chữ, nút không nằm dưới vùng che. Ghi khung lệch bố cục hay thiếu phần tử.
+PRS-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Chuyển cảnh mượt, đúng loại đã khai
+#   Xem các khung vai 'transition' trong contact.png và mở trang ở chế độ xem để tua qua từng chỗ chuyển cảnh.
+PRS-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Chuyển động tự nhiên, khớp lời đọc
+#   Chủ dự án chấm mục này. Người duyệt mở 07_presentation/index.html (chế độ xem, có tiếng), bật lớp phủ từng nền tảng ở ô 'giao diện', xem hết một lượt. Ghi mốc giây chỗ hình đi trước/sau lời hoặc chuyển động máy móc.
+PRS-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Chữ đúng font nhận diện, đọc rõ, không lỗi dấu tiếng Việt
+#   Xem các khung có chữ ở cỡ thật. Dấu chồng (ặ, ổ, ữ…) không vỡ, không rơi về font dự phòng.
+PRS-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Linh vật và thương hiệu đúng luật kênh
+#   Linh vật đúng 2–3 lần phản ứng + kết video, không che nội dung chính; màu nền/chữ theo brand; không méo PNG.
+PRS-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""

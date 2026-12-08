@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 198 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/b_th3.png): ''24 KM/GIÂY'' vàng to, ''SAO TÊN LỬA VẪN BẮN TRÚNG?'' trắng trên dải xanh đậm viền vàng vẫn đọc rõ; Sao Hỏa cam lớn có vệt tốc độ và vòng bia, tên lửa bay tới theo đường chấm, Khỉ thắc mắc và logo — hiểu ngay chủ đề. Không ảnh thật, không logo NASA.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Hành tinh chạy 24 km/giây, sao tên lửa vẫn bắn trúng? 🚀' dài 55 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng câu trên ảnh bìa; có từ khoá người ta gõ ('tên lửa', '24 km/giây'). Video trả lời đủ bằng ba bí mật — không giật tít.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (4.796 ký tự cả tiêu đề, nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng đúng câu móc của video, rồi tóm tắt đúng thứ tự ba bí mật với các con số trong video (30 km/giây, chừng 3 km/giây, gần 7 tháng, 472 triệu km, 203 ngày, 45°, 26 tháng, 3 lần nắn đường, chừng 8 km) và cú lật Sao Hỏa đuổi kịp tàu → câu hỏi bình luận → lời kêu gọi giống trong video. Không câu lặp, chính tả đúng; 16 nguồn rút gọn không trùng tên. TikTok/Reels: 1 câu móc + emoji vừa phải; đã sửa chú thích Reels từ ''Ba bí mật của NASA'' thành ''Ba bí mật bất ngờ'' vì lời đọc không nêu tên NASA. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật của tàu hay Sao Hỏa.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về du hành vũ trụ; tên tàu Perseverance và nguồn NASA là dẫn chứng, không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn.'
+  fix: ''

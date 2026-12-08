@@ -1,0 +1,3221 @@
+meta:
+  title: Rét Hà Nội 12°C buốt hơn châu Âu 5°C
+  canvas:
+    width: 1920
+    height: 1080
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh hoạ vẽ như phong cảnh thật bằng màu tự nhiên trong scene_colors; icon, chữ, nút dùng bảng màu Khỉ Khám Phá (xanh dương, vàng, trắng, nâu gỗ, cam, xanh lá). Khung giải thích nền xanh đậm #0B3D91 (chủ dự án chọn 28/11/2026, giữ cảm giác của kênh trước); mọi chữ đặt trên tấm nền xanh đậm. Linh vật Khỉ (PNG gốc của bộ nhận diện) phản ứng 2–3 lần ở điểm nhấn và có mặt ở cảnh kết. Khung ngang 16:9 cho YouTube; khung điều tra thám tử xuyên suốt; chữ ở góc trên trái, Khỉ góc dưới phải.'
+assets:
+- id: A-HN-MUA
+  kind: scene
+  description: Cầu sắt dài nhiều nhịp vắt qua sông dưới trời xám mưa phùn, vài người đi xe máy mặc áo mưa co ro, vệt mưa phùn chéo
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#B4B4BC'
+  - '#145A9E'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHAU-AU
+  kind: scene
+  description: 'Phố châu Âu nắng vàng: nhà mái dốc nhiều màu, quán cà phê vỉa hè có ô, bầu trời xanh trong, nhiệt kế đường phố'
+  colors:
+  - '#4A98D6'
+  - '#3FA7E0'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-BANG
+  kind: scene
+  description: 'Bảng điều tra bằng gỗ treo trên tường: các ảnh nghi phạm ghim bằng đinh, dây đỏ nối, giấy ghi chú'
+  colors:
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#0A2A66'
+- id: A-HOP-HOI
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: hai hộp không khí trong suốt 1 m³; hộp ấm nhiều viên bi hơi nước, hộp lạnh chỉ vài viên; nhiệt kế cạnh mỗi hộp'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#FF7A2F'
+  - '#8AA6CF'
+- id: A-THANH
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: hai thanh ngang ''dẫn nhiệt'' của không khí khô và không khí ẩm dài gần bằng nhau'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#FF7A2F'
+- id: A-SOI-LEN
+  kind: scene
+  description: 'Cận sợi len phóng to dưới kính hiển vi: các sợi vàng nâu đan chéo, giữa là nhiều túi khí tròn trong suốt'
+  colors:
+  - '#0A2A66'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#FFFFFF'
+- id: A-SOI-AM
+  kind: scene
+  description: Cùng sợi len phóng to nhưng giọt nước xanh chiếm chỗ các túi khí, sợi vải xẹp, mũi tên nhiệt cam thoát ra
+  colors:
+  - '#0A2A66'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHIM-SE
+  kind: scene
+  description: Chim sẻ nâu xù lông tròn như quả bóng đậu trên cành cây trơ lá, trời đông xanh nhạt
+  colors:
+  - '#8AA6CF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-AO-PHOI
+  kind: scene
+  description: Dây phơi trong ngõ ẩm trời xám, áo len treo nhỏ giọt mãi không khô, hơi ẩm mờ
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-QUAT
+  kind: scene
+  description: 'Bàn trong phòng: chiếc quạt đứng thổi gió về hai bàn tay, tay trái trần, tay phải đeo găng len ẩm có vạch lạnh xanh'
+  colors:
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#3FA7E0'
+  - '#8A5A2B'
+  - '#FFFFFF'
+- id: A-BAN-DO
+  kind: scene
+  description: 'Bản đồ châu Á phẳng: lục địa xanh lá nâu, biển xanh; vùng áp cao Xi-bia phía trên, mũi tên gió lạnh xanh đi xuống qua biển vào miền Bắc Việt Nam'
+  colors:
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFFFFF'
+  - '#0A2A66'
+- id: A-LOP-KHI
+  kind: scene
+  description: 'Sơ đồ cận da tay trên nền xanh đậm: lớp không khí ấm cam mỏng quanh da, mũi tên gió xanh thổi lớp ấm bay đi'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#3FA7E0'
+  - '#FFFFFF'
+- id: A-XE-MAY
+  kind: scene
+  description: Cận người đi xe máy trên cầu sắt dưới mưa phùn, khăn bay ngược, vệt gió, đồng hồ tốc độ
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#145A9E'
+  - '#FF7A2F'
+  - '#8A5A2B'
+  - '#3FA7E0'
+  - '#FFFFFF'
+- id: A-NHA-AU
+  kind: scene
+  description: 'Nội thất nhà châu Âu: tường dày, cửa sổ kính hai lớp có tuyết ngoài, lò sưởi dưới cửa sổ, sàn gỗ ấm, nhiệt kế trên tường'
+  colors:
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#8AA6CF'
+  - '#FFFFFF'
+- id: A-NHA-HN
+  kind: scene
+  description: 'Nội thất nhà ống Hà Nội: cửa xếp sắt rộng hở, sàn gạch men ô vuông lạnh, tường quét vôi, ngoài cửa mưa phùn, nhiệt kế trên tường'
+  colors:
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#5E5E66'
+  - '#FF7A2F'
+  - '#3FA7E0'
+  - '#FFFFFF'
+- id: A-24H
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: hai đồng hồ — bên trái vòng tròn xanh lạnh phủ kín 24 giờ, bên phải chỉ một lát 30 phút'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-HE
+  kind: scene
+  description: 'Phố mùa hè nắng gắt: mặt trời lớn, sóng nóng bốc lên mặt đường, cây xanh, nhiệt kế 38 độ'
+  colors:
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-AO-XU-LANH
+  kind: scene
+  description: Người xứ lạnh mặc áo khoác gió dày, mũ len, găng tay, giày kín, đi trên phố nắng lạnh
+  colors:
+  - '#4A98D6'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-AO-LEN-GIO
+  kind: scene
+  description: Người mặc nhiều lớp áo len mỏng, mũi tên gió xanh và vệt mưa phùn xuyên qua các lớp áo
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#FF7A2F'
+  - '#E3BC78'
+  - '#3FA7E0'
+  - '#FFFFFF'
+- id: A-NAO
+  kind: scene
+  description: 'Màn chia đôi: trái trời xám mưa phùn, phải nắng vàng; giữa là bộ não hồng nhạt đơn giản với nhiệt kế'
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#3FA7E0'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-3-LOP
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: ba lớp áo xếp chồng — lớp trong mỏng xanh, lớp giữa len vàng, lớp ngoài áo gió cam có giọt mưa trượt đi'
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#145A9E'
+- id: A-XE-CHE
+  kind: scene
+  description: 'Người đi xe máy che kín: áo gió, khẩu trang, găng, khăn quàng cổ, mũ bảo hiểm, đường mưa phùn'
+  colors:
+  - '#6F879E'
+  - '#8C8C94'
+  - '#145A9E'
+  - '#FF7A2F'
+  - '#E3BC78'
+  - '#3FA7E0'
+  - '#FFFFFF'
+- id: A-PHONG-AM
+  kind: scene
+  description: 'Phòng nhỏ ấm: thảm dày trên sàn gạch, khe cửa được chặn bằng gối dài, ánh đèn vàng ấm'
+  colors:
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-NOM
+  kind: scene
+  description: Cửa sổ kính mờ hơi nước có giọt chảy, tường nhà đọng nước như đổ mồ hôi, sàn gạch ướt bóng
+  colors:
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#3FA7E0'
+  - '#1F7FC4'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Linh vật Khỉ — tham-hoi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Linh vật Khỉ — ngac-nhien
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-NGAU
+  kind: mascot
+  description: Linh vật Khỉ — ngau
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngau
+- id: A-KHI-VUI
+  kind: mascot
+  description: Linh vật Khỉ — vui-mung
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Linh vật Khỉ — logo
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: logo
+- id: A-NUT-DANG-KY
+  kind: ui
+  description: Nút bo tròn vàng chữ ĐĂNG KÝ màu nâu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0.0
+  - 0.5
+  purpose: Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HN-MUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '12°C buốt hơn
+
+      5°C?'
+    style: label
+    font_px: 130
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 70
+      h: 34.1
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  thumbnail: true
+  notes: 'Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trùm chăn kín mít, chỉ lộ mắt. Chữ: 12°C'
+- id: S01-01-b
+  segment: S01-01
+  span:
+  - 0.5
+  - 1.0
+  purpose: Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trù
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HN-MUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '12°C buốt hơn
+
+      5°C?'
+    style: label
+    font_px: 130
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 70
+      h: 34.1
+  notes: 'Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trùm chăn kín mít, chỉ lộ mắt. Chữ: 12°C'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0.0
+  - 0.5
+  purpose: Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAU-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 5°C mà dễ chịu?
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Khỉ ở một thành phố châu Âu nắng, 5°C, một áo khoác, nhâm nhi cà phê ngoài trời, cười tươi. Chữ: 5°C'
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.5
+  - 1.0
+  purpose: Khỉ ở một thành phố châu Âu nắng, 5°C, một áo khoác, nhâm nhi cà phê ngoài trời, cười tươi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAU-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 5°C mà dễ chịu?
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: 'Khỉ ở một thành phố châu Âu nắng, 5°C, một áo khoác, nhâm nhi cà phê ngoài trời, cười tươi. Chữ: 5°C'
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HN-MUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '"Tại rét ẩm!"'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Bong bóng lời thoại nhiều người: "Tại rét ẩm!"'
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0.0
+  - 0.333
+  purpose: Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: chỉ đúng một phần
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
+- id: S01-04-b
+  segment: S01-04
+  span:
+  - 0.333
+  - 0.667
+  purpose: Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: chỉ đúng một phần
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
+- id: S01-04-c
+  segment: S01-04
+  span:
+  - 0.667
+  - 1.0
+  purpose: Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: chỉ đúng một phần
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 75
+      y: 50
+      w: 20
+      h: 35.6
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 2.0
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
+- id: S01-05-a
+  segment: S01-05
+  span:
+  - 0
+  - 1
+  purpose: Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Logo Khỉ Khám Phá bật ra, nhạc hiệu ngắn; chuyển sang bảng điều tra
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: độ ẩm trên 85%
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Bảng điều tra kiểu thám tử, ảnh nghi phạm: giọt hơi nước đeo kính đen; nhãn "độ ẩm > 85%"'
+- id: S02-01-b
+  segment: S02-01
+  span:
+  - 0.5
+  - 1.0
+  purpose: 'Bảng điều tra kiểu thám tử, ảnh nghi phạm: giọt hơi nước đeo kính đen; nhãn "độ ẩm > 85%"'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HN-MUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: độ ẩm trên 85%
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: 'Bảng điều tra kiểu thám tử, ảnh nghi phạm: giọt hơi nước đeo kính đen; nhãn "độ ẩm > 85%"'
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAU-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'châu Âu: khô hơn'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Bản đồ châu Âu tông khô, nhãn "khô hơn"
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LOP-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: nước dẫn nhiệt tốt?
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"
+- id: S02-03-b
+  segment: S02-03
+  span:
+  - 0.5
+  - 1.0
+  purpose: Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LOP-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: nước dẫn nhiệt tốt?
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HOP-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: khoan đã!
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Khỉ giơ tay "khoan đã", cầm kính lúp soi vào không khí
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HOP-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: ít hơi nước
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Hộp trong suốt 1 m³ không khí; trời càng lạnh, hộp càng ít viên bi hơi nước
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HOP-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'chưa tới vài
+
+      phần trăm'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Hộp 1 m³ ghi 90% vẫn gần như trống, chỉ vài viên bi hơi nước
+- id: S02-06-b
+  segment: S02-06
+  span:
+  - 0.5
+  - 1.0
+  purpose: Hộp 1 m³ ghi 90% vẫn gần như trống, chỉ vài viên bi hơi nước
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HOP-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'chưa tới vài
+
+      phần trăm'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: Hộp 1 m³ ghi 90% vẫn gần như trống, chỉ vài viên bi hơi nước
+- id: S02-07-a
+  segment: S02-07
+  span:
+  - 0
+  - 1
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-THANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'dẫn nhiệt gần
+
+      như bằng nhau'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Hai thanh so sánh dẫn nhiệt: không khí khô và không khí ẩm gần như bằng nhau'
+- id: S02-08-a
+  segment: S02-08
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: chưa đủ bằng chứng
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
+- id: S02-08-b
+  segment: S02-08
+  span:
+  - 0.333
+  - 0.667
+  purpose: Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: chưa đủ bằng chứng
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
+- id: S02-08-c
+  segment: S02-08
+  span:
+  - 0.667
+  - 1.0
+  purpose: Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: chưa đủ bằng chứng
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 75
+      y: 50
+      w: 20
+      h: 35.6
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 2.0
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
+- id: S02-09-a
+  segment: S02-09
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-LEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Ống kính chuyển sang chiếc áo len
+- id: S02-09-b
+  segment: S02-09
+  span:
+  - 0.5
+  - 1.0
+  purpose: Ống kính chuyển sang chiếc áo len
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-LEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Ống kính chuyển sang chiếc áo len
+- id: S02-10-a
+  segment: S02-10
+  span:
+  - 0
+  - 1
+  purpose: 'Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-LEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Ống kính tiến vào chiếc áo len, sợi vải hiện dần
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SOI-LEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'túi khí =
+
+      cách nhiệt'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Phóng to sợi len dưới kính hiển vi: hàng triệu túi khí nhỏ'
+- id: S03-01-b
+  segment: S03-01
+  span:
+  - 0.5
+  - 1.0
+  purpose: 'Phóng to sợi len dưới kính hiển vi: hàng triệu túi khí nhỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-LEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'túi khí =
+
+      cách nhiệt'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: 'Phóng to sợi len dưới kính hiển vi: hàng triệu túi khí nhỏ'
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHIM-SE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Chim sẻ xù lông trên cành
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'nước chiếm chỗ
+
+      túi khí'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Mưa phùn bám vào sợi vải, túi khí bị nước chiếm chỗ, sợi vải xẹp xuống
+- id: S03-03-b
+  segment: S03-03
+  span:
+  - 0.5
+  - 1.0
+  purpose: Mưa phùn bám vào sợi vải, túi khí bị nước chiếm chỗ, sợi vải xẹp xuống
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'nước chiếm chỗ
+
+      túi khí'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: Mưa phùn bám vào sợi vải, túi khí bị nước chiếm chỗ, sợi vải xẹp xuống
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: giả thuyết hàng đầu
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
+- id: S03-04-b
+  segment: S03-04
+  span:
+  - 0.333
+  - 0.667
+  purpose: Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: giả thuyết hàng đầu
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
+- id: S03-04-c
+  segment: S03-04
+  span:
+  - 0.667
+  - 1.0
+  purpose: Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SOI-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: giả thuyết hàng đầu
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-PHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Áo phơi mãi không khô; Khỉ rùng mình
+- id: S03-05-b
+  segment: S03-05
+  span:
+  - 0.5
+  - 1.0
+  purpose: Áo phơi mãi không khô; Khỉ rùng mình
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-PHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Áo phơi mãi không khô; Khỉ rùng mình
+- id: S03-06-a
+  segment: S03-06
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-QUAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'thử: găng ẩm
+
+      trước quạt'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm'
+- id: S03-06-b
+  segment: S03-06
+  span:
+  - 0.333
+  - 0.667
+  purpose: 'Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh q'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-QUAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'thử: găng ẩm
+
+      trước quạt'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: 'Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm'
+- id: S03-06-c
+  segment: S03-06
+  span:
+  - 0.667
+  - 1.0
+  purpose: 'Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh q'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-QUAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'thử: găng ẩm
+
+      trước quạt'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: 'Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm'
+- id: S03-07-a
+  segment: S03-07
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-QUAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Vạch lạnh xanh lan quanh găng ẩm; Khỉ rụt tay
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAN-DO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: áp cao Xi-bia
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Bản đồ: khối khí lạnh từ Xi-bia di chuyển xuống phía Nam'
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BAN-DO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Mũi tên gió đi qua biển, nhặt hơi ẩm, tràn vào Bắc Bộ
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.5
+  - 1.0
+  purpose: Mũi tên gió đi qua biển, nhặt hơi ẩm, tràn vào Bắc Bộ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BAN-DO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Mũi tên gió đi qua biển, nhặt hơi ẩm, tràn vào Bắc Bộ
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LOP-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: nhiệt độ cảm nhận
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
+- id: S04-03-b
+  segment: S04-03
+  span:
+  - 0.333
+  - 0.667
+  purpose: Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LOP-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: nhiệt độ cảm nhận
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
+- id: S04-03-c
+  segment: S04-03
+  span:
+  - 0.667
+  - 1.0
+  purpose: Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LOP-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: nhiệt độ cảm nhận
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-MAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '40 km/h giữa
+
+      trời 12°C'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
+- id: S04-04-b
+  segment: S04-04
+  span:
+  - 0.333
+  - 0.667
+  purpose: Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-MAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '40 km/h giữa
+
+      trời 12°C'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
+- id: S04-04-c
+  segment: S04-04
+  span:
+  - 0.667
+  - 1.0
+  purpose: Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-MAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '40 km/h giữa
+
+      trời 12°C'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-MAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: 'Ba nhãn bật lần lượt quanh Khỉ: lạnh, gió, ẩm'
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Mũi tên gió quét ngang khung, chuyển sang hai ngôi nhà
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CHAU-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: trong nhà 20°C
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Chia đôi màn hình: nhà châu Âu tường dày, cửa kính hai lớp, nhiệt kế trong nhà 20°C'
+- id: S05-01-b
+  segment: S05-01
+  span:
+  - 0.5
+  - 1.0
+  purpose: 'Chia đôi màn hình: nhà châu Âu tường dày, cửa kính hai lớp, nhiệt kế trong nhà 20°C'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: trong nhà 20°C
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: 'Chia đôi màn hình: nhà châu Âu tường dày, cửa kính hai lớp, nhiệt kế trong nhà 20°C'
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Người bước vào nhà cởi áo khoác; biểu tượng lò sưởi
+- id: S05-02-b
+  segment: S05-02
+  span:
+  - 0.5
+  - 1.0
+  purpose: Người bước vào nhà cởi áo khoác; biểu tượng lò sưởi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Người bước vào nhà cởi áo khoác; biểu tượng lò sưởi
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-HN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: trong nhà 14°C
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Nhà ống Hà Nội cửa rộng, sàn gạch men; nhiệt kế trong nhà 14°C
+- id: S05-03-b
+  segment: S05-03
+  span:
+  - 0.5
+  - 1.0
+  purpose: Nhà ống Hà Nội cửa rộng, sàn gạch men; nhiệt kế trong nhà 14°C
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-HN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: trong nhà 14°C
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Nhà ống Hà Nội cửa rộng, sàn gạch men; nhiệt kế trong nhà 14°C
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-HN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Hai nhiệt kế trong và ngoài gần bằng nhau
+- id: S05-04-b
+  segment: S05-04
+  span:
+  - 0.5
+  - 1.0
+  purpose: Hai nhiệt kế trong và ngoài gần bằng nhau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-HN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Hai nhiệt kế trong và ngoài gần bằng nhau
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
+- id: S05-05-b
+  segment: S05-05
+  span:
+  - 0.333
+  - 0.667
+  purpose: Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-AU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
+- id: S05-05-c
+  segment: S05-05
+  span:
+  - 0.667
+  - 1.0
+  purpose: Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-HN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-24H
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '12°C × 24 giờ vs
+
+      5°C × 30 phút'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Chữ to: 12°C × 24 giờ vs 5°C × 30 phút'
+- id: S05-06-b
+  segment: S05-06
+  span:
+  - 0.5
+  - 1.0
+  purpose: 'Chữ to: 12°C × 24 giờ vs 5°C × 30 phút'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-24H
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: '12°C × 24 giờ vs
+
+      5°C × 30 phút'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: 'Chữ to: 12°C × 24 giờ vs 5°C × 30 phút'
+- id: S05-07-a
+  segment: S05-07
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-24H
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Hai nhiệt kế đặt cạnh nhau, đồng hồ 24 giờ quay
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: quen nóng 38°C
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Khỉ đổ mồ hôi giữa trưa hè 38°C, tua nhanh sang mùa đông run rẩy
+- id: S06-01-b
+  segment: S06-01
+  span:
+  - 0.5
+  - 1.0
+  purpose: Khỉ đổ mồ hôi giữa trưa hè 38°C, tua nhanh sang mùa đông run rẩy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HN-MUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: quen nóng 38°C
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Khỉ đổ mồ hôi giữa trưa hè 38°C, tua nhanh sang mùa đông run rẩy
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-XU-LANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Người châu Âu mặc áo khoác gió, mũ, găng
+- id: S06-02-b
+  segment: S06-02
+  span:
+  - 0.5
+  - 1.0
+  purpose: Người châu Âu mặc áo khoác gió, mũ, găng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-XU-LANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Người châu Âu mặc áo khoác gió, mũ, găng
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0.0
+  - 0.5
+  purpose: 'Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-LEN-GIO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: thiếu lớp chắn gió
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Mũi tên gió xuyên qua nhiều lớp áo len
+- id: S06-03-b
+  segment: S06-03
+  span:
+  - 0.5
+  - 1.0
+  purpose: Mũi tên gió xuyên qua nhiều lớp áo len
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-LEN-GIO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: thiếu lớp chắn gió
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Mũi tên gió xuyên qua nhiều lớp áo len
+- id: S06-04-a
+  segment: S06-04
+  span:
+  - 0.0
+  - 0.333
+  purpose: 'Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: não chờ đợi lạnh
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
+- id: S06-04-b
+  segment: S06-04
+  span:
+  - 0.333
+  - 0.667
+  purpose: Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: não chờ đợi lạnh
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
+- id: S06-04-c
+  segment: S06-04
+  span:
+  - 0.667
+  - 1.0
+  purpose: Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: não chờ đợi lạnh
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
+- id: S06-05-a
+  segment: S06-05
+  span:
+  - 0
+  - 1
+  purpose: 'Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Bốn ảnh thủ phạm bay lên bảng điều tra
+- id: S07-01-a
+  segment: S07-01
+  span:
+  - 0.0
+  - 0.5
+  purpose: Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 4 thủ phạm
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: 'Bảng điều tra hoàn chỉnh: 4 thủ phạm nối dây đỏ vào ảnh "RÉT BUỐT HÀ NỘI"'
+- id: S07-01-b
+  segment: S07-01
+  span:
+  - 0.5
+  - 1.0
+  purpose: 'Bảng điều tra hoàn chỉnh: 4 thủ phạm nối dây đỏ vào ảnh "RÉT BUỐT HÀ NỘI"'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 4 thủ phạm
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: 'Bảng điều tra hoàn chỉnh: 4 thủ phạm nối dây đỏ vào ảnh "RÉT BUỐT HÀ NỘI"'
+- id: S07-02-a
+  segment: S07-02
+  span:
+  - 0.0
+  - 0.5
+  purpose: Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Từng ảnh thủ phạm sáng lên lần lượt
+- id: S07-02-b
+  segment: S07-02
+  span:
+  - 0.5
+  - 1.0
+  purpose: Từng ảnh thủ phạm sáng lên lần lượt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Từng ảnh thủ phạm sáng lên lần lượt
+- id: S07-03-a
+  segment: S07-03
+  span:
+  - 0.0
+  - 0.333
+  purpose: Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-3-LOP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: khô, ấm, chắn gió
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
+- id: S07-03-b
+  segment: S07-03
+  span:
+  - 0.333
+  - 0.667
+  purpose: Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-3-LOP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: khô, ấm, chắn gió
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
+- id: S07-03-c
+  segment: S07-03
+  span:
+  - 0.667
+  - 1.0
+  purpose: Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-3-LOP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: khô, ấm, chắn gió
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  - id: e7
+    asset: A-KHI-NGAU
+    box:
+      x: 75
+      y: 50
+      w: 20
+      h: 35.6
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 2.0
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
+- id: S07-04-a
+  segment: S07-04
+  span:
+  - 0.0
+  - 0.5
+  purpose: Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-CHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ thay tất; Khỉ đội mũ, khẩu trang, găng trên xe máy
+- id: S07-04-b
+  segment: S07-04
+  span:
+  - 0.5
+  - 1.0
+  purpose: Khỉ thay tất; Khỉ đội mũ, khẩu trang, găng trên xe máy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-CHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ thay tất; Khỉ đội mũ, khẩu trang, găng trên xe máy
+- id: S07-05-a
+  segment: S07-05
+  span:
+  - 0.0
+  - 0.5
+  purpose: Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'giữ ấm một
+
+      phòng nhỏ'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Thảm trên sàn gạch, khe cửa được bịt, một phòng nhỏ tỏa sáng ấm
+- id: S07-05-b
+  segment: S07-05
+  span:
+  - 0.5
+  - 1.0
+  purpose: Thảm trên sàn gạch, khe cửa được bịt, một phòng nhỏ tỏa sáng ấm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'giữ ấm một
+
+      phòng nhỏ'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 22.2
+  notes: Thảm trên sàn gạch, khe cửa được bịt, một phòng nhỏ tỏa sáng ấm
+- id: S07-06-a
+  segment: S07-06
+  span:
+  - 0
+  - 1
+  purpose: Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-3-LOP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ mặc đủ 3 lớp, giơ ngón cái
+- id: S08-01-a
+  segment: S08-01
+  span:
+  - 0.0
+  - 0.333
+  purpose: Hứa tập sau về nồm, mời bình luận và đăng ký
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NOM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'tập sau: nồm'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop nhẹ
+    target: e1
+    event: enter
+  notes: Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
+- id: S08-01-b
+  segment: S08-01
+  span:
+  - 0.333
+  - 0.667
+  purpose: Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_left
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NOM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'tập sau: nồm'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
+- id: S08-01-c
+  segment: S08-01
+  span:
+  - 0.667
+  - 1.0
+  purpose: Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NOM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    text: 'tập sau: nồm'
+    style: label
+    font_px: 84
+    color: '#FFC907'
+    box:
+      x: 6
+      y: 7
+      w: 52
+      h: 12.2
+  notes: Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
+- id: S08-02-a
+  segment: S08-02
+  span:
+  - 0
+  - 1
+  purpose: Hứa tập sau về nồm, mời bình luận và đăng ký
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: pan_right
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NOM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: Khỉ cầm kính lúp, nhãn tập sau
+- id: S08-03-a
+  segment: S08-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem, mời bình luận và đăng ký kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 8
+      y: 14
+      w: 20
+      h: 35.6
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 32
+      y: 18
+      w: 44
+      h: 25.0
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    text: Bạn thấy rét ở đâu buốt nhất?
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 32
+      y: 46
+      w: 50
+      h: 8.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-DANG-KY
+    box:
+      x: 32
+      y: 60
+      w: 22
+      h: 11
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 76
+      y: 48
+      w: 18
+      h: 32.0
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 2.0
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 6
+      y: 94
+      w: 40
+      h: 4.3
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
+  notes: 'Màn kết: logo, cảm ơn, câu hỏi bình luận, nút ĐĂNG KÝ, Khỉ vui mừng, nhãn AI sát mép dưới.'

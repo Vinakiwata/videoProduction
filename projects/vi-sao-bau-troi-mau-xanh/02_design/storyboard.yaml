@@ -1,0 +1,276 @@
+meta:
+  title: Vì sao bầu trời màu xanh?
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+# Bảng màu quang phổ (chủ dự án duyệt 29/11/2026): chỉ cho asset spectrum: true (lăng kính, sóng, tia màu)
+spectrum_palette: ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#3949AB', '#8E24AA']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh hoạ (kind scene) vẽ như phong cảnh thật bằng màu tự nhiên; icon, chữ, nút dùng bảng màu Khỉ Khám Phá; khung giải thích nền xanh đậm #0B3D91; mọi chữ trên tấm nền xanh đậm; minh hoạ ánh sáng dùng bảng màu quang phổ; linh vật Khỉ (PNG gốc) phản ứng ở điểm nhấn và ở cảnh kết
+# Khung dọc 9:16: chuỗi ý xếp từ trên xuống; vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+# Bài học video trước: ảnh bìa có tiếng móc (không im lặng); mọi chữ là phần tử chữ thật ≥ 48 px (không vẽ chữ trong SVG).
+assets:
+  - {id: A-TROI-DONG-CO, kind: scene, description: 'Phong cảnh trưa nắng khung dọc: bầu trời trong xanh chiếm 62% phía trên, xanh đậm ở đỉnh nhạt dần về chân trời, vài đám mây trắng mỏng ở góc phải, dãy đồi xa xanh thẫm ở đường chân trời (62% chiều cao), đồng cỏ xanh tươi phía dưới có vài bụi cây và hai cây tán tròn bên trái; không có Mặt Trời (Mặt Trời là asset riêng)', colors: ['#1F7FC4', '#4A98D6', '#8AA6CF', '#FFFFFF', '#3E9B4F', '#7CC36A', '#5AA84C', '#2F7A3A', '#6B4A2E']}
+  - {id: A-HOANG-HON, kind: scene, description: 'Hoàng hôn trên biển khung dọc: trời trên cùng xanh sẫm chuyển dần sang cam rực rồi vàng nhạt sát chân trời ở 55% chiều cao, Mặt Trời tròn vàng nhạt nửa chìm trên mặt biển, biển xanh đậm có vệt sáng cam phản chiếu dài từ Mặt Trời xuống, dải bãi cát vàng ở 12% dưới cùng', colors: ['#0A2A66', '#5B7DB1', '#FF7A2F', '#F2D49B', '#145A9E', '#E3BC78']}
+  - {id: A-MAT-TROI, kind: illustration, description: 'Mặt Trời tròn vàng với lõi trắng sáng và 10 tia ngắn bo tròn — trông gần như trắng ở giữa để gợi "ánh nắng trắng"', colors: ['#FFC907', '#FFFFFF']}
+  - {id: A-TIA-NANG, kind: diagram, description: 'Ba tia nắng trắng thẳng, mờ dần, chiếu chéo từ góc trên trái xuống dưới phải (từ Mặt Trời xuống đồng cỏ)', colors: ['#FFFFFF']}
+  - {id: A-DAU-HOI, kind: icon, description: 'Dấu chấm hỏi lớn bo tròn màu vàng có viền trắng mảnh', colors: ['#FFC907', '#FFFFFF']}
+  - {id: A-LANG-KINH, kind: diagram, spectrum: true, description: 'Lăng kính tam giác trong suốt viền trắng ở giữa; một tia sáng trắng đi từ trên xuống đâm vào cạnh trái lăng kính, ló ra phía dưới thành dải xoè 7 màu cầu vồng (đỏ ở trên cùng của dải, tím ở dưới cùng) toả xuống phía dưới khung', colors: ['#FFFFFF', '#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#3949AB', '#8E24AA']}
+  - {id: A-SONG-DO, kind: diagram, spectrum: true, description: 'Sóng hình sin màu đỏ nét dày bo tròn chạy ngang, bước sóng DÀI: chỉ 2 chu kỳ trên toàn chiều rộng; hai vạch trắng nhỏ đánh dấu khoảng cách giữa hai đỉnh', colors: ['#E53935', '#FFFFFF']}
+  - {id: A-SONG-XANH, kind: diagram, spectrum: true, description: 'Hai sóng hình sin chạy ngang sát nhau, bước sóng NGẮN: sóng xanh lam 7 chu kỳ ở trên, sóng tím 8 chu kỳ mảnh hơn ở dưới; cùng chiều rộng với sóng đỏ để so sánh', colors: ['#1E88E5', '#8E24AA']}
+  - {id: A-PHAN-TU, kind: diagram, description: 'Khoảng 40 phân tử khí nhỏ lơ lửng rải đều: mỗi phân tử là hai chấm tròn trắng dính nhau (kiểu N2, O2), kích thước khác nhau chút ít, một số mờ hơn ở xa', colors: ['#FFFFFF']}
+  - {id: A-TAN-XA, kind: diagram, spectrum: true, description: 'Tán xạ: một tia sáng trắng từ góc trên trái đi vào một phân tử trắng lớn ở giữa; từ phân tử toả ra 12 mũi tên theo mọi hướng (đều quanh 360 độ) — 8 mũi xanh lam dài và đậm, 4 mũi đỏ và vàng ngắn, mảnh (mọi màu đều bị tán xạ nhưng xanh mạnh hơn nhiều)', colors: ['#FFFFFF', '#1E88E5', '#E53935', '#FDD835']}
+  - {id: A-XANH-TOE, kind: diagram, spectrum: true, description: 'Tia xanh lam đi từ trên trái vào đám phân tử rồi vỡ ra thành nhiều mũi tên xanh nhỏ bắn tung toé khắp các hướng', colors: ['#1E88E5', '#FFFFFF']}
+  - {id: A-TIA-DO, kind: diagram, spectrum: true, description: 'Tia đỏ thẳng, đi từ trên trái xuống dưới phải xuyên qua đám phân tử gần như không đổi hướng, đầu mũi tên đỏ ở cuối', colors: ['#E53935']}
+  - {id: A-MUI-TEN-XANH, kind: diagram, spectrum: true, description: '12 mũi tên xanh lam mảnh từ khắp bầu trời (trên, trái, phải) cùng hội tụ về một điểm ở giữa phía dưới (mắt người xem / Khỉ)', colors: ['#1E88E5', '#FFFFFF']}
+  - {id: A-COT-SO-SANH, kind: diagram, spectrum: true, description: 'Biểu đồ hai cột bo góc: cột xanh lam cao (lượng ánh xanh trong nắng) và cột tím thấp hơn hẳn (lượng ánh tím), đứng trên một đường nền trắng; không có chữ trong hình', colors: ['#1E88E5', '#8E24AA', '#FFFFFF']}
+  - {id: A-MAT, kind: icon, description: 'Con mắt cách điệu phẳng: lòng trắng, mống mắt xanh dương, con ngươi xanh đậm, hai tia sáng xanh nhỏ đi vào mắt', colors: ['#FFFFFF', '#0078E0', '#0B3D91']}
+  - {id: A-KHI-QUYEN, kind: diagram, description: 'Mặt cắt Trái Đất nhìn từ vũ trụ: cung tròn Trái Đất lớn chiếm nửa dưới (đất xanh lá, biển xanh dương), lớp khí quyển là vành trắng mờ dày đều ôm quanh; một chấm vàng nhỏ (người quan sát) ở đỉnh cung, đúng giữa chiều ngang và ở 20% chiều cao của hình — mọi tia nắng ở S04-02/S04-03 kết thúc tại chấm này', colors: ['#669F2D', '#0078E0', '#FFFFFF', '#FFC907']}
+  - {id: A-TIA-TRUA, kind: diagram, description: 'Tia nắng buổi trưa: tia trắng ngắn thẳng đứng từ Mặt Trời nhỏ trên cao đi xuyên lớp khí quyển mỏng xuống chấm người quan sát', colors: ['#FFFFFF', '#FFC907']}
+  - {id: A-TIA-CHIEU, kind: diagram, spectrum: true, description: 'Tia nắng hoàng hôn: tia dài đi xiên gần như nằm ngang từ Mặt Trời thấp bên trái, xuyên qua lớp khí quyển dày tới chấm người quan sát; đầu tia trắng, càng đi càng ngả vàng, cam rồi đỏ', colors: ['#FFFFFF', '#FDD835', '#FB8C00', '#E53935']}
+  - {id: A-XANH-RUNG, kind: diagram, spectrum: true, description: 'Các chấm xanh lam nhỏ rơi rụng dần khỏi tia nắng hoàng hôn dọc đường đi (dày ở đầu tia, thưa dần về cuối), bay toả ra hai bên', colors: ['#1E88E5']}
+  - {id: A-ICON-NGAY, kind: icon, description: 'Ô vuông bo góc: trời xanh dương với Mặt Trời vàng tròn ở giữa — biểu tượng ban ngày', colors: ['#0078E0', '#FFC907', '#FFFFFF']}
+  - {id: A-ICON-CHIEU, kind: icon, description: 'Ô vuông bo góc: trời cam với nửa Mặt Trời vàng chìm xuống mặt biển xanh đậm — biểu tượng hoàng hôn', colors: ['#FD8305', '#FFC907', '#0B3D91']}
+  - {id: A-NUT-DANG-KY, kind: ui, description: 'Nút bo tròn lớn màu vàng, chữ "ĐĂNG KÝ" màu tối đậm ở giữa, tự thiết kế — không dùng logo YouTube', colors: ['#FFC907', '#5E270E']}
+  - {id: A-KHI-THAC-MAC, kind: mascot, expression: tham-hoi, description: 'Khỉ chống cằm thắc mắc, có dấu hỏi xanh — nêu câu hỏi mở đầu', colors: ['#FFC907', '#5E270E', '#0078E0']}
+  - {id: A-KHI-VUI, kind: mascot, expression: vui-mung, description: 'Khỉ reo vui giơ tay — lúc lộ đáp án bầu trời xanh', colors: ['#FFC907', '#5E270E', '#FD8305']}
+  - {id: A-KHI-NGAC-NHIEN, kind: mascot, expression: ngac-nhien, description: 'Khỉ ôm má ngạc nhiên, dấu chấm than cam — câu hỏi bất ngờ "ánh tím còn tán xạ mạnh hơn"', colors: ['#FFC907', '#5E270E', '#FD8305']}
+  - {id: A-KHI-LOGO, kind: mascot, expression: logo, description: 'Logo tròn Khỉ Khám Phá có bảng tên gỗ — cảnh kết', colors: ['#FFC907', '#5E270E', '#0078E0', '#669F2D']}
+shots:
+  - id: S01-00-a
+    segment: S01-00
+    thumbnail: true
+    span: [0, 1]
+    purpose: 'Ảnh bìa — nêu thẳng câu hỏi của video trên bầu trời xanh thật, cũng là ảnh bìa Shorts/TikTok'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, asset: A-TROI-DONG-CO, box: {x: 0, y: 0, w: 100, h: 100}}
+      - {id: e2, text: "Vì sao\nbầu trời\nmàu xanh?", style: title, font_px: 108, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 27.5}}
+      - {id: e3, asset: A-KHI-THAC-MAC, box: {x: 44, y: 53, w: 40, h: 22.5}}
+    sfx:
+      - {name: whoosh nhẹ, target: e2, event: enter}
+    notes: 'Khung tĩnh, mọi phần tử hiện đủ ngay khung 0 (không lượt vào) để khung đầu làm ảnh bìa. Tiếng whoosh nhẹ ở khung 0 để móc người lướt (bài học video trước — không để im lặng). Khỉ ngước nhìn lên trời.'
+  - id: S01-01-a
+    segment: S01-01
+    span: [0, 1]
+    purpose: 'Nghịch lý — ánh nắng trông trắng mà bầu trời lại xanh'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, asset: A-TROI-DONG-CO, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, asset: A-MAT-TROI, box: {x: 12, y: 13, w: 30, h: 16.9}, enter: {anim: scale_in, at: 0, dur_s: 0.5, ease: back_out}, loop: {anim: rotate, period_s: 12}}
+      - {id: e3, asset: A-TIA-NANG, box: {x: 20, y: 25, w: 50, h: 28}, enter: {anim: draw, at: 0.08, dur_s: 0.6, ease: ease_out}}
+      - {id: e4, text: 'Màu xanh từ đâu ra?', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 56, w: 76, h: 6}, enter: {anim: fade, at: 0.15, dur_s: 0.3}}
+      - {id: e5, asset: A-DAU-HOI, box: {x: 56, y: 15, w: 18, h: 16}, enter: {anim: pop, at: 0.62, dur_s: 0.4, ease: back_out}, loop: {anim: wiggle, period_s: 1.6}}
+      - {id: e6, asset: A-KHI-THAC-MAC, box: {x: 48, y: 63, w: 22, h: 12.4}, enter: {anim: pop, at: 0.5, dur_s: 0.4, ease: back_out}}
+    sfx:
+      - {name: pop, target: e5, event: enter}
+    notes: 'Mặt Trời góc trái trên, lõi gần như trắng; tia nắng trắng chiếu chéo xuống đồng cỏ. Dấu hỏi vàng bật cạnh Mặt Trời đúng câu "Màu xanh ấy từ đâu ra?". Khỉ nhỏ thắc mắc ở đồng cỏ góc phải dưới (trong vùng an toàn).'
+  - id: S02-01-a
+    segment: S02-01
+    span: [0, 1]
+    purpose: 'Ánh nắng trắng thật ra gồm nhiều màu như cầu vồng'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: Nhiều màu như cầu vồng, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 10}, enter: {anim: fade, at: 0.15, dur_s: 0.3}}
+      - {id: e2, asset: A-LANG-KINH, box: {x: 9, y: 23, w: 70, h: 55.1}, enter: {anim: draw, at: 0, dur_s: 1.2, ease: ease_out}}
+    sfx:
+      - {name: whoosh nhẹ, target: e2, event: enter}
+    notes: 'Tia trắng vẽ dần từ trên xuống vào lăng kính, rồi dải 7 màu xoè ra phía dưới (vẽ dần, draw). viewBox dọc 600×840.'
+  - id: S02-02-a
+    segment: S02-02
+    span: [0, 1]
+    purpose: 'Ánh đỏ sóng dài, ánh xanh và tím sóng ngắn'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: sóng dài, style: label, font_px: 64, color: '#FFFFFF', box: {x: 8, y: 17, w: 40, h: 6}, enter: {anim: fade, at: 0.05, dur_s: 0.3}}
+      - {id: e2, asset: A-SONG-DO, box: {x: 8, y: 24, w: 74, h: 14.1}, enter: {anim: draw, at: 0, dur_s: 0.8, ease: ease_out}, loop: {anim: flow}}
+      - {id: e3, text: sóng ngắn, style: label, font_px: 64, color: '#FFC907', box: {x: 8, y: 44, w: 40, h: 6}, enter: {anim: fade, at: 0.45, dur_s: 0.3}}
+      - {id: e4, asset: A-SONG-XANH, box: {x: 8, y: 51, w: 74, h: 14.1}, enter: {anim: draw, at: 0.42, dur_s: 0.8, ease: ease_out}, loop: {anim: flow}}
+    notes: 'Sóng đỏ trên, sóng xanh–tím dưới, cùng chiều rộng để so độ dài sóng; cả hai chảy chậm sang phải (flow). viewBox 800×270.'
+  - id: S03-01-a
+    segment: S03-01
+    span: [0, 1]
+    purpose: 'Không khí có vô số phân tử khí nhỏ hơn bước sóng ánh sáng rất nhiều'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: zoom_in, amount: 0.15}
+    transition_in: zoom_through
+    elements:
+      - {id: e1, asset: A-TROI-DONG-CO, box: {x: 0, y: 0, w: 100, h: 100}}
+      - {id: e2, asset: A-PHAN-TU, box: {x: 6, y: 18, w: 78, h: 40}, enter: {anim: fade, at: 0.05, dur_s: 0.5}, loop: {anim: bob, period_s: 2.4}}
+      - {id: e3, text: phân tử khí, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 50, h: 6}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e4, asset: A-SONG-DO, box: {x: 6, y: 33, w: 78, h: 14.9}, enter: {anim: draw, at: 0.45, dur_s: 0.8, ease: ease_out}}
+    notes: 'Zoom xuyên vào bầu trời của cảnh đồng cỏ; phân tử trắng lơ lửng phủ vùng trời. Sóng đỏ dài vắt ngang qua đám phân tử bé xíu đúng lúc nói "nhỏ hơn bước sóng ánh sáng cả nghìn lần".'
+  - id: S03-02-a
+    segment: S03-02
+    span: [0, 1]
+    purpose: 'Phân tử hắt ánh nắng đi khắp hướng — gọi là tán xạ'
+    background: '#0B3D91'
+    focal: e1
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-TAN-XA, box: {x: 12, y: 18, w: 64, h: 36}, enter: {anim: scale_in, at: 0.05, dur_s: 0.6, ease: back_out}, loop: {anim: pulse, period_s: 1.4}}
+      - {id: e2, text: tán xạ, style: title, font_px: 96, color: '#FFC907', box: {x: 7, y: 58, w: 50, h: 8}, enter: {anim: pop, at: 0.5, dur_s: 0.4, ease: back_out}}
+    sfx:
+      - {name: pop nhẹ, target: e2, event: enter}
+    notes: 'Tia trắng chạm phân tử giữa khung, 10 mũi tên xanh toả đều mọi hướng và đập nhẹ (pulse). viewBox vuông.'
+  - id: S03-03-a
+    segment: S03-03
+    span: [0, 0.4]
+    purpose: 'Sóng càng ngắn càng bị tán xạ mạnh — ánh xanh vỡ tung toé'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, text: Xanh tán xạ mạnh hơn, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e2, asset: A-PHAN-TU, box: {x: 8, y: 24, w: 74, h: 38}, loop: {anim: bob, period_s: 2.4}}
+      - {id: e3, asset: A-XANH-TOE, box: {x: 8, y: 22, w: 74, h: 42}, enter: {anim: draw, at: 0.1, dur_s: 1.0, ease: ease_out}}
+    notes: 'Tia xanh đi vào đám phân tử rồi bắn tung toé (vẽ dần).'
+  - id: S03-03-b
+    segment: S03-03
+    span: [0.4, 1]
+    purpose: 'Ánh xanh lan khắp, ánh đỏ gần như đi thẳng'
+    background: '#0B3D91'
+    focal: e4
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, text: Xanh tán xạ mạnh hơn, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}}
+      - {id: e2, asset: A-PHAN-TU, box: {x: 8, y: 24, w: 74, h: 38}, loop: {anim: bob, period_s: 2.4}}
+      - {id: e3, asset: A-XANH-TOE, box: {x: 8, y: 22, w: 74, h: 42}}
+      - {id: e4, asset: A-TIA-DO, box: {x: 8, y: 22, w: 74, h: 42}, enter: {anim: draw, at: 0.3, dur_s: 0.7, ease: ease_out}}
+      - {id: e5, text: Đỏ đi thẳng, style: label, font_px: 64, color: '#FFFFFF', box: {x: 7, y: 68, w: 50, h: 6}, enter: {anim: fade, at: 0.35, dur_s: 0.3}}
+    notes: 'Giữ nguyên tia xanh tung toé; tia đỏ vẽ thẳng xuyên qua đám phân tử đúng lúc nói "còn ánh đỏ gần như đi thẳng".'
+  - id: S03-04-a
+    segment: S03-04
+    span: [0, 1]
+    purpose: 'Nhìn đâu cũng gặp ánh xanh tán xạ — vì thế bầu trời màu xanh'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: zoom_out, amount: 0.12}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-TROI-DONG-CO, box: {x: 0, y: 0, w: 100, h: 100}}
+      - {id: e2, asset: A-MUI-TEN-XANH, box: {x: 8, y: 28, w: 72, h: 32}, enter: {anim: draw, at: 0, dur_s: 0.9, ease: ease_out}}
+      - {id: e3, asset: A-KHI-VUI, box: {x: 26, y: 52, w: 40, h: 22.5}, enter: {anim: pop, at: 0.5, dur_s: 0.4, ease: back_out}, loop: {anim: bob, period_s: 1.2}}
+      - {id: e4, text: "Bầu trời\nxanh!", style: title, font_px: 96, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 14.5}, enter: {anim: pop, at: 0.5, dur_s: 0.4, ease: back_out}}
+    sfx:
+      - {name: pop, target: e4, event: enter}
+    notes: 'Thu ra cảnh đồng cỏ; mũi tên xanh từ khắp trời hội tụ về Khỉ đứng trên cỏ (Khỉ là người nhìn). Khỉ reo vui đúng câu "Vì thế, bầu trời màu xanh!".'
+  - id: S03-05-a
+    segment: S03-05
+    span: [0, 1]
+    purpose: 'Để đáp án đọng lại một nhịp'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, asset: A-TROI-DONG-CO, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, asset: A-MUI-TEN-XANH, box: {x: 8, y: 28, w: 72, h: 32}, exit: {anim: fade, at: 0.1, dur_s: 0.5}}
+      - {id: e3, asset: A-KHI-VUI, box: {x: 26, y: 52, w: 40, h: 22.5}, loop: {anim: bob, period_s: 1.2}}
+      - {id: e4, text: "Bầu trời\nxanh!", style: title, font_px: 96, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 14.5}}
+    notes: 'Mũi tên tan vào nền trời; giữ chữ và Khỉ (nối tiếp khung trước, cùng một lần xuất hiện).'
+  - id: S04-01-a
+    segment: S04-01
+    span: [0, 1]
+    purpose: 'Trời không tím vì nắng có ít tím hơn xanh và mắt nhạy màu xanh hơn'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: 'Sao trời không tím?', style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0, dur_s: 0.3}}
+      - {id: e6, asset: A-KHI-NGAC-NHIEN, box: {x: 56, y: 20, w: 27, h: 15.2}, enter: {anim: pop, at: 0.05, dur_s: 0.4, ease: back_out}}
+      - {id: e2, asset: A-COT-SO-SANH, box: {x: 7, y: 21, w: 46, h: 27}, enter: {anim: scale_in, at: 0.3, dur_s: 0.5, ease: back_out}}
+      - {id: e3, text: Nắng ít tím hơn xanh, style: label, font_px: 48, color: '#FFFFFF', box: {x: 7, y: 50, w: 70, h: 5}, enter: {anim: fade, at: 0.35, dur_s: 0.3}}
+      - {id: e4, asset: A-MAT, box: {x: 7, y: 58, w: 26, h: 9.2}, enter: {anim: pop, at: 0.55, dur_s: 0.4, ease: back_out}}
+      - {id: e5, text: "Mắt nhạy\nmàu xanh", style: label, font_px: 48, color: '#FFC907', box: {x: 36, y: 58, w: 47, h: 7.5}, enter: {anim: fade, at: 0.55, dur_s: 0.3}}
+    notes: 'Từ trên xuống — câu hỏi + Khỉ ngạc nhiên (góc phải trên), hai cột xanh cao / tím thấp, rồi con mắt và nhãn "Mắt nhạy màu xanh" đúng vế cuối câu.'
+  - id: S04-02-a
+    segment: S04-02
+    span: [0, 1]
+    purpose: 'Lúc hoàng hôn, ánh nắng đi xiên qua lớp không khí dày hơn nhiều'
+    background: '#0B3D91'
+    focal: e3
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-KHI-QUYEN, box: {x: 0, y: 30, w: 100, h: 56.3}, enter: {anim: fade, at: 0, dur_s: 0.4}}
+      - {id: e2, asset: A-TIA-TRUA, box: {x: 44, y: 19, w: 12, h: 22}, enter: {anim: draw, at: 0.05, dur_s: 0.4}}
+      - {id: e3, asset: A-TIA-CHIEU, box: {x: 6, y: 33, w: 44, h: 9}, enter: {anim: draw, at: 0.3, dur_s: 0.9, ease: ease_out}}
+      - {id: e4, text: Đường đi dài hơn, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}, enter: {anim: fade, at: 0.3, dur_s: 0.3}}
+    sfx:
+      - {name: whoosh nhẹ, target: e3, event: enter}
+    notes: 'Trái Đất cong chiếm nửa dưới, người quan sát (chấm vàng) ở đỉnh cung. Tia trưa ngắn thẳng đứng hiện trước; tia hoàng hôn dài xiên từ trái vẽ dần xuyên lớp khí quyển dày. Hai tia hội tụ tại chấm người quan sát (x 50 %, y ≈ 41 % khung): tia trưa đi thẳng đứng ngắn từ y 19 %, tia hoàng hôn đi gần nằm ngang từ mép trái (x 6 %) qua phần khí quyển dày nhất.'
+  - id: S04-03-a
+    segment: S04-03
+    span: [0, 0.4]
+    purpose: 'Dọc đường, ánh xanh bị tán xạ gần hết'
+    background: '#0B3D91'
+    focal: e5
+    camera: {move: static}
+    transition_in: cut
+    elements:
+      - {id: e1, asset: A-KHI-QUYEN, box: {x: 0, y: 30, w: 100, h: 56.3}}
+      - {id: e2, asset: A-TIA-TRUA, box: {x: 44, y: 19, w: 12, h: 22}}
+      - {id: e3, asset: A-TIA-CHIEU, box: {x: 6, y: 33, w: 44, h: 9}}
+      - {id: e4, text: Đường đi dài hơn, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 76, h: 6}}
+      - {id: e5, asset: A-XANH-RUNG, box: {x: 6, y: 28, w: 44, h: 18}, enter: {anim: fade, at: 0, dur_s: 0.5}, loop: {anim: flow}}
+    notes: 'Chấm xanh rơi rụng khỏi tia hoàng hôn dọc đường (dày ở đầu, thưa về cuối); giữ nguyên các phần tử của khung trước.'
+  - id: S04-03-b
+    segment: S04-03
+    span: [0.4, 1]
+    purpose: 'Chỉ còn ánh đỏ và cam đến mắt ta — hoàng hôn đỏ cam'
+    background: '#0B3D91'
+    focal: e1
+    camera: {move: zoom_in, amount: 0.08}
+    transition_in: crossfade
+    elements:
+      - {id: e1, asset: A-HOANG-HON, box: {x: 0, y: 0, w: 100, h: 100}, loop: {anim: shimmer}}
+      - {id: e2, text: Còn lại đỏ cam, style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 60, h: 6}, enter: {anim: fade, at: 0, dur_s: 0.3}}
+    notes: 'Chuyển mờ sang cảnh hoàng hôn thật trên biển; vệt sáng cam trên mặt biển lấp lánh nhẹ.'
+  - id: S05-01-a
+    segment: S05-01
+    span: [0, 1]
+    purpose: 'Tóm một câu — không khí tán xạ ánh xanh nên ngày xanh, hoàng hôn đỏ cam'
+    background: '#0B3D91'
+    focal: e2
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e1, text: "Ngày xanh\nChiều đỏ cam", style: label, font_px: 64, color: '#FFC907', box: {x: 7, y: 12, w: 60, h: 11}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e2, asset: A-ICON-NGAY, box: {x: 18, y: 26, w: 46, h: 25.9}, enter: {anim: scale_in, at: 0.05, dur_s: 0.5, ease: back_out}}
+      - {id: e3, asset: A-ICON-CHIEU, box: {x: 18, y: 50, w: 46, h: 25.9}, enter: {anim: scale_in, at: 0.65, dur_s: 0.5, ease: back_out}}
+    notes: 'Hai ô biểu tượng xếp trên–dưới: ô ban ngày hiện ở vế đầu, ô hoàng hôn hiện đúng vế "còn hoàng hôn đỏ cam".'
+  - id: S05-02-a
+    segment: S05-02
+    span: [0, 1]
+    purpose: 'Cảm ơn người xem và mời đăng ký kênh — logo kênh để nhớ tên'
+    background: '#0078E0'
+    focal: e1
+    camera: {move: static}
+    transition_in: crossfade
+    elements:
+      - {id: e4, asset: A-KHI-LOGO, box: {x: 17, y: 13, w: 50, h: 28.1}, enter: {anim: scale_in, at: 0, dur_s: 0.4, ease: back_out}}
+      - {id: e3, text: "Cảm ơn bạn\nđã xem!", style: title, font_px: 96, color: '#FFC907', box: {x: 7, y: 44, w: 76, h: 14.5}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+      - {id: e1, asset: A-NUT-DANG-KY, box: {x: 19, y: 62, w: 46, h: 9}, enter: {anim: pop, at: 0.35, dur_s: 0.4, ease: back_out}, loop: {anim: pulse, period_s: 1.2}}
+      # Nhãn nội dung AI (Luật Trí tuệ nhân tạo 134/2025/QH15): dòng nhỏ, không nổi bật, sát mép dưới khung (chủ dự án chọn 29/11/2026)
+      - {id: e5, text: Giọng đọc tạo bằng AI, style: label, font_px: 30, color: '#FFFFFF', box: {x: 7, y: 96, w: 76, h: 2.6}, enter: {anim: fade, at: 0.1, dur_s: 0.3}}
+    sfx:
+      - {name: click, target: e1, event: enter}

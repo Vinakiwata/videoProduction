@@ -1,0 +1,722 @@
+meta:
+  title: Thìa sắt và đũa gỗ lạnh như nhau
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh màu tự nhiên — bạn nhỏ áo cam ngồi sau bàn ăn, thìa sắt và đôi đũa gỗ trên bàn; mặt bàn gỗ nhìn từ trên với hai bàn tay hoạt hình (tay áo cam) chạm thìa và đũa; hai nhiệt kế vạch bằng nhau; cận một bàn tay đặt lên thìa (hơi ấm chạy đi, vạch lạnh) và lên đũa (quầng ấm ở yên); thìa đũa ngoài nắng gắt có sóng nóng; sơ đồ lông vũ tập sau dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Não bạn đang lừa bạn #2' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ bên bàn ăn, chữ móc hiện sẵn
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-BAN-AN
+  kind: scene
+  description: 'Bếp tường gạch xanh: bạn nhỏ áo cam ngồi sau bàn ăn gỗ, miệng tròn ngạc nhiên; trên bàn có thìa sắt và đôi đũa gỗ'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CHAM-TAY
+  kind: scene
+  description: 'Mặt bàn gỗ nhìn từ trên: thìa sắt bên trái, đôi đũa gỗ bên phải; hai bàn tay hoạt hình (tay áo cam) từ dưới lên, đầu ngón chạm thìa và đũa; vạch lạnh xanh quanh thìa'
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHAM-AM
+  kind: scene
+  description: Cùng mặt bàn và hai bàn tay; mũi tên hơi ấm cam đi từ đầu ngón sang thìa và đũa
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NHIET-KE
+  kind: scene
+  description: 'Cùng mặt bàn: thìa, đũa và hai nhiệt kế nằm cạnh, vạch cam bằng nhau, đường nét đứt trắng nối hai vạch'
+  colors:
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DA-MAT
+  kind: scene
+  description: 'Cận một bàn tay trên mặt bàn gỗ: quầng ấm cam nhạt quanh đầu ngón, hai sợi hơi ấm bốc lên'
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+- id: A-SAT-DAN
+  kind: scene
+  description: 'Cận bàn tay, đầu ngón đặt lên cán thìa sắt nằm ngang: chấm hơi ấm cam chạy dọc thìa đi mất, vạch lạnh xanh trên đầu ngón'
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-GO-DAN
+  kind: scene
+  description: 'Cận bàn tay, đầu ngón đặt lên đôi đũa gỗ nằm ngang: quầng ấm cam ở yên quanh đầu ngón'
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+- id: A-NANG-NONG
+  kind: scene
+  description: 'Ngoài trời nắng gắt: bàn gỗ trên cỏ, thìa và đũa trên bàn, sóng nóng cam bốc lên trên thìa, mặt trời lớn'
+  colors:
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LONG-VU
+  kind: diagram
+  description: 'Sơ đồ cao: chiếc lông vũ trắng có gân xanh và dấu hỏi vàng'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — tay bảo thìa lạnh hơn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-DOC-SACH
+  kind: mascot
+  description: Khỉ đọc sách — nắng gắt thì ngược lại
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: doc-sach
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời thử và bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Khẳng định trái với cảm giác
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BAN-AN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thìa và đũa
+
+      lạnh như nhau'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+  - id: e9
+    text: 'Não bạn đang lừa bạn #2'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 24
+      w: 72
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: bạn nhỏ bên bàn ăn, thìa và đũa, chữ móc và nhãn loạt hiện sẵn ở khung 0.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.5
+  purpose: Tay chạm thìa thấy lạnh
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAM-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thìa
+
+      lạnh hơn?!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.5
+  - 1
+  purpose: Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAM-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thìa
+
+      lạnh hơn?!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 37
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Cùng nhiệt độ phòng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHIET-KE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cùng nhiệt
+
+      độ phòng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 0.45
+  purpose: Da không đo nhiệt độ đồ vật
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAM-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'da chỉ biết: mất
+
+      nhiệt nhanh hay chậm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-b
+  segment: S02-02
+  span:
+  - 0.45
+  - 1
+  purpose: Da chỉ biết mình mất nhiệt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DA-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'da chỉ biết: mất
+
+      nhiệt nhanh hay chậm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Hơi ấm chảy từ tay sang
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAM-AM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hơi ấm: tay
+
+      sang đồ vật'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Sắt kéo hơi ấm nhanh
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SAT-DAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sắt: kéo hơi
+
+      ấm thật nhanh'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: thìa sắt
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 58
+      y: 52
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Gỗ: hơi ấm ở yên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GO-DAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'gỗ: hơi
+
+      ấm ở yên'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: đũa gỗ
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 58
+      y: 52
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Nắng gắt thì ngược lại
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NANG-NONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    text: 'nắng gắt:
+
+      thìa nóng hơn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-DOC-SACH
+    box:
+      x: 60
+      y: 62
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ đọc sách (phản ứng 2).
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Thử cầm thìa và đũa
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAN-AN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'tay bạn có
+
+      bị lừa không?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 36
+      y: 58
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: bị lừa!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 39
+      y: 61
+      w: 38
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 44
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: tự cù lét'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập sau:
+
+      tự cù lét?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-LONG-VU
+    box:
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

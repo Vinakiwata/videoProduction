@@ -1,0 +1,174 @@
+meta:
+  title: Não bạn sẽ nghe thấy một câu không hề có thật 🎧
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 40 giây, người xem tự trải nghiệm được ảo giác nghe: một đoạn giọng đã bị xoá gần hết chi tiết nghe như tiếng ồn, đọc chữ trước rồi nghe lại thì ''nghe ra'' rõ — kể cả chữ không có trong âm thanh; giải thích lại được vì sao (não đoán và lấp chữ vừa đọc vào chỗ trống); rồi bình luận câu mình nghe ra và bấm Theo dõi.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Journal of Neuroscience - Predictive top-down integration of prior knowledge during speech perception (Sohoglu, Peelle, Carlyon, Davis 2012)
+  url: https://www.jneurosci.org/content/32/25/8443
+  accessed: '2026-12-08'
+  note: listeners read matching, mismatching or neutral written text before a degraded (noise-vocoded) spoken word; when speech conformed to prior knowledge, subjective perceptual clarity was enhanced
+- id: SRC2
+  title: 'Journal of Experimental Psychology: Human Perception and Performance - Top-down influences of written text on perceived clarity of degraded speech (Sohoglu et al. 2014)'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3906796
+  accessed: '2026-12-08'
+  note: effect of written text on reported clarity of noise-vocoded speech was most pronounced when text came before speech; the influence arises from phonological (sound-level) rather than lexical correspondence between text and speech
+- id: SRC3
+  title: MRC Cognition and Brain Sciences Unit (Cambridge) - Making sense of noisy speech
+  url: https://www.mrc-cbu.cam.ac.uk/blog/2012/06/making-sense-of-noisy-speech/
+  accessed: '2026-12-08'
+  note: subtitles don't only help understanding, they also give an illusion that the speech is actually clearer; volunteers heard degraded recordings after reading written words that sometimes matched
+- id: SRC4
+  title: Science - Speech recognition with primarily temporal cues (Shannon et al. 1995)
+  url: https://www.cns.nyu.edu/events/earclub/artfiles/Shannon1995.pdf
+  accessed: '2026-12-08'
+  note: temporal envelopes of speech extracted from broad frequency bands were used to modulate noise of the same bandwidths; spectral detail greatly reduced, temporal pattern kept
+- id: SRC5
+  title: MRC CBU (Matt Davis) - An introduction to noise-vocoded speech
+  url: https://www.mrc-cbu.cam.ac.uk/people/matt-davis/vocode/
+  accessed: '2026-12-08'
+  note: 'noise-vocoded speech: split speech into log-spaced bands, extract the amplitude envelope of each, use it to modulate noise in the same band, recombine'
+- id: SRC6
+  title: UC San Diego (Diana Deutsch) - Phantom words
+  url: https://deutsch.ucsd.edu/phantom_words/
+  accessed: '2026-12-08'
+  note: with repeated ambiguous speech sounds, listeners hear words and phrases that are not present, often reflecting what is on their minds — the brain creates illusions of words
+scenes:
+- id: S01
+  title: Móc và thử thách
+  purpose: 'Ngay giây đầu: lời hứa bất ngờ về chính não người xem, rồi thử thách nghe một đoạn âm khó hiểu'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Não bạn sẽ nghe thấy một câu không hề có thật.
+    visual: 'Khung 0: bạn nhỏ đeo tai nghe ngồi trên giường, sóng âm bay từ điện thoại lên tai, chữ móc hiện sẵn'
+    on_screen_text: não bạn sẽ nghe ra câu không có thật
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC6
+    - SRC1
+    est_duration_s: 2.5
+  - id: S01-02
+    kind: voice
+    text: 'Bật tiếng lên rồi nghe đoạn này: bạn nghe ra chữ gì?'
+    visual: Phóng vào tai nghe; biểu tượng loa bật tiếng; dấu hỏi lớn; Khỉ thắc mắc
+    on_screen_text: bật tiếng lên!
+    est_duration_s: 2.7
+  - id: S01-03
+    kind: silent
+    est_duration_s: 1.6
+    visual: 'Lượt nghe 1 (không chữ): cột sóng âm nhảy theo đoạn giọng nhiễu, dấu hỏi'
+    sfx:
+    - 'giọng nhiễu: S03-05'
+    on_screen_text: lượt 1
+- id: S02
+  title: Đọc rồi nghe lại
+  purpose: Đọc câu thật trước, nghe lại cùng đoạn âm thì nghe ra rõ — âm không đổi
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Giờ đọc dòng chữ này, rồi nghe lại.
+    visual: Thẻ chữ lớn 'Hôm nay trời đẹp quá' bật lên trên cảnh
+    on_screen_text: Hôm nay trời đẹp quá
+    est_duration_s: 1.8
+  - id: S02-02
+    kind: silent
+    est_duration_s: 1.6
+    visual: 'Lượt nghe 2: thẻ chữ vẫn hiện, cột sóng âm nhảy y như lượt 1'
+    sfx:
+    - 'giọng nhiễu: S03-05'
+    on_screen_text: Hôm nay trời đẹp quá
+  - id: S02-03
+    kind: voice
+    text: Rõ hơn hẳn đúng không? Âm thanh vẫn y nguyên đấy.
+    visual: Hai dải sóng âm lượt 1 và lượt 2 giống hệt nhau, dấu bằng
+    on_screen_text: âm thanh y nguyên
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.5
+- id: S03
+  title: Cú lừa
+  purpose: 'Đọc một câu khác rồi nghe lại: não có thể nghe ra chữ không có trong âm thanh; lộ câu thật'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Còn bây giờ, đọc dòng này rồi nghe lần nữa.
+    visual: Thẻ chữ đổi thành 'Hôm nay tôi mệt quá'
+    on_screen_text: Hôm nay tôi mệt quá
+    est_duration_s: 2.2
+  - id: S03-02
+    kind: silent
+    est_duration_s: 1.6
+    visual: 'Lượt nghe 3: thẻ chữ ''Hôm nay tôi mệt quá'', cột sóng âm nhảy y như cũ'
+    sfx:
+    - 'giọng nhiễu: S03-05'
+    on_screen_text: Hôm nay tôi mệt quá
+  - id: S03-03
+    kind: voice
+    text: Nếu bạn vừa nghe ra chữ tôi mệt, thì não bạn đã tự thêm vào.
+    visual: Bạn nhỏ bịt tai ngạc nhiên, vòng sáng quanh đầu; Khỉ ngạc nhiên
+    on_screen_text: não tự thêm vào
+    sfx:
+    - pop
+    source_ids:
+    - SRC2
+    - SRC6
+    est_duration_s: 3.3
+  - id: S03-04
+    kind: voice
+    text: 'Vì câu thật chỉ là:'
+    visual: Thẻ chữ xoá 'tôi mệt'
+    est_duration_s: 1.1
+  - id: S03-05
+    kind: voice
+    text: Hôm nay trời đẹp quá.
+    visual: Thẻ chữ câu thật 'Hôm nay trời đẹp quá' có dấu tích
+    on_screen_text: câu thật
+    est_duration_s: 1.1
+- id: S04
+  title: Vì sao
+  purpose: Đoạn âm chỉ còn nhịp và độ to; não đoán và lấp chữ vừa đọc vào chỗ trống
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Đoạn âm này đã bị xoá gần hết chi tiết, chỉ còn nhịp và độ to.
+    visual: 'Sơ đồ: sóng giọng rõ phía trên, qua bộ lọc thành dải nhiễu chỉ còn đường bao phía dưới'
+    on_screen_text: chỉ còn nhịp và độ to
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.5
+  - id: S04-02
+    kind: voice
+    text: Não không chỉ nghe mà còn đoán, rồi lấy chữ bạn vừa đọc lấp vào chỗ trống.
+    visual: Bộ não với các ô trống, chữ từ thẻ bay vào lấp ô; Khỉ đọc sách
+    on_screen_text: não đoán và lấp chỗ trống
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.8
+- id: S05
+  title: Kết
+  purpose: Hỏi lại lượt nghe cuối để người xem bình luận và xem lại; theo dõi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Lần cuối bạn nghe ra trời đẹp hay tôi mệt? Bình luận cho Khỉ nhé!
+    visual: Bong bóng bình luận 'trời đẹp hay tôi mệt?', Khỉ vui
+    on_screen_text: trời đẹp hay tôi mệt?
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S05-02
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.3

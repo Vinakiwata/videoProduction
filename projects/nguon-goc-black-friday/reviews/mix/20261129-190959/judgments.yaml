@@ -1,0 +1,44 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: tương quan chéo stem voice.wav với file từng đoạn (S01-01, S01-02, S02-01) cho lệch 0,0 ms. Video -c:v copy dài bằng tiếng (MIX-A03: 113,73 s). SFX đặt đúng khung (MIX-A05): 0,00 / 2,67 / 27,43 / 30,70 / 47,17 / 59,33 / 74,53 / 81,27 / 97,60 / 107,67 / 110,57 s, trùng cue hình đã kiểm ở cổng 05 và 07.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Không có âm nền khác: stem SFX chỉ có 11 tiếng ngắn. Đuôi 1 giây cuối −180 dBFS (im hẳn). Bản mix −14,0 LUFS, LRA 2,5 LU, đỉnh −1,9 dBFS; SFX to nhất thấp hơn giọng (MIX-A08 đạt).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng cùng cửa sổ):
+
+    - whoosh nhẹ 0,00 s: −29,5 dBFS (ảnh bìa, chưa có lời);
+
+    - pop 2,67 s: −34,2 / −18,7, nhãn % bật;
+
+    - pop nhẹ 27,43 s: −38,3 / −12,7, mốc 1981;
+
+    - whoosh nhẹ 30,70 s: −33,5 / −22,5, mây sét;
+
+    - whoosh nhẹ 47,17 s: −33,5 / −16,1, giá sụp;
+
+    - whoosh nhẹ 59,33 s: −33,5 / −22,4, đoàn xe chạy vào;
+
+    - pop 74,53 s: −34,2 / −15,2, Khỉ ngạc nhiên;
+
+    - pop nhẹ 81,27 s: −38,3 / −39,6 (rơi vào chỗ ngừng hơi, vẫn nhỏ hơn giọng câu kề trước 20 dB), X lên ''Big Friday'';
+
+    - pop nhẹ 97,60 s: −38,3 / −16,4, X lên tin đồn;
+
+    - pop 107,67 s: −34,2 / −15,6, Khỉ thích;
+
+    - click 110,57 s: −46,0 / −17,2, nút đăng ký.
+
+    Khi có lời, SFX thấp hơn giọng 10–29 dB; có fade hai đầu nên không click. Dùng thư viện channels/khi-kham-pha/sfx.yaml chủ dự án đã nghe duyệt.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh móc ở khung 0 (0–0,3 s −26,3 dBFS), fade vào 10 ms, lời vào lúc 1,0 s (1–2 s −12,5 dBFS); file giọng có 60 ms lặng đầu nên không cắt âm tiết. 2 giây cuối: CTA kết thúc khoảng 112,7 s; đuôi 1 s im (−180 dBFS), fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 39 cue phụ đề được 432 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (432 từ) — phụ đề dùng chữ gốc ''Black Friday'', ''Philadelphia'', không phải cách đọc. Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (vd. 2,067 / 8,167 / 26,533 / 46,933 / 65,300 / 78,767 s); đầu câu theo start_frame. Không dòng nào ngắt giữa ''nước Mỹ'', ''cái tên'', ''màu đen'', ''cảnh sát'', ''tháng chín'' (luật có test).'
+  fix: ''

@@ -1,0 +1,152 @@
+meta:
+  title: Buổi sáng bạn cao hơn buổi tối 📏
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được vì sao buổi sáng cao hơn buổi tối (đĩa đệm giữa các đốt sống bị sức nặng cơ thể ép mất nước suốt ngày, đêm nằm ngủ hút nước phồng lại; trung bình khoảng 1–2 cm, hơn nửa phần hụt xảy ra trong giờ đầu sau khi dậy), biết đo chiều cao nên đo cùng một giờ; rồi thử đo tối nay và sáng mai, bình luận và bấm Theo dõi.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Spine - Circadian variation in stature and the effects of spinal loading (Tyrrell, Reilly, Troup 1985)
+  url: https://doi.org/10.1097/00007632-198503000-00011
+  accessed: '2026-12-08'
+  note: mean circadian variation 19.3 mm (1.1% of stature); 54% of the daily loss occurred in the first hour after rising; about 70% regained in the first half of the night
+- id: SRC2
+  title: Scientific Reports - Diurnal T2-changes of the intervertebral discs of the entire spine (2020)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7462995/
+  accessed: '2026-12-08'
+  note: intervertebral discs make up about 25% of spinal height; diurnal changes may decrease spinal height up to almost 2 cm (about 1% of body height), recovering during the night
+- id: SRC3
+  title: 'RSNA 2003 - Measurement of diurnal variation in intervertebral disc height: supine vs erect MRI'
+  url: https://archive.rsna.org/2003/3103199.html
+  accessed: '2026-12-08'
+  note: diurnal height changes result from gravitational forces and changes in the intervertebral discs; measured morning vs evening disc height by MRI
+- id: SRC4
+  title: Work & Stress / PubMed - Does work stress make you shorter? (2013)
+  url: https://pubmed.ncbi.nlm.nih.gov/24099165/
+  accessed: '2026-12-08'
+  note: body height decreases throughout the day due to fluid loss from the intervertebral disk; shrinkage measured as morning height minus evening height with a stadiometer
+- id: SRC5
+  title: Comput Methods Biomech Biomed Engin - Diurnal variations in intervertebral disc height (2010)
+  url: https://pubmed.ncbi.nlm.nih.gov/19937492/
+  accessed: '2026-12-08'
+  note: high compressive loading during the day expels fluid from the disc; osmotic pressure imbibes fluid back into the disc at low loading
+- id: SRC6
+  title: Annals of Human Biology - Diurnal variation in height and the reliability of height measurements (2001)
+  url: https://doi.org/10.1080/03014460151056419
+  accessed: '2026-12-08'
+  note: major loss of height in the first 3 hours after rising; diurnal variation is a significant source of error when measuring growth
+scenes:
+- id: S01
+  title: Móc
+  purpose: Điều bất ngờ về chính cơ thể người xem; câu 2 đưa con số cụ thể
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Buổi sáng bạn cao hơn buổi tối.
+    visual: 'Khung 0: phòng ngủ buổi sáng, nắng qua cửa sổ; bạn nhỏ đứng sát thước đo trên tường, vạch vàng trên đỉnh đầu; chữ móc hiện sẵn; nhãn loạt ''Bí mật cơ thể #2'''
+    on_screen_text: sáng cao hơn tối
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 1.5
+  - id: S01-02
+    kind: voice
+    text: Có người thấp đi gần hai xăng ti mét chỉ sau một ngày.
+    visual: 'Cùng phòng buổi tối, trăng ngoài cửa sổ: bạn nhỏ đứng lại chỗ cũ, đỉnh đầu dưới vạch buổi sáng; Khỉ ngạc nhiên'
+    on_screen_text: hụt gần 2 cm
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.8
+- id: S02
+  title: Thủ phạm
+  purpose: Đĩa đệm giữa các đốt sống bị sức nặng ép mất nước suốt ngày
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Thủ phạm là những miếng đệm mềm nằm giữa các đốt sống, gọi là đĩa đệm.
+    visual: Cột sống hiện mờ trên lưng bạn nhỏ; các miếng đệm vàng giữa đốt sống sáng lên
+    on_screen_text: đĩa đệm
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.4
+  - id: S02-02
+    kind: voice
+    text: Cả ngày bạn đứng, đi, ngồi, sức nặng cơ thể ép nước ra khỏi đĩa đệm.
+    visual: Mũi tên sức nặng đè xuống; đĩa đệm dẹt lại, giọt nước thoát ra
+    on_screen_text: sức nặng ép nước ra
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.4
+  - id: S02-03
+    kind: voice
+    text: Mỗi đĩa chỉ xẹp một chút, nhưng cộng cả cột sống lại thì thành cả xăng ti mét.
+    visual: 'Cột sống: từng đĩa xẹp một chút, đỉnh cột hạ xuống so với vạch'
+    on_screen_text: 'cộng lại: cả xăng ti mét'
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 3.9
+- id: S03
+  title: Hồi phục và điều lạ
+  purpose: Đêm nằm, đĩa hút nước phồng lại; hụt nhanh nhất trong giờ đầu; đo chiều cao cùng một giờ
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Đêm nằm ngủ, cột sống không phải gánh nặng, đĩa đệm hút nước phồng trở lại.
+    visual: Bạn nhỏ ngủ trong chăn; đĩa đệm phồng lại, giọt nước đi vào
+    on_screen_text: 'ngủ: đĩa đệm phồng lại'
+    source_ids:
+    - SRC5
+    - SRC1
+    est_duration_s: 3.4
+  - id: S03-02
+    kind: voice
+    text: Lạ hơn, hơn một nửa phần hụt xảy ra ngay trong giờ đầu sau khi bạn rời giường.
+    visual: 'Đồng hồ: phần giờ đầu tô vàng hơn một nửa'
+    on_screen_text: 'giờ đầu: hụt hơn một nửa'
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 3.9
+  - id: S03-03
+    kind: voice
+    text: Vì vậy, muốn so chiều cao cho chuẩn, hãy đo vào cùng một giờ.
+    visual: Bạn nhỏ đứng cạnh thước đo, đồng hồ nhỏ trên tường; Khỉ đọc sách
+    on_screen_text: đo cùng một giờ
+    source_ids:
+    - SRC6
+    est_duration_s: 3.0
+- id: S04
+  title: Kết
+  purpose: Phép thử tự làm, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Tối nay đo, sáng mai đo lại, bạn hụt bao nhiêu? Bình luận cho Khỉ nhé!
+    visual: Phòng buổi tối, bạn nhỏ cạnh thước; bong bóng bình luận '… mm?', Khỉ vui
+    on_screen_text: tối nay đo, sáng mai đo
+    sfx:
+    - pop
+    est_duration_s: 3.4
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: thìa sắt và đũa gỗ cùng nhiệt độ, sao thìa lại lạnh hơn?'
+    visual: Thìa sắt và đôi đũa gỗ đặt cạnh nhau, nhiệt kế giữa
+    on_screen_text: 'tập sau: thìa lạnh hơn đũa?'
+    est_duration_s: 3.2
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.2
