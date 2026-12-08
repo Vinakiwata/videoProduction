@@ -12,8 +12,8 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:00.0 | S01-01 | 🎙️ giọng | Buổi sáng bạn cao hơn buổi tối. <sub>[SRC1, SRC2]</sub> | Khung 0: phòng ngủ buổi sáng, nắng qua cửa sổ; bạn nhỏ đứng sát thước đo trên tường, vạch vàng trên đỉnh đầu; chữ móc hiện sẵn; nhãn loạt 'Bí mật cơ thể #2' | whoosh | 1.5 |
-| 00:01.5 | S01-02 | 🎙️ giọng | Có người thấp đi gần hai xăng ti mét chỉ sau một ngày. <sub>[SRC1, SRC2]</sub> | Cùng phòng buổi tối, trăng ngoài cửa sổ: bạn nhỏ đứng lại chỗ cũ, đỉnh đầu dưới vạch buổi sáng; Khỉ ngạc nhiên | pop | 2.8 |
+| 00:00.0 | S01-01 | 🎙️ giọng | Buổi sáng bạn cao hơn buổi tối. <sub>[SRC1, SRC2]</sub> | Khung 0: phòng ngủ buổi sáng, nắng qua cửa sổ; bạn nhỏ đứng sát thước đo trên tường, vạch vàng trên đỉnh đầu; chữ móc hiện sẵn; nhãn loạt 'Bí mật cơ thể #2' | whoosh | 1.6 |
+| 00:01.6 | S01-02 | 🎙️ giọng | Có người thấp đi gần hai xăng ti mét chỉ sau một ngày. <sub>[SRC1, SRC2]</sub> | Cùng phòng buổi tối, trăng ngoài cửa sổ: bạn nhỏ đứng lại chỗ cũ, đỉnh đầu dưới vạch buổi sáng; Khỉ ngạc nhiên | pop | 2.9 |
 
 ## S02 · Thủ phạm
 
@@ -21,9 +21,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:04.3 | S02-01 | 🎙️ giọng | Thủ phạm là những miếng đệm mềm nằm giữa các đốt sống, gọi là đĩa đệm. <sub>[SRC2, SRC3]</sub> | Cột sống hiện mờ trên lưng bạn nhỏ; các miếng đệm vàng giữa đốt sống sáng lên |  | 3.4 |
-| 00:07.7 | S02-02 | 🎙️ giọng | Cả ngày bạn đứng, đi, ngồi, sức nặng cơ thể ép nước ra khỏi đĩa đệm. <sub>[SRC4, SRC5]</sub> | Mũi tên sức nặng đè xuống; đĩa đệm dẹt lại, giọt nước thoát ra |  | 3.4 |
-| 00:11.1 | S02-03 | 🎙️ giọng | Mỗi đĩa chỉ xẹp một chút, nhưng cộng cả cột sống lại thì thành cả xăng ti mét. <sub>[SRC2, SRC1]</sub> | Cột sống: từng đĩa xẹp một chút, đỉnh cột hạ xuống so với vạch |  | 3.9 |
+| 00:04.5 | S02-01 | 🎙️ giọng | Thủ phạm là những miếng đệm mềm nằm giữa các đốt sống, gọi là đĩa đệm. <sub>[SRC2, SRC3]</sub> | Cột sống hiện mờ trên lưng bạn nhỏ; các miếng đệm vàng giữa đốt sống sáng lên |  | 3.6 |
+| 00:08.1 | S02-02 | 🎙️ giọng | Cả ngày bạn đứng, đi, ngồi, sức nặng cơ thể ép nước ra khỏi đĩa đệm. <sub>[SRC4, SRC5]</sub> | Mũi tên sức nặng đè xuống; đĩa đệm dẹt lại, giọt nước thoát ra |  | 3.6 |
+| 00:11.7 | S02-03 | 🎙️ giọng | Mỗi đĩa chỉ xẹp một chút, nhưng cộng cả cột sống lại thì thành cả xăng ti mét. <sub>[SRC2, SRC1]</sub> | Cột sống: từng đĩa xẹp một chút, đỉnh cột hạ xuống so với vạch |  | 4 |
 
 ## S03 · Hồi phục và điều lạ
 
@@ -31,9 +31,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:15.0 | S03-01 | 🎙️ giọng | Đêm nằm ngủ, cột sống không phải gánh nặng, đĩa đệm hút nước phồng trở lại. <sub>[SRC5, SRC1]</sub> | Bạn nhỏ ngủ trong chăn; đĩa đệm phồng lại, giọt nước đi vào |  | 3.4 |
-| 00:18.4 | S03-02 | 🎙️ giọng | Lạ hơn, hơn một nửa phần hụt xảy ra ngay trong giờ đầu sau khi bạn rời giường. <sub>[SRC1, SRC6]</sub> | Đồng hồ: phần giờ đầu tô vàng hơn một nửa |  | 3.9 |
-| 00:22.3 | S03-03 | 🎙️ giọng | Vì vậy, muốn so chiều cao cho chuẩn, hãy đo vào cùng một giờ. <sub>[SRC6]</sub> | Bạn nhỏ đứng cạnh thước đo, đồng hồ nhỏ trên tường; Khỉ đọc sách |  | 3 |
+| 00:15.7 | S03-01 | 🎙️ giọng | Đêm nằm ngủ, cột sống không phải gánh nặng, đĩa đệm hút nước phồng trở lại. <sub>[SRC5, SRC1]</sub> | Bạn nhỏ ngủ trong chăn; đĩa đệm phồng lại, giọt nước đi vào |  | 3.6 |
+| 00:19.3 | S03-02 | 🎙️ giọng | Lạ hơn, hơn một nửa phần hụt xảy ra ngay trong giờ đầu sau khi bạn rời giường. <sub>[SRC1, SRC6]</sub> | Đồng hồ: phần giờ đầu tô vàng hơn một nửa |  | 4 |
+| 00:23.3 | S03-03 | 🎙️ giọng | Vì vậy, muốn so chiều cao cho chuẩn, hãy đo vào cùng một giờ. <sub>[SRC6]</sub> | Bạn nhỏ đứng cạnh thước đo, đồng hồ nhỏ trên tường; Khỉ đọc sách |  | 3.1 |
 
 ## S04 · Kết
 
@@ -41,11 +41,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:25.3 | S04-01 | 🎙️ giọng | Tối nay đo, sáng mai đo lại, bạn hụt bao nhiêu? Bình luận cho Khỉ nhé! | Phòng buổi tối, bạn nhỏ cạnh thước; bong bóng bình luận '… mm?', Khỉ vui | pop | 3.4 |
-| 00:28.7 | S04-02 | 🎙️ giọng | Tập sau: thìa sắt và đũa gỗ cùng nhiệt độ, sao thìa lại lạnh hơn? | Thìa sắt và đôi đũa gỗ đặt cạnh nhau, nhiệt kế giữa |  | 3.2 |
-| 00:31.9 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
+| 00:26.4 | S04-01 | 🎙️ giọng | Tối nay đo, sáng mai đo lại, bạn hụt bao nhiêu? Bình luận cho Khỉ nhé! | Phòng buổi tối, bạn nhỏ cạnh thước; bong bóng bình luận '… mm?', Khỉ vui | pop | 3.6 |
+| 00:30.0 | S04-02 | 🎙️ giọng | Tập sau: thìa sắt và đũa gỗ cùng nhiệt độ, sao thìa lại lạnh hơn? | Thìa sắt và đôi đũa gỗ đặt cạnh nhau, nhiệt kế giữa |  | 3.3 |
+| 00:33.3 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.3 |
 
-**Tổng thời lượng: 35.1 giây**
+**Tổng thời lượng: 36.6 giây**
 
 ## Nguồn
 

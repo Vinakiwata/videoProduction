@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 11/11 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (164/164 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (15 khung hình + khung cuối). Mạch một chiều: móc ''Buổi sáng bạn cao hơn buổi tối'' ngay khung 0 cạnh thước đo (0–1,6 s); buổi tối hụt gần 2 cm (2–5 s); đĩa đệm bị ép mất nước, cộng cả cột sống (5–17 s); ngủ thì phồng lại, giờ đầu hụt hơn một nửa, đo cùng giờ (17,6–30 s); phép thử, tập sau, theo dõi (30–42,5 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 4,2 s (nền vàng, khung hai cột sống sáng/tối — chỉ vạch nhấp nháy, lời vẫn đọc liên tục), không đoạn nào > 8 s (FIN-A09 đạt). freezedetect −60 dB, d=2: một đoạn 2,7 s ở 14,97 s, dưới 4 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''sáng cao hơn tối'', ''Bí mật cơ thể #2'', ''tối: hụt gần 2 cm'', ''thủ phạm: đĩa đệm'', ''đĩa đệm'', ''sức nặng ép nước ra'', ''cộng lại: cả xăng ti mét'', ''sáng'', ''tối'', ''ngủ: đĩa đệm phồng lại'', ''giờ đầu: hụt hơn một nửa'', ''giờ đầu'', ''còn lại'', ''đo cùng một giờ'', ''tối nay đo, sáng mai đo'', ''… mm?'', ''tập sau: thìa lạnh hơn đũa?'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn 48 px (''sáng'', ''tối'') vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: khung cuối 42,5 s trong mobile.png có dòng ''Giọng đọc tạo bằng AI'' 30 px sát mép dưới (DSN-A12/TML-A05 đạt), đọc được ở 400 px. Nhãn trong mô tả và khai báo khi tải lên kiểm ở cổng package.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 87/100.
+
+    - Nội dung 18/20: 6 nguồn bình duyệt (Spine 1985, Scientific Reports 2020, RSNA 2003…); một cơ chế rõ, con số cụ thể, phép thử tự làm tối nay/sáng mai, lời khuyên đo cùng giờ hữu ích. Trừ 2: chưa nói mức hụt khác nhau giữa người lớn và trẻ em.
+
+    - Hình ảnh 17/20: 10 giây đầu ở cảnh phòng có bạn nhỏ, xen kẽ cảnh thật và sơ đồ (cảnh ngủ, cảnh đo); Khỉ 3 lần. Trừ 3: chênh sáng/tối trên thước đo nhỏ, ở cỡ điện thoại khó thấy; sơ đồ cột sống đơn giản.
+
+    - Âm thanh 17/20: −13,9 LUFS, đỉnh −1,7 dBTP, giọng 3 lượt, SFX thấp hơn lời ≥ 11 dB. Trừ 3: đuôi ''nhé'' S04-01 chỉ 27 dB dưới mức đoạn; chưa nghe bằng tai.
+
+    - Nhịp độ 18/20: 42,5 s trong khung 35–45 s; đổi hình mỗi 1,3–2 s ở 10 giây đầu. Trừ 2: một đoạn 4,2 s ở khung hai cột sống.
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, nhãn AI, lint sạch. Trừ 3: phụ đề hiện ''xăng ti mét'' theo cách đọc; chưa thử trên điện thoại thật.
+
+    3 việc nên cải thiện: (1) phóng to phần hụt trên thước đo (vạch sáng/tối cách xa hơn, có nhãn); (2) cho cột sống tối ''xẹp'' dần bằng chuyển động thay vì đứng yên; (3) tách chữ hiển thị/chữ đọc cho đơn vị.'
+  fix: ''
