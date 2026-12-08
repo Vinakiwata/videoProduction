@@ -124,9 +124,9 @@ def bien():
 
 
 def day_bien():
-    bg = water(WATER_L, WATER, WATER_D)
-    ground = floor(700) + "".join(rock(x, 712 + (x % 3) * 6, 90 + (x % 50), 50 + (x % 30), ROCK if k % 2 else ROCK_D) for k, x in enumerate(range(30, 1080, 210)))
-    ground += "".join(weed(x, 720, 150, WEED if k % 2 else WEED_D, k) for k, x in enumerate(range(120, 1080, 210)))
+    bg = water(WATER_L, WATER, WATER_D) + floor(700)      # cát đứng yên, phủ kín bề ngang
+    ground = "".join(rock(x, 712 + (k % 3) * 6, 90 + (k % 3) * 20, 50 + (k % 3) * 12, ROCK if k % 3 == 1 else ROCK_D) for k, x in enumerate(range(30, 1170, 210)))
+    ground += "".join(weed(x, 720, 150, WEED if k % 3 == 1 else WEED_D, k % 3 % 2) for k, x in enumerate(range(135, 1170, 210)))
     back, front, body = octopus("crawl")
     octo = place(250, 590, 0.9, back + front + body)
     return svg(VB, g("bg", bg), g("ground", ground), g("octo", octo), g("bub", bubbles(5, 10, 20, 520, 0, 960) + bubbles(9, 10, 20, 520, 960, 1920)))

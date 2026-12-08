@@ -13,7 +13,7 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-01 | 🎙️ giọng | Bạch tuộc có ba trái tim, và máu màu xanh. <sub>[SRC1, SRC2]</sub> | Khung 0: bạch tuộc cam dưới biển, các tay uốn lượn, ba trái tim sáng nhấp nháy trên thân, bong bóng nổi; chữ móc hiện sẵn | whoosh | 2.2 |
-| 00:02.2 | S01-02 | 🎙️ giọng | Lạ hơn nữa: một trái tim ngừng đập mỗi khi nó bơi. <sub>[SRC1, SRC2]</sub> | Bạch tuộc phóng lên; trái tim giữa xám đi, dấu hỏi |  | 2.7 |
+| 00:02.2 | S01-02 | 🎙️ giọng | Lạ hơn nữa: một trái tim ngừng đập mỗi khi nó bơi. <sub>[SRC1, SRC2]</sub> | Bạch tuộc phóng lên; trái tim giữa xám đi, dấu hỏi |  | 2.6 |
 
 ## S02 · Ba trái tim chia việc
 
@@ -21,9 +21,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:04.9 | S02-01 | 🎙️ giọng | Hai tim nhỏ nằm cạnh hai lá mang, bơm máu qua mang để lấy ô xy. <sub>[SRC1, SRC2, SRC7]</sub> | Sơ đồ thân bạch tuộc: hai tim nhỏ đập cạnh hai lá mang, chấm máu chạy qua mang đổi sang xanh |  | 3.6 |
-| 00:08.5 | S02-02 | 🎙️ giọng | Máu ra khỏi mang bị yếu sức, nên tim lớn ở giữa bơm nó đi khắp cơ thể. <sub>[SRC1]</sub> | Tim lớn ở giữa đập mạnh, chấm máu xanh chạy ra tám tay |  | 4 |
-| 00:12.5 | S02-03 | 🎙️ giọng | Tim người có bốn ngăn để làm việc này, còn bạch tuộc chia cho ba trái tim. <sub>[SRC1, SRC7]</sub> | So sánh trên–dưới: tim người bốn ngăn / ba tim bạch tuộc |  | 3.8 |
+| 00:04.8 | S02-01 | 🎙️ giọng | Hai tim nhỏ nằm cạnh hai lá mang, bơm máu qua mang để lấy ô xy. <sub>[SRC1, SRC2, SRC7]</sub> | Sơ đồ thân bạch tuộc: hai tim nhỏ đập cạnh hai lá mang, chấm máu chạy qua mang đổi sang xanh |  | 3.4 |
+| 00:08.2 | S02-02 | 🎙️ giọng | Máu ra khỏi mang bị yếu sức, nên tim lớn ở giữa bơm nó đi khắp cơ thể. <sub>[SRC1]</sub> | Tim lớn ở giữa đập mạnh, chấm máu xanh chạy ra tám tay |  | 3.9 |
+| 00:12.1 | S02-03 | 🎙️ giọng | Tim người có bốn ngăn để làm việc này, còn bạch tuộc chia cho ba trái tim. <sub>[SRC1, SRC7]</sub> | So sánh trên–dưới: tim người bốn ngăn / ba tim bạch tuộc |  | 3.7 |
 
 ## S03 · Tim ngừng khi bơi
 
@@ -31,8 +31,8 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:16.3 | S03-01 | 🎙️ giọng | Khi bơi, bạch tuộc ép mạnh thân để phun nước, áp lực tăng làm máu khó chảy về tim. <sub>[SRC3, SRC1]</sub> | Thân bạch tuộc co lại, tia nước phun ra phía sau, bạch tuộc vọt đi; chấm máu chậm lại |  | 4.2 |
-| 00:20.5 | S03-02 | 🎙️ giọng | Tim lớn ngừng đập một lúc, nên bạch tuộc thích bò hơn là bơi. <sub>[SRC1, SRC2]</sub> | Đường nhịp tim phẳng một đoạn rồi đập lại; bạch tuộc bò trên đáy cát; Khỉ ngạc nhiên | pop | 3.1 |
+| 00:15.8 | S03-01 | 🎙️ giọng | Khi bơi, bạch tuộc ép mạnh thân để phun nước, áp lực tăng làm máu khó chảy về tim. <sub>[SRC3, SRC1]</sub> | Thân bạch tuộc co lại, tia nước phun ra phía sau, bạch tuộc vọt đi; chấm máu chậm lại |  | 4.1 |
+| 00:19.9 | S03-02 | 🎙️ giọng | Tim lớn ngừng đập một lúc, nên bạch tuộc thích bò hơn là bơi. <sub>[SRC1, SRC2]</sub> | Đường nhịp tim phẳng một đoạn rồi đập lại; bạch tuộc bò trên đáy cát; Khỉ ngạc nhiên | pop | 3 |
 
 ## S04 · Máu xanh
 
@@ -40,10 +40,10 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:23.6 | S04-01 | 🎙️ giọng | Còn máu xanh là nhờ đồng. <sub>[SRC1, SRC4]</sub> | Giọt máu xanh lớn có ký hiệu Cu |  | 1.4 |
-| 00:25.0 | S04-02 | 🎙️ giọng | Máu người chở ô xy bằng sắt trong hồng cầu, nên có màu đỏ. <sub>[SRC5, SRC7]</sub> | Hồng cầu đỏ có ký hiệu Fe gắn ô xy |  | 3.1 |
-| 00:28.1 | S04-03 | 🎙️ giọng | Máu bạch tuộc dùng một chất chứa đồng, gặp ô xy thì hoá xanh, thiếu ô xy thì gần như không màu. <sub>[SRC4, SRC5]</sub> | Hai ống nghiệm: có ô xy xanh đậm, thiếu ô xy gần như trong suốt; Khỉ đọc sách |  | 4.9 |
-| 00:33.0 | S04-04 | 🎙️ giọng | Chất đồng này chở ô xy tốt trong nước biển lạnh, ít ô xy, đúng nơi bạch tuộc sống. <sub>[SRC1, SRC6]</sub> | Biển sâu lạnh, bạch tuộc bơi chậm, nhiệt kế lạnh, bong bóng |  | 4.2 |
+| 00:22.9 | S04-01 | 🎙️ giọng | Còn máu xanh là nhờ đồng. <sub>[SRC1, SRC4]</sub> | Giọt máu xanh lớn có ký hiệu Cu |  | 1.3 |
+| 00:24.2 | S04-02 | 🎙️ giọng | Máu người chở ô xy bằng sắt trong hồng cầu, nên có màu đỏ. <sub>[SRC5, SRC7]</sub> | Hồng cầu đỏ có ký hiệu Fe gắn ô xy |  | 3 |
+| 00:27.2 | S04-03 | 🎙️ giọng | Máu bạch tuộc dùng một chất chứa đồng, gặp ô xy thì hoá xanh, thiếu ô xy thì gần như không màu. <sub>[SRC4, SRC5]</sub> | Hai ống nghiệm: có ô xy xanh đậm, thiếu ô xy gần như trong suốt; Khỉ đọc sách |  | 4.7 |
+| 00:31.9 | S04-04 | 🎙️ giọng | Chất đồng này chở ô xy tốt trong nước biển lạnh, ít ô xy, đúng nơi bạch tuộc sống. <sub>[SRC1, SRC6]</sub> | Biển sâu lạnh, bạch tuộc bơi chậm, nhiệt kế lạnh, bong bóng |  | 4.1 |
 
 ## S05 · Kết
 
@@ -51,10 +51,10 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:37.2 | S05-01 | 🎙️ giọng | Nếu được chọn, bạn muốn có mấy trái tim? Bình luận một con số cho Khỉ nhé! | Bong bóng bình luận '3 ❤?', Khỉ vui | pop | 3.8 |
-| 00:41.0 | S05-02 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.3 |
+| 00:36.0 | S05-01 | 🎙️ giọng | Nếu được chọn, bạn muốn có mấy trái tim? Bình luận một con số cho Khỉ nhé! | Bong bóng bình luận '3 ❤?', Khỉ vui | pop | 3.7 |
+| 00:39.7 | S05-02 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
 
-**Tổng thời lượng: 44.3 giây**
+**Tổng thời lượng: 42.9 giây**
 
 ## Nguồn
 

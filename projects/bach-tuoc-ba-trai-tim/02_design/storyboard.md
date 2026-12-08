@@ -42,7 +42,7 @@
 |---|---|---|---|---|---|
 | e0 | A-BIEN | 0,0,100,100 |  |  |  |
 | ⭐ e3 | A-BA-TIM | 0,0,100,100 |  |  |  |
-| e2 | chữ "bạch tuộc: 3 trái tim, / máu màu xanh" (label, 72px, #FFC907) | 7,12,76,11.2 |  |  |  |
+| e2 | chữ "bạch tuộc: / 3 tim, máu xanh" (label, 80px, #FFC907) | 7,12,76,12 |  |  |  |
 
 🔊 whoosh nhẹ ← e0.enter
 
@@ -73,7 +73,7 @@
 | e3 | chữ "2 tim mang: / lấy ô xy" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 | ⭐ e2 | A-HAI-TIM | 7,22,76,49.88 | scale_in @0 0.5s |  |  |
 | e4 | chữ "mang" (label, 48px, #FFFFFF) | 36.5,43.4,17,4.2 | fade @0.25 0.3s |  |  |
-| e5 | chữ "tim mang" (label, 48px, #FFC907) | 31,54.4,28,4.2 | fade @0.15 0.3s |  |  |
+| e5 | chữ "tim mang" (label, 48px, #FFC907) | 31,61,28,4.2 | fade @0.15 0.3s |  |  |
 
 🔊 pop ← e2.enter
 
