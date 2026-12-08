@@ -67,7 +67,7 @@ Mỗi công đoạn:
 - **Độ dài mục tiêu 35–45 s** (thay 45–60 s): phần trăm xem trung bình video 57 s chỉ 30,2%; bớt một ý phụ thay vì nói nhanh. Câu kết nối về câu mở để người xem xem lại.
 - **Chữ là phần tử chữ thật ≥ 48 px** trên tấm nền. Không vẽ chữ nhỏ trong hình SVG: nó không qua được luật cỡ chữ và đọc không ra trên điện thoại.
 - **Khung dọc 1080×1920**, vùng an toàn chung của Shorts/TikTok/Reels: x 6,1–83,9%, y 11,5–75,9%.
-- **Màn kết:** logo + "Cảm ơn bạn đã xem!" + nút ĐĂNG KÝ; lời kêu gọi của kênh. **Nhãn AI** "Giọng đọc tạo bằng AI" là dòng nhỏ 30 px sát mép dưới (DSN-A12/TML-A05 tự kiểm).
+- **Màn kết:** logo + "Cảm ơn bạn đã xem!" + nút ĐĂNG KÝ; lời kêu gọi của kênh. **Không gắn nhãn AI** (chủ dự án bỏ từ 08/12/2026, cả màn kết, mô tả và khai báo khi tải lên); storyboard không còn dòng "Giọng đọc tạo bằng AI".
 - **Timeline** tự chừa đuôi 1 giây sau lời cuối. Phụ đề tự ngắt theo hơi đọc thật: ưu tiên sau dấu câu, không cắt giữa cụm.
 - **SFX** tự tổng hợp, mức giọng − 8 LU. Nếu chủ dự án thấy nhỏ trên loa điện thoại thì nâng `gain_db` trong `channels/khi-kham-pha/sfx.yaml`. Không nhạc nền trừ khi chủ dự án muốn.
 - **Cảnh thật** (`kind: scene`, màu tự nhiên) luôn là lớp dưới cùng. Khỉ phản ứng 2–3 lần ở điểm nhấn. Văn phong nghiêm túc vừa phải, thân thiện.
