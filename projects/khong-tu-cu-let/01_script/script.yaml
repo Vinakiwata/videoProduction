@@ -1,0 +1,146 @@
+meta:
+  title: Bạn không thể tự cù lét chính mình 🪶
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được vì sao không tự cù lét được mình (tiểu não đoán trước cảm giác do chính cử động của mình và làm nó nhẹ đi; người khác cù thì não không đoán được), biết thí nghiệm rô bốt làm chậm một phần năm giây thì thấy nhột trở lại; rồi tự thử, bình luận và bấm Theo dõi.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Scientific American - Why can't a person tickle himself? (Sarah-Jayne Blakemore, UCL)
+  url: https://www.scientificamerican.com/article/why-cant-a-person-tickle/
+  accessed: '2026-12-08'
+  note: the cerebellum predicts sensations caused by your own movement but not by someone else; the prediction cancels the response of other brain areas; a small delay between movement and tickle makes it feel more tickly
+- id: SRC2
+  title: Neuroreport 2000 - Why can't you tickle yourself? (Blakemore, Wolpert, Frith)
+  url: https://pubmed.ncbi.nlm.nih.gov/10943682/
+  accessed: '2026-12-08'
+  note: when a movement is self-produced its sensory consequences can be predicted and the prediction attenuates the sensory effects
+- id: SRC3
+  title: Nature Neuroscience 1998 - Central cancellation of self-produced tickle sensation (Blakemore, Wolpert, Frith)
+  url: https://doi.org/10.1038/2870
+  accessed: '2026-12-08'
+  note: self-produced tactile stimulus rated less tickly than the same stimulus from a robot; tickly rating increased progressively as delay increased from 0 to 200 ms
+- id: SRC4
+  title: Britannica - Why can't you tickle yourself?
+  url: https://www.britannica.com/story/why-cant-you-tickle-yourself
+  accessed: '2026-12-08'
+  note: when you move a part of your own body, part of your brain monitors the movement and anticipates the sensations it will cause
+- id: SRC5
+  title: The Irish Times - Tickling yourself just doesn't work (UCL study)
+  url: https://www.irishtimes.com/news/tickling-yourself-just-doesn-t-work-1.1101371
+  accessed: '2026-12-08'
+  note: touch areas respond much more when tickled by another; researchers studied how the brain filters out information of less importance; tickle robot
+scenes:
+- id: S01
+  title: Móc
+  purpose: Sự thật về chính người xem, mời thử ngay
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Bạn không thể tự cù lét chính mình.
+    visual: 'Khung 0: bạn nhỏ ngồi sofa cầm lông vũ tự cù, mặt tỉnh bơ; chữ móc hiện sẵn; nhãn loạt ''Não bạn đang lừa bạn #3'''
+    on_screen_text: không tự cù lét được
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 1.7
+  - id: S01-02
+    kind: voice
+    text: 'Thử ngay đi: tự cù vào lòng bàn tay, chẳng thấy nhột gì cả.'
+    visual: Cận lòng bàn tay, lông vũ quét qua; Khỉ ngạc nhiên
+    on_screen_text: 'thử ngay: cù lòng bàn tay'
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    est_duration_s: 3.0
+- id: S02
+  title: Não đoán trước
+  purpose: Tiểu não đoán trước và làm nhẹ cảm giác do chính mình gây ra
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Mỗi khi bạn cử động, tiểu não ở phía sau đầu đoán trước cảm giác sắp tới.
+    visual: 'Hình não: tiểu não phía sau sáng vàng, bong bóng dự đoán'
+    on_screen_text: tiểu não đoán trước
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.7
+  - id: S02-02
+    kind: voice
+    text: Nó báo cho vùng cảm giác bớt phản ứng, nên cú cù của chính bạn bị làm nhẹ đi.
+    visual: Tín hiệu cảm giác thu nhỏ lại
+    on_screen_text: cảm giác bị làm nhẹ
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.1
+  - id: S02-03
+    kind: voice
+    text: Người khác cù thì não không đoán được, cảm giác ập tới nguyên vẹn.
+    visual: Bạn bè cù bằng lông vũ, bạn nhỏ cười nắc nẻ
+    on_screen_text: 'người khác cù: nhột thật'
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 3.0
+- id: S03
+  title: Thí nghiệm rô bốt
+  purpose: Làm chậm một phần năm giây thì nhột trở lại; lợi ích của bộ lọc
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Các nhà khoa học cho người tự cù mình qua một cánh tay rô bốt.
+    visual: Tay trái điều khiển rô bốt, rô bốt cầm miếng xốp cù lòng bàn tay phải
+    on_screen_text: cù qua rô bốt
+    source_ids:
+    - SRC3
+    est_duration_s: 3.2
+  - id: S03-02
+    kind: voice
+    text: Khi rô bốt làm chậm chỉ một phần năm giây, cảm giác nhột quay trở lại.
+    visual: Đồng hồ 0,2 giây; cột nhột tăng dần
+    on_screen_text: 'chậm 0,2 giây: nhột lại'
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 3.4
+  - id: S03-03
+    kind: voice
+    text: Nhờ bộ lọc này, não không bị phân tâm bởi những đụng chạm do chính bạn gây ra.
+    visual: Bạn nhỏ đi lại tự nhiên, não lọc bớt tín hiệu nhỏ; Khỉ đọc sách
+    on_screen_text: não lọc bớt
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.9
+- id: S04
+  title: Kết
+  purpose: Phép thử, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Bạn có tự cù được mình không? Thử rồi bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ trên sofa; bong bóng bình luận 'được không?', Khỉ vui
+    on_screen_text: bạn tự cù được không?
+    sfx:
+    - pop
+    est_duration_s: 3.0
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: bản đồ vị giác học ở trường là sai.'
+    visual: Chiếc lưỡi với bản đồ vùng vị bị gạch
+    on_screen_text: 'tập sau: bản đồ vị giác sai?'
+    est_duration_s: 2.4
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.2
