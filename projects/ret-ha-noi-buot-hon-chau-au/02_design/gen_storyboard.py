@@ -81,7 +81,7 @@ for si, (sc, g) in enumerate(segs):
     for k in range(n):
         span = [round(k / n, 3), round((k + 1) / n, 3)] if n > 1 else [0, 1]
         asset = alt if (alt and k >= n / 2) else main
-        cam = "static" if (prev_asset == asset) else "zoom_in"; prev_asset = asset
+        cam = "static" if (prev_asset == asset and k > 0) else "zoom_in"; prev_asset = asset
         els = [{"id": "e0", "asset": asset, "box": {"x": 0, "y": 0, "w": 100, "h": 100}}]
         txt = TXT.get(sid, g.get("on_screen_text"))
         if txt:

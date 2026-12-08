@@ -89,23 +89,29 @@ assets:
   motion:
   - layer: bars
     recipe: bob
-    amp: 4
-    ax: 15
-    period_s: 1.8
+    amp: 3
+    ax: 0
+    period_s: 2.4
 - id: A-SOI-LEN
   file: assets/A-SOI-LEN.svg
   kind: scene
   description: 'Cận sợi len phóng to dưới kính hiển vi: các sợi vàng nâu đan chéo, giữa là nhiều túi khí tròn trong suốt'
   layers:
-  - pockets
+  - heatd
+  - pocketsd
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
-  - layer: pockets
+  - layer: pocketsd
     recipe: bob
-    amp: 7
-    ax: 5
+    amp: 4
+    ax: 0
+    period_s: 2.0
+  - layer: heatd
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
     period_s: 1.8
 - id: A-SOI-AM
   file: assets/A-SOI-AM.svg
@@ -113,20 +119,32 @@ assets:
   description: Cùng sợi len phóng to nhưng giọt nước xanh chiếm chỗ các túi khí, sợi vải xẹp, mũi tên nhiệt cam thoát ra
   layers:
   - heat
+  - heatd
   - pockets
+  - pocketsd
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
   - layer: pockets
     recipe: bob
-    amp: 6
-    ax: 4
-    period_s: 1.8
+    amp: 10
+    ax: 0
+    period_s: 2.0
   - layer: heat
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 1.6
+  - layer: pocketsd
     recipe: bob
     amp: 6
-    ax: 10
+    ax: 0
+    period_s: 2.4
+  - layer: heatd
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
     period_s: 2.0
 - id: A-CHIM-SE
   file: assets/A-CHIM-SE.svg
@@ -329,16 +347,28 @@ assets:
   kind: scene
   description: 'Sơ đồ trên nền xanh đậm: hai đồng hồ — bên trái vòng tròn xanh lạnh phủ kín 24 giờ, bên phải chỉ một lát 30 phút'
   layers:
-  - hands
+  - bars
+  - cold
+  - sun
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
-  - layer: hands
-    recipe: bob
-    amp: 9
-    ax: 6
+  - layer: cold
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
     period_s: 1.8
+  - layer: sun
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 2.0
+  - layer: bars
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
 - id: A-HE
   file: assets/A-HE.svg
   kind: scene
@@ -420,6 +450,7 @@ assets:
   description: 'Màn chia đôi: trái trời xám mưa phùn, phải nắng vàng; giữa là bộ não hồng nhạt đơn giản với nhiệt kế'
   layers:
   - brain
+  - faces
   - rainL
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
@@ -427,14 +458,19 @@ assets:
   motion:
   - layer: brain
     recipe: bob
-    amp: 8
-    ax: 5
-    period_s: 1.8
+    amp: 6
+    ax: 0
+    period_s: 2.0
   - layer: rainL
     recipe: fall
     dx: -20
     dy: 540
     period_s: 2.0
+  - layer: faces
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.2
 - id: A-3-LOP
   file: assets/A-3-LOP.svg
   kind: scene

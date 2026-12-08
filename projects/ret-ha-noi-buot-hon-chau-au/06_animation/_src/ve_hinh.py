@@ -455,6 +455,179 @@ def xu_lanh():
                        + "".join(rect(x + 20 + cc * 60, 230 + r * 60, 40, 40, PALE, 3) for cc in range(2) for r in range(3)) for x, c in [(0, OR), (150, SANDD), (300, MIDB), (650, LD), (800, SAND)]),
                rect(0, 440, 960, 100, W), g("kid", person(500, 490, 1.3, BLUED, hat=OR, scarf=OR, mood=1)), g("snow", snow(9, 34)))
 
+
+# ---------- vẽ lại lần 2 (08/12 21h): cảnh nhìn vào hiểu ngay ----------
+def moto2(x, y, s=1.0, coat=WATER, poncho=True):
+    """Xe tay ga nhìn ngang rõ bánh, yên, đầu xe; người ngồi mặc áo mưa trùm, mũ bảo hiểm, khẩu trang."""
+    T = f'transform="translate({x} {y}) scale({s})"'
+    p = [shadow(0, 6, 110, 10),
+         circ(-72, -30, 32, GD), circ(-72, -30, 14, GL), circ(76, -30, 32, GD), circ(76, -30, 14, GL),
+         f'<path d="M-104 -40 Q-100 -92 -40 -92 L30 -92 Q44 -92 50 -70 L60 -40 Z" fill="{BLUED}"/>',
+         f'<path d="M50 -70 L80 -150 L96 -146 L72 -60 Z" fill="{BLUED}"/>', line(70, -154, 104, -160, GD, 8), circ(96, -132, 8, SAND),
+         f'<path d="M-50 -96 Q-30 -116 20 -110 L22 -96 Z" fill="{GD}"/>']
+    body = (f'<path d="M-36 -100 L-34 -190 Q-20 -210 10 -206 L24 -120 Z" fill="{OR}"/>' + rect(4, -178, 74, 16, OR, 8)
+            + rect(-6, -112, 60, 20, GD, 10) + rect(44, -112, 18, 60, GD, 9))
+    if poncho:
+        body = (f'<path d="M-70 -80 Q-60 -220 0 -224 Q60 -222 96 -130 Q60 -100 -70 -80Z" fill="{coat}"/>' + rect(44, -112, 18, 60, GD, 9))
+    head = (circ(0, -236, 26, SAND) + f'<path d="M-30 -238 Q-28 -274 0 -274 Q28 -274 28 -240 Z" fill="{OR}"/>'
+            + rect(-22, -244, 50, 8, DEEP, 4, 0.8) + circ(12, -232, 3.5, DEEP) + rect(-2, -226, 26, 12, W, 6) + line(-24, -224, -2, -222, W, 2))
+    return f'<g {T}>' + "".join(p) + body + head + "</g>"
+
+
+def hn_mua():
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 0, 960, 220, GR, 0, 0.5),
+               "".join(rect(20 + i * 130, 150 - (i % 3) * 20, 100, 100 + (i % 3) * 20, GL if i % 2 else GR) for i in range(8)),
+               rect(0, 240, 960, 130, MIDB), rect(0, 240, 960, 130, GSKY, 0, 0.35), thap_rua(620, 320, 0.8),
+               lieu(110, 100, 0.9), rect(0, 370, 960, 170, GD),
+               g("bikes", moto2(360, 520, 0.72, WATER), moto2(760, 520, 0.72, OR)),
+               g("rain", rain(1, 90, W, 0.35, 14)))
+
+
+def brain(x, y, s=1.0):
+    T = f'transform="translate({x} {y}) scale({s})"'
+    p = [f'<path d="M-80 10 Q-100 -40 -70 -70 Q-50 -100 -10 -92 Q0 -100 10 -92 Q50 -100 70 -70 Q100 -40 80 10 Q60 50 10 44 Q0 50 -10 44 Q-60 50 -80 10Z" fill="#F2D49B" stroke="{WOODD}" stroke-width="4"/>',
+         line(0, -92, 0, 44, WOODD, 4)] + [f'<path d="M{a} {b} q14 -12 28 0 q14 12 28 0" stroke="{WOODD}" stroke-width="3.5" fill="none"{RC}/>' for a, b in [(-74, -40), (-70, 0), (14, -40), (14, 0), (-56, -64), (20, -64)]]
+    return f'<g {T}>' + "".join(p) + "</g>"
+
+
+def face(x, y, cold):
+    f = circ(x, y, 70, SAND) + circ(x - 24, y - 10, 7, DEEP) + circ(x + 24, y - 10, 7, DEEP)
+    if cold:
+        f += f'<path d="M{x - 26} {y + 30} q8 -10 16 0 q8 10 16 0 q8 -10 16 0" stroke="{WOODD}" stroke-width="5" fill="none"{RC}/>'
+        f += "".join(line(x + d * 92, y - 30 + k * 30, x + d * 108, y - 30 + k * 30, WATER, 6) for d in (-1, 1) for k in range(3))
+        f += rect(x - 70, y + 50, 140, 26, WATER, 13)
+    else:
+        f += f'<path d="M{x - 30} {y + 22} Q{x} {y + 50} {x + 30} {y + 22}" stroke="{WOODD}" stroke-width="6" fill="none"{RC}/>' + circ(x - 40, y + 14, 10, OR, 0.4) + circ(x + 40, y + 14, 10, OR, 0.4)
+    return f
+
+
+def nao():
+    """Cùng nhiệt kế 12 độ: trời xám → mặt run; trời nắng → mặt cười. Bộ não ở giữa 'đoán' cảm giác."""
+    return svg(rect(0, 0, 480, 540, GSKY), rect(480, 0, 480, 540, SKY), circ(860, 300, 46, SAND),
+               g("rainL", rain(10, 40, W, 0.4, 14)),
+               g("faces", face(230, 380, True), face(730, 380, False)),
+               g("brain", brain(480, 240, 0.9)), therm(80, 260, 0.45, OR, 120), therm(890, 380, 0.45, OR, 120) if False else therm(600, 400, 0.45, OR, 90))
+
+
+def day_bar(y, cold_all, icon):
+    segs = (rect(260, y, 600, 70, WATER, 35) if cold_all else rect(260, y, 600, 70, OR, 35) + rect(262, y, 26, 70, WATER, 13))
+    ticks = "".join(line(260 + k * 100, y + 82, 260 + k * 100, y + 96, W, 4) for k in range(7))
+    return icon + segs + ticks
+
+
+def h24():
+    """Hai thanh 'một ngày 24 giờ': Hà Nội xanh lạnh kín cả ngày; châu Âu cam ấm, chỉ một khúc xanh nhỏ (30 phút ngoài trời)."""
+    hn = thap_rua(170, 330, 0.5)
+    eu = eiffel(170, 500, 0.42, SANDD)
+    return svg(rect(0, 0, 960, 540, DEEP),
+               g("bars", day_bar(270, True, hn), day_bar(420, False, eu)),
+               g("sun", circ(905, 455, 34, SAND)), g("cold", snowflake(905, 305, 34)))
+
+
+def snowflake(x, y, r):
+    return "".join(line(x - r * math.cos(a), y - r * math.sin(a), x + r * math.cos(a), y + r * math.sin(a), W, 4) for a in (0, 1.047, 2.094))
+
+
+def hand_open(x, y, c):
+    fingers = "".join(rect(x + dx, y - h, 26, h + 40, c, 13) for dx, h in [(-52, 70), (-24, 92), (4, 86), (32, 64)])
+    return (fingers + rect(-56 + x, y - 10, 116, 120, c, 30)
+            + f'<path d="M{x - 52} {y + 60} Q{x - 100} {y + 30} {x - 92} {y} Q{x - 80} {y - 10} {x - 62} {y + 20}Z" fill="{c}"/>')
+
+
+def mitten(x, y):
+    cuff = rect(x - 62, y + 100, 124, 40, OR, 10) + "".join(line(x - 50 + k * 14, y + 104, x - 50 + k * 14, y + 136, SANDD, 4) for k in range(8))
+    body = f'<path d="M{x - 58} {y + 104} L{x - 58} {y - 30} Q{x - 58} {y - 100} {x} {y - 100} Q{x + 58} {y - 100} {x + 58} {y - 30} L{x + 58} {y + 104}Z" fill="{SANDD}"/>'
+    thumb = f'<path d="M{x - 56} {y + 50} Q{x - 108} {y + 20} {x - 96} {y - 14} Q{x - 82} {y - 26} {x - 58} {y + 8}Z" fill="{SANDD}"/>'
+    knit = "".join(f'<path d="M{x - 46} {y - 60 + k * 30} l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12" stroke="{WOOD}" stroke-width="3" fill="none" stroke-opacity="0.6"{RC}/>' for k in range(5))
+    wet = "".join(f'<path d="M{x + dx} {y + 140} q8 14 0 22 q-8 -8 0 -22" fill="{BLUE}"/>' for dx in (-30, 10, 40)) + rect(x - 58, y - 20, 116, 120, WATER, 0, 0.25)
+    return thumb + body + knit + wet + cuff
+
+
+def quat():
+    fan = (rect(-10, 0, 20, 210, GD, 8) + rect(-80, 206, 160, 22, GD, 11) + circ(0, 0, 118, GD) + circ(0, 0, 108, PALE)
+           + "".join(line(-108 * math.cos(a), -108 * math.sin(a), 108 * math.cos(a), 108 * math.sin(a), GD, 3) for a in (0, 0.785, 1.571, 2.356)))
+    blades = "".join(f'<ellipse cx="0" cy="-52" rx="30" ry="54" fill="{WATER}" transform="rotate({a})"/>' for a in (0, 120, 240)) + circ(0, 0, 18, GD)
+    return svg(rect(0, 0, 960, 540, PALE), rect(0, 450, 960, 90, WOOD),
+               f'<g transform="translate(170 250)">{fan}{g("blades", blades)}</g>',
+               g("wind", *[f'<path d="M310 {210 + k * 55} Q400 {196 + k * 55} 470 {210 + k * 55}" stroke="{W}" stroke-width="6" stroke-opacity="0.85" fill="none"{RC}/>' for k in range(4)]),
+               rect(530, 360, 90, 100, OR, 20) + hand_open(575, 300, SAND), mitten(780, 300),
+               g("cold", snowflake(860, 170, 18), snowflake(700, 160, 14), snowflake(880, 280, 12)))
+
+
+def fabric(x0, wet):
+    """Mặt cắt lớp áo trên da: sợi vải, giữa là túi khí trắng (khô) hoặc giọt nước xanh (ẩm); mũi tên nhiệt từ da."""
+    skin = rect(x0, 440, 380, 60, SAND, 10)
+    layer = rect(x0, 300, 380, 120, SANDD, 14)
+    pockets = "".join((circ(x0 + 40 + c * 60, 330 + r * 55, 20, BLUE if wet else W, 1 if wet else 0.9)) for c in range(6) for r in range(2))
+    fibers = "".join(f'<path d="M{x0 + 10} {310 + k * 26} Q{x0 + 190} {300 + k * 26} {x0 + 370} {310 + k * 26}" stroke="{WOOD}" stroke-width="4" fill="none" stroke-opacity="0.5"/>' for k in range(5))
+    if wet:
+        heat = "".join(arrow(x0 + 70 + k * 120, 440, x0 + 70 + k * 120, 230, OR, 10, 22) for k in range(3))
+    else:
+        heat = "".join(f'<path d="M{x0 + 70 + k * 120} 440 L{x0 + 70 + k * 120} 330 Q{x0 + 70 + k * 120} 300 {x0 + 50 + k * 120} 310 L{x0 + 40 + k * 120} 400" stroke="{OR}" stroke-width="10" fill="none"{RC}/>' for k in range(3))
+    return skin + layer + fibers + g("pockets" if wet else "pocketsd", pockets) + g("heat" if wet else "heatd", heat)
+
+
+def soi(wet=False):
+    if not wet:
+        return svg(rect(0, 0, 960, 540, DEEP), '<g transform="translate(-360 -385) scale(1.75)">' + fabric(290, False) + "</g>", g("pockets", circ(0, 0, 0, W)))
+    return svg(rect(0, 0, 960, 540, DEEP), rect(40, 290, 400, 220, W, 16, 0.06), fabric(50, False), fabric(520, True))
+
+
+def scale_balance():
+    beam = rect(180, 200, 600, 16, W, 8) + f'<path d="M480 216 L440 460 L520 460 Z" fill="{GL}"/>' + rect(380, 456, 200, 20, GL, 8)
+    pan = lambda x: line(x, 216, x - 70, 330, W, 4) + line(x, 216, x + 70, 330, W, 4) + f'<path d="M{x - 90} 330 Q{x} 380 {x + 90} 330 Z" fill="{GL}"/>'
+    cloud = lambda x, wet: (circ(x - 30, 300, 30, W, 0.9) + circ(x + 10, 290, 38, W, 0.9) + circ(x + 40, 305, 26, W, 0.9)
+                           + ("".join(circ(x + dx, 296 + dy, 7, BLUE) for dx, dy in [(-20, -4), (14, 10), (36, -8)]) if wet else ""))
+    return beam + pan(240) + pan(720) + cloud(240, False) + cloud(720, True)
+
+
+def thanh():
+    """Cân thăng bằng: không khí khô và không khí ẩm (vài giọt nước) dẫn nhiệt gần như ngang nhau."""
+    return svg(rect(0, 0, 960, 540, DEEP), g("bars", scale_balance()))
+
+
+def suspects(lit=None):
+    pos = [(250, 230), (430, 210), (620, 235), (340, 380), (570, 390)]
+    out = [f'<path d="M{pos[0][0]} {pos[0][1]} L{pos[1][0]} {pos[1][1]} L{pos[2][0]} {pos[2][1]} L{pos[4][0]} {pos[4][1]} L{pos[3][0]} {pos[3][1]} L{pos[1][0]} {pos[1][1]}" stroke="{OR}" stroke-width="4" fill="none"/>']
+    for i, (x, y) in enumerate(pos):
+        out.append(rect(x - 56, y - 56, 112, 112, W, 6) + circ(x, y - 62, 7, OR))
+        if i == 0:   # giọt nước đeo kính râm
+            out.append(f'<path d="M{x} {y - 42} Q{x + 34} {y + 4} {x} {y + 34} Q{x - 34} {y + 4} {x} {y - 42}Z" fill="{WATER}"/>'
+                       + circ(x - 13, y + 2, 11, DEEP) + circ(x + 13, y + 2, 11, DEEP) + line(x - 3, y + 2, x + 3, y + 2, DEEP, 3))
+        elif i == 1:  # áo len có tay, ướt
+            out.append(f'<path d="M{x - 20} {y - 34} L{x - 46} {y - 20} L{x - 40} {y + 4} L{x - 28} {y} L{x - 28} {y + 36} L{x + 28} {y + 36} L{x + 28} {y} L{x + 40} {y + 4} L{x + 46} {y - 20} L{x + 20} {y - 34} Q{x} {y - 22} {x - 20} {y - 34}Z" fill="{OR}"/>'
+                       + "".join(f'<path d="M{x + dx} {y + 38} q5 9 0 14 q-5 -5 0 -14" fill="{BLUE}"/>' for dx in (-14, 6, 20)))
+        elif i == 2:  # gió
+            out.append("".join(f'<path d="M{x - 38} {y - 20 + k * 20} Q{x + 10} {y - 32 + k * 20} {x + 34} {y - 20 + k * 20}" stroke="{BLUE}" stroke-width="7" fill="none"{RC}/>' for k in range(3)))
+        elif i == 3:  # nhà có bông tuyết bên trong
+            out.append(rect(x - 30, y - 4, 60, 40, GL) + f'<path d="M{x - 40} {y - 2} L{x} {y - 36} L{x + 40} {y - 2}Z" fill="{GD}"/>' + snowflake(x, y + 16, 12))
+        else:  # người + mặt trời (quen nóng)
+            out.append(circ(x - 8, y - 16, 14, SAND) + rect(x - 24, y, 32, 36, OR, 8) + circ(x + 28, y - 28, 14, SAND) + "".join(line(x + 28 + 20 * math.cos(a), y - 28 + 20 * math.sin(a), x + 28 + 28 * math.cos(a), y - 28 + 28 * math.sin(a), SAND, 3) for a in range(0, 7)))
+    return "".join(out)
+
+
+VN = [(560,250),(600,236),(640,250),(660,270),(640,284),(616,296),(606,320),(626,350),(650,380),(668,410),(672,440),(660,470),(630,500),(600,516),(584,530),(596,506),(618,480),(636,446),(632,412),(612,380),(590,350),(574,320),(560,290)]
+
+
+def ban_do():
+    """Bản đồ: lục địa châu Á phía trên, Việt Nam hình chữ S (sao đỏ cam = Hà Nội), biển xanh; khối khí lạnh xanh từ phía bắc theo mũi tên đi qua biển vào miền Bắc."""
+    asia = (f'<path d="M0 0 L960 0 L960 170 Q880 190 820 230 Q760 250 700 240 Q660 236 640 250 L560 250 Q520 250 480 280 Q420 330 380 330 L0 360 Z" fill="{LL}"/>')
+    vn = '<path d="M' + " L".join(f"{a} {b}" for a, b in VN) + f'Z" fill="{LD}"/>'
+    cold = circ(760, 80, 80, W, 0.55) + circ(830, 60, 60, W, 0.55) + snowflake(790, 75, 26)
+    return svg(rect(0, 0, 960, 540, WATER), asia, vn, cold,
+               g("wind", f'<path d="M740 150 Q760 230 720 260 Q690 280 650 270" stroke="{BLUED}" stroke-width="16" fill="none" stroke-dasharray="36 24"{RC}/>',
+                 arrow(680, 282, 640, 268, BLUED, 16, 30)),
+               g("star", circ(608, 262, 12, OR)))
+
+
+def lop_khi():
+    """Cánh tay có quầng khí ấm màu cam bao quanh; gió xanh thổi quầng ấm bay đi."""
+    arm = rect(80, 340, 640, 110, SAND, 55) + rect(700, 330, 160, 130, OR, 30)
+    return svg(rect(0, 0, 960, 540, DEEP),
+               g("warm", rect(60, 310, 680, 170, OR, 85, 0.35)), arm,
+               g("windarr", *[arrow(120 + k * 220, 270 - (k % 2) * 20, 300 + k * 220, 250 - (k % 2) * 20, WATER, 12) for k in range(3)],
+                 *[circ(320 + k * 220, 250 - (k % 2) * 20, 14, OR, 0.6) for k in range(3)]))
+
 S = {"A-HN-MUA": hn_mua, "A-CHAU-AU": chau_au, "A-BANG": bang, "A-HOP-HOI": hop_hoi, "A-THANH": thanh,
      "A-SOI-LEN": lambda: soi(False), "A-SOI-AM": lambda: soi(True), "A-CHIM-SE": chim_se, "A-AO-PHOI": ao_phoi, "A-QUAT": quat,
      "A-BAN-DO": ban_do, "A-LOP-KHI": lop_khi, "A-XE-MAY": xe_may, "A-NHA-AU": nha_au, "A-NHA-HN": nha_hn, "A-24H": h24,
@@ -465,8 +638,8 @@ TW = lambda l, lo=0.3, p=0.8: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 
 FALL = lambda l, p=0.9: {"layer": l, "recipe": "fall", "dx": -20, "dy": 540, "period_s": max(p * 2.2, 2.0)}
 MOTION = {
  "A-HN-MUA": [FALL("rain"), BOB("bikes", 4, 15, 3.0)], "A-CHAU-AU": [TW("sun", 0.6, 1.8), BOB("kid", 5, 6, 1.8), BOB("cafe", 4, 0, 2.2)],
- "A-BANG": [BOB("pins", 6, 5, 1.8)], "A-HOP-HOI": [BOB("beads", 8, 7, 1.8)], "A-THANH": [BOB("bars", 4, 15, 1.8)],
- "A-SOI-LEN": [BOB("pockets", 7, 5, 1.8)], "A-SOI-AM": [BOB("pockets", 6, 4, 1.8), BOB("heat", 6, 10, 2.0)],
+ "A-BANG": [BOB("pins", 6, 5, 1.8)], "A-HOP-HOI": [BOB("beads", 8, 7, 1.8)], "A-THANH": [BOB("bars", 3, 0, 2.4)],
+ "A-SOI-LEN": [BOB("pocketsd", 4, 0, 2.0), TW("heatd", 0.5, 1.8)], "A-SOI-AM": [BOB("pockets", 10, 0, 2.0), TW("heat", 0.1, 1.6), BOB("pocketsd", 6, 0, 2.4), TW("heatd", 0.3, 2.0)],
  "A-CHIM-SE": [BOB("bird", 7, 4, 1.8), FALL("snow", 3.0)], "A-AO-PHOI": [BOB("clothes", 5, 7, 1.8), FALL("drops", 1.2), TW("mist", 0.35, 2.0)],
  "A-QUAT": [{"layer": "blades", "recipe": "rotate", "center": [0, 0], "period_s": 1.0}, BOB("wind", 6, 10, 2.0), TW("cold", 0.35, 1.8)],
  "A-BAN-DO": [{"layer": "wind", "recipe": "dashflow", "speed": 120}, TW("star", 0.35, 1.8), BOB("wind", 5, 5, 1.8)],
@@ -476,11 +649,11 @@ MOTION = {
  "A-NHA-HN": [FALL("rain", 1.0), BOB("kid", 6, 4, 1.8)], "A-24H": [{"layer": "hands", "recipe": "rotate", "center": [480, 280], "period_s": 1.6}, BOB("hands", 8, 0, 1.8)],
  "A-HE": [TW("sun", 0.5, 1.8), BOB("waves", 6, 10, 2.0), BOB("kid", 5, 3, 1.8)],
  "A-AO-XU-LANH": [BOB("kid", 6, 8, 1.8), FALL("snow", 3.0)], "A-AO-LEN-GIO": [BOB("wind", 6, 10, 2.0), FALL("rain", 0.8), BOB("kid", 5, 4, 1.8)],
- "A-NAO": [BOB("brain", 8, 5, 1.8), FALL("rainL", 0.9)], "A-3-LOP": [BOB("l3", 7, 0, 1.8), BOB("l2", 5, 0, 1.8), BOB("l1", 4, 0, 1.8), FALL("drops", 1.2)],
+ "A-NAO": [BOB("brain", 6, 0, 2.0), FALL("rainL", 0.9), BOB("faces", 4, 0, 2.2)], "A-3-LOP": [BOB("l3", 7, 0, 1.8), BOB("l2", 5, 0, 1.8), BOB("l1", 4, 0, 1.8), FALL("drops", 1.2)],
  "A-XE-CHE": [BOB("bike", 5, 4, 1.8), FALL("rain", 0.6)], "A-PHONG-AM": [TW("lamp", 0.55, 1.8), BOB("kid", 5, 5, 1.8)],
  "A-NOM": [FALL("drip", 2.0), TW("shine", 0.35, 1.8), TW("fog", 0.35, 1.8), BOB("wall", 12, 0, 1.8)],
 }
-MOTION["A-24H"] = [BOB("hands", 9, 6, 1.8)]
+MOTION["A-24H"] = [TW("cold", 0.35, 1.8), TW("sun", 0.35, 2.0), BOB("bars", 8, 0, 2.0)]
 
 if __name__ == "__main__":
     import yaml
