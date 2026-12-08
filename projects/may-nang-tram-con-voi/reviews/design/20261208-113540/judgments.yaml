@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 11 SVG thật + 4 PNG linh vật (/tmp/sx_ghep.png) đủ 14 khung, mỗi khung một điểm nhìn chính: bạn nhỏ chỉ lên mây (móc), mây khổng lồ có bóng voi trên đầu, khối 1 km quanh mây, 100 con voi trên đồng cỏ, kính lúp giọt mây/sợi tóc, giọt rơi cạnh thước, khí ấm đẩy lên, triệu giọt thành hạt mưa, câu hỏi bình luận, thước đo tập sau, logo kết. Bong bóng bình luận và số ''500 tấn'' không che mặt bạn nhỏ.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: khối 1 km chứa 500 tấn nước (SRC1, SRC2); 500 : 5 = 100 voi (SRC3); giọt mây nhỏ hơn sợi tóc (SRC5, SRC7); rơi khoảng 1 cm/giây cạnh thước, như bụi trong nắng (SRC4, SRC7); khí ấm đi lên giữ giọt (SRC4, SRC6); vòng giọt nhỏ chụm thành một hạt mưa (SRC6).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S01-02-b; pop Khỉ vui S04-01-a; click nút THEO DÕI. Không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; bạn nhỏ dùng chung hàm figure()/head() của kênh, tay ngắn có tay áo theo kiểu chủ dự án duyệt 08/12; voi hoạt hình xám thân thiện; sơ đồ 4 màu kênh trên nền xanh đậm; cảnh dùng scene_colors.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá: câu móc trùng tựa đề, ''vẫn lơ lửng trên đầu bạn'', ''mây 1 km: 500 tấn nước'', ''500 : 5 = 100 voi'', ''nhỏ hơn sợi tóc'', ''rơi 1 cm mỗi giây'', ''khí ấm đẩy lên'', ''1 triệu giọt = 1 hạt mưa'', ''mây bạn thấy nặng mấy con voi?'', ''sáng cao hơn tối 2 cm''; nhãn loạt ''Khổng lồ mà vẫn… #3'' ở khung 0; nhãn AI ở màn kết. Không dùng ký tự ngoài font (bỏ ³, ≈).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (11 SVG bằng _src/canh.py và ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: mây trôi bob 4 s, bạn nhỏ thở 3,2 s, giọt rơi rất chậm (fall 12 s), khí ấm rise, hạt mưa fall, giọt nhỏ bob; vào bằng ease_out/back_out, không tuyến tính.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: bạn nhỏ hoạt hình của kênh, voi, mây, thước, kính lúp, nút THEO DÕI tự thiết kế; linh vật của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 36,8 s (4,58 âm tiết/giây), 14 khung, không khung nào quá 5 s (dài nhất S03-02-a và S03-03-a 4,0 s); 11,6 giây đầu đổi hình mỗi 1,4–2,0 s và luôn có nhân vật (bạn nhỏ hoặc đàn voi) trong cảnh thật trước khi sang sơ đồ đầu tiên ở 11,6 s.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một sân cỏ, một đám mây xuyên suốt 4 cảnh thật (rộng ↔ cận cắt cứng); cùng mây khi thêm khối 1 km và đàn voi; crossfade khi sang sơ đồ; trên xuống dưới (mây trên, mặt đất dưới; khí đi lên, mưa rơi xuống).'
+  fix: ''

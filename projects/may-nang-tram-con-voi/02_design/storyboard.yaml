@@ -1,0 +1,813 @@
+meta:
+  title: Một đám mây nặng bằng một trăm con voi
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh sân cỏ dưới bầu trời xanh màu tự nhiên — bạn nhỏ áo cam ngồi trên gốc cây giơ tay chỉ đám mây trắng; cận cảnh bạn nhỏ ngước nhìn, bóng voi mờ trong mây; khung lập phương quanh mây; 100 con voi xám trên đồng cỏ; sơ đồ (kính lúp soi giọt mây cạnh sợi tóc, giọt rơi chậm cạnh thước, khí ấm đẩy giọt lên, triệu giọt thành hạt mưa, thước đo chiều cao sáng/tối) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Khổng lồ mà vẫn… #3' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ chỉ lên mây, mây trôi, chữ móc hiện sẵn
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-SAN-NHA
+  kind: scene
+  description: Sân cỏ xanh dưới trời xanh, đồi thấp, một cây tròn; đám mây trắng lớn trôi chậm; bạn nhỏ tóc búi áo cam ngồi trên gốc cây, giơ tay chỉ lên mây
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NGUOC-NHIN
+  kind: scene
+  description: 'Cận cảnh: mặt bạn nhỏ ở đáy khung ngước nhìn; đám mây trắng khổng lồ ngay trên đầu, bên trong có bóng 4 con voi xám mờ'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SAN-KHOI
+  kind: scene
+  description: 'Cùng sân cỏ: khung lập phương nét đứt trắng bao quanh đám mây (mỗi cạnh 1 km)'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SAN-VOI
+  kind: scene
+  description: Cùng bầu trời và mây; đồng cỏ phía dưới có 100 con voi xám hoạt hình xếp 10 hàng × 10
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8C8C94'
+  - '#FFFFFF'
+- id: A-GIOT-TOC
+  kind: diagram
+  description: 'Sơ đồ cao: kính lúp viền trắng soi vào mây — các giọt nước trắng li ti; một sợi tóc vàng to vắt ngang trông như khúc gỗ'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GIOT-ROI
+  kind: diagram
+  description: 'Sơ đồ cao: thước dọc trắng có vạch; một giọt nước trắng rơi rất chậm cạnh thước; vệt nắng vàng nhạt có hạt bụi lơ lửng'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-KHI-AM
+  kind: diagram
+  description: 'Sơ đồ cao: dải mặt đất cam ấm ở đáy, ba mũi tên khí cam uốn lượn bay lên, các giọt trắng lơ lửng phía trên'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-GIOT-MUA
+  kind: diagram
+  description: 'Sơ đồ cao: vòng giọt trắng nhỏ chụm vào giữa, một hạt mưa xanh to rơi xuống'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+- id: A-THUOC-DO
+  kind: diagram
+  description: 'Sơ đồ cao: thước đo chiều cao; vạch vàng buổi sáng (mặt trời) cao hơn vạch trắng nét đứt buổi tối (mặt trăng)'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — mây nặng thế mà không rơi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-DOC-SACH
+  kind: mascot
+  description: Khỉ đọc sách — bí mật ở giọt nước
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: doc-sach
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Con số khổng lồ trên hình nhẹ tênh
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAN-NHA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mây nặng bằng
+
+      100 con voi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+  - id: e9
+    text: 'Khổng lồ mà vẫn… #3'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 27
+      w: 56
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: bạn nhỏ chỉ lên mây, mây trôi, chữ móc và nhãn loạt hiện sẵn ở khung 0.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.5
+  purpose: Mây ngay trên đầu, voi trong mây
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGUOC-NHIN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vẫn lơ lửng
+
+      trên đầu bạn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.5
+  - 1
+  purpose: 'Khỉ ngạc nhiên: sao không rơi'
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAN-NHA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vẫn lơ lửng
+
+      trên đầu bạn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 58
+      y: 44
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 0.5
+  purpose: Mây cỡ 1 km mỗi chiều
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAN-KHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mây 1 km:
+
+      500 tấn nước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: 1 km
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 34
+      y: 42.5
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S02-01-b
+  segment: S02-01
+  span:
+  - 0.5
+  - 1
+  purpose: 500 tấn nước
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAN-KHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mây 1 km:
+
+      500 tấn nước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+  - id: e3
+    text: 1 km
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 34
+      y: 42.5
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: 500 tấn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 27
+      y: 31
+      w: 36
+      h: 6.0
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 0.5
+  purpose: Voi 5 tấn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAN-VOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '500 : 5 =
+
+      100 voi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-b
+  segment: S02-02
+  span:
+  - 0.5
+  - 1
+  purpose: '500 : 5 = 100 con voi'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAN-VOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '500 : 5 =
+
+      100 voi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Giọt mây nhỏ hơn sợi tóc
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: nhỏ hơn sợi tóc
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GIOT-TOC
+    box: &id003
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: sợi tóc
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 55.5
+      y: 28.4
+      w: 22
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  - id: e5
+    text: giọt mây
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 29.5
+      y: 61.9
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-DOC-SACH
+    box:
+      x: 62
+      y: 58
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ đọc sách (phản ứng 2).
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Rơi chỉ 1 cm mỗi giây
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: rơi 1 cm mỗi giây
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GIOT-ROI
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: 1 cm
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 11.7
+      y: 64.8
+      w: 16
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Khí ấm đẩy lên giữ giọt
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: khí ấm đẩy lên
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-KHI-AM
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: mặt đất ấm
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 29.0
+      y: 61.9
+      w: 32
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: 1 triệu giọt thành 1 hạt mưa
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '1 triệu giọt =
+
+      1 hạt mưa'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GIOT-MUA
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Bình luận đoán số voi
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SAN-NHA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'mây bạn thấy
+
+      nặng mấy con voi?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 32
+      y: 61
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: … con voi?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 35
+      y: 64
+      w: 38
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 58
+      y: 44
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: sáng cao hơn 2 cm'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'sáng cao hơn
+
+      tối 2 cm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THUOC-DO
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
