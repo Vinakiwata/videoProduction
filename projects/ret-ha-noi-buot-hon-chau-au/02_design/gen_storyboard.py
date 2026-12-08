@@ -53,15 +53,16 @@ SEG = {
 REACT = {"S01-04": ("A-KHI-THAM-HOI", "Khỉ thám tử đặt câu hỏi (phản ứng 1)"),
          "S02-08": ("A-KHI-NGAC-NHIEN", "Khỉ ngạc nhiên khi nghi phạm số một ngoại phạm (phản ứng 2)"),
          "S07-03": ("A-KHI-NGAU", "Khỉ tự tin với mẹo mặc 3 lớp (phản ứng 3)")}
-TXT = {"S07-03": "khô, ấm, chắn gió", "S02-05": "ít hơi nước", "S04-05": None, "S08-02": None, "S08-01": "tập sau: nồm"}
+TXT = {"S01-01": "12°C buốt hơn\n5°C?", "S07-03": "khô, ấm, chắn gió", "S02-05": "ít hơi nước", "S04-05": None, "S08-02": None, "S08-01": "tập sau: nồm"}
 CAMS = ["zoom_in", "pan_right", "zoom_out", "pan_left"]
 LBL = {"x": 6, "y": 7, "w": 52}
 PAL = brief["brand"]["colors"]
 
 def lbl_box(text, px):
+    w = 70 if px > 100 else LBL["w"]
     lines = text.count("\n") + 1
     h = (lines * px * 1.28 + 0.24 * px) / 1080 * 100
-    return dict(LBL, h=round(h + 0.4, 1))
+    return dict(LBL, w=w, h=round(h + 0.4, 1))
 
 def wrap(t):
     w = t.split()
@@ -84,10 +85,11 @@ for si, (sc, g) in enumerate(segs):
         els = [{"id": "e0", "asset": asset, "box": {"x": 0, "y": 0, "w": 100, "h": 100}}]
         txt = TXT.get(sid, g.get("on_screen_text"))
         if txt:
-            t = wrap(txt); px = 84
+            t = txt if "\n" in txt else wrap(txt); px = 130 if sid == "S01-01" else 84
             el = {"id": "e1", "text": t, "style": "label", "font_px": px, "color": "#FFC907", "box": lbl_box(t, px)}
             if k == 0:
-                el["enter"] = {"anim": "pop" if sid != "S01-01" else "none", "at": 0.05, "dur_s": 0.4, "ease": "back_out"}
+                if sid != "S01-01":
+                    el["enter"] = {"anim": "pop", "at": 0.05, "dur_s": 0.4, "ease": "back_out"}
             els.append(el)
         sfx = []
         if sid == "S01-01" and k == 0:

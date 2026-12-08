@@ -51,7 +51,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ "12°C" (label, 84px, #FFC907) | 6,7,52,12.2 | none @0.05 0.4s |  |  |
+| e1 | chữ "12°C buốt hơn / 5°C?" (label, 130px, #FFC907) | 6,7,70,34.1 |  |  |  |
 
 🔊 whoosh nhẹ ← e0.enter
 
@@ -63,7 +63,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ "12°C" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
+| e1 | chữ "12°C buốt hơn / 5°C?" (label, 130px, #FFC907) | 6,7,70,34.1 |  |  |  |
 
 *Ghi chú:* Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trùm chăn kín mít, chỉ lộ mắt. Chữ: 12°C
 

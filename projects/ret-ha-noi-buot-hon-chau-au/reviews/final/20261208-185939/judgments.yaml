@@ -1,0 +1,24 @@
+FIN-C01:
+  verdict: pass
+  evidence: "qc/script_diff.md: KHỚP 42/42 đoạn giữa phụ đề master và script.yaml (bản chủ dự án duyệt, chỉ đổi số thành chữ theo changes.md)."
+  fix: ""
+FIN-C02:
+  verdict: pass
+  evidence: "Xem mobile.png (tờ 64 khung): mạch thám tử rõ — nghi phạm độ ẩm (33–75 s) bị đóng dấu 'chưa đủ bằng chứng', rồi 4 thủ phạm theo thứ tự áo ẩm (84–130 s), gió (131–160 s), nhà (164–207 s), cơ thể (212–243 s), phá án (247–282 s), tập sau nồm (285 s), màn kết (296 s). Mỗi chương mở bằng nhãn từ khoá."
+  fix: ""
+FIN-C03:
+  verdict: pass
+  evidence: "activity.png: không có nền đỏ (> 8 s); đoạn tĩnh dài nhất 7,0 s là màn kết cuối (298–305 s, nền vàng) có nút ĐĂNG KÝ nhấp nhịp và Khỉ nhún; phần thân mỗi khung ≤ 4,2 s và đổi nhãn/cảnh; đoạn 283,5 s đã sửa (trước 8,4 s)."
+  fix: ""
+FIN-C04:
+  verdict: pass
+  evidence: "mobile.png ở cỡ ~400 px: mọi nhãn 84 px đọc được ('độ ẩm trên 85%', '12°C × 24 giờ vs 5°C × 30 phút'); trong hình không có chữ vẽ sẵn nhỏ; độ to −14,0 LUFS, giọng không có nhạc nền đè."
+  fix: ""
+FIN-C05:
+  verdict: pass
+  evidence: "Nhãn 'Giọng đọc tạo bằng AI' 30 px ở màn kết (296–305 s, khung cuối 305,1 s có nhãn); brand.ai_disclosure; mô tả đăng và công tắc nội dung AI khi tải lên sẽ kiểm ở cổng package."
+  fix: ""
+FIN-C06:
+  verdict: pass
+  evidence: "Nội dung 18/20: có nguồn 7 mục, góc sửa hiểu lầm độ ẩm, thí nghiệm tự làm; trừ vì phần nhà sưởi châu Âu nêu khái quát không số liệu. Hình ảnh 16/20: phẳng, sạch, đúng bộ nhận diện, nhãn đọc rõ; trừ vì cảnh đơn giản, bảng điều tra lặp 5 lần, người vẽ nhỏ. Âm thanh 17/20: −14,0 LUFS, 33 SFX đúng mốc; trừ vì chưa nghe trực tiếp, chỉ kiểm bằng số. Nhịp độ 17/20: khung ≤ 4,2 s, không đoạn > 8 s, giọng 4,38 âm tiết/giây; trừ vì chuyển động chủ yếu camera, màn kết tĩnh 7 s. Hoàn thiện 17/20: phụ đề khớp 42/42, nhãn AI đủ; trừ vì sơ đồ sợi len ẩm mũi tên nhiệt hơi rối. Tổng 85/100. 3 việc nên cải thiện: (1) vẽ cảnh giàu chi tiết hơn, có người lớn hơn/biểu cảm và ít lặp bảng điều tra; (2) thêm chuyển động mang nghĩa trong cảnh (chấm nhiệt chạy, áo xẹp dần) thay vì chỉ camera; (3) rút màn kết còn ~5 s và thêm số liệu có nguồn cho phần nhà sưởi."
+  fix: ""
