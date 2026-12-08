@@ -200,7 +200,7 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
-| ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
+| ⭐ e0 | A-HOP-HOI | 0,0,100,100 |  |  |  |
 | e1 | chữ "nước dẫn nhiệt tốt?" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
@@ -212,7 +212,7 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
-| ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
+| ⭐ e0 | A-HOP-HOI | 0,0,100,100 |  |  |  |
 | e1 | chữ "nước dẫn nhiệt tốt?" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"

@@ -642,8 +642,8 @@
       "w": 100.0,
       "h": 100.0
      },
-     "asset": "A-LOP-KHI",
-     "file": "assets/A-LOP-KHI.svg",
+     "asset": "A-HOP-HOI",
+     "file": "assets/A-HOP-HOI.svg",
      "kind": "scene",
      "layer_motion": true
     },
@@ -692,8 +692,8 @@
       "w": 100.0,
       "h": 100.0
      },
-     "asset": "A-LOP-KHI",
-     "file": "assets/A-LOP-KHI.svg",
+     "asset": "A-HOP-HOI",
+     "file": "assets/A-HOP-HOI.svg",
      "kind": "scene",
      "layer_motion": true
     },
@@ -4087,18 +4087,11 @@
    "kind": "scene",
    "motion": [
     {
-     "layer": "pocketsd",
+     "layer": "pockets",
      "recipe": "bob",
-     "amp": 4,
+     "amp": 6,
      "ax": 0,
-     "period_s": 2.0
-    },
-    {
-     "layer": "heatd",
-     "recipe": "twinkle",
-     "lo": 0.5,
-     "hi": 1,
-     "period_s": 1.8
+     "period_s": 2.2
     }
    ]
   },
@@ -4109,29 +4102,15 @@
     {
      "layer": "pockets",
      "recipe": "bob",
-     "amp": 10,
+     "amp": 8,
      "ax": 0,
      "period_s": 2.0
     },
     {
-     "layer": "heat",
-     "recipe": "twinkle",
-     "lo": 0.1,
-     "hi": 1,
-     "period_s": 1.6
-    },
-    {
-     "layer": "pocketsd",
-     "recipe": "bob",
-     "amp": 6,
-     "ax": 0,
-     "period_s": 2.4
-    },
-    {
-     "layer": "heatd",
-     "recipe": "twinkle",
-     "lo": 0.3,
-     "hi": 1,
+     "layer": "rain",
+     "recipe": "fall",
+     "dx": -20,
+     "dy": 540,
      "period_s": 2.0
     }
    ]
@@ -4218,22 +4197,17 @@
    "motion": [
     {
      "layer": "wind",
-     "recipe": "dashflow",
-     "speed": 120
+     "recipe": "bob",
+     "amp": 8,
+     "ax": 14,
+     "period_s": 2.0
     },
     {
      "layer": "star",
-     "recipe": "twinkle",
-     "lo": 0.35,
-     "hi": 1,
-     "period_s": 1.8
-    },
-    {
-     "layer": "wind",
-     "recipe": "bob",
-     "amp": 5,
-     "ax": 5,
-     "period_s": 1.8
+     "recipe": "fall",
+     "dx": -20,
+     "dy": 540,
+     "period_s": 2.0
     }
    ]
   },
@@ -4245,15 +4219,15 @@
      "layer": "windarr",
      "recipe": "bob",
      "amp": 6,
-     "ax": 10,
+     "ax": 14,
      "period_s": 2.0
     },
     {
      "layer": "warm",
      "recipe": "twinkle",
-     "lo": 0.35,
+     "lo": 0.5,
      "hi": 1,
-     "period_s": 1.8
+     "period_s": 2.0
     }
    ]
   },
@@ -4598,7 +4572,7 @@
    "motion": []
   }
  },
- "input_hash": "24911cf30161326fd966e9282c56cb27b42d8bce2d228c3a1f1b98f016cdf76a",
+ "input_hash": "687d7011fffbe8f630c19ce6dd99dc80a5ad7b516bbdac4234a7377c0db36a1d",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",

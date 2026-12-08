@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: "Tờ mobile.png (64 khung) của bản vừa render: mỗi khung một cảnh phủ kín + một nhãn 84 px góc trên trái; Khỉ chỉ hiện ở 3 khung phản ứng và màn kết; khung 0 có chữ móc 130 px. Không khung nào có hai vật tranh nhau."
+  fix: ""
+DSN-C03:
+  verdict: pass
+  evidence: "Đối chiếu lời từng cảnh trên tờ mobile.png: S02-03 'nước dẫn nhiệt tốt hơn không khí… nhiều hơi nước' nay dùng hộp hơi nước A-HOP-HOI (trước là cảnh gió thổi người — lệch nghĩa, đã sửa); S03 người áo len + kính lúp khớp 'túi khí'/'nước chiếm chỗ'; S04-01/02 núi tuyết → gió qua biển → Hà Nội khớp 'gió mùa Đông Bắc… nhặt hơi ẩm'; S04-03 hai người, gió thổi quầng ấm khớp 'nhiệt độ cảm nhận'; S05-06 hai thanh 24 giờ khớp '12 độ suốt 24 giờ'."
+  fix: ""
+DSN-C04:
+  verdict: pass
+  evidence: "SFX chỉ gắn sự kiện enter: whoosh khung 0, pop nhẹ khi nhãn bật, pop khi Khỉ hiện, click ở nút ĐĂNG KÝ; DSN-A09 pass."
+  fix: ""
+DSN-C05:
+  verdict: pass
+  evidence: "Cảnh vẽ màu scene_colors, có biểu tượng nhận ra ngay (Tháp Rùa, cầu Long Biên, Eiffel, nhà tuyết); sơ đồ trên nền xanh đậm; chữ trên tấm nền; không dùng bản đồ (theo yêu cầu chủ dự án 08/12)."
+  fix: ""
+DSN-C06:
+  verdict: pass
+  evidence: "Nhãn là từ khoá ngắn: 'độ ẩm trên 85%', 'nước chiếm chỗ túi khí', 'nhiệt độ cảm nhận', '12°C × 24 giờ vs 5°C × 30 phút', 'khô, ấm, chắn gió'."
+  fix: ""
+DSN-C07:
+  verdict: pass
+  evidence: "Cảnh SVG phẳng + zoom_in CSS + bob/twinkle/fall/rotate có sẵn trong player; vừa render được toàn bộ (video_silent 305 s)."
+  fix: ""
+DSN-C08:
+  verdict: pass
+  evidence: "Không logo nền tảng, không nhân vật có bản quyền, không bản đồ; địa danh vẽ tự do; Khỉ là linh vật kênh."
+  fix: ""
+DSN-C09:
+  verdict: pass
+  evidence: "Camera zoom_in chậm ở khung đầu mỗi đoạn lời, khung nối tiếp static (39/91) — không đổi hướng; khung dài nhất 4,2 s; QC trước đo đoạn tĩnh dài nhất 7,0 s (màn kết)."
+  fix: ""
+DSN-C10:
+  verdict: pass
+  evidence: "Cùng đối tượng dùng cùng asset (A-BANG cho bảng thủ phạm, A-HN-MUA cho Hà Nội, A-HOP-HOI liền S02-03..06); nhãn luôn góc trên trái, Khỉ góc dưới phải; cùng một kiểu người vẽ cho mọi cảnh."
+  fix: ""

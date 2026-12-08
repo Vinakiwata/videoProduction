@@ -628,6 +628,138 @@ def lop_khi():
                g("windarr", *[arrow(120 + k * 220, 270 - (k % 2) * 20, 300 + k * 220, 250 - (k % 2) * 20, WATER, 12) for k in range(3)],
                  *[circ(320 + k * 220, 250 - (k % 2) * 20, 14, OR, 0.6) for k in range(3)]))
 
+
+# ---------- vẽ lại lần 3 (08/12 22h30) ----------
+def person(x, y, s=1.0, coat=OR, hat=None, scarf=None, mood=0, shiver=False):
+    """Người đầy đủ: đầu, tóc, cổ, áo có cổ, hai tay có bàn tay, quần, giày."""
+    T = f'transform="translate({x} {y}) scale({s})"'
+    p = [shadow(0, 0, 40, 7),
+         rect(-20, -78, 17, 74, BLUED, 8), rect(3, -78, 17, 74, BLUED, 8),
+         f'<ellipse cx="-14" cy="-4" rx="16" ry="8" fill="{WOODD}"/>', f'<ellipse cx="14" cy="-4" rx="16" ry="8" fill="{WOODD}"/>',
+         f'<path d="M-32 -74 L-30 -148 Q-30 -160 -16 -162 L16 -162 Q30 -160 30 -148 L32 -74 Z" fill="{coat}"/>',
+         f'<path d="M-32 -150 Q-48 -120 -44 -88" stroke="{coat}" stroke-width="16" fill="none"{RC}/>', circ(-44, -82, 9, SAND),
+         f'<path d="M32 -150 Q48 -120 44 -88" stroke="{coat}" stroke-width="16" fill="none"{RC}/>', circ(44, -82, 9, SAND),
+         line(0, -150, 0, -80, WOODD, 2, 0.4), rect(-7, -172, 14, 14, SAND, 4),
+         circ(0, -192, 26, SAND), f'<path d="M-27 -196 Q-26 -224 0 -224 Q27 -224 27 -196 Q12 -208 -27 -196Z" fill="{WOODD}"/>',
+         circ(-9, -192, 3.5, DEEP), circ(9, -192, 3.5, DEEP), circ(-15, -182, 5, OR, 0.3), circ(15, -182, 5, OR, 0.3),
+         f'<path d="M-7 -178 Q0 {-178 + (8 if mood else -6)} 7 -178" stroke="{WOODD}" stroke-width="3" fill="none"{RC}/>']
+    if hat:
+        p.append(f'<path d="M-28 -200 Q-27 -232 0 -232 Q27 -232 28 -200Z" fill="{hat}"/>' + circ(0, -234, 7, hat))
+    if scarf:
+        p.append(rect(-24, -170, 48, 14, scarf, 7) + rect(8, -164, 12, 34, scarf, 6))
+    if shiver:
+        p.append("".join(f'<path d="M{d * 52} {-160 + k * 22} q{d * 6} 6 0 12" stroke="{WATER}" stroke-width="4" fill="none"{RC}/>' for d in (-1, 1) for k in range(3)))
+    return f'<g {T}>' + "".join(p) + "</g>"
+
+
+def scooter(x, y, s=1.0, coat=WATER, poncho=True, cover=False):
+    """Xe tay ga: hai bánh lốp đen chạm đất, thân xe nằm giữa hai bánh, người ngồi trên yên."""
+    T = f'transform="translate({x} {y}) scale({s})"'
+    tire = lambda cx: circ(cx, -34, 34, DEEP) + circ(cx, -34, 16, GL) + circ(cx, -34, 6, GD)
+    p = [f'<ellipse cx="0" cy="2" rx="120" ry="9" fill="#0A2A66" fill-opacity="0.3"/>', tire(-78), tire(80),
+         f'<path d="M-118 -52 Q-120 -96 -70 -100 L20 -100 Q40 -100 46 -78 L58 -50 Q30 -40 -40 -44 Q-90 -40 -118 -52Z" fill="{BLUED}"/>',
+         f'<path d="M52 -64 L84 -160 L104 -156 L80 -58 Z" fill="{BLUED}"/>', line(74, -164, 112, -170, GD, 8), circ(108, -140, 9, SAND),
+         rect(-60, -116, 76, 18, GD, 9), rect(-6, -108, 70, 14, GD, 7)]
+    rider = [rect(-14, -110, 60, 22, BLUED, 10), rect(34, -110, 20, 64, BLUED, 9), f'<ellipse cx="50" cy="-46" rx="18" ry="8" fill="{WOODD}"/>',
+             f'<path d="M-34 -110 L-30 -196 Q-16 -214 12 -210 L24 -116 Z" fill="{OR}"/>',
+             f'<path d="M8 -196 Q50 -186 90 -168" stroke="{OR}" stroke-width="16" fill="none"{RC}/>', circ(96, -166, 9, SAND)]
+    if poncho:
+        rider += [f'<path d="M-76 -96 Q-62 -226 4 -228 Q64 -226 104 -150 L96 -140 Q40 -116 -76 -96Z" fill="{coat}"/>', circ(98, -164, 9, SAND)]
+    head = [circ(0, -244, 26, SAND), f'<path d="M-30 -246 Q-28 -282 0 -282 Q30 -282 30 -248 Z" fill="{OR}"/>', rect(-26, -252, 54, 8, DEEP, 4, 0.8),
+            circ(12, -240, 3.5, DEEP)]
+    if cover or poncho:
+        head.append(rect(-2, -234, 28, 14, W, 6))
+    return f'<g {T}>' + "".join(p + rider + head) + "</g>"
+
+
+def gust(x, y, ln=260, c=W, w=7, op=0.9):
+    """Luồng gió: đường cong mềm kết thúc bằng vòng xoắn."""
+    return (f'<path d="M{x} {y} Q{x + ln * 0.35} {y - 24} {x + ln * 0.7} {y} T{x + ln} {y - 6} q34 -6 30 -34 q-4 -22 -26 -18 q-16 4 -12 20" '
+            f'stroke="{c}" stroke-width="{w}" stroke-opacity="{op}" fill="none"{RC}/>')
+
+
+def leaf(x, y, r=0):
+    return f'<path d="M{x} {y} q14 -16 30 0 q-16 16 -30 0Z" fill="{LF}" transform="rotate({r} {x} {y})"/>'
+
+
+def hn_mua():
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 0, 960, 220, GR, 0, 0.5),
+               "".join(rect(20 + i * 130, 150 - (i % 3) * 20, 100, 100 + (i % 3) * 20, GL if i % 2 else GR) for i in range(8)),
+               rect(0, 240, 960, 130, MIDB), rect(0, 240, 960, 130, GSKY, 0, 0.35), thap_rua(620, 320, 0.8),
+               lieu(110, 100, 0.9), rect(0, 370, 960, 170, GD), rect(0, 370, 960, 8, GL),
+               g("bikes", scooter(330, 520, 0.72, WATER), scooter(740, 520, 0.72, OR)),
+               g("rain", rain(1, 90, W, 0.35, 14)))
+
+
+def xe_may():
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 330, 960, 210, WOOD), rect(0, 330, 960, 210, GSKY, 0, 0.3),
+               long_bien(300), rect(0, 322, 960, 30, GD), g("bike", scooter(420, 412, 0.95, OR, poncho=False, cover=True)),
+               g("wind", gust(600, 160, 300), gust(640, 230, 260), leaf(880, 190, 20), leaf(820, 260, -30)),
+               g("rain", rain(4, 80, W, 0.35, 14)))
+
+
+def xe_che():
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 400, 960, 140, GD), line(0, 470, 960, 470, W, 6, 0.6),
+               g("bike", scooter(480, 440, 1.0, BLUED, poncho=False, cover=True)), g("rain", rain(11, 80)))
+
+
+def len_gio():
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 430, 960, 110, GR),
+               g("kid", person(560, 480, 1.4, OR, scarf=SANDD, shiver=True)),
+               g("wind", gust(60, 230, 380), gust(90, 310, 340), gust(60, 390, 360), leaf(470, 200, 10), leaf(420, 360, -20)),
+               g("rain", rain(8, 70)))
+
+
+def lop_khi():
+    """Hai người đứng ngoài trời: trái không gió, quầng khí ấm cam ôm sát người; phải có gió thổi, quầng ấm bị cuốn đi, người run."""
+    glow = lambda x: f'<ellipse cx="{x}" cy="380" rx="90" ry="150" fill="{OR}" fill-opacity="0.35"/>'
+    torn = "".join(f'<ellipse cx="{820 + k * 40}" cy="{300 + k * 30}" rx="{30 - k * 6}" ry="{20 - k * 4}" fill="{OR}" fill-opacity="{0.35 - k * 0.08}"/>' for k in range(3))
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 470, 960, 70, GR), line(480, 160, 480, 540, W, 4, 0.5),
+               g("warm", glow(240)), person(240, 500, 1.3, SANDD, mood=1),
+               f'<ellipse cx="700" cy="380" rx="70" ry="120" fill="{OR}" fill-opacity="0.12"/>', person(700, 500, 1.3, SANDD, shiver=True),
+               g("windarr", gust(500, 260, 300), gust(520, 340, 280), gust(500, 420, 300), torn))
+
+
+def ban_do():
+    """Không dùng bản đồ: núi tuyết phương bắc (trái) → gió lạnh đi qua biển, cuốn hơi nước → Hà Nội mưa phùn (phải)."""
+    mts = (f'<path d="M0 300 L90 150 L170 260 L250 120 L340 300 Z" fill="{GL}"/>'
+           f'<path d="M64 194 L90 150 L116 194 L100 186 L90 198 L78 186Z" fill="{W}"/><path d="M220 170 L250 120 L280 170 L262 162 L250 176 L238 162Z" fill="{W}"/>')
+    sea = rect(300, 330, 360, 210, WATER) + "".join(f'<path d="M{320 + k * 60} {370 + (k % 2) * 40} q15 -10 30 0 t30 0" stroke="{W}" stroke-width="4" fill="none"{RC}/>' for k in range(6))
+    drops = "".join(f'<path d="M{380 + k * 70} {300 - (k % 2) * 30} q8 14 0 22 q-8 -8 0 -22" fill="{W}"/>' for k in range(4))
+    city = rect(640, 140, 320, 400, GSKY) + rect(640, 360, 320, 180, GD) + thap_rua(800, 380, 0.55) + "".join(rect(660 + i * 60, 260 - (i % 2) * 30, 50, 100 + (i % 2) * 30, GR) for i in range(5))
+    return svg(rect(0, 0, 960, 540, PALE), rect(640, 0, 320, 540, GSKY), rect(0, 300, 300, 240, W), mts, sea, city,
+               g("wind", gust(120, 250, 300, BLUED, 10), gust(330, 220, 300, BLUED, 10), drops),
+               g("star", rain(12, 30, W, 0.5, 14)))
+
+
+def sweater_person(x, wet):
+    p = person(x, 500, 1.3, SANDD if not wet else "#C9A86A" if False else SANDD, mood=0 if wet else 1, shiver=wet)
+    if wet:
+        p += "".join(f'<path d="M{x + dx} {330 + dy} q7 12 0 18 q-7 -6 0 -18" fill="{BLUE}"/>' for dx, dy in [(-20, 10), (14, 40), (-6, 70), (24, 0)])
+    return p
+
+
+def loupe(cx, cy, wet):
+    r = 150
+    inner = [circ(cx, cy, r, SANDD)]
+    inner += [f'<path d="M{cx - r} {cy - 60 + k * 30} Q{cx} {cy - 70 + k * 30} {cx + r} {cy - 60 + k * 30}" stroke="{WOOD}" stroke-width="5" fill="none" stroke-opacity="0.6"/>' for k in range(5)]
+    inner += [circ(cx - 80 + c * 80, cy - 40 + rr * 80, 28, BLUE if wet else W) for c in range(3) for rr in range(2)]
+    if wet:
+        inner += [arrow(cx - 40 + k * 40 + 20, cy + 80, cx - 40 + k * 40 + 20, cy - 130, OR, 6, 16) for k in range(3)]
+    else:
+        inner += [f'<path d="M{cx - 40 + k * 40 + 20} {cy + 80} L{cx - 40 + k * 40 + 20} {cy - 40} Q{cx - 40 + k * 40 + 20} {cy - 70} {cx - 58 + k * 40} {cy - 52} L{cx - 58 + k * 40} {cy + 40}" stroke="{OR}" stroke-width="6" fill="none"{RC}/>' for k in range(3)]
+    return (f'<defs><clipPath id="lp{cx}"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath></defs><g clip-path="url(#lp{cx})">' + "".join(inner) + "</g>"
+            + f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{GD}" stroke-width="12"/>')
+
+
+def soi(wet=False):
+    """Người mặc áo len + kính lúp soi vào áo. Khô: túi khí trắng giữ nhiệt quay lại. Ẩm: nước xanh chiếm chỗ, nhiệt thoát ra, người run."""
+    if not wet:
+        return svg(rect(0, 0, 960, 540, PALE), rect(0, 470, 960, 70, WOOD), person(330, 500, 1.4, SANDD, mood=1),
+                   line(370, 320, 530, 300, GD, 8), g("pockets", loupe(680, 300, False)))
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 470, 960, 70, GR), g("rain", rain(13, 50, W, 0.35, 14)),
+               sweater_person(250, True), line(290, 320, 470, 300, GD, 8), g("pockets", loupe(620, 300, True)))
+
 S = {"A-HN-MUA": hn_mua, "A-CHAU-AU": chau_au, "A-BANG": bang, "A-HOP-HOI": hop_hoi, "A-THANH": thanh,
      "A-SOI-LEN": lambda: soi(False), "A-SOI-AM": lambda: soi(True), "A-CHIM-SE": chim_se, "A-AO-PHOI": ao_phoi, "A-QUAT": quat,
      "A-BAN-DO": ban_do, "A-LOP-KHI": lop_khi, "A-XE-MAY": xe_may, "A-NHA-AU": nha_au, "A-NHA-HN": nha_hn, "A-24H": h24,
@@ -639,11 +771,11 @@ FALL = lambda l, p=0.9: {"layer": l, "recipe": "fall", "dx": -20, "dy": 540, "pe
 MOTION = {
  "A-HN-MUA": [FALL("rain"), BOB("bikes", 4, 15, 3.0)], "A-CHAU-AU": [TW("sun", 0.6, 1.8), BOB("kid", 5, 6, 1.8), BOB("cafe", 4, 0, 2.2)],
  "A-BANG": [BOB("pins", 6, 5, 1.8)], "A-HOP-HOI": [BOB("beads", 8, 7, 1.8)], "A-THANH": [BOB("bars", 3, 0, 2.4)],
- "A-SOI-LEN": [BOB("pocketsd", 4, 0, 2.0), TW("heatd", 0.5, 1.8)], "A-SOI-AM": [BOB("pockets", 10, 0, 2.0), TW("heat", 0.1, 1.6), BOB("pocketsd", 6, 0, 2.4), TW("heatd", 0.3, 2.0)],
+ "A-SOI-LEN": [BOB("pockets", 6, 0, 2.2)], "A-SOI-AM": [BOB("pockets", 8, 0, 2.0), FALL("rain", 0.9)],
  "A-CHIM-SE": [BOB("bird", 7, 4, 1.8), FALL("snow", 3.0)], "A-AO-PHOI": [BOB("clothes", 5, 7, 1.8), FALL("drops", 1.2), TW("mist", 0.35, 2.0)],
  "A-QUAT": [{"layer": "blades", "recipe": "rotate", "center": [0, 0], "period_s": 1.0}, BOB("wind", 6, 10, 2.0), TW("cold", 0.35, 1.8)],
- "A-BAN-DO": [{"layer": "wind", "recipe": "dashflow", "speed": 120}, TW("star", 0.35, 1.8), BOB("wind", 5, 5, 1.8)],
- "A-LOP-KHI": [BOB("windarr", 6, 10, 2.0), TW("warm", 0.35, 1.8)],
+ "A-BAN-DO": [BOB("wind", 8, 14, 2.0), FALL("star", 0.9)],
+ "A-LOP-KHI": [BOB("windarr", 6, 14, 2.0), TW("warm", 0.5, 2.0)],
  "A-XE-MAY": [BOB("bike", 5, 3, 1.8), BOB("wind", 6, 10, 2.0), FALL("rain", 0.6)],
  "A-NHA-AU": [FALL("snow", 3.0), BOB("heat", 6, 10, 2.0), BOB("kid", 5, 5, 1.8)],
  "A-NHA-HN": [FALL("rain", 1.0), BOB("kid", 6, 4, 1.8)], "A-24H": [{"layer": "hands", "recipe": "rotate", "center": [480, 280], "period_s": 1.6}, BOB("hands", 8, 0, 1.8)],

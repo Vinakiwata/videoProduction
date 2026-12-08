@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: "Giọng và hình cùng dựng từ timeline.yaml khoá khung (9155 khung, 30 fps); video.mp4 mới ghép video_silent vừa duyệt với voice_full theo mốc timeline, dài 305,17 s; MIX auto SẠCH. Không nghe được trong phiên — chủ dự án nghe bản cuối."
+  fix: ""
+MIX-C02:
+  verdict: pass
+  evidence: "Không nhạc nền; chỉ giọng + 33 SFX tổng hợp ở −8 LU dưới giọng, không có âm nền lấn giọng."
+  fix: ""
+MIX-C03:
+  verdict: pass
+  evidence: "33 SFX dựng lại từ timeline hiện tại, đặt đúng mốc enter (whoosh 0 s, pop nhẹ khi nhãn bật, pop khi Khỉ hiện, click nút ĐĂNG KÝ); tổng −13,96 LUFS; lint MIX sạch."
+  fix: ""
+MIX-C04:
+  verdict: pass
+  evidence: "Đo bản mix mới: 0–0,3 s mean −17,2 dB (lời 'Hà Nội' vào ngay, giọng mở mềm); 0,5 s cuối −91 dB — có đuôi lặng sau 'Hẹn gặp lại!', không cắt cụt."
+  fix: ""
+MIX-C05:
+  verdict: pass
+  evidence: "Phụ đề lấy từ timeline (không đổi lời/mốc giọng ở lần sửa hình này); đã đọc toàn bộ và sửa ngắt cụm ở bước timeline; dòng đầu 'Hà Nội. Mười hai độ.', dòng cuối 'Hẹn gặp lại!'."
+  fix: ""

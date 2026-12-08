@@ -39,7 +39,7 @@ MASCOT = {"A-KHI-THAM-HOI": "tham-hoi", "A-KHI-NGAC-NHIEN": "ngac-nhien", "A-KHI
 # đoạn → (cảnh, cảnh phụ cho nửa sau hoặc None)
 SEG = {
  "S01-01": ("A-HN-MUA", None), "S01-02": ("A-CHAU-AU", None), "S01-03": ("A-HN-MUA", None), "S01-04": ("A-BANG", None), "S01-05": ("A-BANG", None),
- "S02-01": ("A-BANG", "A-HN-MUA"), "S02-02": ("A-CHAU-AU", None), "S02-03": ("A-LOP-KHI", None), "S02-04": ("A-HOP-HOI", None), "S02-05": ("A-HOP-HOI", None),
+ "S02-01": ("A-BANG", "A-HN-MUA"), "S02-02": ("A-CHAU-AU", None), "S02-03": ("A-HOP-HOI", None), "S02-04": ("A-HOP-HOI", None), "S02-05": ("A-HOP-HOI", None),
  "S02-06": ("A-HOP-HOI", None), "S02-07": ("A-THANH", None), "S02-08": ("A-BANG", None), "S02-09": ("A-SOI-LEN", None), "S02-10": ("A-SOI-LEN", None),
  "S03-01": ("A-SOI-LEN", None), "S03-02": ("A-CHIM-SE", None), "S03-03": ("A-SOI-AM", None), "S03-04": ("A-SOI-AM", None), "S03-05": ("A-AO-PHOI", None),
  "S03-06": ("A-QUAT", None), "S03-07": ("A-QUAT", None),

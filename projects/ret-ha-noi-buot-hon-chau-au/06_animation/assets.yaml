@@ -97,54 +97,36 @@ assets:
   kind: scene
   description: 'Cận sợi len phóng to dưới kính hiển vi: các sợi vàng nâu đan chéo, giữa là nhiều túi khí tròn trong suốt'
   layers:
-  - heatd
-  - pocketsd
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: pocketsd
-    recipe: bob
-    amp: 4
-    ax: 0
-    period_s: 2.0
-  - layer: heatd
-    recipe: twinkle
-    lo: 0.5
-    hi: 1
-    period_s: 1.8
-- id: A-SOI-AM
-  file: assets/A-SOI-AM.svg
-  kind: scene
-  description: Cùng sợi len phóng to nhưng giọt nước xanh chiếm chỗ các túi khí, sợi vải xẹp, mũi tên nhiệt cam thoát ra
-  layers:
-  - heat
-  - heatd
   - pockets
-  - pocketsd
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
   - layer: pockets
     recipe: bob
-    amp: 10
-    ax: 0
-    period_s: 2.0
-  - layer: heat
-    recipe: twinkle
-    lo: 0.1
-    hi: 1
-    period_s: 1.6
-  - layer: pocketsd
-    recipe: bob
     amp: 6
     ax: 0
-    period_s: 2.4
-  - layer: heatd
-    recipe: twinkle
-    lo: 0.3
-    hi: 1
+    period_s: 2.2
+- id: A-SOI-AM
+  file: assets/A-SOI-AM.svg
+  kind: scene
+  description: Cùng sợi len phóng to nhưng giọt nước xanh chiếm chỗ các túi khí, sợi vải xẹp, mũi tên nhiệt cam thoát ra
+  layers:
+  - pockets
+  - rain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pockets
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+  - layer: rain
+    recipe: fall
+    dx: -20
+    dy: 540
     period_s: 2.0
 - id: A-CHIM-SE
   file: assets/A-CHIM-SE.svg
@@ -234,18 +216,15 @@ assets:
   notes: ''
   motion:
   - layer: wind
-    recipe: dashflow
-    speed: 120
-  - layer: star
-    recipe: twinkle
-    lo: 0.35
-    hi: 1
-    period_s: 1.8
-  - layer: wind
     recipe: bob
-    amp: 5
-    ax: 5
-    period_s: 1.8
+    amp: 8
+    ax: 14
+    period_s: 2.0
+  - layer: star
+    recipe: fall
+    dx: -20
+    dy: 540
+    period_s: 2.0
 - id: A-LOP-KHI
   file: assets/A-LOP-KHI.svg
   kind: scene
@@ -260,13 +239,13 @@ assets:
   - layer: windarr
     recipe: bob
     amp: 6
-    ax: 10
+    ax: 14
     period_s: 2.0
   - layer: warm
     recipe: twinkle
-    lo: 0.35
+    lo: 0.5
     hi: 1
-    period_s: 1.8
+    period_s: 2.0
 - id: A-XE-MAY
   file: assets/A-XE-MAY.svg
   kind: scene
