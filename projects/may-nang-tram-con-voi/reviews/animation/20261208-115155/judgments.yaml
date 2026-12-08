@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 15 asset (14 khung). assets.yaml đủ 15 mục (animation sync): 11 SVG vẽ bằng _src/canh.py và ve_hinh.py (4 cảnh: sân cỏ, cận mặt bạn nhỏ, khối 1 km, đàn voi; 7 sơ đồ/icon/nút), 4 PNG linh vật chép từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png và từng cảnh cỡ 540×960 (/tmp/xc.png), ghép thử cả 14 khung bằng hình thật theo box storyboard (/tmp/sx_ghep.png). Sửa sau khi xem: bỏ dải bóng ngang dưới mây (trông như vạch kẻ); bạn nhỏ ngồi trên gốc cây thay cho dáng xếp bằng (chân thành đĩa tròn); đàn voi đặt trên đồng cỏ thay vì lơ lửng trên trời, 10×10 rõ từng con; bong bóng bình luận và số ''500 tấn'' dời khỏi mặt bạn nhỏ.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: mây trôi ngang chậm (bob 4 s), bạn nhỏ thở nhẹ (3,2 s); giọt mây li ti lắc nhẹ trong kính lúp; giọt nước rơi rất chậm cạnh thước (fall 12 s cho cảm giác 1 cm/giây), bụi nắng nhấp nháy; mũi tên khí ấm nhún lên xuống từ mặt đất (bob 1,6 s; bản rise trước tách mũi tên khỏi mặt đất nên đã bỏ); vòng giọt nhỏ nhún, hạt mưa rơi; vạch thước nhấp nháy; tim nhấp nháy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không dùng bộ lọc nhoè. Hình lặp lại dùng chung hàm: puff() cho mọi đám mây, elephant() cho mọi con voi, drop() cho mọi giọt nước, figure()/head() cho bạn nhỏ.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 11 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất rộng 24% × 1080 = 259 px ≤ 512 px.
+  fix: ''

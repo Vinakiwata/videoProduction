@@ -127,7 +127,7 @@ BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "a
 MOTION = {
     "A-GIOT-TOC": [BOB("dots", 6, 4, 2.0), BOB("lens", 6, 4, 2.6)],
     "A-GIOT-ROI": [{"layer": "drop", "recipe": "fall", "dx": 0, "dy": 700, "period_s": 12.0}, TW("beam", 0.6, 1.6)],
-    "A-KHI-AM": [{"layer": "air", "recipe": "rise", "dx": 0, "dy": -700, "period_s": 3.0}, BOB("drops", 8, 3, 2.2)],
+    "A-KHI-AM": [BOB("air", 16, 0, 1.6), BOB("drops", 8, 3, 2.2)],
     "A-GIOT-MUA": [BOB("small", 6, 0, 1.6), {"layer": "rain", "recipe": "fall", "dx": 0, "dy": 700, "period_s": 2.4}],
     "A-THUOC-DO": [TW("marks", 0.5, 1.0)],
     "A-BINH-LUAN": [TW("heart", 0.5, 1.0)],

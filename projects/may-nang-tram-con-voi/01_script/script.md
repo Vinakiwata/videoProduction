@@ -13,7 +13,7 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-01 | 🎙️ giọng | Một đám mây nặng bằng một trăm con voi. <sub>[SRC1, SRC3]</sub> | Khung 0: bạn nhỏ ngoài sân ngước nhìn đám mây trắng trôi; chữ móc hiện sẵn; nhãn loạt 'Khổng lồ mà vẫn… #3' | whoosh | 2 |
-| 00:02.0 | S01-02 | 🎙️ giọng | Vậy mà nó vẫn lơ lửng ngay trên đầu bạn, không hề rơi. <sub>[SRC1]</sub> | Cận cảnh bạn nhỏ ngửa cổ; đám mây ngay trên đầu, bóng đàn voi mờ hiện trong mây; Khỉ ngạc nhiên | pop | 2.9 |
+| 00:02.0 | S01-02 | 🎙️ giọng | Vậy mà nó vẫn lơ lửng ngay trên đầu bạn, không hề rơi. <sub>[SRC1]</sub> | Cận cảnh bạn nhỏ ngửa cổ; đám mây ngay trên đầu, bóng đàn voi mờ hiện trong mây; Khỉ ngạc nhiên | pop | 2.8 |
 
 ## S02 · Phép tính
 
@@ -21,8 +21,8 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:04.9 | S02-01 | 🎙️ giọng | Một đám mây trắng cỡ một ki lô mét mỗi chiều chứa khoảng năm trăm tấn nước. <sub>[SRC1, SRC2]</sub> | Đám mây đặt trong khối lập phương 1 km; nhãn 500 tấn nước |  | 3.8 |
-| 00:08.7 | S02-02 | 🎙️ giọng | Một con voi nặng chừng năm tấn, vậy là đủ một trăm con. <sub>[SRC3]</sub> | Phép tính 500 tấn : 5 tấn = 100; 100 con voi xếp hàng |  | 2.9 |
+| 00:04.8 | S02-01 | 🎙️ giọng | Một đám mây trắng cỡ một ki lô mét mỗi chiều chứa khoảng năm trăm tấn nước. <sub>[SRC1, SRC2]</sub> | Đám mây đặt trong khối lập phương 1 km; nhãn 500 tấn nước |  | 3.7 |
+| 00:08.5 | S02-02 | 🎙️ giọng | Một con voi nặng chừng năm tấn, vậy là đủ một trăm con. <sub>[SRC3]</sub> | Phép tính 500 tấn : 5 tấn = 100; 100 con voi xếp hàng |  | 2.8 |
 
 ## S03 · Vì sao không rơi
 
@@ -30,10 +30,10 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:11.6 | S03-01 | 🎙️ giọng | Bí mật nằm ở giọt nước: mỗi giọt mây còn nhỏ hơn bề dày sợi tóc. <sub>[SRC5, SRC7]</sub> | Kính lúp soi vào mây: giọt li ti cạnh sợi tóc to |  | 3.5 |
-| 00:15.1 | S03-02 | 🎙️ giọng | Giọt nhỏ đến mức không khí cản lại, nó chỉ rơi khoảng một xăng ti mét mỗi giây. <sub>[SRC4, SRC7]</sub> | Một giọt rơi rất chậm, thước đo 1 cm; so với hạt bụi trong tia nắng |  | 4 |
-| 00:19.1 | S03-03 | 🎙️ giọng | Trong khi luồng khí ấm bên dưới luôn đẩy ngược lên, giữ cả đàn voi nước lơ lửng. <sub>[SRC4, SRC6]</sub> | Mũi tên khí ấm từ mặt đất nóng bốc lên, đẩy các giọt; giọt đứng yên giữa trời |  | 4 |
-| 00:23.1 | S03-04 | 🎙️ giọng | Chỉ khi khoảng một triệu giọt nhập lại thành một hạt mưa, mây mới trút xuống. <sub>[SRC6, SRC4]</sub> | Nhiều giọt nhỏ chụm lại thành một hạt mưa to rơi xuống |  | 3.5 |
+| 00:11.3 | S03-01 | 🎙️ giọng | Bí mật nằm ở giọt nước: mỗi giọt mây còn nhỏ hơn bề dày sợi tóc. <sub>[SRC5, SRC7]</sub> | Kính lúp soi vào mây: giọt li ti cạnh sợi tóc to |  | 3.4 |
+| 00:14.7 | S03-02 | 🎙️ giọng | Giọt nhỏ đến mức không khí cản lại, nó chỉ rơi khoảng một xăng ti mét mỗi giây. <sub>[SRC4, SRC7]</sub> | Một giọt rơi rất chậm, thước đo 1 cm; so với hạt bụi trong tia nắng |  | 3.9 |
+| 00:18.6 | S03-03 | 🎙️ giọng | Trong khi luồng khí ấm bên dưới luôn đẩy ngược lên, giữ cả đàn voi nước lơ lửng. <sub>[SRC4, SRC6]</sub> | Mũi tên khí ấm từ mặt đất nóng bốc lên, đẩy các giọt; giọt đứng yên giữa trời |  | 3.9 |
+| 00:22.5 | S03-04 | 🎙️ giọng | Chỉ khi khoảng một triệu giọt nhập lại thành một hạt mưa, mây mới trút xuống. <sub>[SRC6, SRC4]</sub> | Nhiều giọt nhỏ chụm lại thành một hạt mưa to rơi xuống |  | 3.4 |
 
 ## S04 · Kết
 
@@ -41,11 +41,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:26.6 | S04-01 | 🎙️ giọng | Đám mây to nhất bạn từng thấy nặng bao nhiêu con voi? Bình luận cho Khỉ nhé! | Bạn nhỏ ngoài sân chỉ lên mây; bong bóng bình luận '… con voi?', Khỉ vui | pop | 3.8 |
-| 00:30.4 | S04-02 | 🎙️ giọng | Tập sau: buổi sáng bạn cao hơn buổi tối tới hai xăng ti mét. | Bạn nhỏ đứng cạnh thước đo chiều cao, buổi sáng và buổi tối |  | 3.1 |
-| 00:33.5 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.3 |
+| 00:25.9 | S04-01 | 🎙️ giọng | Đám mây to nhất bạn từng thấy nặng bao nhiêu con voi? Bình luận cho Khỉ nhé! | Bạn nhỏ ngoài sân chỉ lên mây; bong bóng bình luận '… con voi?', Khỉ vui | pop | 3.7 |
+| 00:29.6 | S04-02 | 🎙️ giọng | Tập sau: buổi sáng bạn cao hơn buổi tối tới hai xăng ti mét. | Bạn nhỏ đứng cạnh thước đo chiều cao, buổi sáng và buổi tối |  | 3 |
+| 00:32.6 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
 
-**Tổng thời lượng: 36.8 giây**
+**Tổng thời lượng: 35.8 giây**
 
 ## Nguồn
 
