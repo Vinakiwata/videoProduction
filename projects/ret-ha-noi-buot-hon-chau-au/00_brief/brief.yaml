@@ -12,10 +12,6 @@ target_duration_s: 290.0
 tone: Thân thiện, rõ ràng, nghiêm túc vừa phải; gọi "bạn"; giải thích chính xác, không dùng tiếng lóng; Khỉ là người dẫn, xuất hiện ở lời mời cuối
 cta: Đăng ký kênh để Khỉ khám phá cùng bạn thêm nhiều hiện tượng khoa học
 brand:
-  ai_disclosure:
-    text: Giọng đọc tạo bằng AI
-    font_px: 30
-    where: bottom_edge
   spectrum_colors:
   - '#E53935'
   - '#FB8C00'
@@ -96,6 +92,7 @@ assumptions:
 - 'Kịch bản do chủ dự án duyệt ngày 08/12/2026 (Claude Doc "Kịch bản #1"); giữ nguyên ý, chỉ chia đoạn cho giọng đọc'
 - Không quảng cáo/tài trợ; nhắc "châu Âu" và "Hà Nội" chỉ là địa danh
 - 'Thời lượng 290 s (~5 phút): đo theo tốc độ đọc thật 4,82 âm tiết/giây, kịch bản duyệt chỉ ~5 phút; chủ dự án chọn giữ ~5 phút (08/12/2026) thay vì 10 phút'
+- 'Chủ dự án yêu cầu 08/12/2026: bỏ nhãn "Giọng đọc tạo bằng AI" ở mọi nơi (video, mô tả); đã xoá brand.ai_disclosure khỏi hồ sơ kênh và brief, chủ dự án tự quyết khai báo AI khi tải lên'
 constraints:
 - Chỉ dùng hình, nhạc, font tự tạo hoặc có giấy phép rõ ràng
 - Giọng đọc AI phải được gắn nhãn khi xuất bản (Luật Trí tuệ nhân tạo 134/2025/QH15)

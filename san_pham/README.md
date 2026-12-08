@@ -7,7 +7,7 @@ Tổng cộng: **22** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
-| <img src="ret-ha-noi-buot-hon-chau-au/thumbnail.jpg" width="60"> | **Rét Hà Nội 12°C buốt hơn châu Âu 5°C** (`ret-ha-noi-buot-hon-chau-au`) | 305,2 giây | 85/100 | 12/12 | 2026-12-08 | [ret-ha-noi-buot-hon-chau-au_goi_dang.zip](ret-ha-noi-buot-hon-chau-au/ret-ha-noi-buot-hon-chau-au_goi_dang.zip) (38,4 MB) |
+| <img src="ret-ha-noi-buot-hon-chau-au/thumbnail.jpg" width="60"> | **Rét Hà Nội 12°C buốt hơn châu Âu 5°C** (`ret-ha-noi-buot-hon-chau-au`) | 305,2 giây | 85/100 | 12/12 | 2026-12-09 | [ret-ha-noi-buot-hon-chau-au_goi_dang.zip](ret-ha-noi-buot-hon-chau-au/ret-ha-noi-buot-hon-chau-au_goi_dang.zip) (38,4 MB) |
 | <img src="thia-lanh-hon/thumbnail.jpg" width="60"> | **Thìa sắt và đũa gỗ lạnh như nhau 🥄** (`thia-lanh-hon`) | 42,2 giây | 87/100 | 12/12 | 2026-12-08 | [thia-lanh-hon_goi_dang.zip](thia-lanh-hon/thia-lanh-hon_goi_dang.zip) (3,6 MB) |
 | <img src="may-nang-tram-con-voi/thumbnail.jpg" width="60"> | **Một đám mây nặng bằng một trăm con voi ☁️** (`may-nang-tram-con-voi`) | 41,1 giây | 87/100 | 12/12 | 2026-12-08 | [may-nang-tram-con-voi_goi_dang.zip](may-nang-tram-con-voi/may-nang-tram-con-voi_goi_dang.zip) (4,4 MB) |
 | <img src="ao-giac-am-thanh/thumbnail.jpg" width="60"> | **Não bạn sẽ nghe thấy một câu không hề có thật 🎧** (`ao-giac-am-thanh`) | 40,3 giây | 87/100 | 12/12 | 2026-12-08 | [ao-giac-am-thanh_goi_dang.zip](ao-giac-am-thanh/ao-giac-am-thanh_goi_dang.zip) (6,1 MB) |

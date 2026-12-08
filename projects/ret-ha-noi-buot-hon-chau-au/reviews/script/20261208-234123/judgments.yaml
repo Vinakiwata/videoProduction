@@ -1,0 +1,92 @@
+SCR-D01:
+  evidence: Mỗi đoạn có visual cụ thể (đối tượng + chuyển động + điều cần thấy).
+  fix: ''
+  verdict: pass
+SCR-D02:
+  evidence: Mọi hình vẽ phẳng được; đã vẽ xong và render được.
+  fix: ''
+  verdict: pass
+SCR-F01:
+  evidence: 'Kịch bản không đổi kể từ lần duyệt (chỉ brief thêm giả định bỏ nhãn AI). Đối chiếu lại: độ ẩm >85% (SRC7), khí lạnh chứa ít hơi nước (SRC4), chênh dẫn nhiệt không đáng kể và ''dưới 0 độ mọi cái lạnh là lạnh khô'' (SRC3), nước đọng trên sợi vải giảm cách nhiệt — nêu là giả thuyết (SRC2), áp cao Xi-bia (SRC6), gió → nhiệt độ cảm nhận (SRC5).'
+  fix: ''
+  verdict: pass
+SCR-F02:
+  evidence: 7 nguồn SRC1–SRC7, source_ids ở 16 đoạn có khẳng định; phần nhà sưởi nói khái quát, không số liệu.
+  fix: ''
+  verdict: pass
+SCR-F03:
+  evidence: S01-04 'chỉ đúng một phần rất nhỏ', S03-04 'giả thuyết… chưa đo được hết' — không phóng đại; nhiệt kế 20/14°C chỉ là nhãn hình.
+  fix: ''
+  verdict: pass
+SCR-L01:
+  evidence: Khoa học thời tiết, mẹo giữ ấm; không nội dung cấm theo Luật An ninh mạng 2018.
+  fix: ''
+  verdict: pass
+SCR-L02:
+  evidence: Không nêu cá nhân/tổ chức cụ thể.
+  fix: ''
+  verdict: pass
+SCR-L03:
+  evidence: is_advertising false, không nhãn hàng.
+  fix: ''
+  verdict: na
+SCR-L04:
+  evidence: Không người thật; nhân vật vẽ 2D và Khỉ.
+  fix: ''
+  verdict: pass
+SCR-L05:
+  evidence: Mẹo giữ ấm sinh hoạt phổ thông, không phải tư vấn y tế/pháp lý/tài chính.
+  fix: ''
+  verdict: na
+SCR-P01:
+  evidence: Không nội dung nguy hiểm; thí nghiệm găng ẩm trước quạt an toàn.
+  fix: ''
+  verdict: pass
+SCR-P02:
+  evidence: Lời tự viết, nguồn diễn đạt lại, hình/tiếng tự tạo.
+  fix: ''
+  verdict: pass
+SCR-P03:
+  evidence: Tiêu đề trả lời ở S05-06 và S07-01.
+  fix: ''
+  verdict: pass
+SCR-Q01:
+  evidence: Đủ 4 thủ phạm, mặc 3 lớp, CTA bình luận + đăng ký.
+  fix: ''
+  verdict: pass
+SCR-Q02:
+  evidence: Mở 'Hà Nội. Mười hai độ… run như cầy sấy' rồi nghịch lý 5 độ dễ chịu; không chào hỏi.
+  fix: ''
+  verdict: pass
+SCR-Q03:
+  evidence: 8 cảnh mỗi cảnh một purpose, có câu nối giữa các thủ phạm.
+  fix: ''
+  verdict: pass
+SCR-Q04:
+  evidence: 'Thuật ngữ giải thích bằng ví dụ: túi khí/chim sẻ, nhiệt độ cảm nhận/lớp khí ấm.'
+  fix: ''
+  verdict: pass
+SCR-Q05:
+  evidence: S07 tóm 4 thủ phạm + mẹo; S08 móc tập nồm + CTA.
+  fix: ''
+  verdict: pass
+SCR-Q06:
+  evidence: 7 đoạn lặng 0,8–1,2 s cuối chương.
+  fix: ''
+  verdict: pass
+SCR-V01:
+  evidence: 'Đọc lại script.md: không lỗi chính tả.'
+  fix: ''
+  verdict: pass
+SCR-V02:
+  evidence: Câu ngắn, khẩu ngữ; đoạn ≤ 200 ký tự.
+  fix: ''
+  verdict: pass
+SCR-V03:
+  evidence: Số viết chữ; ký hiệu chỉ ở on_screen_text; 'Xi bia' viết rời.
+  fix: ''
+  verdict: pass
+SCR-V04:
+  evidence: Không dùng thẻ cảm xúc.
+  fix: ''
+  verdict: na

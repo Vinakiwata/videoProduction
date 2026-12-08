@@ -32,8 +32,12 @@ def test_ai_label_respects_exit(lp):
     assert r.status == "fail" and "giây" in r.evidence
 
 
-def test_ai_label_brief_cannot_switch_off_channel_label(lp, tmp_path):
-    """I4: kênh khai báo nhãn AI mà brief thiếu khoá → không được coi là 'kênh không khai báo'."""
+def test_ai_label_brief_cannot_switch_off_channel_label(lp, tmp_path, monkeypatch):
+    """I4: kênh khai báo nhãn AI mà brief thiếu khoá → không được coi là 'kênh không khai báo'.
+    (Khỉ Khám Phá đã bỏ nhãn theo quyết định chủ dự án 08/12/2026 → dùng hồ sơ kênh giả lập có nhãn.)"""
+    import vp.channel
+    monkeypatch.setattr(vp.channel, "load_channel",
+                        lambda ref, validate=True: {"brand": {"ai_disclosure": {"text": "Giọng đọc tạo bằng AI", "font_px": 30, "where": "bottom_edge"}}})
     _wl(lp, "00_brief/brief.yaml", {"format": {"width": 1080, "height": 1920, "fps": 30}, "platforms": ["youtube_shorts"],
                                     "brand": {}, "channel_ref": "khi-kham-pha"})
     _edit(lp, lambda e, sb: e.update(text="khác"))

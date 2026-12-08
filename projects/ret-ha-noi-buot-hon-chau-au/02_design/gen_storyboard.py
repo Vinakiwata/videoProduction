@@ -121,9 +121,8 @@ shots.append({"id": "S08-03-a", "segment": "S08-03", "span": [0, 1], "purpose": 
   {"id": "e6", "text": "Bạn thấy rét ở đâu buốt nhất?", "style": "label", "font_px": 56, "color": "#FFFFFF", "box": {"x": 32, "y": 46, "w": 50, "h": 8.2}, "enter": {"anim": "fade", "at": 0.1, "dur_s": 0.3}},
   {"id": "e1", "asset": "A-NUT-DANG-KY", "box": {"x": 32, "y": 60, "w": 22, "h": 11}, "enter": {"anim": "pop", "at": 0.25, "dur_s": 0.4, "ease": "back_out"}, "loop": {"anim": "pulse", "period_s": 1.2}},
   {"id": "e7", "asset": "A-KHI-VUI", "box": {"x": 76, "y": 48, "w": 18, "h": 32.0}, "enter": {"anim": "pop", "at": 0.1, "dur_s": 0.4, "ease": "back_out"}, "loop": {"anim": "bob", "period_s": 2.0}},
-  {"id": "e5", "text": B["ai_disclosure"]["text"], "style": "label", "font_px": 30, "color": "#FFFFFF", "box": {"x": 6, "y": 94, "w": 40, "h": 4.3}, "enter": {"anim": "fade", "at": 0.0, "dur_s": 0.3}},
  ], "sfx": [{"name": "click", "target": "e1", "event": "enter"}],
- "notes": "Màn kết: logo, cảm ơn, câu hỏi bình luận, nút ĐĂNG KÝ, Khỉ vui mừng, nhãn AI sát mép dưới."})
+ "notes": "Màn kết: logo, cảm ơn, câu hỏi bình luận, nút ĐĂNG KÝ, Khỉ vui mừng, "})
 
 assets = [{"id": k, "kind": "scene", "description": v[0], "colors": v[1]} for k, v in SC.items()]
 for k, e in MASCOT.items():

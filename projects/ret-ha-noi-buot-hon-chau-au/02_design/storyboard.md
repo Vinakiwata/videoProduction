@@ -1103,8 +1103,7 @@
 | e6 | chữ "Bạn thấy rét ở đâu buốt nhất?" (label, 56px, #FFFFFF) | 32,46,50,8.2 | fade @0.1 0.3s |  |  |
 | ⭐ e1 | A-NUT-DANG-KY | 32,60,22,11 | pop @0.25 0.4s | pulse |  |
 | e7 | A-KHI-VUI | 76,48,18,32 | pop @0.1 0.4s | bob |  |
-| e5 | chữ "Giọng đọc tạo bằng AI" (label, 30px, #FFFFFF) | 6,94,40,4.3 | fade @0 0.3s |  |  |
 
 🔊 click ← e1.enter
 
-*Ghi chú:* Màn kết: logo, cảm ơn, câu hỏi bình luận, nút ĐĂNG KÝ, Khỉ vui mừng, nhãn AI sát mép dưới.
+*Ghi chú:* Màn kết: logo, cảm ơn, câu hỏi bình luận, nút ĐĂNG KÝ, Khỉ vui mừng, 
