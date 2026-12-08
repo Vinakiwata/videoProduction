@@ -1,0 +1,13 @@
+TML-C03:
+  verdict: pass
+  evidence: 'Đối chiếu bảng cue (khung) với giọng thật từng đoạn, ước vị trí từ khoá theo âm tiết trên thời lượng đo được: không cue nào vào muộn hơn từ khoá > 0,5 s. Đúng lúc: chữ lời hứa S01-01 0,23 s, bản xám phủ dần từ 2,07 s (''sẽ nhạt dần rồi biến mất'' khoảng 2,9 s, vào sớm để kịp phủ); phép thử: ''Bắt đầu'' 13,03 s, ''Còn mười lăm giây'' 18,0 s, ''Còn mười giây'' 23,0 s, ''Còn năm giây'' 28,0 s, ''Giờ chớp mắt'' 33,0 s — đúng mốc 5 / 10 / 15 / 20 giây sau ''Bắt đầu'', chữ đếm đổi cùng khung với lời; nhãn ''hình không đổi 1 điểm ảnh'' S03-02 0,17 s, chữ ''màu mất trong đầu bạn'' 0,67 s, Khỉ ngạc nhiên 1,8 s (''Màu chỉ mất trong đầu bạn'' khoảng 2,1 s); chữ ''Troxler, 1804'' 0,73 s (tên Troxler khoảng 1,0 s); nhãn ''sắc nét'' 0,23 s, ''mờ, ở rìa'' 1,33 s (''ở rìa tầm nhìn'' khoảng 0,6–1,0 s, chênh 0,3 s); chữ ''biến mất'' S04-09 1,07 s; màu quay lại S05-01 1,83 s (''hình trong mắt đổi chỗ, và màu quay lại'' khoảng 2,3 s); Khỉ thích lắm 1,17 s; bình luận 0,93 s, Khỉ vui 1,53 s (''Bình
+    luận cho Khỉ'' khoảng 2,0 s). 7 SFX gắn đúng lượt bật: whoosh 0 s và 1 s, pop ''chớp mắt!'' 33,0 s, pop Khỉ 41,3 / 96,1 / 99,43 s, click 102,4 s; từ 13,0 s tới 33,0 s (phép thử) không có SFX nào.'
+  fix: ''
+TML-C05:
+  verdict: na
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh); chỉ có giọng và 7 SFX tự tổng hợp.'
+  fix: ''
+TML-C07:
+  verdict: pass
+  evidence: 'params: breath_s 0,4, breath_scene_s 0,8 (giữa cảnh), question_extra_s 0,1, tail_s 1,0. Tổng 105,47 s (3164 khung) trên giọng 78,1 s; lặng gồm 1 s ảnh bìa, 16 s khoảng lặng phép thử (đã chỉnh theo giọng thật để lời đếm khớp đồng hồ), nhịp thở và 1 s đuôi. Ngừng trong câu giữ nguyên theo giọng (0,28–0,6 s ở dấu phẩy/chấm/hỏi). Không chỗ hẫng ngoài phép thử: khoảng lặng dài nhất 0,8 s giữa cảnh có crossfade; không chỗ dồn. Phụ đề 36 cue đọc lại hết, đã thêm 2 cặp không ngắt (hiệu ứng, đứng yên) kèm test test_split_lines_troxler_phrases; ba lời đếm ngắn (''Bắt đầu.'', ''Còn mười lăm giây.'', ''Còn năm giây.'') được kéo phụ đề vào khoảng lặng ngay sau cho đủ 1 giây — sửa bộ dựng timeline (_subtitle_limit) kèm test test_short_cue_extends_into_following_silence.'
+  fix: ''

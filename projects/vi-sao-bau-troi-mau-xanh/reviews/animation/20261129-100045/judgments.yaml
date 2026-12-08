@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: "Storyboard dùng 26 asset ở 40 chỗ. assets.yaml có đủ 26 mục, hiệu tập hợp mã bằng rỗng: 22 SVG vẽ bằng _src/ve_hinh.py và canh.py, 4 PNG linh vật chép từ kênh. Mã cảnh khớp. Mọi lớp mà chuyển động cần đều có: A-SONG-DO/A-SONG-XANH lớp crest (along), A-TAN-XA lớp arrows (twinkle), A-TROI-DONG-CO lớp clouds (bob), A-HOANG-HON lớp glint (twinkle). Hai cảnh có vòng shimmer đã khai motion theo lớp, đúng luật cảnh không trôi cả khối."
+  fix: ""
+ANI-C02:
+  verdict: pass
+  evidence: "Đã xem assets_preview.png trên hai nền và ghép thử 18 khung bằng hình thật theo box storyboard (ảnh ghép /tmp/ghep/ghep.png, đã gửi chủ dự án). Có 4 lỗi phát hiện và đã sửa trước khi chấm: dải màu lăng kính bị dồn góc nên xoè lại tới mép phải và đáy; Trái Đất A-KHI-QUYEN bị viewBox cắt thành cạnh thẳng ở 86% khung nên vẽ lại thành quả cầu trọn trong ô (R 210, người quan sát ở (300,120) = 50%/41,3% khung, đúng điểm cuối A-TIA-TRUA và A-TIA-CHIEU); Mặt Trời hoàng hôn quá nhỏ nên tăng r 84, nửa chìm đúng chân trời; chấm A-XANH-RUNG chìm trên nền xanh đậm nên thêm viền trắng. Sau khi sửa, ghép lại không còn vật xuyên nhau. Các chấm A-XANH-RUNG nằm dọc đúng đường tia chiều; tia đỏ A-TIA-DO và tia xanh A-XANH-TOE vào cùng một điểm trên trái."
+  fix: ""
+ANI-C03:
+  verdict: pass
+  evidence: "Storyboard có 20 lượt vào/ra không ghi ease (vd. S01-01-a e4 fade, S02-02-a e3 fade, S03-01-a e2 fade). motion_defaults trong assets.yaml phủ hết: fade ease_out/ease_in, draw ease_in_out, pop back_out, scale_in ease_out, scale_out back_in; vòng bob/wiggle/pulse/shimmer sine_in_out. Chuyển động theo lớp: mây bob 2 px, chu kỳ 6 s; vệt nắng twinkle 0,6–1 trong 1,6 s; chấm sáng chạy dọc sóng mỗi 2,4 s / 1,4 s (sóng đỏ chậm hơn sóng xanh, đúng ý bước sóng). Chỉ along/rotate chạy tuyến tính liền mạch, vì bản chất là chuyển động đều."
+  fix: ""
+ANI-C04:
+  verdict: pass
+  evidence: "Mỗi khung có một chuyển động chính. Thay vòng 'flow' của storyboard (trôi xuống cả khối, sai với sóng ngang) bằng chấm sáng chạy dọc sóng. Thay 'pulse' làm mờ cả hình tán xạ bằng mũi tên sáng nhịp, phân tử đứng yên. Hình tán xạ đúng khoa học: 12 mũi đều quanh 360°, 8 xanh dài đậm và 4 đỏ/vàng ngắn mảnh, cho thấy mọi màu đều tán xạ nhưng xanh mạnh hơn. Không mũi xanh toé nào bắn ngược vào tia tới. Tia hoàng hôn đổi màu trắng → vàng → cam → đỏ đúng chiều đi, dẫn mắt tới người quan sát."
+  fix: ""
+ANI-C05:
+  verdict: pass
+  evidence: "Cả bộ phẳng, không gradient (trời chuyển sắc bằng dải phẳng), nét tròn (stroke-linecap/linejoin round trên mọi tia, sóng, mũi tên). Bóng đổ #5E270E 25% cho vật đứng riêng: lăng kính, phân tử lớn, cột, icon, nút. Mặt Trời dùng một hàm sun() chung cho A-MAT-TROI, A-TIA-TRUA, A-TIA-CHIEU, A-ICON-NGAY; mũi tên dùng hàm arrow() chung. Mức chi tiết đồng đều với video trước (cây tán tròn hai sắc, mây ba khối)."
+  fix: ""
+ANI-C06:
+  verdict: pass
+  evidence: "22 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA nền trong suốt, 512 px (logo 1024 px). Ô linh vật lớn nhất là A-KHI-THAC-MAC/A-KHI-VUI, rộng 40% × 1080 = 432 px ≤ 512 px. Logo màn kết rộng 50% = 540 px ≤ 1024 px. Không phóng to quá cỡ file (ANI-A07 đạt)."
+  fix: ""

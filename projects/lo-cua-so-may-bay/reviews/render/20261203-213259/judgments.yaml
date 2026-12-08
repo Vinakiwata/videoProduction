@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 mỗi 7,6 s (0–114 s, /tmp/lc/rnd.png) và so với contact.png của 07 (135 khung mốc): khớp từng khung — cửa sổ cận chữ ''nhìn sát mép dưới''; vòng khoanh lỗ ''nhưng nó giữ bạn an toàn''; máy bay giữa trời; mặt cắt thân máy bay; chu kỳ bay có chấm chạy; ô cửa vuông nứt; bo tròn và hai cột; lớp trong sáng + nhãn; lớp giữa có vòng ở lỗ; khe khí có chấm đi qua lỗ; lực dồn lớp ngoài; lớp ngoài nứt; ''an toàn/hỏng trước''; ''không phải lỗi!''; bạn nhỏ chỉ lỗ; màn kết có nhãn AI. Chữ hai dòng ngắt đúng storyboard. freezedetect −60 dB, d = 2 s trên toàn video: không đoạn đứng hình nào ≥ 2 s (RND-A04 đạt).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3630 khung (121,0 s) = timeline (RND-A05), bitrate trung bình 0,48 Mb/s (nhiều mảng phẳng). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 700×900 ở 71 s (/tmp/lc/crop.png — chấm khí chạy qua lỗ, mũi tên, khe khí trắng mờ): mép tròn sắc, khe mờ phẳng không bậc màu, không vỡ khối quanh chấm chuyển động.'
+  fix: ''

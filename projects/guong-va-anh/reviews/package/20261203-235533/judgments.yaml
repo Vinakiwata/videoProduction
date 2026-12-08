@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 (235 KB), giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/gv/th.png): ''GƯƠNG HAY ẢNH:'' trắng và ''ĐÂU LÀ MẶT THẬT?'' vàng trên dải xanh đậm viền vàng vẫn đọc được, nằm trong vùng an toàn; gương có bạn nhỏ lật và tấm ảnh chiều thật, mũi tên nối, Khỉ thắc mắc và logo. Không ảnh thật, không người nổi tiếng.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Vì sao mặt bạn trong gương và trong ảnh lại khác nhau?' dài 54 ký tự (≤ 70), giữ đúng câu chủ dự án đặt dưới dạng câu hỏi, có từ khoá người ta gõ tìm ('gương', 'ảnh', 'mặt'); khớp câu hỏi ảnh bìa; video trả lời đủ bằng ba lý do — không hứa quá.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.612 ký tự cả nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: gương lật + mặt không đối xứng; thí nghiệm 1977; điện thoại 30 cm → chân mũi rộng hơn khoảng 30% so với 1,5 m, camera trước lật; thí nghiệm 2008; lời an ủi và phép thử lật ảnh → câu hỏi bình luận → lời kêu gọi giống trong video. 6 nguồn đủ tên và đường dẫn; tên rút gọn ở TikTok/Reels không trùng nhau (JPSP, Frontiers in Psychology, JAMA Facial Plastic Surgery, Rutgers University, MacRumors, Personality and Social Psychology Bulletin). Chú thích TikTok/Reels 1–2 câu, emoji vừa phải. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts. Không lỗi chính tả. Phụ đề tiếng Anh subtitles.en.srt (theo yêu cầu chủ dự án ở video trước): 43 cue dịch từng cue, trùng từng mốc thời gian với subtitles.vi.srt (package build kiểm), dòng ≤ 48 ký tự, tối đa 2 dòng; tên Khỉ giữ nguyên.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video tâm lý học và ảnh chụp; điện thoại vẽ chung chung, không nêu hãng trong lời hay hình (MacRumors chỉ ở danh sách nguồn); không sản phẩm, thương hiệu, ứng dụng hay nhà tài trợ; không khuyên dịch vụ thẩm mỹ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung an toàn, tích cực về ngoại hình.'
+  fix: ''

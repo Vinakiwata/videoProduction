@@ -1,0 +1,869 @@
+meta:
+  title: Đạp xe 20 phút, não bạn bật chế độ học
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật màu tự nhiên — bạn nhỏ đội mũ bảo hiểm vàng đạp xe trong công viên (bánh xe quay, cây và vạch đường lướt qua), bạn nhỏ ngồi học bên bàn có đèn; sơ đồ (bộ não và công tắc, đồng hồ 20 phút, tim bơm máu lên não, tế bào thần kinh và giọt BDNF, cột và thanh so sánh, dòng thời gian 4 tiếng, công thức icon, mặt trời sáng/chiều) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; không người thật, không logo hãng xe; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết; không mở bằng ảnh bìa tĩnh — khung 0 là bạn nhỏ đang đạp xe với bộ não sáng và chữ móc hiện sẵn (làm luôn ảnh đại diện)
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-DAP-XE
+  kind: scene
+  description: 'Bạn nhỏ hoạt hình (tóc nâu rẽ ngôi lệch, áo cam, quần xanh) đội mũ bảo hiểm vàng, đạp xe đạp khung cam nhìn ngang trong công viên: trời xanh mây trắng, đồi cỏ, hàng cây
+    và vạch kẻ đường trôi sang trái, hai bánh xe và đùi đĩa quay, người nhún theo nhịp đạp'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HOC-BAI
+  kind: scene
+  description: Bạn nhỏ ngồi sau bàn gỗ, quyển sách mở, bút vàng; đèn bàn chiếu vệt sáng vàng nhấp nháy nhẹ; tường kem có cửa sổ trời xanh; bạn nhỏ nhún nhẹ
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NAO-NHO
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-DAP-XE: bong bóng ý nghĩ từ đầu bạn nhỏ, trong vòng tròn xanh đậm có bộ não trắng; vòng nét đứt vàng và sao vàng nhấp nháy (não đang sáng)'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NAO-BAT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bộ não trắng nếp xanh; bên dưới công tắc trắng có núm vàng gạt sang phải (BẬT), núm nhích; cung nét đứt vàng và sao lấp lánh quanh não'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DONG-HO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đồng hồ bấm giờ trắng, vạch xanh đậm, quạt vàng một phần ba mặt (20 phút), kim cam quay'
+  colors:
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TIM-NAO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): trái tim cam ở dưới đập nảy, mạch máu trắng mờ uốn lên bộ não trắng ở trên; chấm vàng chạy dọc mạch từ tim lên não (máu và ô xy)'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-TE-BAO
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai tế bào thần kinh trắng có nhân xanh, các nhánh toả ra, hai sợi trục hướng vào nhau còn hở; giọt vàng (BDNF) rơi liên tục từ trên xuống'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-KET-NOI
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-TE-BAO: nhánh cam mới mọc nối hai tế bào ở giữa, nhấp nháy; sao vàng loé ở chỗ nối'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+- id: A-COT-DOC
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai cột trên trục: cột trái trắng mờ thấp (nghỉ), cột phải vàng cao có quyển sách trắng trên đỉnh (đi bộ nhanh 20 phút), mũi tên xanh đậm
+    chỉ lên nhún; nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-THANH-TU
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai thanh tiến độ học từ vựng: thanh trên trắng tới vạch đích cuối, thanh dưới vàng về đích sớm hơn ở vạch 80% có cờ cam; mỗi thanh có chấm
+    xanh đậm chạy, chấm dưới chạy nhanh hơn; nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BON-TIENG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai dòng thời gian: dòng trên mờ (sách → xe đạp ngay → bộ não), dòng dưới sáng (sách → đồng hồ 4 tiếng → xe đạp → bộ não) có dấu tích vàng
+    nhún; nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CONG-THUC
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): icon xe đạp trắng/vàng nhích qua lại cạnh đồng hồ 20 phút; mũi tên vàng chỉ xuống quyển sách mở'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SANG-CHIEU
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): chia đôi bằng nét đứt: trái mặt trời vàng buổi sáng trên quyển sách, phải mặt trời cam buổi chiều trên xe đạp; hai mặt trời nhún lệch nhịp;
+    nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn, trái tim cam ở góc nhấp nháy; chữ '20 phút' là phần tử chữ thật đặt lên bong bóng
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — đạp sau 4 tiếng lại nhớ lâu hơn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-NGAU
+  kind: mascot
+  description: Khỉ đeo kính ngầu — công thức mẹo hay
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngau
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận '20 phút'
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Hai mươi phút đạp xe có thể giúp bạn học nhanh hơn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DAP-XE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-NAO-NHO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đạp xe 20 phút:
+
+      não bật chế độ học'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 11.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: lời vào từ 0 s; bánh xe quay, cây và vạch đường trôi, não sáng — tất cả hiện sẵn ở khung 0.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Các nhà khoa học đã đo được điều này
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: khoa học đo được
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-BAT
+    box: &id001
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Đạp xe làm tim đưa nhiều máu và ô xy lên não
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'máu và ô xy
+
+      lên não'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TIM-NAO
+    box: *id001
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: BDNF được ví như phân bón cho tế bào não
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'BDNF:
+
+      phân bón cho não'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TE-BAO
+    box: *id001
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Kết nối thần kinh mới mọc ra để ghi nhớ
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-TE-BAO
+    box: *id001
+  - id: e6
+    asset: A-KET-NOI
+    box: *id001
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'kết nối mới
+
+      để ghi nhớ'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 0.45
+  purpose: Trẻ em đi bộ nhanh 20 phút
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 20 phút đi bộ nhanh
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-DONG-HO
+    box: *id001
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-01-b
+  segment: S03-01
+  span:
+  - 0.45
+  - 1
+  purpose: Sau đó tập trung tốt hơn, đọc hiểu tốt hơn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập trung hơn,
+
+      đọc hiểu tốt hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-COT-DOC
+    box: *id001
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: nghỉ
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 24.1
+      y: 66.5
+      w: 14
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: đi bộ
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 50.9
+      y: 66.5
+      w: 16
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Sau chạy nước rút, học từ mới nhanh hơn 20%
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'học từ mới
+
+      nhanh hơn 20%'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THANH-TU
+    box: *id001
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: nghỉ
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 31
+      w: 14
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: chạy nước rút
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 45.4
+      w: 40
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Đạp xe 4 tiếng sau khi học giúp nhớ lâu hơn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'đạp sau 4 tiếng:
+
+      nhớ lâu hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BON-TIENG
+    box: *id001
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 7
+      y: 61
+      w: 19
+      h: 10.69
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1) ở 'lại giúp nhớ bài lâu hơn'.
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 0.55
+  purpose: 'Công thức: đạp xe 20 phút rồi học'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'đạp 20 phút
+
+      rồi học'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CONG-THUC
+    box: *id001
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+- id: S04-01-b
+  segment: S04-01
+  span:
+  - 0.55
+  - 1
+  purpose: 'Vừa sức: thở nhanh nhưng vẫn nói được'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HOC-BAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: vẫn nói được
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAU
+    box: &id004
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ ngầu (phản ứng 2) — mẹo áp dụng.
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Học buổi sáng thì chiều đạp thêm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: sáng học, chiều đạp
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-SANG-CHIEU
+    box: *id001
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: sáng
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 17.0
+      y: 64.8
+      w: 18
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: chiều
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 54.5
+      y: 64.8
+      w: 19
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Hiệu quả mỗi người một khác, nhưng khoẻ hơn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAP-XE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: mỗi người một khác
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Bình luận 20 phút nếu bạn sẽ thử
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HOC-BAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: mai thử không?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 24
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: 20 phút
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 13
+      y: 26
+      w: 32
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id004
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3); chữ '20 phút' là thứ người xem chỉ cần gõ vào bình luận.
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

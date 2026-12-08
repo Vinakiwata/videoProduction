@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 ở 0,5 / 4 / 14 / 17,3 / 31,7 / 44 / 46,7 / 66 / 70 / 81,7 / 91,7 / 103,3 / 108,3 / 118,3 / 122,7 / 127,3 s (/tmp/mt_rnd.png) và so với contact.png của 07 (157 khung mốc): khớp từng khung — ảnh bìa (chữ vẽ sẵn, hai bóng mũi, vòng khoanh, Khỉ thắc mắc, logo); vòng dấu hỏi ''chắn giữa tầm mắt suốt đời''; khối mũi góc trái rồi góc phải; hai vòng góc dưới với hai bóng mũi; nhãn ''mắt phải thấy''/''mắt trái thấy''; hai ngón tay nhoè; mũi nhoè ở rìa; quả bóng bất ngờ; bạn nhỏ đeo kính; bóng mạch máu dưới đèn khám; vết mờ đặc; ''Khỉ đã hứa rồi!'' + Khỉ thích lắm; bình luận + Khỉ vui; màn kết có nhãn AI. Chữ hai dòng ngắt đúng chỗ cố định. RND-A04, A05, A06, A07 đạt; freezedetect −60 dB trên cả video: không có đoạn đứng hình nào ≥ 2 s (đã render thử trước đoạn mặt nghiêng: dài nhất 1,77 s).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3839 khung (127,97 s) = timeline (RND-A05), bitrate trung bình 1,10 Mb/s. Soi vùng cắt cỡ thật 700×900 góc dưới trái ở 14 s (/tmp/mt_crop.png — khối mũi dải chuyển màu trên sàn gỗ và bàn): dải chuyển màu mịn, không bậc màu hay vỡ khối; mép bàn, chân bàn sắc nét.'
+  fix: ''

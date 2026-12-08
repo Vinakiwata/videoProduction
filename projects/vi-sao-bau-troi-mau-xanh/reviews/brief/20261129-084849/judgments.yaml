@@ -1,0 +1,28 @@
+BRF-C01:
+  verdict: pass
+  evidence: 'goal dạng kết quả ở người xem: sau ~55 giây giải thích lại được 3 điều kiểm được — (1) bầu trời ban ngày xanh vì ánh nắng gồm nhiều màu và phân tử không khí tán xạ ánh xanh mạnh hơn hẳn ánh đỏ, (2) vì sao trời không tím, (3) vì sao hoàng hôn đỏ cam — kèm hành động CTA bấm Đăng ký kênh. Mỗi điều tương ứng một câu hỏi kiểm tra được sau khi xem.'
+  fix: ''
+BRF-C02:
+  verdict: pass
+  evidence: 'audience: ''Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính'' — trình độ (trung học: đã biết ánh sáng trắng tách được thành 7 màu qua lăng kính, chương trình Vật lý), bối cảnh xem (điện thoại, Shorts dọc). Đủ để chọn từ ngữ: dùng ''tán xạ'' kèm giải thích, tránh công thức λ⁻⁴.'
+  fix: ''
+BRF-C03:
+  verdict: pass
+  evidence: 'format 1080×1920 @ 30 fps, platforms youtube_shorts/tiktok/reels (cùng khung, BRF-A04 đạt), target_duration_s 55 ≤ 60 giây — đúng định dạng Shorts của kênh khi-kham-pha (channel: youtube_shorts).'
+  fix: ''
+BRF-C04:
+  verdict: pass
+  evidence: 'brand chép từ hồ sơ kênh: 7 màu nhận diện + 20 màu cảnh tự nhiên (có #FF7A2F cam và các xanh trời #4A98D6/#8AA6CF dùng được cho trời ban ngày và hoàng hôn), font Be Vietnam Pro (thiết kế cho tiếng Việt, đủ dấu — dùng ở video trước), giọng VieNeu-TTS v3 Turbo Xuân Vĩnh (BRF-A03), linh vật Khỉ với các biểu cảm, logo, nhãn AI bottom_edge 30 px; bảng màu quang phổ 7 màu cầu vồng (brand.spectrum_colors, chủ dự án duyệt 29/11/2026) cho lăng kính, sóng và tia màu — cần cho chủ đề màu sắc ánh sáng.'
+  fix: ''
+BRF-C05:
+  verdict: pass
+  evidence: 'is_advertising: false — chủ đề khoa học tự nhiên, không nhắc sản phẩm/thương hiệu/nhà tài trợ; ghi trong assumptions là mặc định kênh vì chủ dự án chỉ đưa chủ đề.'
+  fix: ''
+BRF-C06:
+  verdict: pass
+  evidence: 3 ý chính (ánh nắng nhiều màu → tán xạ ánh xanh → không tím + hoàng hôn đỏ) trong 55 giây ≈ 15–20 giây/ý cộng 1 giây ảnh bìa và ~6 giây lời kêu gọi; thấp hơn khung 20–40 giây/ý của skill nhưng hợp nhịp Shorts (video trước 4 ý trong 55 giây được chủ dự án duyệt). Ý 3 gộp 2 câu hỏi ngắn có chung cơ chế nên vừa thời lượng.
+  fix: ''
+BRF-C07:
+  verdict: pass
+  evidence: 'assumptions ghi 4 giả định: khán giả theo hồ sơ kênh; mặc định kênh vì chủ dự án chỉ đưa chủ đề (Shorts 9:16, ~55 giây, 3 nền tảng, không quảng cáo) — hợp lý vì trùng video đã duyệt; phân bổ 3 ý ~15–20 giây/ý; chép bảng màu quang phổ của kênh. Không có quyết định nào chưa ghi.'
+  fix: ''

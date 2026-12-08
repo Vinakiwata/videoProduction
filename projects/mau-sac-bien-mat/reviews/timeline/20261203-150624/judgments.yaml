@@ -1,0 +1,27 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Nghiêm trọng] Mọi hoạt ảnh và SFX rơi đúng khoảnh khắc có nghĩa của lời
+#   Đối chiếu bảng cues/sfx (khung) với lời đọc từng đoạn: phần tử minh hoạ từ khoá phải vào ngay trước hoặc đúng lúc từ khoá
+#   (ước theo vị trí âm tiết trong câu). Ghi cue nào vào muộn so với lời > 0,5 giây.
+TML-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Nhạc nền có đánh dấu giảm âm (ducking) khi có giọng, có nguồn và giấy phép  (được phép na)
+#   na nếu chưa dùng nhạc nền ở công đoạn này (music rỗng). Nếu có nhạc thì ghi tên, nguồn, giấy phép.
+TML-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Nhịp thở giữa các câu tự nhiên — không hụt hơi, không lê thê
+#   Đọc params và breath_s của từng đoạn: giữa hai câu liền mạch khoảng 0,25–0,5 giây; sau câu hỏi hoặc ý lớn dài hơn.
+#   Khi nghe được thì nghe bản giọng nối theo timeline. Ghi chỗ dồn hoặc chỗ hẫng.
+TML-C07:
+  verdict: ""
+  evidence: ""
+  fix: ""

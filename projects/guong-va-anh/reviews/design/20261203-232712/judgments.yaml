@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 33 SVG thật + 5 PNG linh vật (/tmp/sx_ghep_big.png cắt từng hàng) đủ 35 khung, mỗi khung một điểm nhìn chính: ảnh bìa gương + ảnh; gương ''khá ổn''; tấm ảnh ''hơi lạ''; gương và ảnh cạnh nhau ''đâu là mặt thật?''; ba ô 1-2-3; mũi tên lật trên gương; người giơ tay trước gương; cận mặt có trục giữa và hai nửa khác nhau; bốn vòng khoanh chi tiết lệch rồi cắt sang mặt lật với vòng khoanh nhảy bên; tấm ảnh + mắt/máy ảnh; gương có trái tim; lịch soi gương mỗi ngày; hai tấm ảnh thật/lật (3 khung đổi lớp phủ) + Khỉ ngạc nhiên; điện thoại; đầu nhìn nghiêng có tia; hai khuôn mặt chân mũi 30 cm/1,5 m có thước đo; để xa rồi phóng to; xem trước như gương rồi ảnh lưu bị lật; bộ não nhớ mặt; dãy mặt kém hơn → đẹp hơn với vòng chọn + Khỉ thích lắm; tấm ảnh ''không phải bạn xấu đi''; ba bạn cùng cười; lật ngang ảnh; bình luận + Khỉ vui; màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: bạn nhỏ trong gương (A-GUONG, A-MAT-GUONG) là bản lật của bạn nhỏ trong ảnh (A-ANH, A-MAT-THAT) — cùng một hàm vẽ kid() lật ngang cả khối, nên ngôi tóc, kẹp tóc, nốt ruồi, lông mày cao, khoé miệng nhếch đổi bên đúng như gương thật (SRC2: mặt không đối xứng); người giơ tay phải nhìn từ sau, hình trong gương giơ cùng phía hình — tức tay trái của hình phản chiếu; thí nghiệm 1977 hai ảnh thật/lật và hai dấu chọn khác nhau (SRC1); điện thoại ở gần, tia từ mũi ngắn hơn tia từ tai (SRC3: méo do phép chiếu); hai khuôn mặt có chân mũi rộng 1,3 lần (đúng ''khoảng 30%'' của SRC3, không phóng đại); xem trước như gương, ảnh lưu lật lại (SRC5); dãy mặt được chỉnh đẹp hơn/kém hơn, chọn bản đẹp hơn (SRC6).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '6 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào cảnh gương (S01-01); pop Khỉ ngạc nhiên khi bạn bè chọn ảnh thật (S03-04); pop thước đo chân mũi bật lên (S04-03-b); pop Khỉ vui (S06-02); click nút THEO DÕI (S06-03). DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; cảnh phòng tắm, tấm ảnh, bạn nhỏ, ba bạn bằng màu cảnh; mọi bạn nhỏ dùng chung một hàm kid() (cảnh) và face_icon() (sơ đồ) có cùng các chi tiết lệch, nên người xem nhận ra một nhân vật xuyên suốt; sơ đồ dùng màu nhận diện ≤ 4 màu mỗi hình trên nền xanh đậm; không dùng bộ lọc nhoè; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S03-04, thích lắm S05-03, vui S06-02) và logo ở ảnh bìa, màn kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, số: ''gương: khá ổn'', ''nhìn ảnh: hơi lạ, hơi lệch?'', ''đâu là mặt thật?'', ''3 lý do!'', ''gương lật!'', ''giơ tay phải lên'' + ''tay phải''/''tay trái?'', ''không ai đối xứng hoàn toàn'', ''4 chi tiết lệch'', ''đổi bên hết!'', ''người khác thấy chiều không lật'', ''não thích cái quen'', ''soi gương mỗi ngày'', ''1977: một thí nghiệm'', ''mình: ảnh lật / bạn bè: ảnh thật'', ''2. chiếc điện thoại'', ''tự chụp: gần 30 cm'', ''gần ống kính thì to ra'', ''30 cm: mũi rộng hơn khoảng 30%'', ''để xa rồi phóng to'', ''xem trước: như trong gương'', ''chụp xong: ảnh bị lật lại'', ''3. bạn nhớ sai mặt mình'', ''phần đông chọn bản đẹp hơn'', ''không phải bạn xấu đi'', ''thử lật ngang ảnh của bạn'', ''gương hay ảnh?''. Không dòng nào chép nguyên câu lời đọc; không dấu ''~'' hay ký hiệu ngoài font.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (33 SVG + 5 PNG) và ghép đúng ô: cảnh dựng bằng hình phẳng, clipPath cho gương/ảnh; vòng khoanh A-KHOANH và A-KHOANH-LAT tính toạ độ từ đúng tâm và tỉ lệ đầu trong cảnh cận (270, 440, ×1,6) nên trùng các chi tiết; trục A-TRUC là hai nửa bầu dục ôm mặt; các lớp phủ sơ đồ dùng chung viewBox 600×700 với sơ đồ nền; chuyển động là bob/twinkle/along có sẵn trong bộ dựng (chấm dò dọc dãy mặt theo đường flow). Không cần 3D hay ảnh chụp.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: bạn nhỏ hoạt hình tự vẽ, không ảnh người thật hay người nổi tiếng (sách giáo khoa hay dùng ảnh diễn viên — đã tránh); điện thoại chung chung không logo; không dùng ảnh từ các bài báo; nút THEO DÕI tự thiết kế; Khỉ là linh vật của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 110,0 s (4,5 âm tiết/giây, đã hiệu chỉnh bằng giọng thật), 35 khung, không khung nào quá 5 s: dài nhất S05-02-b 5,0 s và S06-01-a 4,9 s (ba nhãn vào lần lượt ở 10/30/50 %, chấm dò chạy dọc dãy mặt; mũi tên lật và điện thoại thứ hai nhấp nháy), S02-03-a 4,7 s (trục và hai nửa mặt vào ở 40 %, đầu nhún). Mọi sơ đồ có lớp chuyển động (nhấp nháy, chấm chạy, tay nhún) để RND-A04 không bắt khung tĩnh. Các đoạn dài đã tách: S01-01, S01-02, S02-04, S03-02, S03-03, S04-02, S04-03, S04-05, S05-02, S05-04.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một bạn nhỏ duy nhất xuyên suốt — luôn hình lật trong gương, chiều thật trong ảnh; cặp cắt A-MAT-GUONG → A-MAT-THAT (S02-04 a→b) giữ nguyên khuôn mặt, chỉ lật ngang, có chủ đích để thấy chi tiết nhảy bên; hai tấm ảnh thật/lật giữ nguyên vị trí qua 3 khung (S03-03-b → S03-05, cắt chỉ đổi lớp phủ và chữ); cảnh gương và ảnh cạnh nhau mở, nhắc lại ở câu nhử S03-01 và khép ở S06-02. Mọi cắt cùng asset đều đổi chữ hoặc lớp phủ đúng ý thứ hai của lời.'
+  fix: ''
