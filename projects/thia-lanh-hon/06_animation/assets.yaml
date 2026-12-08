@@ -1,0 +1,252 @@
+assets:
+- id: A-BAN-AN
+  file: assets/A-BAN-AN.svg
+  kind: scene
+  description: 'Bếp tường gạch xanh: bạn nhỏ áo cam ngồi sau bàn ăn gỗ, miệng tròn ngạc nhiên; trên bàn có thìa sắt và đôi đũa gỗ'
+  layers:
+  - room
+  - kid
+  - table
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 3.0
+- id: A-CHAM-TAY
+  file: assets/A-CHAM-TAY.svg
+  kind: scene
+  description: 'Mặt bàn gỗ nhìn từ trên: thìa sắt bên trái, đôi đũa gỗ bên phải; hai bàn tay hoạt hình (tay áo cam) từ dưới lên, đầu ngón chạm thìa và đũa; vạch lạnh xanh quanh thìa'
+  layers:
+  - table
+  - fx
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+  - layer: hands
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.8
+- id: A-CHAM-AM
+  file: assets/A-CHAM-AM.svg
+  kind: scene
+  description: Cùng mặt bàn và hai bàn tay; mũi tên hơi ấm cam đi từ đầu ngón sang thìa và đũa
+  layers:
+  - table
+  - fx
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+  - layer: hands
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.8
+- id: A-NHIET-KE
+  file: assets/A-NHIET-KE.svg
+  kind: scene
+  description: 'Cùng mặt bàn: thìa, đũa và hai nhiệt kế nằm cạnh, vạch cam bằng nhau, đường nét đứt trắng nối hai vạch'
+  layers:
+  - table
+  - fx
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.4
+- id: A-DA-MAT
+  file: assets/A-DA-MAT.svg
+  kind: scene
+  description: 'Cận một bàn tay trên mặt bàn gỗ: quầng ấm cam nhạt quanh đầu ngón, hai sợi hơi ấm bốc lên'
+  layers:
+  - table
+  - hands
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: dots
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.6
+- id: A-SAT-DAN
+  file: assets/A-SAT-DAN.svg
+  kind: scene
+  description: 'Cận bàn tay, đầu ngón đặt lên cán thìa sắt nằm ngang: chấm hơi ấm cam chạy dọc thìa đi mất, vạch lạnh xanh trên đầu ngón'
+  layers:
+  - table
+  - hands
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 0
+    ax: 24
+    period_s: 0.8
+- id: A-GO-DAN
+  file: assets/A-GO-DAN.svg
+  kind: scene
+  description: 'Cận bàn tay, đầu ngón đặt lên đôi đũa gỗ nằm ngang: quầng ấm cam ở yên quanh đầu ngón'
+  layers:
+  - table
+  - hands
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 2.0
+- id: A-NANG-NONG
+  file: assets/A-NANG-NONG.svg
+  kind: scene
+  description: 'Ngoài trời nắng gắt: bàn gỗ trên cỏ, thìa và đũa trên bàn, sóng nóng cam bốc lên trên thìa, mặt trời lớn'
+  layers:
+  - sky
+  - table
+  - heat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heat
+    recipe: bob
+    amp: 12
+    ax: 4
+    period_s: 1.4
+- id: A-LONG-VU
+  file: assets/A-LONG-VU.svg
+  kind: diagram
+  description: 'Sơ đồ cao: chiếc lông vũ trắng có gân xanh và dấu hỏi vàng'
+  layers:
+  - feather
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: feather
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.4
+  - layer: q
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — tay bảo thìa lạnh hơn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — nắng gắt thì ngược lại
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời thử và bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

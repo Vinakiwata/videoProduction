@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05) — khung 0 là cảnh động có chữ móc, đúng luật ''móc 2 giây''. Thu về 108×192 rồi xem (/tmp/bt/thumb_small.png): ''bạch tuộc: 3 tim, máu xanh'' vàng trên tấm nền xanh đậm vẫn đọc được, nằm trong vùng an toàn; bạch tuộc cam mắt to và ba trái tim vàng nổi rõ trên nền biển. Không ảnh thật, không logo.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Bạch tuộc có 3 trái tim, máu màu xanh 🐙' dài 39 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; dạng khẳng định có con số (đúng luật tiêu đề mới theo số liệu kênh), không mở bằng 'Vì sao'; có từ khoá người ta gõ tìm ('bạch tuộc', '3 trái tim', 'máu xanh'); trùng chữ móc khung 0 và câu đầu; video chứng minh đủ cả hai vế — không hứa quá.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.363 ký tự cả nguồn, hashtag; dưới 5.000). Mô tả mở bằng câu móc của video và vòng tò mò, rồi tóm tắt đúng thứ tự: hai tim mang; tim lớn bơm khắp cơ thể, so với tim bốn ngăn; phun nước → tim ngừng một lúc → thích bò; sắt/đỏ so với đồng/xanh, không màu khi thiếu ô xy; hợp biển lạnh → câu hỏi bình luận một con số → lời kêu gọi giống trong video. 7 nguồn đủ tên và đường dẫn; tên rút gọn ở TikTok/Reels không trùng nhau. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts. Chú thích TikTok/Reels 1–2 câu, có emoji vừa phải và lời mời bình luận một con số. Phụ đề tiếng Anh subtitles.en.srt 16 cue trùng mốc tiếng Việt (package build kiểm), UPLOAD.md có bước thêm tiếng Anh. Không lỗi chính tả, không câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video động vật học; không sản phẩm, thương hiệu, thuỷ cung, nhà hàng hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung an toàn: không cảnh làm hại động vật, máu minh hoạ bằng giọt và ống nghiệm.'
+  fix: ''

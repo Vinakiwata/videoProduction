@@ -1,0 +1,49 @@
+# Kế hoạch nội dung kênh Khỉ Khám Phá — lập 08/12/2026 theo số liệu YouTube Studio (analytics.yaml).
+# Mục tiêu: người xem quay lại kênh. Số liệu 28 ngày: 3,6 N khán giả, 99,4% người xem mới, 0 người xem thường xuyên.
+# Cách làm: 2 loạt (series) cố định theo hai nhóm chủ đề giữ người tốt nhất + 1 loạt động vật; mỗi video hứa tập sau.
+# Chủ đề chỉ là dự kiến: khi sản xuất vẫn phải tra nguồn (vp-kich-ban). Trạng thái: da_lam | cho_giong | ke_hoach.
+nhip_dang: 1 video mỗi 2 ngày, cùng giờ (gợi ý 19:00), xoay vòng ba loạt
+da_bo:
+- {slug: mat-trong-guong, ngay: 2026-12-08, ly_do: chủ dự án bỏ (đã dừng ở bộ giọng; thư mục dự án giữ lại trong repo để tham khảo)}
+loat:
+- id: nao-lua
+  ten: Não bạn đang lừa bạn
+  ly_do: sự thật lạ về cơ thể và giác quan của chính người xem — điểm mù 42–45%, Mặt Trời 48%, nhóm giữ người tốt nhất
+  danh_sach_phat: Não bạn đang lừa bạn
+  tap:
+  - {so: 1, slug: ao-giac-am-thanh, tieu_de: "Não bạn sẽ nghe thấy một câu không hề có thật 🎧", trang_thai: da_lam}
+  - {so: 2, slug: khong-tu-cu-let, tieu_de: "Bạn không thể tự cù lét chính mình", y: tiểu não đoán trước cử động của chính bạn nên não "tắt bớt" cảm giác, trang_thai: ke_hoach}
+  - {so: 3, slug: chop-mat-khong-toi, tieu_de: "Mỗi ngày bạn nhắm mắt hàng nghìn lần mà không hề thấy tối", y: não che khoảng tối khi chớp mắt, trang_thai: ke_hoach}
+  - {so: 4, slug: ban-do-vi-giac, tieu_de: "Bản đồ vị giác trên lưỡi bạn học ở trường là sai", y: mọi vùng lưỡi đều nếm được cả 5 vị — gỡ hiểu lầm, trang_thai: ke_hoach}
+- id: khong-lo
+  ten: Khổng lồ mà vẫn…
+  ly_do: con số lớn + nghịch lý — tàu thép 48,7%, máy bay 400 tấn 44,7%
+  danh_sach_phat: Khổng lồ mà vẫn…
+  tap:
+  - {so: 1, slug: tau-thep-khong-chim, tieu_de: "(đã đăng) Con tàu nặng 200.000 tấn…", trang_thai: da_lam}
+  - {so: 2, slug: may-bay-400-tan, tieu_de: "(đã đăng) Máy bay nặng 400 tấn…", trang_thai: da_lam}
+  - {so: 3, slug: may-nang-tram-con-voi, tieu_de: "Một đám mây nặng bằng hàng trăm con voi mà vẫn lơ lửng", trang_thai: ke_hoach}
+  - {so: 4, slug: thap-eiffel-cao-them, tieu_de: "Tháp Eiffel cao thêm vài xăng-ti-mét mỗi mùa hè", trang_thai: ke_hoach}
+  - {so: 5, slug: internet-duoi-day-bien, tieu_de: "Tin nhắn của bạn chạy qua đáy đại dương", y: cáp quang biển chở gần hết dữ liệu giữa các châu lục, trang_thai: ke_hoach}
+- id: dong-vat-la
+  ten: Động vật kỳ lạ
+  ly_do: sự thật lạ về con vật quen (chưa có số liệu — bạch tuộc là tập thử)
+  danh_sach_phat: Động vật kỳ lạ
+  tap:
+  - {so: 1, slug: bach-tuoc-ba-trai-tim, tieu_de: "Bạch tuộc có 3 trái tim, máu màu xanh 🐙", trang_thai: da_lam}
+  - {so: 2, slug: tim-tom-trong-dau, tieu_de: "Trái tim của con tôm nằm trong đầu nó", trang_thai: ke_hoach}
+  - {so: 3, slug: bo-mot-da-day, tieu_de: "Con bò không có 4 cái dạ dày", y: một dạ dày chia 4 ngăn — gỡ hiểu lầm, trang_thai: ke_hoach}
+luat_giu_nguoi_xem:
+- 'Mở đầu nhận diện loạt trong 1 giây không mất chữ móc: nhãn nhỏ góc trên "Não bạn đang lừa bạn #3" (≥ 48 px, trong vùng an toàn) ở khung 0; không chèn đoạn giới thiệu.'
+- 'Câu kết hứa tập sau, đúng tên tập đã lên kế hoạch: "Tập sau: vì sao bạn không thể tự cù lét chính mình." trước câu kêu gọi theo dõi của kênh. Chỉ hứa tập thật sự sẽ làm.'
+- 'Trả lời bình luận trong video: tập sau mở bằng kết quả bình luận của tập trước khi có đủ bình luận ("Nhiều bạn nghe ra tôi mệt…") — người bình luận có lý do quay lại.'
+- 'Gói đăng có sẵn bình luận ghim (câu hỏi của video + tên tập sau) và tên danh sách phát của loạt.'
+# Chủ dự án duyệt 08/12/2026 12:38 (đề xuất đợt 2): làm lần lượt 1, 3, 4, 5, 7, 8
+duyet_2026_12_08_dot2:
+- {thu_tu: 1, slug: khong-tu-cu-let, tieu_de: "Bạn không thể tự cù lét chính mình", loat: nao-lua, so: 3}
+- {thu_tu: 2, slug: ban-do-vi-giac, tieu_de: "Bản đồ vị giác học ở trường là sai", loat: nao-lua, so: 4}
+- {thu_tu: 3, slug: internet-duoi-day-bien, tieu_de: "Tin nhắn của bạn chạy qua đáy đại dương", loat: khong-lo, so: 4}
+- {thu_tu: 4, slug: tieng-bien-vo-oc, tieu_de: "Tiếng biển trong vỏ ốc là tiếng ồn quanh bạn", loat: quanh-ta, so: 1}
+- {thu_tu: 5, slug: thia-go-coc-ca-phe, tieu_de: "Gõ thìa vào cốc cà phê hoà tan, tiếng kêu cao dần", loat: quanh-ta, so: 2}
+- {thu_tu: 6, slug: mui-mua, tieu_de: "Mũi bạn ngửi ra mùi mưa dù chỉ có một chút xíu", loat: quanh-ta, so: 3}
+bo_dot2: [chop-mat-khong-toi (chủ dự án không chọn), hat-hoi-nhin-nang (không chọn), thap-eiffel (số liệu vênh), ca-map-co-truoc-cay (còn tranh cãi)]

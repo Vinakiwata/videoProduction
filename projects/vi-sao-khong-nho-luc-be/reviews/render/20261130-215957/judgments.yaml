@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 6 khung từ MP4 ở 2 / 15 / 28 / 58 / 73 / 98 s (/tmp/vr_all.png) và so với contact.png của 07 (117 khung mốc): khớp từng khung — phòng em bé + lịch ''hơn 1.000 ngày đầu đời''; bé đạp, dây nối đồ chơi treo ''thí nghiệm đồ chơi treo nôi''; não có hồi hải mã + ảnh lạ có dấu tích; chuột con + mạch ''tế bào mới: ký ức mờ đi''; góc chơi + bong bóng từ cũ (đang chuyển sang thư viện); phòng khách ''Rồi sao nữa?'' + bong bóng lời của bé mới thêm. RND-A06 (PSNR độ sáng ≥ 40 dB ở mọi khung mốc) đạt; RND-A04 đạt sau khi thêm chuyển động S05-03 (lần render đầu đo được đứng hình 4,1 s từ 96,1 s). Chữ hai dòng ngắt đúng storyboard.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3373 khung (112,4 s) = timeline (RND-A05), bitrate trung bình 0,45 Mb/s (hình phẳng, ít chi tiết). Soi vùng cắt cỡ thật 700×500 ở cảnh chi tiết nhất (61 s, kệ thư viện nhiều gáy sách đang trượt, /tmp/vr_crop.png): cạnh gáy sách sắc, không vỡ khối, không nhoè màu ở chỗ hai màu tương phản.'
+  fix: ''

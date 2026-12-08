@@ -1,0 +1,48 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard bản 2 dùng 33 asset ở 58 chỗ (25 khung). assets.yaml đủ 33 mục (animation sync bỏ 9 hình bản cũ, thêm 9 hình mới), hiệu tập hợp mã bằng rỗng: 29 SVG vẽ bằng _src/ve_hinh.py và canh.py (script chỉ ghi hình có trong storyboard, xoá SVG cũ), 4 PNG linh vật chép từ kênh (ngạc nhiên, thắc mắc, vui, logo). 17 asset có chuyển động theo lớp: A-VU-TRU (sao, Ngân Hà), A-VE-TINH-DAY (lấp lánh), A-TEN-LUA (lửa), A-VE-TINH (đèn lõi), A-NHA-KHO-MAY-CHU (đèn + quạt), A-O-KHOA (lắc), A-LUOI-100 (lấp lánh), A-NHA-MAY-DIEN (hơi bốc + tia sét), A-DONG-HO-DIEN (kim quay), A-DAY-NHA (cửa sổ sáng tắt), A-GIOT-NUOC (giọt rơi), A-NGAY-DEM (vệ tinh chạy dọc ranh giới), A-TOA-NHIET (quạt + sóng nhiệt), A-PHICH-NUOC (hơi bốc + mũi tên nhiệt), A-VA-CHAM (vệ tinh quay + cảnh báo), A-KE-HOACH (đồng hồ cát), A-CHAM-SANG (quầng đập).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (33 hình, hai nền nâu và xanh) và ghép thử cả 25 khung bằng hình thật trong dự án theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep.png).
+
+    - Ảnh bìa giữ nguyên bản đã duyệt (không chữ TIN NÓNG).
+
+    - Nhà kho máy chủ giữa trời sao, Khỉ ngạc nhiên góc phải dưới không che.
+
+    - Giấy phép + dấu khít góc; Trái Đất + vành dày + tên lửa bên phải.
+
+    - Ổ khoá vàng dấu hỏi xanh đậm đọc rõ trên nền sao.
+
+    - Khối Starlink trắng lớn; lưới 10 × 10 khối vàng đủ 100, lấp lánh rải đều; ''× 100'' dưới lưới.
+
+    - Nhà máy điện: tháp trắng, nhà xanh viền trắng nổi trên nền xanh đậm (đã sửa bản đầu bị chìm), một cụm trên, hai cụm dưới thẳng hàng.
+
+    - Đồng hồ điện kim vàng không bị tia sét che (tia sét dời ra góc); hai hàng 12 nhà mái cam, dây nối lên.
+
+    - Hai ô toả nhiệt xếp trên–dưới: quạt + dòng nước mang nhiệt ra, chip cam nóng với vòng nhiệt và mũi tên dội vào trong.
+
+    - Phích có quai, hơi bốc ở miệng, lớp chân không chấm mờ, mũi tên nhiệt dội ngược.
+
+    - Tản nhiệt + 4 sân khít bề rộng; quỹ đạo va chạm; ba biển phản đối (ô đúng tỉ lệ 800×300); kế hoạch + đồng hồ cát; dòng thời gian 3 vòng trùng 3 chấm sáng và 3 nhãn năm.
+
+    - Kết: Trái Đất + vành, ''SpaceX'' / ''Amazon'' hai bên, bình luận, Khỉ vui không chồng nhãn; màn kết logo, cảm ơn, THEO DÕI, nhãn AI.
+
+    Mọi chữ, Khỉ và nút nằm trong khung vùng an toàn.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: '30 lượt vào không ghi ease (chủ yếu fade của nhãn); motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, draw ease_in_out, scale_in/slide ease_out, grow ease_out; vòng bob/pulse/shimmer sine_in_out, rotate/flow tuyến tính liền mạch (đúng bản chất quay đều). Các lượt pop/scale_in/slide/drop/grow chính đều ghi ease trong storyboard.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: nhà kho bay vút lên rồi trôi (máy tính lên vũ trụ); con dấu đóng (bật đèn xanh); tên lửa bay, vành vệ tinh bung (một triệu); ổ khoá lắc (bí mật để dành); khối Starlink bật rồi lưới 100 nở và lấp lánh (×100); hai cụm nhà máy điện bật lần lượt, hơi bốc (gấp đôi); kim đồng hồ điện quay tít (đói điện); hàng nhà trồi lên, cửa sổ sáng (100.000 hộ); vệ tinh chạy dọc ranh giới ngày đêm; vệ tinh nhỏ bay vào, lời chào bật; quạt quay và sóng nhiệt dội quanh chip (nhiệt bị kẹt); hơi phích bốc, mũi tên nhiệt nhấp nháy; sân bóng rổ mọc dưới tấm tản nhiệt; vệ tinh quay trên quỹ đạo đan nhau + cảnh báo; chấm sáng nảy ở từng mốc năm; đồng hồ cát; Khỉ phản ứng 3 lần. Không còn khung dài chỉ có chấm nhỏ (bài học từ bản 1).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, không gradient, nét tròn ở quỹ đạo, dòng thời gian, dây điện, mũi tên nhiệt. Bóng đổ nhẹ cho ổ khoá, nhà máy điện, phích, giấy phép, kế hoạch, nút. Hình lặp lại dùng chung hàm: cube() cho khối Starlink và lưới 100; tower() cho tháp làm mát; house() cho 12 ngôi nhà; chip() / hot_chip() cho chip; icon() cho đồng hồ điện; wing() cho cánh pin mọi vệ tinh; sign() cho ba biển phản đối; court() cho bốn sân; qmark() cho dấu hỏi ở ổ khoá và nhiệt kế; một file A-NHA-MAY-DIEN dùng ba lần, A-CHAM-SANG ba lần, A-NHA-KHO-MAY-CHU ở S01-01 và S03-01/02. Chữ trong ảnh bìa đúng font Be Vietnam Pro 800 (ANI-A02 kiểm).'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 29 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất 28% × 1080 = 302 px ≤ 512 px; Khỉ vui ở kết 22% = 238 px; logo màn kết 50% = 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

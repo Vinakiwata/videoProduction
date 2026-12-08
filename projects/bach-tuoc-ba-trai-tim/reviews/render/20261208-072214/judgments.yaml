@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 đều trên 0–50,5 s (/tmp/bt/sheet.png) và so với contact.png của 07: khớp từng khung — khung 0 là bạch tuộc đang bơi, ba tim vàng, chữ móc ''bạch tuộc: 3 tim, máu xanh'' (ảnh bìa động); tim lớn có dấu hỏi ''1 tim ngừng khi bơi?''; hai tim mang + nhãn ''mang'', ''tim mang'' (nhãn đã dời xuống dưới tim cho khỏi che); tim lớn + tám tay; tim người 4 ngăn / ba tim; phun nước; ''tim ngừng, nên thích bò'' + nhịp tim + Khỉ ngạc nhiên; Cu; Fe; hai ống nghiệm + Khỉ đọc sách; biển sâu + nhiệt kế; ''3? 8? 100?'' + Khỉ vui; màn kết logo + Cảm ơn bạn đã xem! + THEO DÕI + nhãn AI. Chữ hai dòng ngắt đúng storyboard. freezedetect −60 dB, d = 2 s trên toàn video: không có đoạn đứng hình nào ≥ 2 s (RND-A04 đạt). Render lại sau khi sửa cát cảnh đáy biển: khung 25 s và 44,5 s (/tmp/bt/f2.png) cát phủ kín bề ngang, đá và rong trôi.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 1514 khung (50,47 s) = timeline (RND-A05), bitrate trung bình 1,29 Mb/s. PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 7,5 s (/tmp/bt/crop.png — hai lá mang trắng, hai tim cam, chấm máu xanh và trắng đang chạy, nhãn ''mang''): mép tròn sắc, chấm chạy không vỡ khối, nền xanh đậm và thân trong suốt phẳng không bậc màu.'
+  fix: ''

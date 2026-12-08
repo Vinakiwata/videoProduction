@@ -1,0 +1,51 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Chặn] Nội dung master đúng bản kịch bản đã duyệt (không thiếu/thừa câu nào)
+#   Đối chiếu phụ đề hoặc bản nhận dạng giọng nói với 01_script/script.yaml. Ghi mọi chênh lệch.
+FIN-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Xem hết một lượt như người xem — không chỗ nào khó hiểu, gây lạc
+#   Ghi mốc thời gian mỗi chỗ phải tua lại mới hiểu.
+FIN-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Giữ chân — không đoạn > 8 giây thiếu thay đổi thị giác hoặc thông tin mới
+#   Ghi các đoạn "chết".
+FIN-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Xem tốt trên điện thoại (chữ đọc được, tiếng rõ qua loa ngoài)
+#   Thu nhỏ khung về chiều rộng 400px để kiểm chữ. Nghe ở mức âm lượng thấp.
+FIN-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Có kế hoạch gắn nhãn nội dung do AI tạo (giọng AI, hình AI)
+#   Căn cứ: Luật Trí tuệ nhân tạo 134/2025/QH15 (hiệu lực 01/3/2026). Nội dung âm thanh, hình ảnh, video do AI tạo hoặc chỉnh sửa
+#   khi đưa ra công chúng phải được đánh dấu hoặc gắn nhãn. Giọng VieNeu-TTS là giọng AI.
+#   ĐẠT khi video có dòng ghi nhận trên hình (ví dụ ở màn kết) hoặc 11_package có nhãn trong mô tả và khai báo khi tải lên.
+#   Nhãn trên hình: kiểm bằng khung cuối trong 10_final/qc/contact.png và mobile.png (cỡ điện thoại vẫn đọc được).
+#   Nhãn trong mô tả và khai báo khi tải lên: kiểm ở cổng package.
+FIN-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Bảng điểm chất lượng tổng ≥ 85/100 theo cảm nhận chuyên môn
+#   Chấm 5 tiêu chí, mỗi tiêu chí 0–20: Nội dung, Hình ảnh, Âm thanh, Nhịp độ, Hoàn thiện. Ghi điểm từng tiêu chí và lý do.
+#   Tổng < 85 là TRƯỢT. Ghi 3 việc nên cải thiện nhất.
+FIN-C06:
+  verdict: ""
+  evidence: ""
+  fix: ""

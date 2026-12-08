@@ -1,0 +1,86 @@
+{
+ "video_sha256": "60c9fd355aa023255e826096ac4e4171dfb31526873b70b4e488e3f4e575c296",
+ "timeline_sha256": "12f3eebe20592af8b5feb045cec0baaa6d207b7bf4ead7a2d9d1323f5a2521f4",
+ "inputs": {
+  "04_voice/segments/S01-01.wav": "070952169701b7575a03c1c3055b615dcfabb7ac5e7f94b7d47ae6da7d2c8ebd",
+  "04_voice/segments/S01-02.wav": "12a4ef4633ebd3638e0bdb7ff598b7b2fcd1c66419e7e1fa287bc1acc00d6600",
+  "04_voice/segments/S02-01.wav": "38498fdadf1918a2604fcab43229e9c61db3478f6ac3b85d4dce4c3a47acbac2",
+  "04_voice/segments/S02-02.wav": "c853648249703b04ea570e1239ec776f1b9b479694634bc317ce7169f714f818",
+  "04_voice/segments/S02-03.wav": "6cad2796e891c0aceb9fa968b96e8680e74187225658eeb276b6e90a233f12ab",
+  "04_voice/segments/S03-01.wav": "f78cbf21fd083e5bbf87d9b9762237d078f5a5cded1fdfad99dd097a869395ea",
+  "04_voice/segments/S03-02.wav": "7916cc2a0f9b886638a5054609449c313024dcdbe04b08896cdb0abcc8efc389",
+  "04_voice/segments/S03-03.wav": "f8154c5f54334a88eed31bb7771aa1e9fefbb99565bfd8fd409168d0383e44b3",
+  "04_voice/segments/S04-01.wav": "cd15ffc4f1de10b46a2eca4894eb803a58156a244012145d4e588d14ce0cedf3",
+  "04_voice/segments/S04-02.wav": "75eb1f6733777aafbb7bad12934514c9d7796b4e65282d0c14a798ba6b287ff6",
+  "04_voice/segments/S04-03.wav": "2b17fe46461440b6bb349d232ce7d1b803858671fedfa781c0000a065235dc42",
+  "@channels/khi-kham-pha/sfx.yaml": "88fb6e825ec8a9fe1ae8a28140c13f12506833ee3445227861a537c7f2c5dd9f"
+ },
+ "channel": "khi-kham-pha",
+ "voice_lufs": -16.6,
+ "sfx": [
+  {
+   "name": "whoosh nhẹ",
+   "recipe": "whoosh",
+   "shot": "S01-01-a",
+   "event": "enter",
+   "frame": 0,
+   "sample": 0,
+   "target_lufs": -31.6,
+   "gain_db": -12.348,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-02-b",
+   "event": "enter",
+   "frame": 95,
+   "sample": 152000,
+   "target_lufs": -28.6,
+   "gain_db": -10.982,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S04-01-a",
+   "event": "enter",
+   "frame": 969,
+   "sample": 1550400,
+   "target_lufs": -24.6,
+   "gain_db": -6.982,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "click",
+   "recipe": "click",
+   "shot": "S04-03-a",
+   "event": "enter",
+   "frame": 1173,
+   "sample": 1876800,
+   "target_lufs": -30.6,
+   "gain_db": -11.71,
+   "ducked": true,
+   "truncated": false
+  }
+ ],
+ "loudnorm": {
+  "target_i": -14.0,
+  "target_tp": -1.5,
+  "input_i": -13.66,
+  "input_tp": -1.5,
+  "output_i": -13.94,
+  "output_tp": -1.84,
+  "normalization_type": "linear"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "channels": 2
+ },
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+}

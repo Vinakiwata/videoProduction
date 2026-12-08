@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 20 SVG thật + 5 PNG linh vật (/tmp/sx_ghep_big.png, cắt từng hàng) đủ 22 khung, mỗi khung một điểm nhìn chính: ảnh bìa góc nhìn có hai bóng mũi mờ và vòng khoanh; góc nhìn căn phòng có vòng dấu hỏi chỗ mũi; bạn nhỏ nhắm một mắt (2 khung, khung sau chừa thời gian làm theo); góc nhìn mắt phải có khối mũi nhoè góc dưới trái + Khỉ ngạc nhiên; mũi chuyển sang góc dưới phải; tầm nhìn hình quạt có lát cam bị che; hai mắt nhìn từ trên với hai quạt; vùng bị che của từng mắt tô cam/trắng; hai khung nhìn chập thành một, mũi trong suốt; mặt nghiêng với vạch nhìn rõ; mũi nhoè ở rìa; cảnh trượt mà mũi đứng yên; bộ não đoán trước và quả bóng có dấu chấm than; bạn nhỏ đeo kính gọng mờ dần; quả bóng bay qua phòng; mũi mờ dần để lộ căn phòng; mặt cắt mắt có mạch máu; hai bóng mũi mờ khi chú ý; Khỉ thích lắm; bình luận + Khỉ vui; màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: khối mũi xuất hiện đúng phía khi nhắm từng mắt (mắt phải mở thấy mũi bên trái) và có hình nêm nhoè ở góc dưới phía trong như Live Science mô tả (SRC2); lát cam khoảng 22/170 độ ≈ 13% tầm nhìn một mắt, khớp 10–15% của bài tổng quan (SRC1); vùng bị che của mắt này nằm trong tầm nhìn mắt kia, ghép lại thì mũi trong suốt (SRC1, SRC3); mũi nằm gần hơn khoảng nhìn rõ (SRC3); não đoán trước, chú ý điều bất ngờ (SRC2); gọng kính (SRC3); lấp như điểm mù và mạch máu trước lớp tế bào bắt sáng (SRC2). Sơ đồ hai mắt dùng hình học thật: vùng che là giữa hai tia từ mắt qua chóp và sườn mũi.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '7 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào góc nhìn (S01-01); pop Khỉ ngạc nhiên khi thấy mũi (S02-01); pop Khỉ thích lắm (S06-02); pop Khỉ vui (S06-03); click nút THEO DÕI (S06-04); không có tiếng trong 1,5 s chừa cho người xem nhắm mắt. DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; góc nhìn căn phòng và bạn nhỏ bằng màu cảnh; khối mũi dựng bằng dải chuyển màu (bài học video trước: không dùng bộ lọc nhoè); bạn nhỏ vẽ bằng figure() với nét mặt ''wink'' mới (nhắm mắt trái) và gọng kính đặt đúng toạ độ mắt; sơ đồ dùng màu nhận diện ≤ 4 màu mỗi hình trên nền xanh đậm; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S02-01, thích lắm S06-02, vui S06-03) + ảnh bìa + logo cảnh kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, số: ''mũi đang trong tầm mắt'', ''nhắm một mắt'', ''khối mờ đó là mũi'', ''đổi mắt: mũi đổi bên'', ''mũi che 10 đến 15% tầm nhìn mỗi mắt'', ''1. mỗi mắt một chỗ'', ''mắt trái''/''mắt phải'', ''mắt này bị che, mắt kia thấy'', ''ghép lại: mũi trong suốt'', ''2. quá gần để nhìn rõ'', ''nhìn rõ từ đây'', ''nhoè ở rìa: không giống vật'', ''3. luôn y nguyên'', ''não đoán trước, chú ý điều lạ'', ''dễ đoán: bị gạt đi'', ''chú ý cho thế giới ngoài kia'', ''lấp bằng cảnh xung quanh'', ''giấu cả mạch máu trong mắt'', ''mạch máu'', ''chú ý là thấy'', ''xin lỗi nhé!'', ''não còn giấu gì nữa?'', ''Cảm ơn bạn đã xem!''. Không dấu ''~'', không ký tự ''→''; ≤ 7 từ mỗi dòng; chữ hai dòng ngắt cố định; DSN-A07 đạt với ước tính.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (20 SVG + 5 PNG) và ghép đúng ô: các góc nhìn dùng chung một hàm room() nên căn phòng giữ nguyên qua mọi khung, chỉ đổi khối mũi; vòng dấu hỏi trùng chỗ mũi; lớp phủ vùng che trùng ô và toạ độ sơ đồ hai mắt (sửa sau ghép thử: vùng che mắt phải ban đầu tràn đè lên mắt trái, đã đổi tia qua sườn mũi); nhãn ''mắt trái''/''mắt phải'' tính từ toạ độ mắt (mp()). Chuyển động theo công thức bộ dựng: căn phòng nhún nhẹ, mũi phập phồng mờ, cảnh trượt qua lại khi mũi đứng yên, mũi mờ hẳn rồi hiện lại, quả bóng bay, gọng kính mờ dần, vùng che nhấp nháy lệch nhịp, hai khung nhìn nhích lại, bóng mũi ghép mờ, mạch máu mờ dần, chấm ánh sáng chạy, dấu chấm than loé, Khỉ và bong bóng.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: căn phòng, bạn nhỏ, kính, sơ đồ mắt và não vẽ chung chung không chữ, không logo; không dùng ảnh từ các bài báo; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 79,5 s (4,51 âm tiết/giây), 22 khung, không khung nào quá 6 s: dài nhất S03-02 5,1 s (vùng che nhấp nháy lệch nhịp, chữ vào giữa câu), S05-02 4,9 s (quả bóng bay, dấu chấm than loé), S02-03 4,7 s (lát cam nhấp nháy). Cứ 2–4 giây có thay đổi có nghĩa; khoảng lặng 1,5 s cho người xem nhắm mắt vẫn có bạn nhỏ nhún.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một căn phòng duy nhất cho mọi góc nhìn (S01-01, S02-01/02, S04-02, S05-01, S05-04, S05-05, S06-01→S06-03) — người xem luôn ''đứng'' ở cùng chỗ, chỉ khối mũi đổi; sơ đồ hai mắt S03-01 → S03-02 cắt liền thêm vùng che; bạn nhỏ nhắm mắt S01-02 → S01-03 cắt liền. Chuyển cảnh: cut trong cùng cảnh, crossfade khi đổi ý.'
+  fix: ''

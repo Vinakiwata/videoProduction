@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 26 SVG thật + 5 PNG linh vật (/tmp/sx_ghep.png, _src/ve_hinh.py + canh.py) từng khung (27 khung), mỗi khung một điểm nhìn chính: ảnh bìa bạn nhỏ sốc khi nghe điện thoại; phòng ngủ bạn nhỏ giơ điện thoại có gợn sóng âm; sóng nhọn mảnh (cao, mỏng); phòng thu có micro và đèn ON AIR; điện thoại có dấu tích; mặt cắt đầu với hai con đường; đường không khí; đường xương; cột âm có phần trầm cộng thêm; cột âm micro mất phần trầm; núm vặn BASS + loa; nhóm bạn trò chuyện; bạn nhỏ bịt tai có vòng rung; thùng phuy quanh đầu; thanh dB tăng; tai giữa phóng to có cơ tí hon + Khỉ ngạc nhiên; thanh dB giảm; hai thẻ giọng + tia chớp; bạn đeo tai nghe chấm giọng; giọng của chính họ được tô cam có dấu hỏi; biểu đồ tự chấm cao hơn + Khỉ thích lắm; băng ghi âm và sóng giọng; đoạn rung được khoanh kính lúp; bạn nhỏ mỉm cười có tim; nhóm bạn; bình luận + Khỉ vui; màn kết. Không khung nào rối hay trùng nhau liền kề (khung cùng cảnh liền nhau luôn thêm lớp mới).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: hai con đường không khí và qua xương sọ tới tai trong (Scientific American SRC1, Popular Science SRC2/SRC3); cột âm cộng thêm phần trầm ở bên trầm, micro mất đúng phần đó (Wikipedia Bone conduction SRC4, WHYY SRC5); bịt tai thấy ồm, thanh dB tăng (ÉTS SRC6, BBC Science Focus 20 dB SRC7); cơ tí hon gắn vào xương bàn đạp trong tai giữa (Wikipedia Stapedius SRC8), thanh dB giảm khoảng 20 dB (Acoustic reflex SRC9); thí nghiệm chấm giọng có cài giọng chính họ, tự chấm cao hơn người khác chấm (Hughes & Harrison SRC10, SRC11); bản ghi lộ sự hồi hộp (Holzman & Rousey qua SRC13). Phòng thu chỉ có micro và đèn ON AIR, không vẽ chân dung người dẫn chương trình. Sơ đồ giải phẫu là minh hoạ giản lược, không đúng tỉ lệ.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '10 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào cảnh phòng ngủ (S01-01); pop chữ ''hai con đường'' (S02-01); click núm vặn (S02-06); pop chữ ''thử: bịt tai rồi nói'' (S03-01); click tai giữa phóng to (S03-04); pop Khỉ thích lắm (S04-03); pop đoạn sóng rung (S04-04-b); pop Khỉ vui (S05-02); click nút THEO DÕI (S05-03). DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; người chỉ vẽ trong cảnh (bạn nhỏ ở phòng ngủ, nhóm ba bạn ở công viên, bạn đeo tai nghe) bằng figure() đẹp đã chỉnh (mắt có đốm sáng, má hồng, tóc có kiểu, viền da), thêm tư thế giơ điện thoại và bịt hai tai; 7 cảnh màu tự nhiên trong scene_colors; sơ đồ, lớp phủ, chữ, nút dùng màu nhận diện ≤ 4 màu mỗi hình; mọi chữ trên tấm nền xanh đậm; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S03-04, thích lắm S04-03, vui S05-02) + ảnh bìa + logo cảnh kết (DSN-A11 ĐẠT).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, số: ''đây là giọng mình sao?'', ''cao hơn, mỏng hơn'', ''cả người dẫn phát thanh cũng sốc'', ''điện thoại không ghi sai'', ''hai con đường'', ''1. qua không khí'', ''2. qua xương sọ'', ''xương cộng thêm âm trầm'', ''micro: mất phần trầm'', ''như vặn nhỏ nút bass'', ''BASS'', ''trầm''/''cao'', ''người khác nghe như micro'', ''thử: bịt tai rồi nói'', ''ồm như trong thùng phuy'', ''to lên tới 20 dB'', ''cơ nhỏ nhất cơ thể'', ''giọng mình nhỏ đi khoảng 20 dB'', ''vì bất ngờ'', ''trong đầu''/''ghi âm'', ''80 người chấm giọng'', ''có cả giọng của họ'', ''tự chấm hay hơn'', ''người khác''/''tự chấm'', ''từ năm 1966'', ''lộ cả sự hồi hộp'', ''chỉ chưa quen'', ''giọng bạn bè vẫn nghe'', ''bạn đã giật mình chưa?'', ''Cảm ơn bạn đã xem!''. Không chép cả câu; ≤ 7 từ mỗi dòng; chữ hai dòng có ngắt dòng cố định; DSN-A07 đạt với ước tính (S01-02 đã kéo dài câu để chữ kịp đọc).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (26 SVG + 5 PNG) và ghép đúng ô (/tmp/sx_ghep.png): sóng mảnh, thùng phuy, vòng rung dùng chung toạ độ bạn nhỏ (KID_X/KID_TOP/KID_S, tâm đầu và điện thoại tính sẵn trong canh.py) nên thùng bao đúng đầu, sóng bật ra đúng điện thoại; đường không khí và đường xương dùng chung viewBox 600×700 với mặt cắt đầu nên đi đúng từ miệng tới tai, từ dây thanh tới ốc tai; giọng cài lén tô đúng một hàng trên màn hình; nhãn ''trầm''/''cao'' nằm dưới đáy cột, ''BASS'' dưới núm; Khỉ thích lắm đặt trên cột thấp bên trái, không che ngôi sao. Chuyển động theo công thức bộ dựng: gợn sóng chạy dọc đường từ điện thoại, micro, miệng; vòng rung, phần trầm, phần mất nhấp nháy; mũi tên dB nhấp nhô; núm vặn quay; sóng giọng trôi ngang; cuộn băng quay; nốt nhạc, tim dập dềnh.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: điện thoại, micro, tai nghe, máy tính, núm vặn giản lược không hãng; bạn nhỏ hoạt hình chung chung; không chân dung người dẫn chương trình thật; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 101,1 s (4,5 âm tiết/giây), không khung nào dài quá 6 s mà không đổi: dài nhất S01-03 5,8 s (chữ vào 0,1, đèn ON AIR nhấp nháy, gợn sóng chạy ra từ micro liên tục); S02-02 đến S03-05 4,3–4,9 s (lớp phủ vào 0,3–0,35, gợn sóng chạy, mũi tên nhấp nhô); S04-02 và S04-04 dài được tách hai khung (0,55 và 0,45). Cứ 2–4 giây có thay đổi có nghĩa.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: phòng ngủ cùng bố cục, cùng bạn nhỏ ở S01-01–S01-02, S03-01–S03-02, S04-05, S05-02 (mở đầu sốc → bịt tai → mỉm cười, vòng cảm xúc khép lại); mặt cắt đầu cùng toạ độ S02-01–S02-03; cột âm cùng trục S02-04 → S02-05 (cùng 8 cột, cùng nhãn); thanh dB cùng hình S03-03 → S03-05 (tăng rồi giảm); nhóm bạn S02-07 và S05-01; băng ghi âm S04-04-a → S04-04-b. Chuyển cảnh: cut trong cùng cảnh, crossfade khi đổi ý.'
+  fix: ''

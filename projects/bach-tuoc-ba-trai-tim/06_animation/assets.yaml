@@ -1,0 +1,431 @@
+assets:
+- id: A-BIEN
+  file: assets/A-BIEN.svg
+  kind: scene
+  description: 'Biển nông nhìn ngang: nước xanh nhạt dần xuống sâu có vệt nắng chéo, đáy cát vàng, hai tảng đá xám, rong biển xanh đung đưa; bạch tuộc hoạt hình màu cam có đốm nâu, mắt to, tám tay cuộn ra ngoài có giác hút vàng nhạt, nhún lên xuống; bong bóng nổi lên'
+  layers:
+  - bg
+  - weed
+  - octo
+  - bub
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: octo
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 2.4
+  - layer: weed
+    recipe: bob
+    amp: 0
+    ax: 8
+    period_s: 3.0
+  - layer: bub
+    recipe: rise
+    dx: 0
+    dy: -960
+    period_s: 8.0
+- id: A-DAY-BIEN
+  file: assets/A-DAY-BIEN.svg
+  kind: scene
+  description: 'Đáy biển cát: đá và rong trôi sang trái (bạch tuộc đang bò), bạch tuộc cam thân thấp, các tay xoè sát đáy, nhún và lắc nhẹ theo nhịp bò; bong bóng nổi'
+  layers:
+  - bg
+  - ground
+  - octo
+  - bub
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ground
+    recipe: rise
+    dx: -630
+    dy: 0
+    period_s: 9.0
+  - layer: octo
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 1.2
+  - layer: bub
+    recipe: rise
+    dx: 0
+    dy: -960
+    period_s: 9.0
+- id: A-BIEN-SAU
+  file: assets/A-BIEN-SAU.svg
+  kind: scene
+  description: 'Biển sâu lạnh: nước xanh thẫm gần đen, đáy đá xám sẫm, tuyết biển (chấm trắng) rơi chậm; bạch tuộc cam bơi lơ lửng nhún chậm'
+  layers:
+  - bg
+  - octo
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: octo
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 3.2
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 960
+    period_s: 12.0
+- id: A-BA-TIM
+  file: assets/A-BA-TIM.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-BIEN: ba trái tim vàng viền xanh đậm trên thân bạch tuộc — một tim lớn ở giữa, hai tim nhỏ hai bên — đập nảy; vòng nét đứt trắng nhấp nháy quanh tim lớn'
+  layers:
+  - glow
+  - hearts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hearts
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.8
+  - layer: glow
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-TIM-HOI
+  file: assets/A-TIM-HOI.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-BIEN: hai tim nhỏ vàng vẫn đập; tim lớn ở giữa chuyển trắng mờ có dấu hỏi xanh đậm, mờ tỏ (tim ngừng?)'
+  layers:
+  - small
+  - big
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: small
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.8
+  - layer: big
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 1.2
+- id: A-HAI-TIM
+  file: assets/A-HAI-TIM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thân bạch tuộc trong suốt viền trắng; hai lá mang trắng dạng lông chim hai bên, rung nhẹ; hai tim mang cam dưới mang đập nảy; chấm trắng (máu thiếu ô xy, gần như không màu) chạy từ dưới qua tim lên mang, chấm xanh dương (máu đã có ô xy) chạy ra khỏi mang vào giữa thân'
+  layers:
+  - gills
+  - hearts
+  - vein
+  - art
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hearts
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.7
+  - layer: gills
+    recipe: bob
+    amp: 0
+    ax: 6
+    period_s: 1.6
+  - layer: vein
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.6
+    shape: dot
+    r: 12
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: art
+    recipe: along
+    path: flow
+    spacing: 50
+    period_s: 0.5
+    shape: dot
+    r: 14
+    fade: 0.2
+    opacity: 1
+    color: '#0078E0'
+- id: A-TIM-LON
+  file: assets/A-TIM-LON.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thân bạch tuộc trong suốt có hai mắt, tim lớn vàng ở giữa đập mạnh; tám tay trắng mờ toả xuống cuộn đầu; chấm xanh dương chạy từ thân ra đầu từng tay'
+  layers:
+  - heart
+  - blood
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 0.6
+  - layer: blood
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.5
+    shape: dot
+    r: 12
+    fade: 0.2
+    opacity: 1
+    color: '#0078E0'
+- id: A-SO-SANH-TIM
+  file: assets/A-SO-SANH-TIM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700), chia trên–dưới bằng nét đứt: trên là trái tim người màu cam có chữ thập trắng chia bốn ngăn; dưới là ba trái tim vàng (lớn giữa, nhỏ hai bên) đập lệch nhịp; nhãn là chữ thật đặt ngoài hình'
+  layers:
+  - human
+  - h1
+  - h2
+  - h3
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: human
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+  - layer: h1
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.7
+  - layer: h2
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.9
+  - layer: h3
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+- id: A-PHUN-NUOC
+  file: assets/A-PHUN-NUOC.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bạch tuộc cam thân dài, tay khép kéo về sau, vọt lên (nhún mạnh); ba vệt nước trắng nét đứt phun xuống chạy liên tục; bốn mũi tên vàng ép vào thân từ hai bên (áp lực) đẩy qua lại'
+  layers:
+  - octo
+  - jet
+  - press
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: octo
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.9
+  - layer: jet
+    recipe: dashflow
+    speed: 160
+  - layer: press
+    recipe: bob
+    amp: 0
+    ax: 12
+    period_s: 0.6
+- id: A-NHIP-TIM
+  file: assets/A-NHIP-TIM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đường nhịp tim trắng: hai nhịp, một đoạn phẳng dài ở giữa (vùng sáng mờ), rồi một nhịp; chấm vàng chạy dọc đường; trái tim vàng phía trên nhún; nhãn ''ngừng'' là chữ thật đặt ngoài hình'
+  layers:
+  - heart
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+  - layer: dot
+    recipe: along
+    path: flow
+    spacing: 2000
+    period_s: 3.0
+    shape: dot
+    r: 18
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-GIOT-DONG
+  file: assets/A-GIOT-DONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): giọt máu lớn màu xanh dương viền trắng có vệt bóng, nhún; bong bóng trắng nhấp nháy quanh; ký hiệu ''Cu'' là chữ thật đặt lên giọt'
+  layers:
+  - drop
+  - bub
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drop
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: bub
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.0
+- id: A-HONG-CAU
+  file: assets/A-HONG-CAU.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hồng cầu dạng đĩa lõm màu cam (giữa sẫm hơn) nhún; bốn cặp hạt ô xy trắng lắc quanh; ký hiệu ''Fe'' là chữ thật đặt lên hồng cầu'
+  layers:
+  - cell
+  - o2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cell
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: o2
+    recipe: bob
+    amp: 0
+    ax: 10
+    period_s: 1.2
+- id: A-ONG-NGHIEM
+  file: assets/A-ONG-NGHIEM.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai ống nghiệm trên giá vàng: trái đầy máu xanh dương có bong bóng ô xy trắng nổi lên trong lòng ống, phải gần như trong suốt; giá nhún nhẹ; nhãn là chữ thật đặt ngoài hình'
+  layers:
+  - tubes
+  - bub
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tubes
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.8
+  - layer: bub
+    recipe: rise
+    dx: 0
+    dy: -700
+    period_s: 4.0
+- id: A-NHIET-KE
+  file: assets/A-NHIET-KE.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-BIEN-SAU: nhiệt kế trắng ở góc phải trên, cột xanh dương thấp (lạnh), nhún nhẹ'
+  layers:
+  - thermo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: thermo
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn, trái tim cam ở góc nhấp nháy; chữ '3? 8? 100?' là phần tử chữ thật đặt lên bong bóng
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — tim lớn ngừng đập khi bơi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — giải thích chất chứa đồng
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận một con số
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
