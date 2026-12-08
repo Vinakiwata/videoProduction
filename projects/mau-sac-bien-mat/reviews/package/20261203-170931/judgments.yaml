@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/ms_th.png): ''NHÌN 20 GIÂY,'' trắng và ''MÀU BIẾN MẤT?'' vàng trên dải xanh đậm viền vàng vẫn đọc được, nằm trong vùng an toàn; hình chia đôi nửa màu nửa xám với chấm nhìn giữa, Khỉ thắc mắc và logo — hiểu ngay chủ đề. Không ảnh thật.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Nhìn chằm chằm 20 giây, màu sắc sẽ biến mất? Thử ngay!' dài 54 ký tự (≤ 70), giữ đúng câu chủ dự án đặt, thêm dấu hỏi và lời mời thử; trùng câu trên ảnh bìa; video thực hiện đúng (phép thử 20 giây có đếm giờ) và nói trung thực rằng không phải ai cũng thấy màu mất hết — không hứa quá điều video có.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.862 ký tự cả tiêu đề, nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự các ý: phép thử 20 giây, màn xám và mẹo cầm gần, Troxler 1804, thôi báo thứ không đổi (mẩu giấy), mắt rung nhẹ, rìa + mảng mờ nhạt, não lấp bằng màu xung quanh, thí nghiệm hình đứng yên, chớp mắt màu quay lại → câu hỏi bình luận → lời kêu gọi giống trong video. 7 nguồn đủ tên và đường dẫn; tác giả SRC6 đã đối chiếu trên PMC và sửa đúng ''Anstis & Greenlee (2014), i-Perception''. Chú thích TikTok/Reels ngắn, một emoji, gợi ý thử và kể số giây; nguồn rút gọn không trùng tên (Wikipedia gộp một lần). Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts. Không lỗi chính tả, không câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về thị giác; điện thoại vẽ chung chung không hãng; không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn; hình thử tĩnh, không nhấp nháy.'
+  fix: ''

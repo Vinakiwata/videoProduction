@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 12 SVG thật + 4 PNG linh vật (/tmp/sx_ghep.png) đủ 15 khung, mỗi khung một điểm nhìn chính: bạn nhỏ đứng sát thước đo, vạch vàng trên đầu (móc); buổi tối đỉnh đầu dưới vạch; cột sống hiện mờ trên lưng; đĩa bị ép; hai cột sống sáng/tối; bạn nhỏ ngủ; đĩa phồng lại; cột giờ đầu; đo cùng giờ cạnh đồng hồ; câu hỏi bình luận; thìa và đũa; logo kết. Khỉ và bong bóng không che mặt bạn nhỏ.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: sáng/tối chênh trên thước đo (SRC1, SRC2); đĩa đệm giữa các đốt sống (SRC2, SRC3); sức nặng ép nước ra khỏi đĩa (SRC4, SRC5); cột sống tối thấp hơn sáng (SRC2, SRC1); ngủ thì đĩa hút nước phồng lại (SRC5, SRC1); cột giờ đầu cao hơn phần còn lại — 54% (SRC1); đo cùng giờ (SRC6).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S01-02-b; pop Khỉ vui S04-01-a; click nút THEO DÕI. Không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; bạn nhỏ đứng vẽ mới theo kiểu chủ dự án duyệt 08/12 (tay áo, cẳng tay đầy đặn, bàn tay nhỏ không kẻ vạch), đầu dùng chung head() của kênh; cột sống sơ đồ đơn giản (đốt trắng, đĩa vàng) không giống X-quang thật; sơ đồ 4 màu kênh trên nền xanh đậm; cảnh dùng scene_colors.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá: câu móc ''sáng cao hơn tối'' trùng tựa đề, ''tối: hụt gần 2 cm'', ''thủ phạm: đĩa đệm'', ''sức nặng ép nước ra'', ''cộng lại: cả xăng ti mét'', ''ngủ: đĩa đệm phồng lại'', ''giờ đầu: hụt hơn một nửa'', ''đo cùng một giờ'', ''tối nay đo, sáng mai đo'', ''… mm?'', ''tập sau: thìa lạnh hơn đũa?''; nhãn loạt ''Bí mật cơ thể #2'' ở khung 0; nhãn AI ở màn kết.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (12 SVG bằng _src/canh.py và ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: bạn nhỏ thở bob 3 s, chữ z nhấp nháy, mũi tên ép nhún, giọt nước lắc, cột nhún; vào bằng ease_out/back_out, không tuyến tính.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: bạn nhỏ hoạt hình của kênh, phòng ngủ, thước đo, sơ đồ cột sống, thìa và đũa, nút THEO DÕI tự thiết kế; linh vật của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo giọng thật (4,57 âm tiết/giây, tổng 36,1 s), 15 khung, không khung nào quá 5 s; khoảng 9,6 giây đầu đổi hình mỗi 1,3–1,8 s và luôn ở cảnh phòng có bạn nhỏ; sau đó xen kẽ sơ đồ và cảnh thật (không quá 2 sơ đồ liền nhau). DSN-A07 SẠCH với tốc độ đọc thật.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một phòng, một thước đo, cùng chỗ đứng sáng ↔ tối (cắt cứng); cột sống hiện trên lưng cùng tư thế; crossfade khi sang sơ đồ; trên xuống dưới (sức nặng ép xuống, đỉnh cột hạ xuống).'
+  fix: ''

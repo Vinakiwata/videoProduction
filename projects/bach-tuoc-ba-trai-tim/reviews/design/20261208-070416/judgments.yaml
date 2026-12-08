@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 16 SVG thật + 4 PNG linh vật (/tmp/sx_ghep.png) đủ 13 khung, mỗi khung một điểm nhìn chính: khung móc bạch tuộc cam đang bơi (nhún, rong lắc, bong bóng) + ba tim vàng đập + chữ ''bạch tuộc: 3 trái tim, máu màu xanh''; cùng cảnh, tim lớn hoá trắng mờ có dấu hỏi; thân có hai mang và hai tim mang; tim lớn và tám tay; tim người 4 ngăn / 3 tim; bạch tuộc phun nước có mũi tên ép; bạch tuộc bò dưới đường nhịp tim phẳng; giọt máu xanh ''Cu''; hồng cầu ''Fe''; hai ống nghiệm xanh / gần trong suốt; biển sâu lạnh có nhiệt kế; bong bóng ''3? 8? 100?''; màn kết. Không khung rối, chữ không đè hình chính.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: hai tim mang đặt cạnh mang, chấm trắng (máu thiếu ô xy, gần như không màu) vào mang, chấm xanh ra khỏi mang (SRC1, SRC4); tim lớn ở giữa bơm ra tám tay (SRC1); tim người bốn ngăn (SRC1, SRC7); phun nước + mũi tên ép = áp lực tăng (SRC3); nhịp tim phẳng ''một lúc'' rồi đập lại, không vẽ ngừng hẳn (SRC1, SRC2); Cu cho đồng, Fe cho sắt trong hồng cầu (SRC4, SRC5); ống có ô xy xanh, thiếu ô xy gần trong suốt (SRC4, SRC5); biển sâu lạnh (SRC6). Hồng cầu vẽ màu cam vì bảng màu kênh không có đỏ; chữ ''máu đỏ'' nói rõ.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '6 SFX, mỗi cái gắn một hành động: whoosh khung móc (S01-01, cùng lúc lời vào); pop khi sơ đồ hai tim mang bật ra (S02-01, ~4,9 s); whoosh khi bạch tuộc phun nước (S03-01); pop Khỉ ngạc nhiên (S03-02); pop Khỉ vui ở lời mời bình luận (S05-01); click nút THEO DÕI (S05-02). Có tiếng động ở đoạn 5–30 s (bài học video trước). DSN-A09 ≤ 5 mỗi 10 giây đạt.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; bạch tuộc dùng chung hàm octopus() cho cả ba cảnh (bơi, bò, biển sâu) và tim dùng chung hàm heart() ở mọi sơ đồ; cảnh màu tự nhiên trong scene_palette; sơ đồ ≤ 4 màu nhận diện trên nền xanh đậm; không bộ lọc nhoè; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn, ký hiệu: ''bạch tuộc: 3 trái tim, máu màu xanh'', ''1 tim ngừng khi bơi?'', ''2 tim mang: lấy ô xy'' + ''mang''/''tim mang'', ''tim lớn: bơm khắp cơ thể'', ''chia việc cho 3 tim'' + ''người: 4 ngăn''/''bạch tuộc: 3 tim'', ''phun nước: áp lực tăng'', ''tim ngừng, nên thích bò'', ''đồng'' + ''Cu'', ''người: sắt, máu đỏ'' + ''Fe'', ''chất chứa đồng'' + ''có ô xy''/''thiếu ô xy'', ''hợp biển lạnh, ít ô xy'', ''bạn muốn mấy trái tim?'' + ''3? 8? 100?'', ''Cảm ơn bạn đã xem!''. Không chép cả câu lời đọc; không dùng ký tự ngoài font (không ''→'').'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (16 SVG bằng _src/canh.py và ve_hinh.py + 4 PNG) và ghép đúng ô; ba tim lớp phủ tính theo toạ độ thân bạch tuộc trong cảnh A-BIEN (OX, OY dùng chung); chuyển động: bob (bạch tuộc, tim, sơ đồ — 10–16 px), rise (bong bóng, đá và rong trôi khi bò, bong bóng ống nghiệm cắt trong lòng ống), fall (tuyết biển), along (chấm máu qua mang và ra tám tay, chấm chạy trên đường nhịp tim), dashflow (tia nước), twinkle (vòng sáng, dấu hỏi). Mỗi sơ đồ có lớp chuyển động lớn.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: bạch tuộc hoạt hình tự vẽ, không ảnh thật; không logo thuỷ cung hay nhãn hàng; nút THEO DÕI tự thiết kế; Khỉ là linh vật của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 42,9 s (4,72 âm tiết/giây đo trên giọng thật), 13 khung, không khung nào quá 5 s: dài nhất S04-03-a 4,7 s (bong bóng nổi trong ống, nhãn bật ở 30% và 50%, Khỉ bật ở 20%); ngắn nhất S04-01-a 1,4 s (''Còn máu xanh là nhờ đồng.'' — một ý, một hình). Khung móc: lời vào từ 0 s, khung 0 đã đầy chuyển động (bạch tuộc nhún, rong lắc, bong bóng nổi, tim đập) và có thay đổi lớn ở 2,2 s (tim lớn hoá dấu hỏi).'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một bạch tuộc xuyên suốt — bơi ở móc, bò ở ''thích bò'' và lời mời bình luận, lơ lửng ở biển sâu; hai khung đầu cùng cảnh, chỉ đổi lớp tim (cắt cứng); hình trái tim giống nhau ở mọi sơ đồ; dòng chảy từ trên xuống (thân → tay, mang → tim); so sánh xếp trên–dưới (người / bạch tuộc), trái–phải (có / thiếu ô xy). Chuyển cảnh: cut trong cùng cảnh, crossfade khi đổi ý.'
+  fix: ''

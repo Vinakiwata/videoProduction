@@ -1,0 +1,528 @@
+assets:
+- id: A-PHO-MUA-SAM
+  file: assets/A-PHO-MUA-SAM.svg
+  kind: scene
+  description: 'Phố mua sắm hiện đại ban ngày khung dọc nhìn thẳng: trời xanh có mây trắng trôi chậm; dãy cửa hàng 2–3 tầng nhiều màu (kem, cát, cam đất) ở 30–64 %, mỗi cửa hàng có mái hiên sọc, cửa kính lớn, biển treo hình nhãn phần trăm và dây cờ đuôi nheo nhiều màu (lớp riêng, lay nhẹ) — KHÔNG tên cửa hàng, không chữ; vỉa hè lát gạch sáng, cây xanh trong chậu, mặt đường xám dưới cùng'
+  layers:
+  - sky
+  - clouds
+  - shops
+  - bunting
+  - sidewalk
+  - road
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 1
+    ax: 6
+    period_s: 6
+  - layer: bunting
+    recipe: bob
+    amp: 3
+    period_s: 1.8
+- id: A-PHO-1960
+  file: assets/A-PHO-1960.svg
+  kind: scene
+  description: 'Trung tâm thành phố Mỹ những năm 1960 khung dọc: trời xanh nhạt; nhà gạch nâu cao 5–8 tầng có cửa sổ ô vuông, bảng hiệu trống, cột đèn đường kiểu cổ; ngã tư rộng với vạch qua đường trắng ở 62–74 %, đèn giao thông treo phía trên có đèn đỏ nhấp nháy (lớp riêng); vỉa hè xám hai bên'
+  layers:
+  - sky
+  - clouds
+  - far
+  - towers
+  - lamps
+  - signal
+  - redlight
+  - street
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 1
+    ax: 6
+    period_s: 7
+  - layer: redlight
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 1.0
+- id: A-LICH-DEN
+  file: assets/A-LICH-DEN.svg
+  kind: illustration
+  description: 'Tờ lịch bàn lớn: khung trên có hai khoen trắng, trang lịch màu ĐEN đặc với viền trắng mảnh, góc dưới phải hơi quăn lên; không chữ trong hình (chữ đặt bằng phần tử chữ)'
+  layers:
+  - page
+  - binding
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TUI-MUA-SAM
+  file: assets/A-TUI-MUA-SAM.svg
+  kind: illustration
+  description: Ba túi mua sắm giấy (vàng, cam, xanh dương) có quai dây, đứng chồng lên nhau hơi lệch, mỗi túi có nhãn phần trăm vẽ bằng hình (dấu % là hai chấm tròn và gạch chéo) — không chữ, không logo
+  layers:
+  - bags
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NHAN-GIAM
+  file: assets/A-NHAN-GIAM.svg
+  kind: icon
+  description: Nhãn giá lớn hình thẻ treo có lỗ xỏ dây, màu đỏ mực, dấu % trắng to ở giữa vẽ bằng hình; đung đưa nhẹ
+  layers:
+  - tag
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MAY-DEN
+  file: assets/A-MAY-DEN.svg
+  kind: illustration
+  description: Đám mây giông xám đen lớn, bụng mây đậm hơn, vài vệt mưa xiên trắng mảnh rơi phía dưới
+  layers:
+  - rain
+  - cloud
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rain
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+- id: A-SO-SACH
+  file: assets/A-SO-SACH.svg
+  kind: illustration
+  description: 'Cuốn sổ kế toán to mở ra nhìn từ trên: hai trang giấy trắng ngà có kẻ dòng xanh nhạt, gáy nâu ở giữa, bìa nâu gỗ lộ quanh mép; trang trái đầu cột có vạch đỏ, trang phải đầu cột có vạch đen; các dòng còn trống'
+  layers:
+  - cover
+  - pages
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MUC-DO
+  file: assets/A-MUC-DO.svg
+  kind: diagram
+  description: Các dòng số viết tay bằng mực đỏ trên trang trái của A-SO-SACH (vẽ bằng nét gạch số, không chữ thật); khớp đúng trang trái khi chồng cùng ô
+  layers:
+  - ink
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MUC-DEN
+  file: assets/A-MUC-DEN.svg
+  kind: diagram
+  description: Các dòng số viết tay bằng mực đen trên trang phải của A-SO-SACH, kèm ngòi bút nâu đang viết; khớp đúng trang phải khi chồng cùng ô
+  layers:
+  - ink
+  - pen
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THANH-NAM
+  file: assets/A-THANH-NAM.svg
+  kind: diagram
+  description: Thanh tiến độ cả năm nằm ngang chia 12 ô tháng bằng vạch trắng, 11 ô đầu tô đỏ mực, ô cuối để trống viền trắng; mũi tên trắng nhỏ chạy dọc thanh từ trái sang
+  layers:
+  - bar
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: bob
+    amp: 0.01
+    ax: 10
+    period_s: 1.2
+- id: A-NGAY-DEN
+  file: assets/A-NGAY-DEN.svg
+  kind: diagram
+  description: Ô tháng cuối của A-THANH-NAM tô đen đặc, mũi tên vàng vọt lên từ ô đó — 'chuyển sang lãi'; khớp vị trí ô cuối khi chồng cùng ô
+  layers:
+  - cell
+  - up
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TRUC-DOC
+  file: assets/A-TRUC-DOC.svg
+  kind: diagram
+  description: 'Dòng thời gian thẳng đứng: đường trắng dọc, chấm tròn vàng ở trên và chấm tròn vàng ở dưới (mốc), đoạn giữa hai chấm tô vàng mờ để nhấn khoảng cách; mũi tên nhỏ chỉ xuống ở đầu dưới'
+  layers:
+  - span
+  - axis
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MAY-SET
+  file: assets/A-MAY-SET.svg
+  kind: illustration
+  description: Đám mây giông đen lớn với tia sét vàng chẻ xuống, tia sét nhấp nháy (lớp riêng) — hình ảnh 'tai hoạ'
+  layers:
+  - rain
+  - cloud
+  - bolt
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bolt
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+- id: A-SAN-GIAO-DICH
+  file: assets/A-SAN-GIAO-DICH.svg
+  kind: illustration
+  description: 'Mặt tiền toà nhà giao dịch thế kỷ 19 kiểu cổ điển: bậc thềm, sáu cột tròn, mái tam giác, màu kem với bóng nâu nhạt, cửa lớn tối ở giữa; vẽ phẳng, không chữ'
+  layers:
+  - steps
+  - body
+  - roof
+  - medal
+  - flag
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flag
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 1.4
+  - layer: medal
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.2
+- id: A-LICH-CO
+  file: assets/A-LICH-CO.svg
+  kind: illustration
+  description: Tờ lịch giấy cũ màu vàng ngà, mép xé lởm chởm, góc quăn, có hai khoen; không chữ trong hình (ngày tháng là phần tử chữ)
+  layers:
+  - page
+  - binding
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-VANG-CHONG
+  file: assets/A-VANG-CHONG.svg
+  kind: illustration
+  description: Chồng thỏi vàng hình thang xếp tháp 4 tầng, mặt trên sáng, cạnh bên đậm, vài tia lấp lánh trắng nhấp nháy
+  layers:
+  - bars
+  - sparkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sparkle
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-GIA-LEN
+  file: assets/A-GIA-LEN.svg
+  kind: diagram
+  description: Trục toạ độ trắng (ngang và dọc, có mũi tên) và đường giá vàng màu vàng đi lên dốc từ góc trái dưới tới một đỉnh cao ở khoảng 60 % bề ngang; chấm tròn ở đỉnh
+  layers:
+  - axes
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-GIA-SUP
+  file: assets/A-GIA-SUP.svg
+  kind: diagram
+  description: Từ đỉnh của A-GIA-LEN, đường giá màu đỏ mực rơi gần như thẳng đứng xuống thấp rồi đi ngang; chấm tròn ở đáy; khớp đỉnh khi chồng cùng ô
+  layers:
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-TUI-VANG
+  file: assets/A-TUI-VANG.svg
+  kind: illustration
+  description: Túi vải nâu buộc dây (túi vàng của chính phủ) nghiêng đổ, đồng vàng tròn tuôn ra thành dòng phía dưới
+  layers:
+  - coins
+  - sack
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-BAN-DO-MY
+  file: assets/A-BAN-DO-MY.svg
+  kind: illustration
+  description: Bản đồ nước Mỹ (lục địa) giản lược màu xanh lá phẳng viền trắng, không đường biên bang, không chữ; chấm vàng ở bờ đông (vị trí Philadelphia) có vòng sóng nhấp nháy (lớp riêng)
+  layers:
+  - land
+  - ring
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 1.0
+- id: A-CHAM-LAN
+  file: assets/A-CHAM-LAN.svg
+  kind: diagram
+  description: Nhiều chấm vàng rải khắp bản đồ A-BAN-DO-MY, to dần từ bờ đông sang tây — cái tên lan ra cả nước; khớp bản đồ khi chồng cùng ô
+  layers:
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-QUA-DIA-CAU
+  file: assets/A-QUA-DIA-CAU.svg
+  kind: illustration
+  description: Quả địa cầu xanh dương có các lục địa xanh lá giản lược, nhiều chấm vàng rải trên các lục địa, vòng quỹ đạo trắng mảnh
+  layers:
+  - orbit
+  - globe
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.1
+- id: A-LICH-THANG-11
+  file: assets/A-LICH-THANG-11.svg
+  kind: diagram
+  description: 'Tờ lịch tháng dạng lưới 7 cột × 5 hàng (ô trắng viền xanh nhạt, hàng tiêu đề xanh dương, không số, không chữ): ô thứ Năm của tuần thứ tư được khoanh tròn vàng (Lễ Tạ ơn), ô thứ Sáu ngay bên phải tô ĐEN'
+  layers:
+  - sheet
+  - cells
+  - circle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DOAN-XE
+  file: assets/A-DOAN-XE.svg
+  kind: illustration
+  description: Hàng 5 chiếc ô tô kiểu thập niên 1960 nhìn ngang mũi sang phải, xếp sát nhau (xanh dương, vàng, cam, trắng), thân dài có vây đuôi, bánh xe tối; không logo
+  layers:
+  - cars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-BONG-BAU-DUC
+  file: assets/A-BONG-BAU-DUC.svg
+  kind: icon
+  description: Quả bóng bầu dục nâu hình bầu dục nhọn hai đầu, đường khâu trắng, vệt gió phía sau
+  layers:
+  - wind
+  - ball
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wind
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.4
+- id: A-DAM-DONG
+  file: assets/A-DAM-DONG.svg
+  kind: illustration
+  description: Đám đông người đi mua sắm vẽ dáng giản lược (đầu tròn, thân hình thang, không mặt), nhiều màu áo, vài người cầm túi, đứng chen kín vỉa hè; lắc lư nhẹ
+  layers:
+  - people
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-MU-CANH-SAT
+  file: assets/A-MU-CANH-SAT.svg
+  kind: icon
+  description: Mũ kê-pi cảnh sát xanh đậm có lưỡi trai đen và huy hiệu vàng, bên cạnh chiếc còi vàng có dây
+  layers:
+  - cap
+  - whistle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-ICON-TAC
+  file: assets/A-ICON-TAC.svg
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: ba ô tô nhỏ nối đuôi sát nhau nhìn ngang — tắc đường'
+  layers:
+  - disc
+  - glyph
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-ICON-VA-CHAM
+  file: assets/A-ICON-VA-CHAM.svg
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: hai ô tô nhỏ đâm vào nhau, ngôi sao va chạm cam ở giữa — tai nạn'
+  layers:
+  - disc
+  - glyph
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-ICON-TROM
+  file: assets/A-ICON-TROM.svg
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: túi xách bị một bàn tay (bóng đen) giật, vệt chuyển động — trộm vặt'
+  layers:
+  - disc
+  - glyph
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-ICON-DONG
+  file: assets/A-ICON-DONG.svg
+  kind: icon
+  description: 'Biểu tượng tròn nền trắng: đám đông ba người giản lược chen sát nhau (người giữa cao hơn), một người cầm túi — chen lấn'
+  layers:
+  - disc
+  - glyph
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DONG-HO-CA
+  file: assets/A-DONG-HO-CA.svg
+  kind: icon
+  description: Đồng hồ tròn mặt trắng viền xanh đậm, kim phút vàng quay rất nhanh (lớp riêng) — ca trực kéo dài
+  layers:
+  - face
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: rotate
+    center:
+    - 100
+    - 100
+    period_s: 0.8
+- id: A-BIEN-TREO
+  file: assets/A-BIEN-TREO.svg
+  kind: illustration
+  description: Băng rôn chữ nhật treo bằng hai sợi dây từ trên xuống, nền vàng viền nâu, để trống ở giữa (chữ 'Big Friday' đặt bằng phần tử chữ)
+  layers:
+  - ropes
+  - banner
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-SAI-X
+  file: assets/A-SAI-X.svg
+  kind: diagram
+  description: Dấu X lớn màu đỏ mực viền trắng — gạch bỏ
+  layers:
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-NO
+  file: assets/A-NO.svg
+  kind: illustration
+  description: Chiếc nơ ruy băng vàng to buộc trên góc sổ, vài ngôi sao lấp lánh trắng nhấp nháy quanh — 'câu chuyện được gói đẹp'
+  layers:
+  - bow
+  - sparkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sparkle
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-TIN-DON
+  file: assets/A-TIN-DON.svg
+  kind: illustration
+  description: Điện thoại thông minh màn hình xanh đậm, phía trên bật lên bong bóng tin đồn trắng có dấu hỏi lớn màu cam (vẽ bằng hình), vài chấm '...' nhấp nháy
+  layers:
+  - phone
+  - bubble
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-NUT-DANG-KY
+  file: assets/A-NUT-DANG-KY.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "ĐĂNG KÝ" màu tối đậm ở giữa, tự thiết kế — không dùng logo YouTube
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc, có dấu hỏi xanh — nêu câu hỏi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — lúc biết Black Friday là tên cảnh sát đặt cho ngày tồi tệ
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH
+  file: assets/A-KHI-THICH.png
+  kind: mascot
+  description: Khỉ giơ ngón cái 'thích lắm' — lúc tóm lại đúng nghĩa thật
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

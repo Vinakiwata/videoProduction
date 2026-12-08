@@ -1,0 +1,266 @@
+assets:
+- id: A-PHONG-SANG
+  file: assets/A-PHONG-SANG.svg
+  kind: scene
+  description: 'Phòng ngủ buổi sáng: tường xanh nhạt, sàn gỗ, cửa sổ có mặt trời; thước đo trắng trên tường; bạn nhỏ áo cam đứng sát thước, vạch vàng ngang đỉnh đầu'
+  layers:
+  - room
+  - kid
+  - shade
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - &id001
+    layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 3.0
+- id: A-PHONG-TOI
+  file: assets/A-PHONG-TOI.svg
+  kind: scene
+  description: 'Cùng phòng buổi tối, trăng ngoài cửa sổ: bạn nhỏ đứng chỗ cũ, đỉnh đầu ngang vạch trắng thấp hơn vạch vàng buổi sáng'
+  layers:
+  - room
+  - kid
+  - shade
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - *id001
+- id: A-PHONG-XRAY
+  file: assets/A-PHONG-XRAY.svg
+  kind: scene
+  description: 'Cùng phòng buổi sáng: cột sống hiện mờ trên lưng bạn nhỏ — đốt trắng xen đĩa đệm vàng'
+  layers:
+  - room
+  - kid
+  - shade
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - *id001
+- id: A-PHONG-DONGHO
+  file: assets/A-PHONG-DONGHO.svg
+  kind: scene
+  description: Cùng phòng buổi sáng, thêm đồng hồ tròn trên tường cạnh thước đo
+  layers:
+  - room
+  - kid
+  - shade
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - *id001
+- id: A-NAM-NGU
+  file: assets/A-NAM-NGU.svg
+  kind: scene
+  description: 'Phòng tối: bạn nhỏ ngủ trên giường gỗ, đắp chăn xanh, mắt nhắm; chữ z bay lên; trăng ngoài cửa sổ'
+  layers:
+  - room
+  - bed
+  - kid
+  - zz
+  - shade
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 3.6
+  - layer: zz
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.6
+- id: A-DIA-EP
+  file: assets/A-DIA-EP.svg
+  kind: diagram
+  description: 'Sơ đồ cao: ba đốt sống trắng xen hai đĩa đệm vàng dẹt; mũi tên cam ép xuống; giọt nước xanh thoát ra hai bên'
+  layers:
+  - spine
+  - press
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: press
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+  - layer: drops
+    recipe: bob
+    amp: 10
+    ax: 14
+    period_s: 1.6
+- id: A-COT-SONG
+  file: assets/A-COT-SONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao: hai cột sống cạnh nhau — buổi sáng đĩa dày, buổi tối đĩa mỏng nên cột thấp hơn; vạch vàng nét đứt ở đỉnh cột sáng, mũi tên cam chỉ phần hụt'
+  layers:
+  - morning
+  - evening
+  - marks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: marks
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.2
+- id: A-DIA-PHONG
+  file: assets/A-DIA-PHONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao: ba đốt sống xen hai đĩa đệm vàng dày; giọt nước xanh đi vào từ hai bên'
+  layers:
+  - spine
+  - drops
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drops
+    recipe: bob
+    amp: 8
+    ax: 10
+    period_s: 1.6
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.0
+- id: A-GIO-DAU
+  file: assets/A-GIO-DAU.svg
+  kind: diagram
+  description: 'Sơ đồ cao: hai cột — cột vàng ''giờ đầu'' cao hơn cột trắng ''cả ngày còn lại''; mặt trời mọc trên cột vàng'
+  layers:
+  - axis
+  - bars
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: sun
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.4
+- id: A-THIA-DUA
+  file: assets/A-THIA-DUA.svg
+  kind: diagram
+  description: 'Sơ đồ cao: một chiếc thìa trắng và đôi đũa vàng đặt cạnh nhau'
+  layers:
+  - spoon
+  - sticks
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: spoon
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.8
+  - layer: sticks
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.2
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — hụt gần 2 cm
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — đo cùng một giờ
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời đo và bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

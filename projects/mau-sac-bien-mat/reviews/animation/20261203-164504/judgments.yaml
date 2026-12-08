@@ -1,0 +1,25 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 23 asset ở 48 chỗ (29 khung). assets.yaml đủ 23 mục (animation sync): 18 SVG vẽ bằng _src/ve_hinh.py và canh.py (6 cảnh: ảnh bìa, hình thử, bản xám, cầm điện thoại, cánh tay có mẩu giấy, bãi biển; 12 sơ đồ/lớp phủ/icon/nút), 5 PNG linh vật chép từ kênh. 14 asset có chuyển động lớp khai trong motion; hình thử và bản xám cố ý không có chuyển động (điều kiện của phép thử, storyboard không đặt loop).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (23 hình, hai nền) và ghép thử cả 29 khung bằng hình thật theo box storyboard, có tấm nền chữ và khung vùng an toàn (/tmp/sx_ghep_big.png, cắt từng hàng). Kim đếm giây và mũi tên dùng chung chấm nhìn canh.FIX = (243, 420) nên quay và chỉ đúng chấm; bản xám phủ khít hình thử; ảnh bìa chia đôi đúng tại chấm. Lần ghép đầu thấy bộ lọc nhoè SVG bị Chrome vẽ thành ô vuông lộ rõ → đã đổi hình thử, bản xám, ảnh bìa và mảng cam A-TAN-NEN sang dải chuyển màu (không còn feGaussianBlur nào), ghép lại sạch. Cũng sửa: tế bào trong A-TIN-HIEU bị cắt mép dưới (dời lên), đường đi điểm nhìn A-MAT-RUNG quá nhỏ (phóng 3 lần), bạn nhỏ bãi biển đè Khỉ (dời trái, thu nhỏ). Sau khi giao, chủ dự án báo cánh tay ở A-CANH-TAY phi thực tế (cẳng tay thẳng đều, bàn tay tròn có bốn ngón giống nhau): đã vẽ lại cẳng tay thon dần về cổ tay, mu bàn tay, ngón cái chếch lên, bốn ngón dài ngắn khác nhau có móng và nếp đốt, viền liền một khối, mép dưới đậm theo đường viền và bóng đổ theo
+    hình tay; xem lại ở cỡ lớn (rsvg-convert).'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chủ yếu fade của chữ, pop của Khỉ) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in/wipe ease_out; bản xám phủ dần ghi ease_in_out; lượt ra của mũi tên ghi ease_in; vòng bob/pulse sine_in_out; kim đếm giây rotate tuyến tính liền mạch (đúng bản chất kim đồng hồ).'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: kim đếm giây trắng viền xanh đậm có quạt mờ quét quanh chấm, 2,5 giây một vòng (đếm giờ, không che chấm, không chạm vào hình thử; đủ lớn và đủ tương phản — bán kính 92 trên 540 — để ffmpeg không coi khung phép thử là đứng hình, đã đo bằng render thử); mũi tên nhấp nhô chỉ chấm; tay đưa điện thoại lại gần mặt (cầm gần hơn); tròng mắt trong sách đảo; tia chớp nháy và chấm trắng chạy dọc sợi trục (tế bào báo khi có thay đổi); vòng cảm giác quanh mẩu giấy mờ dần và mẩu giấy nhấp nhẹ (thích nghi); chấm vàng thưa thớt lên não, não mờ đi (thôi báo); tròng mắt rung + chấm chạy theo đường ngoằn ngoèo (mắt rung nhẹ); cạnh trượt qua lại, tế bào bừng sáng (đánh thức); ô dưới cạnh mờ trượt cùng mức nhưng tế bào chỉ loé yếu (twinkle hi 0,18); mảng cam mờ dần, mũi tên nhấp nháy (tan vào nền); mắt và máy chiếu rung cùng nhau, hình đáy mắt mờ dần; sóng gợn, bạn nhỏ vẫy tay.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở tia, dây, đường. Ngoại lệ có chủ đích: hình thử, bản xám và mảng cam A-TAN-NEN dùng dải chuyển màu vì đó là chính điều kiện của hiệu ứng (hình phải nhoè, không đường nét sắc); A-SAC-MO dùng một dải chuyển màu để so sánh cạnh sắc với cạnh mờ. Hình lặp lại dùng chung hàm: figure() cho mọi bạn nhỏ; beach() một bố cục cho hình thử, bản xám, ảnh bìa và bãi biển sắc nét; fix_dot() cho chấm nhìn; neuron() cho hai tế bào; eye() cho con mắt trong sách và mắt rung; edge_panel() cho cạnh sắc / mờ; star4() cho tia lấp lánh; flow() cho mọi đường chấm chạy.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 18 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ; dải chuyển màu không có bậc thấy được ở tờ ghép. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

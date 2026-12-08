@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05) — khung 0 là cảnh động có chữ móc. Thu về 108×192 rồi xem (/tmp/mv/thumb_small.png): ''mây nặng bằng 100 con voi'' vàng trên tấm nền xanh đậm vẫn đọc được, bạn nhỏ chỉ lên đám mây trắng nổi trên trời xanh; nằm trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Một đám mây nặng bằng một trăm con voi ☁️' dài 41 ký tự (≤ 70), dạng khẳng định (luật tiêu đề của kênh), có từ khoá người ta gõ tìm ('đám mây nặng', 'con voi'); trùng câu móc trên ảnh bìa; video chứng minh bằng phép tính và giải thích vì sao không rơi; không hứa quá ('khoảng', 'chừng').
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.257 ký tự, dưới 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: phép tính 1 km = 500 tấn = 100 voi; giọt nhỏ hơn sợi tóc; rơi 1 cm/giây; khí ấm đẩy lên; triệu giọt thành mưa; lời hỏi, hứa tập sau, theo dõi giống video. 7 nguồn không trùng tên. tiktok.txt và reels.txt 1–2 câu, emoji vừa phải, ≤ 5 hashtag mỗi nền tảng; YouTube có #shorts. Không lỗi chính tả.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khí tượng; không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung an toàn: quan sát bầu trời.'
+  fix: ''

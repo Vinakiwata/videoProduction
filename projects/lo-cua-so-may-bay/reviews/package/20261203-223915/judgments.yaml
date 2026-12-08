@@ -1,0 +1,25 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 (149 KB), giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/lc/th.png): ''CỬA SỔ MÁY BAY'' trắng và ''BỊ THỦNG?'' vàng trên dải xanh đậm viền vàng vẫn đọc được, nằm trong vùng an toàn; cửa sổ máy bay với kính lúp viền vàng soi lỗ, Khỉ thắc mắc và logo. Không ảnh thật, không logo hãng.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Cửa sổ máy bay bị thủng? Lỗ nhỏ ấy đang giữ bạn an toàn' dài 55 ký tự (≤ 70), có từ khoá người ta gõ tìm ('cửa sổ máy bay', 'thủng', 'lỗ'); trùng câu hỏi trên ảnh bìa; video trả lời đúng điều tiêu đề hứa (lỗ trên lớp giữa giữ lớp dự phòng nguyên sức) — không hứa quá.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.595 ký tự cả nguồn, hashtag; dưới giới hạn 5.000 ký tự). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: khoang bơm khí như núi 2.400 m, hơn 300 kg mỗi ô A4, lặp lại; Comet 1954, bo tròn, dự phòng; ba lớp; lỗ cân bằng áp suất, lớp giữa là khiên dự phòng; hơi ẩm → câu hỏi bình luận → lời kêu gọi giống trong video. 8 nguồn đủ tên và đường dẫn; tên rút gọn ở TikTok/Reels không trùng nhau (Gizmodo, Fortune, IFLScience, FAA 14 CFR 25.775, EASA CS 25.841, AOPA, FAA Lessons Learned, Business Insider). Chú thích TikTok/Reels 1–2 câu, emoji vừa phải; ''xem hết'' đúng vì câu trả lời ở nửa sau. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts. Không lỗi chính tả. Phụ đề tiếng Anh subtitles.en.srt (03/12, chủ dự án yêu cầu): 42 cue dịch từng cue, trùng từng mốc thời gian với subtitles.vi.srt (package build kiểm, lệch là dừng); đọc lại cả 42 cue: đúng nghĩa lời đọc, số viết bằng chữ số (2,400 metres, 300 kilograms, 1954, A4), dòng ≤ 48 ký tự, tối đa
+    2 dòng; tên Khỉ giữ nguyên. UPLOAD.md thêm bước tải phụ đề Tiếng Anh trên YouTube.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về cửa sổ máy bay; không nêu hãng máy bay hay nhà sản xuất (Comet là tên dòng máy bay lịch sử trong bài học an toàn của FAA, không quảng bá); không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn; nhắc tai nạn Comet bằng lời, không hình tai nạn.'
+  fix: ''

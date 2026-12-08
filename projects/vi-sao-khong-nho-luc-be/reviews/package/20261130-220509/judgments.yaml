@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 162 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/v_th.png): ''VÌ SAO BẠN'' trắng, ''KHÔNG NHỚ'' vàng, ''LÚC LÀ EM BÉ?'' trắng trên dải xanh đậm viền vàng vẫn đọc rõ; em bé hoạt hình ôm gấu, khung ảnh ký ức mờ dần, dấu hỏi vàng, Khỉ thắc mắc và logo — hiểu ngay chủ đề. Không ảnh trẻ em thật.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Vì sao bạn không nhớ gì về lúc mình còn là em bé? 👶' dài 51 ký tự (≤ 70), giữ đúng câu chủ dự án đặt; trùng câu hỏi trên ảnh bìa; có từ khoá người ta gõ ('không nhớ', 'em bé'). Video trả lời đủ (em bé có nhớ; phai quanh 7 tuổi; não lớn nhanh, chưa có lời) — không giật tít.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem. Mô tả mở bằng đúng câu móc của video (''Hơn một nghìn ngày đầu đời…'', ''Sai rồi''), rồi tóm tắt đúng thứ tự: em bé vẫn nhớ (đồ chơi treo nôi; Science 2025, 26 em bé, hồi hải mã, từ 1 tuổi) → phai khi nào (Memory 2014, >60% / <40%, quanh 7 tuổi) → lý do 1 tế bào mới (Science 2014, ở chuột con; phép so sánh thư viện) → lý do 2 chưa có lời (Psychological Science 2002; sách không tên) → ở chuột ký ức quay lại (Science Advances 2023) → 40% ký ức đầu đời có thể là ghép (Psychological Science 2018) → mẹo ''rồi sao nữa?'' → câu chốt và câu hỏi bình luận → lời ''Theo dõi kênh…'' giống CTA. Mọi con số và tên tạp chí trùng lời đọc và màn hình; kết quả trên chuột ghi rõ ''ở chuột''. 16 nguồn có link, tool tự nối; không câu lặp, không lỗi chính tả. tiktok.txt và reels.txt ngắn, móc bằng câu hỏi về chính người xem; hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả người thật, không giả ảnh não thật.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  fix: ''
+  evidence: 'brief.is_advertising = false: video khoa học về trí nhớ; chỉ nêu tên tạp chí khoa học làm dẫn chứng, không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học, người lớn tò mò và phụ huynh, không nhắm trẻ dưới 13 tuổi (dù chủ đề nói về em bé). UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn; thí nghiệm trên chuột nói ngắn gọn, không cảnh gây khó chịu.'
+  fix: ''

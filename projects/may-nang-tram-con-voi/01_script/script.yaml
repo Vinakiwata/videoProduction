@@ -1,0 +1,156 @@
+meta:
+  title: Một đám mây nặng bằng một trăm con voi ☁️
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 40 giây, người xem giải thích lại được vì sao một đám mây cỡ 1 km nặng khoảng 500 tấn nước (bằng 100 con voi) mà vẫn lơ lửng: giọt mây nhỏ hơn bề dày sợi tóc, rơi chỉ khoảng 1 cm mỗi giây, luồng khí ấm đẩy lên giữ chúng, chỉ khi giọt nhập lại đủ to mới thành mưa; rồi bình luận đoán cân nặng đám mây và bấm Theo dõi.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: USGS Water Science School - How much does a cloud weigh?
+  url: https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh
+  accessed: '2026-12-08'
+  note: cumulus cloud about 0.5 g of water per cubic metre; a 1 km cube cloud is 1 billion cubic metres, so about 500,000 kg (500 tonnes) of water droplets
+- id: SRC2
+  title: 'Library of Congress - Everyday Mysteries: How much does a cloud weigh?'
+  url: https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/how-much-does-a-cloud-weigh/
+  accessed: '2026-12-08'
+  note: cumulus about 1,000 m on each side weighs about 500,000 kg
+- id: SRC3
+  title: Smithsonian National Air and Space Museum - How much does a cloud actually weigh?
+  url: https://howthingsfly.si.edu/ask-an-explainer/how-much-does-cloud-actually-weigh
+  accessed: '2026-12-08'
+  note: estimate for a cumulus cloud 500,000 kg, about the weight of 100 elephants
+- id: SRC4
+  title: 'Britannica - Climate: mechanisms of precipitation release'
+  url: https://www.britannica.com/science/climate-meteorology/Mechanisms-of-precipitation-release
+  accessed: '2026-12-08'
+  note: growing clouds are sustained by upward air currents from a few centimetres per second to several metres per second; cloud droplets fall only about 1 cm per second; droplets must grow considerably to fall as rain
+- id: SRC5
+  title: 'University of Hawaii (OER) - Atmospheric Processes, Chapter 7: Precipitation processes'
+  url: https://pressbooks-dev.oer.hawaii.edu/atmo/chapter/chapter-7-precipitation-processes/
+  accessed: '2026-12-08'
+  note: average cloud droplet diameter about 20 micrometres (0.02 mm), about 100 times smaller than a raindrop
+- id: SRC6
+  title: 'University of Wisconsin AOS - Concept for the day: Clouds'
+  url: https://www.aos.wisc.edu/~hopkins/online/cod/cod07t.htm
+  accessed: '2026-12-08'
+  note: cloud droplets do fall but very slowly, against rising air; a raindrop contains the water of about a million cloud droplets
+- id: SRC7
+  title: Live Science - Why do clouds float?
+  url: https://www.livescience.com/planet-earth/why-do-clouds-float
+  accessed: '2026-12-08'
+  note: average cloud droplet is smaller than the radius of a human hair; droplets fall slowly like dust motes in a sunbeam
+scenes:
+- id: S01
+  title: Móc
+  purpose: Con số khổng lồ đặt cạnh hình ảnh nhẹ tênh; câu 2 đẩy nghịch lý tới người xem
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Một đám mây nặng bằng một trăm con voi.
+    visual: 'Khung 0: bạn nhỏ ngoài sân ngước nhìn đám mây trắng trôi; chữ móc hiện sẵn; nhãn loạt ''Khổng lồ mà vẫn… #3'''
+    on_screen_text: mây nặng bằng 100 con voi
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Vậy mà nó vẫn lơ lửng ngay trên đầu bạn, không hề rơi.
+    visual: Cận cảnh bạn nhỏ ngửa cổ; đám mây ngay trên đầu, bóng đàn voi mờ hiện trong mây; Khỉ ngạc nhiên
+    on_screen_text: vẫn lơ lửng trên đầu bạn
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 2.8
+- id: S02
+  title: Phép tính
+  purpose: Mây cỡ 1 km chứa 500 tấn nước = 100 con voi 5 tấn
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Một đám mây trắng cỡ một ki lô mét mỗi chiều chứa khoảng năm trăm tấn nước.
+    visual: Đám mây đặt trong khối lập phương 1 km; nhãn 500 tấn nước
+    on_screen_text: 'mây 1 km: 500 tấn nước'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.7
+  - id: S02-02
+    kind: voice
+    text: Một con voi nặng chừng năm tấn, vậy là đủ một trăm con.
+    visual: 'Phép tính 500 tấn : 5 tấn = 100; 100 con voi xếp hàng'
+    on_screen_text: '500 : 5 = 100 con voi'
+    source_ids:
+    - SRC3
+    est_duration_s: 2.8
+- id: S03
+  title: Vì sao không rơi
+  purpose: Giọt mây cực nhỏ rơi rất chậm, luồng khí ấm đẩy lên; giọt nhập lại thành mưa mới rơi
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Bí mật nằm ở giọt nước: mỗi giọt mây còn nhỏ hơn bề dày sợi tóc.'
+    visual: 'Kính lúp soi vào mây: giọt li ti cạnh sợi tóc to'
+    on_screen_text: nhỏ hơn sợi tóc
+    source_ids:
+    - SRC5
+    - SRC7
+    est_duration_s: 3.4
+  - id: S03-02
+    kind: voice
+    text: Giọt nhỏ đến mức không khí cản lại, nó chỉ rơi khoảng một xăng ti mét mỗi giây.
+    visual: Một giọt rơi rất chậm, thước đo 1 cm; so với hạt bụi trong tia nắng
+    on_screen_text: rơi 1 cm mỗi giây
+    source_ids:
+    - SRC4
+    - SRC7
+    est_duration_s: 3.9
+  - id: S03-03
+    kind: voice
+    text: Trong khi luồng khí ấm bên dưới luôn đẩy ngược lên, giữ cả đàn voi nước lơ lửng.
+    visual: Mũi tên khí ấm từ mặt đất nóng bốc lên, đẩy các giọt; giọt đứng yên giữa trời
+    on_screen_text: khí ấm đẩy lên
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 3.9
+  - id: S03-04
+    kind: voice
+    text: Chỉ khi khoảng một triệu giọt nhập lại thành một hạt mưa, mây mới trút xuống.
+    visual: Nhiều giọt nhỏ chụm lại thành một hạt mưa to rơi xuống
+    on_screen_text: 1 triệu giọt = 1 hạt mưa
+    source_ids:
+    - SRC6
+    - SRC4
+    est_duration_s: 3.4
+- id: S04
+  title: Kết
+  purpose: Lời mời bình luận dễ, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Đám mây to nhất bạn từng thấy nặng bao nhiêu con voi? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ ngoài sân chỉ lên mây; bong bóng bình luận '… con voi?', Khỉ vui
+    on_screen_text: mây bạn thấy nặng mấy con voi?
+    sfx:
+    - pop
+    est_duration_s: 3.7
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: buổi sáng bạn cao hơn buổi tối tới hai xăng ti mét.'
+    visual: Bạn nhỏ đứng cạnh thước đo chiều cao, buổi sáng và buổi tối
+    on_screen_text: 'tập sau: sáng cao hơn 2 cm'
+    est_duration_s: 3.0
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.2

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — phòng sáng + chữ móc + nhãn loạt; phòng tối ''hụt gần 2 cm''; cột sống hiện trên lưng; đĩa bị ép; hai cột sống; bạn nhỏ ngủ; đĩa phồng; cột giờ đầu; đo cùng giờ; câu hỏi ''… mm?''; thìa và đũa; màn kết có nhãn AI.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 1275 khung (42,5 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 12 s (/tmp/sc/crop.png — đĩa đệm, mũi tên, giọt nước): nét sạch, không vỡ khối. freezedetect (−60 dB, 2 s): một đoạn 2,7 s ở 14,97 s (hai cột sống sáng/tối, chỉ vạch nhấp nháy) — dưới 4 s.'
+  fix: ''

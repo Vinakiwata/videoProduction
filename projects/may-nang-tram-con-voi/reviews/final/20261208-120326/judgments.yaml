@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 11/11 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (166/166 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (14 khung hình + khung cuối). Mạch một chiều: móc ''Một đám mây nặng bằng một trăm con voi'' ngay khung 0 trên cảnh sân cỏ có mây trôi (0–1,7 s); nghịch lý ''vẫn lơ lửng trên đầu bạn'' (2–5,7 s); phép tính 1 km = 500 tấn, 500 : 5 = 100 voi (5,7–13 s); vì sao không rơi: giọt nhỏ hơn sợi tóc, rơi 1 cm/giây, khí ấm đẩy lên, triệu giọt thành mưa (13–29,5 s); câu hỏi số voi, tập sau, theo dõi (29,5–41 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 3,77 s — không nền vàng (4–8 s) hay đỏ (> 8 s) (FIN-A09 đạt). freezedetect −60 dB, d=2 trên bản render: một đoạn 2,9 s ở 34,4 s (thước đo tập sau), dưới 4 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''mây nặng bằng 100 con voi'', ''Khổng lồ mà vẫn… #3'', ''vẫn lơ lửng trên đầu bạn'', ''mây 1 km: 500 tấn nước'', ''1 km'', ''500 tấn'', ''500 : 5 = 100 voi'', ''nhỏ hơn sợi tóc'', ''sợi tóc'', ''giọt mây'', ''rơi 1 cm mỗi giây'', ''khí ấm đẩy lên'', ''mặt đất ấm'', ''1 triệu giọt = 1 hạt mưa'', ''mây bạn thấy nặng mấy con voi?'', ''… con voi?'', ''sáng cao hơn tối 2 cm'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn 48 px (''1 km'', ''1 cm'') vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: khung cuối 41,0 s trong mobile.png có dòng ''Giọng đọc tạo bằng AI'' 30 px sát mép dưới (DSN-A12/TML-A05 đạt), đọc được ở 400 px. Nhãn trong mô tả và khai báo khi tải lên kiểm ở cổng package.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 87/100.
+
+    - Nội dung 18/20: 7 nguồn uy tín (USGS, Thư viện Quốc hội Mỹ, Smithsonian, Britannica, ĐH Hawaii, ĐH Wisconsin, Live Science); có phép tính khép bài toán (500 : 5 = 100); bốn lý do theo thứ tự nhân quả, nối sang vì sao trời mưa. Trừ 2: chưa nói rõ phần không khí trong mây nặng hơn nhiều (giữ đơn giản).
+
+    - Hình ảnh 17/20: 13 giây đầu ở cảnh thật có nhân vật, đổi hình mỗi 1,4–2,2 s; voi trong mây gây tò mò; Khỉ 3 lần. Trừ 3: đàn 100 voi ở cỡ điện thoại thành mảng xám dày; sơ đồ kính lúp/sợi tóc hơi trừu tượng.
+
+    - Âm thanh 18/20: −13,9 LUFS, đỉnh −1,8 dBTP, giọng 3 lượt, tỉ lệ âm tiết 0,93–1,06 mọi đoạn; SFX thấp hơn lời ≥ 12 dB. Trừ 2: chưa nghe bằng tai, chủ dự án nghe ở bản cuối.
+
+    - Nhịp độ 17/20: 41,1 s trong khung 35–45 s; không đoạn tĩnh > 3,8 s. Trừ 3: bốn sơ đồ liền nhau 13–29,5 s (khoảng 16 s không nhân vật).
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, nhãn AI, lint sạch. Trừ 3: phụ đề hiện ''ki lô mét'', ''xăng ti mét'' theo cách đọc thay vì ''km'', ''cm''; chưa thử trên điện thoại thật.
+
+    3 việc nên cải thiện: (1) chèn lại bạn nhỏ giữa chuỗi sơ đồ; (2) phụ đề dùng ký hiệu đơn vị (cần tách chữ hiển thị và chữ đọc); (3) đàn voi to hơn, ít hàng hơn ở cỡ điện thoại.'
+  fix: ''

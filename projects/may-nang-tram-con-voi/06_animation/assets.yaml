@@ -1,0 +1,245 @@
+assets:
+- id: A-SAN-NHA
+  file: assets/A-SAN-NHA.svg
+  kind: scene
+  description: Sân cỏ xanh dưới trời xanh, đồi thấp, một cây tròn; đám mây trắng lớn trôi chậm; bạn nhỏ tóc búi áo cam ngồi trên gốc cây, giơ tay chỉ lên mây
+  layers:
+  - sky
+  - cloud
+  - herd
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion: &id001
+  - layer: cloud
+    recipe: bob
+    amp: 4
+    ax: 10
+    period_s: 4.0
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 3.2
+- id: A-NGUOC-NHIN
+  file: assets/A-NGUOC-NHIN.svg
+  kind: scene
+  description: 'Cận cảnh: mặt bạn nhỏ ở đáy khung ngước nhìn; đám mây trắng khổng lồ ngay trên đầu, bên trong có bóng 4 con voi xám mờ'
+  layers:
+  - sky
+  - cloud
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion: *id001
+- id: A-SAN-KHOI
+  file: assets/A-SAN-KHOI.svg
+  kind: scene
+  description: 'Cùng sân cỏ: khung lập phương nét đứt trắng bao quanh đám mây (mỗi cạnh 1 km)'
+  layers:
+  - sky
+  - cloud
+  - herd
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion: *id001
+- id: A-SAN-VOI
+  file: assets/A-SAN-VOI.svg
+  kind: scene
+  description: Cùng bầu trời và mây; đồng cỏ phía dưới có 100 con voi xám hoạt hình xếp 10 hàng × 10
+  layers:
+  - sky
+  - cloud
+  - herd
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion: *id001
+- id: A-GIOT-TOC
+  file: assets/A-GIOT-TOC.svg
+  kind: diagram
+  description: 'Sơ đồ cao: kính lúp viền trắng soi vào mây — các giọt nước trắng li ti; một sợi tóc vàng to vắt ngang trông như khúc gỗ'
+  layers:
+  - lens
+  - hair
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 2.0
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 2.6
+- id: A-GIOT-ROI
+  file: assets/A-GIOT-ROI.svg
+  kind: diagram
+  description: 'Sơ đồ cao: thước dọc trắng có vạch; một giọt nước trắng rơi rất chậm cạnh thước; vệt nắng vàng nhạt có hạt bụi lơ lửng'
+  layers:
+  - beam
+  - ruler
+  - drop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drop
+    recipe: fall
+    dx: 0
+    dy: 700
+    period_s: 12.0
+  - layer: beam
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.6
+- id: A-KHI-AM
+  file: assets/A-KHI-AM.svg
+  kind: diagram
+  description: 'Sơ đồ cao: dải mặt đất cam ấm ở đáy, ba mũi tên khí cam uốn lượn bay lên, các giọt trắng lơ lửng phía trên'
+  layers:
+  - ground
+  - air
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: air
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.6
+  - layer: drops
+    recipe: bob
+    amp: 8
+    ax: 3
+    period_s: 2.2
+- id: A-GIOT-MUA
+  file: assets/A-GIOT-MUA.svg
+  kind: diagram
+  description: 'Sơ đồ cao: vòng giọt trắng nhỏ chụm vào giữa, một hạt mưa xanh to rơi xuống'
+  layers:
+  - small
+  - rain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: small
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: rain
+    recipe: fall
+    dx: 0
+    dy: 700
+    period_s: 2.4
+- id: A-THUOC-DO
+  file: assets/A-THUOC-DO.svg
+  kind: diagram
+  description: 'Sơ đồ cao: thước đo chiều cao; vạch vàng buổi sáng (mặt trời) cao hơn vạch trắng nét đứt buổi tối (mặt trăng)'
+  layers:
+  - ruler
+  - marks
+  - icons
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: marks
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — mây nặng thế mà không rơi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — bí mật ở giọt nước
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

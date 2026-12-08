@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05) — khung 0 là cảnh động có chữ móc. Thu về 108×192 rồi xem (/tmp/sc/thumb_small.png): ''sáng cao hơn tối'' vàng trên tấm nền xanh đậm vẫn đọc được, bạn nhỏ đứng cạnh thước đo nhận ra ngay; nằm trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Buổi sáng bạn cao hơn buổi tối 📏' dài 32 ký tự (≤ 70), dạng khẳng định (luật tiêu đề của kênh), có từ khoá người ta gõ tìm ('cao hơn', 'buổi sáng'); trùng câu móc trên ảnh bìa; video chứng minh bằng cơ chế đĩa đệm và con số có nguồn; không hứa quá ('có người … gần 2 cm').
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.043 ký tự, dưới 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: đĩa đệm; bị ép mất nước, cộng cả cột sống; ngủ phồng lại; giờ đầu hụt hơn một nửa, đo cùng giờ; lời mời đo, hứa tập sau, theo dõi giống video. 6 nguồn không trùng tên. tiktok.txt và reels.txt 1–2 câu, emoji vừa phải, ≤ 5 hashtag mỗi nền tảng; YouTube có #shorts. Không lỗi chính tả.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video sinh lý học; không sản phẩm, thực phẩm hay dụng cụ tăng chiều cao; không lời khuyên y tế. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung an toàn: phép thử chỉ là đo chiều cao.'
+  fix: ''
