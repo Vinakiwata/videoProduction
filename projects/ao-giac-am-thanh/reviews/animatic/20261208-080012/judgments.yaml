@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 35,0 s (nguồn lời: ước tính theo âm tiết, 4,72 âm tiết/giây) qua tờ khung mỗi 2,5 s (/tmp/ag/atc.png), đối chiếu timing.yaml. 17 khung. Hình khớp câu đang đọc: 0 s bạn nhỏ đeo tai nghe + chữ móc, 1,1 s cảnh gần; 2,4 s loa ''bật tiếng lên!'', 3,9 s dấu hỏi + Khỉ; 5,0 s lượt 1 (cột sóng, đoạn im); 6,6 s thẻ ''Hôm nay trời đẹp quá''; 8,3 s lượt 2; 9,9 s hai dải y nguyên; 12,3 s thẻ ''Hôm nay tôi mệt quá''; 14,5 s lượt 3; 16,1 s bịt tai + Khỉ ngạc nhiên; 19,3 s ''câu thật:''; 20,4 s câu thật + dấu tích; 21,5 s sóng rõ → chỉ còn nhịp; 24,9 s não lấp chỗ trống; 28,6 s ''trời đẹp hay tôi mệt?'' + Khỉ vui; 31,8 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: não bạn sẽ nghe ra câu không có thật → bật tiếng, nghe thử → đọc câu → nghe lại → âm y nguyên → đọc câu khác → nghe lại → não tự thêm → câu thật → âm chỉ còn nhịp → não lấp chỗ trống → bạn nghe câu nào? → theo dõi.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Chưa có giọng thật: manifest.voice_source = estimate (bộ giọng 12 đoạn sẽ gửi chủ dự án — điểm dừng 1). Ba đoạn im là chỗ phát giọng nhiễu, chỉ có ở bản mix (tạo từ đoạn S03-05 của giọng thật). Chỉ nghe kịch bản vẫn hiểu mạch; không thuật ngữ nước ngoài. Sẽ duyệt lại cổng này trên giọng thật.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s (theo ước tính): không ảnh bìa tĩnh — khung 0 đã là bạn nhỏ đeo tai nghe, gợn sóng âm chạy lên tai, chữ móc 72 px; lời ''Não bạn sẽ nghe thấy một câu không hề có thật.'' vào từ 0 s cùng whoosh; đổi hình ở 1,1 / 2,4 / 3,9 / 5,0 s (cảnh gần, loa, dấu hỏi, lượt 1) đúng luật 10 giây đầu.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 5 cảnh đúng kịch bản đã duyệt; mọi asset đã vẽ thật và ghép đúng ô (design ĐẠT); thẻ câu thử nghiệm đã to lên 80 px và dấu hỏi dời khỏi mặt bạn nhỏ.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: ước tính theo âm tiết (tổng 35,0 s; timeline thêm nhịp thở sẽ về khoảng 41 s, sát mục tiêu 40 s). Điểm vào theo âm tiết đã khớp lời; design lint SẠCH. Timeline chưa khoá: sẽ dựng lại animatic trên giọng thật rồi duyệt lại.'
+  fix: ''

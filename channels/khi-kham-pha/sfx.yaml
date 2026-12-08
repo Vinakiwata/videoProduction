@@ -10,3 +10,4 @@ sounds:
   - {name: lách tách nhẹ, recipe: crackle, gain_db: -3, seed: 5}
   - {name: nước chảy róc rách, recipe: bubble, gain_db: -2, seed: 6}
   - {name: bubble, recipe: bubble, gain_db: -3, seed: 7, params: {dur: 0.7}}   # vật rơi chìm xuống nước (video tàu thép)
+  - {name: giọng nhiễu, recipe: vocoded, gain_db: 4, seed: 9, params: {bands: 3, env_hz: 30}}   # giọng của chính video bị xoá chi tiết (video ảo giác âm thanh); ghi tên dạng 'giọng nhiễu: <mã đoạn>'
