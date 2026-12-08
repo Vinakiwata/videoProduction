@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 11/11 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (166/166 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (13 khung hình + khung cuối). Mạch một chiều: móc ''Thìa sắt và đũa gỗ lạnh như nhau'' ngay khung 0 bên bàn ăn (0–1,6 s); tay bảo thìa lạnh hơn (2–4,5 s); cùng nhiệt độ phòng, da chỉ biết mất nhiệt, hơi ấm từ tay sang (5–16 s); sắt kéo nhanh, gỗ giữ yên, nắng gắt ngược lại (16,8–30 s); phép thử, tập sau, theo dõi (30,5–42,2 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 4,6 s (nền vàng, 17,1–21,7 s, cận đầu ngón trên thìa — chấm hơi ấm lắc nhẹ, lời vẫn đọc liên tục), không đoạn nào > 8 s (FIN-A09 đạt). freezedetect −60 dB, d=2: dài nhất 3,6 s ở 22,87 s (cận đũa), dưới 4 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''thìa và đũa lạnh như nhau'', ''Não bạn đang lừa bạn #2'', ''thìa lạnh hơn?!'', ''cùng nhiệt độ phòng'', ''da chỉ biết: mất nhiệt nhanh hay chậm'', ''hơi ấm: tay sang đồ vật'', ''sắt: kéo hơi ấm thật nhanh'', ''thìa sắt'', ''gỗ: hơi ấm ở yên'', ''đũa gỗ'', ''nắng gắt: thìa nóng hơn'', ''tay bạn có bị lừa không?'', ''bị lừa!'', ''tập sau: tự cù lét?'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn 48 px (''thìa sắt'', ''đũa gỗ'') vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: khung cuối 42,2 s trong mobile.png có dòng ''Giọng đọc tạo bằng AI'' 30 px sát mép dưới (DSN-A12/TML-A05 đạt), đọc được ở 400 px. Nhãn trong mô tả và khai báo khi tải lên kiểm ở cổng package.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 87/100.
+
+    - Nội dung 18/20: 4 nguồn (HyperPhysics, hai bài ĐH Illinois, WoodTouch); phá một cảm giác sai ai cũng có, phép thử an toàn làm ngay trong bữa ăn, nói cả chiều ngược lại khi nóng. Trừ 2: chưa có con số so sánh độ dẫn nhiệt cụ thể (cố ý để giữ đơn giản).
+
+    - Hình ảnh 17/20: toàn bộ ý giải thích trên cảnh thật với bàn tay kiểu đã duyệt, chỉ một sơ đồ ở cảnh tập sau; Khỉ 3 lần. Trừ 3: hai cận cảnh đầu ngón hơi tĩnh (4,6 s và 3,6 s); bạn nhỏ ở cảnh bàn ăn nhỏ so với khung.
+
+    - Âm thanh 18/20: −14,0 LUFS, đỉnh −1,8 dBTP, giọng 3 lượt, tỉ lệ âm tiết 0,88–1,05; SFX thấp hơn lời ≥ 12 dB. Trừ 2: chưa nghe bằng tai.
+
+    - Nhịp độ 17/20: 42,2 s trong khung 35–45 s; đổi hình mỗi 1,1–2,8 s ở 13 giây đầu. Trừ 3: hai cận cảnh dài liền nhau ở giữa video.
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, nhãn AI, lint sạch. Trừ 3: chưa thử trên điện thoại thật; câu tập sau ở phụ đề tách 2 cue ngắn.
+
+    3 việc nên cải thiện: (1) cho chấm hơi ấm chạy dọc thìa rõ hơn (đường đi, không chỉ lắc); (2) bạn nhỏ to hơn ở cảnh mở đầu; (3) chèn một cảnh bạn nhỏ cầm thử ở giữa hai cận cảnh.'
+  fix: ''

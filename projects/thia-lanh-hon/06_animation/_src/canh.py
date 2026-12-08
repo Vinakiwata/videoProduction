@@ -472,6 +472,6 @@ MOTION = {"A-BAN-AN": [{"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "per
           "A-CHAM-AM": [{"layer": "fx", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 1.0}, {"layer": "hands", "recipe": "bob", "amp": 4, "ax": 0, "period_s": 2.8}],
           "A-NHIET-KE": [{"layer": "fx", "recipe": "twinkle", "lo": 0.4, "hi": 1, "period_s": 1.4}],
           "A-NANG-NONG": [{"layer": "heat", "recipe": "bob", "amp": 12, "ax": 4, "period_s": 1.4}],
-          "A-DA-MAT": [{"layer": "dots", "recipe": "rise", "dx": 0, "dy": -400, "period_s": 2.4}],
-          "A-SAT-DAN": [{"layer": "dots", "recipe": "rise", "dx": 540, "dy": 0, "period_s": 0.9}],
+          "A-DA-MAT": [{"layer": "dots", "recipe": "bob", "amp": 12, "ax": 0, "period_s": 1.6}, {"layer": "dots", "recipe": "twinkle", "lo": 0.5, "hi": 1, "period_s": 1.6}],
+          "A-SAT-DAN": [{"layer": "dots", "recipe": "bob", "amp": 0, "ax": 24, "period_s": 0.8}],
           "A-GO-DAN": [{"layer": "dots", "recipe": "twinkle", "lo": 0.6, "hi": 1, "period_s": 2.0}]}

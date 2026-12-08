@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — bàn ăn + chữ móc + nhãn loạt; hai bàn tay ''thìa lạnh hơn?!''; nhiệt kế; cận đầu ngón hơi ấm; hơi ấm sang đồ vật; cận thìa sắt; cận đũa gỗ; nắng gắt; câu hỏi ''bị lừa!''; lông vũ; màn kết có nhãn AI.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 1267 khung (42,23 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 19 s (/tmp/th/crop.png — đầu ngón trên cán thìa, chấm hơi ấm, vạch lạnh): nét sạch, không vỡ khối. freezedetect (−60 dB, 2 s): ba đoạn 2,7 s (5,17 s, nhiệt kế), 2,9 s (9,9 s, cận đầu ngón), 3,6 s (22,87 s, cận đũa — quầng ấm chỉ nhấp nháy nhẹ) — đều dưới 4 s.'
+  fix: ''

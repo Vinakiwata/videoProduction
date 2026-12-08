@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05) — khung 0 là cảnh động có chữ móc. Thu về 108×192 rồi xem (/tmp/th/thumb_small.png): ''thìa và đũa lạnh như nhau'' vàng trên tấm nền xanh đậm vẫn đọc được, bạn nhỏ bên bàn ăn nhận ra; thìa và đũa trên bàn nhỏ ở cỡ này (ghi vào việc cải thiện); nằm trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Thìa sắt và đũa gỗ lạnh như nhau 🥄' dài 34 ký tự (≤ 70), dạng khẳng định (luật tiêu đề của kênh), có từ khoá người ta gõ tìm ('thìa sắt', 'đũa gỗ', 'lạnh'); trùng câu móc trên ảnh bìa; video giải thích ngay vì sao tay thấy khác; không hứa quá.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (1.697 ký tự, dưới 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: cùng nhiệt độ phòng; da chỉ biết mất nhiệt, hơi ấm chảy từ tay sang; sắt nhanh, gỗ chậm; nắng gắt ngược lại; lời mời thử, hứa tập sau, theo dõi giống video. 4 nguồn không trùng tên. tiktok.txt và reels.txt 1–2 câu, emoji vừa phải, ≤ 5 hashtag mỗi nền tảng; YouTube có #shorts. Không lỗi chính tả.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video vật lý đời sống; thìa, đũa không thương hiệu; không sản phẩm hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. An toàn: phép thử ở nhiệt độ phòng; phần nắng gắt chỉ kể, không mời chạm.'
+  fix: ''

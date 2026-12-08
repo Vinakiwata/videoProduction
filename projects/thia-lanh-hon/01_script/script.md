@@ -13,7 +13,7 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-01 | 🎙️ giọng | Thìa sắt và đũa gỗ lạnh như nhau. <sub>[SRC1, SRC2]</sub> | Khung 0: bạn nhỏ ngồi sau bàn ăn, thìa sắt và đôi đũa gỗ trên bàn, bạn nhỏ rùng mình; chữ móc hiện sẵn; nhãn loạt 'Não bạn đang lừa bạn #2' | whoosh | 1.7 |
-| 00:01.7 | S01-02 | 🎙️ giọng | Vậy mà tay bạn cứ khẳng định thìa lạnh hơn hẳn. <sub>[SRC2]</sub> | Cận hai bàn tay đặt lên thìa và đũa; quanh thìa có vạch lạnh xanh; Khỉ ngạc nhiên | pop | 2.4 |
+| 00:01.7 | S01-02 | 🎙️ giọng | Vậy mà tay bạn cứ khẳng định thìa lạnh hơn hẳn. <sub>[SRC2]</sub> | Cận hai bàn tay đặt lên thìa và đũa; quanh thìa có vạch lạnh xanh; Khỉ ngạc nhiên | pop | 2.3 |
 
 ## S02 · Da không phải nhiệt kế
 
@@ -21,9 +21,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:04.1 | S02-01 | 🎙️ giọng | Để trong cùng một phòng, cả hai đều bằng nhiệt độ phòng. <sub>[SRC2, SRC4]</sub> | Hai nhiệt kế cắm cạnh thìa và đũa, vạch bằng nhau |  | 2.6 |
-| 00:06.7 | S02-02 | 🎙️ giọng | Bí mật là da bạn không đo nhiệt độ đồ vật, nó chỉ biết chính nó đang mất nhiệt nhanh hay chậm. <sub>[SRC3, SRC4]</sub> | Đầu ngón tay: chấm hơi ấm cam rời khỏi da |  | 4.7 |
-| 00:11.4 | S02-03 | 🎙️ giọng | Tay bạn ấm hơn cả thìa lẫn đũa, nên hơi ấm luôn chảy từ tay sang. <sub>[SRC2]</sub> | Hai bàn tay trên thìa và đũa, mũi tên hơi ấm cam chảy từ tay xuống đồ vật |  | 3.4 |
+| 00:04.0 | S02-01 | 🎙️ giọng | Để trong cùng một phòng, cả hai đều bằng nhiệt độ phòng. <sub>[SRC2, SRC4]</sub> | Hai nhiệt kế cắm cạnh thìa và đũa, vạch bằng nhau |  | 2.5 |
+| 00:06.5 | S02-02 | 🎙️ giọng | Bí mật là da bạn không đo nhiệt độ đồ vật, nó chỉ biết chính nó đang mất nhiệt nhanh hay chậm. <sub>[SRC3, SRC4]</sub> | Đầu ngón tay: chấm hơi ấm cam rời khỏi da |  | 4.6 |
+| 00:11.1 | S02-03 | 🎙️ giọng | Tay bạn ấm hơn cả thìa lẫn đũa, nên hơi ấm luôn chảy từ tay sang. <sub>[SRC2]</sub> | Hai bàn tay trên thìa và đũa, mũi tên hơi ấm cam chảy từ tay xuống đồ vật |  | 3.4 |
 
 ## S03 · Sắt nhanh, gỗ chậm
 
@@ -31,9 +31,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:14.8 | S03-01 | 🎙️ giọng | Sắt dẫn nhiệt rất nhanh, kéo hơi ấm khỏi ngón tay ồ ạt, da nguội đi, não báo: lạnh! <sub>[SRC1, SRC3]</sub> | Ngón tay trên thìa: rất nhiều chấm hơi ấm chạy nhanh vào thìa, da chuyển xanh lạnh |  | 4.1 |
-| 00:18.9 | S03-02 | 🎙️ giọng | Gỗ dẫn nhiệt kém hơn rất nhiều, hơi ấm ở yên trên da, nên đũa thấy bình thường. <sub>[SRC1, SRC4]</sub> | Ngón tay trên đũa: chấm hơi ấm đi rất chậm, da vẫn ấm |  | 3.9 |
-| 00:22.8 | S03-03 | 🎙️ giọng | Ngược lại, khi phơi ngoài nắng gắt, thìa sắt lại nóng hơn đũa nhiều. <sub>[SRC1, SRC2]</sub> | Thìa và đũa ngoài nắng gắt; thìa có sóng nóng; Khỉ đọc sách |  | 3 |
+| 00:14.5 | S03-01 | 🎙️ giọng | Sắt dẫn nhiệt rất nhanh, kéo hơi ấm khỏi ngón tay ồ ạt, da nguội đi, não báo: lạnh! <sub>[SRC1, SRC3]</sub> | Ngón tay trên thìa: rất nhiều chấm hơi ấm chạy nhanh vào thìa, da chuyển xanh lạnh |  | 4 |
+| 00:18.5 | S03-02 | 🎙️ giọng | Gỗ dẫn nhiệt kém hơn rất nhiều, hơi ấm ở yên trên da, nên đũa thấy bình thường. <sub>[SRC1, SRC4]</sub> | Ngón tay trên đũa: chấm hơi ấm đi rất chậm, da vẫn ấm |  | 3.8 |
+| 00:22.3 | S03-03 | 🎙️ giọng | Ngược lại, khi phơi ngoài nắng gắt, thìa sắt lại nóng hơn đũa nhiều. <sub>[SRC1, SRC2]</sub> | Thìa và đũa ngoài nắng gắt; thìa có sóng nóng; Khỉ đọc sách |  | 3 |
 
 ## S04 · Kết
 
@@ -41,11 +41,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:25.8 | S04-01 | 🎙️ giọng | Thử cầm thìa và đũa cùng lúc xem, tay bạn có bị lừa không? Bình luận cho Khỉ nhé! | Bạn nhỏ bên bàn ăn; bong bóng bình luận 'bị lừa?', Khỉ vui | pop | 4.1 |
-| 00:29.9 | S04-02 | 🎙️ giọng | Tập sau: vì sao bạn không thể tự cù lét chính mình. | Chiếc lông vũ và dấu hỏi |  | 2.6 |
-| 00:32.5 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
+| 00:25.3 | S04-01 | 🎙️ giọng | Thử cầm thìa và đũa cùng lúc xem, tay bạn có bị lừa không? Bình luận cho Khỉ nhé! | Bạn nhỏ bên bàn ăn; bong bóng bình luận 'bị lừa?', Khỉ vui | pop | 4 |
+| 00:29.3 | S04-02 | 🎙️ giọng | Tập sau: vì sao bạn không thể tự cù lét chính mình. | Chiếc lông vũ và dấu hỏi |  | 2.5 |
+| 00:31.8 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
 
-**Tổng thời lượng: 35.7 giây**
+**Tổng thời lượng: 35.0 giây**
 
 ## Nguồn
 
