@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: "assets.yaml có đủ 30 asset của storyboard: 24 cảnh SVG vẽ bằng _src/ve_hinh.py, 5 PNG Khỉ chép từ kho kênh (ANI-A07), nút A-NUT-DANG-KY; mã file trùng mã storyboard; tờ assets_preview.png hiện đủ 30 ô."
+  fix: ""
+ANI-C02:
+  verdict: pass
+  evidence: "Xem tờ xem trước và từng hình ở 480 px (rsvg-convert): đã sửa bàn tay thí nghiệm từ khối chữ nhật thành bàn tay có ngón cái tách, 4 ngón dài ngắn khác nhau và găng len có đường dệt; sơ đồ 3 lớp vẽ thành 3 áo lồng nhau có tay áo; mưa trong A-NHA-HN đã cắt gọn trong khung cửa (trước đó mưa rơi cả trong nhà). Mọi SVG bọc clipPath 960×540, không tràn."
+  fix: ""
+ANI-C03:
+  verdict: pass
+  evidence: "Chuyển động lớp dùng bob (sin, có đà), twinkle, rotate cánh quạt, fall/rise lặp cho mưa, tuyết, gió (lặp liền mạch nên tuyến tính là đúng bản chất trôi); enter của storyboard có ease back_out/ease_out."
+  fix: ""
+ANI-C04:
+  verdict: pass
+  evidence: "Mỗi cảnh một ý rõ: hộp ấm 34 viên bi vs hộp lạnh 3 viên; hai thanh dẫn nhiệt gần bằng nhau; sợi len khô có túi khí trắng vs ẩm có giọt xanh + mũi tên nhiệt cam thoát ra; bản đồ có đường gió nét đứt chạy từ Xi-bia qua biển vào Bắc Bộ; đồng hồ 24 giờ phủ kín vs lát 30 phút."
+  fix: ""
+ANI-C05:
+  verdict: pass
+  evidence: "Phẳng, nét tròn (stroke-linecap/linejoin round), bóng đổ #0A2A66 25%; cảnh dùng màu scene_colors (ANI-A03 sạch); nút vàng #FFC907 chữ nâu #5E270E font Be Vietnam Pro; Khỉ là PNG gốc."
+  fix: ""
+ANI-C06:
+  verdict: pass
+  evidence: "24 cảnh + nút là SVG vector (viewBox 960×540 phóng 2× ra 1920×1080 không vỡ); PNG Khỉ 512 px hiển thị ở 14% bề rộng = 269 px, nhỏ hơn gốc; PNG nền trong suốt để chồng lên cảnh."
+  fix: ""

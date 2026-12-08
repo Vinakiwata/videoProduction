@@ -51,7 +51,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ "12°C" (label, 64px, #FFC907) | 6,7,52,9.4 | none @0.05 0.4s |  |  |
+| e1 | chữ "12°C" (label, 84px, #FFC907) | 6,7,52,12.2 | none @0.05 0.4s |  |  |
 
 🔊 whoosh nhẹ ← e0.enter
 
@@ -63,7 +63,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ "12°C" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "12°C" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trùm chăn kín mít, chỉ lộ mắt. Chữ: 12°C
 
@@ -75,7 +75,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-CHAU-AU | 0,0,100,100 |  |  |  |
-| e1 | chữ "5°C mà dễ chịu?" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "5°C mà dễ chịu?" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -87,7 +87,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-CHAU-AU | 0,0,100,100 |  |  |  |
-| e1 | chữ "5°C mà dễ chịu?" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "5°C mà dễ chịu?" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Khỉ ở một thành phố châu Âu nắng, 5°C, một áo khoác, nhâm nhi cà phê ngoài trời, cười tươi. Chữ: 5°C
 
@@ -99,7 +99,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ ""Tại rét ẩm!"" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ ""Tại rét ẩm!"" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -113,7 +113,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "chỉ đúng một phần" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "chỉ đúng một phần" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -125,7 +125,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "chỉ đúng một phần" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "chỉ đúng một phần" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
 
@@ -135,8 +135,8 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "chỉ đúng một phần" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
-| ⭐ e7 | A-KHI-THAM-HOI | 80,60,14,24.9 | pop @0.05 0.4s | bob |  |
+| e1 | chữ "chỉ đúng một phần" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
+| ⭐ e7 | A-KHI-THAM-HOI | 75,50,20,35.6 | pop @0.05 0.4s | bob |  |
 
 🔊 pop ← e7.enter
 
@@ -163,7 +163,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "độ ẩm trên 85%" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "độ ẩm trên 85%" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -175,7 +175,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ "độ ẩm trên 85%" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "độ ẩm trên 85%" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Bảng điều tra kiểu thám tử, ảnh nghi phạm: giọt hơi nước đeo kính đen; nhãn "độ ẩm > 85%"
 
@@ -187,7 +187,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-CHAU-AU | 0,0,100,100 |  |  |  |
-| e1 | chữ "châu Âu: khô hơn" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "châu Âu: khô hơn" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -201,7 +201,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
-| e1 | chữ "nước dẫn nhiệt tốt?" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "nước dẫn nhiệt tốt?" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -213,7 +213,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
-| e1 | chữ "nước dẫn nhiệt tốt?" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "nước dẫn nhiệt tốt?" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"
 
@@ -225,7 +225,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HOP-HOI | 0,0,100,100 |  |  |  |
-| e1 | chữ "khoan đã!" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "khoan đã!" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -239,7 +239,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HOP-HOI | 0,0,100,100 |  |  |  |
-| e1 | chữ "ít hơi nước" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "ít hơi nước" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -253,7 +253,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HOP-HOI | 0,0,100,100 |  |  |  |
-| e1 | chữ "chưa tới vài / phần trăm" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "chưa tới vài / phần trăm" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -265,7 +265,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HOP-HOI | 0,0,100,100 |  |  |  |
-| e1 | chữ "chưa tới vài / phần trăm" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "chưa tới vài / phần trăm" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Hộp 1 m³ ghi 90% vẫn gần như trống, chỉ vài viên bi hơi nước
 
@@ -277,7 +277,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-THANH | 0,0,100,100 |  |  |  |
-| e1 | chữ "dẫn nhiệt gần / như bằng nhau" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "dẫn nhiệt gần / như bằng nhau" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -291,7 +291,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "chưa đủ bằng chứng" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "chưa đủ bằng chứng" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -303,7 +303,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "chưa đủ bằng chứng" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "chưa đủ bằng chứng" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
 
@@ -313,8 +313,8 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "chưa đủ bằng chứng" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
-| ⭐ e7 | A-KHI-NGAC-NHIEN | 80,60,14,24.9 | pop @0.05 0.4s | bob |  |
+| e1 | chữ "chưa đủ bằng chứng" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
+| ⭐ e7 | A-KHI-NGAC-NHIEN | 75,50,20,35.6 | pop @0.05 0.4s | bob |  |
 
 🔊 pop ← e7.enter
 
@@ -361,7 +361,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-LEN | 0,0,100,100 |  |  |  |
-| e1 | chữ "túi khí = / cách nhiệt" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "túi khí = / cách nhiệt" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -373,7 +373,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-LEN | 0,0,100,100 |  |  |  |
-| e1 | chữ "túi khí = / cách nhiệt" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "túi khí = / cách nhiệt" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Phóng to sợi len dưới kính hiển vi: hàng triệu túi khí nhỏ
 
@@ -396,7 +396,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "nước chiếm chỗ / túi khí" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "nước chiếm chỗ / túi khí" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -408,7 +408,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "nước chiếm chỗ / túi khí" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "nước chiếm chỗ / túi khí" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Mưa phùn bám vào sợi vải, túi khí bị nước chiếm chỗ, sợi vải xẹp xuống
 
@@ -420,7 +420,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "giả thuyết hàng đầu" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "giả thuyết hàng đầu" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -432,7 +432,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "giả thuyết hàng đầu" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "giả thuyết hàng đầu" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
 
@@ -442,7 +442,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-SOI-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "giả thuyết hàng đầu" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "giả thuyết hàng đầu" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
 
@@ -474,7 +474,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-QUAT | 0,0,100,100 |  |  |  |
-| e1 | chữ "thử: găng ẩm / trước quạt" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "thử: găng ẩm / trước quạt" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -486,7 +486,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-QUAT | 0,0,100,100 |  |  |  |
-| e1 | chữ "thử: găng ẩm / trước quạt" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "thử: găng ẩm / trước quạt" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm
 
@@ -496,7 +496,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-QUAT | 0,0,100,100 |  |  |  |
-| e1 | chữ "thử: găng ẩm / trước quạt" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "thử: găng ẩm / trước quạt" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm
 
@@ -521,7 +521,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BAN-DO | 0,0,100,100 |  |  |  |
-| e1 | chữ "áp cao Xi-bia" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "áp cao Xi-bia" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -555,7 +555,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
-| e1 | chữ "nhiệt độ cảm nhận" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "nhiệt độ cảm nhận" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -567,7 +567,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
-| e1 | chữ "nhiệt độ cảm nhận" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "nhiệt độ cảm nhận" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
 
@@ -577,7 +577,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-LOP-KHI | 0,0,100,100 |  |  |  |
-| e1 | chữ "nhiệt độ cảm nhận" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "nhiệt độ cảm nhận" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
 
@@ -589,7 +589,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-XE-MAY | 0,0,100,100 |  |  |  |
-| e1 | chữ "40 km/h giữa / trời 12°C" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "40 km/h giữa / trời 12°C" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -601,7 +601,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-XE-MAY | 0,0,100,100 |  |  |  |
-| e1 | chữ "40 km/h giữa / trời 12°C" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "40 km/h giữa / trời 12°C" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
 
@@ -611,7 +611,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-XE-MAY | 0,0,100,100 |  |  |  |
-| e1 | chữ "40 km/h giữa / trời 12°C" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "40 km/h giữa / trời 12°C" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
 
@@ -647,7 +647,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-CHAU-AU | 0,0,100,100 |  |  |  |
-| e1 | chữ "trong nhà 20°C" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "trong nhà 20°C" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -659,7 +659,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NHA-AU | 0,0,100,100 |  |  |  |
-| e1 | chữ "trong nhà 20°C" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "trong nhà 20°C" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Chia đôi màn hình: nhà châu Âu tường dày, cửa kính hai lớp, nhiệt kế trong nhà 20°C
 
@@ -691,7 +691,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NHA-HN | 0,0,100,100 |  |  |  |
-| e1 | chữ "trong nhà 14°C" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "trong nhà 14°C" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -703,7 +703,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NHA-HN | 0,0,100,100 |  |  |  |
-| e1 | chữ "trong nhà 14°C" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "trong nhà 14°C" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Nhà ống Hà Nội cửa rộng, sàn gạch men; nhiệt kế trong nhà 14°C
 
@@ -764,7 +764,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-24H | 0,0,100,100 |  |  |  |
-| e1 | chữ "12°C × 24 giờ vs / 5°C × 30 phút" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "12°C × 24 giờ vs / 5°C × 30 phút" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -776,7 +776,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-24H | 0,0,100,100 |  |  |  |
-| e1 | chữ "12°C × 24 giờ vs / 5°C × 30 phút" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "12°C × 24 giờ vs / 5°C × 30 phút" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Chữ to: 12°C × 24 giờ vs 5°C × 30 phút
 
@@ -801,7 +801,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HE | 0,0,100,100 |  |  |  |
-| e1 | chữ "quen nóng 38°C" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "quen nóng 38°C" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -813,7 +813,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-HN-MUA | 0,0,100,100 |  |  |  |
-| e1 | chữ "quen nóng 38°C" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "quen nóng 38°C" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Khỉ đổ mồ hôi giữa trưa hè 38°C, tua nhanh sang mùa đông run rẩy
 
@@ -845,7 +845,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-AO-LEN-GIO | 0,0,100,100 |  |  |  |
-| e1 | chữ "thiếu lớp chắn gió" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "thiếu lớp chắn gió" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -857,7 +857,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-AO-LEN-GIO | 0,0,100,100 |  |  |  |
-| e1 | chữ "thiếu lớp chắn gió" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "thiếu lớp chắn gió" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Mũi tên gió xuyên qua nhiều lớp áo len
 
@@ -869,7 +869,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NAO | 0,0,100,100 |  |  |  |
-| e1 | chữ "não chờ đợi lạnh" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "não chờ đợi lạnh" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -881,7 +881,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NAO | 0,0,100,100 |  |  |  |
-| e1 | chữ "não chờ đợi lạnh" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "não chờ đợi lạnh" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
 
@@ -891,7 +891,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NAO | 0,0,100,100 |  |  |  |
-| e1 | chữ "não chờ đợi lạnh" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "não chờ đợi lạnh" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
 
@@ -916,7 +916,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "4 thủ phạm" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "4 thủ phạm" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -928,7 +928,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BANG | 0,0,100,100 |  |  |  |
-| e1 | chữ "4 thủ phạm" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "4 thủ phạm" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Bảng điều tra hoàn chỉnh: 4 thủ phạm nối dây đỏ vào ảnh "RÉT BUỐT HÀ NỘI"
 
@@ -960,7 +960,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-3-LOP | 0,0,100,100 |  |  |  |
-| e1 | chữ "khô, ấm, chắn gió" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "khô, ấm, chắn gió" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -972,7 +972,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-3-LOP | 0,0,100,100 |  |  |  |
-| e1 | chữ "khô, ấm, chắn gió" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "khô, ấm, chắn gió" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
 
@@ -982,8 +982,8 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e0 | A-3-LOP | 0,0,100,100 |  |  |  |
-| e1 | chữ "khô, ấm, chắn gió" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
-| ⭐ e7 | A-KHI-NGAU | 80,60,14,24.9 | pop @0.05 0.4s | bob |  |
+| e1 | chữ "khô, ấm, chắn gió" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
+| ⭐ e7 | A-KHI-NGAU | 75,50,20,35.6 | pop @0.05 0.4s | bob |  |
 
 🔊 pop ← e7.enter
 
@@ -1017,7 +1017,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-PHONG-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "giữ ấm một / phòng nhỏ" (label, 64px, #FFC907) | 6,7,52,17 | pop @0.05 0.4s |  |  |
+| e1 | chữ "giữ ấm một / phòng nhỏ" (label, 84px, #FFC907) | 6,7,52,22.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -1029,7 +1029,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-PHONG-AM | 0,0,100,100 |  |  |  |
-| e1 | chữ "giữ ấm một / phòng nhỏ" (label, 64px, #FFC907) | 6,7,52,17 |  |  |  |
+| e1 | chữ "giữ ấm một / phòng nhỏ" (label, 84px, #FFC907) | 6,7,52,22.2 |  |  |  |
 
 *Ghi chú:* Thảm trên sàn gạch, khe cửa được bịt, một phòng nhỏ tỏa sáng ấm
 
@@ -1054,7 +1054,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NOM | 0,0,100,100 |  |  |  |
-| e1 | chữ "tập sau: nồm" (label, 64px, #FFC907) | 6,7,52,9.4 | pop @0.05 0.4s |  |  |
+| e1 | chữ "tập sau: nồm" (label, 84px, #FFC907) | 6,7,52,12.2 | pop @0.05 0.4s |  |  |
 
 🔊 pop nhẹ ← e1.enter
 
@@ -1066,7 +1066,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NOM | 0,0,100,100 |  |  |  |
-| e1 | chữ "tập sau: nồm" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "tập sau: nồm" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
 
@@ -1076,7 +1076,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NOM | 0,0,100,100 |  |  |  |
-| e1 | chữ "tập sau: nồm" (label, 64px, #FFC907) | 6,7,52,9.4 |  |  |  |
+| e1 | chữ "tập sau: nồm" (label, 84px, #FFC907) | 6,7,52,12.2 |  |  |  |
 
 *Ghi chú:* Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
 
@@ -1102,7 +1102,7 @@
 | e3 | chữ "Cảm ơn bạn / đã xem!" (title, 96px, #FFC907) | 32,18,44,25 | fade @0 0.3s |  |  |
 | e6 | chữ "Bạn thấy rét ở đâu buốt nhất?" (label, 56px, #FFFFFF) | 32,46,50,8.2 | fade @0.1 0.3s |  |  |
 | ⭐ e1 | A-NUT-DANG-KY | 32,60,22,11 | pop @0.25 0.4s | pulse |  |
-| e7 | A-KHI-VUI | 78,54,14,24.9 | pop @0.1 0.4s | bob |  |
+| e7 | A-KHI-VUI | 76,48,18,32 | pop @0.1 0.4s | bob |  |
 | e5 | chữ "Giọng đọc tạo bằng AI" (label, 30px, #FFFFFF) | 6,94,40,4.3 | fade @0 0.3s |  |  |
 
 🔊 click ← e1.enter

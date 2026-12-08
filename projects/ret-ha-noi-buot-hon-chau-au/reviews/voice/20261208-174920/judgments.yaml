@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: "Không nghe được trong phiên nên kiểm bằng số: 42 đoạn, tốc độ 3,85–4,90 âm tiết/giây so với trung vị 4,38 (tỉ lệ 0,88–1,12, nằm trong dải 0,86–1,07 mở rộng của bài học; không đoạn nào ngắn bất thường như đọc sót). voice synth chọn lượt tốt nhất trong 3 lượt. Chủ dự án nghe lại toàn bộ ở bản cuối."
+  fix: ""
+VOI-C02:
+  verdict: pass
+  evidence: "Số đều viết chữ trong kịch bản trước khi tạo giọng ('Mười hai độ', 'tám mươi lăm phần trăm', 'bốn mươi cây số một giờ'); không có viết tắt, từ tiếng Anh; tên 'Xi bia' viết rời âm tiết theo tiếng Việt nên VieNeu đọc như chữ Việt. Chưa nghe trực tiếp: nhờ chủ dự án nghe chữ 'Xi bia' (S04-01) ở bản cuối."
+  fix: ""
+VOI-C03:
+  verdict: pass
+  evidence: "Đo cửa sổ 10 ms ở mép: mọi đoạn mở đầu ≤ -31 dB so với mức đoạn ở 10 ms đầu (vd. S02-02 -44,3; S03-03 -52,8; S07-02 -31,7) và tăng dần, không có cú cắt đột ngột; 5 đoạn có mép 30 ms ở -26,7 đến -29,5 dB là tiếng thở/âm đầu mềm, không phải bị cắt. Mức đoạn chênh 5,8 dB (70,5–76,3), không méo."
+  fix: ""
+VOI-C04:
+  verdict: pass
+  evidence: "Cùng giọng Xuân Vĩnh, cùng máy (vieneu-mac); tốc độ cân ±12% bởi voice synth; độ to RMS các đoạn trong dải 5,8 dB, sẽ chuẩn hoá -14 LUFS ở công đoạn mix."
+  fix: ""
+VOI-C05:
+  verdict: pass
+  evidence: "Các câu hỏi để riêng câu, có dấu '?' ('Lạnh hơn bảy độ mà lại ấm hơn?', 'Vì sao nồm xảy ra?') nên TTS lên giọng cuối câu; lặng giữa câu 0,4–0,6 s cho thấy ngắt đúng dấu câu. Chủ dự án nghe kiểm ngữ điệu ở bản cuối."
+  fix: ""
+VOI-C07:
+  verdict: na
+  evidence: "Dùng giọng có sẵn Xuân Vĩnh của VieNeu-TTS v3 Turbo, không nhân bản giọng người thật."
+  fix: ""

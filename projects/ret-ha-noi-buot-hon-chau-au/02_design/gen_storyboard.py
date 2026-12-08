@@ -84,7 +84,7 @@ for si, (sc, g) in enumerate(segs):
         els = [{"id": "e0", "asset": asset, "box": {"x": 0, "y": 0, "w": 100, "h": 100}}]
         txt = TXT.get(sid, g.get("on_screen_text"))
         if txt:
-            t = wrap(txt); px = 64
+            t = wrap(txt); px = 84
             el = {"id": "e1", "text": t, "style": "label", "font_px": px, "color": "#FFC907", "box": lbl_box(t, px)}
             if k == 0:
                 el["enter"] = {"anim": "pop" if sid != "S01-01" else "none", "at": 0.05, "dur_s": 0.4, "ease": "back_out"}
@@ -94,7 +94,7 @@ for si, (sc, g) in enumerate(segs):
             sfx.append({"name": "whoosh nhẹ", "target": "e0", "event": "enter"})
         if sid in REACT and k == n - 1:
             m, note = REACT[sid]
-            els.append({"id": "e7", "asset": m, "box": {"x": 80, "y": 60, "w": 14, "h": 24.9},
+            els.append({"id": "e7", "asset": m, "box": {"x": 75, "y": 50, "w": 20, "h": 35.6},
                         "enter": {"anim": "pop", "at": 0.05, "dur_s": 0.4, "ease": "back_out"},
                         "loop": {"anim": "bob", "period_s": 2.0}})
             sfx.append({"name": "pop", "target": "e7", "event": "enter"})
@@ -118,7 +118,7 @@ shots.append({"id": "S08-03-a", "segment": "S08-03", "span": [0, 1], "purpose": 
   {"id": "e3", "text": "Cảm ơn bạn\nđã xem!", "style": "title", "font_px": 96, "color": "#FFC907", "box": {"x": 32, "y": 18, "w": 44, "h": 25.0}, "enter": {"anim": "fade", "at": 0.0, "dur_s": 0.3}},
   {"id": "e6", "text": "Bạn thấy rét ở đâu buốt nhất?", "style": "label", "font_px": 56, "color": "#FFFFFF", "box": {"x": 32, "y": 46, "w": 50, "h": 8.2}, "enter": {"anim": "fade", "at": 0.1, "dur_s": 0.3}},
   {"id": "e1", "asset": "A-NUT-DANG-KY", "box": {"x": 32, "y": 60, "w": 22, "h": 11}, "enter": {"anim": "pop", "at": 0.25, "dur_s": 0.4, "ease": "back_out"}, "loop": {"anim": "pulse", "period_s": 1.2}},
-  {"id": "e7", "asset": "A-KHI-VUI", "box": {"x": 78, "y": 54, "w": 14, "h": 24.9}, "enter": {"anim": "pop", "at": 0.1, "dur_s": 0.4, "ease": "back_out"}, "loop": {"anim": "bob", "period_s": 2.0}},
+  {"id": "e7", "asset": "A-KHI-VUI", "box": {"x": 76, "y": 48, "w": 18, "h": 32.0}, "enter": {"anim": "pop", "at": 0.1, "dur_s": 0.4, "ease": "back_out"}, "loop": {"anim": "bob", "period_s": 2.0}},
   {"id": "e5", "text": B["ai_disclosure"]["text"], "style": "label", "font_px": 30, "color": "#FFFFFF", "box": {"x": 6, "y": 94, "w": 40, "h": 4.3}, "enter": {"anim": "fade", "at": 0.0, "dur_s": 0.3}},
  ], "sfx": [{"name": "click", "target": "e1", "event": "enter"}],
  "notes": "Màn kết: logo, cảm ơn, câu hỏi bình luận, nút ĐĂNG KÝ, Khỉ vui mừng, nhãn AI sát mép dưới."})
