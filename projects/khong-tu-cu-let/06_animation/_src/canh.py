@@ -484,7 +484,7 @@ def sofa(mode="tu"):
         laugh = "".join(f'<path d="M{x} {y} q10 -14 20 0" stroke="{W}" stroke-width="6" fill="none" stroke-linecap="round"/>' for x, y in ((90, 360), (110, 330), (250, 340)))
         kids = body + arm + hd + body2 + hd2 + fe
         extra = laugh
-    return svg(VB, g("room", back), g("kid", kids), g("fx", extra), g("sofa", front))
+    return svg(VB, g("room", back, front), g("kid", kids), g("fx", extra), g("sofa", ""))
 
 
 def long_tay():
@@ -517,8 +517,20 @@ def can_canh(mode):
     return svg(VB, g("table", wood_top(), item), g("hands", hnd), g("dots", dots))
 
 
-S = {"A-SOFA-TU": sofa("tu"), "A-SOFA-BAN": sofa("ban"), "A-LONG-TAY": long_tay()}
+def robot_lab():
+    bg = f'<rect width="540" height="960" fill="{WALL}"/><rect y="700" width="540" height="260" fill="{SAND_D}"/><rect y="700" width="540" height="14" fill="{WOOD}"/>'
+    hnd = hand(330, 700, 1.25) + f'<rect x="282" y="916" width="96" height="80" rx="28" fill="{ORANGE}"/>'
+    base = f'<rect x="20" y="600" width="150" height="110" rx="24" fill="{STEEL_D}"/>'
+    arm = (f'<path d="M95 600 L95 330 L300 300 L330 700" stroke="{STEEL}" stroke-width="40" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+           + "".join(f'<circle cx="{x}" cy="{y}" r="28" fill="{STEEL_D}"/><circle cx="{x}" cy="{y}" r="10" fill="{ICE}"/>' for x, y in ((95, 330), (300, 300))))
+    foam = f'<rect x="295" y="700" width="70" height="56" rx="18" fill="{Y}"/>'
+    lamp = f'<circle cx="60" cy="640" r="12" fill="{LEAF}"/>'
+    return svg(VB, g("room", bg, base, lamp, arm), g("kid", hnd), g("fx", foam), g("sofa", ""))
+
+
+S = {"A-SOFA-TU": sofa("tu"), "A-SOFA-BAN": sofa("ban"), "A-LONG-TAY": long_tay(), "A-ROBOT": robot_lab()}
 LAYERS = {k: ["room", "kid", "fx", "sofa"] for k in S}
 MOTION = {"A-SOFA-TU": [{"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 3.0}],
           "A-SOFA-BAN": [{"layer": "kid", "recipe": "bob", "amp": 5, "ax": 0, "period_s": 0.8}, {"layer": "fx", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 0.6}],
-          "A-LONG-TAY": [{"layer": "fx", "recipe": "bob", "amp": 10, "ax": 30, "period_s": 1.2}]}
+          "A-LONG-TAY": [{"layer": "fx", "recipe": "bob", "amp": 10, "ax": 30, "period_s": 1.2}],
+          "A-ROBOT": [{"layer": "fx", "recipe": "bob", "amp": 6, "ax": 14, "period_s": 0.6}]}

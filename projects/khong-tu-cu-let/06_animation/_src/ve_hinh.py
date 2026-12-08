@@ -123,7 +123,6 @@ BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "a
 MOTION = {
     "A-TIEU-NAO": [BOB("think", 10, 0, 1.6), TW("brain", 0.75, 1.6)],
     "A-TIN-HIEU": [BOB("big", 14, 0, 0.8), BOB("small", 4, 0, 0.8), TW("arrow", 0.4, 1.0)],
-    "A-ROBOT": [BOB("foam", 10, 8, 0.5), BOB("handle", 10, 8, 0.5)],
     "A-DONG-HO": [BOB("bars", 8, 0, 1.2), TW("clock", 0.7, 1.0)],
     "A-LUOI": [BOB("tongue", 8, 0, 1.6), TW("cross", 0.5, 1.0)],
     "A-BINH-LUAN": [TW("heart", 0.5, 1.0)],
