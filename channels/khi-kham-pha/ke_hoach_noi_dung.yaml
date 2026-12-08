@@ -3,6 +3,8 @@
 # Cách làm: 2 loạt (series) cố định theo hai nhóm chủ đề giữ người tốt nhất + 1 loạt động vật; mỗi video hứa tập sau.
 # Chủ đề chỉ là dự kiến: khi sản xuất vẫn phải tra nguồn (vp-kich-ban). Trạng thái: da_lam | cho_giong | ke_hoach.
 nhip_dang: 1 video mỗi 2 ngày, cùng giờ (gợi ý 19:00), xoay vòng ba loạt
+da_bo:
+- {slug: mat-trong-guong, ngay: 2026-12-08, ly_do: chủ dự án bỏ (đã dừng ở bộ giọng; thư mục dự án giữ lại trong repo để tham khảo)}
 loat:
 - id: nao-lua
   ten: Não bạn đang lừa bạn
@@ -10,10 +12,9 @@ loat:
   danh_sach_phat: Não bạn đang lừa bạn
   tap:
   - {so: 1, slug: ao-giac-am-thanh, tieu_de: "Não bạn sẽ nghe thấy một câu không hề có thật 🎧", trang_thai: da_lam}
-  - {so: 2, slug: mat-trong-guong, tieu_de: "Gương mặt bạn thấy mỗi ngày, người khác chưa từng thấy", trang_thai: cho_giong}
-  - {so: 3, slug: khong-tu-cu-let, tieu_de: "Bạn không thể tự cù lét chính mình", y: tiểu não đoán trước cử động của chính bạn nên não "tắt bớt" cảm giác, trang_thai: ke_hoach}
-  - {so: 4, slug: chop-mat-khong-toi, tieu_de: "Mỗi ngày bạn nhắm mắt hàng nghìn lần mà không hề thấy tối", y: não che khoảng tối khi chớp mắt, trang_thai: ke_hoach}
-  - {so: 5, slug: ban-do-vi-giac, tieu_de: "Bản đồ vị giác trên lưỡi bạn học ở trường là sai", y: mọi vùng lưỡi đều nếm được cả 5 vị — gỡ hiểu lầm, trang_thai: ke_hoach}
+  - {so: 2, slug: khong-tu-cu-let, tieu_de: "Bạn không thể tự cù lét chính mình", y: tiểu não đoán trước cử động của chính bạn nên não "tắt bớt" cảm giác, trang_thai: ke_hoach}
+  - {so: 3, slug: chop-mat-khong-toi, tieu_de: "Mỗi ngày bạn nhắm mắt hàng nghìn lần mà không hề thấy tối", y: não che khoảng tối khi chớp mắt, trang_thai: ke_hoach}
+  - {so: 4, slug: ban-do-vi-giac, tieu_de: "Bản đồ vị giác trên lưỡi bạn học ở trường là sai", y: mọi vùng lưỡi đều nếm được cả 5 vị — gỡ hiểu lầm, trang_thai: ke_hoach}
 - id: khong-lo
   ten: Khổng lồ mà vẫn…
   ly_do: con số lớn + nghịch lý — tàu thép 48,7%, máy bay 400 tấn 44,7%
