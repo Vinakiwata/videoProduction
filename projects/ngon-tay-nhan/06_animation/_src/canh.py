@@ -223,33 +223,55 @@ def finger(x0, y0, x1, y1, w, wrinkled=False, skin=SKIN, nerve=False, bend=0.0):
 SKIN_S = "#E3BC78"  # bóng da (scene_colors)
 
 
+def _taper(x, y, w, L, a, tip=0.88, curl=0.0):
+    """Ngón thon: gốc rộng w, đầu hẹp tip·w, đầu tròn; hơi cong (curl) — toạ độ quay quanh gốc (x, y)."""
+    hb, ht = w / 2, w * tip / 2
+    d = (f"M{-hb:.1f} 0 C{-hb:.1f} {-L * 0.45:.1f} {-ht - 1 + curl:.1f} {-L * 0.7:.1f} {-ht + curl:.1f} {-L + ht:.1f} "
+         f"A{ht:.1f} {ht:.1f} 0 0 1 {ht + curl:.1f} {-L + ht:.1f} C{ht + 1 + curl:.1f} {-L * 0.7:.1f} {hb:.1f} {-L * 0.45:.1f} {hb:.1f} 0Z")
+    return d, f"translate({x} {y}) rotate({a})"
+
+
 def hand(cx, cy, s, wrinkled=False, nerve_cut=False, flip=False, rot=0):
-    """Bàn tay hoạt hình tròn trịa, thân thiện: ngón ngắn mập đầu tròn, không đường viền tối, nếp nhăn nhạt."""
+    """Bàn tay tự nhiên kiểu hoạt hình: ngón thon có khớp, độ dài khác nhau, xoè nhẹ; gò ngón cái; ngón cái 2 đốt chếch ra."""
     fx = -1 if flip else 1
-    FG = ((-37, 22, 26, 108, -10), (-13, 14, 27, 128, -3), (13, 14, 27, 122, 3), (37, 24, 24, 96, 10))
+    # (gốc x, gốc y, bề rộng, dài, góc, cong)
+    FG = ((-35, 30, 30, 102, -10, -2), (-11, 20, 31, 122, -3, -1), (14, 20, 30, 116, 4, 1), (37, 32, 26, 90, 11, 2))
+    TH = (-40, 104, 34, 94, -46, 5)
 
     def shapes(col, dy=0):
-        palm = (f'<path d="M-52 {20 + dy} C-58 70 -54 116 -40 146 L40 146 C54 116 58 70 52 {20 + dy} C34 {6 + dy} -34 {6 + dy} -52 {20 + dy}Z" fill="{col}"/>'
-                f'<path d="M-44 {124 + dy} C-40 150 -40 165 -40 180 L40 180 C40 165 40 150 44 {140 + dy}Z" fill="{col}"/>')
-        fing = "".join(f'<rect x="{-w / 2}" y="{-L + dy}" width="{w}" height="{L + 30}" rx="{w / 2}" fill="{col}" transform="translate({x} {y}) rotate({a})"/>' for x, y, w, L, a in FG)
-        thumb = f'<rect x="-14" y="{-86 + dy}" width="29" height="106" rx="14.5" fill="{col}" transform="translate(-40 100) rotate(-52)"/>'
-        return thumb + palm + fing
+        palm = (f'<path d="M-50 {28 + dy} C-58 62 -64 92 -60 116 C-56 140 -46 150 -36 156 L36 156 '
+                f'C46 146 54 120 54 90 C54 66 52 44 48 {26 + dy} C30 {10 + dy} -30 {10 + dy} -50 {28 + dy}Z" fill="{col}"/>'
+                f'<path d="M-38 {146 + dy} C-37 162 -37 172 -37 190 L37 190 C37 172 37 162 36 {146 + dy}Z" fill="{col}"/>')
+        out = ""
+        for x, y, w, L, a, c in FG + (TH,):
+            d, tr = _taper(x, y + dy, w, L, a, curl=c)
+            out += f'<path d="{d}" fill="{col}" transform="{tr}"/>'
+        return out + palm
 
-    wr = ""
-    if wrinkled:
-        for x, y, w, L, a in FG:
+    det = ""
+    for x, y, w, L, a, c in FG:
+        tr = f"translate({x} {y}) rotate({a})"
+        for f in (0.42, 0.7):  # nếp khớp rất nhạt
+            yy = -L * f
+            det += f'<path d="M{-w * 0.22:.1f} {yy:.1f} Q0 {yy + 3:.1f} {w * 0.22:.1f} {yy:.1f}" stroke="{SKIN_S}" stroke-width="2.2" fill="none" stroke-linecap="round" transform="{tr}"/>'
+        if wrinkled:
             for k in range(3):
-                yy = -L + 14 + k * 11
-                wr += (f'<path d="M{-w * 0.3:.1f} {yy} Q0 {yy + 5} {w * 0.3:.1f} {yy}" stroke="{SKIN_S}" stroke-width="3.2" fill="none" stroke-linecap="round" '
-                       f'transform="translate({x} {y}) rotate({a})"/>')
+                yy = -L + w * 0.75 + k * 8
+                det += f'<path d="M{-w * 0.26:.1f} {yy:.1f} Q0 {yy + 4:.1f} {w * 0.26:.1f} {yy:.1f}" stroke="{SKIN_S}" stroke-width="2.6" fill="none" stroke-linecap="round" transform="{tr}"/>'
+    x, y, w, L, a, c = TH
+    tr = f"translate({x} {y}) rotate({a})"
+    det += f'<path d="M{-w * 0.22:.1f} {-L * 0.5:.1f} Q0 {-L * 0.5 + 3:.1f} {w * 0.22:.1f} {-L * 0.5:.1f}" stroke="{SKIN_S}" stroke-width="2.2" fill="none" stroke-linecap="round" transform="{tr}"/>'
+    if wrinkled:
         for k in range(3):
-            yy = -76 + k * 10
-            wr += (f'<path d="M-8 {yy} Q0 {yy + 4} 8 {yy}" stroke="{SKIN_S}" stroke-width="3.2" fill="none" stroke-linecap="round" transform="translate(-40 100) rotate(-52)"/>')
+            yy = -L + w * 0.75 + k * 8
+            det += f'<path d="M{-w * 0.24:.1f} {yy:.1f} Q0 {yy + 4:.1f} {w * 0.24:.1f} {yy:.1f}" stroke="{SKIN_S}" stroke-width="2.6" fill="none" stroke-linecap="round" transform="{tr}"/>'
+    # gò ngón cái + một đường chỉ tay mờ cho có khối
+    det += f'<path d="M-30 64 C-34 96 -30 122 -14 140" stroke="{SKIN_S}" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>'
     nerve = ""
     if nerve_cut:
-        nerve = (f'<path d="M0 150 L0 112" stroke="{Y}" stroke-width="8" stroke-dasharray="2 14" fill="none" stroke-linecap="round"/>'
-                 f'<path d="M0 94 C-4 90 -10 40 -12 -60" stroke="#8C8C94" stroke-width="6" stroke-dasharray="2 14" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>')
-    body = f'<g opacity="0.35">{shapes(DEEP, 8)}</g>' + shapes(SKIN_S, 5) + shapes(SKIN) + wr + nerve
+        nerve = (f'<path d="M4 182 L4 146" stroke="{Y}" stroke-width="8" stroke-dasharray="2 14" fill="none" stroke-linecap="round"/>'
+                 f'<path d="M4 126 C2 90 -6 40 -10 -60" stroke="#8C8C94" stroke-width="6" stroke-dasharray="2 14" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>')
+    body = f'<g opacity="0.3">{shapes(DEEP, 7)}</g>' + shapes(SKIN) + det + nerve
     return f'<g transform="translate({cx} {cy}) rotate({rot}) scale({s * fx} {s})">{body}</g>'
 
 
