@@ -1,0 +1,29 @@
+# Hồ sơ nền tảng — YouTube video thường (ngang 16:9), cho chuyên mục video dài của Khỉ Khám Phá (chủ dự án yêu cầu 08/12/2026).
+id: youtube
+name: YouTube (video ngang)
+canvas:
+  width: 1920
+  height: 1080
+  fps: 30
+max_duration_s: 43200
+safe_margins_px:
+  top: 54
+  bottom: 120
+  left: 96
+  right: 96
+ui_zones:
+- x: 0
+  y: 960
+  w: 1920
+  h: 120
+  label: Thanh tiến trình và nút điều khiển trình phát (hiện khi tạm dừng/di chuột)
+- x: 1536
+  y: 864
+  w: 384
+  h: 216
+  label: Vùng màn hình kết thúc/thẻ (chỉ 20 giây cuối)
+source:
+  name: YouTube Help - Add end screens to videos; lề an toàn hành động 5% (chuẩn truyền hình SMPTE RP 2046-1)
+  url: https://support.google.com/youtube/answer/6388789
+checked: '2026-12-08'
+notes: 'Video ngang không có giao diện che cố định như Shorts; lề 5% ngang, 5% trên và chừa thanh điều khiển dưới.'
