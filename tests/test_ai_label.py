@@ -70,9 +70,10 @@ def test_ai_label_not_required(lp):
     assert r.status == "pass" and "không khai báo" in r.evidence
 
 
-def test_channel_has_ai_disclosure():
+def test_channel_no_ai_disclosure_by_owner_decision():
+    # Chủ dự án quyết định bỏ nhãn AI trên hình từ 08/12/2026 (tự gắn nhãn trên nền tảng).
     ch = load_channel("khi-kham-pha")
-    assert ch["brand"]["ai_disclosure"]["text"] == LABEL
+    assert "ai_disclosure" not in ch["brand"]
 
 
 def test_design_checklist_v7():
@@ -122,8 +123,6 @@ def test_bottom_edge_label_exempt_from_text_size_and_safe_area(bp):
     assert r.status == "fail" and "e6" in r.evidence                     # chữ khác vẫn phải ≥ 48 px
 
 
-def test_channel_label_bottom_edge():
-    assert load_channel("khi-kham-pha")["brand"]["ai_disclosure"] == {"text": LABEL, "font_px": 30, "where": "bottom_edge"}
 
 
 def test_presentation_marks_bottom_edge_label_safe_exempt():

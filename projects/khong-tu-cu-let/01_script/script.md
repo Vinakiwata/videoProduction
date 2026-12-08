@@ -21,9 +21,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:04.7 | S02-01 | 🎙️ giọng | Mỗi khi bạn cử động, tiểu não ở phía sau đầu đoán trước cảm giác sắp tới. <sub>[SRC1, SRC4]</sub> | Hình não: tiểu não phía sau sáng vàng, bong bóng dự đoán |  | 3.7 |
-| 00:08.4 | S02-02 | 🎙️ giọng | Nó báo cho vùng cảm giác bớt phản ứng, nên cú cù của chính bạn bị làm nhẹ đi. <sub>[SRC1, SRC2]</sub> | Tín hiệu cảm giác thu nhỏ lại |  | 4.1 |
-| 00:12.5 | S02-03 | 🎙️ giọng | Người khác cù thì não không đoán được, cảm giác ập tới nguyên vẹn. <sub>[SRC1, SRC5]</sub> | Bạn bè cù bằng lông vũ, bạn nhỏ cười nắc nẻ |  | 3 |
+| 00:04.7 | S02-01 | 🎙️ giọng | Mỗi khi bạn cử động, tiểu não ở phía sau đầu đoán trước cảm giác sắp tới. <sub>[SRC1, SRC4]</sub> | Hình não: tiểu não phía sau sáng vàng, bong bóng dự đoán |  | 3.6 |
+| 00:08.3 | S02-02 | 🎙️ giọng | Nó báo cho vùng cảm giác bớt phản ứng, nên cú cù của chính bạn bị làm nhẹ đi. <sub>[SRC1, SRC2]</sub> | Tín hiệu cảm giác thu nhỏ lại |  | 4.1 |
+| 00:12.4 | S02-03 | 🎙️ giọng | Người khác cù thì não không đoán được, cảm giác ập tới nguyên vẹn. <sub>[SRC1, SRC5]</sub> | Bạn bè cù bằng lông vũ, bạn nhỏ cười nắc nẻ |  | 3 |
 
 ## S03 · Thí nghiệm rô bốt
 
@@ -31,9 +31,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:15.5 | S03-01 | 🎙️ giọng | Các nhà khoa học cho người tự cù mình qua một cánh tay rô bốt. <sub>[SRC3]</sub> | Tay trái điều khiển rô bốt, rô bốt cầm miếng xốp cù lòng bàn tay phải |  | 3.2 |
-| 00:18.7 | S03-02 | 🎙️ giọng | Khi rô bốt làm chậm chỉ một phần năm giây, cảm giác nhột quay trở lại. <sub>[SRC3, SRC1]</sub> | Đồng hồ 0,2 giây; cột nhột tăng dần |  | 3.4 |
-| 00:22.1 | S03-03 | 🎙️ giọng | Nhờ bộ lọc này, não không bị phân tâm bởi những đụng chạm do chính bạn gây ra. <sub>[SRC4, SRC5]</sub> | Bạn nhỏ đi lại tự nhiên, não lọc bớt tín hiệu nhỏ; Khỉ đọc sách |  | 3.9 |
+| 00:15.4 | S03-01 | 🎙️ giọng | Các nhà khoa học cho người tự cù mình qua một cánh tay rô bốt. <sub>[SRC3]</sub> | Tay trái điều khiển rô bốt, rô bốt cầm miếng xốp cù lòng bàn tay phải |  | 3.2 |
+| 00:18.6 | S03-02 | 🎙️ giọng | Khi rô bốt làm chậm chỉ một phần năm giây, cảm giác nhột quay trở lại. <sub>[SRC3, SRC1]</sub> | Đồng hồ 0,2 giây; cột nhột tăng dần |  | 3.4 |
+| 00:22.0 | S03-03 | 🎙️ giọng | Nhờ bộ lọc này, não không bị phân tâm bởi những đụng chạm do chính bạn gây ra. <sub>[SRC4, SRC5]</sub> | Bạn nhỏ đi lại tự nhiên, não lọc bớt tín hiệu nhỏ; Khỉ đọc sách |  | 3.9 |
 
 ## S04 · Kết
 
@@ -41,11 +41,11 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:26.0 | S04-01 | 🎙️ giọng | Bạn có tự cù được mình không? Thử rồi bình luận cho Khỉ nhé! | Bạn nhỏ trên sofa; bong bóng bình luận 'được không?', Khỉ vui | pop | 3 |
-| 00:29.0 | S04-02 | 🎙️ giọng | Tập sau: bản đồ vị giác học ở trường là sai. | Chiếc lưỡi với bản đồ vùng vị bị gạch |  | 2.4 |
-| 00:31.4 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
+| 00:25.9 | S04-01 | 🎙️ giọng | Bạn có tự cù được mình không? Thử rồi bình luận cho Khỉ nhé! | Bạn nhỏ trên sofa; bong bóng bình luận 'được không?', Khỉ vui | pop | 3 |
+| 00:28.9 | S04-02 | 🎙️ giọng | Tập sau: bản đồ vị giác học ở trường là sai. | Chiếc lưỡi với bản đồ vùng vị bị gạch |  | 2.4 |
+| 00:31.3 | S04-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé! | Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI | click | 3.2 |
 
-**Tổng thời lượng: 34.6 giây**
+**Tổng thời lượng: 34.5 giây**
 
 ## Nguồn
 

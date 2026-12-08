@@ -1,0 +1,248 @@
+assets:
+- id: A-LONG-TAY
+  file: assets/A-LONG-TAY.svg
+  kind: scene
+  description: 'Cận cảnh: một bàn tay hoạt hình (ngón thon, tay áo cam) mở trên nền xanh sofa, chiếc lông vũ trắng lớn quét qua lòng bàn tay'
+  layers:
+  - room
+  - kid
+  - fx
+  - sofa
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 10
+    ax: 30
+    period_s: 1.2
+- id: A-SOFA-TU
+  file: assets/A-SOFA-TU.svg
+  kind: scene
+  description: 'Phòng khách tường xanh nhạt, tranh treo tường, sofa xanh: bạn nhỏ áo cam ngồi tự cù cổ mình bằng lông vũ, mặt tỉnh bơ'
+  layers:
+  - room
+  - kid
+  - fx
+  - sofa
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 3.0
+- id: A-SOFA-BAN
+  file: assets/A-SOFA-BAN.svg
+  kind: scene
+  description: 'Cùng sofa: bạn áo xanh lá vươn tay cù bạn nhỏ bằng lông vũ, bạn nhỏ cười há miệng, nét cười bay quanh đầu'
+  layers:
+  - room
+  - kid
+  - fx
+  - sofa
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 0.8
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.6
+- id: A-ROBOT
+  file: assets/A-ROBOT.svg
+  kind: scene
+  description: 'Phòng thí nghiệm: cánh tay rô bốt xám trên đế, đầu cầm miếng xốp vàng chạm lòng bàn tay một bàn tay hoạt hình (tay áo cam) đặt trên bàn'
+  layers:
+  - room
+  - kid
+  - fx
+  - sofa
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 6
+    ax: 14
+    period_s: 0.6
+- id: A-TIEU-NAO
+  file: assets/A-TIEU-NAO.svg
+  kind: diagram
+  description: 'Sơ đồ cao: não nhìn nghiêng, tiểu não phía sau dưới tô vàng; bong bóng suy nghĩ có dấu hỏi'
+  layers:
+  - brain
+  - think
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: think
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: brain
+    recipe: twinkle
+    lo: 0.75
+    hi: 1
+    period_s: 1.6
+- id: A-TIN-HIEU
+  file: assets/A-TIN-HIEU.svg
+  kind: diagram
+  description: 'Sơ đồ cao: sóng tín hiệu cam lớn ở trên, mũi tên trắng chỉ xuống, sóng vàng nhỏ ở dưới (cảm giác bị làm nhẹ)'
+  layers:
+  - big
+  - arrow
+  - small
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: big
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 0.8
+  - layer: small
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 0.8
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.0
+- id: A-DONG-HO
+  file: assets/A-DONG-HO.svg
+  kind: diagram
+  description: 'Sơ đồ cao: đồng hồ bấm giờ có cung vàng nhỏ (0,2 giây); ba cột nhột tăng dần, cột cao nhất vàng'
+  layers:
+  - clock
+  - bars
+  - axis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+  - layer: clock
+    recipe: twinkle
+    lo: 0.7
+    hi: 1
+    period_s: 1.0
+- id: A-LUOI
+  file: assets/A-LUOI.svg
+  kind: diagram
+  description: 'Sơ đồ cao: chiếc lưỡi cam chia vùng nét đứt, gạch chéo trắng (bản đồ vị giác sai)'
+  layers:
+  - tongue
+  - cross
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tongue
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+  - layer: cross
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — tự cù không thấy nhột
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — não lọc bớt
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời thử và bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

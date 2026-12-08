@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 14 asset (13 khung). assets.yaml đủ 14 mục (animation sync): 10 SVG vẽ bằng _src/canh.py và ve_hinh.py (4 cảnh: cận bàn tay + lông vũ, sofa tự cù, sofa bạn bè cù, phòng thí nghiệm rô bốt; 6 sơ đồ/icon/nút), 4 PNG linh vật chép từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem từng cảnh cỡ 540×960 và ghép thử cả 13 khung bằng hình thật theo box storyboard (/tmp/sx_ghep.png). Sửa sau khi xem: sofa phía trước vẽ dưới bạn nhỏ (trước đó che mất chân, bạn nhỏ như lơ lửng); rô bốt đổi từ sơ đồ trừu tượng sang cảnh phòng thí nghiệm có bàn tay thật, cánh tay rô bốt vẽ phía sau bàn tay và miếng xốp chạm lòng bàn tay.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: lông vũ quét qua lại trên lòng bàn tay (bob ngang 30, 1,2 s); bạn nhỏ thở nhẹ; bạn nhỏ cười rung nhanh, nét cười nhấp nháy; xốp rô bốt cù qua lại (0,6 s); bong bóng suy nghĩ nhún, não nhấp nháy nhẹ; sóng tín hiệu nhún; cột nhột nhún; lưỡi nhún, gạch chéo nhấp nháy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không dùng bộ lọc nhoè. Hình lặp lại dùng chung hàm: hand() cho mọi bàn tay (kiểu chủ dự án đã duyệt), feather() cho mọi lông vũ, figure() cho bạn nhỏ và bạn bè, living() cho phòng khách.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 10 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất rộng 24% × 1080 = 259 px ≤ 512 px.
+  fix: ''
