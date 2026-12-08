@@ -1,0 +1,826 @@
+meta:
+  title: Buổi sáng bạn cao hơn buổi tối
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng ngủ màu tự nhiên — bạn nhỏ áo cam đứng sát thước đo trên tường, buổi sáng nắng qua cửa sổ / buổi tối trăng; vạch vàng buổi sáng trên đỉnh đầu, vạch trắng buổi tối thấp hơn; cột sống hiện mờ trên lưng; bạn nhỏ ngủ trong chăn; sơ đồ (đĩa đệm bị ép, cột sống sáng/tối, đĩa phồng lại, cột giờ đầu, thìa và đũa) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Bí mật cơ thể #2' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ đứng cạnh thước đo, chữ móc hiện sẵn
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-PHONG-SANG
+  kind: scene
+  description: 'Phòng ngủ buổi sáng: tường xanh nhạt, sàn gỗ, cửa sổ có mặt trời; thước đo trắng trên tường; bạn nhỏ áo cam đứng sát thước, vạch vàng ngang đỉnh đầu'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHONG-TOI
+  kind: scene
+  description: 'Cùng phòng buổi tối, trăng ngoài cửa sổ: bạn nhỏ đứng chỗ cũ, đỉnh đầu ngang vạch trắng thấp hơn vạch vàng buổi sáng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHONG-XRAY
+  kind: scene
+  description: 'Cùng phòng buổi sáng: cột sống hiện mờ trên lưng bạn nhỏ — đốt trắng xen đĩa đệm vàng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHONG-DONGHO
+  kind: scene
+  description: Cùng phòng buổi sáng, thêm đồng hồ tròn trên tường cạnh thước đo
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NAM-NGU
+  kind: scene
+  description: 'Phòng tối: bạn nhỏ ngủ trên giường gỗ, đắp chăn xanh, mắt nhắm; chữ z bay lên; trăng ngoài cửa sổ'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DIA-EP
+  kind: diagram
+  description: 'Sơ đồ cao: ba đốt sống trắng xen hai đĩa đệm vàng dẹt; mũi tên cam ép xuống; giọt nước xanh thoát ra hai bên'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-COT-SONG
+  kind: diagram
+  description: 'Sơ đồ cao: hai cột sống cạnh nhau — buổi sáng đĩa dày, buổi tối đĩa mỏng nên cột thấp hơn; vạch vàng nét đứt ở đỉnh cột sáng, mũi tên cam chỉ phần hụt'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DIA-PHONG
+  kind: diagram
+  description: 'Sơ đồ cao: ba đốt sống xen hai đĩa đệm vàng dày; giọt nước xanh đi vào từ hai bên'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GIO-DAU
+  kind: diagram
+  description: 'Sơ đồ cao: hai cột — cột vàng ''giờ đầu'' cao hơn cột trắng ''cả ngày còn lại''; mặt trời mọc trên cột vàng'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-THIA-DUA
+  kind: diagram
+  description: 'Sơ đồ cao: một chiếc thìa trắng và đôi đũa vàng đặt cạnh nhau'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — hụt gần 2 cm
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-DOC-SACH
+  kind: mascot
+  description: Khỉ đọc sách — đo cùng một giờ
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: doc-sach
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời đo và bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Điều bất ngờ về chính cơ thể bạn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sáng cao hơn tối
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+  - id: e9
+    text: 'Bí mật cơ thể #2'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 20
+      w: 44
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: bạn nhỏ đứng sát thước đo, vạch vàng trên đầu, chữ móc và nhãn loạt hiện sẵn ở khung 0.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.5
+  purpose: Buổi tối thấp hơn vạch sáng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-TOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tối: hụt
+
+      gần 2 cm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.5
+  - 1
+  purpose: Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-TOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tối: hụt
+
+      gần 2 cm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 44
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 0.5
+  purpose: Thủ phạm ở cột sống
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thủ phạm:
+
+      đĩa đệm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-b
+  segment: S02-01
+  span:
+  - 0.5
+  - 1
+  purpose: Đĩa đệm giữa các đốt sống
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-XRAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thủ phạm:
+
+      đĩa đệm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e3
+    text: đĩa đệm
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 8
+      y: 52
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 0.5
+  purpose: Cả ngày đứng, đi, ngồi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-XRAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sức nặng
+
+      ép nước ra'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-b
+  segment: S02-02
+  span:
+  - 0.5
+  - 1
+  purpose: Đĩa bị ép, nước thoát ra
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'sức nặng
+
+      ép nước ra'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e2
+    asset: A-DIA-EP
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Cộng cả cột sống lại
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'cộng lại:
+
+      cả xăng ti mét'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-COT-SONG
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: sáng
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 20.8
+      y: 68.3
+      w: 18
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e5
+    text: tối
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 53.2
+      y: 68.3
+      w: 14
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 0.5
+  purpose: Đêm nằm ngủ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NAM-NGU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ngủ: đĩa đệm
+
+      phồng lại'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-b
+  segment: S03-01
+  span:
+  - 0.5
+  - 1
+  purpose: Đĩa hút nước phồng lại
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'ngủ: đĩa đệm
+
+      phồng lại'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e2
+    asset: A-DIA-PHONG
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Hơn nửa phần hụt trong giờ đầu
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'giờ đầu:
+
+      hụt hơn một nửa'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GIO-DAU
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: giờ đầu
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 19.7
+      y: 67.6
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e5
+    text: còn lại
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 47.6
+      y: 67.6
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Đo cùng một giờ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-DONGHO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    text: đo cùng một giờ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-DOC-SACH
+    box:
+      x: 60
+      y: 50
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ đọc sách (phản ứng 2).
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Phép thử tự làm và bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-TOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'tối nay đo,
+
+      sáng mai đo'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 40
+      y: 58
+      w: 42
+      h: 13.29
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: … mm?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 43
+      y: 61
+      w: 36
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 44
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: thìa sắt và đũa gỗ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập sau: thìa
+
+      lạnh hơn đũa?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THIA-DUA
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
