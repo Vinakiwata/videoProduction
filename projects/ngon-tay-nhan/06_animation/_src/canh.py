@@ -220,23 +220,37 @@ def finger(x0, y0, x1, y1, w, wrinkled=False, skin=SKIN, nerve=False, bend=0.0):
     return out
 
 
-def hand(cx, cy, s, wrinkled=False, nerve_cut=False, flip=False):
-    """Bàn tay mở mềm mại: lòng bàn tay là khối cong liền, ngón thon hơi cong, ngón cái chếch."""
+SKIN_S = "#E3BC78"  # bóng da (scene_colors)
+
+
+def hand(cx, cy, s, wrinkled=False, nerve_cut=False, flip=False, rot=0):
+    """Bàn tay hoạt hình tròn trịa, thân thiện: ngón ngắn mập đầu tròn, không đường viền tối, nếp nhăn nhạt."""
     fx = -1 if flip else 1
-    pd = ("M-62 0 C-70 50 -72 100 -55 135 C-45 160 -38 175 -36 215 L36 215 C38 175 46 158 56 132 "
-          "C70 96 70 46 64 0 C40 -14 -40 -14 -62 0 Z")
-    palm = (f'<path d="{pd}" fill="{DEEP}" fill-opacity="0.22" transform="translate(4 6)"/>'
-            f'<path d="{pd}" fill="{SKIN}" stroke="{WOOD}" stroke-opacity="0.35" stroke-width="2.5"/>'
-            f'<path d="M-30 70 C-10 95 20 98 42 80" stroke="{WOOD}" stroke-opacity="0.25" stroke-width="3" fill="none" stroke-linecap="round"/>'
-            f'<path d="M-40 105 C-20 120 0 125 18 118" stroke="{WOOD}" stroke-opacity="0.2" stroke-width="3" fill="none" stroke-linecap="round"/>')
-    fingers = "".join(finger(dx, 22, dx + tilt, -L, wd, wrinkled, bend=bd)
-                      for dx, L, tilt, wd, bd in ((-44, 100, -14, 31, -3), (-15, 126, -4, 33, -2), (15, 120, 6, 33, 2), (43, 94, 16, 29, 4)))
-    thumb = finger(-40, 120, -108, 40, 40, wrinkled, bend=-6)
+    FG = ((-44, 16, 33, 88, -16), (-15, 6, 35, 104, -5), (15, 6, 35, 100, 5), (43, 16, 31, 82, 16))
+
+    def shapes(col, dy=0):
+        palm = (f'<path d="M-62 {14 + dy} C-70 80 -60 140 -36 166 L36 166 C60 140 70 80 62 {14 + dy} C40 {-4 + dy} -40 {-4 + dy} -62 {14 + dy}Z" fill="{col}"/>'
+                f'<path d="M-46 {140 + dy} C-40 170 -36 200 -36 240 L36 240 C36 200 40 170 46 {140 + dy}Z" fill="{col}"/>')
+        fing = "".join(f'<rect x="{-w / 2}" y="{-L + dy}" width="{w}" height="{L + 30}" rx="{w / 2}" fill="{col}" transform="translate({x} {y}) rotate({a})"/>' for x, y, w, L, a in FG)
+        thumb = f'<rect x="-19" y="{-72 + dy}" width="38" height="96" rx="19" fill="{col}" transform="translate(-52 110) rotate(-58)"/>'
+        return thumb + palm + fing
+
+    wr = ""
+    if wrinkled:
+        for x, y, w, L, a in FG:
+            for k in range(3):
+                yy = -L + 14 + k * 11
+                wr += (f'<path d="M{-w * 0.3:.1f} {yy} Q0 {yy + 5} {w * 0.3:.1f} {yy}" stroke="{SKIN_S}" stroke-width="3.2" fill="none" stroke-linecap="round" '
+                       f'transform="translate({x} {y}) rotate({a})"/>')
+        for k in range(3):
+            yy = -60 + k * 11
+            wr += (f'<path d="M-11 {yy} Q0 {yy + 5} 11 {yy}" stroke="{SKIN_S}" stroke-width="3.2" fill="none" stroke-linecap="round" transform="translate(-52 110) rotate(-58)"/>')
     nerve = ""
     if nerve_cut:
-        nerve = (f'<path d="M0 210 C2 170 -6 130 -10 80 C-14 20 -16 -40 -16 -100" stroke="{Y}" stroke-width="7" stroke-dasharray="14 10" fill="none" stroke-linecap="round"/>'
-                 f'<path d="M-14 160 L14 146 M-14 146 L14 160" stroke="{ORANGE}" stroke-width="8" stroke-linecap="round"/>')
-    return f'<g transform="translate({cx} {cy}) scale({s * fx} {s})">{thumb}{fingers}{palm}{nerve}</g>'
+        nerve = (f'<path d="M0 238 L0 196" stroke="{Y}" stroke-width="8" stroke-dasharray="2 14" fill="none" stroke-linecap="round"/>'
+                 f'<path d="M0 150 C-4 100 -10 40 -12 -60" stroke="#8C8C94" stroke-width="6" stroke-dasharray="2 14" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>')
+    body = f'<g opacity="0.35">{shapes(DEEP, 8)}</g>' + shapes(SKIN_S, 5) + shapes(SKIN) + wr + nerve
+    return f'<g transform="translate({cx} {cy}) rotate({rot}) scale({s * fx} {s})">{body}</g>'
 
 
 import random  # noqa: E402
@@ -261,9 +275,9 @@ def tub_front():
 
 def bon_tam():
     body, arms, hd = figure(KID_TUB[0], KID_TUB[1], KID_TUB[2], ORANGE, BLUE_D, HAIR, "girl", "sofa", "lap", mood="open")
-    hx, hy = KID_TUB[0] + 140, KID_TUB[1] + 40
-    raised = hand(hx, hy, 0.8, wrinkled=True, flip=True)
-    arm = f'<path d="M{KID_TUB[0] + 60} {KID_TUB[1] + 200} Q{hx + 10} {hy + 220} {hx} {hy + 150}" stroke="{SKIN}" stroke-width="44" fill="none" stroke-linecap="round"/>'
+    hx, hy = KID_TUB[0] + 125, KID_TUB[1] - 15
+    raised = hand(hx, hy, 0.58, wrinkled=True, flip=True, rot=12)
+    arm = f'<path d="M{KID_TUB[0] + 55} {KID_TUB[1] + 215} Q{hx - 5} {hy + 200} {hx - 26} {hy + 128}" stroke="{SKIN}" stroke-width="42" fill="none" stroke-linecap="round"/>'
     foam = bubbles_foam(605, seed=4) + bubbles_foam(585, seed=7, n=14, rmin=10, rmax=24)
     return svg(VB, g("room", bathroom()), g("kid", body, hd), g("hand", arm, raised), g("tub", tub_front(), foam),
                g("bub", rise_bubbles(5, 12, 0, 600) + rise_bubbles(6, 12, 960, 1560)))
@@ -277,12 +291,57 @@ def tay_gan():
     return svg(VB, g("room", room), g("hands", left, right), g("drops", drops))
 
 
-S = {"A-BON-TAM": bon_tam(), "A-TAY-GAN": tay_gan()}
-LAYERS = {"A-BON-TAM": ["room", "kid", "hand", "tub", "bub"], "A-TAY-GAN": ["room", "hands", "drops"]}
+WATER = "#3FA7E0"
+
+
+def counter():
+    return (tiles(0, 700) + f'<rect y="690" width="540" height="270" fill="{WOOD}"/><rect y="690" width="540" height="18" fill="{WOOD_D}"/>')
+
+
+def bowl_back():
+    return f'<ellipse cx="270" cy="560" rx="200" ry="40" fill="{BLUE_D}"/>'
+
+
+def bowl_front(marbles=""):
+    return (f'<path d="M70 560 C80 670 160 720 270 720 C380 720 460 670 470 560 C420 590 120 590 70 560Z" fill="{WATER}" fill-opacity="0.8"/>'
+            + marbles
+            + f'<path d="M60 556 C70 690 160 740 270 740 C380 740 470 690 480 556" stroke="{W}" stroke-width="14" fill="none" stroke-linecap="round"/>'
+            + f'<path d="M110 600 C150 615 190 618 230 612" stroke="{W}" stroke-width="6" stroke-opacity="0.6" fill="none" stroke-linecap="round"/>')
+
+
+def arm_down(cx, wy, w):
+    return (f'<rect x="{cx - w / 2}" y="-20" width="{w}" height="{wy + 30}" rx="{w / 2}" fill="{SKIN}"/>'
+            f'<rect x="{cx - w / 2 - 14}" y="-20" width="{w + 28}" height="{max(wy - 90, 40)}" rx="24" fill="{ORANGE}"/>')
+
+
+def ngam_tay():
+    hnd = hand(266, 500, 1.05, wrinkled=True, rot=180) + arm_down(266, 290, 76)
+    lens = (f'<circle cx="420" cy="470" r="62" fill="{W}" fill-opacity="0.25" stroke="{Y}" stroke-width="13"/>'
+            f'<path d="M462 516 L510 572" stroke="{Y}" stroke-width="20" stroke-linecap="round"/>')
+    return svg(VB, g("room", counter(), bowl_back()), g("hand", hnd), g("water", bowl_front()), g("lens", lens))
+
+
+def nhat_bi():
+    hnd = hand(256, 340, 1.0, wrinkled=True, rot=180) + arm_down(256, 135, 72)
+    marble = f'<circle cx="262" cy="458" r="26" fill="{BLUE}"/><circle cx="254" cy="450" r="8" fill="{W}" fill-opacity="0.8"/>'
+    rest = "".join(f'<circle cx="{x}" cy="{y}" r="22" fill="{c}"/><circle cx="{x - 7}" cy="{y - 7}" r="6" fill="{W}" fill-opacity="0.7"/>'
+                   for x, y, c in ((170, 640, LEAF), (230, 660, ORANGE), (330, 650, LEAF), (380, 630, BLUE)))
+    drops = "".join(f'<path d="M{x} {y} q-8 14 0 19 q8 -5 0 -19Z" fill="{WATER}"/>' for x, y in ((258, 505), (270, 535)))
+    tyre = (f'<circle cx="440" cy="820" r="78" fill="{GREY_D}"/><circle cx="440" cy="820" r="36" fill="{GREY_L}"/>'
+            + "".join(f'<path d="M{440 + 60 * math.cos(math.radians(a)):.0f} {820 + 60 * math.sin(math.radians(a)):.0f} L{440 + 78 * math.cos(math.radians(a + 6)):.0f} {820 + 78 * math.sin(math.radians(a + 6)):.0f}" stroke="{GREY}" stroke-width="9" stroke-linecap="round"/>' for a in range(0, 360, 24)))
+    return svg(VB, g("room", counter(), bowl_back(), tyre), g("hand", hnd, marble), g("drops", drops), g("water", bowl_front(rest)))
+
+
+S = {"A-BON-TAM": bon_tam(), "A-TAY-GAN": tay_gan(), "A-NGAM-TAY": ngam_tay(), "A-NHAT-BI": nhat_bi()}
+LAYERS = {"A-BON-TAM": ["room", "kid", "hand", "tub", "bub"], "A-TAY-GAN": ["room", "hands", "drops"], "A-NGAM-TAY": ["room", "hand", "water", "lens"], "A-NHAT-BI": ["room", "hand", "drops", "water"]}
 MOTION = {
     "A-BON-TAM": [{"layer": "hand", "recipe": "bob", "amp": 7, "ax": 5, "period_s": 2.4},
                   {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 3.2},
                   {"layer": "bub", "recipe": "rise", "dx": 0, "dy": -600, "period_s": 6.0}],
     "A-TAY-GAN": [{"layer": "hands", "recipe": "bob", "amp": 6, "ax": 2, "period_s": 2.8},
                   {"layer": "drops", "recipe": "fall", "dx": 0, "dy": 960, "period_s": 3.0}],
+    "A-NGAM-TAY": [{"layer": "hand", "recipe": "bob", "amp": 5, "ax": 0, "period_s": 3.0},
+                   {"layer": "lens", "recipe": "bob", "amp": 6, "ax": 4, "period_s": 2.6}],
+    "A-NHAT-BI": [{"layer": "hand", "recipe": "bob", "amp": 10, "ax": 0, "period_s": 2.6},
+                  {"layer": "drops", "recipe": "fall", "dx": 0, "dy": 960, "period_s": 2.0}],
 }

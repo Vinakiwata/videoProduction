@@ -4,19 +4,19 @@
 
 - **Bảng màu:** #0078E0, #FFC907, #FFFFFF, #5E270E, #FD8305, #669F2D, #0B3D91
 - **Font:** Be Vietnam Pro / Be Vietnam Pro
-- **Phong cách:** Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng tắm gạch xanh màu tự nhiên — bạn nhỏ trong bồn tắm đầy bọt giơ bàn tay có đầu ngón nhăn; cận cảnh hai bàn tay (nhăn / phẳng có dây thần kinh đứt); sơ đồ (đầu ngón phồng bị gạch, mặt cắt đầu ngón với mạch máu và dây thần kinh, mạch co và da nhăn, ngâm tay soi kính lúp, nhặt bi ướt và lốp xe có gai, hai nghiên cứu kết quả khác nhau, đám mây và 100 con voi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm
+- **Phong cách:** Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng tắm gạch xanh màu tự nhiên — bạn nhỏ trong bồn tắm đầy bọt giơ bàn tay hoạt hình tròn trịa, đầu ngón nhăn nhạt; cận cảnh hai bàn tay (nhăn / phẳng có dây thần kinh đứt); sơ đồ (đầu ngón phồng bị gạch, mặt cắt đầu ngón với mạch máu và dây thần kinh, mạch co và da nhăn, ngâm tay soi kính lúp, nhặt bi ướt và lốp xe có gai, hai nghiên cứu kết quả khác nhau, đám mây và 100 con voi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm
 
 ## Thư viện asset
 
 | Mã | Loại | Mô tả | Màu |
 |---|---|---|---|
 | A-BON-TAM | scene | Phòng tắm gạch xanh nhạt, kệ chai dầu gội, gương tròn; bồn tắm trắng đầy bọt; bạn nhỏ tóc búi áo cam ngồi trong bồn, miệng tròn ngạc nhiên, giơ bàn tay có đầu ngón nhăn (vẫy nhẹ); bong bóng bay lên | #0A2A66, #145A9E, #1F7FC4, #5AA84C, #6B4A2E, #8A5A2B, #8AA6CF, #8C8C94, #B4B4BC, #E3BC78, #F2D49B, #FF7A2F, #FFC907, #FFFFFF |
-| A-TAY-GAN | scene | Cận cảnh trên nền gạch phòng tắm tối: hai bàn tay ướt — trái đầu ngón nhăn, phải phẳng lì có đường dây thần kinh nét đứt vàng và dấu cắt cam ở cổ tay; giọt nước rơi | #0A2A66, #8A5A2B, #8AA6CF, #F2D49B, #FF7A2F, #FFC907, #FFFFFF |
+| A-TAY-GAN | scene | Cận cảnh trên nền gạch phòng tắm: hai bàn tay hoạt hình tròn trịa, ngón mập đầu tròn — trái đầu ngón nhăn nhạt, phải phẳng lì với đường chấm thần kinh vàng dừng ở cổ tay, phần trên chuyển chấm xám (đã đứt, không vẽ vết thương); giọt nước rơi | #0A2A66, #8AA6CF, #8C8C94, #E3BC78, #F2D49B, #FFC907, #FFFFFF |
 | A-PHONG-SAI | icon | Đĩa xanh đậm: đầu ngón tay trắng phồng như bọt biển chứa giọt nước, gạch chéo cam (không phải da phồng) | #0078E0, #0B3D91, #FD8305, #FFFFFF |
 | A-MAT-CAT | diagram | Sơ đồ cao (viewBox 600×700): mặt cắt đầu ngón tay — viền da trắng, phần thịt trắng mờ, mạch máu cam to hình chữ U, dây thần kinh vàng có chấm tín hiệu chạy lên | #FD8305, #FFC907, #FFFFFF |
 | A-MAT-CAT-XEP | diagram | Cùng mặt cắt sau khi ngâm: mạch máu cam co nhỏ, phần thịt xẹp, viền da trên đỉnh gợn nếp nhăn; chấm tín hiệu vẫn chạy | #FD8305, #FFC907, #FFFFFF |
-| A-NGAM-TAY | diagram | Sơ đồ cao: ba ngón tay trắng nhăn ngâm trong chậu nước xanh, kính lúp vàng soi đầu ngón (phép thử của bác sĩ) | #0078E0, #FFC907, #FFFFFF |
-| A-NHAT-BI | diagram | Sơ đồ cao: hai ngón tay nhăn kẹp viên bi xanh ướt; lốp xe trắng có gai xanh đậm quay, giọt nước rơi | #0078E0, #0B3D91, #FFC907, #FFFFFF |
+| A-NGAM-TAY | scene | Bàn bếp gỗ, tường gạch xanh: cánh tay áo cam đưa xuống, bàn tay hoạt hình tròn trịa nhúng đầu ngón vào chậu nước trong; nếp nhăn nhạt ở đầu ngón; kính lúp vàng soi đầu ngón (phép thử của bác sĩ) | #0A2A66, #145A9E, #3FA7E0, #6B4A2E, #8A5A2B, #8AA6CF, #E3BC78, #F2D49B, #FF7A2F, #FFC907, #FFFFFF |
+| A-NHAT-BI | scene | Cùng bàn bếp: bàn tay hoạt hình nhặt viên bi xanh ướt lên khỏi chậu nước có bi nhiều màu, giọt nước rơi; bánh xe đồ chơi có gai nằm trên bàn | #0A2A66, #145A9E, #1F7FC4, #3FA7E0, #5AA84C, #5E5E66, #6B4A2E, #8A5A2B, #8AA6CF, #8C8C94, #B4B4BC, #E3BC78, #F2D49B, #FF7A2F, #FFFFFF |
 | A-HAI-NGHIEN-CUU | diagram | Sơ đồ cao: hai tấm bảng kết quả — trái dấu tích xanh lá, phải dấu bằng; dấu hỏi vàng ở giữa nhấp nháy | #0078E0, #669F2D, #FFC907, #FFFFFF |
 | A-MAY-VOI | diagram | Sơ đồ cao: đám mây trắng lớn trôi, dưới là 100 con voi nhỏ xếp 10 hàng (xanh/vàng xen kẽ) | #0078E0, #FFC907, #FFFFFF |
 | A-BINH-LUAN | icon | Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên | #FD8305, #FFFFFF |
@@ -137,9 +137,9 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
+| ⭐ e0 | A-NGAM-TAY | 0,0,100,100 |  |  |  |
 | e3 | chữ "phép thử của bác sĩ" (label, 64px, #FFC907) | 7,12,76,6 | fade @0 0.3s |  |  |
-| ⭐ e2 | A-NGAM-TAY | 7,22,76,49.88 | scale_in @0 0.5s |  |  |
-| e7 | A-KHI-DOC-SACH | 64,60,20,11.25 | pop @0.3 0.4s |  |  |
+| e7 | A-KHI-DOC-SACH | 8,64,20,11.25 | pop @0.3 0.4s |  |  |
 
 *Ghi chú:* Khỉ đọc sách (phản ứng 2).
 
@@ -150,9 +150,9 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
+| ⭐ e0 | A-NHAT-BI | 0,0,100,100 |  |  |  |
 | e3 | chữ "nhặt đồ ướt / nhanh hơn?" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
-| ⭐ e2 | A-NHAT-BI | 7,22,76,49.88 | scale_in @0 0.5s |  |  |
-| e4 | chữ "như gai lốp xe" (label, 48px, #FFC907) | 35.7,45.5,44,4.2 | fade @0.5 0.3s |  |  |
+| e4 | chữ "như gai lốp xe" (label, 48px, #FFC907) | 41,71.5,42,4.2 | fade @0.5 0.3s |  |  |
 
 ### S03-03 — Dù vậy, có nghiên cứu khác chưa thấy khác biệt.
 

@@ -5,7 +5,7 @@ palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B
 fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
 scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
 text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
-style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng tắm gạch xanh màu tự nhiên — bạn nhỏ trong bồn tắm đầy bọt giơ bàn tay có đầu ngón nhăn; cận cảnh hai bàn tay (nhăn / phẳng có dây thần kinh đứt); sơ đồ (đầu ngón phồng bị gạch, mặt cắt đầu ngón với mạch máu và dây thần kinh, mạch co và da nhăn, ngâm tay soi kính lúp, nhặt bi ướt và lốp xe có gai, hai nghiên cứu kết quả khác nhau, đám mây và 100 con voi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Bí mật cơ thể #1' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ trong bồn tắm, bàn tay nhăn vẫy, bọt bay, chữ móc hiện sẵn
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng tắm gạch xanh màu tự nhiên — bạn nhỏ trong bồn tắm đầy bọt giơ bàn tay hoạt hình tròn trịa, đầu ngón nhăn nhạt; cận cảnh hai bàn tay (nhăn / phẳng có dây thần kinh đứt); sơ đồ (đầu ngón phồng bị gạch, mặt cắt đầu ngón với mạch máu và dây thần kinh, mạch co và da nhăn, ngâm tay soi kính lúp, nhặt bi ướt và lốp xe có gai, hai nghiên cứu kết quả khác nhau, đám mây và 100 con voi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Bí mật cơ thể #1' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ trong bồn tắm, bàn tay nhăn vẫy, bọt bay, chữ móc hiện sẵn
 # Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
 assets:
 - id: A-BON-TAM
@@ -29,13 +29,14 @@ assets:
   - '#FFFFFF'
 - id: A-TAY-GAN
   kind: scene
-  description: 'Cận cảnh trên nền gạch phòng tắm tối: hai bàn tay ướt — trái đầu ngón nhăn, phải phẳng lì có đường dây thần kinh nét đứt vàng và dấu cắt cam ở cổ tay; giọt nước rơi'
+  description: 'Cận cảnh trên nền gạch phòng tắm: hai bàn tay hoạt hình tròn trịa, ngón mập đầu tròn — trái đầu ngón nhăn nhạt, phải phẳng lì với đường chấm thần kinh vàng dừng ở cổ
+    tay, phần trên chuyển chấm xám (đã đứt, không vẽ vết thương); giọt nước rơi'
   colors:
   - '#0A2A66'
-  - '#8A5A2B'
   - '#8AA6CF'
+  - '#8C8C94'
+  - '#E3BC78'
   - '#F2D49B'
-  - '#FF7A2F'
   - '#FFC907'
   - '#FFFFFF'
 - id: A-PHONG-SAI
@@ -61,19 +62,39 @@ assets:
   - '#FFC907'
   - '#FFFFFF'
 - id: A-NGAM-TAY
-  kind: diagram
-  description: 'Sơ đồ cao: ba ngón tay trắng nhăn ngâm trong chậu nước xanh, kính lúp vàng soi đầu ngón (phép thử của bác sĩ)'
+  kind: scene
+  description: 'Bàn bếp gỗ, tường gạch xanh: cánh tay áo cam đưa xuống, bàn tay hoạt hình tròn trịa nhúng đầu ngón vào chậu nước trong; nếp nhăn nhạt ở đầu ngón; kính lúp vàng soi đầu
+    ngón (phép thử của bác sĩ)'
   colors:
-  - '#0078E0'
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
   - '#FFC907'
   - '#FFFFFF'
 - id: A-NHAT-BI
-  kind: diagram
-  description: 'Sơ đồ cao: hai ngón tay nhăn kẹp viên bi xanh ướt; lốp xe trắng có gai xanh đậm quay, giọt nước rơi'
+  kind: scene
+  description: 'Cùng bàn bếp: bàn tay hoạt hình nhặt viên bi xanh ướt lên khỏi chậu nước có bi nhiều màu, giọt nước rơi; bánh xe đồ chơi có gai nằm trên bàn'
   colors:
-  - '#0078E0'
-  - '#0B3D91'
-  - '#FFC907'
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
   - '#FFFFFF'
 - id: A-HAI-NGHIEN-CUU
   kind: diagram
@@ -532,11 +553,18 @@ shots:
   - 1
   purpose: Bác sĩ dùng ngâm tay để thử dây thần kinh
   background: '#0B3D91'
-  focal: e2
+  focal: e0
   camera:
     move: static
   transition_in: crossfade
   elements:
+  - id: e0
+    asset: A-NGAM-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
   - id: e3
     text: phép thử của bác sĩ
     style: label
@@ -547,19 +575,11 @@ shots:
       anim: fade
       at: 0.0
       dur_s: 0.3
-  - id: e2
-    asset: A-NGAM-TAY
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.5
-      ease: ease_out
   - id: e7
     asset: A-KHI-DOC-SACH
     box:
-      x: 64
-      y: 60
+      x: 8
+      y: 64
       w: 20
       h: 11.25
     enter:
@@ -575,11 +595,18 @@ shots:
   - 1
   purpose: 'Giả thuyết: bám đồ ướt như gai lốp'
   background: '#0B3D91'
-  focal: e2
+  focal: e0
   camera:
     move: static
   transition_in: crossfade
   elements:
+  - id: e0
+    asset: A-NHAT-BI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
   - id: e3
     text: 'nhặt đồ ướt
 
@@ -592,23 +619,15 @@ shots:
       anim: fade
       at: 0.0
       dur_s: 0.3
-  - id: e2
-    asset: A-NHAT-BI
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.5
-      ease: ease_out
   - id: e4
     text: như gai lốp xe
     style: label
     font_px: 48
     color: '#FFC907'
     box:
-      x: 35.7
-      y: 45.5
-      w: 44
+      x: 41
+      y: 71.5
+      w: 42
       h: 4.2
     enter:
       anim: fade
