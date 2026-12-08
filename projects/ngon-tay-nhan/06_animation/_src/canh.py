@@ -230,7 +230,7 @@ def hand(cx, cy, s, wrinkled=False, nerve_cut=False, flip=False, rot=0):
 
     def shapes(col, dy=0):
         palm = (f'<path d="M-62 {14 + dy} C-70 80 -60 140 -36 166 L36 166 C60 140 70 80 62 {14 + dy} C40 {-4 + dy} -40 {-4 + dy} -62 {14 + dy}Z" fill="{col}"/>'
-                f'<path d="M-46 {140 + dy} C-40 170 -36 200 -36 240 L36 240 C36 200 40 170 46 {140 + dy}Z" fill="{col}"/>')
+                f'<path d="M-46 {140 + dy} C-40 165 -37 185 -37 200 L37 200 C37 185 40 165 46 {140 + dy}Z" fill="{col}"/>')
         fing = "".join(f'<rect x="{-w / 2}" y="{-L + dy}" width="{w}" height="{L + 30}" rx="{w / 2}" fill="{col}" transform="translate({x} {y}) rotate({a})"/>' for x, y, w, L, a in FG)
         thumb = f'<rect x="-19" y="{-72 + dy}" width="38" height="96" rx="19" fill="{col}" transform="translate(-52 110) rotate(-58)"/>'
         return thumb + palm + fing
@@ -247,8 +247,8 @@ def hand(cx, cy, s, wrinkled=False, nerve_cut=False, flip=False, rot=0):
             wr += (f'<path d="M-11 {yy} Q0 {yy + 5} 11 {yy}" stroke="{SKIN_S}" stroke-width="3.2" fill="none" stroke-linecap="round" transform="translate(-52 110) rotate(-58)"/>')
     nerve = ""
     if nerve_cut:
-        nerve = (f'<path d="M0 238 L0 196" stroke="{Y}" stroke-width="8" stroke-dasharray="2 14" fill="none" stroke-linecap="round"/>'
-                 f'<path d="M0 150 C-4 100 -10 40 -12 -60" stroke="#8C8C94" stroke-width="6" stroke-dasharray="2 14" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>')
+        nerve = (f'<path d="M0 196 L0 160" stroke="{Y}" stroke-width="8" stroke-dasharray="2 14" fill="none" stroke-linecap="round"/>'
+                 f'<path d="M0 132 C-4 90 -10 40 -12 -60" stroke="#8C8C94" stroke-width="6" stroke-dasharray="2 14" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>')
     body = f'<g opacity="0.35">{shapes(DEEP, 8)}</g>' + shapes(SKIN_S, 5) + shapes(SKIN) + wr + nerve
     return f'<g transform="translate({cx} {cy}) rotate({rot}) scale({s * fx} {s})">{body}</g>'
 
@@ -275,9 +275,11 @@ def tub_front():
 
 def bon_tam():
     body, arms, hd = figure(KID_TUB[0], KID_TUB[1], KID_TUB[2], ORANGE, BLUE_D, HAIR, "girl", "sofa", "lap", mood="open")
-    hx, hy = KID_TUB[0] + 125, KID_TUB[1] - 15
-    raised = hand(hx, hy, 0.58, wrinkled=True, flip=True, rot=12)
-    arm = f'<path d="M{KID_TUB[0] + 55} {KID_TUB[1] + 215} Q{hx - 5} {hy + 200} {hx - 26} {hy + 128}" stroke="{SKIN}" stroke-width="42" fill="none" stroke-linecap="round"/>'
+    sx, sy = 318, 545          # vai phải của bạn nhỏ
+    wx, wy = 352, 470          # cổ tay: cẳng tay ngắn, thẳng, giơ lên cạnh vai
+    raised = hand(wx + 24, wy - 112, 0.5, wrinkled=True, flip=True, rot=12)
+    arm = (f'<path d="M{sx} {sy} L{wx} {wy}" stroke="{ORANGE}" stroke-width="46" stroke-linecap="round"/>'
+           f'<path d="M{sx + 18} {sy - 40} L{wx} {wy}" stroke="{SKIN}" stroke-width="34" stroke-linecap="round"/>')
     foam = bubbles_foam(605, seed=4) + bubbles_foam(585, seed=7, n=14, rmin=10, rmax=24)
     return svg(VB, g("room", bathroom()), g("kid", body, hd), g("hand", arm, raised), g("tub", tub_front(), foam),
                g("bub", rise_bubbles(5, 12, 0, 600) + rise_bubbles(6, 12, 960, 1560)))
@@ -288,7 +290,8 @@ def tay_gan():
     left = hand(150, 520, 1.2, wrinkled=True)
     right = hand(395, 520, 1.2, wrinkled=False, nerve_cut=True, flip=True)
     drops = "".join(f'<path d="M{x} {y} q-9 16 0 22 q9 -6 0 -22Z" fill="{W}" fill-opacity="0.85"/>' for x, y in ((120, 310), (190, 290), (420, 330), (470, 290), (80, 700)))
-    return svg(VB, g("room", room), g("hands", left, right), g("drops", drops))
+    sleeves = "".join(f'<rect x="{x - 52}" y="742" width="104" height="260" rx="30" fill="{ORANGE}"/>' for x in (150, 395))
+    return svg(VB, g("room", room), g("hands", left, right, sleeves), g("drops", drops))
 
 
 WATER = "#3FA7E0"
@@ -311,18 +314,18 @@ def bowl_front(marbles=""):
 
 def arm_down(cx, wy, w):
     return (f'<rect x="{cx - w / 2}" y="-20" width="{w}" height="{wy + 30}" rx="{w / 2}" fill="{SKIN}"/>'
-            f'<rect x="{cx - w / 2 - 14}" y="-20" width="{w + 28}" height="{max(wy - 90, 40)}" rx="24" fill="{ORANGE}"/>')
+            f'<rect x="{cx - w / 2 - 14}" y="-20" width="{w + 28}" height="{max(wy - 10, 40)}" rx="24" fill="{ORANGE}"/>')
 
 
 def ngam_tay():
-    hnd = hand(266, 500, 1.05, wrinkled=True, rot=180) + arm_down(266, 290, 76)
+    hnd = hand(266, 500, 1.05, wrinkled=True, rot=180) + arm_down(266, 305, 76)
     lens = (f'<circle cx="420" cy="470" r="62" fill="{W}" fill-opacity="0.25" stroke="{Y}" stroke-width="13"/>'
             f'<path d="M462 516 L510 572" stroke="{Y}" stroke-width="20" stroke-linecap="round"/>')
     return svg(VB, g("room", counter(), bowl_back()), g("hand", hnd), g("water", bowl_front()), g("lens", lens))
 
 
 def nhat_bi():
-    hnd = hand(256, 340, 1.0, wrinkled=True, rot=180) + arm_down(256, 135, 72)
+    hnd = hand(256, 340, 1.0, wrinkled=True, rot=180) + arm_down(256, 160, 72)
     marble = f'<circle cx="262" cy="458" r="26" fill="{BLUE}"/><circle cx="254" cy="450" r="8" fill="{W}" fill-opacity="0.8"/>'
     rest = "".join(f'<circle cx="{x}" cy="{y}" r="22" fill="{c}"/><circle cx="{x - 7}" cy="{y - 7}" r="6" fill="{W}" fill-opacity="0.7"/>'
                    for x, y, c in ((170, 640, LEAF), (230, 660, ORANGE), (330, 650, LEAF), (380, 630, BLUE)))
@@ -335,7 +338,7 @@ def nhat_bi():
 S = {"A-BON-TAM": bon_tam(), "A-TAY-GAN": tay_gan(), "A-NGAM-TAY": ngam_tay(), "A-NHAT-BI": nhat_bi()}
 LAYERS = {"A-BON-TAM": ["room", "kid", "hand", "tub", "bub"], "A-TAY-GAN": ["room", "hands", "drops"], "A-NGAM-TAY": ["room", "hand", "water", "lens"], "A-NHAT-BI": ["room", "hand", "drops", "water"]}
 MOTION = {
-    "A-BON-TAM": [{"layer": "hand", "recipe": "bob", "amp": 7, "ax": 5, "period_s": 2.4},
+    "A-BON-TAM": [{"layer": "hand", "recipe": "bob", "amp": 3, "ax": 2, "period_s": 2.4},
                   {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 3.2},
                   {"layer": "bub", "recipe": "rise", "dx": 0, "dy": -600, "period_s": 6.0}],
     "A-TAY-GAN": [{"layer": "hands", "recipe": "bob", "amp": 6, "ax": 2, "period_s": 2.8},
