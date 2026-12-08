@@ -1,0 +1,581 @@
+assets:
+- id: A-HN-MUA
+  file: assets/A-HN-MUA.svg
+  kind: scene
+  description: Cầu sắt dài nhiều nhịp vắt qua sông dưới trời xám mưa phùn, vài người đi xe máy mặc áo mưa co ro, vệt mưa phùn chéo
+  layers:
+  - bikes
+  - rain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rain
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 0.9
+  - layer: bikes
+    recipe: bob
+    amp: 4
+    ax: 30
+    period_s: 3.0
+- id: A-CHAU-AU
+  file: assets/A-CHAU-AU.svg
+  kind: scene
+  description: 'Phố châu Âu nắng vàng: nhà mái dốc nhiều màu, quán cà phê vỉa hè có ô, bầu trời xanh trong, nhiệt kế đường phố'
+  layers:
+  - cafe
+  - kid
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sun
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 10
+    ax: 12
+    period_s: 1.6
+  - layer: cafe
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.2
+- id: A-BANG
+  file: assets/A-BANG.svg
+  kind: scene
+  description: 'Bảng điều tra bằng gỗ treo trên tường: các ảnh nghi phạm ghim bằng đinh, dây đỏ nối, giấy ghi chú'
+  layers:
+  - pins
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pins
+    recipe: bob
+    amp: 12
+    ax: 10
+    period_s: 1.8
+- id: A-HOP-HOI
+  file: assets/A-HOP-HOI.svg
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: hai hộp không khí trong suốt 1 m³; hộp ấm nhiều viên bi hơi nước, hộp lạnh chỉ vài viên; nhiệt kế cạnh mỗi hộp'
+  layers:
+  - beads
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: beads
+    recipe: bob
+    amp: 16
+    ax: 14
+    period_s: 1.4
+- id: A-THANH
+  file: assets/A-THANH.svg
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: hai thanh ngang ''dẫn nhiệt'' của không khí khô và không khí ẩm dài gần bằng nhau'
+  layers:
+  - bars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: bob
+    amp: 8
+    ax: 30
+    period_s: 1.6
+- id: A-SOI-LEN
+  file: assets/A-SOI-LEN.svg
+  kind: scene
+  description: 'Cận sợi len phóng to dưới kính hiển vi: các sợi vàng nâu đan chéo, giữa là nhiều túi khí tròn trong suốt'
+  layers:
+  - pockets
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pockets
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.4
+- id: A-SOI-AM
+  file: assets/A-SOI-AM.svg
+  kind: scene
+  description: Cùng sợi len phóng to nhưng giọt nước xanh chiếm chỗ các túi khí, sợi vải xẹp, mũi tên nhiệt cam thoát ra
+  layers:
+  - heat
+  - pockets
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pockets
+    recipe: bob
+    amp: 12
+    ax: 8
+    period_s: 1.6
+  - layer: heat
+    recipe: rise
+    dx: 0
+    dy: -120
+    period_s: 1.2
+- id: A-CHIM-SE
+  file: assets/A-CHIM-SE.svg
+  kind: scene
+  description: Chim sẻ nâu xù lông tròn như quả bóng đậu trên cành cây trơ lá, trời đông xanh nhạt
+  layers:
+  - bird
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 14
+    ax: 8
+    period_s: 1.4
+  - layer: snow
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 3.0
+- id: A-AO-PHOI
+  file: assets/A-AO-PHOI.svg
+  kind: scene
+  description: Dây phơi trong ngõ ẩm trời xám, áo len treo nhỏ giọt mãi không khô, hơi ẩm mờ
+  layers:
+  - clothes
+  - drops
+  - mist
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clothes
+    recipe: bob
+    amp: 10
+    ax: 14
+    period_s: 1.8
+  - layer: drops
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 1.2
+  - layer: mist
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 2.0
+- id: A-QUAT
+  file: assets/A-QUAT.svg
+  kind: scene
+  description: 'Bàn trong phòng: chiếc quạt đứng thổi gió về hai bàn tay, tay trái trần, tay phải đeo găng len ẩm có vạch lạnh xanh'
+  layers:
+  - blades
+  - cold
+  - wind
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blades
+    recipe: rotate
+    center:
+    - 0
+    - 0
+    period_s: 0.5
+  - layer: wind
+    recipe: rise
+    dx: 220
+    dy: 0.01
+    period_s: 0.8
+  - layer: cold
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+- id: A-BAN-DO
+  file: assets/A-BAN-DO.svg
+  kind: scene
+  description: 'Bản đồ châu Á phẳng: lục địa xanh lá nâu, biển xanh; vùng áp cao Xi-bia phía trên, mũi tên gió lạnh xanh đi xuống qua biển vào miền Bắc Việt Nam'
+  layers:
+  - star
+  - wind
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wind
+    recipe: dashflow
+    speed: 120
+  - layer: star
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: wind
+    recipe: bob
+    amp: 10
+    ax: 10
+    period_s: 1.6
+- id: A-LOP-KHI
+  file: assets/A-LOP-KHI.svg
+  kind: scene
+  description: 'Sơ đồ cận da tay trên nền xanh đậm: lớp không khí ấm cam mỏng quanh da, mũi tên gió xanh thổi lớp ấm bay đi'
+  layers:
+  - warm
+  - windarr
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: windarr
+    recipe: rise
+    dx: 280
+    dy: 0.01
+    period_s: 1.0
+  - layer: warm
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-XE-MAY
+  file: assets/A-XE-MAY.svg
+  kind: scene
+  description: Cận người đi xe máy trên cầu sắt dưới mưa phùn, khăn bay ngược, vệt gió, đồng hồ tốc độ
+  layers:
+  - bike
+  - rain
+  - wind
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bike
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 0.6
+  - layer: wind
+    recipe: rise
+    dx: -300
+    dy: 0.01
+    period_s: 0.6
+  - layer: rain
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 0.6
+- id: A-NHA-AU
+  file: assets/A-NHA-AU.svg
+  kind: scene
+  description: 'Nội thất nhà châu Âu: tường dày, cửa sổ kính hai lớp có tuyết ngoài, lò sưởi dưới cửa sổ, sàn gỗ ấm, nhiệt kế trên tường'
+  layers:
+  - heat
+  - kid
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: snow
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 3.0
+  - layer: heat
+    recipe: rise
+    dx: 0
+    dy: -100
+    period_s: 1.4
+  - layer: kid
+    recipe: bob
+    amp: 10
+    ax: 10
+    period_s: 1.8
+- id: A-NHA-HN
+  file: assets/A-NHA-HN.svg
+  kind: scene
+  description: 'Nội thất nhà ống Hà Nội: cửa xếp sắt rộng hở, sàn gạch men ô vuông lạnh, tường quét vôi, ngoài cửa mưa phùn, nhiệt kế trên tường'
+  layers:
+  - kid
+  - rain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rain
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 1.0
+  - layer: kid
+    recipe: bob
+    amp: 12
+    ax: 8
+    period_s: 0.5
+- id: A-24H
+  file: assets/A-24H.svg
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: hai đồng hồ — bên trái vòng tròn xanh lạnh phủ kín 24 giờ, bên phải chỉ một lát 30 phút'
+  layers:
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hands
+    recipe: bob
+    amp: 18
+    ax: 12
+    period_s: 1.2
+- id: A-HE
+  file: assets/A-HE.svg
+  kind: scene
+  description: 'Phố mùa hè nắng gắt: mặt trời lớn, sóng nóng bốc lên mặt đường, cây xanh, nhiệt kế 38 độ'
+  layers:
+  - kid
+  - sun
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sun
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+  - layer: waves
+    recipe: rise
+    dx: 0
+    dy: -80
+    period_s: 1.0
+  - layer: kid
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 1.4
+- id: A-AO-XU-LANH
+  file: assets/A-AO-XU-LANH.svg
+  kind: scene
+  description: Người xứ lạnh mặc áo khoác gió dày, mũ len, găng tay, giày kín, đi trên phố nắng lạnh
+  layers:
+  - kid
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 12
+    ax: 16
+    period_s: 1.6
+  - layer: snow
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 3.0
+- id: A-AO-LEN-GIO
+  file: assets/A-AO-LEN-GIO.svg
+  kind: scene
+  description: Người mặc nhiều lớp áo len mỏng, mũi tên gió xanh và vệt mưa phùn xuyên qua các lớp áo
+  layers:
+  - kid
+  - rain
+  - wind
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wind
+    recipe: rise
+    dx: 300
+    dy: 0.01
+    period_s: 0.8
+  - layer: rain
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 0.8
+  - layer: kid
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 0.4
+- id: A-NAO
+  file: assets/A-NAO.svg
+  kind: scene
+  description: 'Màn chia đôi: trái trời xám mưa phùn, phải nắng vàng; giữa là bộ não hồng nhạt đơn giản với nhiệt kế'
+  layers:
+  - brain
+  - rainL
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: brain
+    recipe: bob
+    amp: 16
+    ax: 10
+    period_s: 1.4
+  - layer: rainL
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 0.9
+- id: A-3-LOP
+  file: assets/A-3-LOP.svg
+  kind: scene
+  description: 'Sơ đồ trên nền xanh đậm: ba lớp áo xếp chồng — lớp trong mỏng xanh, lớp giữa len vàng, lớp ngoài áo gió cam có giọt mưa trượt đi'
+  layers:
+  - drops
+  - l1
+  - l2
+  - l3
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: l3
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.6
+  - layer: l2
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.3
+  - layer: l1
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+  - layer: drops
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 1.2
+- id: A-XE-CHE
+  file: assets/A-XE-CHE.svg
+  kind: scene
+  description: 'Người đi xe máy che kín: áo gió, khẩu trang, găng, khăn quàng cổ, mũ bảo hiểm, đường mưa phùn'
+  layers:
+  - bike
+  - rain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bike
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 0.6
+  - layer: rain
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 0.6
+- id: A-PHONG-AM
+  file: assets/A-PHONG-AM.svg
+  kind: scene
+  description: 'Phòng nhỏ ấm: thảm dày trên sàn gạch, khe cửa được chặn bằng gối dài, ánh đèn vàng ấm'
+  layers:
+  - kid
+  - lamp
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lamp
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 10
+    ax: 10
+    period_s: 1.6
+- id: A-NOM
+  file: assets/A-NOM.svg
+  kind: scene
+  description: Cửa sổ kính mờ hơi nước có giọt chảy, tường nhà đọng nước như đổ mồ hôi, sàn gạch ướt bóng
+  layers:
+  - drip
+  - shine
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drip
+    recipe: fall
+    dx: -40
+    dy: 540
+    period_s: 2.0
+  - layer: shine
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Linh vật Khỉ — tham-hoi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Linh vật Khỉ — ngac-nhien
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAU
+  file: assets/A-KHI-NGAU.png
+  kind: mascot
+  description: Linh vật Khỉ — ngau
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngau' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Linh vật Khỉ — vui-mung
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Linh vật Khỉ — logo
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-NUT-DANG-KY
+  file: assets/A-NUT-DANG-KY.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ ĐĂNG KÝ màu nâu tối, tự thiết kế
+  layers: []
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
