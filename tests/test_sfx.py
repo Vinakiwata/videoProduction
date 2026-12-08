@@ -95,3 +95,37 @@ def test_channel_library_covers_sample_project():
     assert tl["sfx"]
     for s in tl["sfx"]:
         sfx.synth(sfx.resolve(s["name"], lib))
+
+
+def _syllables(dur=1.2, rate=4.0):
+    t = np.arange(int(dur * sfx.SR)) / sfx.SR
+    env = np.clip(np.sin(np.pi * rate * t), 0, None) ** 2
+    carrier = np.sin(2 * np.pi * 180 * t) + 0.5 * np.sin(2 * np.pi * 900 * t) + 0.3 * np.sin(2 * np.pi * 2500 * t)
+    return 0.4 * env * carrier, env
+
+
+def test_split_source_name():
+    assert sfx.split_source("giọng nhiễu: S03-04") == ("giọng nhiễu", "S03-04")
+    assert sfx.split_source("pop") == ("pop", None)
+
+
+def test_vocoded_needs_source():
+    with pytest.raises(sfx.SfxError):
+        sfx.synth(_entry("vocoded", bands=3))
+
+
+def test_vocoded_keeps_rhythm_drops_pitch():
+    src, env = _syllables()
+    x = sfx.synth(_entry("vocoded", 5, bands=3), source=src)
+    assert len(x) == len(src)
+    assert np.max(np.abs(x)) == pytest.approx(0.5)
+    w = sfx.SR // 50                                             # đường bao 20 ms
+    e_out = np.sqrt(np.convolve(x ** 2, np.ones(w) / w, "same"))
+    assert np.corrcoef(e_out, env)[0, 1] > 0.8                    # còn nhịp âm tiết
+    spec = np.abs(np.fft.rfft(x))
+    f = np.fft.rfftfreq(len(x), 1 / sfx.SR)
+    peak = spec[(f > 170) & (f < 190)].max()
+    around = spec[(f > 300) & (f < 700)].mean()
+    assert peak < 20 * around                                     # không còn vạch cao độ 180 Hz
+    assert np.array_equal(x, sfx.synth(_entry("vocoded", 5, bands=3), source=src))
+    assert not np.array_equal(x, sfx.synth(_entry("vocoded", 6, bands=3), source=src))

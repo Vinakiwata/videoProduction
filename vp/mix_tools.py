@@ -64,7 +64,7 @@ def _timeline(project: Path) -> dict:
 
 
 def _file_name(name: str) -> str:
-    return sfx.norm_name(name).replace(" ", "_") + ".wav"
+    return sfx.norm_name(name).replace(":", "").replace(" ", "_") + ".wav"
 
 
 def _write16(path: Path, x: np.ndarray) -> None:
@@ -81,13 +81,15 @@ def build_sfx(project: Path, channels_dir: Path | None = None) -> Path:
     if d.is_dir():
         shutil.rmtree(d)
     parts, seen = [], set()
-    for item in _timeline(project).get("sfx") or []:
+    tl = _timeline(project)
+    for item in tl.get("sfx") or []:
         key = sfx.norm_name(item["name"])
         if key in seen:
             continue
         seen.add(key)
         e = sfx.resolve(item["name"], lib)
-        x = sfx.synth(e) * 10 ** (e["gain_db"] / 20)
+        src = mix.voice_source(project, tl, sfx.split_source(item["name"])[1]) if e["recipe"] in sfx.SOURCE_RECIPES else None
+        x = sfx.synth(e, src) * 10 ** (e["gain_db"] / 20)
         _write16(d / _file_name(item["name"]), x)
         parts += [x, np.zeros(mix.SR // 2)]
     _write16(out / "sfx_preview.wav", np.concatenate(parts) if parts else np.zeros(mix.SR // 2))
@@ -135,7 +137,7 @@ def build(project: Path, check_gate: bool = True, channels_dir: Path | None = No
     vl = mix.integrated_lufs(voice)
     if vl <= -70:
         raise MixError("Không có giọng trong timeline — không đặt được mức SFX")
-    fx, placed = mix.sfx_stem(tl, lib, voice, vl)
+    fx, placed = mix.sfx_stem(tl, lib, voice, vl, project=project)
     (out / "stems").mkdir(exist_ok=True)
     wavfile.write(str(out / "stems" / "voice.wav"), mix.SR, voice.astype(np.float32))
     wavfile.write(str(out / "stems" / "sfx.wav"), mix.SR, fx.astype(np.float32))

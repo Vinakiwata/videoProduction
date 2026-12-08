@@ -110,7 +110,20 @@ def voice_active(voice: np.ndarray, start: int, length: int) -> bool:
     return False
 
 
-def sfx_stem(tl: dict, lib: dict, voice: np.ndarray, voice_lufs: float) -> tuple[np.ndarray, list[dict]]:
+def voice_source(project: Path | None, tl: dict, seg_id: str | None) -> np.ndarray | None:
+    """Giọng của một đoạn trong timeline — nguồn cho SFX dạng '<tên>: <mã đoạn>'."""
+    if seg_id is None:
+        return None
+    if project is None:
+        raise sfx.SfxError(f"Tiếng động cần giọng nguồn {seg_id} nhưng không có thư mục dự án")
+    for v in tl.get("voice") or []:
+        if v.get("segment") == seg_id:
+            return read_mono(Path(project) / v["file"])
+    raise sfx.SfxError(f"Không có đoạn giọng {seg_id} trong timeline để làm nguồn tiếng động")
+
+
+def sfx_stem(tl: dict, lib: dict, voice: np.ndarray, voice_lufs: float,
+             project: Path | None = None) -> tuple[np.ndarray, list[dict]]:
     """Đặt mọi SFX của timeline. Mức = giọng − 8 LU + gain của kho, hạ thêm 4 dB nếu đang có lời."""
     n = n_samples(tl)
     out = np.zeros(n)
@@ -119,7 +132,10 @@ def sfx_stem(tl: dict, lib: dict, voice: np.ndarray, voice_lufs: float) -> tuple
         if item.get("event") == "loop":
             raise MixError(f"Tiếng động '{item['name']}' ({item.get('shot')}) dùng sự kiện 'loop' — Tool mix chưa hỗ trợ SFX lặp")
         e = sfx.resolve(item["name"], lib)
-        x = sfx.synth(e)
+        src_id = sfx.split_source(item["name"])[1]
+        if e["recipe"] in sfx.SOURCE_RECIPES and src_id is None:
+            raise sfx.SfxError(f"Tiếng động '{item['name']}' dùng công thức '{e['recipe']}': ghi tên dạng '<tên>: <mã đoạn giọng>'")
+        x = sfx.synth(e, voice_source(project, tl, src_id) if e["recipe"] in sfx.SOURCE_RECIPES else None)
         s = at_sample(item["frame"], tl["fps"])
         k = max(0, min(len(x), n - s))
         ducked = voice_active(voice, s, k) if k else False
@@ -135,7 +151,8 @@ def sfx_stem(tl: dict, lib: dict, voice: np.ndarray, voice_lufs: float) -> tuple
             out[s:s + k] += y[:k]
         placed.append({"name": item["name"], "recipe": e["recipe"], "shot": item.get("shot"), "event": item.get("event"),
                        "frame": int(item["frame"]), "sample": s, "target_lufs": round(target, 3),
-                       "gain_db": round(applied, 3), "ducked": bool(ducked), "truncated": bool(truncated)})
+                       "gain_db": round(applied, 3), "ducked": bool(ducked), "truncated": bool(truncated),
+                       **({"source": src_id} if src_id else {})})
     return out, placed
 
 

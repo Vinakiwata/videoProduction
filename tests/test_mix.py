@@ -138,3 +138,21 @@ def test_max_short_term():
 def test_finish_fades():
     y = mix.finish(np.ones(SR))
     assert y[0] == 0 and y[-1] < 0.01 and y[SR // 2] == 1
+
+
+def test_sfx_from_voice_source(mproj):
+    p, tl, _ = mproj
+    ch = p.parents[1] / "channels"
+    lib_f = ch / "kenh" / "sfx.yaml"
+    d = yaml.safe_load(lib_f.read_text(encoding="utf-8"))
+    d["sounds"].append({"name": "giọng nhiễu", "recipe": "vocoded", "gain_db": 4, "seed": 9, "params": {"bands": 3}})
+    lib_f.write_text(yaml.safe_dump(d, allow_unicode=True), encoding="utf-8")
+    lib = sfx.load_library("kenh", ch)
+    tl = {**tl, "sfx": [{"name": "giọng nhiễu: S01-01", "shot": "S01-02-a", "target": "e1", "event": "enter", "frame": 75}]}
+    v = mix.voice_stem(p, tl)
+    s, pl = mix.sfx_stem(tl, lib, v, mix.integrated_lufs(v), project=p)
+    k = int(1.5 * SR)
+    assert np.count_nonzero(s[75 * SR // 30: 75 * SR // 30 + k]) > 0.9 * k
+    assert pl[0]["recipe"] == "vocoded" and pl[0]["source"] == "S01-01"
+    with pytest.raises(sfx.SfxError):
+        mix.sfx_stem(tl, lib, v, -20.0)                          # không có dự án → không đọc được nguồn

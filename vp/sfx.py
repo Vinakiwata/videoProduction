@@ -101,8 +101,33 @@ def _bubble(p: dict, seed: int) -> np.ndarray:
     return out
 
 
-RECIPES: dict[str, Callable[[dict, int], np.ndarray]] = {
-    "pop": _pop, "click": _click, "whoosh": _whoosh, "crackle": _crackle, "bubble": _bubble}
+def _vocoded(p: dict, seed: int, source: np.ndarray | None = None) -> np.ndarray:
+    """Giọng nhiễu (noise vocoder): giữ đường bao từng dải của giọng nguồn, thay âm bằng ồn cùng dải.
+    Còn nhịp và độ to, mất cao độ và phần lớn âm sắc — nghe lần đầu khó hiểu, biết chữ rồi thì 'nghe ra'."""
+    if source is None or len(source) == 0:
+        raise SfxError("Công thức 'vocoded' cần giọng nguồn: ghi tên dạng '<tên>: <mã đoạn giọng>'")
+    x = np.asarray(source, dtype=np.float64)
+    bands = int(p.get("bands", 3))
+    edges = np.geomspace(float(p.get("lo_hz", 100)), float(p.get("hi_hz", 6000)), bands + 1)
+    be, ae = butter(2, float(p.get("env_hz", 30)) / (SR / 2))
+    noise = np.random.default_rng(seed).standard_normal(len(x))
+    out = np.zeros(len(x))
+    for lo, hi in zip(edges[:-1], edges[1:]):
+        b, a = butter(3, [lo / (SR / 2), hi / (SR / 2)], btype="band")
+        env = np.clip(lfilter(be, ae, np.abs(lfilter(b, a, x))), 0, None)
+        out += env * lfilter(b, a, noise)
+    return out
+
+
+RECIPES: dict[str, Callable[..., np.ndarray]] = {
+    "pop": _pop, "click": _click, "whoosh": _whoosh, "crackle": _crackle, "bubble": _bubble, "vocoded": _vocoded}
+SOURCE_RECIPES = {"vocoded"}
+
+
+def split_source(name: str) -> tuple[str, str | None]:
+    """'giọng nhiễu: S03-04' → ('giọng nhiễu', 'S03-04'); tên thường → (tên, None)."""
+    m = re.match(r"^(.*?):\s*(S\d{2,3}-\d{2})\s*$", str(name))
+    return (m.group(1).strip(), m.group(2)) if m else (str(name), None)
 
 
 def fade_edges(x: np.ndarray, fade_s: float = FADE_S) -> np.ndarray:
@@ -135,15 +160,16 @@ def load_library(channel: str, channels_dir: Path | None = None) -> dict[str, di
 
 
 def resolve(name: str, lib: dict) -> dict:
-    e = lib.get(norm_name(name))
+    e = lib.get(norm_name(split_source(name)[0]))
     if e is None:
         raise SfxError(f"Chưa có tiếng động '{name}' trong kho sfx.yaml của kênh")
     return e
 
 
-def synth(entry: dict) -> np.ndarray:
-    """Âm của một mục kho: float64 mono 48 kHz, đỉnh 0,5, fade 5 ms hai đầu."""
-    x = RECIPES[entry["recipe"]](entry.get("params") or {}, int(entry.get("seed", 0)))
+def synth(entry: dict, source: np.ndarray | None = None) -> np.ndarray:
+    """Âm của một mục kho: float64 mono 48 kHz, đỉnh 0,5, fade 5 ms hai đầu. `source`: giọng nguồn cho 'vocoded'."""
+    args = (entry.get("params") or {}, int(entry.get("seed", 0)))
+    x = RECIPES[entry["recipe"]](*args, source) if entry["recipe"] in SOURCE_RECIPES else RECIPES[entry["recipe"]](*args)
     x = fade_edges(np.asarray(x, dtype=np.float64))
     m = np.max(np.abs(x))
     return x * (PEAK / m) if m > 0 else x
