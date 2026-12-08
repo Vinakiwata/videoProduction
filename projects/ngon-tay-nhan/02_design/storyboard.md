@@ -11,7 +11,7 @@
 | Mã | Loại | Mô tả | Màu |
 |---|---|---|---|
 | A-BON-TAM | scene | Phòng tắm gạch xanh nhạt, kệ chai dầu gội, gương tròn; bồn tắm trắng đầy bọt; bạn nhỏ tóc búi áo cam ngồi trong bồn, miệng tròn ngạc nhiên, giơ bàn tay có đầu ngón nhăn (vẫy nhẹ); bong bóng bay lên | #0A2A66, #145A9E, #1F7FC4, #5AA84C, #6B4A2E, #8A5A2B, #8AA6CF, #8C8C94, #B4B4BC, #E3BC78, #F2D49B, #FF7A2F, #FFC907, #FFFFFF |
-| A-TAY-GAN | scene | Cận cảnh trên nền gạch phòng tắm: hai bàn tay hoạt hình tròn trịa, ngón mập đầu tròn — trái đầu ngón nhăn nhạt, phải phẳng lì với đường chấm thần kinh vàng dừng ở cổ tay, phần trên chuyển chấm xám (đã đứt, không vẽ vết thương); giọt nước rơi | #0A2A66, #8AA6CF, #8C8C94, #E3BC78, #F2D49B, #FFC907, #FFFFFF |
+| A-TAY-GAN | scene | Cận cảnh trên nền gạch phòng tắm: hai bàn tay hoạt hình tròn trịa, ngón mập đầu tròn — trái đầu ngón nhăn nhạt, phải phẳng lì với đường chấm thần kinh vàng dừng ở cổ tay, phần trên chuyển chấm xám (đã đứt, không vẽ vết thương); giọt nước rơi | #0A2A66, #8AA6CF, #8C8C94, #E3BC78, #F2D49B, #FF7A2F, #FFC907, #FFFFFF |
 | A-PHONG-SAI | icon | Đĩa xanh đậm: đầu ngón tay trắng phồng như bọt biển chứa giọt nước, gạch chéo cam (không phải da phồng) | #0078E0, #0B3D91, #FD8305, #FFFFFF |
 | A-MAT-CAT | diagram | Sơ đồ cao (viewBox 600×700): mặt cắt đầu ngón tay — viền da trắng, phần thịt trắng mờ, mạch máu cam to hình chữ U, dây thần kinh vàng có chấm tín hiệu chạy lên | #FD8305, #FFC907, #FFFFFF |
 | A-MAT-CAT-XEP | diagram | Cùng mặt cắt sau khi ngâm: mạch máu cam co nhỏ, phần thịt xẹp, viền da trên đỉnh gợn nếp nhăn; chấm tín hiệu vẫn chạy | #FD8305, #FFC907, #FFFFFF |
@@ -36,7 +36,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-BON-TAM | 0,0,100,100 |  |  |  |
-| e2 | chữ "ngón tay nhăn: / không phải vì ngấm nước" (label, 64px, #FFC907) | 7,12,76,14 |  |  |  |
+| e2 | chữ "ngón tay nhăn: / không phải vì ngấm nước" (label, 58px, #FFC907) | 7,12,76,11.5 |  |  |  |
 | e9 | chữ "Bí mật cơ thể #1" (label, 48px, #FFFFFF) | 7,27,52,4.2 |  |  |  |
 
 🔊 whoosh nhẹ ← e0.enter
@@ -49,7 +49,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-TAY-GAN | 0,0,100,100 |  |  |  |
-| e2 | chữ "ngón tay nhăn: / không phải vì ngấm nước" (label, 64px, #FFC907) | 7,12,76,14 |  |  |  |
+| e2 | chữ "ngón tay nhăn: / không phải vì ngấm nước" (label, 58px, #FFC907) | 7,12,76,11.5 |  |  |  |
 
 ### S01-02 — Người bị đứt dây thần kinh ngâm cả tiếng, ngón tay vẫn phẳng lì.
 
@@ -59,7 +59,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | ⭐ e0 | A-TAY-GAN | 0,0,100,100 |  |  |  |
-| e2 | chữ "đứt dây thần kinh: / vẫn phẳng lì" (label, 72px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e2 | chữ "đứt thần kinh: / vẫn phẳng" (label, 72px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 | e3 | chữ "bình thường" (label, 48px, #FFFFFF) | 8,70,36,4.2 | fade @0 0.3s |  |  |
 | e4 | chữ "đứt thần kinh" (label, 48px, #FFC907) | 46,70,37,4.2 | fade @0 0.3s |  |  |
 
@@ -69,7 +69,7 @@
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
 | e0 | A-BON-TAM | 0,0,100,100 |  |  |  |
-| e2 | chữ "đứt dây thần kinh: / vẫn phẳng lì" (label, 72px, #FFC907) | 7,12,76,10.5 |  |  |  |
+| e2 | chữ "đứt thần kinh: / vẫn phẳng" (label, 72px, #FFC907) | 7,12,76,10.5 |  |  |  |
 | ⭐ e7 | A-KHI-NGAC-NHIEN | 8,36,24,13.5 | pop @0.1 0.4s |  |  |
 
 🔊 pop ← e7.enter
@@ -152,7 +152,7 @@
 |---|---|---|---|---|---|
 | ⭐ e0 | A-NHAT-BI | 0,0,100,100 |  |  |  |
 | e3 | chữ "nhặt đồ ướt / nhanh hơn?" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
-| e4 | chữ "như gai lốp xe" (label, 48px, #FFC907) | 41,71.5,42,4.2 | fade @0.5 0.3s |  |  |
+| e4 | chữ "như gai lốp xe" (label, 48px, #FFC907) | 41,71.5,42,4.2 | fade @0.3 0.3s |  |  |
 
 ### S03-03 — Dù vậy, có nghiên cứu khác chưa thấy khác biệt.
 
@@ -192,7 +192,7 @@
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
 |---|---|---|---|---|---|
-| e3 | chữ "mây nặng / 100 con voi" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
+| e3 | chữ "mây nặng / 100 voi" (label, 64px, #FFC907) | 7,12,76,10.5 | fade @0 0.3s |  |  |
 | ⭐ e2 | A-MAY-VOI | 7,22,76,49.88 | scale_in @0 0.5s |  |  |
 
 ### S04-03 — Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!

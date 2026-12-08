@@ -1,0 +1,305 @@
+assets:
+- id: A-BON-TAM
+  file: assets/A-BON-TAM.svg
+  kind: scene
+  description: Phòng tắm gạch xanh nhạt, kệ chai dầu gội, gương tròn; bồn tắm trắng đầy bọt; bạn nhỏ tóc búi áo cam ngồi trong bồn, miệng tròn ngạc nhiên, giơ bàn tay có đầu ngón nhăn (vẫy nhẹ); bong bóng bay lên
+  layers:
+  - room
+  - kid
+  - hand
+  - tub
+  - bub
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 3
+    ax: 2
+    period_s: 2.4
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 3.2
+  - layer: bub
+    recipe: rise
+    dx: 0
+    dy: -600
+    period_s: 6.0
+- id: A-TAY-GAN
+  file: assets/A-TAY-GAN.svg
+  kind: scene
+  description: 'Cận cảnh trên nền gạch phòng tắm: hai bàn tay hoạt hình tròn trịa, ngón mập đầu tròn — trái đầu ngón nhăn nhạt, phải phẳng lì với đường chấm thần kinh vàng dừng ở cổ tay, phần trên chuyển chấm xám (đã đứt, không vẽ vết thương); giọt nước rơi'
+  layers:
+  - room
+  - hands
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hands
+    recipe: bob
+    amp: 6
+    ax: 2
+    period_s: 2.8
+  - layer: drops
+    recipe: fall
+    dx: 0
+    dy: 960
+    period_s: 3.0
+- id: A-PHONG-SAI
+  file: assets/A-PHONG-SAI.svg
+  kind: icon
+  description: 'Đĩa xanh đậm: đầu ngón tay trắng phồng như bọt biển chứa giọt nước, gạch chéo cam (không phải da phồng)'
+  layers:
+  - puff
+  - cross
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: puff
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+  - layer: cross
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.6
+- id: A-MAT-CAT
+  file: assets/A-MAT-CAT.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mặt cắt đầu ngón tay — viền da trắng, phần thịt trắng mờ, mạch máu cam to hình chữ U, dây thần kinh vàng có chấm tín hiệu chạy lên'
+  layers:
+  - finger
+  - vessels
+  - signal
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: signal
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.5
+    shape: dot
+    r: 14
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+  - layer: vessels
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 0.8
+  - layer: finger
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-MAT-CAT-XEP
+  file: assets/A-MAT-CAT-XEP.svg
+  kind: diagram
+  description: 'Cùng mặt cắt sau khi ngâm: mạch máu cam co nhỏ, phần thịt xẹp, viền da trên đỉnh gợn nếp nhăn; chấm tín hiệu vẫn chạy'
+  layers:
+  - finger
+  - vessels
+  - signal
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: signal
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.5
+    shape: dot
+    r: 14
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+  - layer: finger
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+- id: A-NGAM-TAY
+  file: assets/A-NGAM-TAY.svg
+  kind: scene
+  description: 'Bàn bếp gỗ, tường gạch xanh: cánh tay áo cam đưa xuống, bàn tay hoạt hình tròn trịa nhúng đầu ngón vào chậu nước trong; nếp nhăn nhạt ở đầu ngón; kính lúp vàng soi đầu ngón (phép thử của bác sĩ)'
+  layers:
+  - room
+  - hand
+  - water
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 3.0
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 2.6
+- id: A-NHAT-BI
+  file: assets/A-NHAT-BI.svg
+  kind: scene
+  description: 'Cùng bàn bếp: bàn tay hoạt hình nhặt viên bi xanh ướt lên khỏi chậu nước có bi nhiều màu, giọt nước rơi; bánh xe đồ chơi có gai nằm trên bàn'
+  layers:
+  - room
+  - hand
+  - drops
+  - water
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.6
+  - layer: drops
+    recipe: fall
+    dx: 0
+    dy: 960
+    period_s: 2.0
+- id: A-HAI-NGHIEN-CUU
+  file: assets/A-HAI-NGHIEN-CUU.svg
+  kind: diagram
+  description: 'Sơ đồ cao: hai tấm bảng kết quả — trái dấu tích xanh lá, phải dấu bằng; dấu hỏi vàng ở giữa nhấp nháy'
+  layers:
+  - b1
+  - b2
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: b1
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: b2
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.5
+  - layer: q
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+- id: A-MAY-VOI
+  file: assets/A-MAY-VOI.svg
+  kind: diagram
+  description: 'Sơ đồ cao: đám mây trắng lớn trôi, dưới là 100 con voi nhỏ xếp 10 hàng (xanh/vàng xen kẽ)'
+  layers:
+  - cloud
+  - herd
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cloud
+    recipe: bob
+    amp: 14
+    ax: 8
+    period_s: 2.4
+  - layer: herd
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — đứt dây thần kinh thì không nhăn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — phép thử của bác sĩ
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận số phút
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

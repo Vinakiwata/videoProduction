@@ -16,45 +16,170 @@
     "script": {
       "pending": null,
       "latest": {
-        "review": "reviews/script/20261208-103904",
+        "review": "reviews/script/20261208-114435",
         "decision": "DAT",
         "score": 100,
         "artifacts": {
-          "01_script/script.yaml": "beb6874fefcc07b70ad8c62ee7e4f594ed24f56ecffb7dd9ac5263f46cd16a31",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912",
           "00_brief/brief.yaml": "ac802a6bdd202382710897aa5ead08bfda5dee61d72571fc7bbe8ba695a63909"
         },
-        "finalized_at": "2026-12-08T10:39:05+07:00",
+        "finalized_at": "2026-12-08T11:44:36+07:00",
         "override": null
       }
     },
     "design": {
       "pending": null,
       "latest": {
-        "review": "reviews/design/20261208-105336",
+        "review": "reviews/design/20261208-115017",
         "decision": "DAT",
         "score": 100,
         "artifacts": {
-          "02_design": "dir:83e9759d2263900bddb7852160157d68a0e1b73168285f4c10eca29f9a2e1339",
-          "01_script/script.yaml": "beb6874fefcc07b70ad8c62ee7e4f594ed24f56ecffb7dd9ac5263f46cd16a31",
+          "02_design": "dir:2165f288407b6d61dd695c7f0daf529a8b890bc980f04c3b05ec3ff57f3e1929",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912",
           "00_brief/brief.yaml": "ac802a6bdd202382710897aa5ead08bfda5dee61d72571fc7bbe8ba695a63909",
           "@platforms": "dir:35e5916a25014f0460e15ae564196830cb97c45a6fda87c402ac227ec55553ac"
         },
-        "finalized_at": "2026-12-08T10:53:37+07:00",
+        "finalized_at": "2026-12-08T11:50:19+07:00",
         "override": null
       }
     },
     "animatic": {
       "pending": null,
       "latest": {
-        "review": "reviews/animatic/20261208-105341",
+        "review": "reviews/animatic/20261208-115023",
         "decision": "DAT",
         "score": 100,
         "artifacts": {
-          "03_animatic": "dir:d2deddcde90ceea20cbb2f308a1fe361bbef141bd0ae66145dbfbb746f260a23",
-          "02_design/storyboard.yaml": "ff12de1c836e0ea80a03f15f67f0a3b2948f1e135ec98756d4101fa62eb6fbd3",
-          "01_script/script.yaml": "beb6874fefcc07b70ad8c62ee7e4f594ed24f56ecffb7dd9ac5263f46cd16a31"
+          "03_animatic": "dir:01d7b51203e0df6fee1fda6ec2f853b8906c8ce568c5ec2cef4a232e0a367c87",
+          "02_design/storyboard.yaml": "370a7b752e0ae2b5a07eeb4d6a005f93ab5d21c315c06fc0a7a1995099c2660f",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912"
         },
-        "finalized_at": "2026-12-08T10:53:43+07:00",
+        "finalized_at": "2026-12-08T11:50:24+07:00",
+        "override": null
+      }
+    },
+    "voice": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/voice/20261208-114514",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "04_voice": "dir:ca5c5dd73c02f76182814626d11ead07ba5296ca68365626a1332ce85ea83b5c",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912"
+        },
+        "finalized_at": "2026-12-08T11:45:15+07:00",
+        "override": null
+      }
+    },
+    "timeline": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/timeline/20261208-115026",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "05_timeline": "dir:e62eb1cf9184920a7c8f7941dd5380478e27abb970e5d4aa18e3f3a849afefaa",
+          "04_voice/voice_manifest.yaml": "635c198724eee6ec8b3714b49cb6b2c0addd9f2460a5e79d1ecfc1bfb98274f9",
+          "02_design/storyboard.yaml": "370a7b752e0ae2b5a07eeb4d6a005f93ab5d21c315c06fc0a7a1995099c2660f",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912",
+          "00_brief/brief.yaml": "ac802a6bdd202382710897aa5ead08bfda5dee61d72571fc7bbe8ba695a63909"
+        },
+        "finalized_at": "2026-12-08T11:50:27+07:00",
+        "override": null
+      }
+    },
+    "animation": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/animation/20261208-115031",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "06_animation": "dir:b4c3aafe8db2ab4ee236248bc77713317e850b2dcfb62ef17f65906d50308dff",
+          "02_design/storyboard.yaml": "370a7b752e0ae2b5a07eeb4d6a005f93ab5d21c315c06fc0a7a1995099c2660f",
+          "05_timeline/timeline.yaml": "e6a24d3bb4129245516a7b3f12d260996ff2cbf4771b23f6a07a52569cb2e853"
+        },
+        "finalized_at": "2026-12-08T11:50:32+07:00",
+        "override": null
+      }
+    },
+    "presentation": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/presentation/20261208-115100",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "07_presentation": "dir:8ad166b2cdb6afb3854bf513a987e9043c3934cd235f5ed179356db47268665c",
+          "00_brief/brief.yaml": "ac802a6bdd202382710897aa5ead08bfda5dee61d72571fc7bbe8ba695a63909",
+          "05_timeline/timeline.yaml": "e6a24d3bb4129245516a7b3f12d260996ff2cbf4771b23f6a07a52569cb2e853",
+          "02_design/storyboard.yaml": "370a7b752e0ae2b5a07eeb4d6a005f93ab5d21c315c06fc0a7a1995099c2660f",
+          "06_animation/assets.yaml": "7eedf86f4a8fbf634493e9509a315d0bf6bb307d39a4b50abeff38a57386988c",
+          "@platforms": "dir:35e5916a25014f0460e15ae564196830cb97c45a6fda87c402ac227ec55553ac"
+        },
+        "finalized_at": "2026-12-08T11:51:01+07:00",
+        "override": null
+      }
+    },
+    "render": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/render/20261208-115458",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "08_render": "dir:244e2d7225de758d8022abc9db1ae81bac676dce49eb6d38d65ac315c931fa62",
+          "07_presentation/presentation.json": "f065ec056153909b164f8c7bd484d661d3188bb7955703661a8cd021e8ce23b0"
+        },
+        "finalized_at": "2026-12-08T11:55:28+07:00",
+        "override": null
+      }
+    },
+    "mix": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/mix/20261208-115552",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "09_mix": "dir:20149a0cded0c14b143686bbe184be706ad2b20ff8e54740d20adf532deee497",
+          "05_timeline/timeline.yaml": "e6a24d3bb4129245516a7b3f12d260996ff2cbf4771b23f6a07a52569cb2e853",
+          "08_render/manifest.json": "e1571b5e96ee0e7747cab63fc290106aa51b97d77f047a81ecea7337076ef78c",
+          "@channels/khi-kham-pha/sfx.yaml": "88fb6e825ec8a9fe1ae8a28140c13f12506833ee3445227861a537c7f2c5dd9f"
+        },
+        "finalized_at": "2026-12-08T11:55:55+07:00",
+        "override": null
+      }
+    },
+    "final": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/final/20261208-115648",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "10_final": "dir:2dd74de8277cf148a05e7efb0e45a9fd309dec924a496d7e9b714dd3cd5af7d4",
+          "09_mix/manifest.json": "fde61bdc4a048f73d56d988a5dfd06744ecdd78ea94d2320fd94830e46651da2",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912"
+        },
+        "finalized_at": "2026-12-08T11:56:54+07:00",
+        "override": null
+      }
+    },
+    "package": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/package/20261208-115732",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "11_package": "dir:51e74772e99900793aa4b9df2dd4ef51869ac8010755763fe053912414238f46",
+          "10_final/video.mp4": "e8cb29a3da5e37dcc32f8f43e7207bd2b7ee6cf633439828663975c38bb34049",
+          "01_script/script.yaml": "23a0e93ad3698934e3e3ffe9c3294c3fda455cff311ca49b79a3e2b38ad85912",
+          "00_brief/brief.yaml": "ac802a6bdd202382710897aa5ead08bfda5dee61d72571fc7bbe8ba695a63909"
+        },
+        "finalized_at": "2026-12-08T11:57:33+07:00",
         "override": null
       }
     }

@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, giống khung 0 của master (PKG-A05) — khung 0 là cảnh động có chữ móc. Thu về 108×192 rồi xem (/tmp/nt/thumb_small.png): bạn nhỏ trong bồn vẫy bàn tay nhăn nhận ra ngay; chữ móc 58 px ở cỡ này chỉ còn đọc lờ mờ (ghi vào việc cải thiện: Shorts lấy ảnh bìa từ khung, ở cỡ lưới vẫn thấy hình bàn tay và bồn tắm rõ); nằm trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Ngón tay nhăn khi ngâm nước không phải vì ngấm nước 🖐️' dài 52 ký tự (≤ 70), dạng khẳng định (luật tiêu đề của kênh), có từ khoá người ta gõ tìm ('ngón tay nhăn', 'ngâm nước'); trùng chữ móc trên ảnh bìa; video trả lời đủ bằng cơ chế + bằng chứng; không hứa quá (nói rõ giả thuyết bám đồ ướt còn tranh luận).
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (dưới 5.000 ký tự). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: không phải da phồng; thần kinh co mạch máu, thịt xẹp, da nhăn; phép thử của bác sĩ; thí nghiệm nhặt bi và nghiên cứu khác; lời hỏi số phút, hứa tập sau, theo dõi giống video. 6 nguồn không trùng tên. tiktok.txt và reels.txt 1–2 câu, emoji vừa phải, ≤ 5 hashtag mỗi nền tảng; YouTube có #shorts. Không lỗi chính tả.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video sinh lý học; không sản phẩm, hãng sữa tắm, bồn tắm hay nhà tài trợ; không lời khuyên y tế. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Cảnh tắm kín đáo (chỉ đầu, vai, tay trên bọt).'
+  fix: ''

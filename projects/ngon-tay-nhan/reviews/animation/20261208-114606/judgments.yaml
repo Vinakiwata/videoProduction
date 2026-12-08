@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 15 asset (15 khung). assets.yaml đủ 15 mục (animation sync): 11 SVG vẽ bằng _src/canh.py và ve_hinh.py (4 cảnh: bồn tắm, hai bàn tay, ngâm tay, nhặt bi; 7 icon/sơ đồ/nút), 4 PNG linh vật chép từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (15 hình, hai nền) và ghép thử cả 15 khung bằng hình thật theo box storyboard (/tmp/sx_ghep.png). Sửa sau góp ý chủ dự án 08/12 (5 vòng): bàn tay vẽ lại tự nhiên (ngón thon có khớp, dài ngắn khác nhau, gò ngón cái), cánh tay ngắn có tay áo, bỏ dấu X cổ tay; ngâm tay và nhặt bi thành cảnh thật; Khỉ và nhãn không che tay/chậu. Chủ dự án duyệt hình bàn tay (''rồi, tiếp tục'').'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: tay bạn nhỏ vẫy nhẹ (bob 2,4 s, biên độ 3), bong bóng bay lên; hai bàn tay trôi nhẹ, giọt nước rơi; tay nhúng chậu nhịp 3 s, kính lúp lắc nhẹ; tay nhặt bi nhấc lên hạ xuống, giọt rơi; tín hiệu thần kinh chạy dọc dây (along); hai bảng nảy, dấu hỏi nhấp nháy; mây trôi, đàn voi nhún; tim nhấp nháy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không dùng bộ lọc nhoè. Hình lặp lại dùng chung hàm: hand() cho mọi bàn tay, figure()/head() cho bạn nhỏ, _taper() cho ngón, drop/elephant cho giọt và voi.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 11 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất rộng 24% × 1080 = 259 px ≤ 512 px.
+  fix: ''
