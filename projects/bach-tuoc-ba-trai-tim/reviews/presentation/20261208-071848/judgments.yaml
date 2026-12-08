@@ -1,0 +1,20 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Khung dọc 1080×1920. So check/contact.png (khung mốc chụp hai lượt xuôi rồi ngược, không lệch, 0 lỗi JS) với 02_design/frames và ảnh ghép hình thật: vị trí, lớp và nền khớp storyboard. Khung 0 (0,00 s) đã đủ: bạch tuộc đang bơi, ba tim vàng, chữ móc ''bạch tuộc: 3 tim, máu xanh'' — không có ảnh bìa tĩnh. Sau đó: tim lớn hoá dấu hỏi ''1 tim ngừng khi bơi?''; hai tim mang + nhãn ''mang'', ''tim mang'', chấm máu chạy qua mang; tim lớn + chấm xanh ra tám tay; tim người 4 ngăn / ba tim + nhãn; bạch tuộc phun nước, mũi tên ép; nhịp tim phẳng trên bạch tuộc bò + Khỉ ngạc nhiên; giọt ''Cu''; hồng cầu ''Fe''; hai ống nghiệm + nhãn + Khỉ đọc sách; biển sâu + nhiệt kế; bong bóng ''3? 8? 100?'' + Khỉ vui; màn kết.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: '13 khung hình theo storyboard: cut ở khung móc → tim có dấu hỏi (cùng cảnh, chỉ đổi lớp tim), crossfade ở mọi lần đổi ý. Khung chuyển cảnh mờ dần sạch trong contact.png (vd. 6,13 s, 9,80 s, 13,87 s, 18,60 s, 23,57 s, 28,77 s, 37,17 s, 42,23 s, 46,73 s); khung đầu S01-02 (2,70 s) giữ cảnh chung, chữ vào ngay.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026) và sẽ xem bản cuối. Người duyệt đối chiếu khung mốc với giọng thật (timeline + phụ đề): khung 0 có lời ngay (0,06 s); tim có dấu hỏi 2,7 s ở ''Lạ hơn nữa''; hai tim mang 6,0 s ở ''Hai tim nhỏ''; tim lớn 9,67 s ở ''Máu ra khỏi mang''; so sánh 13,73 s ở ''Tim người có bốn ngăn''; phun nước 18,47 s ở ''Khi bơi''; nhịp tim + bò 23,43 s ở ''Tim lớn ngừng đập'', Khỉ 23,97 s; Cu 26,93 s ở ''nhờ đồng''; Fe 28,63–29,5 s ở ''bằng sắt''; ống nghiệm 31,97 s, nhãn 33,37/34,3 s ở ''gặp ô xy'' / ''thiếu ô xy''; biển lạnh 37,03 s; bong bóng 42,7 s, Khỉ vui 43,7 s ở ''Bình luận một con số''; màn kết 46,6 s. Đoạn tĩnh sẽ đo bằng freezedetect ở bản render (RND-A04).'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'check_manifest.fonts: trình duyệt nạp ''Be Vietnam Pro 700'' và ''800'', font nhúng base64 (OFL). Xem các khung chữ: dấu tiếng Việt đủ (''bạch tuộc: 3 tim, máu xanh'', ''1 tim ngừng khi bơi?'', ''2 tim mang: lấy ô xy'', ''tim lớn: bơm khắp cơ thể'', ''chia việc cho 3 tim'', ''người: 4 ngăn'', ''phun nước: áp lực tăng'', ''tim ngừng, nên thích bò'', ''đồng'', ''người: sắt, máu đỏ'', ''chất chứa đồng'', ''thiếu ô xy'', ''hợp biển lạnh, ít ô xy'', ''bạn muốn mấy trái tim?'', ''Cảm ơn bạn đã xem!''), ký hiệu '':'', '','', ''?'', ''!'', số ''1'', ''2'', ''3'', ''4'', ''8'', ''100'' đúng font; Cu và Fe 120 px; không ô vuông; chữ hai dòng ngắt đúng storyboard; không chữ tràn tấm nền (vp.measure sạch sau khi rút gọn chữ móc).'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần (DSN-A11): ngạc nhiên S03-02 (tim ngừng), đọc sách S04-03 (chất chứa đồng), vui S05-01 (mời bình luận). Màn kết có logo. PNG giữ tỉ lệ (≤ 259/512 px, logo 540/1024 px). Khỉ ở góc phải, không che sơ đồ, ống nghiệm, bong bóng hay mắt bạch tuộc, luôn trong vùng an toàn. Nền và chữ theo brand (#0B3D91, #0078E0, chữ vàng #FFC907 và trắng trên tấm nền xanh đậm).'
+  fix: ''

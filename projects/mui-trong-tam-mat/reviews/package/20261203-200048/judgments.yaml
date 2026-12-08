@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 (195 KB), giống khung 0 của master (PKG-A05). Thu về 108×192 rồi xem (/tmp/mt_th.png): ''MŨI LUÔN'' trắng và ''TRONG TẦM MẮT?'' vàng trên dải xanh đậm viền vàng vẫn đọc được, nằm trong vùng an toàn; góc nhìn căn phòng với hai bóng mũi, vòng khoanh vàng, Khỉ thắc mắc và logo. Không ảnh thật.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Mũi bạn luôn trong tầm mắt, nhưng bạn không thấy nó — vì sao?' dài 61 ký tự (≤ 70), giữ đúng câu chủ dự án đặt, thêm câu hỏi 'vì sao?' đúng phần giải thích ba lý do; trùng câu trên ảnh bìa; video thực hiện đúng (ba phép thử, ba lý do) — không hứa quá điều video có.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.912 ký tự cả nguồn, hashtag; dưới giới hạn 5.000). Mô tả mở bằng câu móc của video, rồi tóm tắt đúng thứ tự: ba phép thử, 10–15%, lý do 1 hai mắt ghép hình, lý do 2 quá gần nhoè, lý do 3 não đoán trước, gọng kính, điểm mù, mạch máu và bóng khi khám mắt, chú ý là thấy → câu hỏi bình luận → lời kêu gọi giống trong video. 4 nguồn đủ tên và đường dẫn (bài tổng quan có DOI). Chú thích TikTok/Reels ngắn, một emoji, câu nhử khớp video (''lý do thứ ba mới kỳ lạ nhất'', ''xem hết để biết''); nguồn rút gọn không trùng tên. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts. Không lỗi chính tả, không câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật khai báo nội dung AI trên YouTube, TikTok, Reels. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học thị giác; kính chỉ là ví dụ chung, không hãng; không sản phẩm, thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung khoa học, an toàn; phép thử chỉ là nhắm mắt, nhìn, đưa ngón tay lại gần.'
+  fix: ''

@@ -1,0 +1,10 @@
+[project]
+name = "vp"
+version = "0.1.0"
+description = "Dây chuyền sản xuất video bằng code"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6", "jsonschema>=4", "numpy>=1.24", "scipy>=1.10", "Pillow>=9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

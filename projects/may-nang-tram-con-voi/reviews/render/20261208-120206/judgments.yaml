@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 17 khung từ MP4 đều trên 0–41 s (/tmp/mv/sheet.png) và so với contact.png của 07: khớp từng khung — sân cỏ + chữ móc + nhãn loạt; cận mặt bạn nhỏ, voi trong mây; khối 1 km + ''500 tấn''; đàn 100 voi + ''500 : 5 = 100 voi''; kính lúp sợi tóc; giọt rơi cạnh thước; khí ấm; triệu giọt thành hạt mưa; câu hỏi số voi; thước đo tập sau; màn kết có nhãn AI.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 1232 khung (41,07 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 9,8 s (/tmp/mv/crop.png — đàn voi nhỏ, mắt và vòi từng con): nét sạch, không vỡ khối. freezedetect (−60 dB, 2 s): một đoạn 2,9 s ở 34,4 s (thước đo tập sau, chỉ vạch nhấp nháy) — dưới 4 s.'
+  fix: ''

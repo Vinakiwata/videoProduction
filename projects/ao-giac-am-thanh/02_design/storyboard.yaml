@@ -1,0 +1,977 @@
+meta:
+  title: Não bạn sẽ nghe thấy một câu không hề có thật
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng ngủ buổi tối màu tự nhiên — bạn nhỏ hoạt hình đeo tai nghe cam ngồi trên giường cầm điện thoại có sóng âm, cảnh gần hai tay giữ tai nghe, cảnh bịt tai có vòng sáng; sơ đồ (loa bật tiếng, cột sóng âm nhảy, hai dải sóng y nguyên, sóng rõ → chỉ còn nhịp, bộ não có ô trống được lấp, dấu tích) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; thẻ câu đọc thử là chữ lớn 72 px; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ đeo tai nghe, sóng âm bay từ điện thoại lên tai, chữ móc hiện sẵn (làm luôn ảnh đại diện)
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-PHONG
+  kind: scene
+  description: 'Phòng ngủ buổi tối: tường xanh, kệ sách, cửa sổ trăng sao, giường gỗ chăn xanh; bạn nhỏ tóc búi hai bên, áo cam, đeo tai nghe cam vòng xanh đậm, cầm điện thoại có sóng
+    âm, miệng hé tò mò; gợn sóng âm trắng chạy từ điện thoại lên tai nghe'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHONG-GAN
+  kind: scene
+  description: 'Cảnh gần trong cùng phòng (nền tối hơn): đầu và vai bạn nhỏ chiếm giữa khung, hai tay giữ tai nghe, mắt mở to chăm chú; nốt nhạc trắng nhún quanh'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BIT-TAI
+  kind: scene
+  description: 'Cùng phòng ngủ: bạn nhỏ hai tay ôm tai nghe, miệng mở ngạc nhiên; ba vòng nét đứt vàng–cam quanh đầu nhấp nháy (não tự thêm chữ)'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LOA
+  kind: icon
+  description: Biểu tượng loa vàng trên đĩa tròn xanh đậm, ba vòng sóng trắng nhấp nháy (bật tiếng lên)
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SONG-NHAY
+  kind: icon
+  description: Bảng bo tròn xanh đậm có 9 cột sóng âm vàng/trắng nhảy lên xuống lệch nhịp (đang phát đoạn âm)
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-DAI
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai dải sóng nhiễu trắng giống hệt nhau trên–dưới, dấu bằng vàng ở giữa; chấm vàng chạy dọc cả hai dải như đầu phát; nhãn ''lượt 1'', ''lượt
+    2'' là chữ thật đặt ngoài hình'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DAU-TICH
+  kind: icon
+  description: Dấu tích xanh lá trên đĩa trắng, nhún (câu thật)
+  colors:
+  - '#669F2D'
+  - '#FFFFFF'
+- id: A-LOC
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): trên là sóng giọng rõ màu trắng dao động dày trong 5 cụm âm tiết; mũi tên vàng xuống; dưới là dải nhiễu xanh dương chỉ còn hình 5 cụm, đường
+    bao vàng vẽ theo nhịp'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NAO-LAP
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bộ não trắng nếp xanh có ba ô trống viền nét đứt; ba ô chữ vàng có mũi tên bay lên lấp vào ô trống, nhún lên xuống'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn, trái tim cam ở góc nhấp nháy; chữ 'trời đẹp hay tôi mệt?' là phần tử chữ thật đặt lên bong bóng
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ thắc mắc — thử thách 'bạn nghe ra chữ gì?'
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — não tự thêm chữ 'tôi mệt'
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận câu mình nghe ra
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 0.45
+  purpose: 'Lời hứa: não bạn sẽ nghe ra một câu không có thật'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'não bạn sẽ nghe ra
+
+      câu không có thật'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: lời vào từ 0 s; gợn sóng âm chạy từ điện thoại lên tai, bạn nhỏ nhún — hiện sẵn ở khung 0.'
+- id: S01-01-b
+  segment: S01-01
+  span:
+  - 0.45
+  - 1
+  purpose: Cận cảnh người nghe
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'não bạn sẽ nghe ra
+
+      câu không có thật'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  notes: Cắt cứng vào cảnh gần ở giữa câu (đổi hình ≤ 2 s).
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.6
+  purpose: 'Thử thách: bật tiếng lên'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-LOA
+    box:
+      x: 58
+      y: 26
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: bật tiếng lên!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.6
+  - 1
+  purpose: Bạn nghe ra chữ gì?
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: bật tiếng lên!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+  - id: e3
+    text: '?'
+    style: title
+    font_px: 200
+    color: '#FFC907'
+    box:
+      x: 53
+      y: 34
+      w: 30
+      h: 16
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  - id: e7
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 62
+      y: 58
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ thắc mắc (phản ứng 1).
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Lượt nghe 1: đoạn âm khó hiểu'
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lượt 1
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: '?'
+    style: title
+    font_px: 200
+    color: '#FFC907'
+    box:
+      x: 53
+      y: 34
+      w: 30
+      h: 16
+  - id: e6
+    asset: A-SONG-NHAY
+    box:
+      x: 12
+      y: 57
+      w: 60
+      h: 16.88
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: 'giọng nhiễu: S03-05'
+    target: e6
+    event: enter
+  notes: 'Đoạn im: phát giọng nhiễu (SFX vocoded từ S03-05), không phụ đề.'
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Đọc câu thật trước
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Hôm nay
+
+      trời đẹp quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 12.5
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  notes: Thẻ câu bật lên; giữ nguyên sang lượt nghe 2.
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Lượt nghe 2: biết chữ rồi thì nghe rõ'
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Hôm nay
+
+      trời đẹp quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box: *id003
+  - id: e6
+    asset: A-SONG-NHAY
+    box:
+      x: 12
+      y: 57
+      w: 60
+      h: 16.88
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: lượt 2
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 6.5
+      y: 52.0
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: 'giọng nhiễu: S03-05'
+    target: e6
+    event: enter
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Âm thanh vẫn y nguyên
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: âm thanh y nguyên
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-DAI
+    box: &id004
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: lượt 1
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 35.0
+      y: 24.9
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: lượt 2
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 35.0
+      y: 64.8
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Đọc một câu khác
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Hôm nay
+
+      tôi mệt quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Lượt nghe 3: đọc câu khác rồi nghe'
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Hôm nay
+
+      tôi mệt quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box: *id003
+  - id: e6
+    asset: A-SONG-NHAY
+    box:
+      x: 12
+      y: 57
+      w: 60
+      h: 16.88
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+  - id: e4
+    text: lượt 3
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 6.5
+      y: 52.0
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: 'giọng nhiễu: S03-05'
+    target: e6
+    event: enter
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Não tự thêm chữ không có
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIT-TAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: não tự thêm vào
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 58
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 2).
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Câu thật chỉ là
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    text: 'câu thật:'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: 'Hôm nay
+
+      trời đẹp quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 24
+      w: 76
+      h: 12.5
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: 'Câu thật: Hôm nay trời đẹp quá'
+  background: '#0B3D91'
+  focal: e4
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    text: 'câu thật:'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+  - id: e3
+    text: 'Hôm nay
+
+      trời đẹp quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 24
+      w: 76
+      h: 12.5
+  - id: e4
+    asset: A-DAU-TICH
+    box:
+      x: 30
+      y: 40
+      w: 30
+      h: 16.88
+    enter:
+      anim: pop
+      at: 0.0
+      dur_s: 0.4
+      ease: back_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Đoạn âm chỉ còn nhịp và độ to
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'Hôm nay
+
+      trời đẹp quá'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 24
+      w: 76
+      h: 12.5
+  - id: e2
+    asset: A-LOC
+    box:
+      x: 7
+      y: 38
+      w: 76
+      h: 37.410000000000004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: chỉ còn nhịp
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 47.5
+      y: 57.2
+      w: 36
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.35
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Não đoán và lấp chữ vừa đọc vào chỗ trống
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'não đoán, rồi
+
+      lấp chỗ trống'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-LAP
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Hỏi lại lượt nghe cuối: trời đẹp hay tôi mệt?'
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: lượt cuối, bạn nghe gì?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 24
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: 'trời đẹp
+
+      hay tôi mệt?'
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 11
+      y: 25.3
+      w: 38
+      h: 8.4
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 58
+      y: 25
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3); câu hỏi kéo người xem nghe lại.
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

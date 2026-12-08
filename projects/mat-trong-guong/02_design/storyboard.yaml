@@ -1,0 +1,988 @@
+meta:
+  title: Gương mặt bạn thấy mỗi ngày, người khác chưa từng thấy
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật màu tự nhiên — phòng tắm có gương khung gỗ, tấm ảnh in viền trắng, bàn gỗ, bạn nhỏ hoạt hình tóc ngắn rẽ ngôi lệch có kẹp tóc vàng một bên, nốt ruồi một bên má, một bên lông mày cao hơn, khoé miệng nhếch một bên (để thấy ngay sự lật trái phải); sơ đồ (người giơ tay trước gương, hai tấm ảnh thật/lật, bộ não, dãy khuôn mặt) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; không người thật, không người nổi tiếng, không logo hãng; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết; không mở bằng ảnh bìa tĩnh — khung 0 là cận mặt đang chuyển động với chữ móc hiện sẵn (làm luôn ảnh đại diện)
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-GUONG
+  kind: scene
+  description: Phòng tắm tường gạch men xanh nhạt, gương bầu dục lớn khung gỗ; trong gương là bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên,
+    nốt ruồi một bên má, một bên lông mày cao hơn, khoé miệng nhếch một bên, áo cam đang mỉm cười (hình lật như gương thật); kệ gỗ dưới gương có cốc bàn chải xanh và chậu cây; vệt sáng
+    trên mặt gương lấp lánh
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-ANH
+  kind: scene
+  description: Tấm ảnh in viền trắng nghiêng nhẹ, một bàn tay cầm góc ảnh; trong ảnh là cùng bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên,
+    nốt ruồi một bên má, một bên lông mày cao hơn, khoé miệng nhếch một bên, áo cam ở chiều thật (kẹp tóc, nốt ruồi, ngôi tóc nằm phía ngược với trong gương), nền trời xanh có mây và
+    cỏ; tường kem, mặt bàn gỗ; tấm ảnh nhún nhẹ
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GUONG-ANH
+  kind: scene
+  description: 'Tường gạch men: gương bầu dục nhỏ bên trái (bạn nhỏ hình lật) và tấm ảnh in bên phải (bạn nhỏ chiều thật) đặt cạnh nhau để so; vệt sáng gương lấp lánh, tấm ảnh nhún nhẹ'
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MAT-GUONG
+  kind: scene
+  description: Cận mặt bạn nhỏ hoạt hình tóc ngắn nâu rẽ ngôi lệch, mái hất sang một bên, kẹp tóc vàng một bên, nốt ruồi một bên má, một bên lông mày cao hơn, khoé miệng nhếch một bên,
+    áo cam to giữa khung, ở chiều như trong gương (kẹp tóc và lông mày cao bên phải ảnh, nốt ruồi bên trái ảnh); nền xanh nhạt; đầu nhún nhẹ
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MAT-THAT
+  kind: scene
+  description: Cùng cận mặt như A-MAT-GUONG nhưng lật ngang về chiều thật (kẹp tóc và lông mày cao bên trái ảnh, nốt ruồi bên phải ảnh) — để cắt thẳng từ A-MAT-GUONG thấy mọi chi tiết
+    nhảy sang bên kia
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BAN-BE
+  kind: scene
+  description: Bạn nhỏ (chiều thật) đứng giữa hai người bạn — một bạn trai áo xanh dương, một bạn gái áo xanh lá — cả ba mỉm cười; tường kem, chậu cây; hai bạn nhún nhẹ
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GIO-TAY
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bên trái một bạn nhỏ nhìn từ sau lưng (đầu tóc nâu, áo cam) giơ tay phải (bên phải hình); bên phải khung gương trắng, trong gương bạn nhỏ
+    quay mặt ra giơ tay ở cùng phía hình — tức là tay trái của hình trong gương; hai bàn tay nhún nhẹ; nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0B3D91'
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-TRUC
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-MAT-GUONG: đường nét đứt vàng dọc giữa mặt; nửa trái tô trắng mờ, nửa phải tô vàng mờ, nhấp nháy lệch nhịp (hai nửa không giống nhau)'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-KHOANH
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-MAT-GUONG: bốn vòng nét đứt vàng khoanh đúng ngôi tóc + kẹp tóc, lông mày cao hơn, nốt ruồi, khoé miệng nhếch; nhấp nháy'
+  colors:
+  - '#FFC907'
+- id: A-KHOANH-LAT
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-MAT-THAT: bốn vòng khoanh của A-KHOANH lật ngang sang phía bên kia, đúng các chi tiết sau khi lật'
+  colors:
+  - '#FFC907'
+- id: A-TIM
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-GUONG: trái tim cam cạnh mép trên phải của gương, hai sao vàng nhỏ, tim nảy nhẹ (não thích bản quen trong gương)'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+- id: A-HAI-ANH
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai tấm ảnh viền trắng cạnh nhau, mỗi tấm có khuôn mặt bạn nhỏ dạng icon (da trắng, tóc nâu, nét xanh đậm, nốt ruồi): trái chiều thật, phải
+    lật như gương; nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-CHON
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-HAI-ANH: hai dấu tích vàng trong vòng tròn dưới hai tấm ảnh, nhấp nháy'
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+- id: A-NAO-MAT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bộ não trắng nếp xanh; bong bóng ý nghĩ tròn xanh có khuôn mặt bạn nhỏ icon, bong bóng nhún nhẹ'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#5E270E'
+  - '#FFFFFF'
+- id: A-DAY-MAT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): dãy năm khuôn mặt icon cùng một bạn nhỏ từ kém tươi (miệng thẳng) tới tươi đẹp hơn (sao vàng lấp lánh), mặt thật ở giữa có vòng nét đứt trắng;
+    chấm vàng chạy dọc bên dưới dãy (dò chọn); nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0B3D91'
+  - '#5E270E'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CHON-DEP
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-DAY-MAT: vòng vàng dày khoanh khuôn mặt thứ tư (bản đẹp hơn) cùng mũi tên vàng chỉ lên và sao trắng lấp lánh, nhấp nháy'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — khung móc đầu video (ảnh đại diện)
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — bạn bè lại chọn ảnh thật
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — não tô đẹp mặt mình
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Gương mặt bạn thấy mỗi ngày, người khác chưa từng thấy
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'người khác
+
+      chưa từng thấy'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12.0
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 64
+      y: 64
+      w: 19
+      h: 10.69
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: lời vào từ 0 s; gương (nhận ra ngay) với chữ móc 80 px và Khỉ hiện sẵn ở khung 0; vệt sáng gương lấp lánh.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.45
+  purpose: Trong gương là bản lật
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GUONG-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: bản lật!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  notes: 'Cắt thẳng sang gương cạnh tấm ảnh: kẹp tóc, nốt ruồi nằm ở hai phía ngược nhau — thay đổi lớn ở giây thứ 2,5.'
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.45
+  - 1
+  purpose: Vì thế ảnh chụp trông lạ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: vì sao ảnh trông lạ?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Giơ tay phải, người trong gương như giơ tay trái
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: giơ tay phải thử xem
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GIO-TAY
+    box: &id003
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: tay phải
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 28
+      y: 24.5
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  - id: e5
+    text: tay trái?
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 60
+      y: 24.5
+      w: 23.5
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 0.45
+  purpose: Không ai có khuôn mặt đối xứng hoàn toàn
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-GUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-TRUC
+    box: &id002
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.4
+      ease: ease_out
+  - id: e2
+    text: không ai đối xứng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-b
+  segment: S02-02
+  span:
+  - 0.45
+  - 1
+  purpose: Mọi chi tiết lệch đều đổi bên
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MAT-THAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-KHOANH-LAT
+    box: *id002
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: đổi bên hết!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Soi gương mỗi ngày nên não quen và thích bản lật
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-TIM
+    box: *id002
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: não thích cái quen
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 0.45
+  purpose: Thí nghiệm năm 1977
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '1977: một thí nghiệm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-ANH
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-02-b
+  segment: S03-02
+  span:
+  - 0.45
+  - 1
+  purpose: Chọn giữa ảnh thật và ảnh lật của chính mình
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-HAI-ANH
+    box: *id003
+  - id: e3
+    text: ảnh thật hay ảnh lật?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: ảnh thật
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 13.6
+      y: 55.5
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e5
+    text: ảnh lật
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 50.4
+      y: 55.5
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Đa số chọn ảnh lật, bạn bè chọn ảnh thật
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-HAI-ANH
+    box: *id003
+  - id: e6
+    asset: A-CHON
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'mình: ảnh lật
+
+      bạn bè: ảnh thật'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id004
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 64
+      y: 64.5
+      w: 19
+      h: 10.69
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1) khi nghe 'bạn bè… lại chọn ảnh thật'.
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chưa hết: não còn lén tô đẹp mặt bạn'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: não lén tô đẹp
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAO-MAT
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 0.4
+  purpose: Thí nghiệm năm 2008
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '2008: thí nghiệm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-DAY-MAT
+    box: *id003
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.4
+  - 1
+  purpose: Người ta nhận bản ảnh đẹp hơn là mặt mình
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-DAY-MAT
+    box: *id003
+  - id: e6
+    asset: A-CHON-DEP
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'nhận bản đẹp hơn
+
+      là mặt mình'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: kém hơn
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 6.5
+      y: 51.9
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e5
+    text: đẹp hơn
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 59.5
+      y: 51.9
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THICH-LAM
+    box: &id005
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ thích lắm (phản ứng 2).
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 0.5
+  purpose: Ảnh lạ không phải vì bạn xấu đi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: bạn không xấu đi!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-b
+  segment: S04-03
+  span:
+  - 0.5
+  - 1
+  purpose: Đó là gương mặt người khác vẫn thấy mỗi ngày
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAN-BE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: người khác thấy thế
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Thử lật ảnh, thích bản nào hơn? Bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GUONG-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: 'lật ảnh thử:
+
+      gương hay ảnh?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 26
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id005
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

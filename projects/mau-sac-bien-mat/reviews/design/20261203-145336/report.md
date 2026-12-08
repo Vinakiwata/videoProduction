@@ -1,0 +1,44 @@
+# Báo cáo kiểm duyệt — Thiết kế nội dung & storyboard
+
+- **Dự án:** mau-sac-bien-mat
+- **Công đoạn:** `design` · checklist "Kiểm duyệt thiết kế nội dung & storyboard" v7
+- **Bắt đầu:** 2026-12-03T14:53:36+07:00 · **Chốt:** 2026-12-03T14:53:38+07:00
+
+## Kết luận: ✅ ĐẠT — điểm chất lượng 100/100
+
+21 mục: 21 đạt, 0 trượt, 0 lỗi kiểm tra, 0 không áp dụng.
+
+## File đã niêm phong
+
+| File | Mã băm |
+|---|---|
+| `02_design` | `dir:208159ea3865` |
+| `01_script/script.yaml` | `37ef5afbb68ce4e1` |
+| `00_brief/brief.yaml` | `f40e514f99ec6d8f` |
+| `@platforms` | `dir:35e5916a2501` |
+
+## Toàn bộ checklist
+
+| Mã | Nhóm | Mục | Mức | Chấm bởi | Kết quả | Bằng chứng |
+|---|---|---|---|---|---|---|
+| DSN-A01 | Cấu trúc | Storyboard đúng định dạng chuẩn (schema) | Chặn | auto | ✅ Đạt | 02_design/storyboard.yaml khớp schema 'storyboard'. |
+| DSN-A02 | Cấu trúc | Không còn chỗ trống (TODO) | Chặn | auto | ✅ Đạt | 02_design/storyboard.yaml: không còn chỗ trống hay đánh dấu tạm. |
+| DSN-A03 | Độ phủ | Mọi đoạn kịch bản được phủ kín bởi khung hình, không hở, không chồng | Chặn | auto | ✅ Đạt | 29 đoạn kịch bản đều được phủ kín bởi 29 khung hình. |
+| DSN-A04 | Cấu trúc | Tham chiếu asset / điểm nhìn / tiếng động hợp lệ | Chặn | auto | ✅ Đạt | 29 khung, 23 asset, mọi tham chiếu hợp lệ. |
+| DSN-A05 | Khả năng đọc | Tương phản chữ/nền ≥ 4,5:1 (chữ trên cảnh tính với màu sáng nhất của cảnh, qua tấm nền text_plate) | Chặn | auto | ✅ Đạt | 33 phần tử chữ, tương phản thấp nhất 5.04:1 (≥ 4.5:1) (chữ trên cảnh tính qua tấm nền, với màu sáng nhất của cảnh). |
+| DSN-A06 | Nhận diện | Mọi màu thuộc bảng màu của brief (màu cảnh chỉ cho asset kind=scene) | Nghiêm trọng | auto | ✅ Đạt | Mọi màu thuộc bảng màu nhận diện (7 màu, cảnh dùng thêm 20 màu tự nhiên). |
+| DSN-A07 | Khả năng đọc | Chữ đủ lớn, ≤ 7 từ/dòng, hiển thị đủ lâu để đọc | Nghiêm trọng | auto | ✅ Đạt | 33 phần tử chữ: đủ cỡ, ≤ 7 từ/dòng, đủ thời gian đọc. |
+| DSN-A08 | Bố cục | Chữ, linh vật, nút trong vùng an toàn của các nền tảng đã chọn; hình không tràn quá 10% | Nghiêm trọng | auto | ✅ Đạt | Chữ, mascot, ui trong vùng an toàn của YouTube Shorts, TikTok, Instagram/Facebook Reels (trên 220 · dưới 461 · trái 65 · phải 173 px trên khung 1080×1920); hình không tràn quá 10%. |
+| DSN-A09 | Âm thanh | Tiếng động không dày quá 5 cái mỗi 10 giây | Nhẹ | auto | ✅ Đạt | 7 tiếng động, dày nhất 3 trong 10 giây (tối đa 5). |
+| DSN-A10 | Cấu trúc | Ảnh phác thảo khớp storyboard hiện tại | Nhẹ | auto | ✅ Đạt | 29 ảnh phác thảo khớp storyboard hiện tại. |
+| DSN-C02 | Truyền đạt | Mỗi khung có một điểm nhìn chính rõ ràng | Nghiêm trọng | Claude | ✅ Đạt | Xem storyboard.png và ảnh ghép bằng 18 SVG thật + 5 PNG linh vật (/tmp/sx_ghep_big.png, cắt từng hàng) đủ 29 khung, mỗi khung một điểm nhìn chính: ảnh bìa nửa màu nửa xám với chấm giữa; hình thử phủ dần bản xám (lời hứa); mũi tên chỉ chấm đen; 8 khung phép thử chỉ có chấm nhìn + kim đếm giây + chữ đếm; 'chớp mắt!'; bản xám 'có thể bạn đã thấy'; hình thử nguyên màu + nhãn 'hình không đổi 1 điểm ảnh' + Khỉ ngạc nhiên; bạn nhỏ cầm điện thoại gần mặt; sách cổ có con mắt; tế bào thần kinh nháy khi có tia chớp; cánh tay có mẩu giấy và vòng cảm giác; tín hiệu thưa dần lên não; con mắt rung + đường ngoằn ngoèo của điểm nhìn; cạnh sắc xê dịch, tế bào bừng sáng; so sánh cạnh sắc / cạnh mờ; mảng cam tan vào nền, mũi tên chỉ vào; thấu kính gắn mắt, hình mờ dần; bản xám → màu quay lại; bãi biển sắc nét + Khỉ thích lắm; bình luận + Khỉ vui; màn kết. |
+| DSN-C03 | Truyền đạt | Hình minh hoạ đúng nghĩa lời đọc, không gây hiểu sai | Chặn | Claude | ✅ Đạt | Hình đúng lời và nguồn: hình thử mờ, nhạt, màu ở rìa chấm nhìn — đúng điều kiện làm hiệu ứng mạnh (Wikipedia SRC1); bản xám minh hoạ việc lấp bằng màu xung quanh (Anstis và cộng sự SRC6); mẩu giấy trên cánh tay là ví dụ thích nghi của SRC1; mắt rung nhẹ khi nhìn cố định, đường đi ngoằn ngoèo của điểm nhìn (SRC2, SRC3, SRC7); cạnh xê dịch kéo vùng nhận của tế bào qua vật làm tế bào phát xung (PNAS SRC3); thấu kính gắn mắt là cách làm hình đứng yên trên võng mạc trong thí nghiệm thập niên 1950 (SRC5). Không vẽ chân dung Troxler; năm 1804 là chữ thật. |
+| DSN-C04 | Nhịp | Điểm rơi và tiếng động đặt đúng khoảnh khắc có nghĩa | Nghiêm trọng | Claude | ✅ Đạt | 7 SFX, mỗi cái gắn một hành động: whoosh ảnh bìa (S01-00); whoosh vào lời hứa (S01-01); pop 'chớp mắt!' (S02-10, sau khi phép thử kết thúc); pop Khỉ ngạc nhiên (S03-02); pop Khỉ thích lắm (S05-02); pop Khỉ vui (S05-03); click nút THEO DÕI (S05-04). Suốt phép thử (S02-01 → S02-09) không có tiếng động. DSN-A09 ≤ 5 mỗi 10 giây đạt. |
+| DSN-C05 | Nhận diện | Phong cách hình đúng brand.style | Nghiêm trọng | Claude | ✅ Đạt | Đúng brand.style: phẳng, nét tròn; hình thử và bản xám dựng bằng dải chuyển màu mềm (không bộ lọc nhoè — ghép thử lần đầu bằng bộ lọc thấy Chrome lộ ô vuông nên đã đổi) trong màu cảnh; người chỉ vẽ trong cảnh (bạn nhỏ cầm điện thoại, bạn nhỏ ở bãi biển) bằng figure(); sơ đồ dùng màu nhận diện ≤ 4 màu mỗi hình trên nền xanh đậm; mọi chữ là phần tử chữ thật trên tấm nền; Khỉ PNG gốc phản ứng 3 lần (ngạc nhiên S03-02, thích lắm S05-02, vui S05-03) + ảnh bìa + logo cảnh kết. |
+| DSN-C06 | Khả năng đọc | Chữ trên màn hình bổ trợ lời, không chép nguyên lời | Nghiêm trọng | Claude | ✅ Đạt | Chữ chỉ là từ khoá, nhãn, số: 'nhìn 20 giây, màu biến mất', 'thử ngay!', 'nhìn chấm đen', '20 giây' / '15 giây' / '10 giây' / '5 giây', 'chớp mắt!', 'màu nhạt dần, còn màn xám', 'có thể bạn đã thấy', 'màu mất trong đầu bạn', 'hình không đổi 1 điểm ảnh', 'chưa thấy? cầm gần hơn', 'hiệu ứng Troxler, 1804', 'thần kinh thích thay đổi', 'mẩu giấy: lát sau quên mất', 'không đổi: thôi báo', 'mắt luôn rung nhẹ', 'xê dịch: đánh thức', 'sắc nét' / 'mờ, ở rìa', 'mờ, ở rìa: gần như không đổi', 'não lấp bằng màu xung quanh', 'hình đứng yên trên mắt: biến mất', 'chớp mắt: màu quay lại', 'mắt chuyển động mới thấy', 'màu mất sau mấy giây?', 'Cảm ơn bạn đã xem!'. Không dấu '~', không ký tự '→'; ≤ 7 từ mỗi dòng; chữ hai dòng có ngắt cố định; DSN-A07 đạt với ước tính. |
+| DSN-C07 | Khả thi | Mọi asset và chuyển động làm được bằng SVG/CSS/Canvas/Lottie | Nghiêm trọng | Claude | ✅ Đạt | Mọi asset đã vẽ (18 SVG + 5 PNG) và ghép đúng ô: hình thử, bản xám, kim đếm giây và mũi tên dùng chung toạ độ 540×960 với chấm nhìn canh.FIX = (243, 420) nên kim quay đúng quanh chấm, mũi tên chỉ đúng chấm, bản xám phủ khít; ảnh bìa chia đôi đúng tại chấm; chữ đếm ở dải trên, không che chấm. Chuyển động theo công thức bộ dựng: kim quay 5 giây một vòng, mũi tên nhấp nhô, tròng mắt rung, chấm chạy dọc sợi trục và dọc đường đi của điểm nhìn, cạnh trượt qua lại, tế bào bừng sáng, mảng màu mờ dần, cảm giác quanh mẩu giấy mờ dần, tay đưa điện thoại lại gần, sóng gợn, bạn nhỏ vẫy tay. |
+| DSN-C08 | Bản quyền | Không phỏng theo nhân vật, logo, tác phẩm có bản quyền | Chặn | Claude | ✅ Đạt | Mọi hình là thiết kế gốc: phong cảnh, sách, tế bào, con mắt, thấu kính vẽ chung chung không chữ, không logo; điện thoại không thương hiệu; không dùng ảnh minh hoạ Troxler có sẵn; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh. |
+| DSN-C09 | Nhịp | Nhịp thị giác — có thay đổi có nghĩa mỗi khoảng 2–4 giây, không khung tĩnh > 5 giây | Nghiêm trọng | Claude | ✅ Đạt | Theo ước tính 94,6 s (4,47 âm tiết/giây), 29 khung. Ngoài phép thử, không khung nào quá 6 s: dài nhất S03-03 5,6 s (tay đưa điện thoại lại gần liên tục), S04-09 5,4 s (mắt và máy chiếu rung, hình đáy mắt mờ dần), S04-01 5,0 s (sách vào, tròng mắt đảo, sao lấp lánh). Phép thử (S02-02 → S02-09, khoảng 18 s theo ước tính) cố ý giữ hình đứng yên — đó là điều kiện của hiệu ứng (brief ghi giả định); thay đổi có nghĩa vẫn có: kim đếm giây quay liên tục, chữ đếm đổi mỗi khoảng 5 s cùng lời 'còn … giây' (khoảng lặng dài nhất 4 s), nên không có đoạn đứng hình hay lặng thông tin quá 5 s. |
+| DSN-C10 | Liên tục | Liên tục giữa các khung — cùng đối tượng dùng cùng asset, cùng vị trí logic, hướng chuyển động nhất quán | Nghiêm trọng | Claude | ✅ Đạt | Liên tục: hình thử giữ nguyên ô và toạ độ từ S01-01 tới S02-10, các khung phép thử cắt liền nhau (cut) nên người xem thấy một hình duy nhất; S03-01 bản xám → S03-02 hình màu → S05-01 bản xám chuyển lại hình màu (khép vòng 'chớp mắt: màu quay lại'); bãi biển sắc nét ở S05-02, S05-03 là phiên bản rõ nét của chính hình thử. Chuyển cảnh: cut trong phép thử, crossfade khi đổi ý. |
+| DSN-A11 | Thương hiệu | Linh vật phản ứng 2–3 lần ở điểm nhấn và có mặt ở cảnh kết; biểu cảm có trong bộ nhận diện | Nghiêm trọng | auto | ✅ Đạt | Khỉ phản ứng 3 lần (S03-02-a:ngac-nhien, S05-02-a:thich-lam, S05-03-a:vui-mung) và có mặt ở cảnh kết S05-04-a. |
+| DSN-A12 | Pháp lý | Màn kết có nhãn nội dung AI của kênh (đúng chữ, ≥ cỡ quy định, đúng vị trí kênh chọn, hiện ≥ 2 giây) | Chặn | auto | ✅ Đạt | Khung cuối S05-04-a/e5 có nhãn AI "Giọng đọc tạo bằng AI" 30 px, sát mép dưới (đáy 98.6% chiều cao), hiện khoảng 3.1 giây (ước; timeline kiểm lại bằng mốc thật). |

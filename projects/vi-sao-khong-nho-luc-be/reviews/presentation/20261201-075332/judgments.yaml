@@ -1,0 +1,32 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Khung dọc 1080×1920. So check/contact.png (117 khung mốc chụp hai lượt xuôi rồi ngược, không lệch) với 02_design/frames và ảnh ghép hình thật: vị trí, lớp và nền khớp storyboard. Dựng lại sau khi vẽ lại người (1/12/2026): mặt, tóc, tay của em bé, mẹ, bé gái, bé trai hiện đúng trong khung mốc của S01-00, S01-01, S02-01/02/03, S03-01, S04-04/05, S05-03; phòng khách tường xanh lá nhạt.
+
+    - S01: ảnh bìa đủ từ khung 0; phòng em bé + lịch; dải khung ký ức trắng/có hình; não khoá + Khỉ ngạc nhiên.
+
+    - S02: bé đạp đồ chơi treo nôi → lịch 7 ngày; phòng chụp não; não có hồi hải mã + ảnh lạ + dấu tích, ''từ 1 tuổi''.
+
+    - S03: phòng khách ''Memory, 2014''; biểu đồ 60/40; trục thời gian 7 tuổi.
+
+    - S04: tế bào mới; chuột con + mạch; thư viện; góc chơi + bong bóng từ → bong bóng từ cũ; sách không tên + kính lúp; chuột + tia sáng ''chiếu sáng: ký ức quay lại''.
+
+    - S05: đám đông 6.641 người; ký ức ghép; phòng khách ''rồi sao nữa?'' + bong bóng lời của bé.
+
+    - S06: não lớn + Khỉ thích lắm; bình luận + Khỉ vui; màn kết.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: '25 khung hình: crossfade 21, cut 4, đúng storyboard (timeline transition_in). Khung chuyển cảnh mờ dần sạch trong contact.png; các cut (khung đầu S01-00, S02-01→S02-02 cùng phòng em bé, S02-04→S02-05 cùng não, S04-04→S04-05 cùng góc chơi) giữ nguyên nền và đối tượng chung, chỉ thêm lớp; không giật, không khung kẹt hai cảnh.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026, ''chỉ hỏi tôi 2 lúc'') và sẽ xem bản cuối. Người duyệt chấm bằng cách đối chiếu khung mốc với giọng thật (timeline + phụ đề ngắt theo lặng thật): lịch bật 1,13 s trong ''Hơn một nghìn ngày đầu đời''; Khỉ ngạc nhiên 10,63 s trong ''Sai rồi. Và ký ức ấy có thể vẫn còn''; lịch 7 ngày 18,03 s đúng ''Một tuần sau''; ảnh lạ 27,33 s đúng ''Bé xem ảnh lạ''; ''8–9 tuổi: dưới 40%'' 41,77 s trong ''Đến tám, chín tuổi''; ''tế bào mới: ký ức mờ đi'' 56,93 s đúng cue đó; bong bóng từ 66,73 s trong ''vốn từ đã nhiều hơn hẳn''; ''chiếu sáng: ký ức quay lại'' 79,3 s đúng ''chiếu ánh sáng vào nhóm tế bào''; bong bóng lời của bé 97,17 s đúng ''nhớ nhiều chi tiết hơn''; Khỉ vui 106,13 s trong ''Bình luận cho Khỉ biết nhé!''. Một chỗ sớm: dòng ''gần 40%'' 85,7 s hiện trước lời khoảng 1,5 s (để đủ thời gian đọc).'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'check_manifest.fonts: trình duyệt nạp ''Be Vietnam Pro 700'' và ''800'', font nhúng base64 (OFL). Xem các khung chữ: dấu tiếng Việt đủ (''hơn 1.000 ngày đầu đời'', ''hồi hải mã sáng = nhớ lâu'', ''phai mạnh quanh 7 tuổi'', ''sách không tên: không tìm ra'', ''gần 40%: “nhớ” từ 2 tuổi trở xuống'', ''không quên vì lười, vì não lớn quá nhanh''…), ký hiệu ''–'', ''%'', ''·'', dấu ngoặc kép cong hiển thị đúng font; không ô vuông thiếu chữ; console không lỗi (errors rỗng).'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần (DSN-A11): ngạc nhiên ở S01-03 (ký ức có thể vẫn còn), thích lắm ở S06-01 (câu chốt), vui ở S06-02 (mời bình luận); ảnh bìa không tính. Màn kết có logo Khỉ Khám Phá. PNG giữ tỉ lệ, không phóng quá cỡ (≤ 281/512 px, logo 540/1024 px). Khỉ ở góc phải dưới, không che não hay bong bóng, luôn trong vùng an toàn. Nền và chữ theo brand (#0B3D91, #0078E0, chữ vàng #FFC907 và trắng trên tấm nền xanh đậm).'
+  fix: ''

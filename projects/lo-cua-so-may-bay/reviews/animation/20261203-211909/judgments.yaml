@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 28 asset ở 51 chỗ (31 khung). assets.yaml đủ 28 mục (animation sync): 23 SVG vẽ bằng _src/ve_hinh.py và canh.py (7 cảnh: ảnh bìa, cửa sổ vừa, cửa sổ cận, cửa sổ mờ sương, bầu trời, núi, bạn nhỏ cạnh cửa sổ; 16 sơ đồ/lớp phủ/icon/nút), 5 PNG linh vật chép từ kênh. 21 asset có chuyển động lớp; ảnh bìa (tĩnh 1 s) và linh vật không cần, nút THEO DÕI pulse ở storyboard.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (28 hình, hai nền) và ghép thử cả 31 khung bằng hình thật theo box storyboard (/tmp/sx_ghep_big.png cắt từng hàng). Sửa sau khi xem ở cỡ lớn: sơ đồ chu kỳ bay — mặt cắt thân máy bay ban đầu đọc như mặt trời, rồi như mặt cười khi thêm ô cửa → đổi thành sàn khoang có hai ghế; khe khí tô vàng mờ trên nền xanh ra màu ô liu → đổi trắng mờ; bạn nhỏ chỉ tay không tới lỗ → dời cửa sổ lại gần để tay chỉ sát lỗ; toạ độ lỗ trong cảnh cận tính lại (y 624) và vòng khoanh trùng đúng lỗ ở cả 4 khung dùng nó; ảnh bìa dời cửa sổ sang trái để Khỉ và logo không đè khung cửa. Mọi lớp phủ ba lớp kính trùng đúng tấm kính vì dùng chung viewBox 600×700.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chủ yếu fade của chữ, pop của Khỉ và vòng khoanh) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in/wipe ease_out; khiên ghi back_out; vòng bob/pulse sine_in_out; chấm khí và chấm chu kỳ bay along tuyến tính liền mạch.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: mây trôi ngoài cửa sổ (đang bay); vòng khoanh lỗ nhấp nháy; máy bay nhún giữa trời; cờ bay trên đỉnh núi; mũi tên ra/vào thân máy bay nhấp nháy lệch nhịp (trong đẩy mạnh hơn); quả tạ nhún ép tờ A4; chấm chạy dọc đường bay lặp lại và thân máy bay phập phồng; vết nứt góc nhấp nháy; cột nứt mờ, cột dự phòng sáng; lần lượt viền sáng từng lớp kính; mũi tên ép lớp ngoài đẩy tới lui; dấu hỏi nhấp nháy; chấm khí chạy qua lỗ vào khe, mũi tên hai bên bằng nhau; khiên nhún và sao lấp lánh; vết nứt lớp ngoài và lực chuyển sang lớp giữa; sương phủ rồi tan; bạn nhỏ nhún, tay chỉ lắc nhẹ.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mũi tên, vết nứt, đường bay. Không dùng bộ lọc nhoè (bài học video trước): sương là lớp trắng mờ nhấp nháy. Hình lặp lại dùng chung hàm: window()/cabin() cho mọi cửa sổ, cloud() cho mây, figure() cho bạn nhỏ, slab()/glow() cho ba lớp kính và viền sáng, arrow() cho mọi mũi tên, crack() cho vết nứt, star4() cho tia lấp lánh, flow() cho đường chấm chạy.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 23 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 5 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 26% × 1080 = 281 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

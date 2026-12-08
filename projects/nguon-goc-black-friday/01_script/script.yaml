@@ -1,0 +1,293 @@
+meta:
+  title: Vì sao Black Friday lại là “Thứ Sáu Đen”?
+  language: vi
+  target_duration_s: 100
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 100 giây, người xem kể lại được nguồn gốc thật của tên gọi Black Friday: chữ ''đen'' vốn nghĩa là tai hoạ (vụ sập giá vàng thứ Sáu 24/9/1869), rồi cảnh sát Philadelphia những năm 1950–1960 dùng nó để gọi ngày sau Lễ Tạ ơn đầy kẹt xe, chen lấn; giới bán lẻ thử đổi thành ''Big Friday'' không được nên kể chuyện ''sổ sách chuyển từ đỏ sang đen'' (chỉ có từ khoảng 1981); và nhận ra hai lời đồn sai (lãi sổ sách, buôn bán nô lệ) — rồi bấm Đăng ký kênh.'
+  pronunciation:
+    Black: bờ lách
+    Friday: phờ rai đây
+    Big: bích
+    Philadelphia: phi la đen phi a
+sources:
+- id: SRC1
+  title: Britannica - Why Is It Called Black Friday?
+  url: https://www.britannica.com/story/why-is-it-called-black-friday
+  accessed: '2026-11-29'
+- id: SRC2
+  title: HISTORY - What's the Real History of Black Friday? (Sarah Pruitt)
+  url: https://www.history.com/articles/black-friday-thanksgiving-origins-history
+  accessed: '2026-11-29'
+- id: SRC3
+  title: Snopes - Black Friday (nguồn gốc tên gọi, cách giải thích sổ sách sớm nhất năm 1981, lời đồn nô lệ)
+  url: https://www.snopes.com/fact-check/black-friday-2
+  accessed: '2026-11-29'
+- id: SRC4
+  title: Britannica - Black Friday (September 24, 1869)
+  url: https://www.britannica.com/event/Black-Friday
+  accessed: '2026-11-29'
+- id: SRC5
+  title: Library of Congress - Black Friday and Gilded Age Robber Barons (1869 Gold Crisis)
+  url: https://blogs.loc.gov/inside_adams/2025/08/?gca=197
+  accessed: '2026-11-29'
+- id: SRC6
+  title: Britannica - Black Friday (retail) (Lễ Tạ ơn thứ Năm thứ tư tháng 11, 'Big Friday', lan ra nước ngoài)
+  url: https://www.britannica.com/topic/Black-Friday-retail
+  accessed: '2026-11-29'
+- id: SRC7
+  title: The Philadelphia Inquirer - 'Black Friday' started in Philly (2011)
+  url: https://www.inquirer.com/philly/news/breaking/20111125_Black_Friday_started_in_Philly.html
+  accessed: '2026-11-29'
+- id: SRC8
+  title: NPR - Why 'Black Friday' Has Dark Roots (2012)
+  url: https://www.npr.org/sections/thetwo-way/2012/11/21/165662876/why-black-friday-has-dark-roots
+  accessed: '2026-11-29'
+- id: SRC9
+  title: Britannica (video) - Why is it called Black Friday?
+  url: https://www.britannica.com/video/250573/origin-history-Black-Friday-Thanksgiving-United-States
+  accessed: '2026-11-29'
+- id: SRC10
+  title: 'Federal Reserve Bank of New York (Liberty Street Economics) - Crisis Chronicles: The Gold Panic of 1869, America''s First Black Friday'
+  url: https://libertystreeteconomics.newyorkfed.org/2016/01/crisis-chronicles-the-gold-panic-of-1869-americas-first-black-friday/
+  accessed: '2026-11-29'
+scenes:
+- id: S01
+  title: Đặt vấn đề
+  purpose: Biến một chữ quen thuộc thành câu hỏi lạ — ngày mua sắm vui vẻ sao lại mang màu của xui xẻo
+  segments:
+  - id: S01-00
+    kind: silent
+    est_duration_s: 1.0
+    visual: Ảnh bìa (khung riêng 1 giây) — tờ lịch 'THỨ SÁU' màu đen nổi bật giữa phố mua sắm treo bảng SALE (không tên cửa hàng); câu hỏi lớn 'Vì sao gọi là Thứ Sáu ĐEN?'; Khỉ thắc mắc; tiếng whoosh ở khung đầu
+    on_screen_text: Vì sao gọi là Thứ Sáu ĐEN?
+    sfx:
+    - whoosh nhẹ
+  - id: S01-01
+    kind: voice
+    text: Cứ cuối tháng mười một, khắp nơi lại rộn ràng giảm giá Black Friday, nghĩa là Thứ Sáu Đen.
+    visual: Phố mua sắm ban ngày, các cửa hàng (không tên) treo bảng SALE và nhãn phần trăm nhấp nháy, túi mua sắm bật lên; nhãn 'Black Friday = Thứ Sáu Đen'
+    on_screen_text: Black Friday = Thứ Sáu Đen
+    sfx:
+    - pop
+    source_ids:
+    - SRC6
+    est_duration_s: 4.2
+  - id: S01-02
+    kind: voice
+    text: Nhưng màu đen thường gắn với xui xẻo. Sao một ngày mua sắm vui vẻ lại mang cái tên đáng sợ như vậy?
+    visual: Tờ lịch thứ Sáu chuyển sang màu đen, một đám mây đen kéo tới trên phố; Khỉ thắc mắc; chữ 'Sao lại đen?'
+    on_screen_text: Sao lại "đen"?
+    est_duration_s: 5.1
+- id: S02
+  title: Lời giải thích quen thuộc
+  purpose: Kể đúng câu chuyện 'sổ sách từ đỏ sang đen' mà ai cũng nghe, rồi cho thấy nó ra đời muộn hơn tên gọi
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Lời giải thích hay gặp nhất là chuyện sổ sách.
+    visual: Cuốn sổ kế toán to mở ra trên nền xanh đậm
+    on_screen_text: chuyện sổ sách?
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+  - id: S02-02
+    kind: voice
+    text: Ngày xưa, người ta ghi tiền lỗ bằng mực đỏ, tiền lãi bằng mực đen.
+    visual: Hai cột trong sổ — cột 'lỗ' viết số đỏ, cột 'lãi' viết số đen; ngòi bút chấm mực đỏ rồi mực đen
+    on_screen_text: lỗ = đỏ, lãi = đen
+    source_ids:
+    - SRC2
+    est_duration_s: 3.3
+  - id: S02-03
+    kind: voice
+    text: Cửa hàng lỗ suốt cả năm, đến hôm ấy bán đắt mới chuyển sang có lãi, tức là sang màu đen.
+    visual: Thanh tiến độ cả năm màu đỏ dài dần qua các tháng, tới ngày cuối tháng 11 đổi sang màu đen; mũi tên vọt lên
+    on_screen_text: từ đỏ sang đen
+    source_ids:
+    - SRC1
+    est_duration_s: 4.7
+  - id: S02-04
+    kind: voice
+    text: Nghe rất hợp lý. Nhưng chuyện này được ghi lại sớm nhất vào khoảng năm một nghìn chín trăm tám mươi mốt, hơn hai mươi năm sau cái tên.
+    visual: Dòng thời gian — mốc 'tên gọi ~1961' ở trái, mốc 'chuyện sổ sách 1981' ở phải, khoảng cách 20 năm tô sáng; con dấu 'ra đời sau' đóng lên cuốn sổ
+    on_screen_text: sớm nhất khoảng 1981
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 6.4
+- id: S03
+  title: Black Friday đầu tiên
+  purpose: Cho thấy 'đen' vốn nghĩa là tai hoạ, qua vụ sập giá vàng thứ Sáu 24/9/1869
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Thật ra, chữ đen ở đây nghĩa là tai hoạ, như trong câu ngày đen tối.
+    visual: Chữ 'đen = tai hoạ' trên nền tối, tia chớp nhỏ
+    on_screen_text: đen = tai hoạ
+    source_ids:
+    - SRC8
+    est_duration_s: 3.6
+  - id: S03-02
+    kind: voice
+    text: Black Friday đầu tiên của nước Mỹ là thứ Sáu, hai mươi bốn tháng chín năm một nghìn tám trăm sáu mươi chín.
+    visual: Tờ lịch cổ 'Thứ Sáu 24.9.1869' rơi xuống; khung ảnh sàn giao dịch vàng thế kỷ 19 vẽ phẳng (không chân dung người thật)
+    on_screen_text: Thứ Sáu 24/9/1869
+    source_ids:
+    - SRC4
+    - SRC10
+    est_duration_s: 5.1
+  - id: S03-03
+    kind: voice
+    text: Hai nhà đầu cơ gom thật nhiều vàng, để đẩy giá vàng lên cao.
+    visual: Thỏi vàng chồng cao dần; đường giá đi lên dốc; nhãn 'gom vàng, đẩy giá'
+    on_screen_text: gom vàng, đẩy giá
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.1
+  - id: S03-04
+    kind: voice
+    text: Chính phủ liền bán ra bốn triệu đô la vàng. Giá sụp, thị trường hoảng loạn, nhiều công ty phá sản.
+    visual: Túi vàng của chính phủ đổ ra; đường giá từ 163 rơi thẳng xuống 133; nhãn 'giá vàng sụp'; Khỉ ngạc nhiên
+    on_screen_text: giá vàng sụp
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC4
+    est_duration_s: 4.7
+- id: S04
+  title: Cảnh sát Philadelphia
+  purpose: Kể nguồn gốc thật của Black Friday mua sắm — cái tên cảnh sát Philadelphia đặt cho ngày kẹt xe, chen lấn sau Lễ Tạ ơn
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Còn Black Friday mua sắm thì bắt đầu ở thành phố Philadelphia của Mỹ, khoảng giữa thế kỷ hai mươi.
+    visual: Bản đồ nước Mỹ giản lược, chấm vàng ở bờ đông nhấp nháy 'Philadelphia'; nhãn 'thập niên 1950–1960'
+    on_screen_text: Philadelphia, thập niên 1950–1960
+    source_ids:
+    - SRC1
+    - SRC7
+    est_duration_s: 4.4
+  - id: S04-02
+    kind: voice
+    text: Lễ Tạ ơn của Mỹ là thứ Năm thứ tư của tháng mười một. Hôm sau, người ngoại ô đổ về trung tâm mua sắm.
+    visual: Lịch tháng 11 — thứ Năm thứ tư khoanh 'Lễ Tạ ơn', ô thứ Sáu ngay sau tô đen; rồi dòng xe từ ngoại ô chạy vào thành phố
+    on_screen_text: ngày sau Lễ Tạ ơn
+    source_ids:
+    - SRC6
+    - SRC1
+    est_duration_s: 5.5
+  - id: S04-03
+    kind: voice
+    text: Nhiều năm, thứ Bảy còn có trận bóng bầu dục lớn giữa Lục quân và Hải quân. Đường phố kẹt cứng, vỉa hè chật ních.
+    visual: Ngã tư trung tâm thành phố, xe nối đuôi đứng im, đèn giao thông; quả bóng bầu dục bay qua; vỉa hè đông người (dáng người giản lược)
+    on_screen_text: kẹt cứng, chật ních
+    sfx:
+    - whoosh nhẹ
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 5.5
+  - id: S04-04
+    kind: voice
+    text: Cảnh sát không được nghỉ, phải làm ca dài để lo tắc đường, tai nạn và trộm vặt.
+    visual: Mũ cảnh sát và còi ở góc ngã tư; ba biểu tượng lần lượt bật — xe tắc, va chạm, túi bị giật; đồng hồ ca trực quay nhanh
+    on_screen_text: tắc đường, tai nạn, trộm vặt
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.0
+  - id: S04-05
+    kind: voice
+    text: Họ gọi ngày ấy là Black Friday, một ngày tồi tệ.
+    visual: Tờ lịch thứ Sáu đóng dấu 'BLACK FRIDAY' đen; Khỉ ngạc nhiên; nhãn 'ngày tồi tệ'
+    on_screen_text: ngày tồi tệ
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    - SRC7
+    est_duration_s: 2.5
+  - id: S04-06
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ tờ lịch 'BLACK FRIDAY' và Khỉ ngạc nhiên cho người xem kịp ngấm nghĩa thật của tên gọi
+- id: S05
+  title: Đổi tên không được, đổi câu chuyện
+  purpose: Giải thích vì sao chuyện 'sổ sách sang màu đen' ra đời và cái tên lan ra cả nước, rồi ra thế giới
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Chủ cửa hàng không thích cái tên xui xẻo ấy. Họ thử đổi thành Big Friday, Thứ Sáu Lớn, nhưng chẳng ai gọi theo.
+    visual: Biển 'Big Friday' được treo lên rồi bị gạch chéo, rơi xuống; người qua đường vẫn chỉ vào tờ lịch 'Black Friday'
+    on_screen_text: '"Big Friday": thất bại'
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 5.3
+  - id: S05-02
+    kind: voice
+    text: Thế là câu chuyện sổ sách chuyển sang màu đen được kể ra, nghe tích cực hơn hẳn.
+    visual: Cuốn sổ đỏ–đen quay lại, đeo nơ 'câu chuyện đẹp', tờ lịch đen đổi thành màu vui
+    on_screen_text: một câu chuyện đẹp hơn
+    source_ids:
+    - SRC9
+    - SRC3
+    est_duration_s: 4.0
+  - id: S05-03
+    kind: voice
+    text: Cuối những năm một nghìn chín trăm tám mươi, cái tên lan khắp nước Mỹ, rồi tới nhiều nước khác.
+    visual: Từ chấm Philadelphia, các chấm vàng lan khắp bản đồ Mỹ, rồi ra quả địa cầu
+    on_screen_text: lan khắp nước Mỹ, rồi ra thế giới
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 4.4
+- id: S06
+  title: Lời đồn thứ hai
+  purpose: Bác bỏ lời đồn Black Friday gắn với buôn bán nô lệ bằng mốc thời gian
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Gần đây còn có lời đồn Black Friday gắn với việc buôn bán nô lệ.
+    visual: Bong bóng tin đồn có dấu hỏi nổi lên trên màn hình điện thoại (không chữ chi tiết)
+    on_screen_text: lời đồn
+    source_ids:
+    - SRC2
+    est_duration_s: 3.3
+  - id: S06-02
+    kind: voice
+    text: Điều này cũng sai. Cái tên chỉ xuất hiện gần một trăm năm sau khi nước Mỹ bỏ chế độ nô lệ.
+    visual: Dòng thời gian — mốc 1865 (bỏ chế độ nô lệ) và mốc thập niên 1960 (tên Black Friday), khoảng gần 100 năm tô sáng; bong bóng tin đồn vỡ
+    on_screen_text: cách nhau gần 100 năm
+    sfx:
+    - pop nhẹ
+    source_ids:
+    - SRC3
+    - SRC2
+    est_duration_s: 4.9
+- id: S07
+  title: Tóm lại
+  purpose: Chốt nghĩa thật của chữ 'đen' trong một câu và mời đăng ký
+  segments:
+  - id: S07-01
+    kind: voice
+    text: Tóm lại, chữ đen của ngày mua sắm không đến từ tiền lãi, mà từ kẹt xe, chen lấn và những người cảnh sát mệt nhoài.
+    visual: Ba hình nhỏ xếp hàng — xe tắc, đám đông, mũ cảnh sát — dưới tờ lịch 'Thứ Sáu Đen'; cuốn sổ bị gạch; Khỉ thích lắm
+    on_screen_text: đen vì kẹt xe, không vì tiền lãi
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 5.8
+  - id: S07-02
+    kind: voice
+    text: Đăng ký kênh để Khỉ khám phá cùng bạn thêm nhiều chuyện thú vị quanh ta nhé!
+    visual: Màn kết — logo Khỉ Khám Phá, 'Cảm ơn bạn đã xem!', nút ĐĂNG KÝ; dòng nhỏ nhãn AI sát mép dưới
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.8

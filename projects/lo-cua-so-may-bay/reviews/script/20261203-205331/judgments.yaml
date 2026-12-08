@@ -1,0 +1,92 @@
+SCR-F01:
+  verdict: pass
+  evidence: 'Đối chiếu từng khẳng định với research.md: ba tấm acrylic, tấm ngoài chịu lực chính, tấm giữa dự phòng (sổ tay 737: 1,5 lần áp suất làm việc), tấm trong chống xước không chịu lực, khe không khí, lỗ cân bằng áp suất khoang–khe để lực chỉ lên tấm ngoài, chống mờ (Gizmodo dẫn sổ tay Boeing 737 và Moncur, GKN Aerospace — SRC1; Business Insider hỏi FAA — SRC8; IFLScience — SRC3); lỗ quyết định tấm ngoài hỏng trước, xả hơi ẩm (Fortune dẫn Vanhoenacker — SRC2); độ cao khoang ≤ 2 438 m (EASA/FAA — SRC5); chênh áp 8–9 psi (AOPA — SRC6) → tự tính 351 kg lực trên tờ A4, nói ''hơn ba trăm''; Comet 1954 nứt từ góc cửa (FAA — SRC7); quy định chịu một hỏng hóc đơn lẻ (14 CFR 25.775 — SRC4).'
+  fix: ''
+SCR-F02:
+  verdict: pass
+  evidence: '8 nguồn: ba văn bản/trang của cơ quan nhà nước (FAA 14 CFR 25.775, EASA CS 25.841, FAA Lessons Learned), hiệp hội phi công AOPA, và bốn bài báo dẫn tài liệu gốc (sổ tay bảo dưỡng Boeing 737, kỹ sư GKN Aerospace, phi công Vanhoenacker, FAA). Mọi đoạn chứa khẳng định có source_ids; câu nhử và lời mời không có khẳng định.'
+  fix: ''
+SCR-F03:
+  verdict: pass
+  evidence: 'Giữ đúng độ chắc của nguồn: ''hơn ba trăm ki lô gam'' dùng cận dưới chênh áp; ''khoảng hai nghìn bốn trăm mét'' là giới hạn trên của quy định; ''kính đỡ đọng sương'' (nguồn ghi kính đôi khi vẫn mờ); không nêu kích thước lỗ; Comet nói ''vết nứt lan ra từ góc những ô cửa vuông'' đúng kết luận FAA, không nói đó là nguyên nhân duy nhất.'
+  fix: ''
+SCR-L01:
+  verdict: pass
+  evidence: Không có nội dung chống Nhà nước, kích động bạo lực, đồi truỵ, mê tín.
+  fix: ''
+SCR-L02:
+  verdict: pass
+  evidence: 'Không thông tin sai về tổ chức hay cá nhân: Comet nêu đúng sự kiện lịch sử theo FAA; không nêu hãng hàng không; không nêu tên người trong lời đọc.'
+  fix: ''
+SCR-L03:
+  verdict: pass
+  evidence: Không quảng cáo hay tài trợ (is_advertising false); máy bay chung chung, không hãng.
+  fix: ''
+SCR-L04:
+  verdict: pass
+  evidence: Không dùng hình người thật; không hình tai nạn; nhân vật là bạn nhỏ hoạt hình chung chung.
+  fix: ''
+SCR-L05:
+  verdict: pass
+  evidence: Không lời khuyên y tế, pháp lý, tài chính; không khuyến khích động vào cửa sổ máy bay — chỉ mời 'nhìn' và 'tìm nó'.
+  fix: ''
+SCR-P01:
+  verdict: pass
+  evidence: Không bạo lực, không thù ghét, không tin giả; tai nạn Comet nhắc ngắn, không chi tiết thương vong; nội dung trấn an (lỗ là thiết kế an toàn), phù hợp mọi lứa tuổi.
+  fix: ''
+SCR-P02:
+  verdict: pass
+  evidence: Lời tự viết, diễn đạt lại thông tin; hình sẽ tự vẽ (cửa sổ, mặt cắt ba lớp, sơ đồ áp suất, ô cửa vuông có vết nứt); không dùng hình sổ tay bảo dưỡng hay ảnh chụp từ bài báo; linh vật và logo của kênh.
+  fix: ''
+SCR-P03:
+  verdict: pass
+  evidence: 'Tiêu đề ''Cửa sổ máy bay có một lỗ thủng, và nó giúp bạn an toàn'' được trả đủ: lỗ có thật, nằm ở lớp giữa, và giải thích cụ thể vì sao nó làm máy bay an toàn hơn (dồn lực lên lớp ngoài, giữ lớp giữa làm dự phòng).'
+  fix: ''
+SCR-Q01:
+  verdict: pass
+  evidence: 'Khớp brief: đủ các ý của mục tiêu — lực hơn 300 kg mỗi tờ A4, lặp lại mỗi chuyến; Comet 1954 → bo tròn, dự phòng; ba lớp; lỗ cân bằng áp suất, lực dồn lên lớp ngoài, lớp giữa dự phòng gánh thay; hơi ẩm; lần tới bay tìm lỗ; câu hỏi bình luận; lời kêu gọi Theo dõi. Ước tính 111,3 s trong ±15% của 110 s.'
+  fix: ''
+SCR-Q02:
+  verdict: pass
+  evidence: '0–5 s: ảnh bìa ''CỬA SỔ MÁY BAY BỊ THỦNG?'' + whoosh; câu đầu đặt người xem vào ghế cửa sổ và chỉ đúng chỗ nhìn (''nhìn sát mép dưới tấm kính... một lỗ thủng nhỏ xíu''); câu hai tạo căng thẳng rồi lời hứa (''nghe thật đáng sợ. Nhưng chính nó đang giữ bạn an toàn, theo một cách khéo hơn bạn nghĩ'').'
+  fix: ''
+SCR-Q03:
+  verdict: pass
+  evidence: '5 cảnh: móc → cửa sổ phải chịu gì → ba lớp kính → lỗ thủng làm gì → kết. Câu nhử giữ người xem ở mỗi chỗ chuyển: ''Trước hết, hãy xem cửa sổ phải chịu gì'', ''Đó chính là chìa khóa của lỗ thủng'', ''Vậy sao lại khoan thủng một lớp quan trọng như thế?'', ''Lỗ còn một việc nữa'', ''Lần tới bay, nhớ tìm nó nhé'' (trả lời câu mở đầu ''Lần tới ngồi cạnh cửa sổ'').'
+  fix: ''
+SCR-Q04:
+  verdict: pass
+  evidence: 'Không thuật ngữ khó: ''chênh áp'' nói là ''không khí trong khoang đẩy ra mạnh hơn hẳn bên ngoài đẩy vào''; ''psi'' đổi thành sức nặng trên một tờ A4; ''độ cao áp suất khoang'' nói là ''như đang đứng trên một ngọn núi''; ''fail-safe'' nói là ''nếu một phần hỏng, vẫn còn dự phòng''; ''acrylic'' nói là ''nhựa trong''.'
+  fix: ''
+SCR-Q05:
+  verdict: pass
+  evidence: Ví dụ cầm nắm được (tờ A4 và hơn 300 kg; ngọn núi 2 400 m); một bài học lịch sử có thật (Comet) dẫn tới nguyên tắc dự phòng; bí ẩn được giải theo lớp (ba lớp → câu hỏi → lỗ làm gì); chốt bằng ý đáng nhớ 'lỗ thủng quyết định trước lớp nào hỏng'; lời mời làm ngay ở chuyến bay sau; câu hỏi bình luận dễ trả lời.
+  fix: ''
+SCR-Q06:
+  verdict: pass
+  evidence: Ảnh bìa im lặng 1 s; câu ngắn tạo nhịp ('Nó không chịu lực.', 'Vậy sao lại khoan thủng một lớp quan trọng như thế?'); câu nhử trước mỗi phần; con số lớn đặt cuối câu để nhấn.
+  fix: ''
+SCR-V01:
+  verdict: pass
+  evidence: 'Đọc lại toàn bộ script.md: chính tả, dấu đúng (''lỗ thủng'', ''cất cánh'', ''nứt'', ''khiên'', ''đọng sương''); chủ ngữ đầu câu.'
+  fix: ''
+SCR-V02:
+  verdict: pass
+  evidence: Câu ngắn, mỗi câu một ý; từ nói hằng ngày ('nhìn sát', 'nhỏ xíu', 'được nghỉ', 'gánh thay'). Câu dài nhất khoảng 27 âm tiết (S02-05) có dấu phẩy ngắt. Không ký hiệu trong lời đọc ('A bốn' viết theo cách đọc).
+  fix: ''
+SCR-V03:
+  verdict: pass
+  evidence: Mọi số viết bằng chữ ('mười cây số', 'hai nghìn bốn trăm mét', 'ba trăm ki lô gam', 'một nghìn chín trăm năm mươi tư'); 'A bốn' có cách đọc trong meta.pronunciation; tên Comet giữ nguyên (đọc gần đúng 'cô mét').
+  fix: ''
+SCR-V04:
+  verdict: pass
+  evidence: Không dùng thẻ cảm xúc; giọng thân thiện, nghiêm túc vừa phải; phần tai nạn kể ngắn, trung tính.
+  fix: ''
+SCR-D01:
+  verdict: pass
+  evidence: Mỗi visual có đối tượng chính + chuyển động + điều cần nhận ra, vd. S01-01 cửa sổ có vòng sáng khoanh lỗ nhỏ (chỗ cần tìm); S02-03 mặt cắt thân máy bay mũi tên ra lớn hơn mũi tên vào, tờ A4 bị khối nặng đẩy (lực lớn); S02-05 ô cửa vuông có vết nứt lan từ góc; S03-02→04 từng lớp sáng lên theo lời; S04-02 chấm không khí qua lỗ vào khe, mũi tên hai bên lớp giữa bằng nhau; S04-05 lớp ngoài nứt, mũi tên chuyển sang lớp giữa; S04-07 sương tan dần, mây hiện ra.
+  fix: ''
+SCR-D02:
+  verdict: pass
+  evidence: 'Tất cả vẽ được bằng 2D vector phẳng: cửa sổ máy bay nhìn từ trong, máy bay giữa trời, ngọn núi, mặt cắt thân, tờ A4 và khối nặng, ô cửa vuông/bo tròn, mặt cắt ba lớp kính, bạn nhỏ cạnh cửa sổ; Khỉ và logo của kênh. Không người thật, không logo hãng.'
+  fix: ''

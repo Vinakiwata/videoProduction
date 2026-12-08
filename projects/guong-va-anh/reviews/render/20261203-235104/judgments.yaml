@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 mỗi 7,6 s (0–114 s, /tmp/gv/rnd.png) và so với contact.png của 07 (153 khung mốc): khớp từng khung — tấm ảnh ''hơi lạ, hơi lệch?''; ba ô 1-2-3; mặt cận có trục ''không ai đối xứng hoàn toàn''; mặt lật có vòng khoanh ''đổi bên hết!''; gương + ảnh ''lật thôi, sao lạ?''; hai tấm ảnh 1977; dấu chọn; điện thoại; hai khuôn mặt 2018; để xa rồi phóng to; ảnh lưu bị lật; bộ não; dãy mặt có nhãn; tấm ảnh ''không phải bạn xấu đi''; lật ảnh; gương + ảnh + bình luận + Khỉ vui. Chữ hai dòng ngắt đúng storyboard. Lần render đầu RND-A04 trượt (khung so mũi đứng 4,23 s ở 67,6–71,9 s) → thêm chuyển động lớp ở 06, render lại; freezedetect −60 dB, d = 2 s trên toàn video bản mới: không đoạn đứng hình nào ≥ 2 s (RND-A04 đạt).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 3665 khung (122,17 s) = timeline (RND-A05), bitrate trung bình 0,81 Mb/s. PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 700×900 ở 25 s (/tmp/gv/crop.png — mặt cận với bốn vòng khoanh nét đứt mờ dần, má hồng, viền da mảnh): mép tròn sắc, vòng nét đứt không vỡ khối, mảng da và tóc phẳng không bậc màu.'
+  fix: ''

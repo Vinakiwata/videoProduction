@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 21 khung từ MP4 (scale in_color_matrix=bt709) ở 0,5 / 3,9 / 7,9 / 12 / 20,5 / 28 / 37 / 41 / 48 / 54 / 60 / 64 / 68 / 73 / 81 / 86 / 88 / 93 / 104 / 110 / 116 s, xếp thành /tmp/mb3/rs.png rồi so với contact.png của 07. Khớp từng khung: ảnh bìa, ''400 tấn'' + khối 300 ô tô, ''Vì sao?'', mũi tên 4 triệu N, bàn tay trong gió, dòng khí, lực nâng, áp suất, hiểu lầm mép sau + dấu hỏi, X + vệt thực tế, cột 7%, máy bay nhìn trên + ô tạ, phép tính, hai ô hợp nhất, cột 30/90 km/h, đồ thị, ''gần 300 km/h'', cánh tà, động cơ + Khỉ, bốn lực, màn kết với nhãn AI. Màu nhận diện đúng (nền #0B3D91, chữ vàng #FFC907, trời xanh tự nhiên). Chữ nét; ''Máy bay / 400 tấn / sao bay được?'' ba dòng, ''hiểu lầm: / gặp nhau ở mép sau?'' hai dòng đúng storyboard. RND-A06: 12 khung mốc, PSNR độ sáng thấp nhất 46,9 dB (khung 3459), trung bình 49,0 dB. RND-A04 (đoạn tĩnh) đạt.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 3521 khung (117,37 s), bitrate trung bình 0,47 Mb/s (nhiều mảng phẳng). Soi vùng cắt cỡ thật 700×500 ở cảnh nhiều hạt chuyển động (41 s, S04-01-a: hạt áp suất chạy trên/dưới cánh, /tmp/mb3/crop.png): chấm tròn, đường dòng mảnh và viền vàng cánh đều sạch, không vỡ khối, không nhoè quanh chấm trắng trên nền xanh đậm. Khối 300 ô tô nhỏ (3,9–7 s), vạch đường phố và bánh xe quay (15–20 s), gợn nước (30–34 s), vạch đường băng (87–89 s) cũng không vỡ khối.'
+  fix: ''
