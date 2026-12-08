@@ -1,0 +1,853 @@
+meta:
+  title: Ngón tay nhăn khi ngâm nước không phải vì ngấm nước
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh phòng tắm gạch xanh màu tự nhiên — bạn nhỏ trong bồn tắm đầy bọt giơ bàn tay có đầu ngón nhăn; cận cảnh hai bàn tay (nhăn / phẳng có dây thần kinh đứt); sơ đồ (đầu ngón phồng bị gạch, mặt cắt đầu ngón với mạch máu và dây thần kinh, mạch co và da nhăn, ngâm tay soi kính lúp, nhặt bi ướt và lốp xe có gai, hai nghiên cứu kết quả khác nhau, đám mây và 100 con voi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Bí mật cơ thể #1' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh — khung 0 là bạn nhỏ trong bồn tắm, bàn tay nhăn vẫy, bọt bay, chữ móc hiện sẵn
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-BON-TAM
+  kind: scene
+  description: Phòng tắm gạch xanh nhạt, kệ chai dầu gội, gương tròn; bồn tắm trắng đầy bọt; bạn nhỏ tóc búi áo cam ngồi trong bồn, miệng tròn ngạc nhiên, giơ bàn tay có đầu ngón nhăn
+    (vẫy nhẹ); bong bóng bay lên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TAY-GAN
+  kind: scene
+  description: 'Cận cảnh trên nền gạch phòng tắm tối: hai bàn tay ướt — trái đầu ngón nhăn, phải phẳng lì có đường dây thần kinh nét đứt vàng và dấu cắt cam ở cổ tay; giọt nước rơi'
+  colors:
+  - '#0A2A66'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHONG-SAI
+  kind: icon
+  description: 'Đĩa xanh đậm: đầu ngón tay trắng phồng như bọt biển chứa giọt nước, gạch chéo cam (không phải da phồng)'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-MAT-CAT
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mặt cắt đầu ngón tay — viền da trắng, phần thịt trắng mờ, mạch máu cam to hình chữ U, dây thần kinh vàng có chấm tín hiệu chạy lên'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MAT-CAT-XEP
+  kind: diagram
+  description: 'Cùng mặt cắt sau khi ngâm: mạch máu cam co nhỏ, phần thịt xẹp, viền da trên đỉnh gợn nếp nhăn; chấm tín hiệu vẫn chạy'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NGAM-TAY
+  kind: diagram
+  description: 'Sơ đồ cao: ba ngón tay trắng nhăn ngâm trong chậu nước xanh, kính lúp vàng soi đầu ngón (phép thử của bác sĩ)'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NHAT-BI
+  kind: diagram
+  description: 'Sơ đồ cao: hai ngón tay nhăn kẹp viên bi xanh ướt; lốp xe trắng có gai xanh đậm quay, giọt nước rơi'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-NGHIEN-CUU
+  kind: diagram
+  description: 'Sơ đồ cao: hai tấm bảng kết quả — trái dấu tích xanh lá, phải dấu bằng; dấu hỏi vàng ở giữa nhấp nháy'
+  colors:
+  - '#0078E0'
+  - '#669F2D'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MAY-VOI
+  kind: diagram
+  description: 'Sơ đồ cao: đám mây trắng lớn trôi, dưới là 100 con voi nhỏ xếp 10 hàng (xanh/vàng xen kẽ)'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — đứt dây thần kinh thì không nhăn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-DOC-SACH
+  kind: mascot
+  description: Khỉ đọc sách — phép thử của bác sĩ
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: doc-sach
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận số phút
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 0.5
+  purpose: Hiểu lầm ai cũng có
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BON-TAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ngón tay nhăn:
+
+      không phải vì ngấm nước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 14
+  - id: e9
+    text: 'Bí mật cơ thể #1'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 27
+      w: 52
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: bàn tay nhăn vẫy, bọt bay, chữ móc và nhãn loạt hiện sẵn ở khung 0.'
+- id: S01-01-b
+  segment: S01-01
+  span:
+  - 0.5
+  - 1
+  purpose: Cận cảnh hai bàn tay
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TAY-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ngón tay nhăn:
+
+      không phải vì ngấm nước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 14
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.65
+  purpose: Đứt dây thần kinh thì không nhăn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TAY-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đứt dây thần kinh:
+
+      vẫn phẳng lì'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: bình thường
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 8
+      y: 70
+      w: 36
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: đứt thần kinh
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 46
+      y: 70
+      w: 37
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.65
+  - 1
+  purpose: Bạn nhỏ và Khỉ cùng ngạc nhiên
+  background: '#0B3D91'
+  focal: e7
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BON-TAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đứt dây thần kinh:
+
+      vẫn phẳng lì'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 36
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 0.5
+  purpose: Nhiều người nghĩ da ngấm nước phồng lên
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BON-TAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'da ngấm nước
+
+      phồng lên?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-b
+  segment: S02-01
+  span:
+  - 0.5
+  - 1
+  purpose: Nếu da phồng thì ngón nào cũng nhăn — sai
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TAY-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'da ngấm nước
+
+      phồng lên?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+  - id: e3
+    asset: A-PHONG-SAI
+    box:
+      x: 30
+      y: 30
+      w: 30
+      h: 16.88
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 0.4
+  purpose: Thủ phạm là dây thần kinh
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TAY-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    text: 'thần kinh ra lệnh:
+
+      mạch máu co lại'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-b
+  segment: S02-02
+  span:
+  - 0.4
+  - 1
+  purpose: Mạch máu co trong đầu ngón
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'thần kinh ra lệnh:
+
+      mạch máu co lại'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+  - id: e2
+    asset: A-MAT-CAT
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: mạch máu
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 52.5
+      y: 51.9
+      w: 28
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e5
+    text: dây thần kinh
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 27.0
+      y: 67.6
+      w: 36
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Thịt xẹp, da nhăn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: thịt xẹp, da nhăn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAT-CAT-XEP
+    box: *id002
+  - id: e4
+    text: da nhăn
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 33.0
+      y: 23.4
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Bác sĩ dùng ngâm tay để thử dây thần kinh
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: phép thử của bác sĩ
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NGAM-TAY
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-DOC-SACH
+    box:
+      x: 64
+      y: 60
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ đọc sách (phản ứng 2).
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Giả thuyết: bám đồ ướt như gai lốp'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'nhặt đồ ướt
+
+      nhanh hơn?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NHAT-BI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: như gai lốp xe
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 35.7
+      y: 45.5
+      w: 44
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Nghiên cứu khác chưa thấy khác biệt
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: còn đang tranh luận
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-NGHIEN-CUU
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: '2013'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 18.0
+      y: 59.1
+      w: 16
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e5
+    text: '2014'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 56.0
+      y: 59.1
+      w: 16
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Bình luận số phút
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BON-TAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'ngâm mấy phút
+
+      thì nhăn?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 24
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: … phút?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 12
+      y: 27
+      w: 38
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 60
+      y: 25
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: đám mây nặng bằng 100 con voi'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'mây nặng
+
+      100 con voi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAY-VOI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter
