@@ -330,7 +330,8 @@ def phong_am():
 
 def nom():
     drops = "".join(f'<path d="M{x} {y} q8 14 0 22 q-8 -8 0 -22" fill="{WATER}"/>' for x, y in [(360, 150), (420, 210), (520, 170), (600, 240), (470, 300), (560, 330)])
-    return svg(rect(0, 0, 960, 540, GL), rect(300, 80, 360, 280, PALE, 8) + rect(300, 80, 360, 280, W, 8, 0.35),
+    return svg(rect(0, 0, 960, 540, GL), rect(300, 80, 360, 280, PALE, 8), g("fog", rect(300, 80, 360, 280, W, 8, 0.85)),
+               g("wall", *[rect(40 + k * 60, 60 + (k % 3) * 90, 16, 120, BLUE, 8, 0.55) for k in range(4)], *[rect(700 + k * 60, 80 + (k % 2) * 110, 16, 140, BLUE, 8, 0.55) for k in range(4)]),
                line(480, 80, 480, 360, GD, 8), line(300, 220, 660, 220, GD, 8),
                g("drip", drops, *[f'<path d="M{x} 380 q6 12 0 18 q-6 -6 0 -18" fill="{BLUE}"/>' for x in (120, 200, 780, 860)]),
                rect(0, 420, 960, 120, GR), rect(0, 420, 960, 120, WATER, 0, 0.25), g("shine", *[rect(100 + k * 200, 470, 90, 8, W, 4, 0.7) for k in range(4)]))
@@ -365,7 +366,7 @@ MOTION = {
  "A-AO-XU-LANH": [BOB("kid", 12, 16, 1.6), FALL("snow", 3.0)], "A-AO-LEN-GIO": [{"layer": "wind", "recipe": "rise", "dx": 300, "dy": 0.01, "period_s": 0.8}, FALL("rain", 0.8), BOB("kid", 10, 8, 0.4)],
  "A-NAO": [BOB("brain", 16, 10, 1.4), FALL("rainL", 0.9)], "A-3-LOP": [BOB("l3", 14, 0, 1.6), BOB("l2", 10, 0, 1.3), BOB("l1", 8, 0, 1.0), FALL("drops", 1.2)],
  "A-XE-CHE": [BOB("bike", 10, 8, 0.6), FALL("rain", 0.6)], "A-PHONG-AM": [TW("lamp", 0.55, 1.6), BOB("kid", 10, 10, 1.6)],
- "A-NOM": [FALL("drip", 2.0), TW("shine", 0.3, 1.0)],
+ "A-NOM": [FALL("drip", 2.0), TW("shine", 0.0, 1.0), TW("fog", 0.0, 1.6), BOB("wall", 24, 0, 1.2)],
 }
 MOTION["A-24H"] = [BOB("hands", 18, 12, 1.2)]
 

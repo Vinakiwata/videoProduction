@@ -516,7 +516,9 @@ assets:
   description: Cửa sổ kính mờ hơi nước có giọt chảy, tường nhà đọng nước như đổ mồ hôi, sàn gạch ướt bóng
   layers:
   - drip
+  - fog
   - shine
+  - wall
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
@@ -528,9 +530,19 @@ assets:
     period_s: 2.0
   - layer: shine
     recipe: twinkle
-    lo: 0.3
+    lo: 0.0
     hi: 1
     period_s: 1.0
+  - layer: fog
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.6
+  - layer: wall
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 1.2
 - id: A-KHI-THAM-HOI
   file: assets/A-KHI-THAM-HOI.png
   kind: mascot

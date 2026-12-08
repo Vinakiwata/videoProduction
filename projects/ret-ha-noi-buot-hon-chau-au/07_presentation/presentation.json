@@ -4511,9 +4511,23 @@
     {
      "layer": "shine",
      "recipe": "twinkle",
-     "lo": 0.3,
+     "lo": 0.0,
      "hi": 1,
      "period_s": 1.0
+    },
+    {
+     "layer": "fog",
+     "recipe": "twinkle",
+     "lo": 0.0,
+     "hi": 1,
+     "period_s": 1.6
+    },
+    {
+     "layer": "wall",
+     "recipe": "bob",
+     "amp": 24,
+     "ax": 0,
+     "period_s": 1.2
     }
    ]
   },
@@ -4548,7 +4562,7 @@
    "motion": []
   }
  },
- "input_hash": "bbf26b16e610814106186092d97bf05e01c9c57d595f2116937d4fa3d4a30276",
+ "input_hash": "1b5bd59a47a27f6abc28a9bd1105252399cbab2b7c76f7d6ee37be98814395e7",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",
