@@ -70,7 +70,7 @@ def wrap(t):
     k = math.ceil(len(w) / 2)
     return " ".join(w[:k]) + "\n" + " ".join(w[k:])
 
-shots, ci = [], 0
+shots, ci, prev_asset = [], 0, None
 segs = [(s, g) for s in script["scenes"] for g in s["segments"]]
 for si, (sc, g) in enumerate(segs):
     sid, d = g["id"], g.get("est_duration_s", 1.0)
@@ -81,7 +81,7 @@ for si, (sc, g) in enumerate(segs):
     for k in range(n):
         span = [round(k / n, 3), round((k + 1) / n, 3)] if n > 1 else [0, 1]
         asset = alt if (alt and k >= n / 2) else main
-        cam = CAMS[ci % 4]; ci += 1
+        cam = "static" if (prev_asset == asset) else "zoom_in"; prev_asset = asset
         els = [{"id": "e0", "asset": asset, "box": {"x": 0, "y": 0, "w": 100, "h": 100}}]
         txt = TXT.get(sid, g.get("on_screen_text"))
         if txt:

@@ -33,3 +33,13 @@
 | 2026-12-08T18:57:37+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261208-185729/report.md](mix/20261208-185729/report.md) |
 | 2026-12-08T19:00:14+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261208-185939/report.md](final/20261208-185939/report.md) |
 | 2026-12-08T19:00:29+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261208-190028/report.md](package/20261208-190028/report.md) |
+| 2026-12-08T20:21:01+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261208-202059/report.md](design/20261208-202059/report.md) |
+| 2026-12-08T20:21:21+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261208-202119/report.md](animatic/20261208-202119/report.md) |
+| 2026-12-08T20:21:29+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261208-202122/report.md](voice/20261208-202122/report.md) |
+| 2026-12-08T20:21:33+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261208-202131/report.md](timeline/20261208-202131/report.md) |
+| 2026-12-08T20:21:39+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261208-202138/report.md](animation/20261208-202138/report.md) |
+| 2026-12-08T20:22:49+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261208-202248/report.md](presentation/20261208-202248/report.md) |
+| 2026-12-08T20:40:34+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261208-203835/report.md](render/20261208-203835/report.md) |
+| 2026-12-08T20:41:13+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261208-204104/report.md](mix/20261208-204104/report.md) |
+| 2026-12-08T20:43:36+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261208-204304/report.md](final/20261208-204304/report.md) |
+| 2026-12-08T20:43:41+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261208-204339/report.md](package/20261208-204339/report.md) |

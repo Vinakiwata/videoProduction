@@ -343,6 +343,118 @@ def nut():
             f'<text x="211" y="76" text-anchor="middle" font-family="Be Vietnam Pro, DejaVu Sans, sans-serif" font-weight="800" font-size="48" fill="#5E270E">ĐĂNG KÝ</text>\n</svg>\n')
 
 
+
+# ---------- cảnh địa danh vẽ lại (08/12 tối): biểu tượng nhận ra ngay ----------
+def thap_rua(x, y, s=1.0):
+    T = f'transform="translate({x} {y}) scale({s})"'
+    p = [f'<ellipse cx="0" cy="8" rx="120" ry="20" fill="{LD}"/>', rect(-70, -70, 140, 74, GL), rect(-46, -128, 92, 58, GL), rect(-24, -170, 48, 42, GL),
+         f'<path d="M-82 -70 L0 -96 L82 -70Z" fill="{WOODD}"/>', f'<path d="M-56 -128 L0 -148 L56 -128Z" fill="{WOODD}"/>', f'<path d="M-32 -170 L0 -200 L32 -170Z" fill="{WOODD}"/>',
+         rect(-40, -50, 22, 34, GD, 11), rect(18, -50, 22, 34, GD, 11), rect(-11, -114, 22, 30, GD, 11), rect(-6, -160, 12, 20, GD, 6)]
+    return f'<g {T}>' + "".join(p) + "</g>"
+
+
+def lieu(x, y, s=1.0):
+    br = "".join(f'<path d="M{x} {y} Q{x + dx} {y + 30} {x + dx * 1.2} {y + 220 * s}" stroke="{LF if k % 2 else LD}" stroke-width="7" fill="none"{RC}/>' for k, dx in enumerate(range(-90, 100, 18)))
+    return rect(x - 8, y, 16, 260 * s, WOODD) + br
+
+
+def non_la_moto(x, y, s=1.0, coat=WATER):
+    """Người đi xe máy mặc áo mưa trùm và đội mũ bảo hiểm — dáng xe máy Việt Nam."""
+    T = f'transform="translate({x} {y}) scale({s})"'
+    p = [shadow(0, 4, 90, 9), circ(-60, -22, 24, GD), circ(-60, -22, 10, GL), circ(62, -22, 24, GD), circ(62, -22, 10, GL),
+         f'<path d="M-66 -38 Q-40 -70 16 -66 L56 -64 Q80 -56 76 -36 Z" fill="{GD}"/>', rect(38, -104, 9, 46, GD, 4), line(28, -104, 60, -110, GD, 7),
+         f'<path d="M-80 -40 Q-60 -170 0 -172 Q46 -170 54 -60 Q20 -48 -80 -40Z" fill="{coat}" fill-opacity="0.95"/>',
+         circ(-4, -184, 22, SAND), f'<path d="M-30 -186 Q-28 -216 -2 -216 Q24 -216 22 -186 Z" fill="{OR}"/>', circ(6, -186, 3.5, DEEP),
+         rect(-10, -178, 26, 10, W, 5)]
+    return f'<g {T}>' + "".join(p) + "</g>"
+
+
+def long_bien(y=300, c=WOODD):
+    """Cầu Long Biên: dầm thép nhiều nhịp, mỗi nhịp có thanh giằng chéo hình thoi và dầm trên cong."""
+    p = [rect(0, y, 960, 22, c)]
+    for k in range(-1, 5):
+        x0 = k * 240 + 40
+        top = [(x0 + j * 30, y - 150 + 70 * ((j - 4) / 4) ** 2) for j in range(9)]
+        p.append('<path d="M' + " L".join(f"{a:.0f} {b:.0f}" for a, b in top) + f'" stroke="{c}" stroke-width="12" fill="none"{RC}/>')
+        for j in range(8):
+            (a1, b1), (a2, b2) = top[j], top[j + 1]
+            p.append(line(a1, b1, a2, y, c, 5) + line(a2, b2, a1, y, c, 5))
+        p.append(rect(x0 - 12, y, 24, 240, c))
+    return "".join(p)
+
+
+def hn_mua():
+    """Hồ Gươm – Tháp Rùa trong mưa phùn, liễu rủ, xe máy áo mưa bên bờ."""
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 0, 960, 260, GR, 0, 0.5),
+               "".join(rect(20 + i * 130, 170 - (i % 3) * 20, 100, 100 + (i % 3) * 20, GL if i % 2 else GR) for i in range(8)),
+               rect(0, 260, 960, 160, MIDB), rect(0, 260, 960, 160, GSKY, 0, 0.35), thap_rua(560, 330, 0.9),
+               lieu(120, 120, 1.0), rect(0, 410, 960, 130, GD),
+               g("bikes", non_la_moto(400, 505, 0.85, WATER), non_la_moto(720, 505, 0.85, OR)),
+               g("rain", rain(1, 90, W, 0.35, 14)))
+
+
+def eiffel(x, y, s=1.0, c=WOODD):
+    T = f'transform="translate({x} {y}) scale({s})"'
+    p = [f'<path d="M-90 0 Q-40 -120 -14 -300 L14 -300 Q40 -120 90 0 L56 0 Q30 -60 0 -70 Q-30 -60 -56 0Z" fill="{c}"/>',
+         rect(-60, -120, 120, 12, c), rect(-30, -220, 60, 10, c), rect(-4, -360, 8, 62, c),
+         "".join(line(-50 + k * 25, -110, -38 + k * 19, -210, GD, 3, 0.6) for k in range(5))]
+    return f'<g {T}>' + "".join(p) + "</g>"
+
+
+def cafe_table(x, y):
+    return (f'<path d="M{x - 70} {y - 140} L{x + 70} {y - 140} L{x} {y - 180}Z" fill="{OR}"/>' + rect(x - 70, y - 144, 140, 10, W)
+            + line(x, y - 140, x, y, GD, 5) + f'<ellipse cx="{x}" cy="{y - 40}" rx="40" ry="8" fill="{GL}"/>' + line(x, y - 40, x, y, GD, 4))
+
+
+def chau_au():
+    """Paris nắng mùa đông: tháp Eiffel, nhà mái dốc xanh xám, quán cà phê vỉa hè có ô."""
+    return svg(rect(0, 0, 960, 540, SKY), g("sun", circ(850, 80, 44, SAND), circ(850, 80, 62, SAND, 0.3)),
+               eiffel(700, 400, 0.95),
+               "".join(rect(x, 230, 150, 200, c) + f'<path d="M{x - 6} 230 L{x + 20} 190 L{x + 130} 190 L{x + 156} 230Z" fill="{MIDB}"/>'
+                       + "".join(rect(x + 18 + cc * 44, 250 + r * 56, 30, 36, PALE, 3) for cc in range(3) for r in range(3)) for x, c in [(20, SAND), (180, SANDD), (340, SAND)]),
+               rect(0, 430, 960, 110, GL), "".join(line(k * 60, 430, k * 60 - 20, 540, GR, 2) for k in range(18)),
+               g("cafe", cafe_table(560, 470), cafe_table(820, 470)),
+               g("kid", person(420, 500, 1.0, WATER, hat=OR, scarf=OR, mood=1)))
+
+
+def xe_may():
+    """Đi xe máy trên cầu Long Biên ngày mưa phùn — khăn bay, gió."""
+    return svg(rect(0, 0, 960, 540, GSKY), rect(0, 330, 960, 210, WOOD), rect(0, 330, 960, 210, GSKY, 0, 0.3),
+               long_bien(300), rect(0, 322, 960, 30, GD), g("bike", moto(430, 400, 1.05, OR)),
+               g("wind", *[line(640 + k * 30, 170 + k * 36, 900, 160 + k * 36, W, 5, 0.6) for k in range(4)]),
+               g("rain", rain(4, 80, W, 0.35, 14)))
+
+
+def nha_au():
+    """Phòng ở châu Âu: lò sưởi trắng dưới cửa sổ, ngoài có tuyết, người mặc áo mỏng thoải mái."""
+    return svg(rect(0, 0, 960, 540, SAND), rect(0, 440, 960, 100, WOOD),
+               rect(300, 60, 360, 240, W) + rect(316, 76, 328, 208, PALE) + line(480, 76, 480, 284, W, 10) + rect(290, 296, 380, 14, SANDD),
+               f'<g clip-path="url(#win)">' + g("snow", snow(7, 22)) + "</g>",
+               '<defs><clipPath id="win"><rect x="316" y="76" width="328" height="208"/></clipPath></defs>',
+               rect(320, 330, 320, 110, W, 8) + "".join(line(338 + k * 18, 340, 338 + k * 18, 430, GL, 5) for k in range(17)),
+               g("heat", *[f'<path d="M{360 + k * 70} 326 q12 -20 0 -40 q-12 -20 0 -40" stroke="{OR}" stroke-width="6" stroke-opacity="0.55" fill="none"{RC}/>' for k in range(4)]),
+               therm(150, 140, 0.75, OR, 140), g("kid", person(800, 490, 1.25, WATER, mood=1)))
+
+
+def nha_hn():
+    """Nhà ống Hà Nội: cửa xếp sắt mở, sàn gạch hoa, dây điện chằng chịt ngoài phố mưa phùn."""
+    tiles = "".join(rect(x, 440 + r * 34, 64, 30, OR if (x // 64 + r) % 2 else SANDD, 2) for x in range(0, 960, 68) for r in range(3))
+    return svg(rect(0, 0, 960, 540, GL), rect(0, 430, 960, 110, GR), tiles,
+               '<defs><clipPath id="door"><rect x="280" y="70" width="400" height="320"/></clipPath></defs>',
+               rect(280, 70, 400, 320, GSKY), f'<g clip-path="url(#door)">' + rect(300, 200, 70, 190, GR) + rect(590, 180, 70, 210, GL)
+               + "".join(f'<path d="M280 {110 + k * 16} Q480 {150 + k * 16} 680 {100 + k * 16}" stroke="{GD}" stroke-width="3" fill="none"/>' for k in range(5))
+               + g("rain", rain(6, 90, W, 0.4, 14)) + "</g>",
+               "".join(line(280 + k * 24, 70, 280 + k * 24, 390, GD, 4) for k in range(3)) + "".join(line(680 - k * 24, 70, 680 - k * 24, 390, GD, 4) for k in range(3)),
+               therm(150, 150, 0.4, WATER, 140), g("kid", person(800, 490, 1.25, OR, scarf=WATER, hat=BLUED)))
+
+
+def xu_lanh():
+    """Phố châu Âu mùa đông: nhà mái dốc nhiều màu có tuyết, người mặc áo khoác gió, mũ, găng."""
+    return svg(rect(0, 0, 960, 540, PALE),
+               "".join(rect(x, 200, 140, 240, c) + f'<path d="M{x} 200 L{x + 70} 120 L{x + 140} 200Z" fill="{WOODD}"/>' + f'<path d="M{x + 10} 196 L{x + 70} 130 L{x + 130} 196Z" fill="{W}"/>'
+                       + "".join(rect(x + 20 + cc * 60, 230 + r * 60, 40, 40, PALE, 3) for cc in range(2) for r in range(3)) for x, c in [(0, OR), (150, SANDD), (300, MIDB), (650, LD), (800, SAND)]),
+               rect(0, 440, 960, 100, W), g("kid", person(500, 490, 1.3, BLUED, hat=OR, scarf=OR, mood=1)), g("snow", snow(9, 34)))
+
 S = {"A-HN-MUA": hn_mua, "A-CHAU-AU": chau_au, "A-BANG": bang, "A-HOP-HOI": hop_hoi, "A-THANH": thanh,
      "A-SOI-LEN": lambda: soi(False), "A-SOI-AM": lambda: soi(True), "A-CHIM-SE": chim_se, "A-AO-PHOI": ao_phoi, "A-QUAT": quat,
      "A-BAN-DO": ban_do, "A-LOP-KHI": lop_khi, "A-XE-MAY": xe_may, "A-NHA-AU": nha_au, "A-NHA-HN": nha_hn, "A-24H": h24,
@@ -350,25 +462,25 @@ S = {"A-HN-MUA": hn_mua, "A-CHAU-AU": chau_au, "A-BANG": bang, "A-HOP-HOI": hop_
      "A-PHONG-AM": phong_am, "A-NOM": nom}
 BOB = lambda l, amp, ax, p: {"layer": l, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 TW = lambda l, lo=0.3, p=0.8: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
-FALL = lambda l, p=0.9: {"layer": l, "recipe": "fall", "dx": -40, "dy": 540, "period_s": p}
+FALL = lambda l, p=0.9: {"layer": l, "recipe": "fall", "dx": -20, "dy": 540, "period_s": max(p * 2.2, 2.0)}
 MOTION = {
- "A-HN-MUA": [FALL("rain"), BOB("bikes", 4, 30, 3.0)], "A-CHAU-AU": [TW("sun", 0.6, 1.6), BOB("kid", 10, 12, 1.6), BOB("cafe", 4, 0, 2.2)],
- "A-BANG": [BOB("pins", 12, 10, 1.8)], "A-HOP-HOI": [BOB("beads", 16, 14, 1.4)], "A-THANH": [BOB("bars", 8, 30, 1.6)],
- "A-SOI-LEN": [BOB("pockets", 14, 10, 1.4)], "A-SOI-AM": [BOB("pockets", 12, 8, 1.6), {"layer": "heat", "recipe": "rise", "dx": 0, "dy": -120, "period_s": 1.2}],
- "A-CHIM-SE": [BOB("bird", 14, 8, 1.4), FALL("snow", 3.0)], "A-AO-PHOI": [BOB("clothes", 10, 14, 1.8), FALL("drops", 1.2), TW("mist", 0.3, 2.0)],
- "A-QUAT": [{"layer": "blades", "recipe": "rotate", "center": [0, 0], "period_s": 0.5}, {"layer": "wind", "recipe": "rise", "dx": 220, "dy": 0.01, "period_s": 0.8}, TW("cold", 0.2, 0.6)],
- "A-BAN-DO": [{"layer": "wind", "recipe": "dashflow", "speed": 120}, TW("star", 0.2, 0.7), BOB("wind", 10, 10, 1.6)],
- "A-LOP-KHI": [{"layer": "windarr", "recipe": "rise", "dx": 280, "dy": 0.01, "period_s": 1.0}, TW("warm", 0.2, 0.8)],
- "A-XE-MAY": [BOB("bike", 10, 6, 0.6), {"layer": "wind", "recipe": "rise", "dx": -300, "dy": 0.01, "period_s": 0.6}, FALL("rain", 0.6)],
- "A-NHA-AU": [FALL("snow", 3.0), {"layer": "heat", "recipe": "rise", "dx": 0, "dy": -100, "period_s": 1.4}, BOB("kid", 10, 10, 1.8)],
- "A-NHA-HN": [FALL("rain", 1.0), BOB("kid", 12, 8, 0.5)], "A-24H": [{"layer": "hands", "recipe": "rotate", "center": [480, 280], "period_s": 0}, BOB("hands", 16, 0, 1.2)],
- "A-HE": [TW("sun", 0.5, 1.0), {"layer": "waves", "recipe": "rise", "dx": 0, "dy": -80, "period_s": 1.0}, BOB("kid", 10, 6, 1.4)],
- "A-AO-XU-LANH": [BOB("kid", 12, 16, 1.6), FALL("snow", 3.0)], "A-AO-LEN-GIO": [{"layer": "wind", "recipe": "rise", "dx": 300, "dy": 0.01, "period_s": 0.8}, FALL("rain", 0.8), BOB("kid", 10, 8, 0.4)],
- "A-NAO": [BOB("brain", 16, 10, 1.4), FALL("rainL", 0.9)], "A-3-LOP": [BOB("l3", 14, 0, 1.6), BOB("l2", 10, 0, 1.3), BOB("l1", 8, 0, 1.0), FALL("drops", 1.2)],
- "A-XE-CHE": [BOB("bike", 10, 8, 0.6), FALL("rain", 0.6)], "A-PHONG-AM": [TW("lamp", 0.55, 1.6), BOB("kid", 10, 10, 1.6)],
- "A-NOM": [FALL("drip", 2.0), TW("shine", 0.0, 1.0), TW("fog", 0.0, 1.6), BOB("wall", 24, 0, 1.2)],
+ "A-HN-MUA": [FALL("rain"), BOB("bikes", 4, 15, 3.0)], "A-CHAU-AU": [TW("sun", 0.6, 1.8), BOB("kid", 5, 6, 1.8), BOB("cafe", 4, 0, 2.2)],
+ "A-BANG": [BOB("pins", 6, 5, 1.8)], "A-HOP-HOI": [BOB("beads", 8, 7, 1.8)], "A-THANH": [BOB("bars", 4, 15, 1.8)],
+ "A-SOI-LEN": [BOB("pockets", 7, 5, 1.8)], "A-SOI-AM": [BOB("pockets", 6, 4, 1.8), BOB("heat", 6, 10, 2.0)],
+ "A-CHIM-SE": [BOB("bird", 7, 4, 1.8), FALL("snow", 3.0)], "A-AO-PHOI": [BOB("clothes", 5, 7, 1.8), FALL("drops", 1.2), TW("mist", 0.35, 2.0)],
+ "A-QUAT": [{"layer": "blades", "recipe": "rotate", "center": [0, 0], "period_s": 1.0}, BOB("wind", 6, 10, 2.0), TW("cold", 0.35, 1.8)],
+ "A-BAN-DO": [{"layer": "wind", "recipe": "dashflow", "speed": 120}, TW("star", 0.35, 1.8), BOB("wind", 5, 5, 1.8)],
+ "A-LOP-KHI": [BOB("windarr", 6, 10, 2.0), TW("warm", 0.35, 1.8)],
+ "A-XE-MAY": [BOB("bike", 5, 3, 1.8), BOB("wind", 6, 10, 2.0), FALL("rain", 0.6)],
+ "A-NHA-AU": [FALL("snow", 3.0), BOB("heat", 6, 10, 2.0), BOB("kid", 5, 5, 1.8)],
+ "A-NHA-HN": [FALL("rain", 1.0), BOB("kid", 6, 4, 1.8)], "A-24H": [{"layer": "hands", "recipe": "rotate", "center": [480, 280], "period_s": 1.6}, BOB("hands", 8, 0, 1.8)],
+ "A-HE": [TW("sun", 0.5, 1.8), BOB("waves", 6, 10, 2.0), BOB("kid", 5, 3, 1.8)],
+ "A-AO-XU-LANH": [BOB("kid", 6, 8, 1.8), FALL("snow", 3.0)], "A-AO-LEN-GIO": [BOB("wind", 6, 10, 2.0), FALL("rain", 0.8), BOB("kid", 5, 4, 1.8)],
+ "A-NAO": [BOB("brain", 8, 5, 1.8), FALL("rainL", 0.9)], "A-3-LOP": [BOB("l3", 7, 0, 1.8), BOB("l2", 5, 0, 1.8), BOB("l1", 4, 0, 1.8), FALL("drops", 1.2)],
+ "A-XE-CHE": [BOB("bike", 5, 4, 1.8), FALL("rain", 0.6)], "A-PHONG-AM": [TW("lamp", 0.55, 1.8), BOB("kid", 5, 5, 1.8)],
+ "A-NOM": [FALL("drip", 2.0), TW("shine", 0.35, 1.8), TW("fog", 0.35, 1.8), BOB("wall", 12, 0, 1.8)],
 }
-MOTION["A-24H"] = [BOB("hands", 18, 12, 1.2)]
+MOTION["A-24H"] = [BOB("hands", 9, 6, 1.8)]
 
 if __name__ == "__main__":
     import yaml

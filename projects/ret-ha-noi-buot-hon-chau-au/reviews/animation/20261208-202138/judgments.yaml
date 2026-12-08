@@ -1,0 +1,24 @@
+ANI-C01:
+  evidence: 'assets.yaml có đủ 30 asset của storyboard: 24 cảnh SVG vẽ bằng _src/ve_hinh.py, 5 PNG Khỉ chép từ kho kênh (ANI-A07), nút A-NUT-DANG-KY; mã file trùng mã storyboard; tờ assets_preview.png hiện đủ 30 ô.'
+  fix: ''
+  verdict: pass
+ANI-C02:
+  evidence: 'Xem tờ xem trước và từng hình ở 480 px (rsvg-convert): đã sửa bàn tay thí nghiệm từ khối chữ nhật thành bàn tay có ngón cái tách, 4 ngón dài ngắn khác nhau và găng len có đường dệt; sơ đồ 3 lớp vẽ thành 3 áo lồng nhau có tay áo; mưa trong A-NHA-HN đã cắt gọn trong khung cửa (trước đó mưa rơi cả trong nhà). Mọi SVG bọc clipPath 960×540, không tràn. Cảnh A-NOM thêm lớp kính mờ nhấp nháy và vệt nước chảy trên tường (bob 24 px) vì render đo đứng hình 8,4 s ở 283,5 s. Vẽ lại theo góp ý chủ dự án: A-HN-MUA = Hồ Gươm, Tháp Rùa, liễu, xe máy áo mưa; A-XE-MAY = cầu Long Biên dầm thép hình thoi; A-CHAU-AU = tháp Eiffel + quán cà phê ô cam; A-AO-XU-LANH = nhà mái dốc nhiều màu phủ tuyết; A-NHA-AU = lò sưởi trắng dưới cửa sổ tuyết; A-NHA-HN = cửa xếp sắt, gạch hoa, dây điện.'
+  fix: ''
+  verdict: pass
+ANI-C03:
+  evidence: 'Chuyển động làm chậm và êm theo góp ý (giật, rối mắt): mọi vòng lặp ≥ 1,6–1,8 s, biên độ bob giảm một nửa, mưa rơi chậm 2 s/vòng, bỏ hết kiểu rise lặp nhảy chỗ (mũi tên gió, sóng nhiệt) thay bằng bob nhẹ tại chỗ.'
+  fix: ''
+  verdict: pass
+ANI-C04:
+  evidence: 'Mỗi cảnh một ý rõ: hộp ấm 34 viên bi vs hộp lạnh 3 viên; hai thanh dẫn nhiệt gần bằng nhau; sợi len khô có túi khí trắng vs ẩm có giọt xanh + mũi tên nhiệt cam thoát ra; bản đồ có đường gió nét đứt chạy từ Xi-bia qua biển vào Bắc Bộ; đồng hồ 24 giờ phủ kín vs lát 30 phút.'
+  fix: ''
+  verdict: pass
+ANI-C05:
+  evidence: 'Phẳng, nét tròn (stroke-linecap/linejoin round), bóng đổ #0A2A66 25%; cảnh dùng màu scene_colors (ANI-A03 sạch); nút vàng #FFC907 chữ nâu #5E270E font Be Vietnam Pro; Khỉ là PNG gốc.'
+  fix: ''
+  verdict: pass
+ANI-C06:
+  evidence: 24 cảnh + nút là SVG vector (viewBox 960×540 phóng 2× ra 1920×1080 không vỡ); PNG Khỉ 512 px hiển thị ở 14% bề rộng = 269 px, nhỏ hơn gốc; PNG nền trong suốt để chồng lên cảnh.
+  fix: ''
+  verdict: pass

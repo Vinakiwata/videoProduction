@@ -12,13 +12,13 @@ assets:
   motion:
   - layer: rain
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 0.9
+    period_s: 2.0
   - layer: bikes
     recipe: bob
     amp: 4
-    ax: 30
+    ax: 15
     period_s: 3.0
 - id: A-CHAU-AU
   file: assets/A-CHAU-AU.svg
@@ -36,12 +36,12 @@ assets:
     recipe: twinkle
     lo: 0.6
     hi: 1
-    period_s: 1.6
+    period_s: 1.8
   - layer: kid
     recipe: bob
-    amp: 10
-    ax: 12
-    period_s: 1.6
+    amp: 5
+    ax: 6
+    period_s: 1.8
   - layer: cafe
     recipe: bob
     amp: 4
@@ -59,8 +59,8 @@ assets:
   motion:
   - layer: pins
     recipe: bob
-    amp: 12
-    ax: 10
+    amp: 6
+    ax: 5
     period_s: 1.8
 - id: A-HOP-HOI
   file: assets/A-HOP-HOI.svg
@@ -74,9 +74,9 @@ assets:
   motion:
   - layer: beads
     recipe: bob
-    amp: 16
-    ax: 14
-    period_s: 1.4
+    amp: 8
+    ax: 7
+    period_s: 1.8
 - id: A-THANH
   file: assets/A-THANH.svg
   kind: scene
@@ -89,9 +89,9 @@ assets:
   motion:
   - layer: bars
     recipe: bob
-    amp: 8
-    ax: 30
-    period_s: 1.6
+    amp: 4
+    ax: 15
+    period_s: 1.8
 - id: A-SOI-LEN
   file: assets/A-SOI-LEN.svg
   kind: scene
@@ -104,9 +104,9 @@ assets:
   motion:
   - layer: pockets
     recipe: bob
-    amp: 14
-    ax: 10
-    period_s: 1.4
+    amp: 7
+    ax: 5
+    period_s: 1.8
 - id: A-SOI-AM
   file: assets/A-SOI-AM.svg
   kind: scene
@@ -120,14 +120,14 @@ assets:
   motion:
   - layer: pockets
     recipe: bob
-    amp: 12
-    ax: 8
-    period_s: 1.6
+    amp: 6
+    ax: 4
+    period_s: 1.8
   - layer: heat
-    recipe: rise
-    dx: 0
-    dy: -120
-    period_s: 1.2
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
 - id: A-CHIM-SE
   file: assets/A-CHIM-SE.svg
   kind: scene
@@ -141,14 +141,14 @@ assets:
   motion:
   - layer: bird
     recipe: bob
-    amp: 14
-    ax: 8
-    period_s: 1.4
+    amp: 7
+    ax: 4
+    period_s: 1.8
   - layer: snow
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 3.0
+    period_s: 6.6000000000000005
 - id: A-AO-PHOI
   file: assets/A-AO-PHOI.svg
   kind: scene
@@ -163,17 +163,17 @@ assets:
   motion:
   - layer: clothes
     recipe: bob
-    amp: 10
-    ax: 14
+    amp: 5
+    ax: 7
     period_s: 1.8
   - layer: drops
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 1.2
+    period_s: 2.64
   - layer: mist
     recipe: twinkle
-    lo: 0.3
+    lo: 0.35
     hi: 1
     period_s: 2.0
 - id: A-QUAT
@@ -193,17 +193,17 @@ assets:
     center:
     - 0
     - 0
-    period_s: 0.5
+    period_s: 1.0
   - layer: wind
-    recipe: rise
-    dx: 220
-    dy: 0.01
-    period_s: 0.8
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
   - layer: cold
     recipe: twinkle
-    lo: 0.2
+    lo: 0.35
     hi: 1
-    period_s: 0.6
+    period_s: 1.8
 - id: A-BAN-DO
   file: assets/A-BAN-DO.svg
   kind: scene
@@ -220,14 +220,14 @@ assets:
     speed: 120
   - layer: star
     recipe: twinkle
-    lo: 0.2
+    lo: 0.35
     hi: 1
-    period_s: 0.7
+    period_s: 1.8
   - layer: wind
     recipe: bob
-    amp: 10
-    ax: 10
-    period_s: 1.6
+    amp: 5
+    ax: 5
+    period_s: 1.8
 - id: A-LOP-KHI
   file: assets/A-LOP-KHI.svg
   kind: scene
@@ -240,15 +240,15 @@ assets:
   notes: ''
   motion:
   - layer: windarr
-    recipe: rise
-    dx: 280
-    dy: 0.01
-    period_s: 1.0
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
   - layer: warm
     recipe: twinkle
-    lo: 0.2
+    lo: 0.35
     hi: 1
-    period_s: 0.8
+    period_s: 1.8
 - id: A-XE-MAY
   file: assets/A-XE-MAY.svg
   kind: scene
@@ -263,19 +263,19 @@ assets:
   motion:
   - layer: bike
     recipe: bob
-    amp: 10
-    ax: 6
-    period_s: 0.6
+    amp: 5
+    ax: 3
+    period_s: 1.8
   - layer: wind
-    recipe: rise
-    dx: -300
-    dy: 0.01
-    period_s: 0.6
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
   - layer: rain
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 0.6
+    period_s: 2.0
 - id: A-NHA-AU
   file: assets/A-NHA-AU.svg
   kind: scene
@@ -290,18 +290,18 @@ assets:
   motion:
   - layer: snow
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 3.0
+    period_s: 6.6000000000000005
   - layer: heat
-    recipe: rise
-    dx: 0
-    dy: -100
-    period_s: 1.4
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
   - layer: kid
     recipe: bob
-    amp: 10
-    ax: 10
+    amp: 5
+    ax: 5
     period_s: 1.8
 - id: A-NHA-HN
   file: assets/A-NHA-HN.svg
@@ -316,14 +316,14 @@ assets:
   motion:
   - layer: rain
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 1.0
+    period_s: 2.2
   - layer: kid
     recipe: bob
-    amp: 12
-    ax: 8
-    period_s: 0.5
+    amp: 6
+    ax: 4
+    period_s: 1.8
 - id: A-24H
   file: assets/A-24H.svg
   kind: scene
@@ -336,9 +336,9 @@ assets:
   motion:
   - layer: hands
     recipe: bob
-    amp: 18
-    ax: 12
-    period_s: 1.2
+    amp: 9
+    ax: 6
+    period_s: 1.8
 - id: A-HE
   file: assets/A-HE.svg
   kind: scene
@@ -355,17 +355,17 @@ assets:
     recipe: twinkle
     lo: 0.5
     hi: 1
-    period_s: 1.0
+    period_s: 1.8
   - layer: waves
-    recipe: rise
-    dx: 0
-    dy: -80
-    period_s: 1.0
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
   - layer: kid
     recipe: bob
-    amp: 10
-    ax: 6
-    period_s: 1.4
+    amp: 5
+    ax: 3
+    period_s: 1.8
 - id: A-AO-XU-LANH
   file: assets/A-AO-XU-LANH.svg
   kind: scene
@@ -379,14 +379,14 @@ assets:
   motion:
   - layer: kid
     recipe: bob
-    amp: 12
-    ax: 16
-    period_s: 1.6
+    amp: 6
+    ax: 8
+    period_s: 1.8
   - layer: snow
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 3.0
+    period_s: 6.6000000000000005
 - id: A-AO-LEN-GIO
   file: assets/A-AO-LEN-GIO.svg
   kind: scene
@@ -400,20 +400,20 @@ assets:
   notes: ''
   motion:
   - layer: wind
-    recipe: rise
-    dx: 300
-    dy: 0.01
-    period_s: 0.8
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
   - layer: rain
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 0.8
+    period_s: 2.0
   - layer: kid
     recipe: bob
-    amp: 10
-    ax: 8
-    period_s: 0.4
+    amp: 5
+    ax: 4
+    period_s: 1.8
 - id: A-NAO
   file: assets/A-NAO.svg
   kind: scene
@@ -427,14 +427,14 @@ assets:
   motion:
   - layer: brain
     recipe: bob
-    amp: 16
-    ax: 10
-    period_s: 1.4
+    amp: 8
+    ax: 5
+    period_s: 1.8
   - layer: rainL
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 0.9
+    period_s: 2.0
 - id: A-3-LOP
   file: assets/A-3-LOP.svg
   kind: scene
@@ -450,24 +450,24 @@ assets:
   motion:
   - layer: l3
     recipe: bob
-    amp: 14
+    amp: 7
     ax: 0
-    period_s: 1.6
+    period_s: 1.8
   - layer: l2
     recipe: bob
-    amp: 10
+    amp: 5
     ax: 0
-    period_s: 1.3
+    period_s: 1.8
   - layer: l1
     recipe: bob
-    amp: 8
+    amp: 4
     ax: 0
-    period_s: 1.0
+    period_s: 1.8
   - layer: drops
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 1.2
+    period_s: 2.64
 - id: A-XE-CHE
   file: assets/A-XE-CHE.svg
   kind: scene
@@ -481,14 +481,14 @@ assets:
   motion:
   - layer: bike
     recipe: bob
-    amp: 10
-    ax: 8
-    period_s: 0.6
+    amp: 5
+    ax: 4
+    period_s: 1.8
   - layer: rain
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 0.6
+    period_s: 2.0
 - id: A-PHONG-AM
   file: assets/A-PHONG-AM.svg
   kind: scene
@@ -504,12 +504,12 @@ assets:
     recipe: twinkle
     lo: 0.55
     hi: 1
-    period_s: 1.6
+    period_s: 1.8
   - layer: kid
     recipe: bob
-    amp: 10
-    ax: 10
-    period_s: 1.6
+    amp: 5
+    ax: 5
+    period_s: 1.8
 - id: A-NOM
   file: assets/A-NOM.svg
   kind: scene
@@ -525,24 +525,24 @@ assets:
   motion:
   - layer: drip
     recipe: fall
-    dx: -40
+    dx: -20
     dy: 540
-    period_s: 2.0
+    period_s: 4.4
   - layer: shine
     recipe: twinkle
-    lo: 0.0
+    lo: 0.35
     hi: 1
-    period_s: 1.0
+    period_s: 1.8
   - layer: fog
     recipe: twinkle
-    lo: 0.0
+    lo: 0.35
     hi: 1
-    period_s: 1.6
+    period_s: 1.8
   - layer: wall
     recipe: bob
-    amp: 24
+    amp: 12
     ax: 0
-    period_s: 1.2
+    period_s: 1.8
 - id: A-KHI-THAM-HOI
   file: assets/A-KHI-THAM-HOI.png
   kind: mascot

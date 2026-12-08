@@ -57,7 +57,7 @@
 
 *Ghi chú:* Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trùm chăn kín mít, chỉ lộ mắt. Chữ: 12°C
 
-**S01-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S01-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Hà Nội sáng sớm mưa phùn, người đi xe máy co ro trên cầu Long Biên; cắt nhanh sang Khỉ trù
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -69,7 +69,7 @@
 
 ### S01-02 — Thế mà sang châu Âu, năm độ thôi, Khỉ lại thấy dễ chịu! Rất nhiều người Việt đi du học, đi làm bên đó cũng kể y như vậy. Lạnh hơn bảy độ mà lại ấm hơn? Vô lý!
 
-**S01-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S01-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -81,7 +81,7 @@
 
 *Ghi chú:* Khỉ ở một thành phố châu Âu nắng, 5°C, một áo khoác, nhâm nhi cà phê ngoài trời, cười tươi. Chữ: 5°C
 
-**S01-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S01-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ ở một thành phố châu Âu nắng, 5°C, một áo khoác, nhâm nhi cà phê ngoài trời, cười tươi
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -107,7 +107,7 @@
 
 ### S01-04 — Nghe rất hợp lý. Nhưng khi Khỉ đi tìm bằng chứng, câu trả lời đó hóa ra chỉ đúng một phần rất nhỏ. Thủ phạm thật sự đang trốn ngay trong tủ quần áo và trong căn nhà của bạn. Đi điều tra cùng Khỉ nhé!
 
-**S01-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S01-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -119,7 +119,7 @@
 
 *Ghi chú:* Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
 
-**S01-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S01-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -129,7 +129,7 @@
 
 *Ghi chú:* Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
 
-**S01-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S01-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ cầm kính lúp; tủ quần áo và ngôi nhà có dấu hỏi lớn; logo Khỉ Khám Phá
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -144,7 +144,7 @@
 
 ### S01-05 — *(im lặng)*
 
-**S01-05-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S01-05-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Nghịch lý 12°C buốt hơn 5°C, gợi câu trả lời quen thuộc rồi hứa lật lại nó
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -157,7 +157,7 @@
 
 ### S02-01 — Nghi phạm đầu tiên ai cũng biết: độ ẩm. Những ngày rét ở miền Bắc, độ ẩm thường trên tám mươi lăm phần trăm, có hôm mưa phùn cả ngày.
 
-**S02-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `pan_right` · nền #0B3D91
+**S02-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -169,7 +169,7 @@
 
 *Ghi chú:* Bảng điều tra kiểu thám tử, ảnh nghi phạm: giọt hơi nước đeo kính đen; nhãn "độ ẩm > 85%"
 
-**S02-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S02-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Bảng điều tra kiểu thám tử, ảnh nghi phạm: giọt hơi nước đeo kính đen; nhãn "độ ẩm > 85%"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -181,7 +181,7 @@
 
 ### S02-02 — Còn mùa đông châu Âu, nhất là vùng sâu trong lục địa, thường khô hơn.
 
-**S02-02-a** · span [0, 1] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S02-02-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -207,7 +207,7 @@
 
 *Ghi chú:* Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"
 
-**S02-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S02-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Mũi tên nhiệt từ người sang không khí; giọt nước to có nhãn "dẫn nhiệt tốt"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -219,7 +219,7 @@
 
 ### S02-04 — Nhưng khoan, Khỉ phải kiểm tra xem trong không khí thật sự có bao nhiêu nước.
 
-**S02-04-a** · span [0, 1] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S02-04-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -233,7 +233,7 @@
 
 ### S02-05 — Không khí càng lạnh thì càng chứa được ít hơi nước.
 
-**S02-05-a** · span [0, 1] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S02-05-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -247,7 +247,7 @@
 
 ### S02-06 — Kể cả khi độ ẩm lên tới chín mươi phần trăm, lượng hơi nước thật trong không khí lạnh vẫn chỉ là một phần rất nhỏ, chưa tới vài phần trăm.
 
-**S02-06-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S02-06-a** · span [0.0, 0.5] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -259,7 +259,7 @@
 
 *Ghi chú:* Hộp 1 m³ ghi 90% vẫn gần như trống, chỉ vài viên bi hơi nước
 
-**S02-06-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S02-06-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Hộp 1 m³ ghi 90% vẫn gần như trống, chỉ vài viên bi hơi nước
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -271,7 +271,7 @@
 
 ### S02-07 — Phần nhỏ xíu đó gần như không làm thay đổi khả năng dẫn nhiệt của không khí.
 
-**S02-07-a** · span [0, 1] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S02-07-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -285,7 +285,7 @@
 
 ### S02-08 — Các nhà khí tượng thậm chí có một câu nói vui: ở dưới không độ, mọi cái lạnh đều là lạnh khô. Vậy là nghi phạm số một có bằng chứng ngoại phạm, ít nhất là theo kiểu chúng ta vẫn nghĩ.
 
-**S02-08-a** · span [0.0, 0.333] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S02-08-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -297,7 +297,7 @@
 
 *Ghi chú:* Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
 
-**S02-08-b** · span [0.333, 0.667] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S02-08-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -307,7 +307,7 @@
 
 *Ghi chú:* Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
 
-**S02-08-c** · span [0.667, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S02-08-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Đóng dấu "CHƯA ĐỦ BẰNG CHỨNG" lên ảnh giọt nước
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -322,7 +322,7 @@
 
 ### S02-09 — Nhưng hơi nước vẫn có tội, chỉ là nó gây án theo một cách khác. Hãy nhìn vào chiếc áo bạn đang mặc.
 
-**S02-09-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S02-09-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -331,7 +331,7 @@
 
 *Ghi chú:* Ống kính chuyển sang chiếc áo len
 
-**S02-09-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S02-09-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Ống kính chuyển sang chiếc áo len
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -342,7 +342,7 @@
 
 ### S02-10 — *(im lặng)*
 
-**S02-10-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S02-10-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Kiểm chứng: hơi nước trong không khí lạnh quá ít để làm không khí dẫn nhiệt hơn
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -355,7 +355,7 @@
 
 ### S03-01 — Áo ấm không tự sinh ra nhiệt. Bí mật của nó là giữ lại những túi không khí nhỏ xíu giữa các sợi vải.
 
-**S03-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `pan_right` · nền #0B3D91
+**S03-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -367,7 +367,7 @@
 
 *Ghi chú:* Phóng to sợi len dưới kính hiển vi: hàng triệu túi khí nhỏ
 
-**S03-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S03-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Phóng to sợi len dưới kính hiển vi: hàng triệu túi khí nhỏ
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -379,7 +379,7 @@
 
 ### S03-02 — Không khí đứng yên là chất cách nhiệt rất tốt, giống lớp lông xù của chim sẻ mùa đông.
 
-**S03-02-a** · span [0, 1] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S03-02-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -402,7 +402,7 @@
 
 *Ghi chú:* Mưa phùn bám vào sợi vải, túi khí bị nước chiếm chỗ, sợi vải xẹp xuống
 
-**S03-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S03-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Mưa phùn bám vào sợi vải, túi khí bị nước chiếm chỗ, sợi vải xẹp xuống
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -414,7 +414,7 @@
 
 ### S03-04 — Thế là chiếc áo mất dần khả năng cách nhiệt. Các nhà vật lý cho rằng đây là một trong những lý do chính khiến rét ẩm thấy buốt hơn, dù khoa học vẫn chưa đo được hết từng yếu tố.
 
-**S03-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S03-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -426,7 +426,7 @@
 
 *Ghi chú:* Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
 
-**S03-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S03-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -436,7 +436,7 @@
 
 *Ghi chú:* Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
 
-**S03-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S03-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Nhãn "giả thuyết hàng đầu"; mũi tên nhiệt thoát qua áo ẩm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -448,7 +448,7 @@
 
 ### S03-05 — Thêm nữa, khi da và áo đã ẩm, trong không khí bão hòa hơi nước, chúng rất lâu khô. Bạn cứ âm ỉ bị lạnh mãi, không dứt.
 
-**S03-05-a** · span [0.0, 0.5] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S03-05-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -457,7 +457,7 @@
 
 *Ghi chú:* Áo phơi mãi không khô; Khỉ rùng mình
 
-**S03-05-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S03-05-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Áo phơi mãi không khô; Khỉ rùng mình
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -468,7 +468,7 @@
 
 ### S03-06 — Thử ngay nhé: một tay khô, một tay đeo chiếc găng len hơi ẩm, cùng đưa ra trước quạt. Chỉ vài chục giây thôi, bạn sẽ thấy tay đeo găng ẩm lạnh hơn hẳn. Một chiếc găng ướt còn tệ hơn không đeo gì!
 
-**S03-06-a** · span [0.0, 0.333] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S03-06-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -480,7 +480,7 @@
 
 *Ghi chú:* Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm
 
-**S03-06-b** · span [0.333, 0.667] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S03-06-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh q
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -490,7 +490,7 @@
 
 *Ghi chú:* Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh quanh tay găng ẩm
 
-**S03-06-c** · span [0.667, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S03-06-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thí nghiệm: Khỉ đặt hai tay trước quạt, một tay khô, một tay găng len ẩm; vạch lạnh xanh q
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -502,7 +502,7 @@
 
 ### S03-07 — *(im lặng)*
 
-**S03-07-a** · span [0, 1] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S03-07-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 1: áo và da bị ẩm mất túi khí cách nhiệt, có thí nghiệm tự làm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -515,7 +515,7 @@
 
 ### S04-01 — Cái lạnh miền Bắc đến từ rất xa, từ vùng áp cao Xi bia.
 
-**S04-01-a** · span [0, 1] · vào: `crossfade` · camera: `pan_left` · nền #0B3D91
+**S04-01-a** · span [0, 1] · vào: `crossfade` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -529,7 +529,7 @@
 
 ### S04-02 — Gió mùa Đông Bắc thổi xuống, và trên đường đi qua biển, nó nhặt thêm hơi ẩm. Đó là lý do chúng ta có những đợt rét ẩm mưa phùn rất đặc trưng.
 
-**S04-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S04-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -538,7 +538,7 @@
 
 *Ghi chú:* Mũi tên gió đi qua biển, nhặt hơi ẩm, tràn vào Bắc Bộ
 
-**S04-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S04-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Mũi tên gió đi qua biển, nhặt hơi ẩm, tràn vào Bắc Bộ
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -549,7 +549,7 @@
 
 ### S04-03 — Nhưng điều quan trọng hơn là gió. Gió thổi đi lớp không khí ấm mỏng mà cơ thể vừa làm nóng quanh da, thay vào đó là không khí lạnh mới. Đây là hiệu ứng mà dự báo thời tiết gọi là nhiệt độ cảm nhận.
 
-**S04-03-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S04-03-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -561,7 +561,7 @@
 
 *Ghi chú:* Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
 
-**S04-03-b** · span [0.333, 0.667] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S04-03-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -571,7 +571,7 @@
 
 *Ghi chú:* Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
 
-**S04-03-c** · span [0.667, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S04-03-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Lớp không khí ấm quanh da bị gió thổi bay; nhãn "nhiệt độ cảm nhận"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -583,7 +583,7 @@
 
 ### S04-04 — Và người Hà Nội có một bí kíp làm mọi thứ tệ hơn: đi xe máy! Chạy bốn mươi cây số một giờ giữa trời mười hai độ, cơ thể bạn đang hứng một luồng gió mạnh, cộng thêm mưa phùn làm ướt áo.
 
-**S04-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S04-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -595,7 +595,7 @@
 
 *Ghi chú:* Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
 
-**S04-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S04-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -605,7 +605,7 @@
 
 *Ghi chú:* Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ 40 km/h
 
-**S04-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S04-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ đi xe máy trên cầu Long Biên, gió thổi tung khăn, mưa phùn quất vào áo; đồng hồ tốc độ
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -617,7 +617,7 @@
 
 ### S04-05 — Ba thủ phạm cùng lúc: lạnh, gió, ẩm!
 
-**S04-05-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S04-05-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -628,7 +628,7 @@
 
 ### S04-06 — *(im lặng)*
 
-**S04-06-a** · span [0, 1] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S04-06-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 2: gió mùa Đông Bắc và gió khi đi xe máy thổi bay lớp khí ấm quanh da
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -641,7 +641,7 @@
 
 ### S05-01 — Đây mới là điểm khác biệt lớn nhất mà ít ai để ý. Ở châu Âu, người ta chỉ chịu lạnh trong lúc ở ngoài đường.
 
-**S05-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `zoom_out` · nền #0B3D91
+**S05-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -653,7 +653,7 @@
 
 *Ghi chú:* Chia đôi màn hình: nhà châu Âu tường dày, cửa kính hai lớp, nhiệt kế trong nhà 20°C
 
-**S05-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S05-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Chia đôi màn hình: nhà châu Âu tường dày, cửa kính hai lớp, nhiệt kế trong nhà 20°C
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -665,7 +665,7 @@
 
 ### S05-02 — Vừa bước vào nhà, văn phòng, xe buýt, tàu điện, là có hệ thống sưởi, ấm áp như mùa xuân. Nhà cửa ở đó được xây để giữ nhiệt: tường dày, cửa kính nhiều lớp, khe hở được bịt kín.
 
-**S05-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S05-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -674,7 +674,7 @@
 
 *Ghi chú:* Người bước vào nhà cởi áo khoác; biểu tượng lò sưởi
 
-**S05-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S05-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Người bước vào nhà cởi áo khoác; biểu tượng lò sưởi
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -685,7 +685,7 @@
 
 ### S05-03 — Còn ở miền Bắc, phần lớn nhà cửa được thiết kế để chống nóng cho mùa hè dài. Thông thoáng, cửa rộng, sàn gạch men mát lạnh.
 
-**S05-03-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S05-03-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -697,7 +697,7 @@
 
 *Ghi chú:* Nhà ống Hà Nội cửa rộng, sàn gạch men; nhiệt kế trong nhà 14°C
 
-**S05-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S05-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Nhà ống Hà Nội cửa rộng, sàn gạch men; nhiệt kế trong nhà 14°C
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -709,7 +709,7 @@
 
 ### S05-04 — Khi mùa đông đến, rất nhiều nhà không có sưởi, nên nhiệt độ trong nhà cũng chỉ cao hơn ngoài trời một chút.
 
-**S05-04-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S05-04-a** · span [0.0, 0.5] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -718,7 +718,7 @@
 
 *Ghi chú:* Hai nhiệt kế trong và ngoài gần bằng nhau
 
-**S05-04-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S05-04-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Hai nhiệt kế trong và ngoài gần bằng nhau
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -729,7 +729,7 @@
 
 ### S05-05 — Nghĩa là ở châu Âu, bạn lạnh vài chục phút mỗi ngày. Ở Hà Nội, bạn lạnh gần như cả ngày lẫn đêm: lúc ăn, lúc học, lúc ngủ, lúc tắm. Cơ thể không bao giờ được nạp lại hơi ấm.
 
-**S05-05-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S05-05-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -738,7 +738,7 @@
 
 *Ghi chú:* Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
 
-**S05-05-b** · span [0.333, 0.667] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S05-05-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ đặt chân trần xuống sàn gạch, giật mình; Khỉ ăn, học, ngủ đều trùm áo khoác
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -758,7 +758,7 @@
 
 ### S05-06 — Không phải mười hai độ lạnh hơn năm độ, mà là mười hai độ suốt hai mươi tư giờ, so với năm độ trong ba mươi phút.
 
-**S05-06-a** · span [0.0, 0.5] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S05-06-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -770,7 +770,7 @@
 
 *Ghi chú:* Chữ to: 12°C × 24 giờ vs 5°C × 30 phút
 
-**S05-06-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S05-06-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Chữ to: 12°C × 24 giờ vs 5°C × 30 phút
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -782,7 +782,7 @@
 
 ### S05-07 — *(im lặng)*
 
-**S05-07-a** · span [0, 1] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S05-07-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thủ phạm 3: nhà không sưởi nên lạnh 24 giờ, khác châu Âu chỉ lạnh lúc ra đường
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -807,7 +807,7 @@
 
 *Ghi chú:* Khỉ đổ mồ hôi giữa trưa hè 38°C, tua nhanh sang mùa đông run rẩy
 
-**S06-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S06-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Khỉ đổ mồ hôi giữa trưa hè 38°C, tua nhanh sang mùa đông run rẩy
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -819,7 +819,7 @@
 
 ### S06-02 — Và còn chuyện ăn mặc. Ở xứ lạnh, ai cũng có đồ chuyên dụng: áo khoác chống gió, chống nước, giày kín, mũ, găng tay.
 
-**S06-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S06-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -828,7 +828,7 @@
 
 *Ghi chú:* Người châu Âu mặc áo khoác gió, mũ, găng
 
-**S06-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S06-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Người châu Âu mặc áo khoác gió, mũ, găng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -851,7 +851,7 @@
 
 *Ghi chú:* Mũi tên gió xuyên qua nhiều lớp áo len
 
-**S06-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S06-03-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Mũi tên gió xuyên qua nhiều lớp áo len
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -863,7 +863,7 @@
 
 ### S06-04 — Cuối cùng, não bộ cũng góp phần. Khi nhìn thấy trời xám xịt, mưa phùn, ta chờ đợi sẽ lạnh, và cảm thấy lạnh hơn. Còn nắng vàng châu Âu làm ta thấy ấm áp, dù nhiệt kế nói ngược lại.
 
-**S06-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S06-04-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -875,7 +875,7 @@
 
 *Ghi chú:* Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
 
-**S06-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S06-04-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -885,7 +885,7 @@
 
 *Ghi chú:* Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
 
-**S06-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S06-04-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Trời xám bên trái, nắng vàng bên phải; bộ não có biểu tượng nhiệt kế
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -897,7 +897,7 @@
 
 ### S06-05 — *(im lặng)*
 
-**S06-05-a** · span [0, 1] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S06-05-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Thủ phạm 4: cơ thể quen nóng, mặc thiếu lớp chắn gió, và kỳ vọng của não
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -910,7 +910,7 @@
 
 ### S07-01 — Vậy là vụ án đã được phá! Rét Hà Nội buốt không phải chỉ vì không khí ẩm hút nhiệt. Mà là do bốn thủ phạm cùng ra tay.
 
-**S07-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `zoom_out` · nền #0B3D91
+**S07-01-a** · span [0.0, 0.5] · vào: `crossfade` · camera: `static` · nền #0B3D91
 *Mục đích:* Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -922,7 +922,7 @@
 
 *Ghi chú:* Bảng điều tra hoàn chỉnh: 4 thủ phạm nối dây đỏ vào ảnh "RÉT BUỐT HÀ NỘI"
 
-**S07-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S07-01-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Bảng điều tra hoàn chỉnh: 4 thủ phạm nối dây đỏ vào ảnh "RÉT BUỐT HÀ NỘI"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -934,7 +934,7 @@
 
 ### S07-02 — Áo bị ẩm mất khả năng cách nhiệt. Gió mùa và gió khi đi xe máy. Nhà không có sưởi nên lạnh cả ngày. Và cơ thể quen nóng, cộng với cách mặc chưa đúng.
 
-**S07-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S07-02-a** · span [0.0, 0.5] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -943,7 +943,7 @@
 
 *Ghi chú:* Từng ảnh thủ phạm sáng lên lần lượt
 
-**S07-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S07-02-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Từng ảnh thủ phạm sáng lên lần lượt
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -954,7 +954,7 @@
 
 ### S07-03 — Biết thủ phạm rồi thì chống rét cũng dễ hơn. Mặc ba lớp: lớp trong giữ khô, lớp giữa giữ ấm như len hay lông vũ, và lớp ngoài chống gió, chống nước. Lớp ngoài này quan trọng nhất vào ngày mưa phùn.
 
-**S07-03-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S07-03-a** · span [0.0, 0.333] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -966,7 +966,7 @@
 
 *Ghi chú:* Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
 
-**S07-03-b** · span [0.333, 0.667] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S07-03-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -976,7 +976,7 @@
 
 *Ghi chú:* Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
 
-**S07-03-c** · span [0.667, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S07-03-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ mặc lần lượt 3 lớp; nhãn "khô – ấm – chắn gió"
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -991,7 +991,7 @@
 
 ### S07-04 — Thay ngay tất và găng tay bị ẩm. Đi xe máy thì che kín gió: áo gió, khẩu trang, găng tay, che kín cổ.
 
-**S07-04-a** · span [0.0, 0.5] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S07-04-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1000,7 +1000,7 @@
 
 *Ghi chú:* Khỉ thay tất; Khỉ đội mũ, khẩu trang, găng trên xe máy
 
-**S07-04-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_out` · nền #0B3D91
+**S07-04-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ thay tất; Khỉ đội mũ, khẩu trang, găng trên xe máy
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1011,7 +1011,7 @@
 
 ### S07-05 — Trong nhà, bịt khe cửa, trải thảm lên sàn gạch, và giữ ấm một phòng nhỏ thay vì cả căn nhà.
 
-**S07-05-a** · span [0.0, 0.5] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S07-05-a** · span [0.0, 0.5] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1023,7 +1023,7 @@
 
 *Ghi chú:* Thảm trên sàn gạch, khe cửa được bịt, một phòng nhỏ tỏa sáng ấm
 
-**S07-05-b** · span [0.5, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S07-05-b** · span [0.5, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Thảm trên sàn gạch, khe cửa được bịt, một phòng nhỏ tỏa sáng ấm
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1035,7 +1035,7 @@
 
 ### S07-06 — *(im lặng)*
 
-**S07-06-a** · span [0, 1] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S07-06-a** · span [0, 1] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Tóm 4 thủ phạm và biến thành mẹo mặc 3 lớp, giữ khô, che gió, giữ ấm phòng
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1048,7 +1048,7 @@
 
 ### S08-01 — Nhưng khoan. Mùa xuân miền Bắc còn một hiện tượng kỳ lạ hơn nữa: tường nhà đổ mồ hôi, sàn nhà ướt nhẹp dù trời không mưa. Đó là nồm, anh em ruột với cái rét ẩm hôm nay. Vì sao nồm xảy ra?
 
-**S08-01-a** · span [0.0, 0.333] · vào: `crossfade` · camera: `zoom_out` · nền #0B3D91
+**S08-01-a** · span [0.0, 0.333] · vào: `crossfade` · camera: `zoom_in` · nền #0B3D91
 *Mục đích:* Hứa tập sau về nồm, mời bình luận và đăng ký
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1060,7 +1060,7 @@
 
 *Ghi chú:* Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
 
-**S08-01-b** · span [0.333, 0.667] · vào: `cut` · camera: `pan_left` · nền #0B3D91
+**S08-01-b** · span [0.333, 0.667] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1070,7 +1070,7 @@
 
 *Ghi chú:* Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
 
-**S08-01-c** · span [0.667, 1.0] · vào: `cut` · camera: `zoom_in` · nền #0B3D91
+**S08-01-c** · span [0.667, 1.0] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Khỉ lau hơi nước đọng trên kính cửa sổ, tường nhà "đổ mồ hôi", sàn ướt
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
@@ -1082,7 +1082,7 @@
 
 ### S08-02 — Khỉ sẽ điều tra trong tập sau!
 
-**S08-02-a** · span [0, 1] · vào: `cut` · camera: `pan_right` · nền #0B3D91
+**S08-02-a** · span [0, 1] · vào: `cut` · camera: `static` · nền #0B3D91
 *Mục đích:* Hứa tập sau về nồm, mời bình luận và đăng ký
 
 | Phần tử | Nội dung | Hộp (x,y,w,h %) | Vào | Lặp | Ra |
