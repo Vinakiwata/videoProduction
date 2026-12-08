@@ -1,0 +1,21 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Khung dọc 1080×1920. So check/contact.png (121 khung mốc chụp hai lượt xuôi rồi ngược, không lệch) với 02_design/frames và ảnh ghép hình thật: vị trí, lớp và nền khớp storyboard. S01: ảnh bìa đủ từ khung 0; phòng ngủ ''đây là giọng mình sao?''; sóng mảnh ''cao hơn, mỏng hơn''; phòng thu ON AIR ''cả người dẫn / phát thanh cũng sốc''; điện thoại có dấu tích. S02: mặt cắt đầu ''hai con đường'', ''1. qua không khí'', ''2. qua xương sọ''; cột âm ''xương cộng thêm / âm trầm'' + trầm/cao; micro mất phần trầm; núm BASS; công viên ''người khác nghe / như micro''. S03: bịt tai; thùng phuy ''ồm như trong / thùng phuy''; thanh dB tăng; tai giữa + Khỉ ngạc nhiên; thanh dB giảm ''giọng mình nhỏ đi / khoảng 20 dB''. S04: hai thẻ giọng ''vì bất ngờ''; phòng chấm ''80 người chấm giọng'', giọng cài lén tô cam ''có cả giọng của họ''; biểu đồ + Khỉ thích lắm; băng ghi âm ''từ năm 1966'', kính lúp ''lộ cả sự hồi hộp''; ''chỉ chưa quen''. S05: nhóm bạn; bình luận + Khỉ vui; màn kết logo, nút, nhãn
+    AI. Chữ hai dòng ngắt đúng chỗ cố định.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: '27 khung hình: crossfade 20, cut 7, đúng storyboard. Khung chuyển cảnh mờ dần sạch trong contact.png; các cut nối trong cùng cảnh (phòng ngủ S01-01→S01-02, S03-01→S03-02; mặt cắt đầu S02-01→S02-02→S02-03; phòng chấm S04-02-a→b; băng ghi âm S04-04-a→b) giữ nguyên nền và đối tượng chung, chỉ thêm lớp; không giật.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026) và sẽ xem bản cuối. Người duyệt đối chiếu khung mốc với giọng thật (timeline + phụ đề ngắt theo lặng thật): đường không khí 24,83 s trong ''đi qua không khí''; đường xương 30,50 s trong ''đi ngay bên trong đầu''; thùng phuy 58,13 s trước ''trong thùng phuy''; Khỉ ngạc nhiên 67,10 s ở ''cơ nhỏ nhất cơ thể''; giọng cài lén 82,60 s trước ''có lén cài giọng''; Khỉ thích lắm 86,83 s ở ''hay hơn''; sóng rung 92,77 s trước ''để lộ cả''; bình luận 106,40 s và Khỉ vui 106,77 s quanh ''Bình luận cho Khỉ biết nhé''; nút THEO DÕI 109,60 s. Không cue nào muộn hơn lời > 0,5 s.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'check_manifest.fonts: trình duyệt nạp ''Be Vietnam Pro 700'' và ''800'', font nhúng base64 (OFL). Xem các khung chữ: dấu tiếng Việt đủ (''đây là giọng mình sao?'', ''cao hơn, mỏng hơn'', ''xương cộng thêm âm trầm'', ''micro: mất phần trầm'', ''ồm như trong thùng phuy'', ''cơ nhỏ nhất cơ thể'', ''giọng mình nhỏ đi khoảng 20 dB'', ''vì bất ngờ'', ''tự chấm hay hơn'', ''lộ cả sự hồi hộp'', ''giọng bạn bè vẫn nghe''), ký hiệu '':'', '','', ''?'' hiển thị đúng font; không ô vuông; console rỗng.'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần (DSN-A11): ngạc nhiên S03-04 (cơ nhỏ nhất cơ thể nằm trong tai), thích lắm S04-03 (tự chấm giọng mình hay hơn), vui S05-02 (mời bình luận); ảnh bìa không tính. Màn kết có logo. PNG giữ tỉ lệ (≤ 281/512 px, logo 540/1024 px). Khỉ ở góc, không che tai giữa, cột tự chấm hay bong bóng, luôn trong vùng an toàn. Nền và chữ theo brand (#0B3D91, #0078E0, chữ vàng #FFC907 và trắng trên tấm nền xanh đậm).'
+  fix: ''

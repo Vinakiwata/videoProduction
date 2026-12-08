@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm. (1) Tách theo câu: 37 câu trong 24 đoạn, mỗi câu 3 lượt tạo trên Mac (vieneu-mac), nhập đủ 111 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết của đoạn đã chọn so với số âm tiết kịch bản: 0,85–1,05 ở 21/24 đoạn; S02-01 0,88; S03-01 0,73 dài 2,38 s = 4,62 âm tiết/giây và S03-05 0,83 dài 2,48 s — thời lượng đúng nhịp đọc, bộ đếm gộp âm tiết nối liền, không phải sót. (3) voice_manifest không ghi lỗi đoạn. Ghi rõ để chủ dự án nghe lại câu nhử S03-01 và câu S03-05 ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Không có tên nước ngoài trong lời đọc; pronunciation_applied rỗng đúng kịch bản. Mọi số viết bằng chữ ('ba mươi xăng ti mét', 'ba mươi phần trăm', 'một mét rưỡi', 'một nghìn chín trăm bảy mươi bảy', 'hai nghìn không trăm mười tám', 'hai nghìn không trăm lẻ tám'). Không ký hiệu trong lời đọc; dấu hai chấm sau 'Lý do thứ nhất', 'tính được', 'Thử ngay nhé' đọc thành ngừng ngắn.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 24 đoạn. Đỉnh cao nhất −1,48 dBFS, không méo. Đầu đoạn: 10 ms đầu thấp hơn mức đoạn ≥ 34,4 dB: không cắt chữ đầu. Cuối đoạn: 10 ms cuối thấp hơn mức đoạn ≥ 27,2 dB (thấp nhất S06-02, đuôi ''nhé!'' hạ dần, không cụt; rồi S04-04 29,1, S06-01 30,4); timeline có nhịp thở 0,4 s sau mỗi đoạn. Toàn bài −16,5 LUFS, LRA 2,6 LU.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 119,4–128,0 Hz, trung vị 123,8 Hz, độ trải 1,2 nửa cung — đồng nhất. Tốc độ 3,96–5,04 âm tiết/giây, trung vị 4,5 (đã hiệu chỉnh vào hồ sơ kênh). Mọi đoạn chuẩn −16 LUFS.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: ngừng 0,48–0,54 s giữa các câu trong đoạn (S01-02 trước lời hứa ''Có ba lý do'' 0,48 s; S04-05 ''Còn một bẫy nữa.'' rồi ngừng 0,48 s; S02-04 0,5 s; S05-02 0,54 s; S06-02 sau câu hỏi bình luận 0,54 s); câu hỏi S03-01 đứng riêng một đoạn làm câu nhử; lời kêu gọi S06-03 một hơi. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

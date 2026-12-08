@@ -1,0 +1,48 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 23/23 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (447/447 từ, FIN-A08 đạt). Đoạn lặng S04-08 đúng 0,6 s như kịch bản. Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png (mỗi 2 giây) và mobile.png (27 khung hình + khung cuối). Mạch đi một chiều, theo dàn ý chủ dự án gửi:
+
+    - đặt vấn đề: nặng gần 400 tấn, bằng hơn 300 ô tô, vậy mà bay được; cần lực 4 triệu N (0–15 s);
+
+    - ví dụ bàn tay ngoài cửa xe → cánh cong, chếch lên → bẻ dòng khí xuống, như mái chèo → lực nâng (15–39 s);
+
+    - chênh áp suất → gỡ hiểu lầm ''gặp nhau ở mép sau'' → chỉ chênh 7% nhưng cánh 525 m² → đúng 4 triệu N → hai cách nhìn một lực (39–75 s);
+
+    - tốc độ: 30 vs 90 km/h, bình phương, chạy đà gần 300 km/h, cánh tà (75–96 s);
+
+    - động cơ chỉ đẩy, chưa tới 1/3 (96–107 s) → tóm lại → kết.
+
+    Chỗ dễ khựng nhất là 22 s: từ bàn tay sang mặt cắt cánh trừu tượng; lời ''Cánh máy bay làm đúng việc đó'' và nhãn ''cánh cong, chếch lên'' nối ngay. Phép tính 7% × 525 m² (66–70 s) dày số nhất, có hình cân bằng ngay sau đó.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 4,4 s (46,4–50,8 s, khung hiểu lầm S04-02: chỉ có nét đứt mảnh trôi và dấu hỏi nhấp nháy, dưới ngưỡng đo 0,002), nằm trong dải cảnh báo 4–8 s (nền vàng), không đoạn > 8 s; FIN-A09 đạt. Các đoạn kế tiếp 3,7 s (S04-03) và 3,2 s (S06-01). Còn lại cứ 2–4 s có một thay đổi: cue mới, chuyển cảnh, hoặc hạt khí / bánh xe / gợn nước / vạch đường chạy liên tục.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: tiêu đề ba dòng, ''400 tấn'', ''bằng hơn 300 ô tô'', ''tay nghiêng, bị đẩy lên'', ''lực nâng'', ''trên thấp, dưới cao'', ''khí trên tới mép sau trước'', ''7% × 525 m²'', ''gần 300 km/h'', ''lực đẩy chưa tới 1/3'', ''Cảm ơn bạn đã xem!'' đều đọc rõ. Nhỏ nhất là ''hiểu lầm: / gặp nhau ở mép sau?'' và ''30 km/h / 90 km/h'' (48 px): đọc được nhưng sát ngưỡng. Không có chữ vẽ sẵn trong SVG ngoài nút ĐĂNG KÝ (rõ). Tiếng: master −14,0 LUFS, đỉnh −1,6 dBFS, SFX thấp hơn giọng, loa ngoài nghe rõ lời.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: khung cuối 117,3 s trong mobile.png có dòng ''Giọng đọc tạo bằng AI'' 30 px sát mép dưới (where: bottom_edge, DSN-A12/TML-A05 đạt), đọc được ở 400 px. Nhãn trong mô tả và khai báo khi tải lên sẽ kiểm ở cổng package.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 87/100.
+
+    - Nội dung 19/20: theo dàn ý chủ dự án; mỗi ý có ví dụ đời thường (300 ô tô, bàn tay ngoài cửa xe, mái chèo) và số kiểm được (NASA Glenn: góc tấn, định luật III, thuyết sai ''thời gian đi bằng nhau'', cánh tà; 101,3 kPa; lực đẩy động cơ). Phép tính 7% × 525 m² ≈ 4 triệu N khép lại bài toán mở ở 9 s. Trừ 1 vì vẫn đơn giản hoá: không giải thích vì sao khí trên chạy nhanh hơn, chỉ bác bỏ cách giải thích sai.
+
+    - Hình ảnh 17/20: 4 cảnh thật (sân bay, phố, sông, trời), ví dụ ô tô có bánh quay và gió đập tay, hiểu lầm/thực tế dựng trên cùng hình học cánh, Khỉ 3 lần. Trừ 3 vì khối 300 ô tô nhỏ (mỗi xe ~30 px, cảm quy mô hơn là đếm được), nhiều khung sơ đồ nền xanh đậm khá trống, khung hiểu lầm nét đứt mảnh.
+
+    - Âm thanh 16/20: giọng AI sạch, đồng nhất (lệch cao độ 1,47 nửa cung), −14 LUFS, 9 SFX đúng lúc. Trừ 4 vì SFX tổng hợp đơn giản, không nhạc nên khô; CTA đọc nhanh (5,14 âm tiết/s).
+
+    - Nhịp độ 17/20: whoosh móc ở khung 0, so sánh ô tô ngay 3–4 s, nghỉ 0,6–0,9 s sau ý lớn. Trừ 3 vì đoạn tĩnh 4,4 s ở khung hiểu lầm và video 117 s khá dài với Shorts.
+
+    - Hoàn thiện 18/20: vùng an toàn 3 nền tảng, phụ đề ngắt theo hơi thật và không cắt giữa từ (thêm luật ''sức nặng'', ''không phải''), nhãn AI, master trùng byte bản mix. Trừ 2 vì chưa có ảnh bìa và chữ đăng (Tool 11).
+
+    3 việc nên cải thiện nhất: (1) khung hiểu lầm cho chấm khí chạy thật dọc hai đường và ''chờ nhau'' ở mép sau, để có chuyển động mang nghĩa thay vì nét đứt trôi; (2) thêm chi tiết phụ cho các khung sơ đồ nền xanh đậm; (3) nâng mức SFX hoặc thêm nhạc rất nhẹ (chủ dự án quyết).'
+  fix: ''

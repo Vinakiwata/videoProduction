@@ -1,0 +1,12 @@
+TML-C03:
+  verdict: pass
+  evidence: 'Đối chiếu bảng cue (khung) với giọng thật từng đoạn, ước vị trí từ khoá theo âm tiết trên thời lượng đo được: không cue nào vào muộn hơn từ khoá > 0,5 s. Đúng lúc: vòng vàng khoanh lỗ S01-01 bật 4,6 s (''một lỗ thủng nhỏ xíu'' bắt đầu khoảng 4,2 s); vòng khoanh lỗ ở ''nhưng nó giữ bạn an toàn'' 10,27 s (câu bắt đầu khoảng 10,0 s); nhãn ''2.400 m'' 23,03 s (''hai nghìn bốn trăm mét'' khoảng 23,5 s, vào sớm để mắt kịp nhìn); chữ ''mỗi ô cỡ tờ A4'' 28,37 s, Khỉ ngạc nhiên 31,27 s (''hơn ba trăm ki lô gam'' khoảng 31,5 s); ''1954: máy bay Comet'' 36,27 s cùng đầu câu; ''nứt từ góc ô cửa vuông'' 40,3 s; ''chìa khoá!'' 49,63 s; nhãn lớp trong 55,17 s, lớp ngoài 59,5 s, lớp giữa 62,63 s — mỗi nhãn cùng đầu câu nói về lớp đó; ''sao lại khoan thủng?'' 66,83 s; nhãn ''khe'' 70,43 s; khiên 81,83 s, Khỉ thích lắm 83,33 s ở ''tấm khiên dự phòng''; ''gánh thay'' 87,73 s (''lập tức gánh thay'' khoảng 87,4 s); ''an toàn/hỏng trước'' 92,07 s; ''không phải lỗi!'' 101,6 s; khiên ''khoan có chủ đích'' 103,33 s cùng ''Người ta khoan nó''; bình luận 113,77 s, Khỉ vui 114,53 s; màn kết 117,0 s. 6 SFX gắn đúng lượt bật: whoosh 0 s và 1 s, pop 31,27 / 81,83 / 114,53 s, click 117,9 s.'
+  fix: ''
+TML-C05:
+  verdict: na
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh); chỉ có giọng và 6 SFX tự tổng hợp.'
+  fix: ''
+TML-C07:
+  verdict: pass
+  evidence: 'params: breath_s 0,4, breath_scene_s 0,8 (giữa cảnh), question_extra_s 0,1, tail_s 1,0. Tổng 121,0 s (3630 khung) trên giọng 108,9 s — vượt mục tiêu 110 s 10% (trong ±15%); lặng gồm 1 s ảnh bìa, nhịp thở 0,4 s sau mỗi đoạn, 0,8 s giữa cảnh, 0,9 s sau câu hỏi S03-05 (câu nhử, để người xem kịp tự hỏi) và 1 s đuôi. Ngừng trong câu giữ nguyên theo giọng (0,42–0,5 s). Không chỗ hẫng: khoảng lặng dài nhất 0,9 s; không chỗ dồn. Phụ đề 80 cue đọc lại hết; đã thêm 3 cặp không ngắt (quan trọng, ngọn núi, ba lớp) kèm test test_split_lines_window_phrases.'
+  fix: ''

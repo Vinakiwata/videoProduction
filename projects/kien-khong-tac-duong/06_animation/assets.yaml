@@ -1,0 +1,585 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung chia đôi: nửa trên mặt đất nâu vàng có lá khô, sỏi, cỏ, một con đường kiến uốn lượn với hai dòng kiến nâu đậm chạy đều thành hàng (rõ từng con); nửa dưới con phố
+    giờ tan tầm nhìn chéo: dãy nhà phố, hàng ô tô và xe máy đứng im kín đường, đèn phanh cam đỏ sáng rực; dải giữa có chữ vẽ trong hình bằng font Be Vietnam Pro 800: ''VÌ SAO KIẾN'' trắng viền đậm và ''KHÔNG
+    KẸT XE?!'' vàng cam khổng lồ viền đậm — không logo hãng xe'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-PHO-KET-XE
+  file: assets/A-PHO-KET-XE.svg
+  kind: scene
+  description: 'Con phố giờ tan tầm khung dọc nhìn từ trên cao chếch xuống: hai dãy nhà phố hai bên (mái, ban công, cây xanh), lòng đường xám kín ô tô và xe máy đứng im nhiều hàng, đèn phanh cam nhấp nháy
+    (lớp riêng); phía xa cuối đường trống trơn — không thấy tai nạn hay đèn đỏ'
+  layers:
+  - sky
+  - buildings
+  - street
+  - cars
+  - brakes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: brakes
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 0.9
+- id: A-MAT-DAT
+  file: assets/A-MAT-DAT.svg
+  kind: scene
+  description: 'Mặt đất rừng nhìn từ trên xuống khung dọc: đất nâu vàng, lá khô to nhỏ, sỏi xám, vài cọng cỏ xanh và rễ cây; ánh nắng loang (lớp riêng lung linh nhẹ) — nền cho các cảnh kiến'
+  layers:
+  - soil
+  - roots
+  - stones
+  - leaves
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sun
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 3.2
+  - layer: leaves
+    recipe: bob
+    amp: 1.5
+    ax: 1.5
+    period_s: 4
+- id: A-DAU-HOI
+  file: assets/A-DAU-HOI.svg
+  kind: icon
+  description: Dấu hỏi vàng khổng lồ viền xanh đậm, lắc nhẹ (lớp riêng)
+  layers:
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 6
+    ax: 5
+    period_s: 1.4
+- id: A-DUONG-KIEN
+  file: assets/A-DUONG-KIEN.svg
+  kind: diagram
+  description: 'Con đường kiến uốn lượn ngang khung nhìn từ trên: dải đất mòn sáng, hai dòng kiến nâu đậm ngược chiều chạy đều liên tục (lớp riêng trôi), một số con tha mồi cam'
+  layers:
+  - trail
+  - lane_r
+  - lane_l
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lane_r
+    recipe: rise
+    dx: 1080
+    dy: 0.001
+    period_s: 9
+  - layer: lane_l
+    recipe: rise
+    dx: -1080
+    dy: 0.001
+    period_s: 9
+- id: A-THE-UP
+  file: assets/A-THE-UP.svg
+  kind: icon
+  description: Thẻ bài úp màu xanh dương viền trắng, hoa văn chấm, dấu hỏi trắng ở giữa
+  layers:
+  - card
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THE-BI-MAT
+  file: assets/A-THE-BI-MAT.svg
+  kind: icon
+  description: Thẻ bài úp màu vàng viền trắng, dấu hỏi xanh đậm ở giữa, các ngôi sao lấp lánh quanh thẻ (lớp riêng) — bí quyết cuối khó tin
+  layers:
+  - card
+  - sparkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sparkle
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.7
+- id: A-THE-1
+  file: assets/A-THE-1.svg
+  kind: icon
+  description: Thẻ bài lật mặt trắng viền xanh, số '1' lớn xanh đậm (font kênh) và hình một con kiến nhỏ
+  layers:
+  - card
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THE-2
+  file: assets/A-THE-2.svg
+  kind: icon
+  description: Thẻ bài lật mặt trắng viền xanh, số '2' lớn xanh đậm và hình ba vạch làn
+  layers:
+  - card
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THE-3
+  file: assets/A-THE-3.svg
+  kind: icon
+  description: Thẻ bài lật mặt trắng viền xanh, số '3' lớn xanh đậm và hình đồng hồ cát nhỏ
+  layers:
+  - card
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THE-4
+  file: assets/A-THE-4.svg
+  kind: icon
+  description: Thẻ bài lật mặt vàng viền trắng, số '4' lớn xanh đậm và hình con kiến nằm trong ổ gà
+  layers:
+  - card
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DUONG-DUA
+  file: assets/A-DUONG-DUA.svg
+  kind: diagram
+  description: 'Đường đua tròn nhìn từ trên: vòng đường xám viền trắng trên nền cỏ xanh, 22 ô tô nhỏ nhiều màu cách đều chạy vòng (lớp xe quay đều)'
+  layers:
+  - track
+  - cars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cars
+    recipe: rotate
+    center:
+    - 300
+    - 300
+    period_s: 14
+- id: A-DUONG-DUA-TAC
+  file: assets/A-DUONG-DUA-TAC.svg
+  kind: diagram
+  description: Cùng đường đua tròn, 22 xe dồn cục một đoạn, đèn phanh cam bật ở cụm xe (lớp riêng nhấp nháy), phần còn lại của vòng thưa trống; xe quay chậm
+  layers:
+  - track
+  - cars
+  - lights
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lights
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.6
+- id: A-DUONG-DUA-EM
+  file: assets/A-DUONG-DUA-EM.svg
+  kind: diagram
+  description: Cùng đường đua tròn, xe cách đều trở lại, một xe màu xanh lá nổi bật chạy đều, quầng xanh quanh nó (lớp riêng), vệt sóng cam mờ dần (lớp riêng)
+  layers:
+  - track
+  - wave
+  - cars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cars
+    recipe: rotate
+    center:
+    - 300
+    - 300
+    period_s: 14
+  - layer: wave
+    recipe: twinkle
+    lo: 0.0
+    hi: 0.8
+    period_s: 2.4
+- id: A-BIEN-30
+  file: assets/A-BIEN-30.svg
+  kind: icon
+  description: Biển báo tròn nền trắng viền cam đậm, số '30' xanh đậm (font kênh) và chữ nhỏ 'km/h'
+  layers:
+  - sign
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HANG-XE
+  file: assets/A-HANG-XE.svg
+  kind: diagram
+  description: Đoạn đường thẳng đứng nhìn từ trên với 5 ô tô nhỏ nối đuôi nhau chạy lên (mui trắng, thân xanh), vạch kẻ giữa đường trắng; đuôi xe ở các mốc đã tính để đặt đèn phanh
+  layers:
+  - road
+  - cars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DEN-PHANH
+  file: assets/A-DEN-PHANH.svg
+  kind: icon
+  description: Quầng đèn phanh cam đỏ tròn phát sáng có tâm vàng (lớp quầng nhấp nháy)
+  layers:
+  - halo
+  - core
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: halo
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.5
+- id: A-SONG-TAC
+  file: assets/A-SONG-TAC.svg
+  kind: diagram
+  description: Dải sóng cam đậm nhạt chạy ngược từ đầu hàng xe xuống cuối hàng (lớp trôi xuống), chồng khít ô A-HANG-XE
+  layers:
+  - wave
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave
+    recipe: fall
+    dx: 0
+    dy: 1100
+    period_s: 2.2
+- id: A-BONG-MA
+  file: assets/A-BONG-MA.svg
+  kind: icon
+  description: Bóng ma nhỏ dễ thương màu trắng có mắt tròn xanh đậm và má hồng cam, dập dềnh (lớp riêng)
+  layers:
+  - ghost
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DONG-HO-BAM
+  file: assets/A-DONG-HO-BAM.svg
+  kind: icon
+  description: Đồng hồ bấm giờ trắng, kim xanh đậm quay (lớp riêng), nút bấm vàng — 'chậm một nhịp'
+  layers:
+  - body
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: rotate
+    center:
+    - 100
+    - 112
+    period_s: 1.2
+- id: A-KINH-LUP
+  file: assets/A-KINH-LUP.svg
+  kind: icon
+  description: Kính lúp lớn cán nâu, mắt kính trắng mờ có dấu hỏi vàng, quét qua lại như đi tìm thủ phạm (lớp riêng)
+  layers:
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 18
+    ax: 70
+    period_s: 2.6
+- id: A-DEN-DIEU-TIET
+  file: assets/A-DEN-DIEU-TIET.svg
+  kind: diagram
+  description: 'Lối vào cao tốc nhìn từ trên: đường cao tốc dọc bên phải có xe chạy đều (lớp trôi), nhánh vào từ trái có hàng xe chờ, cột đèn điều tiết xanh/đỏ nhấp nháy (lớp riêng) cho từng xe một nhập
+    làn'
+  layers:
+  - roads
+  - hw
+  - queue
+  - pole
+  - light
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hw
+    recipe: rise
+    dx: 0
+    dy: -600
+    period_s: 4
+  - layer: light
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.4
+- id: A-CAU-KIEN
+  file: assets/A-CAU-KIEN.svg
+  kind: diagram
+  description: 'Sơ đồ dọc: tổ kiến (gò đất nâu, miệng tổ tối) ở trên, cây cầu gỗ hẹp đi xuống, miếng mồi vàng ở dưới; dòng kiến dày đặc hai chiều trên cầu (lớp trôi); camera quay phim xanh đặt góc phải'
+  layers:
+  - nest
+  - food
+  - bridge
+  - down
+  - up
+  - camera
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: down
+    recipe: fall
+    dx: 0
+    dy: 46
+    period_s: 0.6
+  - layer: up
+    recipe: rise
+    dx: 0
+    dy: -46
+    period_s: 0.6
+- id: A-THANH-MAT-DO
+  file: assets/A-THANH-MAT-DO.svg
+  kind: diagram
+  description: 'Hai cột đo mật độ đứng cạnh nhau: cột trái (biểu tượng ô tô) đầy tới 40% màu cam với biển dừng tròn, cột phải (biểu tượng kiến) đầy tới 80% màu xanh lá với mũi tên đi; vạch chia 20–40–60–80–100'
+  layers:
+  - ticks
+  - bars
+  - marks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KIEN-NOI-DUOI
+  file: assets/A-KIEN-NOI-DUOI.svg
+  kind: diagram
+  description: Hàng kiến nâu chạy nối đuôi đều nhau ngang khung (lớp trôi ngang), phía trên một mũi tên cam vượt lên bị gạch chéo
+  layers:
+  - trail
+  - line
+  - nopass
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: line
+    recipe: rise
+    dx: 800
+    dy: 0.001
+    period_s: 7
+- id: A-BA-LAN
+  file: assets/A-BA-LAN.svg
+  kind: diagram
+  description: 'Đường kiến ba làn nhìn từ trên (dọc): hai làn ngoài kiến đi lên (lớp trôi lên), làn giữa kiến tha mồi cam đi xuống (lớp trôi xuống), mũi tên trắng chỉ hướng ở đầu mỗi làn'
+  layers:
+  - trail
+  - out
+  - mid
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: out
+    recipe: rise
+    dx: 0
+    dy: -800
+    period_s: 7
+  - layer: mid
+    recipe: fall
+    dx: 0
+    dy: 800
+    period_s: 7
+- id: A-KIEN-CHO
+  file: assets/A-KIEN-CHO.svg
+  kind: diagram
+  description: Đoạn đường kiến đông đặc chạy chậm (lớp trôi chậm), bên lề vài con kiến đứng chờ với bong bóng ba chấm trắng (lớp riêng nhấp nháy)
+  layers:
+  - trail
+  - crowd
+  - waiters
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: crowd
+    recipe: rise
+    dx: 100
+    dy: 0.001
+    period_s: 4
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-O-GA
+  file: assets/A-O-GA.svg
+  kind: diagram
+  description: Đường kiến có một ổ gà tối giữa đường; dòng kiến tha mồi chạy ngang (lớp trôi) — vẽ để chồng khít với A-KIEN-LAP
+  layers:
+  - trail
+  - hole
+  - queue
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KIEN-LAP
+  file: assets/A-KIEN-LAP.svg
+  kind: illustration
+  description: Một con kiến nâu to nằm dang chân vừa khít trong ổ gà, lưng phẳng ngang mặt đường; chồng khít ô A-O-GA
+  layers:
+  - plug
+  - over
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: over
+    recipe: rise
+    dx: 800
+    dy: 0.001
+    period_s: 6
+- id: A-BA-O-GA
+  file: assets/A-BA-O-GA.svg
+  kind: diagram
+  description: Ba ổ gà to, vừa, nhỏ trên đường; ba con kiến cỡ tương ứng nằm vừa khít từng lỗ; dòng kiến tha mồi chạy qua trên lưng (lớp trôi)
+  layers:
+  - trail
+  - holes
+  - plugs
+  - over
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: over
+    recipe: rise
+    dx: 800
+    dy: 0.001
+    period_s: 7
+- id: A-BIEU-DO-30
+  file: assets/A-BIEU-DO-30.svg
+  kind: diagram
+  description: 'Biểu đồ hai cột: cột ''có vá'' cao màu xanh lá có miếng mồi trên đỉnh, cột ''không vá'' thấp hơn khoảng 30% màu cam, mũi tên đi xuống'
+  layers:
+  - base
+  - bars
+  - icons
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-HAI-XE
+  file: assets/A-HAI-XE.svg
+  kind: diagram
+  description: Hai xe máy giản lược nhìn từ trên nối nhau trên làn đường, thước đo khoảng cách vàng ở giữa (lớp nhấp nháy); góc trên biểu tượng phanh gấp (vệt trượt) bị gạch cam
+  layers:
+  - road
+  - bikes
+  - ruler
+  - nobrake
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ruler
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.0
+  - layer: bikes
+    recipe: bob
+    amp: 3
+    ax: 6
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — kiến gần như không tắc; kiến lấp ổ gà bằng thân mình
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui giơ tay — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá có bảng tên gỗ — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

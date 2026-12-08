@@ -1,0 +1,49 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Chặn] Nhịp tổng thể không chậm, không dồn
+#   Xem hết animatic, hoặc trích khung mỗi 1 giây bằng ffmpeg và xem tuần tự, đối chiếu timing.yaml.
+#   Ghi mốc thời gian chỗ lê thê (> 4 giây không có thay đổi thị giác) hoặc chỗ dồn dập (phần tử mới < 0,5 giây sau phần tử trước, liên tiếp ≥ 3 lần).
+ATC-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Chỉ nhìn hình (bỏ phụ đề, tắt tiếng) vẫn hiểu được mạch chính
+#   Che dải phụ đề, xem chuỗi khung. Ghi cảnh nào mất nghĩa khi không có lời.
+ATC-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Chỉ nghe (không nhìn) vẫn không bị hiểu sai  (được phép na)
+#   Cần giọng nháp. na CHỈ khi manifest.voice_source = estimate (chưa có giọng); phải ghi rõ, và mục này sẽ được kiểm ở cổng voice/mix.
+#   Khi có giọng: lời không phụ thuộc "cái này, chỗ kia" mà thiếu ngữ cảnh.
+ATC-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] 5 giây đầu có thay đổi thị giác mạnh và câu móc
+#   Trích khung ở 0, 1, 2, 3, 4, 5 giây. Ghi rõ điều xảy ra.
+ATC-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Không còn thay đổi lớn nào cần làm trước khi dựng hoạt ảnh thật
+#   Sau cổng này, đổi cấu trúc rất tốn kém. Còn nghi ngờ về thứ tự cảnh, lời thoại hoặc độ dài thì TRƯỢT và ghi rõ.
+ATC-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nhẹ] Nguồn thời lượng được biết rõ — giọng nháp thật, hoặc ghi nhận rủi ro của ước tính
+#   Đọc manifest.voice_source và timing.yaml. Toàn bộ là ước tính thì TRƯỢT (nhẹ), kèm hướng: "kiểm lại nhịp ở cổng voice/timeline khi có giọng VieNeu".
+#   Có giọng nháp thì ĐẠT, ghi số đoạn dùng giọng thật.
+ATC-C06:
+  verdict: ""
+  evidence: ""
+  fix: ""
