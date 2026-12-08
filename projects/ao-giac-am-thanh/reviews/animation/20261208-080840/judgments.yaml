@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 15 asset (17 khung). assets.yaml đủ 15 mục (animation sync): 11 SVG vẽ bằng _src/canh.py và ve_hinh.py (3 cảnh: phòng ngủ rộng, cảnh gần tai nghe, bịt tai; 8 icon/sơ đồ/nút), 4 PNG linh vật chép từ kênh. Mọi asset trừ linh vật và nút THEO DÕI (pulse ở storyboard) đều có chuyển động lớp.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png (15 hình, hai nền) và ghép thử cả 17 khung bằng hình thật theo box storyboard (/tmp/sx_ghep.png). Sửa sau khi xem: bạn nhỏ to lên (tỉ lệ 2,0) cho rõ tai nghe; cảnh gần cắt ngang ngực và đổi sang hai tay giữ tai nghe (lần đầu thấy cả người đứng); dấu hỏi dời khỏi mặt bạn nhỏ; thẻ câu thử nghiệm to lên 80 px hai dòng. Hai dải sóng dùng cùng hạt ngẫu nhiên nên giống hệt nhau, đúng ý ''âm thanh y nguyên''.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, thẻ câu pop) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out; gợn sóng âm và chấm đầu phát along tuyến tính đúng loại cho phép.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa: gợn sóng âm chạy từ điện thoại lên tai, bạn nhỏ nhún (đang nghe); nốt nhạc nhún 16 px, bạn nhỏ nhún 10 px (chăm chú nghe); vòng loa nhấp nháy, loa rung (bật tiếng); ba nhóm cột sóng nhảy 22–30 px lệch nhịp trong lượt nghe; chấm đầu phát chạy dọc hai dải sóng (cùng một âm); vòng sáng quanh đầu nhấp nháy (não tự thêm); dấu tích nhún; mũi tên xuống nhún, hai dải sóng nhún (xoá chi tiết); ô chữ bay lên lấp ô trống 40 px (não lấp chỗ trống); tim bong bóng nhấp nháy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường và mũi tên. Không dùng bộ lọc nhoè. Hình lặp lại dùng chung hàm: figure()/head()/face() của kênh cho bạn nhỏ, headphones() cho cả ba cảnh; env() (đường bao 5 âm tiết) cho mọi dải sóng; wave_noise() cho hai dải y nguyên và dải nhiễu; brain() của kênh; arrow() dùng chung.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 11 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px). Ô linh vật lớn nhất rộng 24% × 1080 = 259 px ≤ 512 px; logo màn kết 540 px ≤ 1024 px (ANI-A07 đạt).
+  fix: ''

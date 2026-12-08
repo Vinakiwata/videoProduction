@@ -51,13 +51,13 @@ scenes:
     source_ids:
     - SRC6
     - SRC1
-    est_duration_s: 2.4
+    est_duration_s: 2.5
   - id: S01-02
     kind: voice
     text: 'Bật tiếng lên rồi nghe đoạn này: bạn nghe ra chữ gì?'
     visual: Phóng vào tai nghe; biểu tượng loa bật tiếng; dấu hỏi lớn; Khỉ thắc mắc
     on_screen_text: bật tiếng lên!
-    est_duration_s: 2.6
+    est_duration_s: 2.7
   - id: S01-03
     kind: silent
     est_duration_s: 1.6
@@ -74,7 +74,7 @@ scenes:
     text: Giờ đọc dòng chữ này, rồi nghe lại.
     visual: Thẻ chữ lớn 'Hôm nay trời đẹp quá' bật lên trên cảnh
     on_screen_text: Hôm nay trời đẹp quá
-    est_duration_s: 1.7
+    est_duration_s: 1.8
   - id: S02-02
     kind: silent
     est_duration_s: 1.6
@@ -90,7 +90,7 @@ scenes:
     source_ids:
     - SRC1
     - SRC3
-    est_duration_s: 2.4
+    est_duration_s: 2.5
 - id: S03
   title: Cú lừa
   purpose: 'Đọc một câu khác rồi nghe lại: não có thể nghe ra chữ không có trong âm thanh; lộ câu thật'
@@ -118,7 +118,7 @@ scenes:
     source_ids:
     - SRC2
     - SRC6
-    est_duration_s: 3.2
+    est_duration_s: 3.3
   - id: S03-04
     kind: voice
     text: 'Vì câu thật chỉ là:'
@@ -142,7 +142,7 @@ scenes:
     source_ids:
     - SRC4
     - SRC5
-    est_duration_s: 3.4
+    est_duration_s: 3.5
   - id: S04-02
     kind: voice
     text: Não không chỉ nghe mà còn đoán, rồi lấy chữ bạn vừa đọc lấp vào chỗ trống.
@@ -151,7 +151,7 @@ scenes:
     source_ids:
     - SRC1
     - SRC3
-    est_duration_s: 3.7
+    est_duration_s: 3.8
 - id: S05
   title: Kết
   purpose: Hỏi lại lượt nghe cuối để người xem bình luận và xem lại; theo dõi
@@ -163,7 +163,7 @@ scenes:
     on_screen_text: trời đẹp hay tôi mệt?
     sfx:
     - pop
-    est_duration_s: 3.2
+    est_duration_s: 3.3
   - id: S05-02
     kind: voice
     text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
@@ -171,4 +171,4 @@ scenes:
     on_screen_text: Cảm ơn bạn đã xem!
     sfx:
     - click
-    est_duration_s: 3.2
+    est_duration_s: 3.3

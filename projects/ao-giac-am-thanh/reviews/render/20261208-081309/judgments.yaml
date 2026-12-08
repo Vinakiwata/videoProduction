@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 đều trên 0–40,3 s (/tmp/ag/sheet.png) và so với contact.png của 07: khớp từng khung — cảnh gần bạn nhỏ giữ tai nghe + chữ móc; loa ''bật tiếng lên!''; dấu hỏi + cột sóng ''lượt 1''; thẻ ''Hôm nay trời đẹp quá'' + ''lượt 2''; hai dải y nguyên; thẻ ''Hôm nay tôi mệt quá'' + ''lượt 3''; bịt tai + vòng sáng + Khỉ ngạc nhiên; ''câu thật:'' + dấu tích; sóng rõ → chỉ còn nhịp; não lấp chỗ trống; bong bóng ''trời đẹp hay tôi mệt?'' + Khỉ vui; màn kết logo + Cảm ơn bạn đã xem! + THEO DÕI + nhãn AI. Chữ hai dòng ngắt đúng storyboard. freezedetect −60 dB, d = 2 s trên toàn video: không có đoạn đứng hình nào ≥ 2 s (RND-A04 đạt).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, preset veryfast, H.264 yuv420p BT.709, 1080×1920, 1209 khung (40,3 s) = timeline (RND-A05), bitrate trung bình 1,02 Mb/s. PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 5,6 s (/tmp/ag/crop.png — cột sóng vàng/trắng đang nhảy trên bảng xanh đậm, áo cam phía sau): mép cột tròn sắc, không vỡ khối, nền phẳng không bậc màu.'
+  fix: ''
