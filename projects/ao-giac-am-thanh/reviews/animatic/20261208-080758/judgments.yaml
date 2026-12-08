@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem animatic 34,8 s dựng trên giọng thật (nguồn lời: scratch = 12 đoạn vieneu-mac đã xử lý; 3 đoạn im 1,6 s cho giọng nhiễu), đối chiếu timing.yaml. 17 khung. Hình khớp câu đang đọc: 0 s bạn nhỏ đeo tai nghe + chữ móc, khoảng 1,0 s cảnh gần; 2,1 s loa ''bật tiếng lên!'', khoảng 3,7 s dấu hỏi + Khỉ ở ''bạn nghe ra chữ gì?''; 4,7 s lượt 1; 6,3 s thẻ ''Hôm nay trời đẹp quá''; 8,3 s lượt 2; 9,9 s hai dải y nguyên ở ''Rõ hơn hẳn''; 12,6 s thẻ ''Hôm nay tôi mệt quá''; 14,8 s lượt 3; 16,4 s bịt tai + Khỉ ngạc nhiên; 19,4 s ''câu thật:''; 20,6 s câu thật + dấu tích; 21,7 s sóng rõ → chỉ còn nhịp; 24,8 s não lấp chỗ trống; 28,6 s ''trời đẹp hay tôi mệt?'' + Khỉ vui; 31,8 s màn kết.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Chỉ nhìn hình (che phụ đề), mạch đọc được: não bạn sẽ nghe ra câu không có thật → bật tiếng, nghe thử → đọc câu → nghe lại → âm y nguyên → đọc câu khác → nghe lại → não tự thêm → câu thật → âm chỉ còn nhịp → não lấp chỗ trống → bạn nghe câu nào? → theo dõi.'
+  fix: ''
+ATC-C03:
+  verdict: pass
+  evidence: 'Giọng thật đã có (vieneu-mac, Xuân Vĩnh +2,5 nửa cung, 3 lượt mỗi câu, 34,8 s, trung vị 4,58 âm tiết/giây, độ trải cao độ 2,12 nửa cung). Đếm đỉnh âm tiết so với kịch bản: 0,90–1,0 ở 11/12 đoạn; S03-04 ''Vì câu thật chỉ là:'' 1,2 — soi đường bao 20 ms: đủ 5 âm tiết, chữ ''là'' kéo dài 0,45 s trước dấu hai chấm bị đếm thành hai đỉnh, không thừa chữ. Mép đầu/cuối thấp hơn mức đoạn 29,9–67,5 dB. Câu nguồn S03-05 ''Hôm nay trời đẹp quá.'' dài 1,1 s, 5 âm tiết rõ. Chủ dự án nghe lại ở bản cuối.'
+  fix: ''
+ATC-C04:
+  verdict: pass
+  evidence: '0–5 s trên giọng thật: không ảnh bìa tĩnh — khung 0 đã là bạn nhỏ đeo tai nghe, gợn sóng âm, chữ móc 72 px; lời ''Não bạn sẽ nghe thấy một câu không hề có thật.'' vào từ đầu cùng whoosh; đổi hình ở khoảng 1,0 / 2,1 / 3,7 / 4,7 s (cảnh gần, loa, dấu hỏi, lượt 1) — lượt nghe đầu bắt đầu trước giây 5.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 'Không còn thay đổi lớn: mạch 5 cảnh đúng kịch bản đã duyệt; giọng thật khớp ước tính (34,8 so với 35,9 s); design lint SẠCH với độ dài khung mới.'
+  fix: ''
+ATC-C06:
+  verdict: pass
+  evidence: 'Nguồn thời lượng: giọng thật (scratch). Tổng 34,8 s, timeline thêm nhịp thở 0,4 s / 0,8 s giữa cảnh và đuôi 1 s sẽ về khoảng 41 s, sát mục tiêu 40 s. Sẵn sàng khoá timeline sau cổng voice.'
+  fix: ''

@@ -1,0 +1,1552 @@
+meta:
+  title: Cửa sổ máy bay có một lỗ thủng, và nó giúp bạn an toàn
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh thật màu tự nhiên — cửa sổ máy bay nhìn từ trong khoang (vách kem, khung xám bo tròn, trời xanh có mây, lỗ nhỏ ở mép dưới), bầu trời cao có máy bay, ngọn núi có cờ, bạn nhỏ ngồi cạnh cửa sổ; sơ đồ (mặt cắt thân máy bay, tờ A4 và quả tạ, đường bay lặp, ô cửa vuông nứt góc, ô cửa bo tròn và hai cột, mặt cắt ba lớp kính, khiên) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; không người thật, không tên hãng, không hình tai nạn; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ANH-BIA
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: cửa sổ máy bay cận cảnh từ trong khoang, kính lúp viền vàng soi lỗ nhỏ ở mép dưới tấm kính; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro
+    800 trong vùng an toàn: ''CỬA SỔ MÁY BAY'' trắng, ''BỊ THỦNG?'' vàng'
+  colors:
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#0A2A66'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#FFC907'
+  - '#0B3D91'
+- id: A-CUA-SO
+  kind: scene
+  description: 'Cửa sổ máy bay nhìn từ ghế trong khoang: vách khoang màu kem, khung xám bo tròn, tấm che nắng kéo lên một chút, trời xanh và mây trôi ngoài kia, một lỗ nhỏ xíu màu xanh
+    đậm ở mép dưới tấm kính (ô cửa cỡ vừa ở giữa khung)'
+  colors: &id001
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#0A2A66'
+  - '#FFFFFF'
+- id: A-CUA-SO-GAN
+  kind: scene
+  description: 'Cửa sổ máy bay nhìn từ ghế trong khoang: vách khoang màu kem, khung xám bo tròn, tấm che nắng kéo lên một chút, trời xanh và mây trôi ngoài kia, một lỗ nhỏ xíu màu xanh
+    đậm ở mép dưới tấm kính — cận cảnh, ô cửa to chiếm gần hết khung, lỗ rõ hơn'
+  colors: *id001
+- id: A-CUA-SO-SUONG
+  kind: scene
+  description: 'Cửa sổ máy bay nhìn từ ghế trong khoang: vách khoang màu kem, khung xám bo tròn, tấm che nắng kéo lên một chút, trời xanh và mây trôi ngoài kia, một lỗ nhỏ xíu màu xanh
+    đậm ở mép dưới tấm kính — cận cảnh; một lớp sương trắng mờ phủ tấm kính rồi tan dần, mây hiện ra rõ, lặp lại'
+  colors: *id001
+- id: A-BAU-TROI
+  kind: scene
+  description: 'Bầu trời ở độ cao bay: trên xanh thẫm, dưới xanh nhạt; máy bay trắng nhỏ bay ngang để lại vệt khói; mây và mặt đất xanh có dòng sông xa tít bên dưới'
+  colors:
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#FFFFFF'
+- id: A-NUI
+  kind: scene
+  description: Ngọn núi đá xám có tuyết trên đỉnh, lá cờ cam bay trên đỉnh, chân núi cỏ xanh và cây thông, trời xanh có mây
+  colors:
+  - '#3FA7E0'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#FFFFFF'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#8A5A2B'
+- id: A-HANH-KHACH
+  kind: scene
+  description: Bạn nhỏ áo cam ngồi ghế xanh cạnh cửa sổ máy bay, tay chỉ vào lỗ nhỏ ở mép dưới tấm kính, mỉm cười; mây trôi ngoài cửa
+  colors:
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#8AA6CF'
+  - '#3FA7E0'
+  - '#0A2A66'
+  - '#FFFFFF'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#6B4A2E'
+  - '#FFC907'
+- id: A-VONG-LO
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh cận A-CUA-SO-GAN: vòng vàng dày khoanh đúng lỗ nhỏ ở mép dưới tấm kính, nhấp nháy'
+  colors:
+  - '#FFC907'
+- id: A-THAN-MAY-BAY
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mặt cắt tròn thân máy bay viền trắng, sàn khoang; tám mũi tên cam lớn từ giữa đẩy ra (khí trong khoang), mũi tên trắng nhỏ bên ngoài đẩy
+    vào (không khí loãng); hai nhóm nhấp nháy lệch nhịp'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-TO-A4
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tờ giấy A4 trắng có dòng kẻ xanh ở dưới; quả tạ xanh lớn phía trên ép xuống bằng ba mũi tên cam, quả tạ nhún lên xuống; con số là chữ thật
+    đặt ngoài hình'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+- id: A-CHU-KY
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đường bay nét đứt trắng lên xuống lặp lại nhiều lần (cất cánh, bay, hạ cánh); chấm trắng chạy dọc đường bay; mặt cắt thân máy bay tròn cam
+    phồng lên xẹp xuống'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-CUA-VUONG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): ô cửa vuông góc nhọn (kính xanh, khung trắng); bốn vết nứt cam ngoằn ngoèo lan ra từ bốn góc, nhấp nháy; vòng vàng nhỏ khoanh mỗi góc — không
+    có hình máy bay vỡ'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-BO-TRON
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): trên — ô cửa bo tròn kính xanh có dấu tích vàng; dưới — thanh ngang trắng do hai cột đỡ: cột trái nứt cam và mờ đi, cột phải có viền vàng
+    vẫn giữ (dự phòng)'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-BA-LOP
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): mặt cắt cửa sổ nhìn ngang — ba tấm nhựa trong dựng đứng: lớp trong mỏng (trái, phía khoang), lớp giữa dày vừa có một lỗ nhỏ gần mép dưới,
+    lớp ngoài dày nhất (phải); bên phải lớp ngoài là trời xanh có mây trôi'
+  colors:
+  - '#FFFFFF'
+  - '#0078E0'
+- id: A-SANG-TRONG
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-BA-LOP: viền vàng sáng ôm lớp trong, nhấp nháy'
+  colors:
+  - '#FFC907'
+- id: A-SANG-NGOAI
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-BA-LOP: viền vàng sáng ôm lớp ngoài; ba mũi tên cam từ phía khoang ép vào lớp ngoài, đẩy tới lui'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+- id: A-SANG-GIUA
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-BA-LOP: viền vàng sáng ôm lớp giữa; vòng cam khoanh lỗ nhỏ, nhấp nháy'
+  colors:
+  - '#FFC907'
+  - '#FD8305'
+- id: A-DAU-HOI
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-BA-LOP: dấu hỏi cam rất lớn đè lên lớp giữa, nhấp nháy'
+  colors:
+  - '#FD8305'
+- id: A-KHE-KHI
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-BA-LOP: khe không khí giữa lớp giữa và lớp ngoài tô vàng mờ, nhấp nháy; chấm trắng chạy từ khoang qua lỗ vào khe; hai cặp mũi tên trắng bằng nhau ép
+    vào hai mặt lớp giữa'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NUT-VO
+  kind: diagram
+  description: 'Lớp phủ trùng ô A-BA-LOP: vết nứt cam ngoằn ngoèo trên lớp ngoài, nhấp nháy; mũi tên cam ép sang lớp giữa; viền vàng sáng ôm lớp giữa (gánh thay)'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+- id: A-KHIEN
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): tấm khiên vàng lòng xanh có dấu tích trắng, nhún nhẹ; ba ngôi sao trắng lấp lánh quanh khiên'
+  colors:
+  - '#FFC907'
+  - '#0078E0'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#0B3D91'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+- id: A-KHI-THAC-MAC
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — hơn 300 kg đè lên mỗi ô cửa
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THICH-LAM
+  kind: mascot
+  description: Khỉ giơ ngón cái — lớp giữa là khiên dự phòng
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: thich-lam
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-00-a
+  segment: S01-00
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Ảnh bìa: cửa sổ máy bay bị thủng?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-BIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e9
+    asset: A-KHI-THAC-MAC
+    box:
+      x: 64
+      y: 50
+      w: 20
+      h: 11.25
+  - id: e10
+    asset: A-KHI-LOGO
+    box:
+      x: 66
+      y: 36
+      w: 16
+      h: 9
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Ảnh bìa vẽ sẵn chữ trong vùng an toàn; tĩnh, đủ ngay khung 0.
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Nhìn sát mép dưới tấm kính: có một lỗ thủng nhỏ xíu'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SO-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-VONG-LO
+    box: &id003
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    enter:
+      anim: pop
+      at: 0.7
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: 'nhìn sát mép dưới:
+
+      một lỗ thủng nhỏ'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Vòng vàng bật đúng lúc lời nói 'một lỗ thủng nhỏ xíu'.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 0.5
+  purpose: Lỗ thủng ở độ cao mười cây số nghe thật đáng sợ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAU-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'cao 10 km
+
+      mà cửa sổ thủng?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S01-02-b
+  segment: S01-02
+  span:
+  - 0.5
+  - 1
+  purpose: Nhưng chính lỗ đó giữ bạn an toàn
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SO-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-VONG-LO
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: 'nhưng nó giữ
+
+      bạn an toàn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Cửa sổ phải chịu gì: ngoài kia không khí loãng tới mức không thở nổi'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAU-TROI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'ngoài kia: không khí
+
+      loãng, không thở nổi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Khoang được bơm khí như đứng trên núi cao 2.400 m
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'bơm khí vào khoang:
+
+      như đứng trên núi'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e3
+    text: 2.400 m
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 52
+      y: 30
+      w: 28
+      h: 4.6
+    enter:
+      anim: pop
+      at: 0.6
+      dur_s: 0.4
+      ease: back_out
+  notes: Nhãn 2.400 m bật cạnh đỉnh núi đúng lúc lời đọc con số.
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 0.38
+  purpose: Trong khoang đẩy ra mạnh hơn ngoài đẩy vào
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'trong đẩy ra
+
+      mạnh hơn ngoài'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-THAN-MAY-BAY
+    box: &id004
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-03-b
+  segment: S02-03
+  span:
+  - 0.38
+  - 1
+  purpose: Mỗi ô bằng tờ A4 bị đẩy với lực hơn 300 kg
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'mỗi ô cỡ tờ A4:
+
+      hơn 300 kg'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-TO-A4
+    box: &id006
+      x: 7
+      y: 22
+      w: 62
+      h: 40.69
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    asset: A-KHI-NGAC-NHIEN
+    box: &id007
+      x: 58
+      y: 58
+      w: 26
+      h: 14.63
+    enter:
+      anim: pop
+      at: 0.7
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e4
+    event: enter
+  notes: Khỉ ngạc nhiên (phản ứng 1) khi nghe 'hơn ba trăm ki lô gam'.
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Lực ấy lặp lại sau mỗi chuyến bay
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: lặp lại mỗi chuyến bay
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id005
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CHU-KY
+    box: *id004
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 0.57
+  purpose: Năm 1954, máy bay phản lực chở khách đầu tiên Comet
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '1954: máy bay Comet'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+  - id: e2
+    asset: A-CUA-VUONG
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-05-b
+  segment: S02-05
+  span:
+  - 0.57
+  - 1
+  purpose: Vết nứt lan ra từ góc những ô cửa vuông
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-CUA-VUONG
+    box: *id004
+  - id: e3
+    text: 'nứt từ góc
+
+      ô cửa vuông'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 0.3
+  purpose: Từ đó cửa sổ luôn bo tròn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: luôn bo tròn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BO-TRON
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-06-b
+  segment: S02-06
+  span:
+  - 0.3
+  - 0.74
+  purpose: Một phần hỏng thì vẫn còn dự phòng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BO-TRON
+    box: *id004
+  - id: e3
+    text: 'một phần hỏng:
+
+      vẫn còn dự phòng'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-06-c
+  segment: S02-06
+  span:
+  - 0.74
+  - 1
+  purpose: Dự phòng là chìa khoá của lỗ thủng
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SO-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-VONG-LO
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: chìa khoá!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Cửa sổ có ba lớp nhựa trong
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 3 lớp nhựa trong
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: khoang
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 23.5
+      w: 24
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e5
+    text: ngoài trời
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 53
+      y: 23.5
+      w: 30.5
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Lớp trong chỉ chống xước, không chịu lực
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-SANG-TRONG
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'lớp trong:
+
+      chỉ chống xước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: 'lớp
+
+      trong'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 18.5
+      y: 67.2
+      w: 17
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Lớp ngoài là lớp chính, gánh toàn bộ lực ép
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-SANG-NGOAI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'lớp ngoài: gánh lực'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: 'lớp
+
+      ngoài'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 55.8
+      y: 67.2
+      w: 17
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Lớp giữa cũng đủ chắc, và lỗ nằm trên lớp giữa
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-SANG-GIUA
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'lớp giữa cũng chắc:
+
+      lỗ nằm ở đây'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: 'lớp
+
+      giữa'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 38.3
+      y: 67.2
+      w: 17
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: Sao lại khoan thủng lớp quan trọng như thế?
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-DAU-HOI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: sao lại khoan thủng?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Giữa lớp giữa và lớp ngoài có khe không khí mỏng
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-KHE-KHI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: có khe không khí
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: khe
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 51.3
+      y: 67.2
+      w: 12
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Lỗ nối khe với khoang nên áp suất hai bên lớp giữa bằng nhau
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-KHE-KHI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'lỗ nối khe với khoang:
+
+      hai bên bằng nhau'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Lớp giữa được nghỉ, lực dồn lên lớp ngoài
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-SANG-NGOAI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'lớp giữa được nghỉ,
+
+      lực dồn lớp ngoài'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Lớp giữa là tấm khiên dự phòng còn nguyên sức
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: khiên dự phòng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-KHIEN
+    box: *id006
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    asset: A-KHI-THICH-LAM
+    box: *id007
+    enter:
+      anim: pop
+      at: 0.45
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+  notes: Khỉ thích lắm (phản ứng 2).
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Lớp ngoài nứt thì lớp giữa gánh thay, máy bay xuống thấp bay tiếp
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-NUT-VO
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'lớp ngoài nứt:
+
+      lớp giữa gánh thay'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: 'gánh
+
+      thay'
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 38.3
+      y: 67.2
+      w: 17
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.3
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: 'Lỗ quyết định trước: nếu hỏng, phải là lớp ngoài'
+  background: '#0B3D91'
+  focal: e6
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e2
+    asset: A-BA-LOP
+    box: *id004
+  - id: e6
+    asset: A-SANG-NGOAI
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: 'nếu hỏng:
+
+      lớp ngoài trước'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e4
+    text: 'an
+
+      toàn'
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 38.3
+      y: 67.2
+      w: 17
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e5
+    text: 'hỏng
+
+      trước'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 55.8
+      y: 67.2
+      w: 17
+      h: 7.0
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+- id: S04-07-a
+  segment: S04-07
+  span:
+  - 0
+  - 1
+  purpose: Lỗ còn cho hơi ẩm thoát, kính đỡ đọng sương
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SO-SUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'cho hơi ẩm thoát:
+
+      kính đỡ mờ sương'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 0.3
+  purpose: Lỗ không phải lỗi
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SO-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-VONG-LO
+    box: *id003
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: không phải lỗi!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S05-01-b
+  segment: S05-01
+  span:
+  - 0.3
+  - 1
+  purpose: Lỗ được khoan có chủ đích, để cả khi hỏng cũng theo kế hoạch
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'khoan có chủ đích:
+
+      hỏng cũng có kế hoạch'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-KHIEN
+    box: *id004
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  notes: Gọi lại tấm khiên dự phòng của S04-04.
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Lần tới bay, hãy tìm lỗ đó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HANH-KHACH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'lần tới bay: tìm nó!'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Bình luận chi tiết lạ khác trên máy bay
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CUA-SO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: chi tiết lạ nào khác?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id005
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 22
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: bob
+      period_s: 1.4
+  - id: e8
+    asset: A-KHI-VUI
+    box: *id007
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.1
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

@@ -1,0 +1,879 @@
+meta:
+  title: Bạch tuộc có 3 trái tim, máu màu xanh
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh biển màu tự nhiên — bạch tuộc hoạt hình màu cam có đốm, mắt to, tám tay cuộn có giác hút, rong biển, đá, bong bóng; đáy cát; biển sâu lạnh có tuyết biển; sơ đồ (thân bạch tuộc với hai mang và hai tim mang, tim lớn bơm máu ra tám tay, tim người bốn ngăn so với ba tim, bạch tuộc phun nước, đường nhịp tim, giọt máu xanh, hồng cầu, hai ống nghiệm) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91; không ảnh thật, không cảnh làm hại động vật; mọi chữ là phần tử chữ thật trên tấm nền xanh đậm; linh vật Khỉ (PNG gốc) phản ứng 3 lần và ở cảnh kết; không mở bằng ảnh bìa tĩnh — khung 0 là bạch tuộc đang bơi với ba trái tim nhấp nháy và chữ móc hiện sẵn (làm luôn ảnh đại diện)
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-BIEN
+  kind: scene
+  description: 'Biển nông nhìn ngang: nước xanh nhạt dần xuống sâu có vệt nắng chéo, đáy cát vàng, hai tảng đá xám, rong biển xanh đung đưa; bạch tuộc hoạt hình màu cam có đốm nâu, mắt
+    to, tám tay cuộn ra ngoài có giác hút vàng nhạt, nhún lên xuống; bong bóng nổi lên'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DAY-BIEN
+  kind: scene
+  description: 'Đáy biển cát: đá và rong trôi sang trái (bạch tuộc đang bò), bạch tuộc cam thân thấp, các tay xoè sát đáy, nhún và lắc nhẹ theo nhịp bò; bong bóng nổi'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BIEN-SAU
+  kind: scene
+  description: 'Biển sâu lạnh: nước xanh thẫm gần đen, đáy đá xám sẫm, tuyết biển (chấm trắng) rơi chậm; bạch tuộc cam bơi lơ lửng nhún chậm'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BA-TIM
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-BIEN: ba trái tim vàng viền xanh đậm trên thân bạch tuộc — một tim lớn ở giữa, hai tim nhỏ hai bên — đập nảy; vòng nét đứt trắng nhấp nháy
+    quanh tim lớn'
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TIM-HOI
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-BIEN: hai tim nhỏ vàng vẫn đập; tim lớn ở giữa chuyển trắng mờ có dấu hỏi xanh đậm, mờ tỏ (tim ngừng?)'
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-TIM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thân bạch tuộc trong suốt viền trắng; hai lá mang trắng dạng lông chim hai bên, rung nhẹ; hai tim mang cam dưới mang đập nảy; chấm trắng
+    (máu thiếu ô xy, gần như không màu) chạy từ dưới qua tim lên mang, chấm xanh dương (máu đã có ô xy) chạy ra khỏi mang vào giữa thân'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-TIM-LON
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): thân bạch tuộc trong suốt có hai mắt, tim lớn vàng ở giữa đập mạnh; tám tay trắng mờ toả xuống cuộn đầu; chấm xanh dương chạy từ thân ra
+    đầu từng tay'
+  colors:
+  - '#0B3D91'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SO-SANH-TIM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700), chia trên–dưới bằng nét đứt: trên là trái tim người màu cam có chữ thập trắng chia bốn ngăn; dưới là ba trái tim vàng (lớn giữa, nhỏ hai
+    bên) đập lệch nhịp; nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHUN-NUOC
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): bạch tuộc cam thân dài, tay khép kéo về sau, vọt lên (nhún mạnh); ba vệt nước trắng nét đứt phun xuống chạy liên tục; bốn mũi tên vàng ép
+    vào thân từ hai bên (áp lực) đẩy qua lại'
+  colors:
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NHIP-TIM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đường nhịp tim trắng: hai nhịp, một đoạn phẳng dài ở giữa (vùng sáng mờ), rồi một nhịp; chấm vàng chạy dọc đường; trái tim vàng phía trên
+    nhún; nhãn ''ngừng'' là chữ thật đặt ngoài hình'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GIOT-DONG
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): giọt máu lớn màu xanh dương viền trắng có vệt bóng, nhún; bong bóng trắng nhấp nháy quanh; ký hiệu ''Cu'' là chữ thật đặt lên giọt'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+- id: A-HONG-CAU
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hồng cầu dạng đĩa lõm màu cam (giữa sẫm hơn) nhún; bốn cặp hạt ô xy trắng lắc quanh; ký hiệu ''Fe'' là chữ thật đặt lên hồng cầu'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-ONG-NGHIEM
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): hai ống nghiệm trên giá vàng: trái đầy máu xanh dương có bong bóng ô xy trắng nổi lên trong lòng ống, phải gần như trong suốt; giá nhún nhẹ;
+    nhãn là chữ thật đặt ngoài hình'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NHIET-KE
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh A-BIEN-SAU: nhiệt kế trắng ở góc phải trên, cột xanh dương thấp (lạnh), nhún nhẹ'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng lớn, trái tim cam ở góc nhấp nháy; chữ '3? 8? 100?' là phần tử chữ thật đặt lên bong bóng
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — tim lớn ngừng đập khi bơi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-DOC-SACH
+  kind: mascot
+  description: Khỉ đọc sách — giải thích chất chứa đồng
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: doc-sach
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận một con số
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: Bạch tuộc có ba trái tim và máu màu xanh
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-BA-TIM
+    box: &id001
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bạch tuộc:
+
+      3 tim, máu xanh'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: lời vào từ 0 s; bạch tuộc nhún, rong lắc, bong bóng nổi, ba tim đập — tất cả hiện sẵn ở khung 0.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Một trái tim ngừng đập khi bơi — vì sao?
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-TIM-HOI
+    box: *id001
+  - id: e2
+    text: 1 tim ngừng khi bơi?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id004
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  notes: 'Cùng cảnh với khung móc: chỉ tim lớn đổi sang trắng mờ có dấu hỏi — vòng tò mò được trả ở S03.'
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Hai tim nhỏ bơm máu qua mang để lấy ô xy
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '2 tim mang:
+
+      lấy ô xy'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-TIM
+    box: &id003
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: mang
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 36.5
+      y: 43.4
+      w: 17
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e5
+    text: tim mang
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 31.0
+      y: 61.0
+      w: 28
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.15
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Tim lớn ở giữa bơm máu đi khắp cơ thể
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tim lớn:
+
+      bơm khắp cơ thể'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TIM-LON
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Tim người bốn ngăn, bạch tuộc chia cho ba tim
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: chia việc cho 3 tim
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-SO-SANH-TIM
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: 'người: 4 ngăn'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 25.0
+      y: 42.3
+      w: 40
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e5
+    text: 'bạch tuộc: 3 tim'
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 21.0
+      y: 64.8
+      w: 48
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Phun nước làm áp lực tăng, máu khó về tim
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'phun nước:
+
+      áp lực tăng'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-PHUN-NUOC
+    box: *id003
+    enter:
+      anim: slide_up
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  sfx:
+  - name: whoosh nhẹ
+    target: e2
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Tim lớn ngừng đập một lúc, nên bạch tuộc thích bò hơn bơi
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAY-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e2
+    text: 'tim ngừng,
+
+      nên thích bò'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    asset: A-NHIP-TIM
+    box:
+      x: 7
+      y: 23
+      w: 50
+      h: 32.81
+    enter:
+      anim: wipe
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 64
+      y: 28
+      w: 20
+      h: 11.25
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Bạch tuộc bò trên đáy cát; đường nhịp tim phẳng một đoạn ở phía trên; Khỉ ngạc nhiên (phản ứng 1) ở 'ngừng đập'.
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Máu xanh là nhờ đồng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-GIOT-DONG
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: back_out
+  - id: e4
+    text: Cu
+    style: title
+    font_px: 120
+    color: '#FFFFFF'
+    box:
+      x: 31
+      y: 45.5
+      w: 28
+      h: 10
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: đồng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Máu người chở ô xy bằng sắt trong hồng cầu nên đỏ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'người: sắt, máu đỏ'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HONG-CAU
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: Fe
+    style: title
+    font_px: 120
+    color: '#FFFFFF'
+    box:
+      x: 31
+      y: 42
+      w: 28
+      h: 10
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Chất chứa đồng: có ô xy thì xanh, thiếu thì gần như không màu'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: chất chứa đồng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-ONG-NGHIEM
+    box:
+      x: 7
+      y: 22
+      w: 62
+      h: 40.69
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+  - id: e4
+    text: có ô xy
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 11.6
+      y: 22.9
+      w: 26
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+  - id: e5
+    text: thiếu ô xy
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 35.4
+      y: 22.9
+      w: 32
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.5
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-DOC-SACH
+    box:
+      x: 66
+      y: 60
+      w: 18
+      h: 10.13
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  notes: Khỉ đọc sách (phản ứng 2) — giải thích.
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Chất đồng chở ô xy tốt trong nước biển lạnh, ít ô xy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BIEN-SAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e3
+    asset: A-NHIET-KE
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e2
+    text: hợp biển lạnh, ít ô xy
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id004
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Bình luận một con số: bạn muốn mấy trái tim?'
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAY-BIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+    loop:
+      anim: shimmer
+  - id: e7
+    text: 'bạn muốn
+
+      mấy trái tim?'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 9
+      y: 25
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: 3? 8? 100?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 12
+      y: 27
+      w: 38
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.25
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 58
+      y: 25
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3); người xem chỉ cần gõ một con số vào bình luận.
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  - id: e5
+    text: Giọng đọc tạo bằng AI
+    style: label
+    font_px: 30
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 96
+      w: 76
+      h: 2.6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: click
+    target: e1
+    event: enter

@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (29/11/2026: ''chỉ hỏi tôi 2 lúc'') và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm. (1) Tách theo câu: 14 câu trong 12 đoạn, mỗi câu 3 lượt tạo trên Mac (vieneu-mac), nhập đủ 42 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết so với kịch bản: 0,90–1,0 ở 11/12 đoạn; S03-04 1,2 — soi đường bao 20 ms thấy đủ 5 âm tiết, chữ ''là'' kéo dài trước dấu hai chấm bị đếm hai đỉnh. (3) voice_manifest không ghi lỗi đoạn. Ghi rõ để chủ dự án nghe lại câu móc và câu nguồn ''Hôm nay trời đẹp quá'' ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Không có từ nước ngoài hay viết tắt (meta.pronunciation trống). Không có số. Dấu hai chấm sau 'nghe đoạn này' và 'chỉ là' đọc thành ngừng (S01-02 lặng 0,30 s; S03-04 kéo dài 'là'); câu hỏi S02-03, S05-01 lặng 0,48–0,52 s sau dấu hỏi.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 12 đoạn. Đỉnh cao nhất −1,5 dBFS, không méo. Đầu đoạn: 10 ms đầu thấp hơn mức đoạn ≥ 34,3 dB: không cắt chữ đầu. Cuối đoạn: 10 ms cuối thấp hơn mức đoạn ≥ 29,9 dB (thấp nhất S03-05 ''quá'' — đuôi nguyên âm tắt dần, đây là câu nguồn của giọng nhiễu nên đuôi êm là tốt). Toàn bài −16,9 LUFS, LRA 5,2 LU (có câu hỏi và câu ngắn xen kẽ).'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh, VieNeu v3 Turbo) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 115,1–130,1 Hz, trung vị 123,3 Hz, độ trải 2,12 nửa cung (S03-01 và S03-04 thấp — câu dẫn hạ giọng; S01-01 cao — câu móc). Tốc độ trung vị 4,58 âm tiết/giây (đã hiệu chỉnh vào hồ sơ kênh). Mọi đoạn chuẩn −16 LUFS.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: ngừng 0,02–0,52 s (S05-01 sau câu hỏi 0,52 s; S02-03 sau ''đúng không?'' 0,48 s; S04-02 giữa hai cụm 0,44 s); câu móc S01-01 một hơi 2,1 s; câu nguồn S03-05 một hơi 1,1 s; lời kêu gọi S05-02 một hơi. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

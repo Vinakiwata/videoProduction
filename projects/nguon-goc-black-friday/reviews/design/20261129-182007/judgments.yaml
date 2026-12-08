@@ -1,0 +1,94 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng hình SVG thật (/tmp/bf/ghep.png) từng khung (25 khung), mỗi khung một điểm nhìn chính:
+
+    - S01-00: câu hỏi ảnh bìa; S01-01: nhãn % đỏ; S01-02: tờ lịch đen dưới mây đen;
+
+    - S02-01/02: cuốn sổ, rồi mực đỏ/đen; S02-03: ô tháng cuối hoá đen + mũi tên; S02-04: dòng thời gian dọc 1961–1981;
+
+    - S03-01: mây sét; S03-02: tờ lịch cũ 24/9/1869; S03-03: đường giá đi lên; S03-04: đường giá đỏ sụp;
+
+    - S04-01: chấm Philadelphia trên bản đồ; S04-02-a: ô thứ Sáu đen cạnh vòng Lễ Tạ ơn; S04-02-b: đoàn xe chạy vào; S04-03: đám đông chật vỉa hè; S04-04: mũ cảnh sát rồi ba biểu tượng; S04-05/06: chữ ''Black Friday'' trên tờ lịch đen;
+
+    - S05-01: băng rôn ''Big Friday'' bị X; S05-02: nơ trên sổ; S05-03: chấm lan khắp bản đồ;
+
+    - S06-01: bong bóng tin đồn; S06-02: dòng thời gian 1865–1960;
+
+    - S07-01: tờ lịch đen với ba nguyên nhân; S07-02: nút ĐĂNG KÝ.
+
+    Phần tử phụ (nhãn, Khỉ, số) vào sau và nhỏ hơn.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và đúng nguồn:
+
+    - ''mực đỏ'' = số viết đỏ trang trái, ''mực đen'' = số viết đen trang phải (SRC2); thanh 11 tháng đỏ, tháng cuối đen + mũi tên lên = ''chuyển sang có lãi''.
+
+    - Dòng thời gian dọc: mốc trên 1961 (tên gọi, Snopes: tới 1961 cảnh sát đã quen dùng), mốc dưới 1981 (chuyện sổ sách sớm nhất, Snopes) — khoảng 20 năm tô sáng.
+
+    - Vụ 1869: tờ lịch cũ + toà nhà giao dịch vẽ chung (không chân dung người thật); chồng vàng + đường giá lên; túi vàng chính phủ đổ ra, giá rơi từ 163 xuống 133 (Britannica: 163,50 → 133 khi Bộ Tài chính bán 4 triệu đô la vàng).
+
+    - Bản đồ Mỹ với chấm ở đúng vị trí Philadelphia (39,95°B, 75,16°T quy đổi trên bản đồ).
+
+    - Lịch tháng 11 (tuần bắt đầu Chủ nhật như lịch Mỹ): vòng vàng ở thứ Năm tuần thứ tư, ô thứ Sáu ngay sau tô đen.
+
+    - Phố trung tâm thập niên 1960: xe kiểu cũ có vây đuôi, đèn giao thông, vỉa hè chật người; bóng bầu dục cho trận Lục quân – Hải quân.
+
+    - Mũ, còi cảnh sát + đồng hồ quay nhanh + ba biểu tượng tắc đường / tai nạn / trộm vặt đúng Britannica.
+
+    - Băng rôn ''Big Friday'' rồi dấu X; dòng thời gian 1865 (Tu chính án 13 bỏ chế độ nô lệ) – 1960 (tên Black Friday).
+
+    Điểm vào theo vị trí âm tiết: nhãn % 0,35 (''Black Friday''); mây đen 0,05, lịch 0,12, Khỉ 0,62 (''Sao một ngày…''); mực đỏ 0,25, mực đen 0,62; ô đen 0,55 (''chuyển sang có lãi''); mốc 1981 0,6; lịch cũ 0,12; giá lên 0,3; giá sụp 0,45 (''Giá sụp''); chấm Philadelphia 0,05; đoàn xe 0,05 khung b; bóng 0,12, đám đông 0,55 (''vỉa hè chật ních''); ba biểu tượng 0,5/0,62/0,76 (''tắc đường, tai nạn và trộm vặt''); Khỉ ngạc nhiên 0,4 (''một ngày tồi tệ''); X 0,76 (''chẳng ai gọi theo''); quả địa cầu 0,62 (''tới nhiều nước khác''); X tin đồn 0,05 (''Điều này cũng sai''); Khỉ thích 0,8.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '11 SFX trong khoảng 108 giây, mỗi cái gắn một hành động và một ý: whoosh nhẹ khung 0 (ảnh bìa); pop khi nhãn % bật; pop nhẹ khi mốc 1981 hiện (lật lại lời giải thích quen thuộc); whoosh nhẹ khi mây sét hiện (tai hoạ); whoosh nhẹ khi giá vàng sụp; whoosh nhẹ khi đoàn xe chạy vào phố; pop khi Khỉ ngạc nhiên ''ngày tồi tệ''; pop nhẹ khi X đóng lên ''Big Friday'' và lên tin đồn; pop khi Khỉ thích lắm; click khi nút ĐĂNG KÝ. DSN-A09 đạt (≤ 5/10 s). Mức SFX dưới giọng, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: minh hoạ phẳng, nét tròn, bóng đổ nhẹ; 2 cảnh thật (phố mua sắm hiện đại, trung tâm thành phố thập niên 1960) bằng scene_colors; khung giải thích nền xanh đậm #0B3D91; icon/sơ đồ dùng bảng nhận diện cộng đen và đỏ mực riêng của video (đã ghi giả định ở brief); mọi chữ trên tấm nền xanh đậm; cửa hàng, túi đồ, biển giảm giá không tên, không logo; người vẽ giản lược không mặt; Khỉ PNG gốc 3 lần + logo màn kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, nhãn hoặc mốc số, ≤ 5 từ mỗi dòng: ''Vì sao gọi là / Thứ Sáu ĐEN?'', ''Black Friday / = Thứ Sáu Đen'', ''Sao lại "đen"?'', ''chuyện sổ sách?'', ''lỗ = đỏ, lãi = đen'', ''từ đỏ sang đen'', ''sớm nhất khoảng 1981'', ''1961: đã có tên'', ''1981: sổ sách'', ''đen = tai hoạ'', ''Thứ Sáu 24/9/1869'', ''gom vàng, đẩy giá'', ''163'', ''133'', ''giá vàng sụp'', ''Philadelphia, / thập niên 1950–1960'', ''ngày sau Lễ Tạ ơn'', ''kẹt cứng, chật ních'', ''tắc đường, tai nạn, / trộm vặt'', ''Black Friday'', ''= ngày tồi tệ'', ''"Big Friday": / thất bại'', ''một câu chuyện / đẹp hơn'', ''lan khắp nước Mỹ, / rồi ra thế giới'', ''lời đồn'', ''1865: / bỏ chế độ nô lệ'', ''1960: / tên Black Friday'', ''cách nhau gần 100 năm'', ''đen vì kẹt xe, / không vì tiền lãi''. Không chép nguyên câu lời đọc, không ký tự ngoài font, không dấu ''~''.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG phẳng (script _src/ve_hinh.py + canh.py, 37 hình) và ghép đúng ô. Chuyển động: mây trôi, dây cờ lay (bob theo lớp); đèn đỏ, tia sét, sao lấp lánh, vòng sóng Philadelphia, chấm ''...'' nhấp nháy (twinkle); kim đồng hồ quay (rotate); mũi tên thanh năm đẩy qua lại; mực sổ sách và dòng thời gian vẽ dần (draw); chồng vàng mọc (grow); đoàn xe, túi đồ trượt vào (slide). Không 3D, không ảnh chụp, không quay thật.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: cửa hàng, túi, biển giảm giá không tên, không logo sàn hay thương hiệu nào; xe kiểu thập niên 1960 chung chung không logo hãng; không chân dung hai nhà đầu cơ hay người thật nào; bản đồ Mỹ tự vẽ từ toạ độ; nút ĐĂNG KÝ tự thiết kế, không logo YouTube; Khỉ là linh vật của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Không khung nào dài quá 5 s mà không đổi (theo ước tính 97,4 s):
+
+    - S02-04-a 6,4 s: sổ ở 0, dòng thời gian 0,28, mốc 1961 0,32, nhãn chính 0,5, mốc 1981 0,6;
+
+    - S07-01-a 5,8 s: lịch 0,02, sổ 0,15, X 0,22, nhãn 0,15, ba biểu tượng 0,42/0,52/0,62, Khỉ 0,8;
+
+    - S05-01-a 5,3 s: băng rôn 0,3, chữ 0,38, X 0,76, đèn đỏ nhấp nháy suốt;
+
+    - S01-02-a 5,1 s: mây 0,05, lịch 0,12, chữ 0,45, Khỉ 0,62; S03-02-a 5,1 s: toà nhà 0, lịch 0,12, ngày 0,35;
+
+    - S04-02 5,5 s chia 2 khung ở 0,5 (lịch tháng → phố có đoàn xe chạy vào); S04-03-a 5,5 s: bóng 0,12, chữ 0,52, đám đông 0,55 lắc lư.
+
+    Các khung khác 0,6–4,9 s.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục:
+
+    - Tờ lịch đen A-LICH-DEN là sợi chỉ xuyên suốt: ảnh bìa → S01-02 → S04-05/06 (tên được đặt) → S07-01 (tóm lại).
+
+    - Cuốn sổ A-SO-SACH ở S02 quay lại ở S05-02 (câu chuyện được kể ra) và S07-01 (bị gạch).
+
+    - Dòng thời gian dọc A-TRUC-DOC dùng chung cho hai lần bác bỏ (S02-04 và S06-02), mốc cũ trên, mốc mới dưới.
+
+    - Bản đồ Mỹ cùng ô ở S04-01 và S05-03 (chấm Philadelphia rồi lan khắp nước).
+
+    - Cảnh phố 1960 giữ nguyên qua S04-02-b → S04-05/06 → S05-01; đoàn xe cùng ô; đường giá lên và sụp chung ô, đỉnh nối liền.
+
+    - Xe chạy trái sang phải; thời gian đi từ trên xuống.'
+  fix: ''

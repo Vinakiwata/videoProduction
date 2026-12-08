@@ -1,0 +1,149 @@
+meta:
+  title: Ngón tay nhăn khi ngâm nước không phải vì ngấm nước 🖐️
+  language: vi
+  target_duration_s: 38
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được vì sao ngón tay nhăn khi ngâm nước (thần kinh ra lệnh co mạch máu dưới đầu ngón, phần thịt xẹp làm da nhăn — không phải da ngấm nước phồng lên), biết bằng chứng (ngón tay đứt dây thần kinh không nhăn, bác sĩ dùng làm phép thử thần kinh) và giả thuyết bám đồ ướt còn đang tranh luận; rồi bình luận số phút mình ngâm thì nhăn và bấm Theo dõi.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: PubMed - Comparison of the finger wrinkling test results to established sensory tests in peripheral nerve injury (1977)
+  url: https://pubmed.ncbi.nlm.nih.gov/907018/
+  accessed: '2026-12-08'
+  note: denervated skin does not wrinkle like normal palmar skin after soaking in water; 24 patients with recent complete peripheral nerve injuries showed no finger wrinkling over the area of the damaged nerve
+- id: SRC2
+  title: Nature News - Wrinkly fingers help us get a grip (2013)
+  url: https://www.nature.com/articles/nature.2013.12175
+  accessed: '2026-12-08'
+  note: 'known since the 1930s that wrinkling does not occur with nerve damage; wrinkles come from blood vessels constricting beneath the skin, not from the outer skin swelling; Kareklas, Nettle, Smulders (Biology Letters): wet marbles picked up faster with wrinkled fingers, no difference for dry objects; compared to tyre treads'
+- id: SRC3
+  title: PLoS ONE - Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects (Haseleu et al. 2014)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3885627/
+  accessed: '2026-12-08'
+  note: 40 participants in the dexterity test; wrinkling did not improve handling of wet objects; authors could not reproduce Kareklas 2013; wrinkling is sympathetic-nerve dependent and used as a bedside test of sympathetic nerve function
+- id: SRC4
+  title: Microvascular Research - Water immersion and EMLA cause similar digit skin wrinkling and vasoconstriction (2003)
+  url: https://pubmed.ncbi.nlm.nih.gov/12826076/
+  accessed: '2026-12-08'
+  note: water immersion wrinkling is accompanied by digit vasoconstriction; vasoconstriction is the main underlying mechanism
+- id: SRC5
+  title: 'Clinical Autonomic Research - Water immersion skin wrinkling: physiology and potential application (2004)'
+  url: https://link.springer.com/doi/10.1007/s10286-004-0172-4
+  accessed: '2026-12-08'
+  note: water immersion skin wrinkling is an indicator of limb sympathetic function; vasomotor firing leads to vasoconstriction
+- id: SRC6
+  title: Popular Science - Why do our fingers wrinkle in water?
+  url: https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/
+  accessed: '2026-12-08'
+  note: '1936 Pickering and Lewis: people with nerve damage had wrinkle-proof fingers regardless of time in water; dipping a hand in warm water became a test for nerve damage'
+scenes:
+- id: S01
+  title: Móc
+  purpose: 'Ngay giây đầu: điều ai cũng thấy nhưng hiểu sai; câu 2 đưa bằng chứng bất ngờ'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Ngón tay nhăn khi tắm không phải vì ngấm nước.
+    visual: 'Khung 0: bạn nhỏ ngồi trong bồn tắm đầy bọt, giơ bàn tay có đầu ngón nhăn, bong bóng bay; chữ móc hiện sẵn; nhãn loạt ''Bí mật cơ thể #1'''
+    on_screen_text: 'ngón tay nhăn: không phải vì ngấm nước'
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC2
+    est_duration_s: 2.2
+  - id: S01-02
+    kind: voice
+    text: Người bị đứt dây thần kinh ngâm cả tiếng, ngón tay vẫn phẳng lì.
+    visual: 'Cận cảnh hai bàn tay: tay thường nhăn, tay có dây thần kinh đứt (nét đứt) vẫn phẳng; Khỉ ngạc nhiên'
+    on_screen_text: 'đứt dây thần kinh: vẫn phẳng'
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 3.0
+- id: S02
+  title: Cơ chế
+  purpose: 'Không phải da phồng: thần kinh ra lệnh co mạch máu, phần thịt xẹp, da nhăn'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Nếu da chỉ ngấm nước rồi phồng lên, thì ngón tay nào cũng phải nhăn.
+    visual: Đầu ngón tay phồng lên như bọt biển rồi gạch chéo (sai)
+    on_screen_text: da phồng? sai
+    source_ids:
+    - SRC2
+    est_duration_s: 3.2
+  - id: S02-02
+    kind: voice
+    text: Thật ra, khi ngâm nước, thần kinh ra lệnh cho mạch máu dưới đầu ngón tay co lại.
+    visual: 'Mặt cắt đầu ngón tay: tia lệnh vàng chạy dọc dây thần kinh, mạch máu thu nhỏ'
+    on_screen_text: 'thần kinh: co mạch máu'
+    source_ids:
+    - SRC4
+    - SRC2
+    est_duration_s: 3.9
+  - id: S02-03
+    kind: voice
+    text: Phần thịt bên dưới xẹp xuống, lớp da phía trên nhăn lại.
+    visual: Phần thịt xẹp, lớp da gợn thành nếp
+    on_screen_text: thịt xẹp, da nhăn
+    source_ids:
+    - SRC4
+    est_duration_s: 2.6
+- id: S03
+  title: Bằng chứng và câu hỏi còn mở
+  purpose: Bác sĩ dùng ngâm tay để thử thần kinh; giả thuyết bám đồ ướt còn tranh luận
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Vì vậy bác sĩ từng dùng cách ngâm tay để kiểm tra dây thần kinh.
+    visual: Bàn tay ngâm trong chậu nước ấm, kính lúp soi đầu ngón; Khỉ đọc sách
+    on_screen_text: phép thử của bác sĩ
+    source_ids:
+    - SRC5
+    - SRC6
+    - SRC3
+    est_duration_s: 3.2
+  - id: S03-02
+    kind: voice
+    text: Một thí nghiệm cho thấy ngón tay nhăn nhặt bi ướt nhanh hơn, như gai lốp xe bám đường mưa.
+    visual: Bàn tay nhăn nhặt viên bi ướt; bên cạnh lốp xe có gai rẽ nước
+    on_screen_text: nhặt đồ ướt nhanh hơn?
+    source_ids:
+    - SRC2
+    est_duration_s: 4.3
+  - id: S03-03
+    kind: voice
+    text: Dù vậy, có nghiên cứu khác chưa thấy khác biệt.
+    visual: Dấu hỏi lớn giữa hai kết quả
+    on_screen_text: còn đang tranh luận
+    source_ids:
+    - SRC3
+    est_duration_s: 2.2
+- id: S04
+  title: Kết
+  purpose: Lời mời bình luận dễ, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Bạn ngâm bao lâu thì ngón tay bắt đầu nhăn? Bình luận số phút cho Khỉ nhé!
+    visual: Bong bóng bình luận '? phút', Khỉ vui, bạn nhỏ trong bồn
+    on_screen_text: ngâm mấy phút thì nhăn?
+    sfx:
+    - pop
+    est_duration_s: 3.7
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: một đám mây nặng bằng một trăm con voi.'
+    visual: Đám mây trắng lớn, bóng 100 con voi nhỏ xếp dưới
+    on_screen_text: 'tập sau: mây nặng 100 con voi'
+    est_duration_s: 2.4
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.2

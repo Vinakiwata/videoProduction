@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe (chỉ hỏi ở 3 lúc) và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo và ghi rõ cách kiểm. (1) 12 câu trong 11 đoạn, mỗi câu 3 lượt tạo trên Mac (vieneu-mac), nhập đủ 36 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết so với kịch bản: tỉ lệ 0,90–1,08 cho 10 đoạn; S02-02 0,72 (13/18) nhưng thời lượng 4,10 s ở 4,39 âm tiết/giây đúng nhịp đọc trọn 18 âm tiết (đọc liền, đỉnh nhập nhau) — không thiếu chữ. (3) Mép đầu/cuối ≥ 30 dB dưới mức đoạn.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Không có từ nước ngoài hay viết tắt (meta.pronunciation trống). Số đọc bằng chữ ('một trăm con voi'). Câu hỏi S04-01 có ngừng 0,54 s sau dấu hỏi; dấu phẩy S02-02 ngừng 0,32 s.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: Đo cả 11 đoạn. Đỉnh cao nhất −1,5 dBFS, không méo. 10 ms đầu thấp hơn mức đoạn ≥ 39,1 dB; 10 ms cuối thấp hơn ≥ 30,6 dB (thấp nhất S01-02 'lì' tắt dần) — không cắt chữ, không tạp âm hai đầu.
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 120,3–130,6 Hz, trung vị 124,0 Hz, độ trải 1,42 nửa cung. Tốc độ trung vị 4,69 âm tiết/giây (đã hiệu chỉnh vào hồ sơ kênh). Mọi đoạn tempo 1,0.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: ngừng 0,0–0,54 s; câu móc S01-01 một hơi 1,9 s; lời kêu gọi S04-03 một hơi 2,9 s. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: pass
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
+  fix: ''

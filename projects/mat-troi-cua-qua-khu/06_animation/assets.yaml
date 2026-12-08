@@ -1,0 +1,664 @@
+assets:
+- id: A-ANH-BIA
+  file: assets/A-ANH-BIA.svg
+  kind: scene
+  description: 'Tranh ảnh bìa toàn khung: đồi cỏ lúc chiều muộn, Mặt Trời lớn màu cam vàng phía sau bên phải có đồng hồ nhỏ chỉ 8:20 bên cạnh; bạn nhỏ hoạt hình (tóc hai búi, áo cam) ngồi trên đồi, tay
+    che trán nhìn xa; dải trên có chữ vẽ trong hình bằng Be Vietnam Pro 800: ''BẠN CHƯA TỪNG THẤY'' trắng, ''MẶT TRỜI'' vàng, ''CỦA HIỆN TẠI'' trắng'
+  layers:
+  - picture
+  - title
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DOI-CHIEU
+  file: assets/A-DOI-CHIEU.svg
+  kind: scene
+  description: 'Đồi cỏ buổi chiều nhìn ngang khung dọc: trời xanh nhạt, Mặt Trời vàng cam phía trên bên phải có quầng sáng (lớp nhấp nháy), mây trắng trôi (lớp dập dềnh ngang), một cây xanh bên trái; bạn
+    nhỏ hoạt hình (áo cam, tóc hai búi, mắt có đốm sáng, má hồng) ngồi xếp bằng trên đỉnh đồi; vài tia nắng vàng chiếu xuống tay bạn nhỏ (lớp tia nắng nhấp nháy)'
+  layers:
+  - sky
+  - glow
+  - sun
+  - clouds
+  - land
+  - rays
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.6
+  - layer: clouds
+    recipe: bob
+    amp: 3
+    ax: 22
+    period_s: 5.0
+  - layer: rays
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+- id: A-VU-TRU
+  file: assets/A-VU-TRU.svg
+  kind: scene
+  description: 'Vũ trụ khung dọc: nền xanh đen đậm có sao trắng nhỏ (lớp sao nhấp nháy); Mặt Trời lớn cam vàng ở trên bên phải, một phần ra ngoài mép (quầng sáng nhấp nháy); Trái Đất nhỏ xanh dương có lục
+    địa xanh lá và mây trắng ở dưới bên trái'
+  layers:
+  - space
+  - stars
+  - glow
+  - sun
+  - earth
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stars
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.4
+  - layer: glow
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.8
+- id: A-VU-TRU-TAT
+  file: assets/A-VU-TRU-TAT.svg
+  kind: scene
+  description: 'Như A-VU-TRU nhưng Mặt Trời đã biến mất: chỉ còn vòng tròn nét đứt trắng mờ ở chỗ cũ; Trái Đất vẫn ở dưới bên trái; sao nhấp nháy'
+  layers:
+  - space
+  - stars
+  - ghost
+  - earth
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stars
+    recipe: twinkle
+    lo: 0.45
+    hi: 1
+    period_s: 1.4
+  - layer: ghost
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+- id: A-BAN-TAY
+  file: assets/A-BAN-TAY.svg
+  kind: scene
+  description: Cận cảnh bàn tay mở ngửa nhìn từ trên, nền áo cam và bàn gỗ; móng tay ngón trỏ được khoanh vàng; mưa chấm trắng nhỏ từ trên xuyên thẳng qua bàn tay xuống dưới (lớp chấm rơi liên tục)
+  layers:
+  - table
+  - hand
+  - ring
+  - rain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rain
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.45
+    r: 3.5
+    fade: 0.3
+    opacity: 0.9
+    stagger: 0.37
+  - layer: ring
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUI-THI-NGHIEM
+  file: assets/A-NUI-THI-NGHIEM.svg
+  kind: scene
+  description: Mặt cắt ngọn núi đá xám xanh trên trời xanh, Mặt Trời nhỏ góc trái trên; sâu bên dưới đáy núi là đường hầm và một quả cầu dò lớn màu bạc trong phòng thí nghiệm; các đường chấm trắng mảnh
+    (hạt ma) từ Mặt Trời đi thẳng xuyên qua núi vào quả cầu (lớp chấm chạy dọc đường); quả cầu lóe sáng vàng (lớp nhấp nháy)
+  layers:
+  - sky
+  - sun
+  - mount
+  - flash
+  - ghosts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ghosts
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.5
+    r: 4
+    fade: 0.4
+    stagger: 0.25
+  - layer: flash
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.7
+- id: A-HOANG-HON
+  file: assets/A-HOANG-HON.svg
+  kind: scene
+  description: 'Hoàng hôn trên biển nhìn từ đồi: trời cam vàng chuyển xanh tím, Mặt Trời tròn cam vừa chạm đường chân trời mặt biển (quầng sáng nhấp nháy), dải nắng lấp lánh trên mặt nước (lớp nhấp nháy);
+    bạn nhỏ ngồi trên đồi cỏ phía trước, quay lưng nhìn ra biển'
+  layers:
+  - sky
+  - glow
+  - sun
+  - sea
+  - glitter
+  - land
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.8
+  - layer: glitter
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.9
+- id: A-TROI-DEM
+  file: assets/A-TROI-DEM.svg
+  kind: scene
+  description: 'Trời đêm trên đồi: nền xanh đen có nhiều sao (lớp sao nhấp nháy), Mặt Trăng tròn vàng nhạt phía trên bên phải; bạn nhỏ hoạt hình ngồi trên đồi giơ tay chỉ lên trời, mặt tươi cười (lớp tay
+    dập dềnh)'
+  layers:
+  - sky
+  - stars
+  - moon
+  - land
+  - kid
+  - arm
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stars
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.3
+  - layer: arm
+    recipe: bob
+    amp: 5
+    ax: 3
+    period_s: 1.2
+- id: A-DONG-HO
+  file: assets/A-DONG-HO.svg
+  kind: icon
+  description: Đồng hồ tròn mặt trắng viền xanh đậm, kim vàng quay ngược chiều (lớp kim xoay), mũi tên cam vòng ngược chiều quanh mặt đồng hồ
+  layers:
+  - face
+  - hand
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: rotate
+    center:
+    - 150
+    - 150
+    period_s: -1.6
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+- id: A-CHUOI-SANG
+  file: assets/A-CHUOI-SANG.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh vũ trụ (viewBox 540×960): chuỗi chấm sáng vàng chạy dọc đường chéo từ mép Mặt Trời xuống Trái Đất (đường ẩn data-flow, chuyển động along)'
+  layers:
+  - trail
+  - light
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: light
+    recipe: along
+    path: flow
+    spacing: 44
+    period_s: 0.55
+    r: 7
+    color: '#FFC907'
+    fade: 0.4
+- id: A-CHUOI-NEUTRINO
+  file: assets/A-CHUOI-NEUTRINO.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh vũ trụ: chấm trắng nhỏ (hạt ma) chạy nhanh dọc nhiều đường thẳng song song từ Mặt Trời xuống Trái Đất'
+  layers:
+  - trail
+  - ghosts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ghosts
+    recipe: along
+    path: flow
+    spacing: 34
+    period_s: 0.3
+    r: 4
+    fade: 0.4
+    stagger: 0.3
+- id: A-QUY-DAO
+  file: assets/A-QUY-DAO.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh vũ trụ: cung quỹ đạo nét đứt trắng đi qua Trái Đất quanh chỗ Mặt Trời cũ, mũi tên vàng nhỏ chạy dọc cung'
+  layers:
+  - orbit
+  - mover
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mover
+    recipe: along
+    path: flow
+    count: 3
+    period_s: 2.4
+    r: 9
+    color: '#FFC907'
+    fade: 0.2
+- id: A-SONG-HAP-DAN
+  file: assets/A-SONG-HAP-DAN.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh vũ trụ: các vòng tròn đồng tâm trắng mờ lan ra từ tâm Mặt Trời về phía Trái Đất (lớp vòng nhấp nháy theo nhịp)'
+  layers:
+  - rings
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: waves
+    recipe: along
+    path: flow
+    spacing: 80
+    period_s: 0.6
+    shape: ripple
+    size: 22
+    width: 4
+    fade: 0.4
+    opacity: 0.8
+- id: A-HAI-TIN-HIEU
+  file: assets/A-HAI-TIN-HIEU.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): vụ va chạm hai sao nhỏ ở trên cùng phát ra hai tín hiệu đi xuống song song — gợn sóng trắng (sóng hấp dẫn) và tia vàng (ánh sáng); dưới đáy là vạch đích, hai
+    tín hiệu chạm đích gần như cùng lúc; nhãn chữ thật đặt ngoài hình'
+  layers:
+  - merge
+  - tracks
+  - gw
+  - light
+  - burst
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gw
+    recipe: along
+    path: flow
+    count: 3
+    period_s: 1.6
+    shape: ripple
+    size: 24
+    width: 6
+    fade: 0.2
+  - layer: light
+    recipe: along
+    path: flow
+    count: 3
+    period_s: 1.6
+    r: 10
+    color: '#FFC907'
+    fade: 0.2
+  - layer: burst
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-LOI-MAT-TROI
+  file: assets/A-LOI-MAT-TROI.svg
+  kind: diagram
+  description: 'Mặt cắt Mặt Trời (viewBox 600×600): lõi vàng sáng ở giữa (lớp lõi nhấp nháy), lớp giữa cam đậm, lớp ngoài cam nhạt hơn có vân xoáy, viền ngoài sáng'
+  layers:
+  - body
+  - core
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: core
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 0.9
+- id: A-ZIC-ZAC
+  file: assets/A-ZIC-ZAC.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô mặt cắt Mặt Trời (viewBox 600×600): đường zíc zắc trắng lòng vòng từ lõi ra gần mép, một chấm vàng chạy chậm dọc đường (along)'
+  layers:
+  - path
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dot
+    recipe: along
+    path: flow
+    count: 1
+    period_s: 7.0
+    r: 9
+    color: '#FFC907'
+    fade: 0.02
+- id: A-TIA-NEUTRINO
+  file: assets/A-TIA-NEUTRINO.svg
+  kind: diagram
+  description: 'Lớp phủ trùng ô mặt cắt Mặt Trời: sáu đường thẳng nét mảnh trắng tỏa ra từ lõi tới mép và ra ngoài, chấm trắng chạy nhanh dọc từng đường'
+  layers:
+  - lines
+  - ghosts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ghosts
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.3
+    r: 6
+    fade: 0.3
+- id: A-HAT-MA
+  file: assets/A-HAT-MA.svg
+  kind: icon
+  description: 'Hạt ma dễ thương: chấm tròn trắng mờ có đuôi gợn như con ma nhỏ, hai mắt xanh đậm, vệt chuyển động vàng phía sau'
+  layers:
+  - trail
+  - ghost
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: trail
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+- id: A-DAU-HOI
+  file: assets/A-DAU-HOI.svg
+  kind: icon
+  description: Dấu hỏi lớn vàng viền trắng
+  layers:
+  - mark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-DAM-DONG
+  file: assets/A-DAM-DONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đám đông dày đặc người tí hon nhìn từ trên (đầu tròn trắng), một chấm vàng có khăn bịt mắt chen lòng vòng từ giữa ra cửa ở mép dưới (đường zíc zắc vàng, along)'
+  layers:
+  - crowd
+  - path
+  - walker
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: walker
+    recipe: along
+    path: flow
+    count: 1
+    period_s: 4.0
+    r: 13
+    color: '#FFC907'
+    fade: 0.02
+  - layer: crowd
+    recipe: bob
+    amp: 2
+    ax: 2
+    period_s: 0.9
+- id: A-THANG-VS-VONG
+  file: assets/A-THANG-VS-VONG.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700) hai tầng: tầng trên mũi tên vàng thẳng từ lõi ra mép (đi thẳng); tầng dưới đường rối lòng vòng trắng dày đặc từ lõi ra mép (đi lòng vòng), chấm vàng chạy chậm'
+  layers:
+  - top
+  - bottom
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dot
+    recipe: along
+    path: flow
+    count: 1
+    period_s: 8.0
+    r: 8
+    color: '#FFC907'
+    fade: 0.02
+- id: A-TRUC-THOI-GIAN
+  file: assets/A-TRUC-THOI-GIAN.svg
+  kind: diagram
+  description: 'Trục thời gian dọc cao (viewBox 600×700): đỉnh là Mặt Trời nhỏ (năng lượng lên đường), thân trục trắng dài, gần đáy có mốc cam (chữ viết), đáy là mốc vàng (hôm nay); một chấm vàng trượt
+    xuống dọc trục'
+  layers:
+  - axis
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dot
+    recipe: along
+    path: flow
+    count: 1
+    period_s: 3.0
+    r: 12
+    color: '#FFC907'
+    fade: 0.05
+- id: A-COT-NANG-LUONG
+  file: assets/A-COT-NANG-LUONG.svg
+  kind: diagram
+  description: 'Biểu đồ hai cột bằng nhau (viewBox 600×480): cột cam (100.000 năm trước, đo bằng ánh sáng) và cột vàng (hôm nay, đo bằng neutrino), đường ngang nét đứt trắng nối hai đỉnh, dấu bằng lớn ở
+    giữa'
+  layers:
+  - bars
+  - equal
+  - icons
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: equal
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.0
+  - layer: icons
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-MT-THAT
+  file: assets/A-MT-THAT.svg
+  kind: diagram
+  description: 'Lớp phủ trùng toạ độ cảnh hoàng hôn: vòng tròn nét đứt trắng (Mặt Trời thật) nằm hẳn dưới đường chân trời, ngay dưới Mặt Trời nhìn thấy; mũi tên vàng từ vòng nét đứt chỉ lên hình nhìn thấy'
+  layers:
+  - real
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-KHUC-XA
+  file: assets/A-KHUC-XA.svg
+  kind: diagram
+  description: 'Sơ đồ cao (viewBox 600×700): đường cong Trái Đất ở đáy có mắt người quan sát; lớp không khí xanh dương nhạt ôm quanh; Mặt Trời thật cam nét đứt ở dưới chân trời, tia vàng từ nó cong lên
+    khi vào không khí tới mắt; hình Mặt Trời nhìn thấy vàng mờ ở cao hơn; chấm vàng chạy dọc tia (along)'
+  layers:
+  - air
+  - ground
+  - real
+  - apparent
+  - ray
+  - raydot
+  - eye
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: raydot
+    recipe: along
+    path: flow
+    count: 4
+    period_s: 1.2
+    r: 13
+    color: '#FFC907'
+    fade: 0.2
+  - layer: real
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+  - layer: apparent
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.6
+  - layer: air
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 2.0
+- id: A-MAT-GACH
+  file: assets/A-MAT-GACH.svg
+  kind: icon
+  description: Con mắt trắng có gạch chéo cam, viền xanh đậm — biển cấm nhìn thẳng
+  layers:
+  - eye
+  - slash
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: slash
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 0.8
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng lớn có ba chấm và trái tim cam nhỏ ở góc
+  layers:
+  - bubble
+  - dots
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn lớn màu vàng, chữ "THEO DÕI" màu tối đậm ở giữa, tự thiết kế — không dùng logo nền tảng nào
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAC-MAC
+  file: assets/A-KHI-THAC-MAC.png
+  kind: mascot
+  description: Khỉ chống cằm thắc mắc — ảnh bìa
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ôm má ngạc nhiên — hơi ấm cũ hàng chục nghìn năm
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THICH-LAM
+  file: assets/A-KHI-THICH-LAM.png
+  kind: mascot
+  description: Khỉ giơ ngón cái — lõi Mặt Trời vẫn sáng như 100.000 năm trước
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'thich-lam' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ reo vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — góc ảnh bìa và cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,08 s (lời vào ngay, không bìa tĩnh) và lời cuối ở 39,23 s, đuôi im tới 40,3 s. Video -c:v copy dài bằng tiếng (MIX-A03: 40,3 s, 1209 khung). 8 SFX đặt đúng khung (MIX-A05): whoosh 0,00 / pop 4,17 / giọng nhiễu 5,13 / 8,70 / 16,00 / pop 18,50 / 33,90 / click 37,10 s, trùng cue hình đã kiểm ở cổng timeline và trình chiếu.'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Âm khác ngoài giọng: 5 tiếng động ngắn và 3 lần giọng nhiễu (phần tương tác). Đuôi cuối: giọng im, SFX im. Bản mix −13,9 LUFS, LRA 3,1 LU, đỉnh −1,4 dBFS (MIX-A02 đạt); SFX to nhất thấp hơn giọng 3,4 LU (MIX-A08 đạt sau khi hạ giọng nhiễu từ +4 xuống +2 dB trong sfx.yaml — lần dựng đầu chỉ thấp hơn 1,4 LU).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Giọng nhiễu (phần tương tác) đo trên stem: cả ba lượt giống nhau từng mẫu (sai khác tối đa 0,0 — ''âm thanh y nguyên'' là thật); dài 1,08 s như câu nguồn S03-05; đường bao 20 ms tương quan 0,89 với câu nguồn (còn nhịp 5 âm tiết); độ tuần hoàn (cao độ) giảm từ 0,70 xuống 0,07 (mất cao độ, mất thanh điệu); năng lượng dải 1–8 kHz tương đối cao hơn câu gốc (âm xì như ồn). Mức trung bình −23,0 LUFS so với giọng −17,0; nằm trong đoạn im nên không trùng lời và không phụ đề. Tiếng động khác (SFX / giọng, dBFS, cửa sổ 0,4 s): whoosh 0,00 −34,1/−18,3; pop 4,17 −34,8/−19,7 (Khỉ thắc mắc); pop 18,50 −34,8/−12,6 (Khỉ ngạc nhiên); pop 33,90 −34,8/−12,0 (Khỉ vui); click 37,10 −46,6/−16,4 — thấp hơn lời 14–30 dB, không đè từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,08 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Não'' (mép đầu đoạn thấp hơn mức đoạn 43,5 dB). 2 giây cuối: lời kêu gọi kết thúc ở 39,23 s; đuôi 1,07 s cuối im, fade ra 250 ms rơi trọn vào phần im, không cụt chữ ''nhé''.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 12 cue phụ đề được 140 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (140 từ). Không cue nào trong ba đoạn im (5,13–6,73 / 8,70–10,30 / 16,00–17,60 s) nên phụ đề không lộ đáp án lúc nghe. Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (timeline --breath 0.4).'
+  fix: ''

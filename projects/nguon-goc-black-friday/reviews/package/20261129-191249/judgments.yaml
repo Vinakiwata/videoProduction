@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920, 164 KB, giống khung 0 của master (PKG-A05). Thu về 108×192 rồi phóng lên xem (/tmp/bf/thumb_s.png): câu ''Vì sao gọi là / Thứ Sáu ĐEN?'' hai dòng vàng trên tấm nền xanh đậm vẫn đọc được; tờ lịch đen nổi rõ giữa phố sáng màu, Khỉ thắc mắc nhận ra được. Video trả lời đúng câu hỏi trên ảnh bìa, không câu view.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề YouTube ''Vì sao gọi là “Thứ Sáu ĐEN”? Sự thật về Black Friday ít ai biết'' dài 63 ký tự (≤ 70). Mở đầu trùng câu hỏi ảnh bìa, có từ khoá người ta gõ (''Black Friday'', ''Thứ Sáu Đen''); vế ''sự thật ít ai biết'' được video giao đủ (nguồn gốc cảnh sát Philadelphia, chuyện sổ sách ra đời sau, 2 lời đồn bị bác) — thu hút theo lời dặn của chủ dự án mà không hứa điều video không có. Chú thích TikTok móc bằng nghịch lý ''ngày vui mà tên là Thứ Sáu ĐEN'' và ''không phải vì tiền lãi'' (trả lời ở 23–30 s và 103–109 s); Reels nhắc ''những người cảnh sát giao thông'' (trả lời ở 50–77 s; Philadelphia Bulletin nhắc đội cảnh sát giao thông). Không ghi ''xem hết''. Hashtag YouTube 4, TikTok 4, Reels 3 (≤ 5), trúng chủ đề (#blackfriday, #lichsu) và kênh (#khikhampha); YouTube có #shorts.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem. Mô tả mở bằng đúng câu hỏi của video, rồi tóm tắt đúng thứ tự 5 ý: mực đỏ/đen và mốc 1981 → ''đen'' = tai hoạ, 24/9/1869 → cảnh sát Philadelphia, ngày sau Lễ Tạ ơn → ''Big Friday'' thất bại, lan khắp nước Mỹ rồi ra thế giới → lời đồn nô lệ sai. Kết bằng đúng lời kêu gọi trong video. Số liệu khớp lời đọc; không câu lặp, không sai chính tả. Đủ 10 nguồn kèm link (PKG-A06). Tên rút gọn ở TikTok/Reels không trùng nhau, có ''Britannica'' và ''Britannica (video)'' là hai trang khác nhau của cùng nhà xuất bản (chấp nhận được). Có ghi công font và ''tiếng động, hình minh hoạ tự tạo''. Không nêu tên cửa hàng, sàn hay chương trình giảm giá nào.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Cả 3 file chữ có dòng ''Giọng đọc tạo bằng AI (VieNeu-TTS).'' (PKG-A04), đúng sự thật: voice_manifest engine vieneu-mac. metadata ai_disclosure: true. UPLOAD.md hướng dẫn bật ''AI use / Nội dung thay đổi hoặc tổng hợp'' (YouTube), ''Nội dung do AI tạo'' (TikTok), ''AI info'' (Instagram), kèm căn cứ Luật 134/2025/QH15. Trên hình có thêm nhãn ở màn kết (FIN-C05).'
+  fix: ''
+PKG-C05:
+  verdict: na
+  fix: ''
+  evidence: 'brief.is_advertising = false: video giải thích lịch sử tên gọi, không giới thiệu sản phẩm, cửa hàng, sàn hay nhà tài trợ; cửa hàng, túi, biển giảm giá vẽ chung chung không tên; chữ đăng không kêu gọi mua sắm. metadata paid_promotion: false, UPLOAD.md ghi ''Quảng cáo trả phí: Không''.'
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false, lý do theo brief: khán giả là học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Nội dung lịch sử – ngôn ngữ, có nhắc thị trường vàng và chế độ nô lệ (trung tính), phù hợp quyết định này.'
+  fix: ''
