@@ -1,0 +1,141 @@
+meta:
+  title: Thìa sắt và đũa gỗ lạnh như nhau 🥄
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được vì sao thìa sắt cảm thấy lạnh hơn đũa gỗ dù cùng nhiệt độ phòng (da không đo nhiệt độ đồ vật mà cảm nhận chính nó mất nhiệt nhanh hay chậm; sắt dẫn nhiệt nhanh kéo hơi ấm đi, gỗ dẫn nhiệt kém), biết điều ngược lại khi đồ vật nóng hơn tay; rồi tự thử cầm thìa và đũa, bình luận và bấm Theo dõi.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: HyperPhysics (Georgia State University) - Steel and Wood at Zero Celsius
+  url: https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html
+  accessed: '2026-12-08'
+  note: touch is not a reliable thermometer; at the same temperature steel feels colder than wood because its thermal conductivity is much higher and it conducts energy away from your finger faster; at 100 C steel feels hotter than wood
+- id: SRC2
+  title: University of Illinois Physics Van - Cold Metal
+  url: https://van.physics.illinois.edu/ask/listing/1829
+  accessed: '2026-12-08'
+  note: metal feels colder than wood at room temperature because it conducts heat much better; your hand is hotter than room temperature so both conduct heat away, metal faster; if hotter than your hand, metal feels hotter
+- id: SRC3
+  title: University of Illinois Physics Van - Why do metals feel cold or hot to the touch?
+  url: https://van.physics.illinois.edu/ask/listing/44029
+  accessed: '2026-12-08'
+  note: your skin cannot detect the temperature of other objects, it only senses its own temperature; touching colder metal your fingers rapidly lose heat; wood and plastic are thermal insulators
+- id: SRC4
+  title: WoodTouch (arXiv 1307.0951) - cold metal and warm wood may be the same temperature
+  url: https://arxiv.org/abs/1307.0951
+  accessed: '2026-12-08'
+  note: temperature-sensitive nerve endings report cold when skin cools; wood and metal at room temperature carry heat away from the hand at different rates; wood is an insulator
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định trái với cảm giác của chính người xem; câu 2 đẩy mâu thuẫn
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Thìa sắt và đũa gỗ lạnh như nhau.
+    visual: 'Khung 0: bạn nhỏ ngồi sau bàn ăn, thìa sắt và đôi đũa gỗ trên bàn, bạn nhỏ rùng mình; chữ móc hiện sẵn; nhãn loạt ''Não bạn đang lừa bạn #2'''
+    on_screen_text: thìa và đũa lạnh như nhau
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 1.7
+  - id: S01-02
+    kind: voice
+    text: Vậy mà tay bạn cứ khẳng định thìa lạnh hơn hẳn.
+    visual: Cận hai bàn tay đặt lên thìa và đũa; quanh thìa có vạch lạnh xanh; Khỉ ngạc nhiên
+    on_screen_text: 'tay bạn: thìa lạnh hơn!'
+    sfx:
+    - pop
+    source_ids:
+    - SRC2
+    est_duration_s: 2.4
+- id: S02
+  title: Da không phải nhiệt kế
+  purpose: Cùng nhiệt độ phòng; da chỉ cảm nhận chính nó mất nhiệt; tay ấm hơn nên hơi ấm chảy sang
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Để trong cùng một phòng, cả hai đều bằng nhiệt độ phòng.
+    visual: Hai nhiệt kế cắm cạnh thìa và đũa, vạch bằng nhau
+    on_screen_text: cùng nhiệt độ phòng
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 2.6
+  - id: S02-02
+    kind: voice
+    text: Bí mật là da bạn không đo nhiệt độ đồ vật, nó chỉ biết chính nó đang mất nhiệt nhanh hay chậm.
+    visual: 'Đầu ngón tay: chấm hơi ấm cam rời khỏi da'
+    on_screen_text: da chỉ biết mất nhiệt nhanh hay chậm
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 4.7
+  - id: S02-03
+    kind: voice
+    text: Tay bạn ấm hơn cả thìa lẫn đũa, nên hơi ấm luôn chảy từ tay sang.
+    visual: Hai bàn tay trên thìa và đũa, mũi tên hơi ấm cam chảy từ tay xuống đồ vật
+    on_screen_text: 'hơi ấm: tay sang đồ vật'
+    source_ids:
+    - SRC2
+    est_duration_s: 3.4
+- id: S03
+  title: Sắt nhanh, gỗ chậm
+  purpose: Sắt dẫn nhiệt nhanh nên da nguội đi; gỗ dẫn kém; đồ nóng thì ngược lại
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Sắt dẫn nhiệt rất nhanh, kéo hơi ấm khỏi ngón tay ồ ạt, da nguội đi, não báo: lạnh!'
+    visual: 'Ngón tay trên thìa: rất nhiều chấm hơi ấm chạy nhanh vào thìa, da chuyển xanh lạnh'
+    on_screen_text: 'sắt: kéo hơi ấm thật nhanh'
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.1
+  - id: S03-02
+    kind: voice
+    text: Gỗ dẫn nhiệt kém hơn rất nhiều, hơi ấm ở yên trên da, nên đũa thấy bình thường.
+    visual: 'Ngón tay trên đũa: chấm hơi ấm đi rất chậm, da vẫn ấm'
+    on_screen_text: 'gỗ: hơi ấm ở yên'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.9
+  - id: S03-03
+    kind: voice
+    text: Ngược lại, khi phơi ngoài nắng gắt, thìa sắt lại nóng hơn đũa nhiều.
+    visual: Thìa và đũa ngoài nắng gắt; thìa có sóng nóng; Khỉ đọc sách
+    on_screen_text: 'nắng gắt: thìa nóng hơn'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.0
+- id: S04
+  title: Kết
+  purpose: Phép thử tự làm an toàn, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Thử cầm thìa và đũa cùng lúc xem, tay bạn có bị lừa không? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ bên bàn ăn; bong bóng bình luận 'bị lừa?', Khỉ vui
+    on_screen_text: tay bạn có bị lừa?
+    sfx:
+    - pop
+    est_duration_s: 4.1
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: vì sao bạn không thể tự cù lét chính mình.'
+    visual: Chiếc lông vũ và dấu hỏi
+    on_screen_text: 'tập sau: tự cù lét?'
+    est_duration_s: 2.6
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.2
