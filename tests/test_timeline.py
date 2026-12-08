@@ -411,3 +411,21 @@ def test_split_lines_mirror_phrases():
 def test_split_lines_bike_phrases():
     s = " | ".join(tl.split_lines("đạp xe bốn tiếng sau khi học lại giúp nhớ bài lâu hơn là đạp ngay sau đó.", 42))
     assert "nhớ | bài" not in s, s
+
+
+def test_split_lines_ret_ha_noi_phrases():
+    """Lỗi thấy ở video rét Hà Nội: 'thật / sự', 'bằng / chứng', 'cách / nhiệt', 'khả / năng', 'sợi / vải', 'túi / không khí', 'tủ / quần áo'."""
+    cases = ["Nhưng khoan, Khỉ phải kiểm tra xem trong không khí thật sự có bao nhiêu nước.",
+             "Vậy là nghi phạm số một có bằng chứng ngoại phạm, ít nhất là theo kiểu chúng ta vẫn nghĩ.",
+             "Không khí đứng yên là chất cách nhiệt rất tốt, giống lớp lông xù của chim sẻ mùa đông.",
+             "Thế là chiếc áo mất dần khả năng cách nhiệt.",
+             "Khi trời mưa phùn và độ ẩm gần bão hòa, hơi nước có thể đọng lại trên sợi vải và trên da.",
+             "Bí mật của nó là giữ lại những túi không khí nhỏ xíu giữa các sợi vải.",
+             "Thủ phạm thật sự đang trốn ngay trong tủ quần áo và trong căn nhà của bạn.",
+             "Còn ở miền Bắc, phần lớn nhà cửa được thiết kế để chống nóng cho mùa hè dài.",
+             "Thủ phạm cuối cùng là chính cơ thể chúng ta.",
+             "Trong nhà, bịt khe cửa, trải thảm lên sàn gạch, và giữ ấm một phòng nhỏ thay vì cả căn nhà."]
+    for t in cases:
+        j = " | ".join(tl.split_lines(t, 42))
+        for bad in ("thật | sự", "bằng | chứng", "cách | nhiệt", "khả | năng", "sợi | vải", "túi | không", "tủ | quần", "quần | áo", "chống | nóng", "cơ | thể", "thay | vì"):
+            assert bad not in j, j
