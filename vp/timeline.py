@@ -31,7 +31,7 @@ NO_BREAK = {("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), 
             ("phát", "thanh"), ("con", "đường"), ("ghi", "âm"), ("chấm", "điểm"),
             ("phẩy", "năm"), ("đường", "nét"), ("chín", "mặt"),
             ("hiệu", "ứng"), ("đứng", "yên"), ("có", "thể"), ("khoa", "học"), ("đeo", "kính"), ("giấu", "đi"), ("quan", "trọng"), ("ngọn", "núi"), ("ba", "lớp"), ("đối", "xứng"), ("quen", "thuộc"), ("xem", "trước"), ("tính", "được"), ("người", "khác"), ("nhớ", "bài")}
-NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm"}
+NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm", "tư", "linh", "lẻ"}
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam",
               "chiếc", "con", "xe", "cây", "người", "vệ", "sân", "em"}   # cả lượng từ: 'hai mươi hai / chiếc' khó đọc
 # Đơn vị đo nhiều âm tiết: thà ngắt 'nghìn / mét khối' còn hơn 'mét / khối' (phạt nhẹ hơn NO_BREAK)

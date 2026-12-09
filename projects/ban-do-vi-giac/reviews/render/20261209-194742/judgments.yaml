@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — áp phích lưỡi + chữ móc + nhãn loạt; cận mặt bạn nhỏ với thìa đường; nhãn đắng/ngọt; lưỡi đầy chấm; nụ vị; ''từ đâu?''; phòng thí nghiệm 1901; biểu đồ; sách 1942; bàn thử vị 1974; bong bóng ''ngọt!''; cáp đáy biển; màn kết.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 1249 khung (41,63 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 18 s (/tmp/vg/crop.png — người tình nguyện, ống nhỏ giọt, giọt nước xanh): nét sạch, không vỡ khối. freezedetect −60 dB, d=2: không còn đoạn tĩnh ≥ 2 s (lần render đầu có 3,8 s ở cảnh 1901 → đã thêm chuyển động thở và render lại).'
+  fix: ''

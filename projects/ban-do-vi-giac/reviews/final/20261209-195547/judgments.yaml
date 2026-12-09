@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 13/13 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (181/181 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (13 khung hình + khung cuối). Mạch một chiều: móc ''Bản đồ vị giác học ở trường là sai'' ngay khung 0 trên áp phích lưỡi bốn vùng (0–1,7 s); mời thử đường ở cuống lưỡi (1,8–4,7 s); bản đồ vẽ gì, khắp lưỡi đủ năm vị, năm loại tế bào (5,1–14,5 s); móc giữa bài ''từ đâu?'' (14,6 s); 1901 đo quanh mép lưỡi, chênh lệch rất nhỏ, 1942 vẽ lại thành vùng — trả lời móc (16,5–27,4 s); 1974 xác nhận (27,5–31,8 s); mời thử và bình luận, tập sau, theo dõi (32,2–41,6 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 2,9 s (5,3–8,2 s, cảnh bảng với nhãn đắng/ngọt lần lượt hiện) — không nền vàng hay đỏ (FIN-A09 đạt). Lần dựng đầu có 4,2 s ở sách 1942 → đã thêm chuyển động và dựng lại 06→10. freezedetect −60 dB, d=2: không có đoạn nào ≥ 2 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''bản đồ vị giác sai!'', ''Não bạn đang lừa bạn #4'', ''đường ở cuống lưỡi?'', ''đầu ngọt, cuống đắng?'', ''ngọt'', ''khắp lưỡi: đủ 5 vị'', ''5 loại tế bào'', ''từ đâu?'', ''1901: đo quanh mép lưỡi'', ''rất nhỏ thôi'', ''1942: vẽ lại thành vùng'', ''1974: vị nào cũng khắp lưỡi'', ''cuống lưỡi có ngọt không?'', ''ngọt!'', ''tập sau: cáp biển'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trên hình, trong mô tả và khai báo từ 08/12/2026 13:31 (kênh không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); chủ dự án tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Khung cuối 41,6 s chỉ có logo, lời cảm ơn và nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 88/100.
+
+    - Nội dung 18/20: 5 nguồn (Nature 2006, tổng quan Spence 2022, giáo trình Oxford, Smithsonian, McGill); phép thử làm ngay; gỡ một hiểu lầm có trong sách giáo khoa và kể nó sinh ra thế nào. Trừ 2: không nêu tên Hänig/Boring nên người tò mò khó tra tiếp (bù ở mô tả).
+
+    - Hình ảnh 17/20: khung 0 áp phích lưỡi chiếm gần nửa khung, chữ 4 từ 80 px; xen cảnh có nhân vật và sơ đồ, không quá 2 sơ đồ liền nhau; Khỉ 3 lần. Trừ 3: áp phích lưỡi khá vuông, giống cờ hơn chiếc lưỡi; tay nhân vật là hình tròn đơn giản.
+
+    - Âm thanh 17/20: −13,9 LUFS, LRA 3,2; SFX thấp hơn lời ≥ 16 dB. Trừ 3: giọng chạy nhanh 4% (tempo 1,04) để vào khung thời lượng; độ trải cao độ 2,19 nửa cung (câu ''có, nhưng rất nhỏ'' cao hơn); chưa nghe bằng tai, ''umami'' cần chủ dự án nghe lại.
+
+    - Nhịp độ 18/20: 41,6 s trong khung 35–42 s; móc giữa bài ở 14,6 s, trả lời ở 22,8–27,4 s; đổi hình 1,8–3,3 s ở 10 giây đầu. Trừ 2: 10 giây đầu chỉ đổi hình 3 lần (luật thời gian đọc chữ), chậm hơn mức ≤ 2 s.
+
+    - Hoàn thiện 18/20: phụ đề khớp 100%, lint sạch, sửa lỗi ngắt dòng ''bảy mươi / tư'' trong bộ ngắt phụ đề kèm test. Trừ 2: chưa thử trên điện thoại thật.
+
+    3 việc nên cải thiện: (1) vẽ lưỡi tròn mềm hơn thay vì các ô chữ nhật; (2) viết kịch bản ngắn hơn khoảng 2 giây để không phải tăng tốc giọng; (3) theo dõi đường cong giữ chân để so móc giữa bài với video mây.'
+  fix: ''

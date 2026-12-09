@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo. (1) 14 câu trong 13 đoạn, mỗi câu 3 lượt tạo trên Mac (vieneu-mac), nhập đủ 42 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết từng đoạn so với kịch bản: 0,82–1,15; 11/13 trong 0,86–1,07; S02-03 1,15 (từ ''umami'' ba âm mở có thể tách thêm đỉnh) và S04-02 0,82 (''đại dương'' liền hơi) — thời lượng hai đoạn hợp lý (3,22 s; 2,40 s), không dấu hiệu sót chữ. Chủ dự án nghe lại ''umami'' ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Từ nước ngoài 'umami' khai cách đọc 'u ma mi'; năm đọc bằng chữ (một nghìn chín trăm linh một, bốn mươi hai, bảy mươi tư). Dấu hai chấm S01-02 và dấu hỏi S04-01 có ngừng.
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: Đo cả 13 đoạn. Đỉnh cao nhất −1,49 dBFS, không méo. 10 ms đầu thấp hơn mức đoạn ≥ 45,0 dB; 10 ms cuối thấp hơn ≥ 28,0 dB (S02-01 'đắng' tắt dần) — không cắt chữ, không tạp âm.
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: 'Một preset (Xuân Vĩnh) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Độ trải cao độ 2,19 nửa cung: S03-02 (''có, nhưng rất nhỏ'') cao hơn vì nhấn giọng câu ngắn; các đoạn khác sát nhau. Toàn bài chạy nhanh 4% (--tempo 1,04, giữ cao độ) để video vào khung 35–42 s: tổng 38,2 s, tốc độ trung vị 4,76 âm tiết/giây.'
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: Nhịp theo dấu câu; câu móc S01-01 một hơi 1,75 s; lời kêu gọi S04-03 một hơi 2,93 s. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.
+  fix: ''
+VOI-C07:
+  verdict: pass
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
+  fix: ''

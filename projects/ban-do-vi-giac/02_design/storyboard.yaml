@@ -1,0 +1,753 @@
+meta:
+  title: Bản đồ vị giác học ở trường là sai
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh màu tự nhiên — khung 0 là lớp học có áp phích chiếc lưỡi chia bốn vùng màu chiếm gần nửa khung; cận mặt bạn nhỏ lè lưỡi chạm thìa đường; phòng thí nghiệm xưa 1901 với ống nhỏ giọt; bạn nhỏ thử cốc nước vị bằng tăm bông 1974; sơ đồ (lưỡi đầy chấm nụ vị giác, nụ vị giác năm múi, biểu đồ bốn đường gần phẳng, sách 1942 với bản đồ vùng, cáp đáy biển cho tập sau) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Não bạn đang lừa bạn #4' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI (chủ dự án bỏ 08/12/2026)
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-BANG-LUOI
+  kind: scene
+  description: 'Lớp học: bảng xanh lớn, trên bảng là áp phích chiếc lưỡi cam chia bốn vùng màu kiểu sách cũ (cuống xanh lam: đắng; hai bên sau xanh lá: chua; hai bên trước trắng: mặn;
+    đầu vàng: ngọt), chiếm gần nửa khung; bạn nhỏ áo cam nhìn lên ở góc dưới phải'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BANG-GAI
+  kind: scene
+  description: Cùng lớp học và áp phích lưỡi; bạn nhỏ há miệng thắc mắc, một tay gãi đầu
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-THIA-DUONG
+  kind: scene
+  description: Cận mặt bạn nhỏ tóc búi, lè lưỡi chạm thìa inox có mấy hạt đường trắng, mắt to sáng, lấp lánh vàng quanh đầu
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-THIA-HOI
+  kind: scene
+  description: Cùng cận mặt bạn nhỏ với thìa đường, ít lấp lánh — dùng cho lời mời bình luận
+  colors:
+  - '#0A2A66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-PHONG-1901
+  kind: scene
+  description: Phòng thí nghiệm xưa tường be, kệ lọ dung dịch bốn màu; người tình nguyện áo xanh ngồi ghế gỗ lè lưỡi, nhà khoa học tóc xám áo trắng cầm ống nhỏ giọt, giọt nước xanh rơi
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TAM-BONG
+  kind: scene
+  description: Bạn nhỏ áo xanh lá sau bàn gỗ, bốn cốc nước vị bốn màu, cầm tăm bông chấm lên lưỡi; dấu tích trắng trên mỗi cốc
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LUOI-5VI
+  kind: diagram
+  description: 'Sơ đồ cao: chiếc lưỡi cam không chia vùng, khắp mặt lưỡi là các chấm nụ vị giác vàng và trắng nhấp nháy'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NU-VI
+  kind: diagram
+  description: 'Sơ đồ cao: một nụ vị giác hình củ hành, bên trong năm múi tế bào (vàng, cam, trắng, xanh, xanh nhạt), lỗ vị ở đỉnh'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BIEU-DO
+  kind: diagram
+  description: 'Sơ đồ cao: trục toạ độ trắng, bốn đường vàng, cam, xanh lá, trắng gần như phẳng, nhấp nhô rất nhẹ (chênh lệch rất nhỏ)'
+  colors:
+  - '#669F2D'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SACH-1942
+  kind: diagram
+  description: 'Sơ đồ cao: quyển sách mở, trang trái là chiếc lưỡi cam bị chia vùng (cuống xanh, đầu vàng), trang phải các dòng chữ mờ'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CAP-BIEN
+  kind: diagram
+  description: 'Sơ đồ cao: mặt biển gợn sóng, đáy biển nâu, sợi cáp vàng nằm dọc đáy, xung trắng nhấp nháy chạy dọc cáp'
+  colors:
+  - '#0078E0'
+  - '#5E270E'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — cuống lưỡi vẫn thấy ngọt
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — bản đồ sai từ đâu ra
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời thử và bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: bản đồ vị giác sai'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG-LUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bản đồ
+
+      vị giác sai!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Não bạn đang lừa bạn #4'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 72
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: áp phích lưỡi bốn vùng chiếm gần nửa khung, chữ móc 4 từ 80 px, nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Mời thử ngay: vẫn thấy ngọt'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-THIA-DUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đường ở
+
+      cuống lưỡi?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 58
+      y: 25
+      w: 24
+      h: 13.5
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên khi lời nói 'vẫn thấy ngọt' (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Bản đồ trong sách vẽ gì
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BANG-LUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đầu ngọt,
+
+      cuống đắng?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e3
+    text: đắng
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 41
+      y: 35
+      w: 18
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.55
+      dur_s: 0.3
+  - id: e4
+    text: ngọt
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 41
+      y: 70
+      w: 18
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Khắp lưỡi đủ năm vị
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'khắp lưỡi:
+
+      đủ 5 vị'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-LUOI-5VI
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Mỗi nụ có tế bào cho năm vị
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '5 loại
+
+      tế bào'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NU-VI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Móc giữa bài: bản đồ sai từ đâu ra?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BANG-GAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: từ đâu?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 50
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Móc giữa bài; Khỉ thắc mắc (phản ứng 2). Câu trả lời ở S03-03.
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: '1901: đo độ nhạy quanh mép lưỡi'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-PHONG-1901
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '1901: đo quanh
+
+      mép lưỡi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Chênh lệch rất nhỏ
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: rất nhỏ thôi
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BIEU-DO
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: '1942: vẽ lại thành vùng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '1942: vẽ lại
+
+      thành vùng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-SACH-1942
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: '1974: vị nào cũng nếm được khắp lưỡi'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TAM-BONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '1974: vị nào
+
+      cũng khắp lưỡi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Thử và bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THIA-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'cuống lưỡi
+
+      có ngọt không?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 36
+      y: 24
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: ngọt!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 39
+      y: 27
+      w: 38
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 6
+      y: 60
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: cáp đáy biển'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập sau:
+
+      cáp biển'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CAP-BIEN
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Cảm ơn người xem và mời theo dõi kênh
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

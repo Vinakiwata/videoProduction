@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 17 asset (13 khung). assets.yaml đủ 17 mục (animation sync): 13 SVG vẽ bằng _src/canh.py và ve_hinh.py (6 cảnh: lớp học áp phích lưỡi ×2, cận mặt bạn nhỏ với thìa đường ×2, phòng thí nghiệm 1901, bàn thử vị 1974; 5 sơ đồ: lưỡi đầy chấm, nụ vị năm múi, biểu đồ bốn đường, sách 1942, cáp đáy biển; bong bóng bình luận; nút THEO DÕI) + 4 PNG linh vật chép nguyên từ kho kênh (ANI-A07).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 13 khung bằng hình thật theo box storyboard (/tmp/vg/ghep.png). Sửa sau khi xem: bàn thử vị — bàn hạ lên che chân bạn nhỏ, cốc dời sang hai bên không đè người; sách 1942 bớt về 4 màu (ANI-A03); Khỉ vui dời xuống góc trái dưới để không che mặt bạn nhỏ; nhãn ''đắng'', ''ngọt'' đặt đúng vùng cuống và đầu lưỡi trên áp phích.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: bạn nhỏ thở (bob 4, 2,4 s); bạn nhỏ gãi đầu (bob 6 lệch ngang, 0,9 s); lấp lánh quanh mặt nhấp nháy khi nếm đường; giọt dung dịch nhún dưới ống nhỏ giọt (bob 22) và hai người thở nhẹ (bob 5, sau khi đo đoạn tĩnh 3,8 s ở cảnh 1901 lần render đầu); dấu tích trên cốc nhấp nháy; chấm nụ vị nhấp nháy; nụ vị nhún; bốn đường biểu đồ nhún; bản đồ trong sách nhún mạnh (bob 26) và trang sách sáng tối nhẹ (sau khi QC đo đoạn tĩnh 4,2 s ở cảnh sách 1942); xung trên cáp nhấp nháy. Không dùng rise/fall nên không có bản sao lớp rơi lên da.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không bộ lọc nhoè. Hình lặp lại dùng chung hàm: head()/figure() cho mọi người (kiểu chủ dự án đã duyệt), tongue_shape() cho mọi chiếc lưỡi (áp phích, sơ đồ, sách), spoon()/sugar() cho thìa đường, sparkle() cho lấp lánh.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 13 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung (≈ 238 px) nên không vỡ.
+  fix: ''

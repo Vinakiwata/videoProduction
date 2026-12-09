@@ -1,0 +1,162 @@
+meta:
+  title: Bản đồ vị giác học ở trường là sai 👅
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được vì sao 'bản đồ vị giác' (đầu lưỡi ngọt, cuống lưỡi đắng) là sai — mọi vùng có nụ vị giác đều nếm được cả năm vị, chênh lệch độ nhạy rất nhỏ, và bản đồ ra đời do một biểu đồ năm 1901 bị vẽ lại gây hiểu lầm năm 1942; rồi tự thử, bình luận và bấm Theo dõi.
+  pronunciation:
+    umami: u ma mi
+sources:
+- id: SRC1
+  title: Smithsonian Magazine - The Taste Map of the Tongue You Learned in School Is All Wrong
+  url: https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/
+  accessed: '2026-12-09'
+  note: receptors for salty, sweet, bitter, sour are found all over the tongue; the map traces to Hänig's 1901 paper; regional threshold differences are minute; the problem was how the data were presented
+- id: SRC2
+  title: Chandrashekar, Hoon, Ryba, Zuker (2006) - The receptors and cells for mammalian taste, Nature 444:288-294
+  url: https://pubmed.ncbi.nlm.nih.gov/17108952/
+  accessed: '2026-12-09'
+  note: distinct taste receptor cells detect each of five basic tastes - sweet, sour, bitter, salty, umami; taste receptor cells are assembled into taste buds
+- id: SRC3
+  title: Spence (2022) - The tongue map and the spatial modulation of taste perception, Current Research in Food Science
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8956797/
+  accessed: '2026-12-09'
+  note: tongue map long discredited; receptors respond to all tastes regardless of location; small differences in sensitivity; Boring 1942 replotting of Hänig 1901 data was ambiguous
+- id: SRC4
+  title: Wolfe et al., Sensation & Perception 4e (Oxford University Press) - Essay 15.1 The Bogus Tongue Map
+  url: https://learninglink.oup.com/public/files/cdn/wolfe4e/essay15.01.html
+  accessed: '2026-12-09'
+  note: myth (sweet tip, bitter back, sour sides) most likely originated in Edwin Boring's 1942 book describing Hänig's 1901 study in Wundt's lab, which measured thresholds around the tongue perimeter
+- id: SRC5
+  title: McGill Office for Science and Society - The Tongue Map Trap
+  url: https://www.mcgill.ca/oss/node/11820
+  accessed: '2026-12-09'
+  note: myth debunked for decades; Hänig 1901 mapped sensitivity, illustrators turned it into zones; a 1974 study (Collings) confirmed all tastes are detected across the tongue
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ về điều ai cũng học, mời thử ngay
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Bản đồ vị giác học ở trường là sai.
+    visual: 'Khung 0: cận chiếc lưỡi lớn với bản đồ bốn vùng màu (ngọt, mặn, chua, đắng) chiếm gần nửa khung; chữ móc hiện sẵn; nhãn loạt ''Não bạn đang lừa bạn #4'''
+    on_screen_text: bản đồ vị giác sai!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: 'Thử ngay đi: chấm chút đường lên cuống lưỡi, vẫn thấy ngọt!'
+    visual: Bạn nhỏ cầm thìa đường chấm vào cuống lưỡi, mắt sáng lên; Khỉ ngạc nhiên
+    on_screen_text: đường ở cuống lưỡi?
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    est_duration_s: 2.7
+- id: S02
+  title: Năm vị khắp lưỡi
+  purpose: Mọi vùng có nụ vị giác đều nếm được cả năm vị
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Bản đồ ấy vẽ đầu lưỡi ngọt, hai bên chua mặn, cuống lưỡi đắng.
+    visual: Trên lớp học, bạn nhỏ nhìn tấm áp phích bản đồ lưỡi trên bảng
+    on_screen_text: đầu ngọt · cuống đắng?
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S02-02
+    kind: voice
+    text: Thật ra, mọi vùng có nụ vị giác đều nếm được cả năm vị.
+    visual: Bản đồ vùng bị xoá, các chấm nụ vị giác khắp lưỡi sáng đủ năm màu
+    on_screen_text: 'khắp lưỡi: đủ 5 vị'
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.1
+  - id: S02-03
+    kind: voice
+    text: Mỗi nụ có tế bào riêng cho ngọt, mặn, chua, đắng và umami.
+    visual: 'Cận một nụ vị giác như củ hành, năm loại tế bào năm màu, nhãn umami: vị ngọt thịt'
+    on_screen_text: ngọt · mặn · chua · đắng · umami
+    source_ids:
+    - SRC2
+    est_duration_s: 2.9
+  - id: S02-04
+    kind: voice
+    text: Vậy bản đồ sai ấy từ đâu ra?
+    visual: Bạn nhỏ gãi đầu trước tấm áp phích; Khỉ thắc mắc
+    on_screen_text: từ đâu?
+    sfx:
+    - pop
+    est_duration_s: 1.8
+- id: S03
+  title: Nguồn gốc
+  purpose: Biểu đồ 1901 đo chênh lệch rất nhỏ, bị vẽ lại 1942 thành vùng riêng
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Năm một nghìn chín trăm linh một, một nhà khoa học Đức đo độ nhạy quanh mép lưỡi.
+    visual: Phòng thí nghiệm xưa, nhà khoa học nhỏ giọt dung dịch lên mép lưỡi người tình nguyện; nhãn 1901
+    on_screen_text: '1901: đo quanh mép lưỡi'
+    source_ids:
+    - SRC4
+    - SRC1
+    est_duration_s: 4.0
+  - id: S03-02
+    kind: voice
+    text: Chênh lệch giữa các vùng có, nhưng rất nhỏ.
+    visual: Biểu đồ bốn đường gần như phẳng, nhấp nhô nhẹ
+    on_screen_text: rất nhỏ thôi
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.0
+  - id: S03-03
+    kind: voice
+    text: Rồi năm một nghìn chín trăm bốn mươi hai, biểu đồ bị vẽ lại, người ta hiểu thành mỗi vùng một vị.
+    visual: Biểu đồ biến thành bản đồ bốn vùng trong sách giáo khoa; nhãn 1942
+    on_screen_text: '1942: vẽ lại thành vùng'
+    source_ids:
+    - SRC4
+    - SRC3
+    est_duration_s: 4.9
+  - id: S03-04
+    kind: voice
+    text: Mãi tới năm một nghìn chín trăm bảy mươi tư, thí nghiệm mới cho thấy vị nào cũng nếm được khắp lưỡi.
+    visual: Bạn nhỏ thử các cốc nước vị bằng tăm bông ở nhiều chỗ trên lưỡi, đều gật đầu; nhãn 1974
+    on_screen_text: '1974: vị nào cũng khắp lưỡi'
+    source_ids:
+    - SRC5
+    est_duration_s: 4.9
+- id: S04
+  title: Kết
+  purpose: Phép thử, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Bạn đã thử chấm đường lên cuống lưỡi chưa? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ cầm thìa đường; bong bóng bình luận 'ngọt không?', Khỉ vui
+    on_screen_text: cuống lưỡi có ngọt không?
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: tin nhắn của bạn chạy qua đáy đại dương.'
+    visual: Sợi cáp dưới đáy biển phát sáng
+    on_screen_text: 'tập sau: cáp biển'
+    est_duration_s: 2.5
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhiều điều thú vị nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 3.3
