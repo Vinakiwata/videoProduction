@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,07 s (lời vào ngay đầu, không bìa tĩnh) và lời cuối ở 40,55 s, đuôi im tới 41,63 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Stem SFX chỉ có 5 tiếng ngắn. Bản mix −13,9 LUFS, LRA 3,2 LU; ebur128 đo đỉnh thật −1,2 dBFS (MIX-A lint đạt; thấp hơn 0 dBFS, không méo).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −34,3/−17,1 (mở cùng câu móc); pop 3,27 −35,0/−18,9 (Khỉ ngạc nhiên); pop 14,77 −35,0/−17,3 (Khỉ thắc mắc, móc giữa bài); pop 33,43 −35,0/−15,8 (Khỉ vui); click 38,53 −46,8/−18,9 (nút THEO DÕI). Mọi SFX thấp hơn giọng ≥ 16 dB, không che từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,07 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Bản''. 2 giây cuối: lời kêu gọi kết thúc ở 40,55 s; đuôi khoảng 1 s cuối im, fade ra 250 ms êm.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 17 cue phụ đề được 181 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (181 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (timeline --breath 0.15). Đọc lại cue đầu, cue năm 1974 (đã sửa lỗi ''tư'' mồ côi trong vp/timeline.py) và cue cuối: ngắt sau dấu câu, không cắt giữa cụm số.'
+  fix: ''

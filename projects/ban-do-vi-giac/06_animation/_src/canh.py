@@ -654,5 +654,5 @@ MOTION = {"A-BANG-LUOI": [{"layer": "kid", "recipe": "bob", "amp": 4, "ax": 0, "
           "A-BANG-GAI": [{"layer": "kid", "recipe": "bob", "amp": 6, "ax": 4, "period_s": 0.9}],
           "A-THIA-DUONG": [{"layer": "fx", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 0.7}, {"layer": "kid", "recipe": "bob", "amp": 4, "ax": 0, "period_s": 1.6}],
           "A-THIA-HOI": [{"layer": "fx", "recipe": "twinkle", "lo": 0.3, "hi": 1, "period_s": 1.0}, {"layer": "kid", "recipe": "bob", "amp": 3, "ax": 0, "period_s": 2.0}],
-          "A-PHONG-1901": [{"layer": "fx", "recipe": "bob", "amp": 14, "ax": 0, "period_s": 0.9}],
+          "A-PHONG-1901": [{"layer": "fx", "recipe": "bob", "amp": 22, "ax": 0, "period_s": 0.9}, {"layer": "kid", "recipe": "bob", "amp": 5, "ax": 0, "period_s": 1.8}],
           "A-TAM-BONG": [{"layer": "fx", "recipe": "twinkle", "lo": 0.2, "hi": 1, "period_s": 0.8}, {"layer": "kid", "recipe": "bob", "amp": 4, "ax": 0, "period_s": 1.2}]}

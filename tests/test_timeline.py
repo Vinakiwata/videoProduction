@@ -1,3 +1,4 @@
+from vp.timeline import split_lines
 import pytest
 import yaml
 
@@ -411,3 +412,9 @@ def test_split_lines_mirror_phrases():
 def test_split_lines_bike_phrases():
     s = " | ".join(tl.split_lines("đạp xe bốn tiếng sau khi học lại giúp nhớ bài lâu hơn là đạp ngay sau đó.", 42))
     assert "nhớ | bài" not in s, s
+
+
+def test_split_lines_no_orphan_tu_in_year():
+    # 'bảy mươi / tư,' để chữ 'tư' mồ côi (ban-do-vi-giac, 09/12/2026)
+    lines = split_lines("Mãi tới năm một nghìn chín trăm bảy mươi tư, thí nghiệm mới cho thấy vị nào cũng nếm được khắp lưỡi.")
+    assert all(not ln.startswith("tư") for ln in lines), lines

@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **21** video.
+Tổng cộng: **22** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="ban-do-vi-giac/thumbnail.jpg" width="60"> | **Bản đồ vị giác học ở trường là sai 👅** (`ban-do-vi-giac`) | 41,6 giây | 88/100 | 12/12 | 2026-12-09 | [ban-do-vi-giac_goi_dang.zip](ban-do-vi-giac/ban-do-vi-giac_goi_dang.zip) (4,7 MB) |
 | <img src="khong-tu-cu-let/thumbnail.jpg" width="60"> | **Bạn không thể tự cù lét chính mình 🪶** (`khong-tu-cu-let`) | 40,3 giây | 89/100 | 12/12 | 2026-12-08 | [khong-tu-cu-let_goi_dang.zip](khong-tu-cu-let/khong-tu-cu-let_goi_dang.zip) (4,2 MB) |
 | <img src="may-nang-tram-con-voi/thumbnail.jpg" width="60"> | **Một đám mây nặng bằng một trăm con voi ☁️** (`may-nang-tram-con-voi`) | 41,1 giây | 87/100 | 12/12 | 2026-12-08 | [may-nang-tram-con-voi_goi_dang.zip](may-nang-tram-con-voi/may-nang-tram-con-voi_goi_dang.zip) (4,4 MB) |
 | <img src="ao-giac-am-thanh/thumbnail.jpg" width="60"> | **Não bạn sẽ nghe thấy một câu không hề có thật 🎧** (`ao-giac-am-thanh`) | 40,3 giây | 87/100 | 12/12 | 2026-12-08 | [ao-giac-am-thanh_goi_dang.zip](ao-giac-am-thanh/ao-giac-am-thanh_goi_dang.zip) (6,1 MB) |

@@ -98,11 +98,11 @@ A["A-BIEU-DO"] = svg(BV,
 # ---------- 1942: biểu đồ vẽ lại thành bản đồ vùng trong sách ----------
 A["A-SACH-1942"] = svg(BV,
     g("book", f'<path d="M300 170 Q180 130 40 160 L40 620 Q180 590 300 630 Q420 590 560 620 L560 160 Q420 130 300 170Z" fill="{W}"/>'
-              f'<path d="M300 170 L300 630" stroke="{NV}" stroke-opacity="0.3" stroke-width="6"/>'
-              + "".join(f'<path d="M340 {y} L520 {y - 6}" stroke="{NV}" stroke-opacity="0.3" stroke-width="8"{RC}/>' for y in range(250, 560, 50))),
+              f'<path d="M300 170 L300 630" stroke="{N}" stroke-opacity="0.3" stroke-width="6"/>'
+              + "".join(f'<path d="M340 {y} L520 {y - 6}" stroke="{N}" stroke-opacity="0.3" stroke-width="8"{RC}/>' for y in range(250, 560, 50))),
     g("map", f'<g transform="translate(-130 0)">' + f'<path d="{canh.tongue_shape(300, 220, 200, 340)}" fill="{O}"/>'
              f'<rect x="200" y="220" width="200" height="90" fill="{N}"/><rect x="200" y="476" width="200" height="90" fill="{Y}"/>'
-             f'<path d="M200 310 L400 310 M200 476 L400 476" stroke="{NV}" stroke-width="5" stroke-dasharray="12 10"/></g>'))
+             f'<path d="M200 310 L400 310 M200 476 L400 476" stroke="{N}" stroke-width="5" stroke-dasharray="12 10"/></g>'))
 
 # ---------- tập sau: cáp đáy biển ----------
 A["A-CAP-BIEN"] = svg(BV,
@@ -133,7 +133,7 @@ MOTION = {
     "A-LUOI-5VI": [TW("dots", 0.35, 0.9), BOB("tongue", 6, 0, 2.0)],
     "A-NU-VI": [BOB("bud", 10, 0, 1.4), TW("pore", 0.4, 0.8)],
     "A-BIEU-DO": [BOB("lines", 12, 0, 1.0)],
-    "A-SACH-1942": [BOB("map", 12, 0, 1.2)],
+    "A-SACH-1942": [BOB("map", 26, 0, 1.0), TW("book", 0.75, 1.4)],
     "A-CAP-BIEN": [TW("pulse", 0.2, 0.6), BOB("sea", 6, 10, 2.0)],
     "A-BINH-LUAN": [TW("heart", 0.5, 1.0)],
 }
