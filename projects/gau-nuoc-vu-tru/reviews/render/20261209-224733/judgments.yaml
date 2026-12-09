@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — gấu nước giữa vũ trụ + chữ móc + nhãn loạt; hạt cát; kính lúp; sân rêu; câu hỏi giữa vũ trụ; tàu vũ trụ; khay; nhỏ nước; co thành viên; khối băng; lời mời; tôm tít; màn kết.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 1196 khung (39,87 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 1 s (/tmp/gn/crop.png — mặt gấu nước, mắt, má, chân có móng, sao nhỏ): nét sạch, không vỡ khối. freezedetect −60 dB, d=2: không có đoạn tĩnh ≥ 2 s.'
+  fix: ''

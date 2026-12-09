@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 17 asset (13 khung). assets.yaml đủ 17 mục (animation sync): 13 SVG vẽ bằng _src/canh.py và ve_hinh.py (7 cảnh: vũ trụ với gấu nước, kính lúp ×2, sân rêu, tàu vũ trụ, nhỏ nước, khối băng; 4 sơ đồ: hạt cát, khay chân không, co thành viên, tôm tít; bong bóng bình luận; nút THEO DÕI) + 4 PNG linh vật chép nguyên từ kho kênh (ANI-A07).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 13 khung bằng hình thật theo box storyboard (/tmp/gn/ghep.png). Sửa sau khi xem: gấu nước khung 0 dời vào giữa để đầu không sát mép; cán kính lúp nối vào tay bạn nhỏ; cảnh nhỏ nước bỏ tay buông bên cầm ống để bạn nhỏ chỉ có hai tay, ống nhỏ giọt ở ngay tay; Khỉ thắc mắc dời sang phải để không che gấu nước.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: gấu nước trôi lững lờ và sao nhấp nháy; kính lúp đung đưa; lấp lánh trên rêu; tàu vũ trụ trôi; giọt nước rơi nhún; băng nhỏ giọt; gấu nước sơ đồ nhún; tia vũ trụ nhấp nháy; mũi tên co thành viên nhấp nháy; tôm tít đấm. Không dùng rise/fall.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không bộ lọc nhoè. Hình lặp lại dùng chung hàm: tardi() cho mọi gấu nước trong cảnh, bear() 4 màu cho sơ đồ, stand_kid() cho bạn nhỏ, earth_arc()/stars() cho vũ trụ.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 13 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung nên không vỡ.
+  fix: ''

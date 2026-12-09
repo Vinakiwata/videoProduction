@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 trùng khung 0 của master (PKG-A05): gấu nước hoạt hình lớn giữa vũ trụ, Trái Đất phía dưới, chữ móc 4 từ 80 px. Thu về 108×192 (/tmp/gn/th.png): ''sống sót ngoài vũ trụ!'' vàng trên nền xanh đậm vẫn đọc được, gấu nước nhận ra rõ; nhãn loạt ''Động vật kỳ lạ #1'' nhỏ nhưng thấy; nằm trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Gấu nước sống sót được ngoài không gian 🐻' 41 ký tự (≤ 70), dạng khẳng định lạ, không mở bằng 'Vì sao'; có từ khoá 'gấu nước', 'không gian'; trùng câu móc đầu video; video chứng minh bằng thí nghiệm 2007.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (1.927 ký tự < 5.000): câu móc; tóm tắt đúng thứ tự video: gấu nước là gì, ở rêu ngoài sân → 2007 lên vũ trụ, 10 ngày chân không → nhỏ nước tỉnh lại, sinh con → bí mật co thành viên → đông đá 30 năm; thêm tên tàu Foton-M3 (theo SRC2) cho người muốn tra tiếp; lời mời bình luận, tập sau tôm tít, lời kêu gọi ''để không lỡ tập sau'' giống video. 5 nguồn không trùng tên. tiktok.txt/reels.txt 1–2 câu có emoji, 5 hashtag mỗi nền tảng có #dongvatkyla cho loạt mới, không lặp, không lỗi chính tả.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trong video và chữ đăng từ 08/12/2026 (kênh không còn brand.ai_disclosure), tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. metadata ai_disclosure: false theo quyết định đó. Báo cáo nhắc chủ dự án bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về gấu nước; không thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false theo brief (học sinh trung học và người lớn tò mò). UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. An toàn: không khuyến khích bắt hay làm hại động vật; gấu nước vẽ hoạt hình, không ghê.'
+  fix: ''

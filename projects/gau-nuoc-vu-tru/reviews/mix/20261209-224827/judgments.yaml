@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,06 s (lời vào ngay đầu, không bìa tĩnh) và lời cuối ở 38,79 s, đuôi im tới 39,87 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Stem SFX chỉ có 5 tiếng ngắn. Bản mix −14,0 LUFS, LRA 2,4 LU; đỉnh thật đo bằng ebur128 −1,4 dBFS (lint đạt, không méo).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −34,0/−16,9 (mở cùng câu móc); pop 9,33 −34,7/−14,4 (Khỉ ngạc nhiên); pop 11,63 −34,7/−17,6 (Khỉ thắc mắc, móc giữa bài); pop 31,67 −34,7/−18,1 (Khỉ vui); click 37,30 −46,5/−22,8 (nút THEO DÕI). Mọi SFX thấp hơn giọng ≥ 16 dB, không che từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,06 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Gấu''. 2 giây cuối: lời kêu gọi kết thúc ở 38,79 s; đuôi khoảng 1 s im, fade ra 250 ms êm.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép các cue phụ đề được 160 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (160 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (timeline --breath 0.3). Đọc lại cue đầu, cue năm 2007 và cue cuối: ngắt sau dấu câu, không cắt giữa cụm số.'
+  fix: ''

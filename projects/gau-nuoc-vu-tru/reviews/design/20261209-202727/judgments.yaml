@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 11 SVG thật + 4 PNG linh vật (/tmp/gn/ghep.png) đủ 13 khung, mỗi khung một điểm nhìn chính: gấu nước hoạt hình lớn giữa vũ trụ (móc), hạt cát so với gấu nước, kính lúp soi rêu, sân có tường rêu, câu hỏi giữa vũ trụ, tàu vũ trụ mang hộp mẫu, khay viên khô dưới tia vũ trụ, nhỏ nước tỉnh lại, co thành viên, khối băng tan, lời mời, tôm tít, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: sống sót ngoài vũ trụ (SRC1, SRC2); bé hơn hạt cát, sống trong rêu (SRC4); tàu vũ trụ 2007 (SRC2); 10 ngày chân không, tia vũ trụ (SRC3, SRC1); nhỏ nước tỉnh lại, có trứng (SRC1, SRC4); co thành viên (SRC5); đông đá 30 năm (SRC5).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S02-02; pop Khỉ thắc mắc S02-03 (móc giữa bài); pop Khỉ vui S04-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; gấu nước dùng chung một hàm (tardi() cho cảnh, bear() 4 màu cho sơ đồ), vẽ dễ thương, không chi tiết kính hiển vi ghê; bạn nhỏ dùng stand_kid() đã duyệt (cảnh nhỏ nước chỉ giữ một tay buông, tay kia cầm ống nhỏ giọt); sơ đồ ≤ 4 màu; không quá 2 sơ đồ liền nhau (mọi sơ đồ đứng giữa hai cảnh).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật mới: ''sống sót ngoài vũ trụ!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn loạt ''Động vật kỳ lạ #1'' 48 px; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (7 cảnh _src/canh.py, 6 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: gấu nước trôi lững lờ, sao nhấp nháy, kính lúp đung đưa, tàu trôi, tia vũ trụ nhấp nháy, giọt nước rơi, băng nhỏ giọt, tôm tít đấm; vào bằng scale_in/pop/fade có ease.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: gấu nước, tàu vũ trụ, Trái Đất (không đường biên quốc gia), rêu, kính lúp, khối băng, tôm tít, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 35,7 s), 13 khung, không khung nào quá 5 s; 10 giây đầu đổi hình ở 1,8 / 4,3 / 7,4 s, có nhân vật ở mọi khung (gấu nước, bạn nhỏ); móc giữa bài 'sống sao được?' ở khoảng 10,1 s (sau nhịp thở khoảng 11,5 s), trả lời ở S03 (khoảng 12–30 s).
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một gấu nước hoạt hình xuyên suốt (vũ trụ, kính lúp, đĩa nước, khối băng), một bạn nhỏ tóc búi (kính lúp, sân, thí nghiệm, lời mời); khung vũ trụ mở và lặp ở móc giữa bài; thời gian một chiều: 2007 bay lên → 10 ngày → về Trái Đất tỉnh lại.'
+  fix: ''

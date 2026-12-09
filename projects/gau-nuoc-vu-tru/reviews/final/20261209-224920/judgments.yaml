@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 13/13 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (160/160 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (13 khung hình + khung cuối). Mạch một chiều: móc ''Gấu nước sống sót được ngoài không gian'' ngay khung 0 trên gấu nước giữa vũ trụ (0–1,7 s); bé hơn hạt cát (2,0–4,5 s); gấu nước là gì, ở ngay ngoài sân (4,8–11,2 s); móc giữa bài ''làm sao chúng sống được ngoài vũ trụ?'' (11,5 s); thí nghiệm 2007, 10 ngày chân không, nhỏ nước tỉnh lại, bí mật co thành viên, đông đá 30 năm — trả lời móc (13,9–30,4 s); mời bình luận siêu năng lực, tập sau tôm tít, theo dõi để không lỡ tập sau (30,7–39,9 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 3,2 s (21,0–24,2 s, cảnh nhỏ nước có giọt rơi nhún) — không nền vàng hay đỏ (FIN-A09 đạt). freezedetect −60 dB, d=2: không có đoạn nào ≥ 2 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''sống sót ngoài vũ trụ!'', ''Động vật kỳ lạ #1'', ''bé hơn hạt cát'', ''chưa tới 1 mm 8 chân'', ''rêu ngoài sân'', ''sống sao được?'', ''2007: bay lên vũ trụ'', ''10 ngày chân không'', ''nhỏ nước: tỉnh lại!'', ''co thành viên'', ''đông đá 30 năm'', ''siêu năng lực nào?'', ''tập sau: tôm tít'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn loạt 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trên hình, trong mô tả và khai báo từ 08/12/2026 13:31 (kênh không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); chủ dự án tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Khung cuối 39,8 s chỉ có logo, lời cảm ơn và nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 89/100.
+
+    - Nội dung 18/20: 5 nguồn (bài gốc Current Biology 2008, ESA, Scientific American, Cell Press, Viện Nghiên cứu Địa cực Nhật Bản); thí nghiệm thật đầy bất ngờ; gắn với đời thường (rêu ngoài sân); hai điều kinh ngạc nối nhau (vũ trụ, đông đá 30 năm). Trừ 2: chưa nói rõ tia vũ trụ làm nhiều con chết (chỉ nói ''nhiều con tỉnh lại'').
+
+    - Hình ảnh 18/20: khung 0 gấu nước hoạt hình lớn chiếm gần nửa khung, chữ 4 từ 80 px; gấu nước dễ thương, không ghê; xen cảnh và sơ đồ, không quá 2 sơ đồ liền nhau; Khỉ 3 lần. Trừ 2: bộ đồ phi hành gia trong sơ đồ hạt cát nhỏ, khó nhận ra.
+
+    - Âm thanh 18/20: −14,0 LUFS, LRA 2,4; giọng 34,3 s không phải tăng tốc, độ trải cao độ 1,76 nửa cung; SFX thấp hơn lời ≥ 16 dB. Trừ 2: chưa nghe bằng tai (''mi li mét'' cần chủ dự án nghe).
+
+    - Nhịp độ 18/20: 39,9 s trong khung 35–42 s; móc giữa bài ở 11,5 s (sát mốc 12 s), trả lời 13,9–30,4 s; đổi hình 2,0–3,7 s ở 11 giây đầu. Trừ 2: khung tàu vũ trụ dài 4,0 s.
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, lint sạch, mở loạt mới có số tập và lời kêu gọi gắn tập sau. Trừ 3: chưa thử trên điện thoại thật; khung đầu S01-02 trống 1 khung trước khi sơ đồ hiện.
+
+    3 việc nên cải thiện: (1) vẽ bộ đồ phi hành gia to và rõ hơn trong sơ đồ so sánh; (2) cho sơ đồ hiện ngay từ khung đầu khi cắt cứng ở 10 giây đầu; (3) theo dõi số đăng ký mới của tập 1 loạt Động vật kỳ lạ để so với bạch tuộc.'
+  fix: ''

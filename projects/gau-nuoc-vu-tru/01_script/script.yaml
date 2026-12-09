@@ -1,0 +1,161 @@
+meta:
+  title: Gấu nước sống sót được ngoài không gian 🐻
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được gấu nước là con vật nhỏ chưa tới 1 mm sống trong rêu ẩm, năm 2007 đã sống sót khi phơi mười ngày trong chân không vũ trụ nhờ khô lại, co thành viên gần như ngừng sống rồi tỉnh lại khi gặp nước; rồi bình luận và bấm Theo dõi để không lỡ tập sau.
+  pronunciation:
+    milimét: mi li mét
+sources:
+- id: SRC1
+  title: Jönsson, Rabbow, Schill, Harms-Ringdahl, Rettberg (2008) - Tardigrades survive exposure to space in low Earth orbit, Current Biology 18:R729-R731
+  url: https://elib.dlr.de/55523/
+  accessed: '2026-12-09'
+  note: tardigrades survived space vacuum without loss in survival; some recovered after combined vacuum and solar radiation
+- id: SRC2
+  title: ESA - Tiny animals survive exposure to space (10/11/2008)
+  url: https://www.esa.int/Our_Activities/Human_Spaceflight/Research/Tiny_animals_survive_exposure_to_space
+  accessed: '2026-12-09'
+  note: for 12 days in September 2007 about 3000 water bears flew on Foton-M3; first animals to survive exposure to space
+- id: SRC3
+  title: Scientific American - Space Suits Them - First Animal That Can Survive in Orbit
+  url: https://scientificamerican.com/article/first-animal-that-can-survive-in-space
+  accessed: '2026-12-09'
+  note: two moss-dwelling species exposed to space vacuum for 10 days at about 258 km altitude; survived as well as ground controls
+- id: SRC4
+  title: Cell Press via Phys.org - Space - the not-so-final frontier (09/2008)
+  url: https://phys.org/news/2008-09-space-not-so-final-frontier.html
+  accessed: '2026-12-09'
+  note: tardigrades are 0.1 to 1.5 mm, easily found on wet lichens and mosses; resist drying and revive after years; survivors reproduced fine after the space trip
+- id: SRC5
+  title: National Institute of Polar Research (Japan) - Animals revived after being in a frozen state for over 30 years (2016)
+  url: https://www.nipr.ac.jp/english/news/20160217.html
+  accessed: '2026-12-09'
+  note: in cryptobiosis metabolic activity is temporarily shut down; tardigrades revived after more than 30 years frozen
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ về một con vật tí hon
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Gấu nước sống sót được ngoài không gian.
+    visual: 'Khung 0: cận gấu nước hoạt hình tròn mũm mĩm lơ lửng giữa vũ trụ, Trái Đất cong phía dưới, chiếm gần nửa khung; nhãn loạt ''Động vật kỳ lạ #1'''
+    on_screen_text: sống sót ngoài vũ trụ!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 1.8
+  - id: S01-02
+    kind: voice
+    text: Nó bé hơn hạt cát, chẳng cần đồ phi hành gia!
+    visual: Hạt cát lớn bên cạnh gấu nước nhỏ hơn; bộ đồ phi hành gia bị gạch
+    on_screen_text: bé hơn hạt cát
+    sfx:
+    - pop
+    source_ids:
+    - SRC4
+    est_duration_s: 2.5
+- id: S02
+  title: Gấu nước là gì
+  purpose: Con vật tí hon tám chân sống trong rêu ẩm, có thể ngay ngoài sân
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Gấu nước dài chưa tới một milimét, có tám chân, sống trong rêu ẩm.
+    visual: Bạn nhỏ cầm kính lúp soi đám rêu trên tảng đá; trong kính lúp là gấu nước đang bò
+    on_screen_text: chưa tới 1 mm, 8 chân
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S02-02
+    kind: voice
+    text: Đám rêu ẩm ngoài sân cũng có thể là nhà của chúng.
+    visual: Toàn cảnh sân nhà có bức tường rêu xanh; Khỉ ngạc nhiên
+    on_screen_text: rêu ngoài sân
+    source_ids:
+    - SRC4
+    est_duration_s: 2.7
+  - id: S02-03
+    kind: voice
+    text: Vậy làm sao chúng sống được ngoài vũ trụ?
+    visual: Gấu nước giữa vũ trụ, Khỉ thắc mắc
+    on_screen_text: sống sao được?
+    sfx:
+    - pop
+    est_duration_s: 2.0
+- id: S03
+  title: Thí nghiệm vũ trụ
+  purpose: Năm 2007 gấu nước khô được phơi trong chân không và sống lại; bí mật là khô thành viên
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Năm hai nghìn không trăm linh bảy, ba nghìn con gấu nước khô được đưa lên vũ trụ.
+    visual: Con tàu vũ trụ tròn bay quanh Trái Đất, hộp mẫu mở ra; nhãn 2007
+    on_screen_text: '2007: bay lên vũ trụ'
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+  - id: S03-02
+    kind: voice
+    text: Chúng phơi mình mười ngày trong chân không và tia vũ trụ.
+    visual: Các viên gấu nước khô nằm trong khay, tia vũ trụ chiếu xuống
+    on_screen_text: 10 ngày chân không
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 2.7
+  - id: S03-03
+    kind: voice
+    text: Về Trái Đất, nhỏ nước vào, nhiều con tỉnh lại, còn sinh con được!
+    visual: Bạn nhỏ nhỏ giọt nước lên viên gấu nước, nó duỗi chân tỉnh dậy, bên cạnh có trứng
+    on_screen_text: 'nhỏ nước: tỉnh lại!'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.1
+  - id: S03-04
+    kind: voice
+    text: Bí mật là khi khô, chúng co lại thành viên, gần như ngừng sống.
+    visual: Gấu nước rút chân, co tròn thành viên; đồng hồ sự sống chạy chậm lại gần dừng
+    on_screen_text: co thành viên
+    source_ids:
+    - SRC5
+    - SRC4
+    est_duration_s: 3.1
+  - id: S03-05
+    kind: voice
+    text: Có con bị đông đá hơn ba mươi năm vẫn tỉnh lại!
+    visual: Khối băng chứa rêu tan ra, gấu nước bên trong duỗi chân tỉnh dậy; nhãn 30 năm
+    on_screen_text: đông đá 30 năm
+    source_ids:
+    - SRC5
+    est_duration_s: 2.7
+- id: S04
+  title: Kết
+  purpose: Mời bình luận, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Bạn muốn có siêu năng lực nào của gấu nước? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ cầm kính lúp cười; bong bóng bình luận; Khỉ vui
+    on_screen_text: bạn muốn siêu năng lực nào?
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: tôm tít, cú đấm nhanh như viên đạn.'
+    visual: Tôm tít sặc sỡ giơ càng đấm, vệt tốc độ
+    on_screen_text: 'tập sau: tôm tít'
+    est_duration_s: 2.2
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 2.5
