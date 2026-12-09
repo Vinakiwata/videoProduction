@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,05 s (lời vào ngay đầu, không bìa tĩnh) và lời cuối ở 37,47 s, đuôi im tới 38,57 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Stem SFX chỉ có 5 tiếng ngắn. Bản mix −14,0 LUFS, LRA 3,3 LU; đỉnh thật đo bằng ebur128 −1,3 dBFS (lint đạt, không méo).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −34,5/−15,0 (mở cùng câu móc); pop 3,60 −31,2/−16,3 (Khỉ ngạc nhiên); pop 15,17 −35,2/−16,4 (Khỉ thắc mắc, móc giữa bài); pop 29,77 −35,2/−13,1 (Khỉ vui); click 35,93 −47,0/−25,2 (nút THEO DÕI). Mọi SFX thấp hơn giọng ≥ 14 dB, không che từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,05 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Tin''. 2 giây cuối: lời kêu gọi kết thúc ở 37,47 s; đuôi khoảng 1 s im, fade ra 250 ms êm.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép các cue phụ đề được 161 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (161 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (timeline --breath 0.15). Đọc lại cue đầu, cue năm 2023 và cue cuối: ngắt sau dấu câu, không cắt giữa cụm số.'
+  fix: ''

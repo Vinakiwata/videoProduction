@@ -1,0 +1,326 @@
+assets:
+- id: A-BIEN-CAP
+  file: assets/A-BIEN-CAP.svg
+  kind: scene
+  description: 'Mặt cắt biển: bờ cát phía trên bên trái có bạn nhỏ áo cam cầm điện thoại, bong bóng ảnh bay ra; dưới nước cá bơi, đáy cát có rong; sợi cáp lớn bọc giáp xám phát xung sáng vàng chạy ngang gần nửa dưới khung'
+  layers:
+  - sea
+  - cable
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.4
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+  - layer: cable
+    recipe: twinkle
+    lo: 0.8
+    hi: 1
+    period_s: 1.0
+- id: A-GUI-ANH
+  file: assets/A-GUI-ANH.svg
+  kind: scene
+  description: Cận mặt bạn nhỏ cười, giơ điện thoại có ảnh trên màn hình; bong bóng tin nhắn chứa ảnh bay lên
+  layers:
+  - room
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 1.0
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-GUI-HOI
+  file: assets/A-GUI-HOI.svg
+  kind: scene
+  description: Cùng cận mặt bạn nhỏ cầm điện thoại, lấp lánh nhẹ — dùng cho lời mời bình luận
+  layers:
+  - room
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-MANG-CHAM
+  file: assets/A-MANG-CHAM.svg
+  kind: scene
+  description: Cận mặt bạn nhỏ há miệng chán nản, điện thoại hiện vòng tải xoay; ba chấm chờ phía trên
+  layers:
+  - room
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.4
+- id: A-VUON-ONG
+  file: assets/A-VUON-ONG.svg
+  kind: scene
+  description: 'Vườn cỏ: bạn nhỏ cầm vòi ống nước tưới cây xanh, nước nhỏ giọt; dưới cỏ đặt khúc cáp biển xám cùng cỡ ống nước'
+  layers:
+  - yard
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.8
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.2
+- id: A-CAP-DUT
+  file: assets/A-CAP-DUT.svg
+  kind: scene
+  description: 'Đáy biển: sợi cáp bị đứt làm hai, hai đầu lộ lõi vàng, tia lấp lánh ở chỗ đứt; cá bơi'
+  layers:
+  - sea
+  - cable
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.5
+  - layer: cable
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-TAU-SUA
+  file: assets/A-TAU-SUA.svg
+  kind: scene
+  description: Tàu sửa cáp màu cam trên mặt biển, cần cẩu vàng kéo sợi cáp từ đáy biển lên
+  layers:
+  - sea
+  - ship
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ship
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+  - layer: fx
+    recipe: bob
+    amp: 10
+    ax: 14
+    period_s: 1.6
+- id: A-HAI-BO
+  file: assets/A-HAI-BO.svg
+  kind: diagram
+  description: 'Sơ đồ: hai bờ biển có nhà vàng ở hai bên, sợi cáp vàng võng xuống đáy biển nối hai bờ, xung trắng nhấp nháy dọc cáp; vệ tinh nhỏ mờ phía trên (không bản đồ)'
+  layers:
+  - sea
+  - cable
+  - sat
+  - pulse
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pulse
+    recipe: twinkle
+    lo: 0.15
+    hi: 1
+    period_s: 0.6
+  - layer: sea
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
+- id: A-MAT-CAT
+  file: assets/A-MAT-CAT.svg
+  kind: diagram
+  description: 'Sơ đồ: mặt cắt tròn của sợi cáp — vỏ ngoài nâu, lớp dây thép trắng, lớp xanh, lõi nâu với các chấm vàng là sợi thuỷ tinh dẫn ánh sáng nhấp nháy'
+  layers:
+  - rings
+  - fibers
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fibers
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: rings
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-NAM-CAP
+  file: assets/A-NAM-CAP.svg
+  kind: diagram
+  description: 'Sơ đồ: năm sợi cáp trắng nằm ngang, mỗi sợi có một dấu chéo cam nhấp nháy'
+  layers:
+  - cables
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: cables
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+- id: A-GAU-NUOC
+  file: assets/A-GAU-NUOC.svg
+  kind: diagram
+  description: 'Sơ đồ: gấu nước vàng tròn mũm mĩm tám chân lơ lửng giữa các vì sao trắng'
+  layers:
+  - stars
+  - bear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 22
+    ax: 10
+    period_s: 1.8
+  - layer: stars
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — ảnh lặn qua đáy biển
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — cáp đứt thì sao
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

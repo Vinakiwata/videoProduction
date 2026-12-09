@@ -67,7 +67,7 @@ def drop(x, y, r, col):
 
 # ---------- hai bờ biển nối bằng cáp ----------
 def house(x, y, s, col):
-    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-26" y="-40" width="52" height="40" fill="{col}"/><path d="M-32 -40 L0 -66 L32 -40Z" fill="{O}"/><rect x="-8" y="-22" width="16" height="22" fill="{NV}"/></g>'
+    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-26" y="-40" width="52" height="40" fill="{col}"/><path d="M-32 -40 L0 -66 L32 -40Z" fill="{O}"/><rect x="-8" y="-22" width="16" height="22" fill="{W}"/></g>'
 CAB = "M90 330 C150 600 450 600 510 330"
 A["A-HAI-BO"] = svg(BV,
     g("sea", f'<path d="M0 300 Q75 285 150 300 T300 300 T450 300 T600 300 L600 700 L0 700Z" fill="{N}" fill-opacity="0.45"/>'

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — cáp đáy biển + chữ móc + nhãn loạt; cận gửi ảnh; hai bờ; vườn; mặt cắt; cáp đứt; năm tuyến; mạng chậm; tàu sửa; lời mời; gấu nước; màn kết.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 1157 khung (38,57 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 1 s (/tmp/ib/crop.png — cáp bọc giáp, vòng thép, xung sáng, cá): nét sạch, không vỡ khối ở tia sáng mờ. freezedetect −60 dB, d=2: không có đoạn tĩnh ≥ 2 s.'
+  fix: ''
