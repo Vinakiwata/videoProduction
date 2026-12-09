@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 12/12 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (161/161 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (12 khung hình + khung cuối). Mạch một chiều: móc ''Tin nhắn của bạn chạy qua đáy đại dương'' ngay khung 0 trên sợi cáp phát sáng (0–1,8 s); gửi ảnh sang Mỹ (2,0–5,3 s); 99% qua cáp, cỡ ống nước, sợi thuỷ tinh (5,6–14,8 s); móc giữa bài ''cáp đứt thì chuyện gì xảy ra?'' (14,9 s); 2023 năm tuyến sự cố, mạng chậm, sửa mấy tháng — trả lời móc (17,5–28,4 s); mời bình luận, tập sau gấu nước, theo dõi để không lỡ tập sau (28,7–38,6 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 2,7 s (9,3–12,0 s, cảnh vườn có giọt nước nhún) — không nền vàng hay đỏ (FIN-A09 đạt). freezedetect −60 dB, d=2: không có đoạn nào ≥ 2 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''tin nhắn lặn dưới biển!'', ''Khổng lồ #4'', ''gửi ảnh sang Mỹ?'', ''hơn 99% đi cáp biển'', ''to cỡ ống nước'', ''sợi thuỷ tinh dẫn sáng'', ''cáp đứt thì sao?'', ''2023: 5/5 tuyến sự cố'', ''giảm tới 3/4'', ''sửa mất mấy tháng'', ''bạn gửi xa nhất tới đâu?'', ''tập sau: gấu nước'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn loạt 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trên hình, trong mô tả và khai báo từ 08/12/2026 13:31 (kênh không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); chủ dự án tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Khung cuối 38,5 s chỉ có logo, lời cảm ơn và nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 89/100.
+
+    - Nội dung 18/20: 5 nguồn (TeleGeography ×2, Tuổi Trẻ, Nhân Dân, báo cáo Bộ TT&TT qua Báo Trà Vinh); gắn với sự cố mạng chậm người Việt từng trải qua năm 2023; con số so sánh cầm nắm được (ống nước, sợi tóc). Trừ 2: chưa nói vì sao cáp hay đứt (neo tàu, lưới cá).
+
+    - Hình ảnh 17/20: khung 0 cáp bọc giáp phát sáng lớn với bạn nhỏ trên bờ, chữ 4 từ 80 px; xen cảnh có nhân vật và sơ đồ, không quá 2 sơ đồ liền nhau; không bản đồ; Khỉ 3 lần. Trừ 3: cáp ở khung 0 chiếm khoảng một phần tư khung (dài và mảnh, chưa đạt 40% diện tích); tàu sửa cáp đơn giản.
+
+    - Âm thanh 18/20: −14,0 LUFS, LRA 3,3; giọng 35,3 s không phải tăng tốc, độ trải cao độ 1,49 nửa cung; SFX thấp hơn lời ≥ 14 dB. Trừ 2: chưa nghe bằng tai.
+
+    - Nhịp độ 18/20: 38,6 s trong khung 35–42 s; móc giữa bài ở 14,9 s, trả lời ở 17,5–28,4 s; đổi hình 2,0–3,5 s ở 12 giây đầu. Trừ 2: khung năm tuyến dài 4,8 s.
+
+    - Hoàn thiện 18/20: phụ đề khớp 100%, lint sạch, lời kêu gọi mới gắn tập sau. Trừ 2: chưa thử trên điện thoại thật.
+
+    3 việc nên cải thiện: (1) vẽ khung 0 cận hơn để vật lạ chiếm ≥ 40% diện tích; (2) thêm một câu vì sao cáp đứt nếu còn thời lượng; (3) so số đăng ký mới của video này (lời kêu gọi mới) với các video trước.'
+  fix: ''
