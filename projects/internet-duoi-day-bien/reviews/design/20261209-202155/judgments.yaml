@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 11 SVG thật + 4 PNG linh vật (/tmp/ib/ghep.png) đủ 12 khung, mỗi khung một điểm nhìn chính: sợi cáp bọc giáp phát sáng lớn dưới đáy biển (móc), cận mặt bạn nhỏ gửi ảnh, hai bờ nối bằng cáp, ống nước cạnh khúc cáp, mặt cắt cáp, cáp đứt, năm tuyến cáp có dấu chéo, bạn nhỏ chờ mạng, tàu sửa cáp, lời mời bình luận, gấu nước, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: dữ liệu đi qua cáp đáy biển giữa hai bờ (SRC1); cáp cỡ ống nước, sợi thuỷ tinh dẫn ánh sáng trong lõi (SRC2); năm tuyến cáp Việt Nam đều sự cố 2023 (SRC3, SRC4, SRC5); mạng chậm, lưu lượng giảm 3/4 (SRC3); tàu sửa cáp, sửa mất mấy tháng (SRC4). Không vẽ bản đồ, không đường biên quốc gia.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S01-02; pop Khỉ thắc mắc S02-04 (móc giữa bài); pop Khỉ vui S04-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; bạn nhỏ dùng chung head()/stand_kid() kiểu chủ dự án đã duyệt; cảnh dùng scene_colors; sơ đồ ≤ 4 màu nhận diện trên nền #0B3D91; không quá 2 sơ đồ liền nhau (S02-01 sơ đồ rồi cảnh; S02-03 sơ đồ rồi cảnh; S03-01 sơ đồ rồi cảnh; S04-02 sơ đồ rồi màn kết).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật mới: ''tin nhắn lặn dưới biển!'' 4 từ 80 px, đặt trên vùng nước để không che bạn nhỏ; các chữ khác ≤ 5 từ ở 72 px, nhãn loạt 48 px; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (7 cảnh _src/canh.py, 6 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: bong bóng tin nhắn và cá trôi, bạn nhỏ thở, xung sáng trên cáp nhấp nháy, giọt nước nhún, tia lửa chỗ cáp đứt nhấp nháy, tàu nhấp nhô, dấu chéo nhấp nháy, gấu nước trôi; vào bằng scale_in/pop/fade có ease.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: biển, cáp, điện thoại không thương hiệu, vườn, tàu, gấu nước, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 36 s), 12 khung, không khung nào quá 5 s; 10 giây đầu đổi hình ở 2,0 / 5,1 / 8,9 s, có nhân vật ở khung móc, khung 2 và khung 4; móc giữa bài 'cáp đứt thì sao?' ở khoảng 14,3 s, trả lời ở S03 (khoảng 16,9–28 s).
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một bạn nhỏ áo cam cầm điện thoại xuyên suốt (bờ biển, cận mặt, mạng chậm, lời mời), một kiểu cáp bọc giáp xám (khung 0, vườn, cáp đứt, tàu sửa); cắt cứng ở 10 giây đầu, crossfade khi đổi ý; nhân quả một chiều: gửi → cáp → đứt → chậm → sửa.'
+  fix: ''

@@ -1,0 +1,681 @@
+meta:
+  title: Tin nhắn của bạn chạy qua đáy đại dương
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh màu tự nhiên — khung 0 là mặt cắt biển với sợi cáp bọc giáp phát xung sáng lớn dưới đáy và bạn nhỏ cầm điện thoại trên bờ; cận mặt bạn nhỏ gửi ảnh; vườn với ống nước cạnh khúc cáp; cáp đứt dưới đáy biển; bạn nhỏ chờ mạng chậm; tàu sửa cáp; sơ đồ (hai bờ nối bằng cáp, mặt cắt cáp, năm tuyến cáp có dấu chéo, gấu nước cho tập sau) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau, không bản đồ; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Khổng lồ #4' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-BIEN-CAP
+  kind: scene
+  description: 'Mặt cắt biển: bờ cát phía trên bên trái có bạn nhỏ áo cam cầm điện thoại, bong bóng ảnh bay ra; dưới nước cá bơi, đáy cát có rong; sợi cáp lớn bọc giáp xám phát xung
+    sáng vàng chạy ngang gần nửa dưới khung'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GUI-ANH
+  kind: scene
+  description: Cận mặt bạn nhỏ cười, giơ điện thoại có ảnh trên màn hình; bong bóng tin nhắn chứa ảnh bay lên
+  colors:
+  - '#0A2A66'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GUI-HOI
+  kind: scene
+  description: Cùng cận mặt bạn nhỏ cầm điện thoại, lấp lánh nhẹ — dùng cho lời mời bình luận
+  colors:
+  - '#0A2A66'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MANG-CHAM
+  kind: scene
+  description: Cận mặt bạn nhỏ há miệng chán nản, điện thoại hiện vòng tải xoay; ba chấm chờ phía trên
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-VUON-ONG
+  kind: scene
+  description: 'Vườn cỏ: bạn nhỏ cầm vòi ống nước tưới cây xanh, nước nhỏ giọt; dưới cỏ đặt khúc cáp biển xám cùng cỡ ống nước'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CAP-DUT
+  kind: scene
+  description: 'Đáy biển: sợi cáp bị đứt làm hai, hai đầu lộ lõi vàng, tia lấp lánh ở chỗ đứt; cá bơi'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TAU-SUA
+  kind: scene
+  description: Tàu sửa cáp màu cam trên mặt biển, cần cẩu vàng kéo sợi cáp từ đáy biển lên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-BO
+  kind: diagram
+  description: 'Sơ đồ: hai bờ biển có nhà vàng ở hai bên, sợi cáp vàng võng xuống đáy biển nối hai bờ, xung trắng nhấp nháy dọc cáp; vệ tinh nhỏ mờ phía trên (không bản đồ)'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MAT-CAT
+  kind: diagram
+  description: 'Sơ đồ: mặt cắt tròn của sợi cáp — vỏ ngoài nâu, lớp dây thép trắng, lớp xanh, lõi nâu với các chấm vàng là sợi thuỷ tinh dẫn ánh sáng nhấp nháy'
+  colors:
+  - '#0078E0'
+  - '#5E270E'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NAM-CAP
+  kind: diagram
+  description: 'Sơ đồ: năm sợi cáp trắng nằm ngang, mỗi sợi có một dấu chéo cam nhấp nháy'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-GAU-NUOC
+  kind: diagram
+  description: 'Sơ đồ: gấu nước vàng tròn mũm mĩm tám chân lơ lửng giữa các vì sao trắng'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — ảnh lặn qua đáy biển
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — cáp đứt thì sao
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: tin nhắn đi dưới đáy biển'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEN-CAP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tin nhắn
+
+      lặn dưới biển!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 37
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Khổng lồ #4'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 25
+      y: 50
+      w: 40
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: sợi cáp phát sáng lớn dưới đáy, bạn nhỏ trên bờ cầm điện thoại; chữ móc 4 từ 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Gửi ảnh sang Mỹ: lặn qua đáy biển'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GUI-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'gửi ảnh
+
+      sang Mỹ?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên khi lời nói 'lặn qua đáy biển' (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Hơn 99% dữ liệu giữa các châu lục đi cáp biển
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'hơn 99%
+
+      đi cáp biển'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-BO
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Cáp to cỡ ống nước tưới cây
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VUON-ONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'to cỡ
+
+      ống nước'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Bên trong là sợi thuỷ tinh dẫn ánh sáng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'sợi thuỷ tinh
+
+      dẫn sáng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAT-CAT
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Móc giữa bài: cáp đứt thì sao?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CAP-DUT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cáp đứt
+
+      thì sao?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Móc giữa bài; Khỉ thắc mắc (phản ứng 2). Câu trả lời ở S03.
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: '2023: cả năm tuyến cáp của Việt Nam sự cố'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '2023: 5/5 tuyến
+
+      sự cố'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-NAM-CAP
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Mạng chậm, lưu lượng giảm tới ba phần tư
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MANG-CHAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giảm tới 3/4
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Sửa cáp bằng tàu riêng, mất mấy tháng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TAU-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sửa mất
+
+      mấy tháng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Mời bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GUI-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'bạn gửi xa
+
+      nhất tới đâu?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 6
+      y: 60
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: gấu nước'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập sau:
+
+      gấu nước'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GAU-NUOC
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.5
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

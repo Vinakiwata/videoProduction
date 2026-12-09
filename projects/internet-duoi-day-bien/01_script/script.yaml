@@ -1,0 +1,149 @@
+meta:
+  title: Tin nhắn của bạn chạy qua đáy đại dương 🌊
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được rằng tin nhắn, ảnh gửi ra nước ngoài đi qua cáp quang dưới đáy biển (hơn 99% dữ liệu giữa các châu lục), sợi cáp ngoài biển sâu chỉ to cỡ ống nước tưới cây và chở ánh sáng trong sợi thuỷ tinh, và khi cáp đứt (như năm 2023 ở Việt Nam) thì mạng đi quốc tế chậm hẳn; rồi bình luận và bấm Theo dõi để không lỡ tập sau.
+sources:
+- id: SRC1
+  title: TeleGeography - Do Submarine Cables Account For Over 99% of Intercontinental Data Traffic? (Alan Mauldin, 04/05/2023)
+  url: https://resources.telegeography.com/2023-mythbusting-part-3
+  accessed: '2026-12-09'
+  note: confirms submarine cables carry over 99% of intercontinental data traffic
+- id: SRC2
+  title: TeleGeography - Submarine Cable Frequently Asked Questions
+  url: https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions
+  accessed: '2026-12-09'
+  note: more than 600 active and planned cables (2026); deep-sea cables about as thick as a garden hose; optical fibers carry data as light
+- id: SRC3
+  title: Tuổi Trẻ News - Triple undersea cable issues disrupt Vietnam's global Internet
+  url: https://news.tuoitre.vn/triple-undersea-cable-issues-disrupt-vietnams-global-internet-10380452.htm
+  accessed: '2026-12-09'
+  note: in early 2023 all five systems connecting Vietnam encountered issues, cutting Internet traffic to the rest of the world by 75 percent
+- id: SRC4
+  title: Báo Trà Vinh (theo Bộ TT&TT) - 02 tuyến cáp quang biển kết nối Việt Nam với quốc tế đã được khôi phục (05/05/2023)
+  url: https://www.baotravinh.vn/khoa-hoc-va-cong-nghe/02-tuyen-cap-quang-bien-ket-noi-viet-nam-voi-quoc-te-da-duoc-khoi-phuc-28572.html
+  accessed: '2026-12-09'
+  note: Việt Nam có 5 tuyến cáp quốc tế (AAG, AAE-1, APG, IA, SMW3); trong 2022 và đầu 2023 cả 5 lần lượt gặp sự cố; đến 03/5/2023 mới sửa xong 2 tuyến
+- id: SRC5
+  title: Báo Nhân Dân - Ứng phó sự cố đứt cáp quang biển
+  url: https://nhandan.vn/ung-pho-su-co-dut-cap-quang-bien-post738418.html
+  accessed: '2026-12-09'
+  note: cáp quang biển quốc tế của Việt Nam gặp sự cố khoảng 10 lần mỗi năm; tháng 1/2023 có 4/5 tuyến cùng lúc bị sự cố
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ về điều ai cũng làm mỗi ngày
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Tin nhắn của bạn chạy qua đáy đại dương.
+    visual: 'Khung 0: mặt cắt biển — trên bờ bạn nhỏ cầm điện thoại, dưới đáy biển sợi cáp lớn phát sáng chạy ngang chiếm gần nửa khung; nhãn loạt ''Khổng lồ #4'''
+    on_screen_text: tin nhắn lặn dưới biển!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Gửi ảnh cho bạn ở Mỹ? Nó lặn qua đáy biển Thái Bình Dương!
+    visual: Cận bạn nhỏ bấm gửi ảnh; bong bóng tin nhắn bay khỏi điện thoại; Khỉ ngạc nhiên
+    on_screen_text: gửi ảnh sang Mỹ?
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+- id: S02
+  title: Sợi cáp
+  purpose: Gần như mọi dữ liệu giữa các châu lục đi trong cáp quang biển nhỏ như ống nước
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Hơn chín mươi chín phần trăm dữ liệu giữa các châu lục chạy trong cáp quang biển.
+    visual: Sơ đồ hai bờ biển, sợi cáp vàng uốn qua đáy biển nối hai bờ, chấm sáng chạy dọc; vệ tinh nhỏ mờ phía trên
+    on_screen_text: hơn 99% đi cáp biển
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S02-02
+    kind: voice
+    text: Ngoài biển sâu, sợi cáp chỉ to cỡ ống nước tưới cây.
+    visual: Bạn nhỏ trong vườn cầm ống nước tưới cây đặt cạnh khúc cáp cùng cỡ
+    on_screen_text: to cỡ ống nước
+    source_ids:
+    - SRC2
+    est_duration_s: 2.7
+  - id: S02-03
+    kind: voice
+    text: Bên trong là sợi thuỷ tinh mảnh như tóc, dẫn ánh sáng.
+    visual: Mặt cắt sợi cáp, các vòng bảo vệ, lõi có vài sợi thuỷ tinh phát sáng, ánh sáng chạy dọc
+    on_screen_text: sợi thuỷ tinh dẫn sáng
+    source_ids:
+    - SRC2
+    est_duration_s: 2.7
+  - id: S02-04
+    kind: voice
+    text: Vậy nếu sợi cáp bị đứt thì chuyện gì xảy ra?
+    visual: Sợi cáp dưới đáy biển đứt, hai đầu toé tia; Khỉ thắc mắc
+    on_screen_text: cáp đứt thì sao?
+    sfx:
+    - pop
+    est_duration_s: 2.5
+- id: S03
+  title: Cáp đứt
+  purpose: Sự cố 2023 ở Việt Nam cho thấy cáp quan trọng thế nào
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Đầu năm hai nghìn không trăm hai mươi ba, cả năm tuyến cáp quốc tế của Việt Nam đều gặp sự cố.
+    visual: Năm sợi cáp xếp hàng, lần lượt hiện dấu chéo; nhãn 2023
+    on_screen_text: '2023: 5/5 tuyến sự cố'
+    source_ids:
+    - SRC3
+    - SRC4
+    - SRC5
+    est_duration_s: 4.9
+  - id: S03-02
+    kind: voice
+    text: Mạng đi quốc tế chậm hẳn, có lúc lưu lượng giảm tới ba phần tư.
+    visual: Bạn nhỏ nhìn điện thoại xoay vòng chờ mãi, mặt chán
+    on_screen_text: giảm tới 3/4
+    source_ids:
+    - SRC3
+    est_duration_s: 3.3
+  - id: S03-03
+    kind: voice
+    text: Sửa cáp phải dùng tàu riêng, có tuyến mất mấy tháng.
+    visual: Tàu sửa cáp trên mặt biển, cần cẩu kéo sợi cáp từ đáy lên
+    on_screen_text: sửa mất mấy tháng
+    source_ids:
+    - SRC4
+    est_duration_s: 2.5
+- id: S04
+  title: Kết
+  purpose: Mời bình luận, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Bạn từng gửi tin nhắn đi xa nhất tới đâu? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ cầm điện thoại; bong bóng bình luận; Khỉ vui
+    on_screen_text: bạn gửi xa nhất tới đâu?
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: gấu nước, con vật sống sót cả ngoài không gian.'
+    visual: Gấu nước tròn mũm mĩm lơ lửng giữa các vì sao
+    on_screen_text: 'tập sau: gấu nước'
+    est_duration_s: 2.7
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 2.5
