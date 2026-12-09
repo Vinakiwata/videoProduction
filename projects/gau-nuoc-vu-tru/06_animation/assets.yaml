@@ -1,0 +1,325 @@
+assets:
+- id: A-VU-TRU
+  file: assets/A-VU-TRU.svg
+  kind: scene
+  description: Vũ trụ xanh đậm đầy sao, Trái Đất cong phía dưới; gấu nước hoạt hình màu kem tròn mũm mĩm, mắt to, tám chân mập, lơ lửng lớn giữa khung
+  layers:
+  - sky
+  - earth
+  - bear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 24
+    ax: 14
+    period_s: 2.4
+  - layer: sky
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+- id: A-KINH-LUP
+  file: assets/A-KINH-LUP.svg
+  kind: scene
+  description: Bãi cỏ có tảng đá phủ rêu; bạn nhỏ tóc búi đứng cạnh, cầm kính lúp lớn; trong kính là gấu nước đang bò trên rêu
+  layers:
+  - yard
+  - kid
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.2
+- id: A-KINH-VUI
+  file: assets/A-KINH-VUI.svg
+  kind: scene
+  description: Cùng cảnh kính lúp, bạn nhỏ cười — dùng cho lời mời bình luận
+  layers:
+  - yard
+  - kid
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-SAN-REU
+  file: assets/A-SAN-REU.svg
+  kind: scene
+  description: Sân nhà có bức tường gạch xám, chân tường phủ rêu xanh; bạn nhỏ đứng giữa sân; lấp lánh trên rêu
+  layers:
+  - yard
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-TAU-VT
+  file: assets/A-TAU-VT.svg
+  kind: scene
+  description: Con tàu vũ trụ tròn có hai tấm pin bay trên quỹ đạo, Trái Đất phía dưới; hộp mẫu cam mở nắp, mấy viên gấu nước khô
+  layers:
+  - sky
+  - earth
+  - ship
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ship
+    recipe: bob
+    amp: 20
+    ax: 24
+    period_s: 3.0
+  - layer: sky
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+- id: A-NHO-NUOC
+  file: assets/A-NHO-NUOC.svg
+  kind: scene
+  description: 'Bàn thí nghiệm: đĩa nước có gấu nước vừa tỉnh dậy và ba quả trứng; bạn nhỏ cầm ống nhỏ giọt, giọt nước rơi'
+  layers:
+  - room
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.9
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.0
+- id: A-BANG
+  file: assets/A-BANG.svg
+  kind: scene
+  description: Khối băng trong suốt có rêu ở đáy đang tan nhỏ giọt; gấu nước bên trong duỗi chân tỉnh dậy
+  layers:
+  - bg
+  - ice
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+  - layer: ice
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-HAT-CAT
+  file: assets/A-HAT-CAT.svg
+  kind: diagram
+  description: 'Sơ đồ: hạt cát cam lớn bên phải; gấu nước vàng nhỏ hơn bên dưới bên trái; bộ đồ phi hành gia trắng bị gạch chéo cam'
+  layers:
+  - sand
+  - bear
+  - suit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.4
+  - layer: suit
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-KHAY
+  file: assets/A-KHAY.svg
+  kind: diagram
+  description: 'Sơ đồ: khay mẫu trắng chứa bốn viên gấu nước khô màu cam; tia vũ trụ vàng nét đứt chiếu xuống nhấp nháy'
+  layers:
+  - tray
+  - rays
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: tray
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.8
+- id: A-CO-VIEN
+  file: assets/A-CO-VIEN.svg
+  kind: diagram
+  description: 'Sơ đồ: gấu nước vàng tỉnh táo, mũi tên trắng chỉ xuống viên co tròn cam (rút chân, gần như ngừng sống)'
+  layers:
+  - awake
+  - arrow
+  - tun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: awake
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: tun
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-TOM-TIT
+  file: assets/A-TOM-TIT.svg
+  kind: diagram
+  description: 'Sơ đồ: tôm tít cam sọc vàng, mắt tròn, giơ càng đấm sang trái, vệt tốc độ trắng'
+  layers:
+  - speed
+  - shrimp
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shrimp
+    recipe: bob
+    amp: 26
+    ax: 30
+    period_s: 0.8
+  - layer: speed
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — gấu nước ngay ngoài sân
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sống sao được ngoài vũ trụ
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
