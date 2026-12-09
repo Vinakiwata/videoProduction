@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 11 SVG thật + 4 PNG linh vật (/tmp/vg/ghep.png) đủ 13 khung, mỗi khung một điểm nhìn chính: áp phích lưỡi bốn vùng (móc, chiếm gần nửa khung), cận mặt bạn nhỏ lè lưỡi chạm thìa đường, lưỡi đầy chấm nụ vị giác, nụ vị giác năm múi, phòng thí nghiệm 1901, biểu đồ bốn đường gần phẳng, sách 1942, bàn thử vị 1974, bong bóng ''ngọt!'', cáp đáy biển, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: bản đồ bốn vùng (SRC4); đường ở cuống lưỡi vẫn ngọt (SRC3); chấm nụ vị giác khắp lưỡi (SRC1, SRC3); năm loại tế bào trong nụ (SRC2); đo quanh mép lưỡi 1901 (SRC4); bốn đường gần phẳng = chênh lệch nhỏ (SRC1, SRC3); sách 1942 vẽ lại thành vùng (SRC4, SRC3); thử vị khắp lưỡi 1974 (SRC5).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S01-02; pop Khỉ thắc mắc S02-04 (móc giữa bài); pop Khỉ vui S04-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; bạn nhỏ dùng chung head()/figure() kiểu chủ dự án đã duyệt (không vẽ bàn tay cận); cảnh dùng scene_colors; sơ đồ ≤ 4 màu nhận diện trên nền #0B3D91; không quá 2 sơ đồ liền nhau (S02-02, S02-03 rồi cảnh; S03-02, S03-03 rồi cảnh).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật mới: ''bản đồ vị giác sai!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn vùng ''đắng'', ''ngọt'' 48 px trên áp phích; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (6 cảnh _src/canh.py, 7 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: bạn nhỏ thở (bob), lấp lánh nhấp nháy, giọt nước rơi, chấm nụ vị nhấp nháy, nụ vị nhún, đường biểu đồ nhún, xung trên cáp nhấp nháy; vào bằng scale_in/pop/fade có ease.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: lưỡi, áp phích, bạn nhỏ, nhà khoa học, thìa, cốc, nụ vị giác, sách, cáp, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,73 âm tiết/giây (tổng khoảng 39 s), 13 khung, không khung nào quá 5 s; 10 giây đầu ở cảnh có nhân vật với 4 lần đổi hình (2,0–3,0 s, ngắn nhất có thể vì luật thời gian đọc chữ); móc giữa bài 'từ đâu?' ở khoảng 13,4 s, trả lời ở S03-03 (khoảng 21–25,7 s, sau nhịp thở khoảng 25 s).
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một lớp học và một áp phích lưỡi xuyên suốt (khung 0, S02-01, S02-04), một bạn nhỏ tóc búi với thìa đường (S01-02, S04-01); cắt cứng ở 10 giây đầu, crossfade khi đổi ý; thời gian đi một chiều 1901 → 1942 → 1974.'
+  fix: ''
