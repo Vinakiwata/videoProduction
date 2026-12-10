@@ -1,0 +1,151 @@
+meta:
+  title: Tôm tít đấm vỡ được cả kính bể cá 🦐
+  language: vi
+  target_duration_s: 40
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 40 giây, người xem giải thích lại được vì sao cú đấm của tôm tít mạnh đến mức làm vỡ kính bể cá — tay đấm tăng tốc như viên đạn nhờ một chiếc lò xo hình yên ngựa, nhanh tới mức xé nước thành bong bóng hơi, bong bóng vỡ đập con mồi thêm cú thứ hai; rồi bình luận và bấm Theo dõi để không lỡ tập sau.
+sources:
+- id: SRC1
+  title: Patek, Korff, Caldwell (2004) - Deadly strike mechanism of a mantis shrimp, Nature 428:819-820
+  url: https://doi.org/10.1038/428819a
+  accessed: '2026-12-10'
+  note: peacock mantis shrimp generates an extremely fast strike using a saddle-shaped exoskeletal spring; high-speed images show vapour bubbles forming and collapsing next to the prey (cavitation)
+- id: SRC2
+  title: UC Berkeley News - Mantis shrimp may have swiftest kick in the animal kingdom (21/04/2004)
+  url: https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml
+  accessed: '2026-12-10'
+  note: club reaches peak speeds of 23 m/s to shatter hard shells of prey such as snails
+- id: SRC3
+  title: National Geographic (Ed Yong) - The Mantis Shrimp Has the World's Fastest Punch (2008)
+  url: https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch
+  accessed: '2026-12-10'
+  note: in April 1998 a mantis shrimp smashed through quarter-inch-thick aquarium glass; strike finishes in under three thousandths of a second; each strike produced small flashes of light
+- id: SRC4
+  title: Smithsonian Institution - Behold the Mantis Shrimp (10/07/2018)
+  url: https://si.edu/newsdesk/snapshot/behold-mantis-shrimp
+  accessed: '2026-12-10'
+  note: typically 6-12 inches long; claws strike with the acceleration of a rifle bullet
+- id: SRC5
+  title: PBS Nature - Meet the Snail-Smashing, Fish-Spearing Mantis Shrimp
+  url: https://www.pbs.org/wnet/nature/blog/meet-snail-smashing-fish-spearing-mantis-shrimp
+  accessed: '2026-12-10'
+  note: clubbers create cavitation bubbles - pockets of vaporized water that implode, creating heat, light and sound; they crack shells of crustaceans and mollusks
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ về một con vật nhỏ
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Tôm tít đấm vỡ được cả kính bể cá.
+    visual: 'Khung 0: cận con tôm tít sặc sỡ lớn trong bể cá, tay đấm chạm vào kính, vết nứt toả ra; nhãn loạt ''Động vật kỳ lạ #2'''
+    on_screen_text: đấm vỡ kính bể!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC3
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Nó chỉ dài cỡ bàn tay, mà cú đấm tăng tốc như viên đạn!
+    visual: Bạn nhỏ áp bàn tay lên kính cạnh tôm tít dài bằng bàn tay; Khỉ ngạc nhiên
+    on_screen_text: dài cỡ bàn tay
+    sfx:
+    - pop
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+- id: S02
+  title: Cú đấm
+  purpose: Cú đấm cực nhanh nhờ lò xo hình yên ngựa
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Cú đấm chưa tới ba phần nghìn giây, nhanh khoảng tám mươi cây số mỗi giờ.
+    visual: Tay đấm vung theo vòng cung có vệt tốc độ, đồng hồ bấm giờ
+    on_screen_text: chưa tới 0,003 giây
+    source_ids:
+    - SRC3
+    - SRC2
+    est_duration_s: 3.5
+  - id: S02-02
+    kind: voice
+    text: Bí quyết là chiếc lò xo hình yên ngựa trong cánh tay, nén lại rồi bung ra.
+    visual: Lò xo cong như yên ngựa bị nén lại rồi bật ra, tay đấm phóng đi
+    on_screen_text: lò xo yên ngựa
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S02-03
+    kind: voice
+    text: Nhưng vì sao mỗi cú đấm lại trúng con mồi hai lần?
+    visual: Tôm tít trên rạn san hô đối diện con ốc; Khỉ thắc mắc
+    on_screen_text: trúng hai lần?
+    sfx:
+    - pop
+    est_duration_s: 2.7
+- id: S03
+  title: Bong bóng
+  purpose: Tay đấm xé nước thành bong bóng, bong bóng vỡ đánh cú thứ hai
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Tay đấm nhanh tới mức xé nước ra, tạo bong bóng hơi.
+    visual: Tay đấm lao tới, phía trước sinh ra bong bóng hơi
+    on_screen_text: xé nước thành bong bóng
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 2.7
+  - id: S03-02
+    kind: voice
+    text: Bong bóng vỡ ngay sau đó, đập thêm cú thứ hai, còn loé sáng.
+    visual: Bong bóng xẹp vỡ, toé tia sáng vàng, sóng va vào vỏ ốc
+    on_screen_text: cú thứ hai, loé sáng!
+    source_ids:
+    - SRC5
+    - SRC3
+    est_duration_s: 3.1
+  - id: S03-03
+    kind: voice
+    text: Nhờ vậy nó đập vỡ cả vỏ ốc, vỏ cua cứng.
+    visual: Tôm tít đập vỏ ốc trên rạn, vỏ vỡ toé mảnh
+    on_screen_text: vỡ vỏ ốc, vỏ cua
+    source_ids:
+    - SRC5
+    - SRC2
+    est_duration_s: 2.5
+  - id: S03-04
+    kind: voice
+    text: Năm một nghìn chín trăm chín mươi tám, một con tôm tít đã đấm thủng kính bể dày sáu li.
+    visual: Bể cá nứt vỡ, nước phụt ra; bạn nhỏ há miệng; nhãn 1998
+    on_screen_text: '1998: thủng kính 6 li'
+    source_ids:
+    - SRC3
+    est_duration_s: 4.4
+- id: S04
+  title: Kết
+  purpose: Mời bình luận, hứa tập sau, theo dõi
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Bạn nghĩ con vật nào đấm mạnh nhất? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ cạnh bể cá vẫy tay; bong bóng bình luận; Khỉ vui
+    on_screen_text: con nào đấm mạnh nhất?
+    sfx:
+    - pop
+    est_duration_s: 2.9
+  - id: S04-02
+    kind: voice
+    text: 'Tập sau: loài sứa không bao giờ chết vì già.'
+    visual: Con sứa trong suốt phát sáng lơ lửng
+    on_screen_text: 'tập sau: sứa'
+    est_duration_s: 2.2
+  - id: S04-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 2.5
