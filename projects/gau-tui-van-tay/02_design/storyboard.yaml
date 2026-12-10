@@ -15,6 +15,7 @@ assets:
   - '#0B3D91'
   - '#5E5E66'
   - '#6B4A2E'
+  - '#8A5A2B'
   - '#8C8C94'
   - '#B4B4BC'
   - '#E3BC78'
@@ -95,13 +96,11 @@ assets:
   - '#0A2A66'
   - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E270E'
   - '#5E5E66'
   - '#6B4A2E'
   - '#7CC36A'
-  - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
   - '#B4B4BC'
@@ -117,13 +116,11 @@ assets:
   - '#0A2A66'
   - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E270E'
   - '#5E5E66'
   - '#6B4A2E'
   - '#7CC36A'
-  - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
   - '#B4B4BC'
@@ -137,13 +134,13 @@ assets:
   description: Gấu túi mẹ ôm thân bạch đàn, gấu túi con thò đầu ra khỏi túi ở bụng
   colors:
   - '#0A2A66'
+  - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E270E'
   - '#5E5E66'
+  - '#6B4A2E'
   - '#7CC36A'
-  - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
   - '#B4B4BC'
@@ -155,13 +152,13 @@ assets:
   description: Gấu túi nhắm mắt ngủ ôm cây, chữ Z bay lên; huy hiệu dấu tích xanh
   colors:
   - '#0A2A66'
+  - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E270E'
   - '#5E5E66'
+  - '#6B4A2E'
   - '#7CC36A'
-  - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
   - '#B4B4BC'
@@ -173,13 +170,13 @@ assets:
   description: Gấu túi ôm cây, một tay vươn lên nắm chùm lá bạch đàn để chọn
   colors:
   - '#0A2A66'
+  - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E270E'
   - '#5E5E66'
+  - '#6B4A2E'
   - '#7CC36A'
-  - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
   - '#B4B4BC'
@@ -196,6 +193,7 @@ assets:
   - '#5E5E66'
   - '#6B4A2E'
   - '#8A5A2B'
+  - '#8C8C94'
   - '#B4B4BC'
   - '#FFC907'
   - '#FFFFFF'
@@ -247,8 +245,8 @@ assets:
   kind: scene
   description: 'Cận bàn tay gấu túi nắm cành bạch đàn: ba ngón vắt qua cành, móng cong bấu vỏ, hai ngón cái ôm từ dưới; lá xung quanh'
   colors:
+  - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E5E66'
   - '#7CC36A'
@@ -290,16 +288,13 @@ assets:
   description: Gấu túi trên cây và bạn nhỏ dưới gốc cùng nhìn một dấu vân tay lớn có dấu hỏi vàng
   colors:
   - '#0A2A66'
-  - '#0B3D91'
   - '#145A9E'
   - '#2F7A3A'
-  - '#4A98D6'
   - '#5AA84C'
   - '#5E270E'
   - '#5E5E66'
   - '#6B4A2E'
   - '#7CC36A'
-  - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
   - '#B4B4BC'
@@ -308,15 +303,19 @@ assets:
   - '#FF7A2F'
   - '#FFC907'
   - '#FFFFFF'
-- id: A-CA-MAP
+- id: A-ECH
   kind: scene
-  description: 'Biển cổ: cá mập xám bơi dưới nước; trên mặt nước là đất liền đá trơ trụi, chưa có cây'
+  description: Con ếch gỗ đông cứng phủ băng, mắt trắng đục, ngồi trên lá khô giữa tuyết rơi
   colors:
   - '#0A2A66'
-  - '#145A9E'
-  - '#5E5E66'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
   - '#8AA6CF'
-  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
   - '#FFFFFF'
 - id: A-HAI-VAN
   kind: diagram
@@ -1436,7 +1435,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Teaser: cá mập có trước cây cối'
+  purpose: 'Teaser: ếch đóng băng rồi sống lại'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -1444,7 +1443,7 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-CA-MAP
+    asset: A-ECH
     box:
       x: 0
       y: 0
@@ -1453,7 +1452,7 @@ shots:
   - id: e2
     text: 'tập sau:
 
-      cá mập'
+      ếch đóng băng'
     style: label
     font_px: 72
     color: '#FFC907'

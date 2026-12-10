@@ -1,0 +1,1434 @@
+meta:
+  title: Có loài ếch đóng băng cả mùa đông rồi sống lại
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Ếch gỗ vẽ theo bản chủ dự án duyệt 10/12/2026 (ech.py — thân nâu vàng, mặt nạ nâu sẫm qua mắt, viền môi trắng, chân sau gập ba đoạn, ngón có màng và núm); bản đông cứng phủ sương băng, mắt trắng đục. Cảnh rừng thông tuyết, mặt cắt hồ/đất, mặt cắt cơ thể dùng màu tự nhiên; sơ đồ (nhịp tim, tế bào, tim não, 60%, ba bước, dấu hỏi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #5' ở khung đầu; Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-ECH-BANG
+  kind: scene
+  description: Ếch gỗ đông cứng phủ băng sương, mắt trắng đục, ngồi trên lá khô giữa rừng thông tuyết; tinh thể băng lấp lánh
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-ECH-NHAY
+  kind: scene
+  description: Cùng rừng tuyết đang tan, ếch gỗ đã tan băng mở mắt, bật nhảy khỏi lớp lá
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#4A98D6'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-RUNG-TUYET
+  kind: scene
+  description: Rừng thông phủ tuyết; ếch gỗ nhỏ dưới lá khô; bạn nhỏ đứng nhìn, há miệng
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#2F7A3A'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NHIET-KE
+  kind: scene
+  description: Nhiệt kế lớn cắm trong tuyết, cột màu tụt sâu (âm 45 độ C), tuyết rơi
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-NHIET-KE2
+  kind: scene
+  description: Nhiệt kế trong tuyết, cột màu ở mức âm 34 độ C
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-HO
+  kind: scene
+  description: 'Mặt cắt hồ mùa đông: tuyết, lớp băng, nước sẫm; ếch xanh thường nằm dưới đáy bùn, bọt khí nhỏ'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#FFFFFF'
+- id: A-DAT-LA
+  kind: scene
+  description: 'Mặt cắt nền rừng: tuyết dày ở trên, lớp lá khô, ếch gỗ nằm dưới lá, đất nâu bên dưới'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-XRAY-1
+  kind: scene
+  description: 'Mặt cắt con ếch trên nền xanh đậm: tim cam, gan nâu, mạch máu; băng trắng phủ da và lan theo mạch'
+  colors:
+  - '#0A2A66'
+  - '#0B3D91'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-XRAY-2
+  kind: scene
+  description: 'Cùng mặt cắt: băng bao quanh tim và gan, tinh thể băng trong bụng'
+  colors:
+  - '#0A2A66'
+  - '#0B3D91'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-XRAY-3
+  kind: scene
+  description: 'Cùng mặt cắt: gan toả hạt đường vàng tràn khắp cơ thể theo mạch máu'
+  colors:
+  - '#0A2A66'
+  - '#0B3D91'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-MAT-ECH
+  kind: scene
+  description: 'Cận đầu ếch gỗ đông cứng: mắt trắng đục, sương băng phủ, tinh thể băng'
+  colors:
+  - '#0A2A66'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-DUONG
+  kind: scene
+  description: 'Bàn bếp: núi đường viên cao bên trái (ếch), hai viên bên phải (người); ếch nhỏ ngồi cạnh, bạn nhỏ sau bàn'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LICH
+  kind: scene
+  description: Tờ lịch lớn lật nhiều trang giữa trời tuyết; ếch đông cứng dưới tuyết
+  colors:
+  - '#0A2A66'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NGAY-DEM
+  kind: scene
+  description: Nửa trên ban ngày nắng nhạt (ếch hơi tan), nửa dưới ban đêm trăng (ếch đông lại); hạt đường tăng dần
+  colors:
+  - '#0A2A66'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-XUAN
+  kind: scene
+  description: 'Mùa xuân: mặt trời toả nắng, tuyết tan thành vũng, cỏ non; ếch gỗ đã tan băng'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-VUNG-NUOC
+  kind: scene
+  description: 'Vũng nước tuyết tan giữa cỏ xuân: hai con ếch gỗ và chùm trứng tròn'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-ECH-VUI
+  kind: scene
+  description: 'Bãi cỏ xuân nắng: ếch gỗ nhảy, bạn nhỏ cười — dùng cho lời mời bình luận'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E270E'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HA-MA
+  kind: scene
+  description: Hà mã ngâm mình dưới sông, lưng và đầu nhô lên, da loáng những giọt chất lỏng đỏ cam
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-TIM-CHAM
+  kind: diagram
+  description: 'Sơ đồ: trái tim cam nhấp nháy chậm, đường nhịp tim trắng thưa với chấm vàng chạy dọc'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TE-BAO
+  kind: diagram
+  description: 'Sơ đồ: các tế bào tròn trắng chứa hạt đường vàng; tinh thể băng xanh chỉ nằm ở khe giữa các tế bào'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TIM-NAO
+  kind: diagram
+  description: 'Sơ đồ: tim và não trắng mờ, đường thẳng phía dưới — không còn nhịp'
+  colors:
+  - '#0078E0'
+  - '#0B3D91'
+  - '#FFFFFF'
+- id: A-60
+  kind: diagram
+  description: 'Sơ đồ: bóng con ếch vàng, phần trên đường nét đứt phủ trắng (băng) — khoảng 60% cơ thể'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BA-BUOC
+  kind: diagram
+  description: 'Sơ đồ ba bước từ trên xuống: tim cam → não trắng → chân ếch vàng, mũi tên trắng'
+  colors:
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TIM-HOI
+  kind: diagram
+  description: 'Sơ đồ: trái tim cam lớn đập nhanh với dấu hỏi trắng'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — tim ngừng mà không chết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: ếch đóng băng rồi sống lại'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ECH-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đóng băng
+
+      rồi sống lại!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #5'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: con ếch đông cứng mắt trắng lớn giữa khung; chữ móc 4 từ 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bằng chứng ngay giây 2: ếch tan băng bật nhảy (bài học số liệu video mây)'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ECH-NHAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tim ngừng
+
+      nhiều tháng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Ếch gỗ ở rừng lạnh Alaska, bạn nhỏ nhìn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-RUNG-TUYET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ếch gỗ ở Alaska
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Nhiệt kế tụt âm 45 độ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHIET-KE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: âm 45 °C
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Ếch thường trốn dưới đáy hồ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ếch thường:
+
+      dưới đáy hồ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Ếch gỗ chỉ nằm dưới lá khô
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAT-LA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ếch gỗ:
+
+      dưới lá khô'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: Câu hỏi móc 1; Khỉ thắc mắc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAT-LA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chết cóng?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Băng len từ da theo mạch máu
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-XRAY-1
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'băng len
+
+      từ ngoài vào'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Băng bao quanh cơ quan
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-XRAY-2
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'băng bao quanh
+
+      cơ quan'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Mắt trắng đục
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAT-ECH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mắt trắng đục
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Tim đập chậm dần để đưa đường đi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tim đập
+
+      chậm dần'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TIM-CHAM
+    box: &id003
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: Tim ngừng, cứng như đá
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ECH-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tim ngừng đập
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-06-a
+  segment: S03-06
+  span:
+  - 0
+  - 1
+  purpose: Câu hỏi móc 2; Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ECH-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vì sao?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S03-07-a
+  segment: S03-07
+  span:
+  - 0
+  - 1
+  purpose: Gan tiết đường khắp cơ thể
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-XRAY-3
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: gan tiết đường
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-08-a
+  segment: S03-08
+  span:
+  - 0
+  - 1
+  purpose: Đường trong tế bào như chất chống đông
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: đường chống đông
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TE-BAO
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-09-a
+  segment: S03-09
+  span:
+  - 0
+  - 1
+  purpose: Băng chỉ ở khe giữa các tế bào
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'băng chỉ
+
+      ở ngoài'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TE-BAO
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-10-a
+  segment: S03-10
+  span:
+  - 0
+  - 1
+  purpose: Đường máu gấp 100 lần
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đường máu
+
+      gấp 100 lần'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-11-a
+  segment: S03-11
+  span:
+  - 0
+  - 1
+  purpose: Người chỉ vài lần đã hại
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'người: vài lần
+
+      đã hại'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi móc 3: bao lâu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LICH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: bao lâu?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Đông cứng tới 7 tháng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LICH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tới 7 tháng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Không lên nổi âm 34 độ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHIET-KE2
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'không lên nổi
+
+      âm 34 °C'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Tan, đông, tích đường
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NGAY-DEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tan, đông,
+
+      tích đường'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Tim và não im lặng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tim, não
+
+      im lặng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TIM-NAO
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: Tới 60% cơ thể thành băng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 60% thành băng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-60
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi móc 4: sống lại thế nào'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-XUAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sống lại?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Tan từ trong ra: tim, não, chân'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tim, não,
+
+      rồi tới chân'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BA-BUOC
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Chưa ai biết vì sao tim đập lại
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'chưa ai biết
+
+      vì sao'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TIM-HOI
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Dậy sớm đẻ trứng ở vũng tuyết tan
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VUNG-NUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đẻ trứng sớm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Mời bình luận; Khỉ vui
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ECH-VUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bạn muốn
+
+      dậy ngày nào?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 36
+      y: 33
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: 'ngày
+
+      sinh nhật!'
+    style: label
+    font_px: 52
+    color: '#FFC907'
+    box:
+      x: 38
+      y: 34.5
+      w: 40
+      h: 8.6
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: 'Teaser: hà mã mồ hôi đỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HA-MA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tập sau:
+
+      hà mã'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

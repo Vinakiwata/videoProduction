@@ -1,0 +1,322 @@
+meta:
+  title: Có loài ếch đóng băng cả mùa đông rồi sống lại 🐸
+  language: vi
+  target_duration_s: 105
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 100 giây, người xem giải thích lại được ếch gỗ ở Bắc Mỹ để cơ thể đóng băng cứng qua mùa đông: tim ngừng đập, không thở; gan tiết rất nhiều đường làm chất chống đông giữ tế bào không vỡ, băng chỉ đóng bên ngoài tế bào; ở Alaska chúng đông cứng tới khoảng bảy tháng; mùa xuân tan từ trong ra ngoài, tim đập trước; rồi bình luận và bấm Theo dõi để không lỡ tập sau.'
+  pronunciation:
+    Alaska: A lát ca
+sources:
+- id: SRC1
+  title: 'US National Park Service (Gates of the Arctic) - Wood Frog: Biological Miracle'
+  url: https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm
+  accessed: '2026-12-10'
+  note: 'most frogs hibernate under water; ice fills abdominal cavity, encases organs; eyes turn white as lens freezes; no heartbeat, breathing, movement; liver glucose into every cell, prevents cells freezing; ice outside cells not inside; blood sugar ~100x normal, humans damaged at 2–10x; winter -50°F; thaw inside out: heart, brain, legs; scientists don''t know what restarts heart; early spring, breed in snowmelt pools'
+- id: SRC2
+  title: 'AccuWeather - Frogsicles: Wood frogs freeze to survive harsh Alaskan winter (Larson et al., Journal of Experimental Biology, 2014)'
+  url: https://accuweather.com/en/weather-news/frogsicles-wood-frogs-freeze-to-survive-harsh-alaskan-winter/400600
+  accessed: '2026-12-10'
+  note: frozen about seven months, none died; days not above -30°F; freeze-thaw in autumn builds glucose; urea and glucose; no heart or brain activity while frozen
+- id: SRC3
+  title: Audubon - These frogs freeze to survive the Alaskan winter
+  url: https://audubon.org/news/frogs-freeze-survive-alaskan-winter
+  accessed: '2026-12-10'
+  note: up to seven months, up to 60 percent of body frozen, stop breathing, heart stops beating (Brian Barnes, University of Alaska Fairbanks)
+- id: SRC4
+  title: National Geographic - These animals can freeze solid in winter. Here's how they survive
+  url: https://www.nationalgeographic.com/animals/article/animals-freeze-then-thaw-explained
+  accessed: '2026-12-10'
+  note: wood frog freezes solid in winter, thaws in spring; ice comes from outside, skin freezes, ice penetrates; one of most studied freezing animals
+- id: SRC5
+  title: 'PBS NOVA - Frozen frogs: Expert Q&A (Jon Costanzo, Miami University)'
+  url: https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/
+  accessed: '2026-12-10'
+  note: heart beats slowly for hours after tissues start freezing to circulate glucose; later heart stops completely, ice in heart; tolerated days to months; on thawing contractions resume spontaneously
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ và nâng lên
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Có loài ếch đóng băng cả mùa đông rồi sống lại.
+    visual: 'Khung 0: con ếch gỗ phủ băng trắng, mắt trắng đục, nằm trên lá khô dưới tuyết, chiếm gần nửa khung; nhãn loạt ''Động vật kỳ lạ #5'''
+    on_screen_text: đóng băng rồi sống lại!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 2.5
+  - id: S01-02
+    kind: voice
+    text: Tim ngừng đập, không thở suốt nhiều tháng, vậy mà mùa xuân nó lại nhảy đi!
+    visual: Băng tan, con ếch mở mắt và nhảy ra khỏi lớp lá
+    on_screen_text: tim ngừng nhiều tháng
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.5
+- id: S02
+  title: Nó là ai
+  purpose: Ếch gỗ ở rừng lạnh Bắc Mỹ, trốn rét trên mặt đất
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Đó là ếch gỗ, sống trong những khu rừng lạnh ở Bắc Mỹ, tới tận bang Alaska.
+    visual: Rừng lá kim phủ tuyết; con ếch gỗ màu nâu có mặt nạ sẫm quanh mắt; bạn nhỏ mặc áo ấm đứng nhìn
+    on_screen_text: ếch gỗ ở Alaska
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S02-02
+    kind: voice
+    text: Mùa đông ở đó có thể lạnh tới âm bốn mươi lăm độ C.
+    visual: Nhiệt kế tụt xuống âm 45 độ, tuyết rơi dày
+    on_screen_text: âm 45 °C
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S02-03
+    kind: voice
+    text: Phần lớn loài ếch trốn rét dưới đáy ao hồ, nơi nước không đóng băng.
+    visual: 'Mặt cắt hồ: lớp băng trên, ếch thường nằm dưới đáy nước'
+    on_screen_text: 'ếch thường: dưới đáy hồ'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+  - id: S02-04
+    kind: voice
+    text: Nhưng ếch gỗ chỉ chui dưới lớp lá khô trên mặt đất.
+    visual: 'Mặt cắt đất: ếch gỗ nằm dưới lớp lá khô, trên là tuyết'
+    on_screen_text: 'ếch gỗ: dưới lá khô'
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 2.7
+  - id: S02-05
+    kind: voice
+    text: Vậy làm sao nó không chết cóng?
+    visual: Khỉ thắc mắc cạnh con ếch dưới tuyết
+    on_screen_text: sao không chết cóng?
+    source_ids:
+    - SRC1
+    est_duration_s: 1.6
+- id: S03
+  title: Đóng băng
+  purpose: Băng ngoài tế bào, đường chống đông trong tế bào
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Băng bắt đầu từ lớp da, rồi theo mạch máu len dần vào trong.
+    visual: 'Mặt cắt con ếch: băng trắng phủ da rồi chạy theo mạch máu vào trong'
+    on_screen_text: băng len từ ngoài vào
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S03-02
+    kind: voice
+    text: Băng tràn vào bụng và bao quanh các cơ quan của nó.
+    visual: 'Mặt cắt con ếch: băng xanh trắng lan vào bụng, bao quanh tim, gan'
+    on_screen_text: băng bao quanh cơ quan
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 2.7
+  - id: S03-03
+    kind: voice
+    text: Đôi mắt chuyển sang màu trắng đục, vì thuỷ tinh thể trong mắt đóng băng.
+    visual: 'Cận mắt ếch: tròng đen chuyển trắng đục'
+    on_screen_text: mắt trắng đục
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+  - id: S03-04
+    kind: voice
+    text: Trước khi ngừng hẳn, tim còn đập chậm vài nhịp mỗi phút suốt nhiều giờ, để kịp đưa đường đi khắp cơ thể.
+    visual: Trái tim ếch đập chậm, đường nhịp tim thưa dần, hạt đường vàng chạy theo mạch
+    on_screen_text: tim đập chậm dần
+    source_ids:
+    - SRC5
+    est_duration_s: 5.1
+  - id: S03-05
+    kind: voice
+    text: Rồi tim ngừng đập, phổi ngừng thở, toàn thân cứng như cục đá.
+    visual: Đường nhịp tim chạy rồi thành đường thẳng; con ếch cứng đờ
+    on_screen_text: tim ngừng đập
+    source_ids:
+    - SRC1
+    - SRC3
+    - SRC5
+    est_duration_s: 2.9
+  - id: S03-06
+    kind: voice
+    text: Vậy điều gì giữ cho nó không chết?
+    visual: Con ếch đông cứng, Khỉ ngạc nhiên, dấu hỏi
+    on_screen_text: sao không chết?
+    source_ids:
+    - SRC1
+    est_duration_s: 1.8
+  - id: S03-07
+    kind: voice
+    text: 'Bí mật nằm ở lá gan: nó tiết ra thật nhiều đường, tràn vào từng tế bào.'
+    visual: Gan phát ra các hạt đường vàng chảy theo mạch máu vào các tế bào
+    on_screen_text: gan tiết đường
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 3.8
+  - id: S03-08
+    kind: voice
+    text: Đường giống như chất chống đông, giữ cho bên trong tế bào không bị đóng băng.
+    visual: Tế bào tròn chứa hạt đường, băng không vào được bên trong
+    on_screen_text: đường = chất chống đông
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+  - id: S03-09
+    kind: voice
+    text: Băng chỉ đóng ở bên ngoài tế bào, nên tế bào không bị vỡ.
+    visual: 'Sơ đồ: tế bào nguyên vẹn, tinh thể băng chỉ nằm ở khe giữa các tế bào'
+    on_screen_text: băng chỉ ở ngoài
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S03-10
+    kind: voice
+    text: Lượng đường trong máu nó cao gấp khoảng một trăm lần bình thường.
+    visual: 'Hai cột: bình thường và ếch ngủ đông cao gấp 100 lần'
+    on_screen_text: đường máu gấp 100 lần
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S03-11
+    kind: voice
+    text: Với con người, đường máu chỉ cao gấp vài lần đã gây hại rồi.
+    visual: Cột người nhỏ có dấu cảnh báo
+    on_screen_text: 'người: vài lần đã hại'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+- id: S04
+  title: Bao lâu
+  purpose: Đông cứng tới bảy tháng ở Alaska
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Vậy nó nằm đông cứng được bao lâu?
+    visual: Khỉ thắc mắc, lịch xé từng tờ
+    on_screen_text: bao lâu?
+    source_ids:
+    - SRC2
+    est_duration_s: 1.8
+  - id: S04-02
+    kind: voice
+    text: Ở Alaska, các nhà khoa học thấy ếch gỗ đông cứng tới khoảng bảy tháng, mà không con nào chết.
+    visual: Lịch lật từ tháng 10 tới tháng 4, con ếch đông cứng dưới tuyết
+    on_screen_text: tới 7 tháng
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.4
+  - id: S04-03
+    kind: voice
+    text: Có những ngày nhiệt độ không lên nổi âm ba mươi tư độ C.
+    visual: Nhiệt kế đứng ở âm 34 độ, gió tuyết
+    on_screen_text: không lên nổi âm 34 °C
+    source_ids:
+    - SRC2
+    est_duration_s: 3.1
+  - id: S04-04
+    kind: voice
+    text: Mùa thu, ếch tan rồi lại đóng băng nhiều lần, mỗi lần tích thêm đường để chống rét.
+    visual: 'Ngày: băng tan một chút, đêm: đóng lại; hạt đường trong ếch tăng dần'
+    on_screen_text: tan, đông, tích đường
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.0
+  - id: S04-05
+    kind: voice
+    text: Khi đã đông cứng, tim và não của nó hoàn toàn im lặng.
+    visual: Tim và não ếch mờ xám, không có nhịp
+    on_screen_text: tim, não im lặng
+    source_ids:
+    - SRC2
+    est_duration_s: 2.9
+  - id: S04-06
+    kind: voice
+    text: Có lúc, tới sáu mươi phần trăm cơ thể con ếch đã hoá thành băng.
+    visual: 'Con ếch với vạch đo: 60% thân màu băng trắng'
+    on_screen_text: 60% thành băng
+    source_ids:
+    - SRC3
+    est_duration_s: 3.3
+- id: S05
+  title: Sống lại
+  purpose: Tan từ trong ra ngoài, chưa ai biết vì sao tim đập lại
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy mùa xuân, nó sống lại thế nào?
+    visual: Mặt trời mùa xuân, tuyết tan quanh con ếch
+    on_screen_text: sống lại thế nào?
+    source_ids:
+    - SRC1
+    est_duration_s: 1.8
+  - id: S05-02
+    kind: voice
+    text: 'Ếch tan băng từ trong ra ngoài: tim đập trước, rồi não hoạt động, cuối cùng chân mới cử động.'
+    visual: 'Sơ đồ ba bước: tim đập → não sáng → chân cử động'
+    on_screen_text: tim → não → chân
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 4.4
+  - id: S05-03
+    kind: voice
+    text: Điều kỳ lạ là các nhà khoa học vẫn chưa biết điều gì làm tim nó đập lại.
+    visual: Trái tim ếch với dấu hỏi lớn
+    on_screen_text: chưa ai biết vì sao
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S05-04
+    kind: voice
+    text: Nhờ dậy sớm, ếch gỗ đẻ trứng ngay trong những vũng nước tuyết tan.
+    visual: Vũng nước tuyết tan có ếch gỗ và chùm trứng
+    on_screen_text: đẻ trứng sớm
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+- id: S06
+  title: Kết
+  purpose: Mời bình luận, teaser, theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Nếu được ngủ một giấc bảy tháng như ếch gỗ, bạn muốn thức dậy vào ngày nào? Bình luận cho Khỉ nhé!
+    visual: Khỉ vui, bạn nhỏ cười cạnh con ếch đang nhảy
+    on_screen_text: bạn muốn dậy ngày nào?
+    sfx:
+    - pop
+    source_ids: []
+    est_duration_s: 4.9
+  - id: S06-02
+    kind: voice
+    text: 'Tập sau: con vật có mồ hôi màu đỏ như máu.'
+    visual: Con hà mã ngâm mình dưới sông, da loáng những giọt chất lỏng đỏ cam
+    on_screen_text: 'tập sau: hà mã'
+    source_ids: []
+    est_duration_s: 2.5
+  - id: S06-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    source_ids: []
+    est_duration_s: 2.5

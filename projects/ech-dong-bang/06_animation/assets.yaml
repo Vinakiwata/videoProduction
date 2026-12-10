@@ -1,0 +1,621 @@
+assets:
+- id: A-ECH-BANG
+  file: assets/A-ECH-BANG.svg
+  kind: scene
+  description: Ếch gỗ đông cứng phủ băng sương, mắt trắng đục, ngồi trên lá khô giữa rừng thông tuyết; tinh thể băng lấp lánh
+  layers:
+  - bg
+  - leaves
+  - frog
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-ECH-NHAY
+  file: assets/A-ECH-NHAY.svg
+  kind: scene
+  description: Cùng rừng tuyết đang tan, ếch gỗ đã tan băng mở mắt, bật nhảy khỏi lớp lá
+  layers:
+  - bg
+  - leaves
+  - frog
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 60
+    ax: 40
+    period_s: 0.9
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+- id: A-RUNG-TUYET
+  file: assets/A-RUNG-TUYET.svg
+  kind: scene
+  description: Rừng thông phủ tuyết; ếch gỗ nhỏ dưới lá khô; bạn nhỏ đứng nhìn, há miệng
+  layers:
+  - bg
+  - frog
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+  - layer: frog
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.8
+- id: A-NHIET-KE
+  file: assets/A-NHIET-KE.svg
+  kind: scene
+  description: Nhiệt kế lớn cắm trong tuyết, cột màu tụt sâu (âm 45 độ C), tuyết rơi
+  layers:
+  - bg
+  - thermo
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: thermo
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-NHIET-KE2
+  file: assets/A-NHIET-KE2.svg
+  kind: scene
+  description: Nhiệt kế trong tuyết, cột màu ở mức âm 34 độ C
+  layers:
+  - bg
+  - thermo
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: thermo
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-HO
+  file: assets/A-HO.svg
+  kind: scene
+  description: 'Mặt cắt hồ mùa đông: tuyết, lớp băng, nước sẫm; ếch xanh thường nằm dưới đáy bùn, bọt khí nhỏ'
+  layers:
+  - bg
+  - frog
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.2
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-DAT-LA
+  file: assets/A-DAT-LA.svg
+  kind: scene
+  description: 'Mặt cắt nền rừng: tuyết dày ở trên, lớp lá khô, ếch gỗ nằm dưới lá, đất nâu bên dưới'
+  layers:
+  - bg
+  - frog
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.2
+  - layer: fx
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 2.0
+- id: A-XRAY-1
+  file: assets/A-XRAY-1.svg
+  kind: scene
+  description: 'Mặt cắt con ếch trên nền xanh đậm: tim cam, gan nâu, mạch máu; băng trắng phủ da và lan theo mạch'
+  layers:
+  - bg
+  - frog
+  - ice
+  - sugar
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ice
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: frog
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.2
+- id: A-XRAY-2
+  file: assets/A-XRAY-2.svg
+  kind: scene
+  description: 'Cùng mặt cắt: băng bao quanh tim và gan, tinh thể băng trong bụng'
+  layers:
+  - bg
+  - frog
+  - ice
+  - sugar
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ice
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.0
+  - layer: frog
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.2
+- id: A-XRAY-3
+  file: assets/A-XRAY-3.svg
+  kind: scene
+  description: 'Cùng mặt cắt: gan toả hạt đường vàng tràn khắp cơ thể theo mạch máu'
+  layers:
+  - bg
+  - frog
+  - ice
+  - sugar
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sugar
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: frog
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.2
+- id: A-MAT-ECH
+  file: assets/A-MAT-ECH.svg
+  kind: scene
+  description: 'Cận đầu ếch gỗ đông cứng: mắt trắng đục, sương băng phủ, tinh thể băng'
+  layers:
+  - bg
+  - frog
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.4
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-DUONG
+  file: assets/A-DUONG.svg
+  kind: scene
+  description: 'Bàn bếp: núi đường viên cao bên trái (ếch), hai viên bên phải (người); ếch nhỏ ngồi cạnh, bạn nhỏ sau bàn'
+  layers:
+  - bg
+  - kid
+  - table
+  - cubes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cubes
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-LICH
+  file: assets/A-LICH.svg
+  kind: scene
+  description: Tờ lịch lớn lật nhiều trang giữa trời tuyết; ếch đông cứng dưới tuyết
+  layers:
+  - bg
+  - cal
+  - frog
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cal
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: frog
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.4
+- id: A-NGAY-DEM
+  file: assets/A-NGAY-DEM.svg
+  kind: scene
+  description: Nửa trên ban ngày nắng nhạt (ếch hơi tan), nửa dưới ban đêm trăng (ếch đông lại); hạt đường tăng dần
+  layers:
+  - bg
+  - frog
+  - sugar
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sugar
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: frog
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.0
+- id: A-XUAN
+  file: assets/A-XUAN.svg
+  kind: scene
+  description: 'Mùa xuân: mặt trời toả nắng, tuyết tan thành vũng, cỏ non; ếch gỗ đã tan băng'
+  layers:
+  - bg
+  - frog
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.8
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-VUNG-NUOC
+  file: assets/A-VUNG-NUOC.svg
+  kind: scene
+  description: 'Vũng nước tuyết tan giữa cỏ xuân: hai con ếch gỗ và chùm trứng tròn'
+  layers:
+  - bg
+  - eggs
+  - frog
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eggs
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.2
+  - layer: frog
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-ECH-VUI
+  file: assets/A-ECH-VUI.svg
+  kind: scene
+  description: 'Bãi cỏ xuân nắng: ếch gỗ nhảy, bạn nhỏ cười — dùng cho lời mời bình luận'
+  layers:
+  - bg
+  - frog
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 50
+    ax: 30
+    period_s: 0.9
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 3
+    period_s: 1.2
+- id: A-HA-MA
+  file: assets/A-HA-MA.svg
+  kind: scene
+  description: Hà mã ngâm mình dưới sông, lưng và đầu nhô lên, da loáng những giọt chất lỏng đỏ cam
+  layers:
+  - bg
+  - hippo
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.4
+  - layer: fx
+    recipe: bob
+    amp: 6
+    ax: 20
+    period_s: 1.6
+- id: A-TIM-CHAM
+  file: assets/A-TIM-CHAM.svg
+  kind: diagram
+  description: 'Sơ đồ: trái tim cam nhấp nháy chậm, đường nhịp tim trắng thưa với chấm vàng chạy dọc'
+  layers:
+  - heart
+  - ecg
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: pulse_opacity
+    lo: 0.45
+    hi: 1.0
+    period_s: 1.8
+  - layer: heart
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.8
+  - layer: ecg
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.8
+  - layer: dot
+    recipe: along
+    paths:
+    - M40 420 L160 420 L176 380 L192 460 L208 420 L380 420 L396 380 L412 460 L428 420 L560 420
+    count: 1
+    period_s: 3.0
+- id: A-TE-BAO
+  file: assets/A-TE-BAO.svg
+  kind: diagram
+  description: 'Sơ đồ: các tế bào tròn trắng chứa hạt đường vàng; tinh thể băng xanh chỉ nằm ở khe giữa các tế bào'
+  layers:
+  - cells
+  - ice
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ice
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: cells
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+- id: A-TIM-NAO
+  file: assets/A-TIM-NAO.svg
+  kind: diagram
+  description: 'Sơ đồ: tim và não trắng mờ, đường thẳng phía dưới — không còn nhịp'
+  layers:
+  - organs
+  - flat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: organs
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 0.8
+    period_s: 2.4
+  - layer: organs
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.4
+- id: A-60
+  file: assets/A-60.svg
+  kind: diagram
+  description: 'Sơ đồ: bóng con ếch vàng, phần trên đường nét đứt phủ trắng (băng) — khoảng 60% cơ thể'
+  layers:
+  - frog
+  - ice
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ice
+    recipe: twinkle
+    lo: 0.75
+    hi: 1
+    period_s: 1.4
+  - layer: line
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-BA-BUOC
+  file: assets/A-BA-BUOC.svg
+  kind: diagram
+  description: 'Sơ đồ ba bước từ trên xuống: tim cam → não trắng → chân ếch vàng, mũi tên trắng'
+  layers:
+  - steps
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: steps
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+- id: A-TIM-HOI
+  file: assets/A-TIM-HOI.svg
+  kind: diagram
+  description: 'Sơ đồ: trái tim cam lớn đập nhanh với dấu hỏi trắng'
+  layers:
+  - heart
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+  - layer: q
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — tim ngừng mà không chết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

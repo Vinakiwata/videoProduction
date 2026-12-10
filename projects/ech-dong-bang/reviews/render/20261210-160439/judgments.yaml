@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — ếch đông cứng + chữ móc + nhãn loạt; ếch tan băng nhảy; rừng tuyết; nhiệt kế; mặt cắt hồ và nền rừng; mặt cắt cơ thể ba giai đoạn; mắt trắng; nhịp tim; tế bào; núi đường; lịch; ngày–đêm; 60%; mùa xuân; ba bước; vũng trứng; lời mời; hà mã; màn kết.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 3216 khung (107,2 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 1 s (/tmp/cm/crop.png — viền sương nét đứt, tinh thể băng, mặt nạ nâu, ngón có núm): nét sạch, không vỡ khối. freezedetect n=0,002 d=3: không có đoạn tĩnh ≥ 3 s.'
+  fix: ''

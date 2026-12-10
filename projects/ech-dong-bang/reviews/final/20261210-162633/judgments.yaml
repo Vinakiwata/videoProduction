@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 31/31 mục; phụ đề master trùng từng chữ với 01_script/script.yaml (443/443 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (31 khung hình + khung cuối). Mạch một chiều: móc ''Có loài ếch đóng băng cả mùa đông rồi sống lại'' trên con ếch đông cứng ngay khung 0, leo thang bằng hình ếch tan băng nhảy đi ở 2,4 s; ếch gỗ Alaska, âm 45 °C, ếch thường dưới đáy hồ, ếch gỗ dưới lá (6,5–19,9 s) → câu hỏi 1 ở 20,0 s, trả lời 22,2 s: băng len vào, quanh cơ quan, mắt trắng, tim chậm rồi ngừng (22,2–40,2 s) → câu hỏi 2 ở 40,3 s, trả lời 42,2 s: gan tiết đường, chống đông, băng chỉ ngoài tế bào, đường gấp 100 lần (42,2–60,3 s) → câu hỏi 3 ở 60,4 s: 7 tháng, âm 34 °C, tan–đông tích đường, tim não im lặng, 60% thành băng (62,3–81,6 s) → câu hỏi 4 ở 81,7 s: tan từ trong ra, chưa ai biết vì sao tim đập lại, đẻ trứng sớm (83,9–96,0 s); mời bình luận, teaser hà mã, theo dõi (96,1–107,2 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 3,4 s — không nền vàng hay đỏ (FIN-A09 đạt). Lần dựng trước có 5,3 s ở 31,9–37,2 s (sơ đồ nhịp tim chậm) → đã cho tim đập phồng–xẹp và đường nhịp nhấp nháy ở 06, dựng lại 07–10. freezedetect n=0,002 d=3 trên bản render: không có đoạn nào.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''đóng băng rồi sống lại!'', ''Động vật kỳ lạ #5'', ''tim ngừng nhiều tháng'', ''ếch gỗ ở Alaska'', ''âm 45 °C'', ''chết cóng?'', ''băng len từ ngoài vào'', ''mắt trắng đục'', ''vì sao?'', ''gan tiết đường'', ''đường máu gấp 100 lần'', ''tới 7 tháng'', ''60% thành băng'', ''tim, não, rồi tới chân'', ''ngày sinh nhật!'', ''tập sau: hà mã'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trên hình, trong mô tả và khai báo từ 08/12/2026 (kênh không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); chủ dự án tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Khung cuối 107,2 s chỉ có logo, lời cảm ơn và nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 90/100.
+
+    - Nội dung 19/20: 5 nguồn (Cục Công viên Quốc gia Mỹ, nghiên cứu Đại học Alaska Fairbanks 2014, Audubon, National Geographic, PBS NOVA); hiện tượng đã được xác nhận, không tranh cãi; giải thích đủ sâu (băng ngoài tế bào, đường trong tế bào) và giữ đúng độ chắc (''khoảng'', ''tới'', ''chưa biết''). Trừ 1: nhiệt độ là số đổi từ độ F, làm tròn.
+
+    - Hình ảnh 18/20: ếch vẽ theo bản chủ dự án xem (sửa chân hai lần cho tự nhiên), 18 cảnh và 6 sơ đồ, không quá 2 sơ đồ liền nhau, Khỉ 3 lần không che con ếch. Trừ 2: mặt cắt cơ thể và nhiệt kế còn đơn giản.
+
+    - Âm thanh 18/20: −14,0 LUFS, SFX thấp hơn giọng ≥ 18 dB, cao độ giọng trải 1,78 nửa cung. Trừ 2: chưa có người nghe trực tiếp.
+
+    - Nhịp độ 18/20: 107,2 s trong khung 90–120 s; bằng chứng hình ngay giây 2,4 (bài học đường cong giữ chân video mây); bốn câu hỏi móc ở 20,0 / 40,3 / 60,4 / 81,7 s (cách đều ~20 s); đổi hình trung bình 3,5 s. Trừ 2: cụm 42–60 s nhiều chi tiết sinh học liên tiếp.
+
+    - Hoàn thiện 17/20: phụ đề khớp 443/443 từ, thêm luật không ngắt ''âm / số'' và ''số / tháng'' (kèm test), màn kết đủ. Trừ 3: vài dòng phụ đề còn ngắt ''không / bị'', ''chưa / biết''.
+
+    Ba việc nên cải thiện: (1) đo đường cong giữ chân để xem bằng chứng hình ở giây 2–6 có giảm mất người xem không; (2) xen một ví dụ đời thường trong cụm sinh học dài; (3) tiếp tục bổ sung bộ không ngắt dòng.'
+  fix: ''

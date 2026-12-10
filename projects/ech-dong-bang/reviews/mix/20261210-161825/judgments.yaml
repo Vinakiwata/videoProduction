@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,02 s (lời vào ngay, không bìa tĩnh) và lời cuối ở 106,10 s, đuôi im tới 107,20 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Stem SFX chỉ có 5 tiếng ngắn. Bản mix −14,01 LUFS; đỉnh thật trong giới hạn −1,5 dBTP (lint đạt, không méo).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −34,1/−15,3 (mở cùng câu móc); pop 20,33 −34,8/−15,6 (Khỉ thắc mắc, câu hỏi 1); pop 40,63 −34,8/−15,9 (Khỉ ngạc nhiên, câu hỏi 2); pop 97,07 −34,8/−14,9 (Khỉ vui); click 104,60 −46,6/−24,6 (nút THEO DÕI). Mọi SFX thấp hơn giọng ≥ 18 dB, không che từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,02 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Có''. 2 giây cuối: lời kêu gọi kết thúc ở 106,10 s; đuôi ~1 s im, fade ra 250 ms êm.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 43 cue phụ đề được 443 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (443 từ). Đọc lại cue 1 (''Có loài ếch đóng băng cả mùa đông / rồi sống lại.''), cue 5 và 28 (âm … độ C không tách), cue 40 (''bảy tháng''), cue câu hỏi và cue cuối: ngắt sau dấu câu, không tách từ ghép.'
+  fix: ''

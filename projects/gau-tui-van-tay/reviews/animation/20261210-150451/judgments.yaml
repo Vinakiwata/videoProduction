@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 31 asset (29 khung). assets.yaml đủ 31 mục (animation sync): 27 SVG vẽ bằng _src/canh.py và ve_hinh.py (20 cảnh, 5 sơ đồ, bong bóng bình luận, nút THEO DÕI) + 4 PNG linh vật chép nguyên từ bộ nhận diện; nguồn và giấy phép ghi đủ.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 29 khung bằng hình thật theo box storyboard (/tmp/gt/c1–c3.png, comp.png). Gấu túi và bàn tay vẽ theo bản chủ dự án duyệt (gau_tui_hinh_duyet_2, 10/12 13:17 ''làm tiếp, chú ý hình ảnh chất lượng''); đã sửa sau khi tự soát: chuột túi vẽ lại, bàn tay nắm cành tách ngón rõ, tay tinh tinh vẽ lại có lông và ngón có đốt, mặt cắt ma sát gờ tròn, kính lúp bỏ bàn tay thô, Khỉ không che mặt gấu túi hay bạn nhỏ.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in 0,3 s) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: gấu túi đung đưa (bob 10–14 px), bàn tay và đệm ngón nhấp nhô, màn hình kính hiển vi nhấp nháy, quả địa cầu xoay (rotate 12 s), ếch đông cứng nhấp nhô (bob 10), tuyết nhấp nháy, ngón tay lướt trên vải (bob 30/40), tay tinh tinh ấn xuống thẻ, kính lúp di chuyển, sơ đồ nảy và nhấp nháy (mũi tên, điểm chạm).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không bộ lọc nhoè. Hình lặp lại dùng chung hàm: koala()/koala_head()/fur() cho mọi con gấu túi, fprint() cho mọi dấu vân (vân móc, vân xoáy như vân người), leaf()/gum_trunk() cho cây bạch đàn, stand_kid()/adult()/hand() cho người.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 27 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ; đường vân nét 1,3–3,2 px vẫn rõ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung nên không vỡ.
+  fix: ''

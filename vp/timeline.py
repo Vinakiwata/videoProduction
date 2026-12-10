@@ -32,6 +32,7 @@ NO_BREAK = {("song", "song"), ("vân", "tay"), ("riêng", "biệt"), ("không", 
             ("phẩy", "năm"), ("đường", "nét"), ("chín", "mặt"),
             ("hiệu", "ứng"), ("đứng", "yên"), ("có", "thể"), ("khoa", "học"), ("đeo", "kính"), ("giấu", "đi"), ("quan", "trọng"), ("ngọn", "núi"), ("ba", "lớp"), ("đối", "xứng"), ("quen", "thuộc"), ("xem", "trước"), ("tính", "được"), ("người", "khác"), ("nhớ", "bài")}
 NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm", "tư", "linh", "lẻ"}
+NO_BREAK |= {("âm", n) for n in NUM_WORDS} | {(n, "tháng") for n in NUM_WORDS}   # "âm / bốn mươi", "bảy / tháng" (ech-dong-bang)
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam",
               "chiếc", "con", "xe", "cây", "người", "vệ", "sân", "em"}   # cả lượng từ: 'hai mươi hai / chiếc' khó đọc
 # Đơn vị đo nhiều âm tiết: thà ngắt 'nghìn / mét khối' còn hơn 'mét / khối' (phạt nhẹ hơn NO_BREAK)

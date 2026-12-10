@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 30 asset (31 khung). assets.yaml đủ 30 mục (animation sync): 26 SVG vẽ bằng _src/canh.py, ech.py và ve_hinh.py (18 cảnh, 6 sơ đồ, bong bóng bình luận, nút THEO DÕI) + 4 PNG linh vật chép nguyên từ bộ nhận diện; nguồn và giấy phép ghi đủ.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 31 khung bằng hình thật theo box storyboard (/tmp/cm/c1–c3.png, comp.png). Ếch gỗ vẽ theo bản thứ 3 gửi chủ dự án (chủ dự án bảo ''tiếp tục sản xuất'' 10/12 15:32 sau hai lần sửa chân cho tự nhiên); đã sửa khi tự soát: bỏ dáng ếch nhảy duỗi (gượng) thay bằng ếch ngồi nhảy vồng bằng chuyển động, mặt cắt cơ thể dựa trên bóng ếch thật có chân, hà mã vẽ lại rõ đầu và mõm, Khỉ dời khỏi mặt ếch ở 3 khung, tinh thể băng chỉ ở khe giữa tế bào.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in 0,3 s) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: ếch nhảy vồng (bob 60/40, 0,9 s) ở khung 2 và lời mời, ếch đông cứng rung nhẹ, băng và đường nhấp nháy trong mặt cắt, chấm vàng chạy dọc đường nhịp tim, tim đập phồng–xẹp (bob 26 + nhấp nháy), đường nhịp tim nhấp nháy, lịch nhấp nhô, nhiệt kế nhấp nhô, hà mã nổi lặn, sóng nước trôi.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không bộ lọc nhoè. Hình lặp lại dùng chung hàm: frog() cho mọi con ếch (thường và đông cứng), pine()/snow_ground() cho rừng tuyết, leaves_bed() cho lá khô, thermo() cho nhiệt kế, stand_kid() cho bạn nhỏ.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 26 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung nên không vỡ.
+  fix: ''
