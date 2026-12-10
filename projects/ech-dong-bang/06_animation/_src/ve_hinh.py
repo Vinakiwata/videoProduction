@@ -64,7 +64,7 @@ ecg_slow = "M40 420 L160 420 L176 380 L192 460 L208 420 L380 420 L396 380 L412 4
 A["A-TIM-CHAM"] = svg(BV,
     g("heart", heart(300, 220, 2.2, O)),
     g("ecg", f'<path d="{ecg_slow}" stroke="{W}" stroke-width="10" fill="none"{RC}/>'),
-    g("dot", f'<circle cx="208" cy="420" r="14" fill="{Y}"/>'))
+    g("dot", f'<circle cx="208" cy="420" r="20" fill="{Y}"/>'))
 cells = ""
 for i in range(3):
     for j in range(3):
@@ -99,7 +99,7 @@ LAYERS = {"A-TIM-CHAM": ["heart", "ecg", "dot"], "A-TE-BAO": ["cells", "ice"], "
 TW = lambda layer, lo=0.3, p=0.8, hi=1: {"layer": layer, "recipe": "twinkle", "lo": lo, "hi": hi, "period_s": p}
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 MOTION = {
-    "A-TIM-CHAM": [{"layer": "heart", "recipe": "pulse_opacity", "lo": 0.6, "hi": 1.0, "period_s": 1.8}, {"layer": "dot", "recipe": "along", "paths": [ecg_slow], "count": 1, "period_s": 3.0}],
+    "A-TIM-CHAM": [{"layer": "heart", "recipe": "pulse_opacity", "lo": 0.45, "hi": 1.0, "period_s": 1.8}, BOB("heart", 26, 0, 1.8), TW("ecg", 0.3, 1.8), {"layer": "dot", "recipe": "along", "paths": [ecg_slow], "count": 1, "period_s": 3.0}],
     "A-TE-BAO": [TW("ice", 0.3, 0.8), BOB("cells", 8, 0, 2.0)],
     "A-TIM-NAO": [{"layer": "organs", "recipe": "pulse_opacity", "lo": 0.5, "hi": 0.8, "period_s": 2.4}, BOB("organs", 6, 0, 2.4)],
     "A-60": [TW("ice", 0.75, 1.4), BOB("line", 10, 0, 1.6)],

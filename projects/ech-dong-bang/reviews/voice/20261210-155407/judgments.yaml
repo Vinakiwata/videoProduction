@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe và sẽ nghe ở bản cuối; người duyệt kiểm bằng số đo. (1) 32 câu trong 31 đoạn, mỗi câu 3 lượt tạo trên Mac (vieneu-mac), nhập đủ 96 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết so với kịch bản: 29/31 đoạn trong 0,85–1,00; S02-04 và S05-03 0,83 (đọc liền hơi, thời lượng 2,8 s và 4,0 s hợp với ước tính) — không sót câu. (3) Tốc độ trung vị 4,62 âm tiết/giây.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: '''Alaska'' khai cách đọc ''A lát ca''; số đọc bằng chữ (''âm bốn mươi lăm độ C'', ''một trăm lần'', ''bảy tháng'', ''âm ba mươi tư độ C'', ''sáu mươi phần trăm''); dấu hỏi S02-05, S03-06, S04-01, S05-01, S06-01, S06-02 có ngừng.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: Đỉnh mọi đoạn ≤ −1,5 dBFS (peak_dbfs trong manifest), không méo; lead/trail cắt lặng của dây chuyền, không cắt chữ.
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ từng đoạn 115,5–128,0 Hz, trung vị 124 Hz; độ trải toàn bài 1,78 nửa cung.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: Nhịp theo dấu câu; câu móc S01-01 một hơi 2,13 s; lời kêu gọi S06-03 một hơi 2,13 s. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.
+  fix: ''
+VOI-C07:
+  verdict: pass
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
+  fix: ''

@@ -447,3 +447,12 @@ def test_split_lines_keeps_koala_compounds():
         lines = split_lines(text)
         for x, y in zip(lines, lines[1:]):
             assert not (x.split()[-1].strip(",.?!").lower() == a and y.split()[0].lower() == b), lines
+
+
+def test_split_lines_keeps_negative_numbers_and_months():
+    # 'âm / bốn mươi lăm độ C', 'bảy / tháng' (ech-dong-bang, 10/12/2026)
+    for text, last in (("Mùa đông ở đó có thể lạnh tới âm bốn mươi lăm độ C.", "âm"),
+                       ("Có những ngày nhiệt độ không lên nổi âm ba mươi tư độ C.", "âm"),
+                       ("Nếu được ngủ một giấc bảy tháng như ếch gỗ,", "bảy")):
+        lines = split_lines(text)
+        assert not any(ln.split()[-1] == last for ln in lines[:-1]), lines
