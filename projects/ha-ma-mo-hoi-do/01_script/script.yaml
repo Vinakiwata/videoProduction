@@ -22,15 +22,15 @@ sources:
   accessed: '2026-12-10'
   note: spend most of day resting in water; skin very sensitive to drying and sunburn; secretion moisturizer, water repellent, antibiotic; early European discoverers called it blood sweat
 - id: SRC4
-  title: HowStuffWorks - How does a hippo make its own sunscreen?
-  url: https://animals.howstuffworks.com/mammals/hippo-sunscreen.htm
+  title: 'Science News (2004) - Hippo sweat: red sunscreen (Susan Milius)'
+  url: https://www.sciencenews.org/?p=36665
   accessed: '2026-12-10'
-  note: 2,300–3,600 kg; up to 16 hours a day submerged; glands underneath the skin
+  note: not technically sweat; wounds tend not to get infected even though males fight viciously (Eltringham, Cambridge); red pigment inhibits two disease-causing bacteria; colourless → red-orange within minutes → brown
 - id: SRC5
-  title: Science History Institute - Sweating Blood (Distillations)
-  url: https://www.sciencehistory.org/distillations/magazine/sweating-blood
+  title: Science News Explores - Hippo sweat is natural sunscreen
+  url: https://www.snexplores.org/article/hippo-sweat-natural-sunscreen
   accessed: '2026-12-10'
-  note: Japanese chemists dabbed hippos at the zoo; molecules fragile, took years to find collection method; two molecules red and orange
+  note: substances screen out ultraviolet light and fight microbes; keepers at Ueno Zoo collected with gauze pads; may help explain why wounds rarely get infected
 - id: SRC6
   title: Nielsen J. et al. (2016) - Eye lens radiocarbon reveals centuries of longevity in the Greenland shark, Science 353:702
   url: https://pubmed.ncbi.nlm.nih.gov/27516602/
@@ -39,7 +39,7 @@ sources:
 scenes:
 - id: S01
   title: Móc
-  purpose: Khẳng định lạ và bằng chứng ngay
+  purpose: Khẳng định lạ, hứa một cú lật
   segments:
   - id: S01-01
     kind: voice
@@ -53,132 +53,130 @@ scenes:
     est_duration_s: 2.2
   - id: S01-02
     kind: voice
-    text: Người xưa còn tưởng nó đang chảy máu mỗi khi ra nắng!
-    visual: Cận lưng hà mã dưới nắng, những giọt đỏ chảy dài
-    on_screen_text: tưởng chảy máu!
+    text: Người xưa tưởng nó chảy máu, nhưng chính màu đỏ ấy đang cứu nó!
+    visual: Cận lưng hà mã dưới nắng, giọt đỏ chảy dài, ánh nắng chói
+    on_screen_text: màu đỏ đang cứu nó!
     source_ids:
     - SRC2
     - SRC3
-    est_duration_s: 2.7
+    est_duration_s: 3.1
 - id: S02
-  title: Hà mã
-  purpose: Da mỏng, sống trong nước, dễ cháy nắng
+  title: Hai bí ẩn
+  purpose: Đặt hai câu đố mà người xem cảm được
   segments:
   - id: S02-01
     kind: voice
-    text: Đó là hà mã, nặng hơn hai tấn, sống ở sông hồ châu Phi.
-    visual: Hà mã ngâm mình dưới sông châu Phi; bạn nhỏ trên bờ cầm ống nhòm
-    on_screen_text: 'hà mã: hơn 2 tấn'
+    text: Đó là hà mã, và nó từng có hai bí ẩn làm các nhà khoa học đau đầu.
+    visual: Hà mã giữa sông châu Phi; bạn nhỏ trên bờ cầm ống nhòm; hai dấu hỏi
+    on_screen_text: 2 bí ẩn
     source_ids:
-    - SRC4
-    est_duration_s: 3.1
+    - SRC2
+    est_duration_s: 4.0
   - id: S02-02
     kind: voice
-    text: Nó ngâm mình dưới nước tới mười sáu tiếng mỗi ngày, vì da rất dễ khô và cháy nắng.
-    visual: Đồng hồ quay; hà mã chỉ nhô mắt, mũi khỏi mặt nước; mặt trời gay gắt
-    on_screen_text: ngâm nước 16 tiếng
+    text: Thứ nhất, da nó trần trụi, không lông, rất dễ cháy nắng, vậy mà nó vẫn sống được dưới nắng gắt châu Phi.
+    visual: Mặt trời gay gắt chiếu xuống lưng hà mã trần trụi; nhãn 'bí ẩn 1'
+    on_screen_text: 'bí ẩn 1: không cháy nắng?'
     source_ids:
     - SRC3
-    - SRC4
-    est_duration_s: 4.2
+    est_duration_s: 5.1
   - id: S02-03
     kind: voice
-    text: Vậy chất lỏng đỏ trên da nó là gì?
-    visual: Khỉ thắc mắc cạnh hà mã đỏ loáng
-    on_screen_text: chất đỏ là gì?
+    text: Thứ hai, hà mã đực đánh nhau rất dữ, để lại vết rách sâu, rồi lại ngâm mình cả ngày trong nước bùn.
+    visual: Hai hà mã đực há miệng đối đầu; vết xước trên vai; nước sông đục
+    on_screen_text: 'bí ẩn 2: vết thương'
+    source_ids:
+    - SRC4
+    est_duration_s: 5.1
+  - id: S02-04
+    kind: voice
+    text: Vậy mà vết thương của chúng thường không bị nhiễm trùng. Vì sao?
+    visual: Khỉ thắc mắc cạnh hà mã có vết xước
+    on_screen_text: vì sao?
     sfx:
     - pop
     source_ids:
-    - SRC1
-    est_duration_s: 2.0
+    - SRC4
+    est_duration_s: 2.9
 - id: S03
-  title: Chất đỏ
-  purpose: Không phải máu, đổi màu, hai chất màu
+  title: Lần theo chất đỏ
+  purpose: Lấy mẫu, đổi màu, hai chất màu
   segments:
   - id: S03-01
     kind: voice
-    text: Lúc mới tiết ra, nó trong suốt và sệt như keo.
-    visual: 'Cận da hà mã: giọt chất lỏng trong suốt rỉ ra từ lỗ nhỏ'
-    on_screen_text: trong suốt, sệt
-    source_ids:
-    - SRC1
-    est_duration_s: 2.5
-  - id: S03-02
-    kind: voice
-    text: Chỉ vài phút sau, nó chuyển sang màu đỏ, rồi thành nâu.
-    visual: 'Ba giọt cạnh nhau đổi màu: trong suốt → đỏ → nâu, có đồng hồ'
-    on_screen_text: 'vài phút: đỏ, rồi nâu'
-    source_ids:
-    - SRC1
-    est_duration_s: 2.7
-  - id: S03-03
-    kind: voice
-    text: Nó không phải máu, cũng không hẳn là mồ hôi, vì tiết ra từ những tuyến nằm sâu dưới da.
-    visual: 'Mặt cắt da dày: tuyến sâu bên dưới đẩy chất lỏng lên bề mặt; mạch máu gạch chéo'
-    on_screen_text: không phải máu
-    source_ids:
-    - SRC1
-    - SRC2
-    - SRC4
-    est_duration_s: 4.4
-  - id: S03-04
-    kind: voice
-    text: Các nhà khoa học Nhật Bản đã lau mặt và lưng hà mã bằng gạc để lấy mẫu.
-    visual: Nhà khoa học cầm miếng gạc lau lưng hà mã trong vườn thú
+    text: Các nhà khoa học Nhật Bản đã lau chất lỏng đỏ trên da hà mã bằng gạc, mang về phòng thí nghiệm.
+    visual: Người chăm thú cầm miếng gạc lau lưng hà mã trong vườn thú; gạc nhuốm đỏ
     on_screen_text: lau bằng gạc
     source_ids:
     - SRC1
     - SRC5
-    est_duration_s: 4.0
-  - id: S03-05
+    est_duration_s: 4.9
+  - id: S03-02
     kind: voice
-    text: 'Họ tìm ra hai chất màu: một màu đỏ, một màu cam.'
+    text: Lúc mới tiết ra, nó trong suốt. Vài phút sau mới chuyển đỏ, rồi thành nâu.
+    visual: 'Ba giọt cạnh nhau đổi màu: trong suốt → đỏ → nâu, có đồng hồ'
+    on_screen_text: trong suốt, đỏ, nâu
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.5
+  - id: S03-03
+    kind: voice
+    text: 'Bên trong có hai chất màu: một màu đỏ, một màu cam.'
     visual: 'Hai lọ thuỷ tinh: lọ đỏ và lọ cam'
     on_screen_text: 2 chất màu
     sfx:
     - pop
     source_ids:
     - SRC1
-    - SRC5
     est_duration_s: 2.7
+  - id: S03-04
+    kind: voice
+    text: Và hai chất màu ấy giải luôn cả hai bí ẩn.
+    visual: Hai dấu hỏi biến thành hai dấu tích; Khỉ ngạc nhiên
+    on_screen_text: giải cả 2 bí ẩn!
+    source_ids:
+    - SRC2
+    est_duration_s: 2.5
 - id: S04
-  title: Để làm gì
-  purpose: Chống nắng, chống vi khuẩn, làm mát
+  title: Lời giải
+  purpose: Màu đỏ chính là kem chống nắng và kháng sinh
   segments:
   - id: S04-01
     kind: voice
-    text: Vậy hai chất màu ấy dùng để làm gì?
-    visual: Khỉ ngạc nhiên trước hai lọ màu
-    on_screen_text: để làm gì?
+    text: Chúng chặn tia cực tím của mặt trời. Chính màu đỏ ấy là lớp kem chống nắng của hà mã!
+    visual: Tia nắng chiếu xuống, lớp đỏ trên lưng chặn lại, da bên dưới an toàn
+    on_screen_text: màu đỏ là kem chống nắng
     source_ids:
     - SRC2
-    est_duration_s: 2.0
+    - SRC5
+    est_duration_s: 4.4
   - id: S04-02
     kind: voice
-    text: Chúng chặn bớt tia nắng, như một lớp kem chống nắng tự nhiên.
-    visual: Tia nắng chiếu xuống lưng hà mã, bị lớp đỏ chặn lại
-    on_screen_text: kem chống nắng
+    text: Còn chất màu đỏ thì ngăn vi khuẩn gây bệnh sinh sôi, như thuốc kháng sinh bôi sẵn trên da.
+    visual: 'Đĩa thí nghiệm: vi khuẩn mọc dày, quanh giọt đỏ thì sạch'
+    on_screen_text: kháng sinh bôi sẵn
     source_ids:
-    - SRC1
     - SRC2
-    est_duration_s: 2.9
+    - SRC4
+    est_duration_s: 4.4
   - id: S04-03
     kind: voice
-    text: Chất màu đỏ còn ngăn vi khuẩn gây bệnh sinh sôi, như một loại kháng sinh.
-    visual: 'Đĩa thí nghiệm: vi khuẩn mọc dày, quanh giọt đỏ thì sạch'
-    on_screen_text: ngăn vi khuẩn
+    text: Đó có thể là lý do vết thương của hà mã ít khi bị nhiễm trùng.
+    visual: Vết xước trên vai hà mã được phủ lớp đỏ, lành dần
+    on_screen_text: vết thương ít nhiễm trùng
     source_ids:
-    - SRC2
+    - SRC5
+    - SRC4
     est_duration_s: 3.5
   - id: S04-04
     kind: voice
-    text: Và lớp chất lỏng ấy còn giúp nó mát hơn dưới cái nắng châu Phi.
-    visual: Hà mã lim dim trên bờ, hơi mát toả quanh
-    on_screen_text: giúp mát hơn
+    text: Thứ người xưa tưởng là máu, hoá ra là lớp áo bảo vệ, vừa chống nắng, vừa chống vi khuẩn.
+    visual: Hà mã đứng trên bờ trong nắng, lớp đỏ lấp lánh như áo giáp
+    on_screen_text: lớp áo bảo vệ
     source_ids:
     - SRC2
-    - SRC1
-    est_duration_s: 3.3
+    est_duration_s: 4.4
 - id: S05
   title: Kết
   purpose: Mời bình luận, teaser, theo dõi
