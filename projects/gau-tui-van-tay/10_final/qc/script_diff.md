@@ -31,5 +31,5 @@ Kết quả: **KHỚP** (29/29 mục khớp)
 | S05-03 | khớp | Một giả thuyết khác: đường vân giúp ngón tay cảm nhận rung động khi lướt trên mặt nhám. | Một giả thuyết khác: đường vân giúp ngón tay cảm nhận rung động khi lướt trên mặt nhám. |
 | S05-04 | khớp | Đến nay, vân tay để làm gì vẫn là câu hỏi chưa có lời giải cuối cùng. | Đến nay, vân tay để làm gì vẫn là câu hỏi chưa có lời giải cuối cùng. |
 | S06-01 | khớp | Theo bạn, vân tay giúp ích cho bạn nhiều nhất ở việc gì? Bình luận cho Khỉ nhé! | Theo bạn, vân tay giúp ích cho bạn nhiều nhất ở việc gì? Bình luận cho Khỉ nhé! |
-| S06-02 | khớp | Tập sau: cá mập có mặt trên Trái Đất trước cả cây cối. | Tập sau: cá mập có mặt trên Trái Đất trước cả cây cối. |
+| S06-02 | khớp | Tập sau: có loài ếch đóng băng cả mùa đông rồi sống lại. | Tập sau: có loài ếch đóng băng cả mùa đông rồi sống lại. |
 | S06-03 | khớp | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! |

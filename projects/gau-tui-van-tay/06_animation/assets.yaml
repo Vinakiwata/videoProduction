@@ -400,22 +400,14 @@ assets:
     amp: 8
     ax: 0
     period_s: 2.4
-- id: A-CA-MAP
-  file: assets/A-CA-MAP.svg
+- id: A-ECH
+  file: assets/A-ECH.svg
   kind: scene
-  description: 'Biển cổ: cá mập xám bơi dưới nước; trên mặt nước là đất liền đá trơ trụi, chưa có cây'
-  layers:
-  - sea
-  - shark
+  description: Con ếch gỗ đông cứng phủ băng, mắt trắng đục, ngồi trên lá khô giữa tuyết rơi
+  layers: []
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
-  motion:
-  - layer: shark
-    recipe: bob
-    amp: 30
-    ax: 40
-    period_s: 2.2
 - id: A-HAI-VAN
   file: assets/A-HAI-VAN.svg
   kind: diagram
