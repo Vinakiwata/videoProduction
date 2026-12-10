@@ -3,27 +3,58 @@
     "brief": {
       "pending": null,
       "latest": {
-        "review": "reviews/brief/20261210-142603",
+        "review": "reviews/brief/20261210-153336",
         "decision": "DAT",
         "score": 100,
         "artifacts": {
-          "00_brief/brief.yaml": "fc4fc6ba731fe77e55107d10902a3352e51e94ac2ab53320c98e83d6befb5bb3"
+          "00_brief/brief.yaml": "2ab87cda860e27e1007ed74b98ee984e6d72d099cd3fb9f58a175f87b89db67b"
         },
-        "finalized_at": "2026-12-10T14:26:04+07:00",
+        "finalized_at": "2026-12-10T15:33:37+07:00",
         "override": null
       }
     },
     "script": {
       "pending": null,
       "latest": {
-        "review": "reviews/script/20261210-142746",
+        "review": "reviews/script/20261210-153343",
         "decision": "DAT",
         "score": 100,
         "artifacts": {
-          "01_script/script.yaml": "356917df571e15065822b096ab2fb14d6138ebc6957261414ed6a7479c000879",
-          "00_brief/brief.yaml": "fc4fc6ba731fe77e55107d10902a3352e51e94ac2ab53320c98e83d6befb5bb3"
+          "01_script/script.yaml": "0cc8cbca95656e8d03c691a1b986416d16413e805c78a9a8f84c64049e289857",
+          "00_brief/brief.yaml": "2ab87cda860e27e1007ed74b98ee984e6d72d099cd3fb9f58a175f87b89db67b"
         },
-        "finalized_at": "2026-12-10T14:27:47+07:00",
+        "finalized_at": "2026-12-10T15:33:44+07:00",
+        "override": null
+      }
+    },
+    "design": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/design/20261210-153941",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "02_design": "dir:78250a4fdecbbddc9e39345f624c9ab37ba2879aedc4a798e64326d65b2735c1",
+          "01_script/script.yaml": "0cc8cbca95656e8d03c691a1b986416d16413e805c78a9a8f84c64049e289857",
+          "00_brief/brief.yaml": "2ab87cda860e27e1007ed74b98ee984e6d72d099cd3fb9f58a175f87b89db67b",
+          "@platforms": "dir:35e5916a25014f0460e15ae564196830cb97c45a6fda87c402ac227ec55553ac"
+        },
+        "finalized_at": "2026-12-10T15:39:44+07:00",
+        "override": null
+      }
+    },
+    "animatic": {
+      "pending": null,
+      "latest": {
+        "review": "reviews/animatic/20261210-153953",
+        "decision": "DAT",
+        "score": 100,
+        "artifacts": {
+          "03_animatic": "dir:1f182c5710c21b921b34c295f6fc66d0ed4f42a31e176e33da5d5675ec4ef090",
+          "02_design/storyboard.yaml": "cb85e1f519ddca4c29882061dff0a26d6b6aa56db76b033e78c2c0d0edfacbb8",
+          "01_script/script.yaml": "0cc8cbca95656e8d03c691a1b986416d16413e805c78a9a8f84c64049e289857"
+        },
+        "finalized_at": "2026-12-10T15:39:54+07:00",
         "override": null
       }
     }

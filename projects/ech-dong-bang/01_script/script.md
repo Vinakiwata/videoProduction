@@ -76,10 +76,10 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 01:28.6 | S06-01 | 🎙️ giọng | Nếu được ngủ một giấc bảy tháng như ếch gỗ, bạn muốn thức dậy vào ngày nào? Bình luận cho Khỉ nhé! | Khỉ vui, bạn nhỏ cười cạnh con ếch đang nhảy | pop | 4.9 |
-| 01:33.5 | S06-02 | 🎙️ giọng | Tập sau: vì sao áp vỏ ốc vào tai lại nghe tiếng biển? | Vỏ ốc áp vào tai bạn nhỏ, sóng âm |  | 2.9 |
-| 01:36.4 | S06-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | click | 2.5 |
+| 01:33.5 | S06-02 | 🎙️ giọng | Tập sau: con vật có mồ hôi màu đỏ như máu. | Con hà mã ngâm mình dưới sông, da loáng những giọt chất lỏng đỏ cam |  | 2.5 |
+| 01:36.0 | S06-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | click | 2.5 |
 
-**Tổng thời lượng: 98.9 giây**
+**Tổng thời lượng: 98.5 giây**
 
 ## Nguồn
 

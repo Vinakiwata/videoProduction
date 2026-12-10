@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 24 SVG thật + 4 PNG linh vật (/tmp/cm/c1–c3.png, comp.png) đủ 31 khung, mỗi khung một điểm nhìn chính: ếch đông cứng (móc), ếch tan băng nhảy đi, rừng tuyết, nhiệt kế, mặt cắt hồ, mặt cắt nền rừng, câu hỏi 1, mặt cắt cơ thể ba giai đoạn, mắt trắng đục, nhịp tim chậm, tim ngừng, câu hỏi 2, tế bào và băng, núi đường, lịch, nhiệt kế, ngày–đêm, tim não im lặng, 60% băng, mùa xuân, ba bước tan, tim với dấu hỏi, vũng trứng, lời mời, hà mã, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: rừng lạnh Alaska, −45 °C, ếch thường dưới đáy hồ, ếch gỗ dưới lá (SRC1, SRC4); băng từ da theo mạch (SRC4); băng quanh cơ quan, mắt trắng (SRC1); tim chậm rồi ngừng (SRC5, SRC1); gan tiết đường, băng chỉ ngoài tế bào, 100 lần (SRC1); 7 tháng, −34 °C, tan–đông tích đường, tim não im lặng (SRC2, SRC3); 60% (SRC3); tan từ trong ra, chưa biết vì sao, đẻ trứng sớm (SRC1).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ thắc mắc S02-05 (câu hỏi 1); pop Khỉ ngạc nhiên S03-06 (câu hỏi 2); pop Khỉ vui S06-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; ếch gỗ mọi khung dùng chung hàm frog() theo bản chủ dự án duyệt (ech_go_hinh_duyet_3), bản đông cứng cùng hàm; rừng thông pine(), tuyết snow_ground(); bạn nhỏ stand_kid(); sơ đồ ≤ 4 màu; không quá 2 sơ đồ liền nhau (S03-08+S03-09, S04-05+S04-06, S05-02+S05-03 rồi cảnh).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật: ''đóng băng rồi sống lại!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn loạt 48 px; ''%'' và ''°C'' đi kèm lời đọc ''phần trăm'', ''độ C''; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (18 cảnh _src/canh.py, 8 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động: ếch nhảy vồng (bob 60/40) ở khung 2 và lời mời, ếch đông cứng rung nhẹ, băng và đường nhấp nháy, chấm chạy dọc nhịp tim, lịch nhấp nhô, hà mã nổi lặn; sơ đồ vào scale_in 0,3 s.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: ếch gỗ, rừng tuyết, mặt cắt cơ thể, tế bào, nhiệt kế, lịch, hà mã, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 98,9 s), 31 khung, đổi hình mỗi 1,6–5,1 s; bằng chứng hình ngay giây 2,5 (ếch tan băng nhảy đi — bài học đường cong giữ chân video mây); bốn câu hỏi móc ở khoảng 18,9 s, 37,6 s, 55,8 s, 75,3 s, mỗi câu trả lời trong 2 giây.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một con ếch gỗ xuyên suốt (đông cứng → mặt cắt → tan → mùa xuân), một bạn nhỏ tóc búi (rừng tuyết, bàn đường, lời mời); mặt cắt cơ thể đi đúng thứ tự băng vào da → quanh cơ quan → đường toả ra; thời gian một chiều mùa thu → đông → xuân.'
+  fix: ''
