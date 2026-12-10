@@ -1,0 +1,920 @@
+meta:
+  title: Có con vật đổ mồ hôi màu đỏ như máu
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Hà mã vẽ theo bản chủ dự án duyệt 10/12/2026 20:24 (hama.py — thân thùng, chân ngắn 4 móng, mõm to vuông, mắt tai mũi cao trên đầu, da xám có chất lỏng đỏ cam chảy thành giọt). Cảnh châu Phi, vườn thú, phòng thí nghiệm dùng màu tự nhiên; sơ đồ (đổi màu, chặn nắng, đĩa vi khuẩn) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #6' ở khung đầu; Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-HM-BO
+  kind: scene
+  description: 'Bờ sông châu Phi: hà mã lớn vừa lên bờ, lưng, vai, mặt loáng những giọt chất lỏng đỏ cam chảy xuống; cây keo tán dẹt, mặt trời'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HM-AO
+  kind: scene
+  description: Cùng cảnh bờ sông, hà mã đỏ loáng lấp lánh trong nắng — câu chốt 'lớp áo bảo vệ'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HM-CAN
+  kind: scene
+  description: 'Cận đầu hà mã dưới nắng chói: mắt nhô, tai nhỏ, lỗ mũi trên đỉnh mõm, giọt đỏ chảy trên mặt'
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SONG
+  kind: scene
+  description: Hà mã ngâm mình dưới sông, chỉ lưng và đầu nhô lên; bạn nhỏ đứng trên bờ cỏ nhìn
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NANG
+  kind: scene
+  description: Mặt trời gay gắt toả tia xuống lưng hà mã da trần trên bãi cát
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DANH-NHAU
+  kind: scene
+  description: Hai hà mã đực há miệng đối đầu giữa dòng nước bùn, răng nanh dài, bọt nước
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-VET-XUOC
+  kind: scene
+  description: Hà mã ngâm trong nước bùn, vai có ba vết xước dài
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-GAC
+  kind: scene
+  description: 'Vườn thú: người chăm thú áo xanh lá cầm miếng gạc lau lưng hà mã; gạc nhuốm đỏ'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LO
+  kind: scene
+  description: 'Bàn phòng thí nghiệm: hai lọ thuỷ tinh — chất màu đỏ sẫm và chất màu cam; miếng gạc đỏ bên cạnh'
+  colors:
+  - '#5E270E'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-VET-LANH
+  kind: scene
+  description: 'Cận vai hà mã: vết xước được phủ lớp chất đỏ, lấp lánh'
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HM-VUI
+  kind: scene
+  description: Hà mã ngâm sông, bạn nhỏ cười trên bờ — dùng cho lời mời bình luận
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CA-MAP-G
+  kind: scene
+  description: 'Biển Bắc Cực tối dưới lớp băng: cá mập Greenland xám, thân dày, vây nhỏ, mõm tù, bơi chậm'
+  colors:
+  - '#0A2A66'
+  - '#5E270E'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#FFFFFF'
+- id: A-GIOT
+  kind: diagram
+  description: 'Sơ đồ: ba giọt cạnh nhau — trong suốt, cam đỏ, nâu — nối bằng mũi tên; đồng hồ vàng quay'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-UV
+  kind: diagram
+  description: 'Sơ đồ mặt cắt: tia nắng vàng nét đứt chiếu xuống, dừng lại ở lớp cam trên mặt da'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DIA
+  kind: diagram
+  description: 'Sơ đồ đĩa thí nghiệm: vi khuẩn xanh mọc khắp đĩa, quanh giọt cam ở giữa thì sạch'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — hai chất màu giải cả hai bí ẩn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: mồ hôi đỏ như máu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HM-BO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mồ hôi
+
+      đỏ như máu!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #6'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: hà mã lớn đỏ loáng trên bờ; chữ móc 4 từ 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bằng chứng ngay giây 2: cận mặt hà mã giọt đỏ chảy dưới nắng; hứa cú lật'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HM-CAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'màu đỏ
+
+      đang cứu nó!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Hà mã và hai bí ẩn; bạn nhỏ nhìn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 2 bí ẩn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bí ẩn 1: da trần dưới nắng gắt'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bí ẩn 1:
+
+      không cháy nắng?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Bí ẩn 2: đánh nhau, vết rách, nước bùn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DANH-NHAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bí ẩn 2:
+
+      vết thương'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi móc: vì sao không nhiễm trùng; Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VET-XUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vì sao?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Lấy mẫu bằng gạc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GAC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lau bằng gạc
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Trong suốt → đỏ → nâu trong vài phút
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'trong suốt,
+
+      đỏ, rồi nâu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GIOT
+    box: &id003
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Hai chất màu đỏ và cam
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 2 chất màu
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Hai chất màu giải cả hai bí ẩn; Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'giải cả
+
+      2 bí ẩn!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 6
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Màu đỏ chặn tia cực tím — kem chống nắng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'màu đỏ là
+
+      kem chống nắng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-UV
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Chất đỏ ngăn vi khuẩn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'kháng sinh
+
+      bôi sẵn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-DIA
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Vết thương ít nhiễm trùng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VET-LANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vết thương
+
+      ít nhiễm trùng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: 'Câu chốt: lớp áo bảo vệ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HM-AO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lớp áo bảo vệ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Mời bình luận; Khỉ vui
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HM-VUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bạn chọn
+
+      màu gì?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 36
+      y: 33
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: màu tím!
+    style: label
+    font_px: 52
+    color: '#FFC907'
+    box:
+      x: 38
+      y: 35.5
+      w: 40
+      h: 6
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Teaser: cá sống gần 400 năm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CA-MAP-G
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tập sau:
+
+      cá 400 tuổi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

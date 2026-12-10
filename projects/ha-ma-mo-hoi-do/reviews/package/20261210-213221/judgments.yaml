@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 trùng khung 0 của master (PKG-A05): hà mã đổ giọt mồ hôi đỏ bên sông châu Phi, chữ móc ''mồ hôi đỏ như máu!'' 80 px. Thu về 108×192 (/tmp/hm/th.png): chữ vàng trên tấm nền xanh đậm vẫn đọc được, hà mã nhận ra; nhãn loạt ''Động vật kỳ lạ #6'' nhỏ nhưng thấy; trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Có con vật đổ mồ hôi màu đỏ như máu 🦛' (38 ký tự ≤ 70), dạng khẳng định lạ, trùng câu móc đầu video; video chứng minh bằng nghiên cứu Nature 2004.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem: câu móc; tóm tắt đúng thứ tự video: hai bí ẩn → manh mối gạc, trong suốt → đỏ → nâu, hai chất màu → chặn tia cực tím, ngăn vi khuẩn (''có thể là lý do'') → lớp áo bảo vệ; lời mời bình luận, tập sau cá gần 400 năm, lời kêu gọi giống video. 6 nguồn không trùng tên (nguồn cá mập Greenland cho câu teaser). tiktok.txt/reels.txt 1–2 câu có emoji, 5 hashtag mỗi nền tảng. subtitles.en.srt 25 cue = 25 cue tiếng Việt, mỗi dòng ≤ 50 ký tự.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trong video và chữ đăng từ 08/12/2026 (kênh không còn brand.ai_disclosure), tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Không tự tải lên nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về ếch gỗ; không thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false theo brief (học sinh trung học và người lớn tò mò). UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. An toàn: không khuyến khích bắt hay làm đông lạnh động vật; câu đường máu người chỉ để so sánh.'
+  fix: ''

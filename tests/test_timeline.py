@@ -456,3 +456,14 @@ def test_split_lines_keeps_negative_numbers_and_months():
                        ("Nếu được ngủ một giấc bảy tháng như ếch gỗ,", "bảy")):
         lines = split_lines(text)
         assert not any(ln.split()[-1] == last for ln in lines[:-1]), lines
+
+
+def test_split_lines_keeps_hippo_compounds():
+    # 'nắng / gắt', 'chống / nắng', 'gây / bệnh', 'ít / khi' (ha-ma-mo-hoi-do, 10/12/2026)
+    for text, a, b in (("vậy mà nó vẫn sống được dưới nắng gắt châu Phi.", "nắng", "gắt"),
+                       ("Chính màu đỏ ấy là lớp kem chống nắng của hà mã!", "chống", "nắng"),
+                       ("Còn chất màu đỏ thì ngăn vi khuẩn gây bệnh sinh sôi,", "gây", "bệnh"),
+                       ("Đó có thể là lý do vết thương của hà mã ít khi bị nhiễm trùng.", "ít", "khi")):
+        lines = split_lines(text)
+        for x, y in zip(lines, lines[1:]):
+            assert not (x.split()[-1] == a and y.split()[0] == b), lines

@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 21 asset (17 khung). assets.yaml đủ 21 mục (animation sync): 17 SVG vẽ bằng _src/canh.py, hama.py và ve_hinh.py (12 cảnh, 3 sơ đồ, bong bóng bình luận, nút THEO DÕI) + 4 PNG linh vật chép nguyên từ bộ nhận diện; nguồn và giấy phép ghi đủ.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 17 khung bằng hình thật theo box storyboard (/tmp/hm/c1–c2.png). Hà mã vẽ theo bản chủ dự án duyệt (10/12 20:24 ''Duyệt''); đã sửa khi tự soát: hà mã khung 0 phóng to và đưa vào vùng an toàn, hai hà mã đực đối đầu rõ miệng, người chăm thú cầm gạc chạm lưng hà mã, Khỉ không che lọ màu, giảm màu cảnh lời mời xuống ≤ 16.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in 0,3 s) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: hà mã nhấp nhô, hai hà mã đực lao vào nhau (bob 18/10, 0,9 s), tay người chăm thú lau qua lại, ba giọt nhấp nhô lệch nhịp và đồng hồ quay, tia nắng rơi liên tục xuống lớp đỏ, vi khuẩn xoay chậm quanh đĩa và nhấp nháy, giọt đỏ đập, cá mập lượn.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không bộ lọc nhoè. Hình lặp lại dùng chung hàm: hippo() cho mọi con hà mã, hippo_open() cùng màu cho tư thế há miệng, africa_bg()/river() cho cảnh sông, stand_kid()/adult() cho người.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 17 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung nên không vỡ.
+  fix: ''

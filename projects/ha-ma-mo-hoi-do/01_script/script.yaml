@@ -1,0 +1,209 @@
+meta:
+  title: Có con vật đổ mồ hôi màu đỏ như máu 🦛
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 60 giây, người xem giải thích lại được ''mồ hôi máu'' của hà mã không phải máu cũng không hẳn mồ hôi: tiết từ tuyến sâu dưới da, lúc đầu trong suốt rồi chuyển đỏ và nâu; hai chất màu đỏ và cam vừa chống nắng vừa ngăn vi khuẩn; rồi bình luận và bấm Theo dõi để không lỡ tập sau.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Saikawa Y. et al. (2004) - The red sweat of the hippopotamus, Nature 429:363
+  url: https://www.nature.com/articles/429363a
+  accessed: '2026-12-10'
+  note: secretion colourless and viscous, within minutes turns red then brown as pigment polymerizes; produced by subdermal glands, not strictly sweat; acts like sweat in temperature control; red and orange pigments account for protective properties; collected by wiping face and back with gauze
+- id: SRC2
+  title: Nature News (2004) - Hippos beat the burn
+  url: https://www.nature.com/news/2004/040524/full/news040524-7.html
+  accessed: '2026-12-10'
+  note: ancient myth that hippos sweat blood; secretions are neither blood nor precisely sweat; mixture of pigments acting as sunscreen and antibiotic, keeping animals cool; red pigment restricts growth of disease-causing bacteria; on back, face, behind ears; Kyoto Pharmaceutical University
+- id: SRC3
+  title: Scientific American - Do hippopotamuses actually have pink sweat? (Mark Ritchie, Syracuse University)
+  url: https://www.scientificamerican.com/article/do-hippopotamuses-actuall/
+  accessed: '2026-12-10'
+  note: spend most of day resting in water; skin very sensitive to drying and sunburn; secretion moisturizer, water repellent, antibiotic; early European discoverers called it blood sweat
+- id: SRC4
+  title: 'Science News (2004) - Hippo sweat: red sunscreen (Susan Milius)'
+  url: https://www.sciencenews.org/?p=36665
+  accessed: '2026-12-10'
+  note: not technically sweat; wounds tend not to get infected even though males fight viciously (Eltringham, Cambridge); red pigment inhibits two disease-causing bacteria; colourless → red-orange within minutes → brown
+- id: SRC5
+  title: Science News Explores - Hippo sweat is natural sunscreen
+  url: https://www.snexplores.org/article/hippo-sweat-natural-sunscreen
+  accessed: '2026-12-10'
+  note: substances screen out ultraviolet light and fight microbes; keepers at Ueno Zoo collected with gauze pads; may help explain why wounds rarely get infected
+- id: SRC6
+  title: Nielsen J. et al. (2016) - Eye lens radiocarbon reveals centuries of longevity in the Greenland shark, Science 353:702
+  url: https://pubmed.ncbi.nlm.nih.gov/27516602/
+  accessed: '2026-12-10'
+  note: largest shark ~392 ± 120 years; lifespan at least 272 years
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ, hứa một cú lật
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Có con vật đổ mồ hôi màu đỏ như máu.
+    visual: 'Khung 0: hà mã lớn vừa bước lên bờ, da loáng chất lỏng đỏ; nhãn loạt ''Động vật kỳ lạ #6'''
+    on_screen_text: mồ hôi đỏ như máu!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC2
+    est_duration_s: 2.2
+  - id: S01-02
+    kind: voice
+    text: Người xưa tưởng nó chảy máu, nhưng chính màu đỏ ấy đang cứu nó!
+    visual: Cận lưng hà mã dưới nắng, giọt đỏ chảy dài, ánh nắng chói
+    on_screen_text: màu đỏ đang cứu nó!
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.1
+- id: S02
+  title: Hai bí ẩn
+  purpose: Đặt hai câu đố mà người xem cảm được
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Đó là hà mã, và nó từng có hai bí ẩn làm các nhà khoa học đau đầu.
+    visual: Hà mã giữa sông châu Phi; bạn nhỏ trên bờ cầm ống nhòm; hai dấu hỏi
+    on_screen_text: 2 bí ẩn
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+  - id: S02-02
+    kind: voice
+    text: Thứ nhất, da nó trần trụi, không lông, rất dễ cháy nắng, vậy mà nó vẫn sống được dưới nắng gắt châu Phi.
+    visual: Mặt trời gay gắt chiếu xuống lưng hà mã trần trụi; nhãn 'bí ẩn 1'
+    on_screen_text: 'bí ẩn 1: không cháy nắng?'
+    source_ids:
+    - SRC3
+    est_duration_s: 5.1
+  - id: S02-03
+    kind: voice
+    text: Thứ hai, hà mã đực đánh nhau rất dữ, để lại vết rách sâu, rồi lại ngâm mình cả ngày trong nước bùn.
+    visual: Hai hà mã đực há miệng đối đầu; vết xước trên vai; nước sông đục
+    on_screen_text: 'bí ẩn 2: vết thương'
+    source_ids:
+    - SRC4
+    est_duration_s: 5.1
+  - id: S02-04
+    kind: voice
+    text: Vậy mà vết thương của chúng thường không bị nhiễm trùng. Vì sao?
+    visual: Khỉ thắc mắc cạnh hà mã có vết xước
+    on_screen_text: vì sao?
+    sfx:
+    - pop
+    source_ids:
+    - SRC4
+    est_duration_s: 2.9
+- id: S03
+  title: Lần theo chất đỏ
+  purpose: Lấy mẫu, đổi màu, hai chất màu
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Các nhà khoa học Nhật Bản đã lau chất lỏng đỏ trên da hà mã bằng gạc, mang về phòng thí nghiệm.
+    visual: Người chăm thú cầm miếng gạc lau lưng hà mã trong vườn thú; gạc nhuốm đỏ
+    on_screen_text: lau bằng gạc
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 4.9
+  - id: S03-02
+    kind: voice
+    text: Lúc mới tiết ra, nó trong suốt. Vài phút sau mới chuyển đỏ, rồi thành nâu.
+    visual: 'Ba giọt cạnh nhau đổi màu: trong suốt → đỏ → nâu, có đồng hồ'
+    on_screen_text: trong suốt, đỏ, nâu
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.5
+  - id: S03-03
+    kind: voice
+    text: 'Bên trong có hai chất màu: một màu đỏ, một màu cam.'
+    visual: 'Hai lọ thuỷ tinh: lọ đỏ và lọ cam'
+    on_screen_text: 2 chất màu
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+  - id: S03-04
+    kind: voice
+    text: Và hai chất màu ấy giải luôn cả hai bí ẩn.
+    visual: Hai dấu hỏi biến thành hai dấu tích; Khỉ ngạc nhiên
+    on_screen_text: giải cả 2 bí ẩn!
+    source_ids:
+    - SRC2
+    est_duration_s: 2.5
+- id: S04
+  title: Lời giải
+  purpose: Màu đỏ chính là kem chống nắng và kháng sinh
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Chúng chặn tia cực tím của mặt trời. Chính màu đỏ ấy là lớp kem chống nắng của hà mã!
+    visual: Tia nắng chiếu xuống, lớp đỏ trên lưng chặn lại, da bên dưới an toàn
+    on_screen_text: màu đỏ là kem chống nắng
+    source_ids:
+    - SRC2
+    - SRC5
+    est_duration_s: 4.4
+  - id: S04-02
+    kind: voice
+    text: Còn chất màu đỏ thì ngăn vi khuẩn gây bệnh sinh sôi, như thuốc kháng sinh bôi sẵn trên da.
+    visual: 'Đĩa thí nghiệm: vi khuẩn mọc dày, quanh giọt đỏ thì sạch'
+    on_screen_text: kháng sinh bôi sẵn
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 4.4
+  - id: S04-03
+    kind: voice
+    text: Đó có thể là lý do vết thương của hà mã ít khi bị nhiễm trùng.
+    visual: Vết xước trên vai hà mã được phủ lớp đỏ, lành dần
+    on_screen_text: vết thương ít nhiễm trùng
+    source_ids:
+    - SRC5
+    - SRC4
+    est_duration_s: 3.5
+  - id: S04-04
+    kind: voice
+    text: Thứ người xưa tưởng là máu, hoá ra là lớp áo bảo vệ, vừa chống nắng, vừa chống vi khuẩn.
+    visual: Hà mã đứng trên bờ trong nắng, lớp đỏ lấp lánh như áo giáp
+    on_screen_text: lớp áo bảo vệ
+    source_ids:
+    - SRC2
+    est_duration_s: 4.4
+- id: S05
+  title: Kết
+  purpose: Mời bình luận, teaser, theo dõi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Nếu da bạn tự tiết được kem chống nắng, bạn muốn nó màu gì? Bình luận cho Khỉ nhé!
+    visual: Khỉ vui, bạn nhỏ cười cạnh hà mã
+    on_screen_text: bạn chọn màu gì?
+    sfx:
+    - pop
+    source_ids: []
+    est_duration_s: 4.2
+  - id: S05-02
+    kind: voice
+    text: 'Tập sau: con cá có thể sống gần bốn trăm năm.'
+    visual: Cá mập Greenland bơi chậm dưới biển băng tối
+    on_screen_text: 'tập sau: cá 400 tuổi'
+    source_ids:
+    - SRC6
+    est_duration_s: 2.5
+  - id: S05-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    source_ids: []
+    est_duration_s: 2.5

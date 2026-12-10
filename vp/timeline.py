@@ -14,7 +14,7 @@ DIR = "05_timeline"
 BREAK_BEFORE = {"và", "thì", "là", "như", "khi", "nếu", "để", "của", "cho", "bị", "sẽ", "rồi", "nhưng", "với",
                 "mà", "vì", "nên", "đang", "vẫn", "đã", "các", "những", "một", "trong", "trên", "dưới", "còn", "khoảng", "ở", "cũng", "dọc"}
 # Đơn vị đọc rời âm tiết: không bao giờ ngắt dòng giữa chúng ('ki / lô mét' đọc ra vô nghĩa)
-NO_BREAK = {("song", "song"), ("vân", "tay"), ("riêng", "biệt"), ("không", "hề"), ("nhiều", "nhất"), ("có", "lời"), ("đại", "dương"), ("thế", "giới"), ("động", "vật"), ("loài", "nào"), ("lặp", "lại"), ("toàn", "bộ"), ("hệt", "nhau"), ("giống", "hệt"), ("bảo", "vệ"), ("sửa", "chữa"), ("lão", "hoá"), ("con", "mồi"), ("kính", "bể"), ("bể", "cá"), ("vỏ", "ốc"), ("vỏ", "cua"), ("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), ("phần", "trăm"), ("mét", "khối"),
+NO_BREAK = {("nắng", "gắt"), ("chống", "nắng"), ("gây", "bệnh"), ("ít", "khi"), ("không", "bị"), ("vi", "khuẩn"), ("kháng", "sinh"), ("cực", "tím"), ("song", "song"), ("vân", "tay"), ("riêng", "biệt"), ("không", "hề"), ("nhiều", "nhất"), ("có", "lời"), ("đại", "dương"), ("thế", "giới"), ("động", "vật"), ("loài", "nào"), ("lặp", "lại"), ("toàn", "bộ"), ("hệt", "nhau"), ("giống", "hệt"), ("bảo", "vệ"), ("sửa", "chữa"), ("lão", "hoá"), ("con", "mồi"), ("kính", "bể"), ("bể", "cá"), ("vỏ", "ốc"), ("vỏ", "cua"), ("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), ("phần", "trăm"), ("mét", "khối"),
             ("độ", "c"), ("giờ", "đồng"), ("so", "với"), ("không", "khí"), ("áp", "suất"), ("tốc", "độ"), ("máy", "bay"),
             ("sức", "nặng"), ("không", "phải"), ("lực", "nâng"), ("lực", "đẩy"), ("động", "cơ"),
             ("nước", "mỹ"), ("cái", "tên"), ("màu", "đen"), ("gắn", "với"), ("đô", "la"), ("cảnh", "sát"),
