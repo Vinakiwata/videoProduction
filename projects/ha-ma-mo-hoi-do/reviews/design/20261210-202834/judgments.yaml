@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 17 SVG thật + 4 PNG linh vật (/tmp/hm/c1–c2.png) đủ 17 khung, mỗi khung một điểm nhìn chính: hà mã đỏ loáng (móc), cận mặt giọt đỏ, hà mã dưới sông, nắng gắt, hai hà mã đực há miệng, vết xước + câu hỏi, lau bằng gạc, ba giọt đổi màu, hai lọ màu, giải hai bí ẩn, tia nắng bị lớp đỏ chặn, đĩa vi khuẩn, vết xước phủ đỏ, câu chốt, lời mời, cá mập Greenland, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: huyền thoại mồ hôi máu (SRC2, SRC3); da trần dễ cháy nắng (SRC3); đánh nhau dữ, vết thương thường không nhiễm trùng (SRC4); lau bằng gạc (SRC1, SRC5); trong suốt → đỏ → nâu (SRC1, SRC4); hai chất màu (SRC1); chặn tia cực tím (SRC2, SRC5); ngăn vi khuẩn (SRC2, SRC4); cá mập Greenland (SRC6).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ thắc mắc S02-04 (''Vì sao?''); pop Khỉ ngạc nhiên S03-04 (''giải luôn cả hai bí ẩn''); pop Khỉ vui S05-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; mọi con hà mã dùng chung hàm hippo() theo bản chủ dự án duyệt (hà mã há miệng dùng hippo_open() cùng màu và tỉ lệ); cây keo, sông dùng chung africa_bg()/river(); sơ đồ ≤ 4 màu; không quá 2 sơ đồ liền nhau (S03-02 đứng riêng, S04-01+S04-02 rồi cảnh).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật: ''mồ hôi đỏ như máu!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn loạt 48 px; không ký hiệu (bỏ ''=''); mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (12 cảnh _src/canh.py + hama.py, 5 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động: hà mã nhấp nhô, hai hà mã đực lao vào nhau (bob 18/10, 0,9 s), tay người chăm thú lau qua lại, đồng hồ quay, tia nắng rơi liên tục, vi khuẩn nhấp nháy, cá mập lượn; sơ đồ vào scale_in 0,3 s.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: hà mã, cây keo, vườn thú, lọ thí nghiệm, đĩa vi khuẩn, cá mập, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu, không cảnh máu me.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 61,9 s), 17 khung, đổi hình mỗi 2,5–4,4 s; bằng chứng hình ở giây 2 (cận mặt giọt đỏ); câu hỏi móc 'Vì sao?' ~18,7 s, 'giải luôn cả hai bí ẩn' ~33,4 s, lời mời ~52,7 s.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một con hà mã xuyên suốt (bờ sông → sông → vườn thú → câu chốt cùng bờ sông khung 0, khép vòng), một bạn nhỏ tóc búi; mạch nhân quả một chiều: hai bí ẩn → lấy mẫu → hai chất màu → lời giải khớp từng bí ẩn.'
+  fix: ''
