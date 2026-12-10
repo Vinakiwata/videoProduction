@@ -38,7 +38,7 @@
 | 00:25.4 | S03-01 | 🎙️ giọng | Khi bị thương, đói hay già yếu, nó chìm xuống đáy và co lại thành một cục tròn. <sub>[SRC1]</sub> | Sứa chìm xuống đáy, xúc tu rút lại, co thành cục tròn |  | 4 |
 | 00:29.4 | S03-02 | 🎙️ giọng | Chỉ trong một ngày rưỡi, cục tròn ấy mọc lại thành polyp, giai đoạn bé của nó. <sub>[SRC1]</sub> | Cục tròn mọc thành polyp như cây nhỏ bám đáy; đồng hồ 36 giờ |  | 3.8 |
 | 00:33.2 | S03-03 | 🎙️ giọng | Rồi từ polyp lại nảy ra những con sứa mới, giống hệt về gen. <sub>[SRC2, SRC1]</sub> | Polyp nảy ra nhiều sứa con bơi lên |  | 3.1 |
-| 00:36.3 | S03-04 | 🎙️ giọng | Về lý thuyết, vòng quay ngược này có thể lặp lại mãi mãi. <sub>[SRC8]</sub> | Vòng tròn mũi tên sứa → cục tròn → polyp → sứa quay mãi |  | 2.9 |
+| 00:36.3 | S03-04 | 🎙️ giọng | Về lý thuyết, vòng quay ngược này có thể lặp lại mãi mãi. <sub>[SRC6]</sub> | Vòng tròn mũi tên sứa → cục tròn → polyp → sứa quay mãi |  | 2.9 |
 | 00:39.2 | S03-05 | 🎙️ giọng | Bí mật là tế bào tự đổi nghề: tế bào của sứa trưởng thành biến thành tế bào của polyp. <sub>[SRC1]</sub> | Các tế bào hình tròn đổi màu, xếp lại từ hình sứa sang hình polyp |  | 4.4 |
 | 00:43.6 | S03-06 | 🎙️ giọng | Hiện tượng này gọi là chuyển biệt hoá, cực kỳ hiếm trong thế giới động vật. <sub>[SRC1]</sub> | Nhãn thuật ngữ, nhiều con vật mờ, chỉ sứa sáng |  | 3.5 |
 | 00:47.1 | S03-07 | 🎙️ giọng | Vậy ai đã phát hiện ra bí mật này? | Kính lúp soi chiếc lọ; Khỉ thắc mắc | pop | 2 |
@@ -89,4 +89,3 @@
 - **SRC5** Phys.org - Genetic study of immortal jellyfish may help explain its longevity (30/08/2022) — https://phys.org/news/2022-08-genetic-immortal-jellyfish-longevity.html
 - **SRC6** Smithsonian Magazine - Immortal Jellyfish Could Spur Discoveries About Human Aging (2022) — https://www.smithsonianmag.com/smart-news/immortal-jellyfish-could-spur-discoveries-about-human-aging-180980702/
 - **SRC7** Royal Society of Biology - Everlasting life: the immortal jellyfish (fact box) — https://heteaching.rsb.org.uk/biologist-features/everlasting-life-the-immortal-jellyfish
-- **SRC8** Smithsonian Magazine - (same article) life cycle could theoretically be repeated indefinitely — https://www.smithsonianmag.com/arts-culture/how-hip-hop-was-born-50-years-ago-at-a-block-party-in-the-bronx-180980702/

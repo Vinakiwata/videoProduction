@@ -719,4 +719,4 @@ MOTION = {"A-SUA-CAN": [_B("jelly", 22, 0, 2.4)], "A-BE-SUA": [_B("jelly", 12, 0
           "A-POLYP": [_B("polyp", 6, 6, 1.8)], "A-POLYP-NAY": [_B("polyp", 8, 6, 1.6)], "A-LAB-80": [_B("kid", 4, 0, 2.0), _T("jars", 0.7, 1.4)],
           "A-LO-POLYP": [_T("fx", 0.2, 0.8), _B("jars", 6, 0, 2.0)], "A-NHA-KH": [_B("fx", 12, 0, 1.6), _B("kid", 3, 0, 2.2)],
           "A-CA-SUA": [_B("fish", 26, 30, 1.6), _B("jelly", 16, 0, 1.4)], "A-TAU": [_B("ship", 8, 0, 2.0), _B("fx", 6, 20, 1.6)],
-          "A-KHAP-NOI": [_T("fx", 0.2, 0.8), _B("jelly", 12, 0, 2.0)]}
+          "A-KHAP-NOI": [_T("fx", 0.2, 0.8), _B("jelly", 40, 0, 2.0)]}

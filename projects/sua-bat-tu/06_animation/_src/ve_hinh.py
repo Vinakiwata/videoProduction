@@ -149,7 +149,7 @@ MOTION = {
     "A-VONG-MAI": [{"layer": "ring", "recipe": "rotate", "center": [300, 390], "period_s": 6}, BOB("stages", 10, 0, 1.6)],
     "A-TE-BAO": [TW("cellsA", 0.3, 0.8), TW("cellsB", 0.3, 0.8), TW("arrow", 0.2, 0.6)],
     "A-GEN": [BOB("helix", 20, 0, 1.6)],
-    "A-COT": [BOB("icons", 12, 0, 1.4)],
+    "A-COT": [BOB("icons", 30, 0, 1.4), {"layer": "bars", "recipe": "pulse_opacity", "lo": 0.7, "hi": 1.0, "period_s": 1.6}],
     "A-GAU-TUI": [BOB("koala", 12, 6, 1.8)],
     "A-BINH-LUAN": [TW("heart", 0.5, 1.0)],
 }

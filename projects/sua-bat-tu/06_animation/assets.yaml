@@ -1,0 +1,559 @@
+assets:
+- id: A-SUA-CAN
+  file: assets/A-SUA-CAN.svg
+  kind: scene
+  description: 'Biển xanh đậm có tia sáng mờ và hạt lơ lửng; con sứa bất tử lớn ở giữa: chuông trong suốt viền sáng, dạ dày bốn thuỳ đỏ cam, ống mảnh toả xuống viền, chuỗi chấm cam quanh miệng chuông, hàng xúc tu trắng mảnh'
+  layers:
+  - sea
+  - jelly
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 2.4
+- id: A-BE-SUA
+  file: assets/A-BE-SUA.svg
+  kind: scene
+  description: 'Phòng: bể cá xanh trên bàn có ba con sứa nhỏ; bạn nhỏ tóc búi đứng cạnh há miệng ngạc nhiên'
+  layers:
+  - room
+  - jelly
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 2.0
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.2
+- id: A-BE-SUA-VUI
+  file: assets/A-BE-SUA-VUI.svg
+  kind: scene
+  description: Cùng phòng và bể sứa, bạn nhỏ cười — dùng cho lời mời bình luận
+  layers:
+  - room
+  - jelly
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 2.0
+  - layer: kid
+    recipe: bob
+    amp: 5
+    ax: 3
+    period_s: 1.2
+- id: A-NGON-UT
+  file: assets/A-NGON-UT.svg
+  kind: scene
+  description: 'Dưới nước: bàn tay bạn nhỏ (tay áo cam), con sứa tí hon khoanh vòng vàng nét đứt, nhỏ hơn móng tay út'
+  layers:
+  - sea
+  - kid
+  - jelly
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.8
+  - layer: jelly
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.0
+- id: A-SUA-AN
+  file: assets/A-SUA-AN.svg
+  kind: scene
+  description: Con sứa lớn giữa biển, phía dưới lơ lửng những hạt phù du và trứng cá nhiều màu nhấp nháy
+  layers:
+  - sea
+  - jelly
+  - food
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 2.2
+  - layer: food
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-DAN-SUA
+  file: assets/A-DAN-SUA.svg
+  kind: scene
+  description: Đàn sứa mờ nhạt khắp khung, một con sứa bất tử sáng rõ ở giữa có quầng vàng, lấp lánh
+  layers:
+  - sea
+  - jelly
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 2.2
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-SUA-CHIM
+  file: assets/A-SUA-CHIM.svg
+  kind: scene
+  description: Con sứa mờ chìm xuống, mũi tên nét đứt chỉ xuống cục tròn trong suốt có lõi cam nằm trên đáy cát
+  layers:
+  - sea
+  - jelly
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: jelly
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-POLYP
+  file: assets/A-POLYP.svg
+  kind: scene
+  description: 'Đáy biển: tảng đá xám có ba polyp — thân ống mảnh, đầu tròn cam, vòng xúc tu trắng ngắn'
+  layers:
+  - sea
+  - polyp
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: polyp
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.8
+- id: A-POLYP-NAY
+  file: assets/A-POLYP-NAY.svg
+  kind: scene
+  description: Cùng đáy biển, mỗi polyp đang nảy ra ba con sứa con bay lên
+  layers:
+  - sea
+  - polyp
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: polyp
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 1.6
+- id: A-LAB-80
+  file: assets/A-LAB-80.svg
+  kind: scene
+  description: Phòng thí nghiệm ven biển có cửa sổ nhìn ra biển, kệ gỗ ba lọ sứa; bạn nhỏ đứng cạnh
+  layers:
+  - room
+  - jars
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+  - layer: jars
+    recipe: twinkle
+    lo: 0.7
+    hi: 1
+    period_s: 1.4
+- id: A-LO-POLYP
+  file: assets/A-LO-POLYP.svg
+  kind: scene
+  description: 'Cận một chiếc lọ thuỷ tinh: không còn con sứa nào, đáy lọ mọc kín polyp nhỏ; lấp lánh'
+  layers:
+  - room
+  - jars
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: jars
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.0
+- id: A-NHA-KH
+  file: assets/A-NHA-KH.svg
+  kind: scene
+  description: Nhà khoa học tóc xám áo trắng ngồi bên kính hiển vi, bong bóng nghĩ có con sứa
+  layers:
+  - room
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: kid
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.2
+- id: A-CA-SUA
+  file: assets/A-CA-SUA.svg
+  kind: scene
+  description: Con cá xám lớn há miệng tiến tới, con sứa bất tử né lên phía trên
+  layers:
+  - sea
+  - jelly
+  - fish
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fish
+    recipe: bob
+    amp: 26
+    ax: 30
+    period_s: 1.6
+  - layer: jelly
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+- id: A-TAU
+  file: assets/A-TAU.svg
+  kind: scene
+  description: Tàu hàng chở container nhiều màu trên biển; khoang nước dằn cắt lộ ra có ba con sứa tí hon
+  layers:
+  - sea
+  - ship
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ship
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+  - layer: fx
+    recipe: bob
+    amp: 6
+    ax: 20
+    period_s: 1.6
+- id: A-KHAP-NOI
+  file: assets/A-KHAP-NOI.svg
+  kind: scene
+  description: Biển rộng có ba hòn đảo xanh (không bản đồ), năm con sứa giống hệt nhau ở các vùng xa nhau, mỗi con có lấp lánh
+  layers:
+  - sea
+  - jelly
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: jelly
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 2.0
+- id: A-QUAY-NGUOC
+  file: assets/A-QUAY-NGUOC.svg
+  kind: diagram
+  description: 'Sơ đồ: con sứa → cục tròn → polyp, hai mũi tên vàng đi ngược xuống'
+  layers:
+  - stages
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: stages
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.8
+- id: A-VONG-DOI
+  file: assets/A-VONG-DOI.svg
+  kind: diagram
+  description: 'Sơ đồ vòng đời một chiều: trứng → ấu trùng → polyp → sứa, mũi tên trắng'
+  layers:
+  - stages
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: stages
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.8
+- id: A-SUA-CHET
+  file: assets/A-SUA-CHET.svg
+  kind: diagram
+  description: 'Sơ đồ: ba con sứa xếp dọc mờ dần, mũi tên chỉ xuống — sứa thường chết sau khi đẻ'
+  layers:
+  - fade
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fade
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.6
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-VONG-MAI
+  file: assets/A-VONG-MAI.svg
+  kind: diagram
+  description: 'Sơ đồ: vòng tròn vàng nét đứt quay, trên vòng là sứa, cục tròn, polyp'
+  layers:
+  - ring
+  - stages
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: rotate
+    center:
+    - 300
+    - 390
+    period_s: 6
+  - layer: stages
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-TE-BAO
+  file: assets/A-TE-BAO.svg
+  kind: diagram
+  description: 'Sơ đồ: các tế bào xếp vòng (dạng sứa) → mũi tên vàng → tế bào xếp cột (dạng polyp)'
+  layers:
+  - cellsA
+  - arrow
+  - cellsB
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cellsA
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: cellsB
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: arrow
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+- id: A-GEN
+  file: assets/A-GEN.svg
+  kind: diagram
+  description: 'Sơ đồ: chuỗi xoắn kép vàng cam với các thanh ngang trắng'
+  layers:
+  - helix
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: helix
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.6
+- id: A-COT
+  file: assets/A-COT.svg
+  kind: diagram
+  description: 'Sơ đồ: cột trắng thấp (loài họ hàng) và cột vàng cao gấp đôi (sứa bất tử), biểu tượng sứa trên mỗi cột'
+  layers:
+  - bars
+  - icons
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: icons
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 1.4
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.7
+    hi: 1.0
+    period_s: 1.6
+- id: A-GAU-TUI
+  file: assets/A-GAU-TUI.svg
+  kind: diagram
+  description: 'Sơ đồ: gấu túi xám trắng ôm cành có lá vàng, bàn tay có vân'
+  layers:
+  - branch
+  - koala
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: koala
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 1.8
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — sứa bất tử
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
