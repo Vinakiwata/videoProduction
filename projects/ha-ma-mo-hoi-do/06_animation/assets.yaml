@@ -1,0 +1,426 @@
+assets:
+- id: A-HM-BO
+  file: assets/A-HM-BO.svg
+  kind: scene
+  description: 'Bờ sông châu Phi: hà mã lớn vừa lên bờ, lưng, vai, mặt loáng những giọt chất lỏng đỏ cam chảy xuống; cây keo tán dẹt, mặt trời'
+  layers:
+  - bg
+  - hippo
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 2.0
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-HM-AO
+  file: assets/A-HM-AO.svg
+  kind: scene
+  description: Cùng cảnh bờ sông, hà mã đỏ loáng lấp lánh trong nắng — câu chốt 'lớp áo bảo vệ'
+  layers:
+  - bg
+  - hippo
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 18
+    ax: 6
+    period_s: 1.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.0
+- id: A-HM-CAN
+  file: assets/A-HM-CAN.svg
+  kind: scene
+  description: 'Cận đầu hà mã dưới nắng chói: mắt nhô, tai nhỏ, lỗ mũi trên đỉnh mõm, giọt đỏ chảy trên mặt'
+  layers:
+  - bg
+  - hippo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 2.2
+- id: A-SONG
+  file: assets/A-SONG.svg
+  kind: scene
+  description: Hà mã ngâm mình dưới sông, chỉ lưng và đầu nhô lên; bạn nhỏ đứng trên bờ cỏ nhìn
+  layers:
+  - bg
+  - hippo
+  - water
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.8
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-NANG
+  file: assets/A-NANG.svg
+  kind: scene
+  description: Mặt trời gay gắt toả tia xuống lưng hà mã da trần trên bãi cát
+  layers:
+  - bg
+  - hippo
+  - rays
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.0
+  - layer: hippo
+    recipe: bob
+    amp: 18
+    ax: 6
+    period_s: 1.6
+- id: A-DANH-NHAU
+  file: assets/A-DANH-NHAU.svg
+  kind: scene
+  description: Hai hà mã đực há miệng đối đầu giữa dòng nước bùn, răng nanh dài, bọt nước
+  layers:
+  - bg
+  - hippo
+  - water
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 18
+    ax: 10
+    period_s: 0.9
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+- id: A-VET-XUOC
+  file: assets/A-VET-XUOC.svg
+  kind: scene
+  description: Hà mã ngâm trong nước bùn, vai có ba vết xước dài
+  layers:
+  - bg
+  - hippo
+  - water
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 2.0
+- id: A-GAC
+  file: assets/A-GAC.svg
+  kind: scene
+  description: 'Vườn thú: người chăm thú áo xanh lá cầm miếng gạc lau lưng hà mã; gạc nhuốm đỏ'
+  layers:
+  - bg
+  - hippo
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 14
+    ax: 12
+    period_s: 1.0
+- id: A-LO
+  file: assets/A-LO.svg
+  kind: scene
+  description: 'Bàn phòng thí nghiệm: hai lọ thuỷ tinh — chất màu đỏ sẫm và chất màu cam; miếng gạc đỏ bên cạnh'
+  layers:
+  - bg
+  - vials
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: vials
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-VET-LANH
+  file: assets/A-VET-LANH.svg
+  kind: scene
+  description: 'Cận vai hà mã: vết xước được phủ lớp chất đỏ, lấp lánh'
+  layers:
+  - bg
+  - hippo
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+  - layer: hippo
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.2
+- id: A-HM-VUI
+  file: assets/A-HM-VUI.svg
+  kind: scene
+  description: Hà mã ngâm sông, bạn nhỏ cười trên bờ — dùng cho lời mời bình luận
+  layers:
+  - bg
+  - hippo
+  - water
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hippo
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.8
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 3
+    period_s: 1.2
+- id: A-CA-MAP-G
+  file: assets/A-CA-MAP-G.svg
+  kind: scene
+  description: 'Biển Bắc Cực tối dưới lớp băng: cá mập Greenland xám, thân dày, vây nhỏ, mõm tù, bơi chậm'
+  layers:
+  - sea
+  - shark
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 24
+    ax: 40
+    period_s: 2.6
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.0
+- id: A-GIOT
+  file: assets/A-GIOT.svg
+  kind: diagram
+  description: 'Sơ đồ: ba giọt cạnh nhau — trong suốt, cam đỏ, nâu — nối bằng mũi tên; đồng hồ vàng quay'
+  layers:
+  - d1
+  - d2
+  - d3
+  - arrows
+  - clock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clock
+    recipe: rotate
+    center:
+    - 300
+    - 600
+    period_s: 3.0
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: d1
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.2
+  - layer: d2
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.4
+  - layer: d3
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+- id: A-UV
+  file: assets/A-UV.svg
+  kind: diagram
+  description: 'Sơ đồ mặt cắt: tia nắng vàng nét đứt chiếu xuống, dừng lại ở lớp cam trên mặt da'
+  layers:
+  - skin
+  - layer
+  - rays
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: fall
+    dx: 0
+    dy: 36
+    period_s: 0.8
+  - layer: layer
+    recipe: twinkle
+    lo: 0.75
+    hi: 1
+    period_s: 1.2
+- id: A-DIA
+  file: assets/A-DIA.svg
+  kind: diagram
+  description: 'Sơ đồ đĩa thí nghiệm: vi khuẩn xanh mọc khắp đĩa, quanh giọt cam ở giữa thì sạch'
+  layers:
+  - dish
+  - bac
+  - red
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bac
+    recipe: rotate
+    center:
+    - 300
+    - 360
+    period_s: 8
+  - layer: bac
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.4
+  - layer: red
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.2
+  - layer: red
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — hai chất màu giải cả hai bí ẩn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

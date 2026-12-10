@@ -87,9 +87,9 @@ LAYERS = {"A-GIOT": ["d1", "d2", "d3", "arrows", "clock"], "A-UV": ["skin", "lay
 TW = lambda layer, lo=0.3, p=0.8, hi=1: {"layer": layer, "recipe": "twinkle", "lo": lo, "hi": hi, "period_s": p}
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 MOTION = {
-    "A-GIOT": [{"layer": "clock", "recipe": "rotate", "center": [300, 600], "period_s": 3.0}, TW("arrows", 0.3, 0.8), BOB("d2", 10, 0, 1.4)],
+    "A-GIOT": [{"layer": "clock", "recipe": "rotate", "center": [300, 600], "period_s": 3.0}, TW("arrows", 0.2, 0.8), BOB("d1", 26, 0, 1.2), BOB("d2", 26, 0, 1.4), BOB("d3", 26, 0, 1.6)],
     "A-UV": [{"layer": "rays", "recipe": "fall", "dx": 0, "dy": 36, "period_s": 0.8}, TW("layer", 0.75, 1.2)],
-    "A-DIA": [TW("bac", 0.6, 1.4), {"layer": "red", "recipe": "pulse_opacity", "lo": 0.7, "hi": 1.0, "period_s": 1.2}],
+    "A-DIA": [{"layer": "bac", "recipe": "rotate", "center": [300, 360], "period_s": 8}, TW("bac", 0.5, 1.4), {"layer": "red", "recipe": "pulse_opacity", "lo": 0.5, "hi": 1.0, "period_s": 1.2}, BOB("red", 12, 0, 1.2)],
     "A-BINH-LUAN": [TW("heart", 0.5, 1.0)],
 }
 

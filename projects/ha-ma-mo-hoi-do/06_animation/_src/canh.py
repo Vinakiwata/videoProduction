@@ -734,9 +734,9 @@ import re as _re  # noqa: E402
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
 _T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
-MOTION = {"A-HM-BO": [_B("hippo", 10, 8, 2.0), _T("fx", 0.2, 0.8)], "A-HM-AO": [_B("hippo", 8, 0, 2.2), _T("fx", 0.2, 0.7)],
+MOTION = {"A-HM-BO": [_B("hippo", 10, 8, 2.0), _T("fx", 0.2, 0.8)], "A-HM-AO": [_B("hippo", 18, 6, 1.6), _T("fx", 0.0, 1.0)],
           "A-HM-CAN": [_B("hippo", 12, 0, 2.2)], "A-SONG": [_B("hippo", 14, 0, 1.8), _B("kid", 4, 0, 2.0)],
-          "A-NANG": [_T("rays", 0.2, 0.7), _B("hippo", 6, 0, 2.4)], "A-DANH-NHAU": [_B("hippo", 18, 10, 0.9), _T("fx", 0.2, 0.5)],
+          "A-NANG": [_T("rays", 0.0, 1.0), _B("hippo", 18, 6, 1.6)], "A-DANH-NHAU": [_B("hippo", 18, 10, 0.9), _T("fx", 0.2, 0.5)],
           "A-VET-XUOC": [_B("hippo", 12, 0, 2.0)], "A-GAC": [_B("kid", 14, 12, 1.0)], "A-LO": [_B("vials", 10, 0, 1.6), _T("fx", 0.2, 0.8)],
           "A-VET-LANH": [_T("fx", 0.3, 1.0), _B("hippo", 8, 0, 2.2)], "A-HM-VUI": [_B("hippo", 14, 0, 1.8), _B("kid", 6, 3, 1.2)],
           "A-CA-MAP-G": [_B("shark", 24, 40, 2.6), _T("fx", 0.2, 1.0)]}
