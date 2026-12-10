@@ -1,0 +1,330 @@
+assets:
+- id: A-BE-NUT
+  file: assets/A-BE-NUT.svg
+  kind: scene
+  description: 'Trong lòng bể cá xanh: con tôm tít công sặc sỡ (thân xanh lá đốt, đuôi quạt xanh lam viền cam, chân đỏ, mắt vàng trên cuống) duỗi càng đấm chạm vách kính bên trái, vết nứt trắng toả ra;
+    san hô, cát, bọt nước'
+  layers:
+  - tank
+  - shrimp
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shrimp
+    recipe: bob
+    amp: 14
+    ax: 18
+    period_s: 0.7
+  - layer: fx
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.5
+- id: A-BAN-TAY
+  file: assets/A-BAN-TAY.svg
+  kind: scene
+  description: 'Trong bể: bàn tay bạn nhỏ (tay áo cam) áp lên kính, cạnh con tôm tít dài bằng bàn tay; mặt bạn nhỏ nhìn từ góc dưới phải'
+  layers:
+  - tank
+  - shrimp
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shrimp
+    recipe: bob
+    amp: 12
+    ax: 10
+    period_s: 1.6
+  - layer: fx
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+- id: A-RAN-SAN
+  file: assets/A-RAN-SAN.svg
+  kind: scene
+  description: 'Rạn đá xám đáy bể: tôm tít càng gập đối diện con ốc vỏ vàng nâu có sọc'
+  layers:
+  - tank
+  - shrimp
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shrimp
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 1.4
+  - layer: fx
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+- id: A-VO-OC
+  file: assets/A-VO-OC.svg
+  kind: scene
+  description: 'Cùng rạn đá: tôm tít duỗi càng, vỏ ốc vỡ toé mảnh, tia lấp lánh vàng trắng'
+  layers:
+  - tank
+  - shrimp
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+  - layer: shrimp
+    recipe: bob
+    amp: 12
+    ax: 18
+    period_s: 0.7
+- id: A-BE-VO
+  file: assets/A-BE-VO.svg
+  kind: scene
+  description: 'Phòng: bể cá trên bàn, kính nứt toả ra, tia nước phụt ra; tôm tít nhỏ trong bể; bạn nhỏ đứng cạnh há miệng'
+  layers:
+  - room
+  - shrimp
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.0
+- id: A-BE-VAY
+  file: assets/A-BE-VAY.svg
+  kind: scene
+  description: Cùng phòng và bể cá còn nguyên, tôm tít bơi, bạn nhỏ cười — dùng cho lời mời bình luận
+  layers:
+  - room
+  - shrimp
+  - kid
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 1.0
+  - layer: fx
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+- id: A-TOC-DO
+  file: assets/A-TOC-DO.svg
+  kind: diagram
+  description: 'Sơ đồ: tay đấm cam vung theo vòng cung vàng nét đứt, vệt tốc độ trắng; đồng hồ bấm giờ trắng kim cam'
+  layers:
+  - arc
+  - club
+  - watch
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: club
+    recipe: bob
+    amp: 30
+    ax: 30
+    period_s: 0.5
+  - layer: arc
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+- id: A-LO-XO
+  file: assets/A-LO-XO.svg
+  kind: diagram
+  description: 'Sơ đồ: lò xo vàng hình yên ngựa bị nén (mũi tên ép xuống) và bật cong lên (tia bật ra); tay đấm cam phóng đi bên dưới'
+  layers:
+  - press
+  - release
+  - club
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: press
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+  - layer: release
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+  - layer: club
+    recipe: bob
+    amp: 30
+    ax: 40
+    period_s: 0.6
+- id: A-BONG-BONG
+  file: assets/A-BONG-BONG.svg
+  kind: diagram
+  description: 'Sơ đồ: tay đấm cam lao sang trái, phía trước là bong bóng hơi trắng mờ và bọt nhỏ, vỏ ốc mờ bên trái'
+  layers:
+  - club
+  - bubble
+  - shell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: club
+    recipe: bob
+    amp: 24
+    ax: 30
+    period_s: 0.6
+  - layer: bubble
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.7
+- id: A-BONG-VO
+  file: assets/A-BONG-VO.svg
+  kind: diagram
+  description: 'Sơ đồ: vỏ ốc cam bên trái, chỗ bong bóng vỡ loé ngôi sao vàng tâm trắng, sóng trắng toả ra'
+  layers:
+  - shell
+  - flash
+  - wave
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flash
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.4
+  - layer: wave
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+- id: A-SUA
+  file: assets/A-SUA.svg
+  kind: diagram
+  description: 'Sơ đồ: con sứa trắng mờ mắt tròn cười, xúc tu vàng uốn lượn'
+  layers:
+  - bell
+  - tent
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bell
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.6
+  - layer: tent
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 1.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — cỡ bàn tay mà đấm như đạn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — vì sao trúng hai lần
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

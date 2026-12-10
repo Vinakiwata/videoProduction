@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 trùng khung 0 của master (PKG-A05): tôm tít (bản vẽ lại, màu chủ dự án chọn) duỗi càng đấm nứt kính bể, chữ móc 4 từ 80 px. Thu về 108×192 (/tmp/tt/th.png): ''đấm vỡ kính bể!'' vàng trên nền xanh đậm vẫn đọc được, con tôm sặc sỡ và vết nứt trắng nhận ra rõ; nhãn loạt ''Động vật kỳ lạ #2'' nhỏ nhưng thấy; nằm trong vùng an toàn.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Tôm tít đấm vỡ được cả kính bể cá 🦐' 36 ký tự (≤ 70), dạng khẳng định lạ, không mở bằng 'Vì sao'; có từ khoá 'tôm tít'; trùng câu móc đầu video; video chứng minh bằng sự việc 1998 và cơ chế cú đấm.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (1.875 ký tự < 5.000): câu móc; tóm tắt đúng thứ tự video: chưa tới 0,003 giây, 80 km/h → lò xo yên ngựa → bong bóng hơi, cú thứ hai, loé sáng → vỡ vỏ ốc, cua → kính bể 1998; lời mời bình luận, tập sau sứa, lời kêu gọi ''để không lỡ tập sau'' giống video. 5 nguồn không trùng tên. tiktok.txt/reels.txt 1–2 câu có emoji, 5 hashtag mỗi nền tảng có #dongvatkyla, không lặp, không lỗi chính tả.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trong video và chữ đăng từ 08/12/2026 (kênh không còn brand.ai_disclosure), tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. metadata ai_disclosure: false theo quyết định đó. Báo cáo nhắc chủ dự án bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md. Hình là minh hoạ 2D tự vẽ, không giả ảnh thật.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về tôm tít; không thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false theo brief (học sinh trung học và người lớn tò mò). UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. An toàn: không khuyến khích nuôi hay trêu động vật; vỏ ốc vỡ thành mảnh, không cảnh máu me.'
+  fix: ''

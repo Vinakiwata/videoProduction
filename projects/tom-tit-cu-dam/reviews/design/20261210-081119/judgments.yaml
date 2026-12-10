@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 11 SVG thật + 4 PNG linh vật (/tmp/tt/ghep.png) đủ 12 khung, mỗi khung một điểm nhìn chính: tôm tít lớn đấm nứt kính bể (móc), bàn tay cạnh tôm tít cùng cỡ, vòng cung tốc độ và đồng hồ, lò xo yên ngựa, câu hỏi trên rạn đá, bong bóng hơi, bong bóng vỡ loé sáng, vỏ ốc vỡ, bể nứt phụt nước 1998, lời mời, sứa, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: vỡ kính bể (SRC3); cỡ bàn tay (SRC4); chưa tới 0,003 giây (SRC3); lò xo yên ngựa (SRC1); bong bóng hơi trước tay đấm và vỡ thành cú thứ hai, loé sáng (SRC1, SRC5, SRC3); vỡ vỏ ốc (SRC5, SRC2); 1998 thủng kính 6 li (SRC3).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S01-02; pop Khỉ thắc mắc S02-03 (móc giữa bài); pop Khỉ vui S04-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; tôm tít dùng chung một hàm mantis() ở mọi cảnh; bàn tay dùng hand() kiểu chủ dự án đã duyệt (ngón thon, có tay áo nối vào); cảnh dùng scene_colors (đã đổi màu nước, thân tôm, chân, san hô về bảng màu cảnh); sơ đồ ≤ 4 màu; không quá 2 sơ đồ liền nhau (S02-01+S02-02 rồi cảnh; S03-01+S03-02 rồi cảnh; S04-02 rồi màn kết).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật mới: ''đấm vỡ kính bể!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn loạt 48 px; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (6 cảnh _src/canh.py, 7 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: tôm tít nhún như đấm, vết nứt nhấp nháy, bọt nổi, tay đấm vung, lò xo sáng tối, bong bóng nhấp nháy, loé sáng, sứa trôi; sơ đồ vào scale_in 0,3 s để hiện gần như ngay khi cắt cứng.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: tôm tít, bể cá, bàn tay, ốc, lò xo, sứa, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 35,4 s), 12 khung, không khung nào quá 5 s; 12 giây đầu đổi hình ở 2,0 / 5,1 / 8,6 s, có nhân vật ở khung móc (tôm tít) và khung 2 (bạn nhỏ); móc giữa bài 'trúng hai lần?' ở khoảng 12,4 s, trả lời ở S03-01/02 (khoảng 15–21 s).
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một con tôm tít xuyên suốt (bể, rạn đá, phòng), một bạn nhỏ tóc búi (bàn tay, bể nứt, lời mời); nhân quả một chiều: lò xo → tay đấm nhanh → bong bóng → cú thứ hai → vỡ vỏ → vỡ kính; khung móc và khung 1998 khép vòng lời hứa tiêu đề.'
+  fix: ''

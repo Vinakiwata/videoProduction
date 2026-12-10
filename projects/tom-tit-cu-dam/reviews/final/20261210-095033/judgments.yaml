@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 12/12 đoạn giọng; phụ đề master trùng từng chữ với 01_script/script.yaml (159/159 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (12 khung hình + khung cuối). Mạch một chiều: móc ''Tôm tít đấm vỡ được cả kính bể cá'' ngay khung 0 trên tôm tít đấm nứt kính (0–1,9 s); cỡ bàn tay mà tăng tốc như viên đạn (2,2–5,5 s); chưa tới 0,003 giây, lò xo yên ngựa (5,7–13,4 s); móc giữa bài ''vì sao trúng con mồi hai lần?'' (13,7 s); bong bóng hơi, cú thứ hai loé sáng — trả lời móc (16,6–22,6 s); vỡ vỏ ốc (22,9 s); điều kinh ngạc nửa sau: vụ thủng kính bể 1998 (25,6–30,3 s); mời bình luận, tập sau sứa, theo dõi để không lỡ tập sau (30,6–39,7 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 2,1 s (37,5–39,6 s, màn kết có nút nhấp nháy) — không nền vàng hay đỏ (FIN-A09 đạt). freezedetect −60 dB, d=2: không có đoạn nào ≥ 2 s (FIN-A05 đạt).'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''đấm vỡ kính bể!'', ''Động vật kỳ lạ #2'', ''dài cỡ bàn tay'', ''chưa tới 0,003 giây'', ''lò xo yên ngựa'', ''trúng hai lần?'', ''xé nước thành bong bóng'', ''cú thứ hai, loé sáng!'', ''vỡ vỏ ốc, vỏ cua'', ''1998: thủng kính 6 li'', ''con nào đấm mạnh nhất?'', ''tập sau: sứa'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn loạt 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trên hình, trong mô tả và khai báo từ 08/12/2026 13:31 (kênh không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); chủ dự án tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Khung cuối 39,7 s chỉ có logo, lời cảm ơn và nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 88/100.
+
+    - Nội dung 18/20: 5 nguồn (bài gốc Nature 2004, UC Berkeley, National Geographic, Smithsonian, PBS); giữ đúng độ chắc ''tăng tốc như viên đạn'' (gia tốc, không phải tốc độ); có câu trả lời trước giây 23 và điều kinh ngạc thứ hai ở nửa sau (kính bể 1998). Trừ 2: chưa giải thích vì sao tay đấm không tự vỡ.
+
+    - Hình ảnh 17/20: tôm tít vẽ lại theo hình thật sau góp ý của chủ dự án, màu phương án A chủ dự án chọn; khung 0 tôm tít lớn đấm nứt kính, chữ 4 từ 80 px; xen cảnh và sơ đồ, không quá 2 sơ đồ liền nhau; Khỉ 3 lần. Trừ 3: tôm tít nhìn từ trên đặt trong bể nhìn ngang hơi lệch góc nhìn; khung 0 tôm chiếm khoảng 30% khung.
+
+    - Âm thanh 18/20: −14,0 LUFS, LRA 2,7; giọng 34,5 s không chỉnh tempo, độ trải cao độ 1,14 nửa cung (đồng nhất nhất kênh); SFX thấp hơn lời ≥ 10 dB. Trừ 2: chưa nghe bằng tai.
+
+    - Nhịp độ 18/20: 39,7 s trong khung 35–42 s, nhịp thở tự nhiên; móc giữa bài ở 13,7 s, trả lời 16,6–22,6 s; đổi hình 2,2–4,2 s ở 14 giây đầu. Trừ 2: khung bể vỡ 1998 dài 5,0 s.
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, lint sạch, sửa bộ ngắt dòng không tách ''con mồi'', ''kính bể'' kèm test. Trừ 3: chưa thử trên điện thoại thật; khung đầu của sơ đồ cắt cứng trống 1 khung.
+
+    3 việc nên cải thiện: (1) vẽ thêm tư thế tôm tít nhìn nghiêng cho cảnh bể nhìn ngang; (2) cho vật lạ ở khung 0 lớn hơn; (3) so thời lượng xem trung bình của tập 2 với gấu nước (mục tiêu ≥ 22 s).'
+  fix: ''

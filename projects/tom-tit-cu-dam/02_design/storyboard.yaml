@@ -1,0 +1,681 @@
+meta:
+  title: Tôm tít đấm vỡ được cả kính bể cá
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh màu tự nhiên — khung 0 là tôm tít công sặc sỡ lớn duỗi càng đấm nứt kính bể; bàn tay bạn nhỏ áp kính cạnh tôm tít cùng cỡ; rạn đá với con ốc, vỏ ốc vỡ; bể cá trong phòng bị nứt phụt nước; sơ đồ (vòng cung tốc độ và đồng hồ, lò xo yên ngựa, bong bóng hơi, bong bóng vỡ loé sáng, sứa cho tập sau) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; sơ đồ hiện ngay từ khung đầu khi cắt cứng; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #2' ở khung đầu; linh vật Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-BE-NUT
+  kind: scene
+  description: 'Trong lòng bể cá xanh: con tôm tít công sặc sỡ (thân xanh lá đốt, đuôi quạt xanh lam viền cam, chân đỏ, mắt vàng trên cuống) duỗi càng đấm chạm vách kính bên trái, vết
+    nứt trắng toả ra; san hô, cát, bọt nước'
+  colors:
+  - '#0078E0'
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#7CC36A'
+  - '#F2D49B'
+  - '#FD8305'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BAN-TAY
+  kind: scene
+  description: 'Trong bể: bàn tay bạn nhỏ (tay áo cam) áp lên kính, cạnh con tôm tít dài bằng bàn tay; mặt bạn nhỏ nhìn từ góc dưới phải'
+  colors:
+  - '#0078E0'
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FD8305'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-RAN-SAN
+  kind: scene
+  description: 'Rạn đá xám đáy bể: tôm tít càng gập đối diện con ốc vỏ vàng nâu có sọc'
+  colors:
+  - '#0078E0'
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FD8305'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-VO-OC
+  kind: scene
+  description: 'Cùng rạn đá: tôm tít duỗi càng, vỏ ốc vỡ toé mảnh, tia lấp lánh vàng trắng'
+  colors:
+  - '#0078E0'
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#7CC36A'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FD8305'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BE-VO
+  kind: scene
+  description: 'Phòng: bể cá trên bàn, kính nứt toả ra, tia nước phụt ra; tôm tít nhỏ trong bể; bạn nhỏ đứng cạnh há miệng'
+  colors:
+  - '#0078E0'
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FD8305'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BE-VAY
+  kind: scene
+  description: Cùng phòng và bể cá còn nguyên, tôm tít bơi, bạn nhỏ cười — dùng cho lời mời bình luận
+  colors:
+  - '#0078E0'
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FD8305'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TOC-DO
+  kind: diagram
+  description: 'Sơ đồ: tay đấm cam vung theo vòng cung vàng nét đứt, vệt tốc độ trắng; đồng hồ bấm giờ trắng kim cam'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LO-XO
+  kind: diagram
+  description: 'Sơ đồ: lò xo vàng hình yên ngựa bị nén (mũi tên ép xuống) và bật cong lên (tia bật ra); tay đấm cam phóng đi bên dưới'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BONG-BONG
+  kind: diagram
+  description: 'Sơ đồ: tay đấm cam lao sang trái, phía trước là bong bóng hơi trắng mờ và bọt nhỏ, vỏ ốc mờ bên trái'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-BONG-VO
+  kind: diagram
+  description: 'Sơ đồ: vỏ ốc cam bên trái, chỗ bong bóng vỡ loé ngôi sao vàng tâm trắng, sóng trắng toả ra'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SUA
+  kind: diagram
+  description: 'Sơ đồ: con sứa trắng mờ mắt tròn cười, xúc tu vàng uốn lượn'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — cỡ bàn tay mà đấm như đạn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — vì sao trúng hai lần
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: tôm tít đấm vỡ kính bể'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BE-NUT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đấm vỡ
+
+      kính bể!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #2'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: tôm tít lớn duỗi càng đấm kính, vết nứt toả; chữ móc 3 từ 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Chỉ dài cỡ bàn tay mà tăng tốc như viên đạn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BAN-TAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'dài cỡ
+
+      bàn tay'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 31
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Khỉ ngạc nhiên khi lời nói 'như viên đạn' (phản ứng 1).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Chưa tới ba phần nghìn giây
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'chưa tới
+
+      0,003 giây'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TOC-DO
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bí quyết: lò xo hình yên ngựa'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'lò xo
+
+      yên ngựa'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-LO-XO
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Móc giữa bài: vì sao trúng hai lần?'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-RAN-SAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: trúng hai lần?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.1
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+  notes: Móc giữa bài; Khỉ thắc mắc (phản ứng 2). Trả lời ở S03-01/02.
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Tay đấm xé nước thành bong bóng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'xé nước thành
+
+      bong bóng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BONG-BONG
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bong bóng vỡ: cú thứ hai, loé sáng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'cú thứ hai,
+
+      loé sáng!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BONG-VO
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Đập vỡ vỏ ốc, vỏ cua
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VO-OC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vỡ vỏ ốc,
+
+      vỏ cua'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: '1998: đấm thủng kính bể dày sáu li'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BE-VO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '1998: thủng
+
+      kính 6 li'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Mời bình luận
+  background: '#0B3D91'
+  focal: e8
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BE-VAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e7
+    text: 'con nào đấm
+
+      mạnh nhất?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e8
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e8
+    event: enter
+  notes: Khỉ vui (phản ứng 3).
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hứa tập sau: sứa bất tử'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập sau:
+
+      sứa'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-SUA
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

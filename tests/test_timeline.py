@@ -418,3 +418,11 @@ def test_split_lines_no_orphan_tu_in_year():
     # 'bảy mươi / tư,' để chữ 'tư' mồ côi (ban-do-vi-giac, 09/12/2026)
     lines = split_lines("Mãi tới năm một nghìn chín trăm bảy mươi tư, thí nghiệm mới cho thấy vị nào cũng nếm được khắp lưỡi.")
     assert all(not ln.startswith("tư") for ln in lines), lines
+
+
+def test_split_lines_keeps_con_moi_and_kinh_be():
+    # 'trúng con / mồi', 'kính / bể' tách đôi từ ghép (tom-tit-cu-dam, 10/12/2026)
+    a = split_lines("Nhưng vì sao mỗi cú đấm lại trúng con mồi hai lần?")
+    b = split_lines("một con tôm tít đã đấm thủng kính bể dày sáu li.")
+    assert not any(ln.endswith(" con") for ln in a), a
+    assert not any(ln.endswith(" kính") for ln in b), b

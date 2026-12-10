@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **24** video.
+Tổng cộng: **25** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="tom-tit-cu-dam/thumbnail.jpg" width="60"> | **Tôm tít đấm vỡ được cả kính bể cá 🦐** (`tom-tit-cu-dam`) | 39,7 giây | 88/100 | 12/12 | 2026-12-10 | [tom-tit-cu-dam_goi_dang.zip](tom-tit-cu-dam/tom-tit-cu-dam_goi_dang.zip) (5,3 MB) |
 | <img src="gau-nuoc-vu-tru/thumbnail.jpg" width="60"> | **Gấu nước sống sót được ngoài không gian 🐻** (`gau-nuoc-vu-tru`) | 39,9 giây | 89/100 | 12/12 | 2026-12-09 | [gau-nuoc-vu-tru_goi_dang.zip](gau-nuoc-vu-tru/gau-nuoc-vu-tru_goi_dang.zip) (5,1 MB) |
 | <img src="internet-duoi-day-bien/thumbnail.jpg" width="60"> | **Tin nhắn của bạn chạy qua đáy đại dương 🌊** (`internet-duoi-day-bien`) | 38,6 giây | 89/100 | 12/12 | 2026-12-09 | [internet-duoi-day-bien_goi_dang.zip](internet-duoi-day-bien/internet-duoi-day-bien_goi_dang.zip) (5,0 MB) |
 | <img src="ban-do-vi-giac/thumbnail.jpg" width="60"> | **Bản đồ vị giác học ở trường là sai 👅** (`ban-do-vi-giac`) | 41,6 giây | 88/100 | 12/12 | 2026-12-09 | [ban-do-vi-giac_goi_dang.zip](ban-do-vi-giac/ban-do-vi-giac_goi_dang.zip) (4,7 MB) |
