@@ -74,7 +74,7 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 01:28.1 | S06-01 | 🎙️ giọng | Theo bạn, vân tay giúp ích cho bạn nhiều nhất ở việc gì? Bình luận cho Khỉ nhé! | Khỉ vui chỉ vào bàn tay bạn nhỏ | pop | 4 |
-| 01:32.1 | S06-02 | 🎙️ giọng | Tập sau: cá mập có mặt trên Trái Đất trước cả cây cối. | Cá mập cổ bơi dưới biển, đất liền trơ trụi |  | 2.9 |
+| 01:32.1 | S06-02 | 🎙️ giọng | Tập sau: có loài ếch đóng băng cả mùa đông rồi sống lại. | Con ếch gỗ đông cứng phủ băng trên lá khô dưới tuyết |  | 2.9 |
 | 01:35.0 | S06-03 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | click | 2.5 |
 
 **Tổng thời lượng: 97.5 giây**

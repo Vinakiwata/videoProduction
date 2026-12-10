@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 25 SVG thật + 4 PNG linh vật (/tmp/gt/c1–c3.png, comp.png) đủ 29 khung, mỗi khung một điểm nhìn chính: đầu ngón người và gấu túi (móc), màn hình hai vân, gấu túi trên cây, gấu túi mẹ con, bàn tay hai ngón cái, đệm đầu ngón phóng to, hai kiểu vân, câu hỏi 1, công viên Úc, kính điện tử, hai vân cạnh nhau, thẻ vân tay tinh tinh, kính lúp và cốc, gấu túi ngủ + dấu tích, chuột túi, cây tiến hoá, câu hỏi 2, hội tụ, hai bạn vẽ cùng tranh, tay nắm cành, chọn lá, đu xà, mặt cắt ma sát, ngón lướt vải, dấu hỏi, lời mời, ếch đóng băng, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: gấu túi trên bạch đàn (SRC6); thú có túi, con trong túi (SRC5); hai ngón cái (SRC4, SRC6); vân là gờ song song (SRC2); vân móc/xoáy giống người, kính hiển vi điện tử (SRC1, SRC3); công viên ở Úc giữa thập niên 1990 (SRC1); 1975 tinh tinh (SRC1); chưa có vụ án (SRC3); chuột túi không vân, tách hơn 100 triệu năm, hội tụ, chọn lá, ma sát 2009, rung động (SRC1).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S02-02; pop Khỉ thắc mắc S02-06 (câu hỏi móc 1); pop Khỉ vui S06-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; gấu túi dùng chung koala()/koala_head()/fur() theo bản chủ dự án duyệt; vân tay mọi nơi dùng chung fprint() (vân móc, vân xoáy như vân người); bạn nhỏ stand_kid(), bàn tay hand() đã duyệt; sơ đồ ≤ 4 màu; không có 2 sơ đồ liền nhau (S02-05, S03-03, S03-08, S04-02, S05-02 xen cảnh).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật: ''vân tay như người!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn 48 px; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt). Ký hiệu ''='' đã bỏ, viết ''vân tay là đường gờ nhỏ''.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (20 cảnh _src/canh.py, 7 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động: gấu túi đung đưa, bàn tay nhấp nhô, màn hình nhấp nháy, quả địa cầu xoay, ếch đông cứng nhấp nhô, ngón tay lướt, sơ đồ nảy/nhấp nháy; sơ đồ vào scale_in 0,3 s.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: gấu túi, chuột túi, tinh tinh, kính hiển vi, dấu vân, ếch gỗ đông cứng, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu, không bản đồ thật (quả địa cầu cách điệu).'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 97,5 s), 29 khung, đổi hình mỗi 1,8–5,7 s; khung dài nhất S05-02 (5,7 s, sơ đồ ma sát) có ngón nhấp nhô và điểm chạm nhấp nháy suốt khung; ba câu hỏi móc ở khoảng 20,6 s, 54,7 s, 72,8 s, mỗi câu trả lời trong vòng 3–10 giây.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một con gấu túi xuyên suốt (cây bạch đàn, mẹ con, ngủ, chọn lá, lời mời), một bạn nhỏ tóc búi, một nhà khoa học tóc bạc (công viên, phòng kính hiển vi); khung đầu ngón người–gấu túi lặp lại ở câu hỏi 2; thời gian một chiều 1975 → 1990s → 2009 → nay.'
+  fix: ''

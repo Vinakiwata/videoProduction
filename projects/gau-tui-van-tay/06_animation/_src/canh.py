@@ -997,12 +997,19 @@ def gau_ngu():
     return svg(VB, bg, tree, ko, g("fx", tick, zz))
 
 
+def ech_teaser():
+    import ech
+    bg = (f'<rect width="540" height="960" fill="{SKY_HI}"/><rect y="560" width="540" height="400" fill="{W}"/>'
+          + "".join(f'<circle cx="{(k * 97) % 540}" cy="{(k * 151) % 540}" r="{2 + k % 3}" fill="{W}"/>' for k in range(40)))
+    return svg(VB, g("bg", bg, ech.leaves_bed(615)), g("frog", ech.frog(260, 520, 1.2, True)), g("fx", ech.leaves_bed(705, 11)))
+
+
 S = {"A-SO-SANH": so_sanh(), "A-BAN-TAY": ban_tay(), "A-DAU-NGON": dau_ngon(),
      "A-KINH-HV": kinh_hv("two"), "A-KINH-DT": kinh_hv("one"), "A-CONG-VIEN": cong_vien(),
      "A-CAY-GAU": cay_gau("open"), "A-CAY-GAU-VUI": cay_gau("smile"), "A-GAU-ME": svg(VB, *koala_tree(joey=True, ky=560, ks=1.0)),
      "A-GAU-NGU": gau_ngu(), "A-CHON-LA": svg(VB, *koala_tree(reach=True, br=200, ky=600, ks=0.95, kx=290)),
      "A-TINH-TINH": tinh_tinh(), "A-THAM-TU": tham_tu(), "A-CHUOT-TUI": chuot_tui(), "A-HAI-BAN": hai_ban(),
-     "A-NAM-CANH": nam_canh(), "A-XA": xa_don(), "A-RUNG": rung(), "A-BI-AN": bi_an(), "A-CA-MAP": ca_map()}
+     "A-NAM-CANH": nam_canh(), "A-XA": xa_don(), "A-RUNG": rung(), "A-BI-AN": bi_an(), "A-ECH": ech_teaser()}
 import re as _re  # noqa: E402
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
@@ -1017,4 +1024,4 @@ MOTION = {"A-SO-SANH": [_B("human", 14, 0, 2.0), _B("koala", 14, 0, 2.2), _T("fx
           "A-HAI-BAN": [{"layer": "globe", "recipe": "rotate", "center": [270, 420], "period_s": 12}, _B("kid", 6, 0, 1.6)],
           "A-NAM-CANH": [_B("hand", 10, 0, 2.0), _B("branch", 6, 0, 2.0)], "A-XA": [_B("kid", 14, 10, 1.6)],
           "A-RUNG": [_B("finger", 30, 40, 1.2), _T("fx", 0.2, 0.6)], "A-BI-AN": [_B("fx", 16, 0, 2.0), _B("koala", 8, 0, 2.4)],
-          "A-CA-MAP": [_B("shark", 30, 40, 2.2)]}
+          "A-ECH": [_B("frog", 10, 0, 2.4), {"layer": "bg", "recipe": "pulse_opacity", "lo": 0.85, "hi": 1.0, "period_s": 1.6}]}
