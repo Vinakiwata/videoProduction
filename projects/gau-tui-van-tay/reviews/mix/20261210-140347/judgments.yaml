@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,05 s (lời vào ngay, không bìa tĩnh) và lời cuối ở 100,70 s, đuôi im tới 101,80 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh). Stem SFX chỉ có 5 tiếng ngắn. Bản mix đo ebur128 −14,0 LUFS; đỉnh thật trong giới hạn −1,5 dBTP (lint đạt, không méo).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −34,0/−18,6 (mở cùng câu móc); pop 8,50 −34,7/−14,7 (Khỉ ngạc nhiên ''thú có túi''); pop 22,33 −34,7/−18,3 (Khỉ thắc mắc, câu hỏi 1); pop 91,97 −34,7/−14,5 (Khỉ vui); click 99,20 −46,5/−21,4 (nút THEO DÕI). Mọi SFX thấp hơn giọng ≥ 15 dB, không che từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,05 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Gấu''. 2 giây cuối: lời kêu gọi kết thúc ở 100,70 s; đuôi ~1 s im, fade ra 250 ms êm.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 37 cue phụ đề được 439 từ, trùng từng từ và đúng thứ tự với lời đọc trong script.yaml (439 từ). Thời gian: ranh giới trong đoạn trùng chỗ ngừng thật (timeline --breath 0.3). Đọc lại cue 1 (''Gấu túi có vân tay giống hệt người.''), cue 6 (''…chạy / song song…''), cue 17–18 (''…lại / không hề có vân tay.''), cue câu hỏi và cue cuối: ngắt sau dấu câu, không tách từ ghép.'
+  fix: ''

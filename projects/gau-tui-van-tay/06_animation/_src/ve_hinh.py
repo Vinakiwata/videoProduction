@@ -77,9 +77,9 @@ A["A-HOI-TU"] = svg(BV,
 _ridge = "M40 330 " + " ".join(f"Q{60 + 40 * k} {370 if k % 2 == 0 else 330} {80 + 40 * k} 350" for k in range(13))
 A["A-MA-SAT"] = svg(BV,
     g("finger", f'<path d="M40 330 L40 120 Q40 40 140 40 L460 40 Q560 40 560 120 L560 350 L40 350Z" fill="{Y}"/>'
-                + "".join(f'<path d="M{60 + 40 * k} 349 a20 22 0 0 0 40 0" fill="{Y}"/>' for k in range(13))),
+                + "".join(f'<path d="M{80 + 40 * k} 349 a20 22 0 0 0 40 0" fill="{Y}"/>' for k in range(12))),
     g("glass", f'<rect x="20" y="372" width="560" height="90" rx="10" fill="{N}"/><path d="M40 392 L560 392" stroke="{W}" stroke-width="6" stroke-opacity="0.7" stroke-linecap="round"/>'),
-    g("contact", "".join(f'<circle cx="{80 + 40 * k}" cy="372" r="9" fill="{W}"/>' for k in range(13))))
+    g("contact", "".join(f'<circle cx="{100 + 40 * k}" cy="372" r="9" fill="{W}"/>' for k in range(12))))
 A["A-BINH-LUAN"] = svg("0 0 400 225", g("bubble", bubble_shape(40, 20, 320, 150)),
     g("heart", f'<path d="M330 30 C330 14 354 12 356 30 C358 12 382 14 380 32 C378 48 356 58 356 66 C356 58 332 48 330 30Z" fill="{O}"/>'))
 A["A-NUT-THEO-DOI"] = svg("0 0 520 180",

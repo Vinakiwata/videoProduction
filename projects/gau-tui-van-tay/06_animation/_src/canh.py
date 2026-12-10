@@ -591,13 +591,13 @@ BR_LEAVES = [(70, 102, 100, LEAF_D), (100, 110, 75, LEAF), (130, 122, 115, TREE_
 
 def branch(y=140):
     d = f"M330 {y} C250 {y - 20} 160 {y} 40 {y - 45}"
-    out = (f'<path d="{d}" stroke="{WOOD}" stroke-width="16" fill="none" stroke-linecap="round"/>'
+    out = (f'<path d="{d}" stroke="{WOOD_D}" stroke-width="16" fill="none" stroke-linecap="round"/>'
            f'<path d="{d}" stroke="{SAND_D}" stroke-opacity="0.5" stroke-width="5" fill="none" stroke-linecap="round" transform="translate(0 -4)"/>')
     return out + leaves([(x, yy - 140 + y, a, c) for (x, yy, a, c) in BR_LEAVES])
 
 
 def tree_bg(sky=SKY_HI):
-    return (f'<rect width="540" height="960" fill="{sky}"/><rect y="560" width="540" height="400" fill="{SKY_D}" fill-opacity="0.25"/>'
+    return (f'<rect width="540" height="960" fill="{sky}"/><rect y="560" width="540" height="400" fill="{BLUE_D}" fill-opacity="0.2"/>'
             + leaves([(460, 80, 30, LEAF_D), (500, 140, 70, LEAF), (430, 40, 110, TREE_D), (20, 520, 60, LEAF_D), (40, 600, 100, LEAF)], 90, 16))
 
 
@@ -719,13 +719,17 @@ def magnifier(x, y, r=40, ang=40, inner=""):
 def so_sanh():
     """Khung 0: đầu ngón tay người (trên) và đệm đầu ngón gấu túi (dưới), cùng kiểu vân móc."""
     bg = f'<rect width="540" height="960" fill="{NAVY}"/>'
-    hum = (f'<path d="M150 520 L150 380 C150 300 330 300 330 380 L330 520Z" fill="{SAND}"/>'
-           f'<path d="M150 520 L150 380 C150 300 330 300 330 380 L330 520Z" fill="none" stroke="{SAND_D}" stroke-width="4"/>'
-           f'<ellipse cx="240" cy="395" rx="78" ry="92" fill="{SAND_D}" fill-opacity="0.6"/>' + fprint(240, 395, 78, 92, "loop", 0, WOOD_D, 1.8, 20, 3, 0.85))
+    FING = "M152 560 L157 400 C158 296 322 296 323 400 L328 560Z"
+    hum = (f'<path d="{FING}" fill="{SAND}"/>'
+           f'<path d="M172 410 C174 352 198 330 222 326" stroke="{W}" stroke-opacity="0.35" stroke-width="10" fill="none" stroke-linecap="round"/>'
+           f'<path d="M314 410 L317 552" stroke="{SAND_D}" stroke-width="14" stroke-opacity="0.8" stroke-linecap="round"/>'
+           f'<ellipse cx="240" cy="420" rx="70" ry="86" fill="{SAND_D}" fill-opacity="0.45"/>' + fprint(240, 420, 70, 86, "loop", 0, WOOD_D, 1.8, 20, 3, 0.85)
+           + f'<path d="M182 520 Q240 532 298 520 M192 536 Q240 546 288 536" stroke="{WOOD}" stroke-opacity="0.45" stroke-width="3" fill="none" stroke-linecap="round"/>'
+           f'<path d="{FING}" fill="none" stroke="{SAND_D}" stroke-width="4"/>')
     ko = (f'<path d="M150 960 L160 680 C160 610 320 610 320 680 L330 960Z" fill="{GREY}"/>' + fur(240, 820, 80, 120, 80, GREY_L, 31, 10, 0.5)
           + f'<ellipse cx="240" cy="680" rx="72" ry="84" fill="{GREY_D}"/>' + fprint(240, 680, 72, 84, "loop", 0, GREY_L, 1.7, 18, 4, 0.85)
           + f'<path d="M232 596 Q262 530 300 536 Q276 552 256 600Z" fill="{GREY_D}" stroke="{GREY_L}" stroke-width="2.2"/>')
-    return svg(VB, g("bg", bg), g("human", hum), g("koala", ko), g("fx", sparkle(420, 430, 0.9) + sparkle(80, 640, 0.7, W)))
+    return svg(VB, g("bg", bg), g("human", hum), g("koala", f'<g transform="translate(0 40)">{ko}</g>'), g("fx", sparkle(420, 430, 0.9) + sparkle(80, 640, 0.7, W)))
 
 
 def ban_tay():
@@ -820,11 +824,17 @@ def tinh_tinh():
     ink = f'<rect x="400" y="760" width="110" height="70" rx="10" fill="{GREY_D}"/><rect x="412" y="772" width="86" height="46" rx="6" fill="{DEEP}"/>'
     cap = (f'<path d="M380 470 Q450 420 520 470 L520 500 L380 500Z" fill="{DEEP}"/><path d="M370 500 L530 500 Q520 520 450 520 Q380 520 370 500Z" fill="{GREY_D}"/>'
            f'<circle cx="450" cy="468" r="14" fill="{Y}"/>')
-    hand = (f'<g transform="translate(305 700) rotate(-20)">'
-            f'<path d="M-80 -300 C-70 -200 -55 -120 -45 -60 L60 -60 C70 -130 90 -210 100 -300Z" fill="{BROWN}"/>' + fur(10, -180, 60, 70, 60, WOOD, 51, 12, 0.5)
-            + f'<path d="M-50 -60 C-60 0 -40 60 0 70 C50 70 70 20 60 -60Z" fill="{GREY_D}"/>'
-            + "".join(f'<path d="M{x} 40 L{x + dx} 120" stroke="{GREY_D}" stroke-width="26" stroke-linecap="round"/>' for x, dx in ((-30, -8), (-8, -2), (14, 4), (36, 10)))
-            + f'<path d="M-46 -10 L-90 40" stroke="{GREY_D}" stroke-width="26" stroke-linecap="round"/></g>')
+    CH, CHD = GREY_D, DEEP
+    hand = ('<g transform="translate(300 700) rotate(-18)">'
+            f'<path d="M-110 -760 C-90 -400 -62 -140 -52 -70 L58 -70 C76 -160 110 -420 140 -760Z" fill="{BROWN}"/>'
+            + fur(14, -380, 85, 300, 300, WOOD, 51, 14, 0.6) + fur(14, -380, 85, 300, 100, WOOD_D, 52, 12, 0.5)
+            + f'<path d="M-56 -76 C-66 -10 -48 50 0 62 C52 60 70 10 62 -76Z" fill="{CH}"/>'
+            + f'<path d="M-30 -20 Q0 -4 34 -22" stroke="{CHD}" stroke-opacity="0.35" stroke-width="4" fill="none"/>')
+    for k, (x, dx, L) in enumerate(((-36, -10, 96), (-12, -3, 112), (12, 4, 108), (34, 12, 88))):
+        hand += (f'<path d="M{x} 40 L{x + dx} {40 + L}" stroke="{CH}" stroke-width="24" stroke-linecap="round"/>'
+                 + "".join(f'<path d="M{x + dx * f - 8:.0f} {40 + L * f:.0f} q8 4 16 0" stroke="{CHD}" stroke-opacity="0.4" stroke-width="3" fill="none"/>' for f in (0.4, 0.72))
+                 + f'<ellipse cx="{x + dx}" cy="{40 + L - 4}" rx="7" ry="9" fill="{GREY}" fill-opacity="0.8"/>')
+    hand += f'<path d="M-50 -6 Q-80 20 -96 48" stroke="{CH}" stroke-width="26" fill="none" stroke-linecap="round"/><ellipse cx="-96" cy="50" rx="8" ry="9" fill="{GREY}" fill-opacity="0.8"/></g>'
     return svg(VB, g("room", room), g("card", card, ink, cap), g("hand", hand))
 
 
@@ -947,7 +957,7 @@ def qmark(x, y, s=1.0, col=Y):
 def bi_an():
     """Gấu túi trên cây và bạn nhỏ dưới gốc cùng nhìn một dấu vân tay lớn có dấu hỏi."""
     bg, tree, ko = koala_tree(ky=600, kx=300, ks=0.8)
-    fpbig = f'<ellipse cx="150" cy="340" rx="90" ry="110" fill="{W}" fill-opacity="0.9"/>' + fprint(150, 340, 90, 110, "whorl", 0, NAVY, 2.4, 20, 55, 0.9) + qmark(150, 340, 0.8)
+    fpbig = f'<ellipse cx="150" cy="340" rx="90" ry="110" fill="{W}" fill-opacity="0.9"/>' + fprint(150, 340, 90, 110, "whorl", 0, DEEP, 2.4, 20, 55, 0.9) + qmark(150, 340, 0.8)
     kid = stand_kid(110, 940, 0.95, "open")
     return svg(VB, bg, tree, ko, g("fx", fpbig), g("kid", kid))
 

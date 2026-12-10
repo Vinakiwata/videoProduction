@@ -1,0 +1,609 @@
+assets:
+- id: A-SO-SANH
+  file: assets/A-SO-SANH.svg
+  kind: scene
+  description: 'Nền xanh đậm: đầu ngón tay người (da vàng nhạt) ở trên và đệm đầu ngón gấu túi (lông xám, đệm sẫm, móng cong) ở dưới, cả hai có vân móc giống hệt; lấp lánh'
+  layers:
+  - bg
+  - human
+  - koala
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: human
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 2.0
+  - layer: koala
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 2.2
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-BAN-TAY
+  file: assets/A-BAN-TAY.svg
+  kind: scene
+  description: 'Cận lòng bàn tay trước gấu túi: hai ngón cái tách khỏi ba ngón, đệm đầu ngón da sẫm có vân, đệm lòng bàn tay sần, móng dài cong'
+  layers:
+  - bg
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 2.0
+- id: A-DAU-NGON
+  file: assets/A-DAU-NGON.svg
+  kind: scene
+  description: 'Phóng to một đệm đầu ngón gấu túi: các đường gờ nhỏ song song uốn vòng phủ kín, móng cong phía trên'
+  layers:
+  - bg
+  - pad
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pad
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 2.2
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+- id: A-KINH-HV
+  file: assets/A-KINH-HV.svg
+  kind: scene
+  description: 'Phòng thí nghiệm: kính hiển vi điện tử dạng cột, màn hình hiện hai dấu vân tay (người và gấu túi) cạnh nhau; nhà khoa học tóc bạc áo trắng chỉ tay'
+  layers:
+  - room
+  - micro
+  - screen
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: screen
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.0
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-KINH-DT
+  file: assets/A-KINH-DT.svg
+  kind: scene
+  description: Cùng phòng thí nghiệm, màn hình phóng to một dấu vân tay rõ từng đường gờ
+  layers:
+  - room
+  - micro
+  - screen
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: screen
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.0
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-CONG-VIEN
+  file: assets/A-CONG-VIEN.svg
+  kind: scene
+  description: 'Công viên động vật ở Úc: hàng rào gỗ, cây bạch đàn có gấu túi ngồi trên cành; nhà khoa học cầm kính lúp soi tay gấu túi'
+  layers:
+  - bg
+  - tree
+  - koala
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 1.8
+  - layer: koala
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.2
+- id: A-CAY-GAU
+  file: assets/A-CAY-GAU.svg
+  kind: scene
+  description: Gấu túi ôm thân bạch đàn vỏ trơn, cành lá dài; bạn nhỏ đứng dưới gốc ngước nhìn, há miệng
+  layers:
+  - bg
+  - tree
+  - koala
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: koala
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.4
+  - layer: kid
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-CAY-GAU-VUI
+  file: assets/A-CAY-GAU-VUI.svg
+  kind: scene
+  description: Cùng cảnh cây bạch đàn và gấu túi, bạn nhỏ cười — dùng cho lời mời bình luận
+  layers:
+  - bg
+  - tree
+  - koala
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: koala
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.4
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 3
+    period_s: 1.2
+- id: A-GAU-ME
+  file: assets/A-GAU-ME.svg
+  kind: scene
+  description: Gấu túi mẹ ôm thân bạch đàn, gấu túi con thò đầu ra khỏi túi ở bụng
+  layers:
+  - bg
+  - tree
+  - koala
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: koala
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 2.4
+- id: A-GAU-NGU
+  file: assets/A-GAU-NGU.svg
+  kind: scene
+  description: Gấu túi nhắm mắt ngủ ôm cây, chữ Z bay lên; huy hiệu dấu tích xanh
+  layers:
+  - bg
+  - tree
+  - koala
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: koala
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 3.0
+  - layer: fx
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.2
+- id: A-CHON-LA
+  file: assets/A-CHON-LA.svg
+  kind: scene
+  description: Gấu túi ôm cây, một tay vươn lên nắm chùm lá bạch đàn để chọn
+  layers:
+  - bg
+  - tree
+  - koala
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: koala
+    recipe: bob
+    amp: 14
+    ax: 6
+    period_s: 2.0
+- id: A-TINH-TINH
+  file: assets/A-TINH-TINH.svg
+  kind: scene
+  description: 'Bàn cảnh sát: thẻ lấy dấu vân tay nhiều ô, khay mực, mũ cảnh sát; bàn tay tinh tinh lông nâu in dấu lên thẻ'
+  layers:
+  - room
+  - card
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 1.6
+- id: A-THAM-TU
+  file: assets/A-THAM-TU.svg
+  kind: scene
+  description: Kính lúp soi chiếc cốc thuỷ tinh trên bàn; trong tròng kính hiện rõ một dấu vân tay
+  layers:
+  - room
+  - cup
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 22
+    ax: 18
+    period_s: 2.0
+- id: A-CHUOT-TUI
+  file: assets/A-CHUOT-TUI.svg
+  kind: scene
+  description: 'Đồng cỏ Úc: chuột túi đứng, chân sau to, đuôi dày; vòng phóng to bàn tay trước — đầu ngón trơn, không có vân'
+  layers:
+  - bg
+  - roo
+  - inset
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: roo
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: inset
+    recipe: twinkle
+    lo: 0.7
+    hi: 1
+    period_s: 1.4
+- id: A-HAI-BAN
+  file: assets/A-HAI-BAN.svg
+  kind: scene
+  description: 'Nền sao: quả địa cầu xoay; hai bạn nhỏ ở hai bên, mỗi bạn một giá vẽ với cùng một bức tranh (mặt trời, cây)'
+  layers:
+  - bg
+  - globe
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: globe
+    recipe: rotate
+    center:
+    - 270
+    - 420
+    period_s: 12
+  - layer: kid
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-NAM-CANH
+  file: assets/A-NAM-CANH.svg
+  kind: scene
+  description: 'Cận bàn tay gấu túi nắm cành bạch đàn: ba ngón vắt qua cành, móng cong bấu vỏ, hai ngón cái ôm từ dưới; lá xung quanh'
+  layers:
+  - bg
+  - branch
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.0
+  - layer: branch
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.0
+- id: A-XA
+  file: assets/A-XA.svg
+  kind: scene
+  description: 'Sân chơi: bạn nhỏ đu xà đơn, hai tay nắm chặt thanh xà'
+  layers:
+  - bg
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kid
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.6
+- id: A-RUNG
+  file: assets/A-RUNG.svg
+  kind: scene
+  description: Đầu ngón tay người (có vân) lướt trên mặt vải bò thô, sóng rung vàng lan vào đầu ngón, mũi tên chỉ hướng lướt
+  layers:
+  - bg
+  - finger
+  - fx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: finger
+    recipe: bob
+    amp: 30
+    ax: 40
+    period_s: 1.2
+  - layer: fx
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+- id: A-BI-AN
+  file: assets/A-BI-AN.svg
+  kind: scene
+  description: Gấu túi trên cây và bạn nhỏ dưới gốc cùng nhìn một dấu vân tay lớn có dấu hỏi vàng
+  layers:
+  - bg
+  - tree
+  - koala
+  - fx
+  - kid
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fx
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 2.0
+  - layer: koala
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.4
+- id: A-CA-MAP
+  file: assets/A-CA-MAP.svg
+  kind: scene
+  description: 'Biển cổ: cá mập xám bơi dưới nước; trên mặt nước là đất liền đá trơ trụi, chưa có cây'
+  layers:
+  - sea
+  - shark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 30
+    ax: 40
+    period_s: 2.2
+- id: A-HAI-VAN
+  file: assets/A-HAI-VAN.svg
+  kind: diagram
+  description: 'Sơ đồ: hai dấu vân tay lớn cạnh nhau — trái vàng (người), phải trắng (gấu túi), cùng kiểu vân móc; nhãn là phần tử chữ'
+  layers:
+  - left
+  - right
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: left
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 1.6
+  - layer: right
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 1.9
+- id: A-BA-VAN
+  file: assets/A-BA-VAN.svg
+  kind: diagram
+  description: 'Sơ đồ: hai kiểu vân xếp trên xuống — vân móc (trắng) và vân xoáy (vàng); nhãn là phần tử chữ'
+  layers:
+  - loop
+  - whorl
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: loop
+    recipe: bob
+    amp: 18
+    ax: 10
+    period_s: 1.8
+  - layer: whorl
+    recipe: bob
+    amp: 18
+    ax: -10
+    period_s: 2.0
+- id: A-CAY-TH
+  file: assets/A-CAY-TH.svg
+  kind: diagram
+  description: 'Sơ đồ cây tiến hoá: thân trắng tách hai nhánh ở chấm vàng; đầu nhánh trái biểu tượng người (vàng), phải biểu tượng gấu túi (trắng)'
+  layers:
+  - tree
+  - tips
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tips
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 1.6
+  - layer: tree
+    recipe: pulse_opacity
+    lo: 0.7
+    hi: 1.0
+    period_s: 1.6
+- id: A-HOI-TU
+  file: assets/A-HOI-TU.svg
+  kind: diagram
+  description: 'Sơ đồ: biểu tượng người và gấu túi ở hai góc, hai mũi tên hội về một dấu vân tay ở giữa'
+  layers:
+  - sides
+  - arrows
+  - print
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: print
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.6
+  - layer: sides
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.8
+- id: A-MA-SAT
+  file: assets/A-MA-SAT.svg
+  kind: diagram
+  description: 'Sơ đồ mặt cắt: đầu ngón (vàng) có gờ lượn sóng đặt trên mặt kính (xanh); chỉ đỉnh gờ chạm kính, điểm chạm trắng nhấp nháy'
+  layers:
+  - finger
+  - glass
+  - contact
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: finger
+    recipe: bob
+    amp: 14
+    ax: 30
+    period_s: 1.4
+  - layer: contact
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.6
+- id: A-BINH-LUAN
+  file: assets/A-BINH-LUAN.svg
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  layers:
+  - bubble
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: heart
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — gấu túi không phải gấu
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

@@ -435,3 +435,15 @@ def test_split_lines_keeps_common_compounds():
                       ("các nhà khoa học Tây Ban Nha giải mã toàn bộ gen của nó.", " toàn")):
         lines = split_lines(text)
         assert not any(ln.endswith(bad) for ln in lines), lines
+
+
+def test_split_lines_keeps_koala_compounds():
+    # 'song / song', 'vân / tay', 'riêng / biệt', 'không / hề', 'nhiều / nhất' (gau-tui-van-tay, 10/12/2026)
+    for text, a, b in (("Vân tay là những đường gờ nhỏ chạy song song trên da đầu ngón.", "song", "song"),
+                       ("Nhưng vì sao một con thú có túi lại có vân tay giống người?", "vân", "tay"),
+                       ("Đường vân của gấu túi phức tạp và riêng biệt chẳng kém gì vân tay người.", "riêng", "biệt"),
+                       ("họ hàng gần của nó như chuột túi lại không hề có vân tay.", "không", "hề"),
+                       ("Theo bạn, vân tay giúp ích cho bạn nhiều nhất ở việc gì?", "nhiều", "nhất")):
+        lines = split_lines(text)
+        for x, y in zip(lines, lines[1:]):
+            assert not (x.split()[-1].strip(",.?!").lower() == a and y.split()[0].lower() == b), lines
