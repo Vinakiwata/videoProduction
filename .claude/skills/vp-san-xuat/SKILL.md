@@ -140,6 +140,8 @@ Mỗi công đoạn:
 - **Chủ dự án gửi nhầm bộ giọng (`_bo_giong.zip`) thay vì kết quả (`_giong.zip`)**: so mã băm với bộ đã gửi, rồi nhắc đúng tên file kết quả và 3 bước chạy.
 - **Làm sâu chủ đề**: giải thích cơ chế (vì sao, chứ không chỉ cái gì), thêm một ý bất ngờ ("không ai có lỗi"), nối với ứng dụng con người đã học (đèn điều tiết), kết bằng bài học khái quát; bỏ số liệu không công bố cách tính.
 
+- **10/12/2026 20:09 — thử Short ngắn ~60 giây** (chủ dự án): số liệu YouTube cho thấy 65% người lướt qua ngay (video thìa) và người xem trung bình chỉ xem ~21 giây của video 100 giây. Ngắn nhưng không nông: chỉ đào sâu MỘT câu hỏi, mỗi ý có hình bằng chứng, nguồn gốc vẫn đầy đủ; bằng chứng hình ở giây 2; câu hỏi móc mỗi ~15 giây. Mục tiêu đo: ở lại xem ≥ 55%, xem trung bình ≥ 70% độ dài.
+
 ## 4. Khi cổng trượt hoặc phải sửa ngược
 - Sửa ở **đúng công đoạn gây lỗi**, rồi dựng lại và **duyệt lại lần lượt mọi công đoạn sau nó**. Đổi một file làm cổng sau đóng (niêm phong bằng mã băm).
 - **Duyệt lại sau khi sửa nhỏ:**
