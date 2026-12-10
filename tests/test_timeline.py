@@ -426,3 +426,12 @@ def test_split_lines_keeps_con_moi_and_kinh_be():
     b = split_lines("một con tôm tít đã đấm thủng kính bể dày sáu li.")
     assert not any(ln.endswith(" con") for ln in a), a
     assert not any(ln.endswith(" kính") for ln in b), b
+
+
+def test_split_lines_keeps_common_compounds():
+    # 'chưa loài / nào', 'lặp / lại', 'toàn / bộ' (sua-bat-tu, 10/12/2026)
+    for text, bad in (("Nhưng sứa bất tử làm được điều chưa loài nào làm được.", " loài"),
+                      ("vòng quay ngược này có thể lặp lại mãi mãi.", " lặp"),
+                      ("các nhà khoa học Tây Ban Nha giải mã toàn bộ gen của nó.", " toàn")):
+        lines = split_lines(text)
+        assert not any(ln.endswith(bad) for ln in lines), lines

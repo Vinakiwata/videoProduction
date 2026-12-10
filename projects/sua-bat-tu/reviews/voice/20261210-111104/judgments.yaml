@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc nghe và sẽ nghe ở bản cuối. Người duyệt không có tai nghe, nên kiểm bằng số đo. (1) 31 câu trong 30 đoạn, mỗi câu 3 lượt tạo trên Mac (vieneu-mac), nhập đủ 93 file; mã kịch bản khớp. (2) Đếm đỉnh âm tiết so với kịch bản: 25/30 đoạn trong 0,85–1,07; lệch: S01-01 0,78 (câu móc 10 âm tiết đọc nhanh 1,94 s, đỉnh liền nhau), S02-01 0,80, S02-07 0,83, S04-03 0,83 (đọc nhanh, thời lượng hợp lý), S04-05 1,19 (''a đê nờ'' tách thêm đỉnh). Không đoạn nào ngắn bất thường so với số âm tiết; ghi rõ để chủ dự án nghe lại ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: '''milimét'', ''polyp'', ''ADN'' khai cách đọc (''mi li mét'', ''pô líp'', ''a đê nờ''); số đọc bằng chữ (''bốn phẩy năm'', ''chín mươi'', ''hai nghìn không trăm hai mươi hai''); dấu hỏi S03-07, S05-01, S06-01 có ngừng.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: Đo cả 30 đoạn. Đỉnh cao nhất −1,49 dBFS, không méo. 10 ms đầu thấp hơn mức đoạn ≥ 33,7 dB; 10 ms cuối thấp hơn ≥ 31,6 dB — không cắt chữ, không tạp âm.
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset (Xuân Vĩnh) nâng +2,5 nửa cung cho mọi đoạn (VOI-A01). Cao độ trung vị từng đoạn 115–131 Hz, riêng S02-07 đo được 108,5 Hz (câu chuyển ý 'Nhưng sứa bất tử…', thấp hơn trung vị khoảng 2,5 nửa cung) nên độ trải toàn bài 3,29 nửa cung — ghi vào báo cáo để chủ dự án nghe lại câu này; nếu nghe khác giọng sẽ tạo lại riêng câu đó bằng --only. Tốc độ trung vị 4,63 âm tiết/giây; tổng 95,0 s.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: Nhịp theo dấu câu; câu móc S01-01 một hơi 1,94 s; lời kêu gọi S06-03 một hơi 2,14 s. Chủ dự án sẽ nghe ngữ điệu ở bản cuối.
+  fix: ''
+VOI-C07:
+  verdict: pass
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
+  fix: ''

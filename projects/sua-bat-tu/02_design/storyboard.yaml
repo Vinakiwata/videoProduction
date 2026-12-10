@@ -1,0 +1,1335 @@
+meta:
+  title: Có loài sứa không bao giờ chết vì già
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh biển xanh đậm màu tự nhiên — con sứa bất tử vẽ theo ảnh thật (chuông trong suốt, dạ dày đỏ cam, xúc tu trắng mảnh), chủ dự án đã cho làm; polyp bám đáy; phòng thí nghiệm ven biển và chiếc lọ đầy polyp; nhà khoa học bên kính hiển vi; cá lớn, tàu hàng, đảo (không bản đồ); sơ đồ (quay ngược, vòng đời, vòng lặp, tế bào đổi nghề, chuỗi gen, cột gấp đôi, gấu túi cho tập sau) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #3' ở khung đầu; Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-SUA-CAN
+  kind: scene
+  description: 'Biển xanh đậm có tia sáng mờ và hạt lơ lửng; con sứa bất tử lớn ở giữa: chuông trong suốt viền sáng, dạ dày bốn thuỳ đỏ cam, ống mảnh toả xuống viền, chuỗi chấm cam quanh
+    miệng chuông, hàng xúc tu trắng mảnh'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BE-SUA
+  kind: scene
+  description: 'Phòng: bể cá xanh trên bàn có ba con sứa nhỏ; bạn nhỏ tóc búi đứng cạnh há miệng ngạc nhiên'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BE-SUA-VUI
+  kind: scene
+  description: Cùng phòng và bể sứa, bạn nhỏ cười — dùng cho lời mời bình luận
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NGON-UT
+  kind: scene
+  description: 'Dưới nước: bàn tay bạn nhỏ (tay áo cam), con sứa tí hon khoanh vòng vàng nét đứt, nhỏ hơn móng tay út'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SUA-AN
+  kind: scene
+  description: Con sứa lớn giữa biển, phía dưới lơ lửng những hạt phù du và trứng cá nhiều màu nhấp nháy
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#7CC36A'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DAN-SUA
+  kind: scene
+  description: Đàn sứa mờ nhạt khắp khung, một con sứa bất tử sáng rõ ở giữa có quầng vàng, lấp lánh
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SUA-CHIM
+  kind: scene
+  description: Con sứa mờ chìm xuống, mũi tên nét đứt chỉ xuống cục tròn trong suốt có lõi cam nằm trên đáy cát
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-POLYP
+  kind: scene
+  description: 'Đáy biển: tảng đá xám có ba polyp — thân ống mảnh, đầu tròn cam, vòng xúc tu trắng ngắn'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-POLYP-NAY
+  kind: scene
+  description: Cùng đáy biển, mỗi polyp đang nảy ra ba con sứa con bay lên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LAB-80
+  kind: scene
+  description: Phòng thí nghiệm ven biển có cửa sổ nhìn ra biển, kệ gỗ ba lọ sứa; bạn nhỏ đứng cạnh
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LO-POLYP
+  kind: scene
+  description: 'Cận một chiếc lọ thuỷ tinh: không còn con sứa nào, đáy lọ mọc kín polyp nhỏ; lấp lánh'
+  colors:
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NHA-KH
+  kind: scene
+  description: Nhà khoa học tóc xám áo trắng ngồi bên kính hiển vi, bong bóng nghĩ có con sứa
+  colors:
+  - '#0A2A66'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CA-SUA
+  kind: scene
+  description: Con cá xám lớn há miệng tiến tới, con sứa bất tử né lên phía trên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-TAU
+  kind: scene
+  description: Tàu hàng chở container nhiều màu trên biển; khoang nước dằn cắt lộ ra có ba con sứa tí hon
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-KHAP-NOI
+  kind: scene
+  description: Biển rộng có ba hòn đảo xanh (không bản đồ), năm con sứa giống hệt nhau ở các vùng xa nhau, mỗi con có lấp lánh
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-QUAY-NGUOC
+  kind: diagram
+  description: 'Sơ đồ: con sứa → cục tròn → polyp, hai mũi tên vàng đi ngược xuống'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-VONG-DOI
+  kind: diagram
+  description: 'Sơ đồ vòng đời một chiều: trứng → ấu trùng → polyp → sứa, mũi tên trắng'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SUA-CHET
+  kind: diagram
+  description: 'Sơ đồ: ba con sứa xếp dọc mờ dần, mũi tên chỉ xuống — sứa thường chết sau khi đẻ'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-VONG-MAI
+  kind: diagram
+  description: 'Sơ đồ: vòng tròn vàng nét đứt quay, trên vòng là sứa, cục tròn, polyp'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TE-BAO
+  kind: diagram
+  description: 'Sơ đồ: các tế bào xếp vòng (dạng sứa) → mũi tên vàng → tế bào xếp cột (dạng polyp)'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GEN
+  kind: diagram
+  description: 'Sơ đồ: chuỗi xoắn kép vàng cam với các thanh ngang trắng'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-COT
+  kind: diagram
+  description: 'Sơ đồ: cột trắng thấp (loài họ hàng) và cột vàng cao gấp đôi (sứa bất tử), biểu tượng sứa trên mỗi cột'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-GAU-TUI
+  kind: diagram
+  description: 'Sơ đồ: gấu túi xám trắng ôm cành có lá vàng, bàn tay có vân'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BINH-LUAN
+  kind: icon
+  description: Bong bóng bình luận trắng, trái tim cam nhấp nháy; chữ là phần tử chữ thật đặt lên
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — sứa bất tử
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — câu hỏi móc
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mời bình luận
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: sứa không chết vì già'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SUA-CAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'không chết
+
+      vì già!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #3'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: con sứa trong suốt lớn chiếm gần nửa khung; chữ móc 4 từ 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Con sứa co lại rồi mọc thành polyp nhỏ, mũi tên quay ngược
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'quay ngược
+
+      về thời bé'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-QUAY-NGUOC
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Bạn nhỏ nhìn bể nước có con sứa nhỏ, Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BE-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sứa bất tử
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Con sứa đặt cạnh ngón tay út, nhỏ hơn móng tay
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGON-UT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nhỏ hơn
+
+      móng tay út'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Cận con sứa: chuông trong suốt, dạ dày đỏ, xúc tu trắng quan'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SUA-CAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'dạ dày đỏ,
+
+      90 xúc tu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Con sứa vươn xúc tu bắt những chấm phù du nhỏ và trứng cá
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SUA-AN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ăn phù du,
+
+      trứng cá'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: 'Sơ đồ vòng đời một chiều: trứng → ấu trùng → polyp → sứa'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'vòng đời
+
+      một chiều'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-VONG-DOI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Con sứa mờ dần, chìm xuống
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e2
+    asset: A-SUA-CHET
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-07-a
+  segment: S02-07
+  span:
+  - 0
+  - 1
+  purpose: Sứa bất tử sáng lên giữa đám sứa mờ; Khỉ thắc mắc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAN-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nó làm
+
+      gì khác?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 36
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Sứa chìm xuống đáy, xúc tu rút lại, co thành cục tròn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SUA-CHIM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'co thành
+
+      cục tròn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Cục tròn mọc thành polyp như cây nhỏ bám đáy; đồng hồ 36 giờ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POLYP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '1,5 ngày:
+
+      thành polyp'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Polyp nảy ra nhiều sứa con bơi lên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-POLYP-NAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sứa mới
+
+      giống hệt gen'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Vòng tròn mũi tên sứa → cục tròn → polyp → sứa quay mãi
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'lặp lại
+
+      mãi mãi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-VONG-MAI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-05-a
+  segment: S03-05
+  span:
+  - 0
+  - 1
+  purpose: 'Các tế bào hình tròn đổi màu, xếp lại từ hình sứa sang hình '
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tế bào
+
+      tự đổi nghề'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TE-BAO
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-06-a
+  segment: S03-06
+  span:
+  - 0
+  - 1
+  purpose: Nhãn thuật ngữ, nhiều con vật mờ, chỉ sứa sáng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAN-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: cực kỳ hiếm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-07-a
+  segment: S03-07
+  span:
+  - 0
+  - 1
+  purpose: Kính lúp soi chiếc lọ; Khỉ thắc mắc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LAB-80
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ai phát hiện?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Phòng thí nghiệm ven biển, sinh viên đặt lọ sứa lên kệ rồi đ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LAB-80
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '1980s: nuôi
+
+      rồi quên'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Chiếc lọ: không còn sứa, đáy đầy polyp nhỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LO-POLYP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chỉ toàn
+
+      polyp mới!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Mũi tên từ con sứa trong lọ xuống polyp dưới đáy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LO-POLYP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sứa tự
+
+      biến ngược!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Chuỗi xoắn gen dài cuộn ra; nhãn 2022
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '2022:
+
+      giải mã gen'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GEN
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: 'Hai cột so sánh: sứa thường và sứa bất tử, cột bất tử cao gấ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'gấp đôi gen
+
+      sửa ADN'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-COT
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-06-a
+  segment: S04-06
+  span:
+  - 0
+  - 1
+  purpose: 'Nhà khoa học nhìn kính hiển vi, bóng nghĩ hình người già và '
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHA-KH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hiểu thêm
+
+      về lão hoá'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Sứa bất tử bơi một mình, dấu hỏi lớn; Khỉ thắc mắc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SUA-CAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sống mãi?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Sứa bất tử bơi, bóng con cá lớn tiến tới
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CA-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vẫn chết được
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Con cá đớp, sứa né; nhãn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CA-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chỉ không
+
+      chết vì già'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Con tàu hàng trên biển, khoang nước dằn có sứa, đường đi vòn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'lan theo
+
+      tàu biển'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: Nhiều chấm sứa giống nhau sáng lên ở các vùng biển xa nhau (
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KHAP-NOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'giống hệt gen,
+
+      khắp nơi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Bạn nhỏ cười cạnh bể sứa; bong bóng bình luận; Khỉ vui
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BE-SUA-VUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bạn muốn
+
+      về mấy tuổi?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 6
+      y: 60
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e6
+    asset: A-BINH-LUAN
+    box:
+      x: 36
+      y: 30
+      w: 44
+      h: 13.92
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.4
+      ease: back_out
+  - id: e9
+    text: 5 tuổi!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 39
+      y: 33
+      w: 38
+      h: 6.0
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Gấu túi ôm cành bạch đàn, ngón tay có vân
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tập sau:
+
+      gấu túi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-GAU-TUI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

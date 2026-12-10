@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 và so với contact.png của 07: khớp từng khung — sứa bất tử lớn + chữ móc ''không chết vì già!'' + nhãn loạt (1 s); Khỉ thắc mắc giữa đàn sứa (27 s); ''cực kỳ hiếm'' (50 s); cột gấp đôi gen (72 s); sứa khắp nơi (92 s); màn kết logo + ''Cảm ơn bạn đã xem!'' + THEO DÕI (104 s).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 3184 khung (106,13 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở 1 s (/tmp/sb/rf/crop.png — chuông trong suốt, kênh toả tia, xúc tu trắng): nét sạch, không vỡ khối. freezedetect n=0,002 d=3: lần render đầu bắt đoạn tĩnh 4,13 s ở 71,8 s (sơ đồ cột) → đã thêm nhịp sáng cho cột và nảy icon mạnh hơn ở 06, dựng lại 07 và render lại: nay không còn đoạn tĩnh ≥ 3 s.'
+  fix: ''

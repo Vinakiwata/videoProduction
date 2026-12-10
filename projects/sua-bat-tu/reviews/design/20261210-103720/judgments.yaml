@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng 23 SVG thật + 4 PNG linh vật (/tmp/sb/ghep.png) đủ 30 khung, mỗi khung một điểm nhìn chính: sứa lớn (móc), sơ đồ quay ngược, bể sứa, bàn tay và sứa tí hon, cận sứa, sứa ăn phù du, vòng đời, sứa mờ dần, sứa sáng giữa đàn, sứa chìm co tròn, polyp, polyp nảy sứa, vòng lặp, tế bào đổi nghề, phòng thí nghiệm, lọ đầy polyp, chuỗi gen, cột gấp đôi, nhà khoa học, cá và sứa, tàu hàng, đảo và sứa, lời mời, gấu túi, màn kết.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: kích thước so móng tay, dạ dày đỏ, xúc tu (SRC1, SRC2); ăn phù du (SRC7); vòng đời thường và chết sau khi đẻ (SRC3); co tròn → polyp → sứa mới, chuyển biệt hoá (SRC1); lặp lại về lý thuyết (SRC8); lọ đầy polyp (SRC3); gen 2022 gấp đôi (SRC4, SRC5); lão hoá (SRC6); cá ăn (SRC6); tàu hàng và sứa khắp nơi (SRC2). Không bản đồ.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX, mỗi cái gắn hành động: whoosh khung móc lúc lời vào; pop Khỉ ngạc nhiên S02-01; pop Khỉ thắc mắc S02-07 (câu hỏi móc 1); pop Khỉ vui S06-01; click nút THEO DÕI. Không quá 5 trong 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn, bóng nhẹ; con sứa dùng chung một hàm jelly() theo hình chủ dự án đã cho làm; polyp(), blob(), jar() dùng chung; bạn nhỏ dùng stand_kid()/hand() đã duyệt; sơ đồ ≤ 4 màu; không quá 2 sơ đồ liền nhau (S02-05+S02-06, S03-04+S03-05, S04-04+S04-05 rồi cảnh).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, khung 0 theo luật: ''không chết vì già!'' 4 từ 80 px; các chữ khác ≤ 5 từ ở 72 px, nhãn loạt 48 px; khung sứa mờ dần (S02-06, 1,4 s) không đặt chữ vì quá ngắn; mọi chữ trên tấm nền xanh đậm, trong vùng an toàn (DSN-A05/A07/A08 đạt).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (15 cảnh _src/canh.py, 10 hình ve_hinh.py + 4 PNG) và ghép đúng ô; chuyển động mềm: sứa trôi lững lờ, phù du nhấp nháy, polyp đung đưa, sứa con nảy lên, vòng lặp quay, tế bào nhấp nháy, cá lao tới, tàu nhấp nhô, lấp lánh; sơ đồ vào scale_in 0,3 s.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: sứa, polyp, lọ, kính hiển vi, tàu, cá, đảo, gấu túi, nút THEO DÕI tự vẽ; linh vật của kênh; không người thật, không thương hiệu, không bản đồ.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Theo ước tính 4,58 âm tiết/giây (tổng khoảng 96 s), 30 khung, không khung nào quá 5 s (dài nhất 4,9 s), đổi hình mỗi 1,4–4,9 s; ba câu hỏi móc ở khoảng 22,7 s, 47 s, 71,7 s, mỗi câu trả lời trong vòng 10 giây.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: một con sứa bất tử xuyên suốt (biển, đáy, lọ, khắp nơi), một bạn nhỏ tóc búi (bể sứa, bàn tay, phòng thí nghiệm, lời mời); vòng đời đi một chiều rồi quay ngược đúng thứ tự sứa → cục tròn → polyp → sứa; thời gian một chiều 1980s → 2022 → ngày nay.'
+  fix: ''

@@ -1,0 +1,319 @@
+meta:
+  title: Có loài sứa không bao giờ chết vì già 🪼
+  language: vi
+  target_duration_s: 105
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 100 giây, người xem giải thích lại được sứa bất tử nhỏ cỡ móng tay út, khi bị thương hay già yếu thì co lại và mọc ngược thành polyp (giai đoạn bé) nhờ tế bào tự đổi loại, được phát hiện tình cờ ở Ý những năm 1980, có gấp đôi gen sửa chữa ADN so với loài họ hàng, nhưng vẫn có thể bị ăn thịt hay chết vì bệnh; rồi bình luận và bấm Theo dõi để không lỡ tập sau.
+  pronunciation:
+    milimét: mi li mét
+    polyp: pô líp
+    ADN: a đê nờ
+sources:
+- id: SRC1
+  title: 'Natural History Museum (London) - The immortal jellyfish: the secret to cheating death'
+  url: https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html
+  accessed: '2026-12-10'
+  note: about 4.5 mm wide and tall, smaller than the nail on your little finger; reverses its life cycle; blob develops into a new polyp in 24 to 36 hours; process called transdifferentiation, extremely rare
+- id: SRC2
+  title: American Museum of Natural History - The Immortal Jellyfish
+  url: https://amnh.org/explore/news-blogs/immortal-jellyfish
+  accessed: '2026-12-10'
+  note: about 4.5 mm across; bright-red stomach in transparent bell; up to 90 white tentacles; excellent hitchhiker on cargo ships; genetically identical individuals across the world's oceans
+- id: SRC3
+  title: 'Boero F. - Everlasting life: the ''immortal'' jellyfish, The Biologist 63(3):16-19 (Royal Society of Biology)'
+  url: https://thebiologist.rsb.org.uk/biologist-features/everlasting-life-the-immortal-jellyfish
+  accessed: '2026-12-10'
+  note: 'discovered by accident in the 1980s: German student Christian Sommer reared the hydroid in Italy, forgot the medusae, later found newly settled polyps on the jar bottom; normally medusae spawn and then die'
+- id: SRC4
+  title: Pascual-Torner et al. (2022) - Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation, PNAS 119(36):e2118763119
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311
+  accessed: '2026-12-10'
+  note: genome of T. dohrnii compared with non-immortal T. rubra; variants and expansions of genes for replication, DNA repair, telomere maintenance
+- id: SRC5
+  title: Phys.org - Genetic study of immortal jellyfish may help explain its longevity (30/08/2022)
+  url: https://phys.org/news/2022-08-genetic-immortal-jellyfish-longevity.html
+  accessed: '2026-12-10'
+  note: researchers at University of Oviedo, Spain; T. dohrnii had double the number of genes associated with repair and protection compared with T. rubra
+- id: SRC6
+  title: Smithsonian Magazine - Immortal Jellyfish Could Spur Discoveries About Human Aging (2022)
+  url: https://www.smithsonianmag.com/smart-news/immortal-jellyfish-could-spur-discoveries-about-human-aging-180980702/
+  accessed: '2026-12-10'
+  note: may succumb to a predator but can thwart dying of old age; work could help promote health for aging humans, though not immortality
+- id: SRC7
+  title: 'Royal Society of Biology - Everlasting life: the immortal jellyfish (fact box)'
+  url: https://heteaching.rsb.org.uk/biologist-features/everlasting-life-the-immortal-jellyfish
+  accessed: '2026-12-10'
+  note: diet of plankton, fish eggs and small molluscs; maximum 4.5 mm; medusae if stressed fell on the bottom and transformed straight into polyps
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ và nâng lên
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Có loài sứa không bao giờ chết vì già.
+    visual: 'Khung 0: cận con sứa trong suốt nhỏ, dạ dày đỏ, viền xúc tu trắng, chiếm gần nửa khung; nhãn loạt ''Động vật kỳ lạ #3'''
+    on_screen_text: không chết vì già!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    - SRC6
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Già yếu, nó quay ngược về thời bé rồi sống lại từ đầu!
+    visual: Con sứa co lại rồi mọc thành polyp nhỏ, mũi tên quay ngược
+    on_screen_text: quay ngược về thời bé
+    sfx:
+    - pop
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+- id: S02
+  title: Nó là ai
+  purpose: Nhỏ cỡ móng tay út, vòng đời bình thường của sứa
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Các nhà khoa học gọi nó là sứa bất tử.
+    visual: Bạn nhỏ nhìn bể nước có con sứa nhỏ, Khỉ ngạc nhiên
+    on_screen_text: sứa bất tử
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+  - id: S02-02
+    kind: voice
+    text: Nó nhỏ xíu, chỉ rộng khoảng bốn phẩy năm milimét, nhỏ hơn móng tay út.
+    visual: Con sứa đặt cạnh ngón tay út, nhỏ hơn móng tay
+    on_screen_text: nhỏ hơn móng tay út
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.3
+  - id: S02-03
+    kind: voice
+    text: Thân trong suốt như thạch, giữa có dạ dày đỏ rực, quanh viền là tới chín mươi xúc tu trắng.
+    visual: 'Cận con sứa: chuông trong suốt, dạ dày đỏ, xúc tu trắng quanh viền'
+    on_screen_text: dạ dày đỏ, 90 xúc tu
+    source_ids:
+    - SRC2
+    est_duration_s: 4.4
+  - id: S02-04
+    kind: voice
+    text: Nó ăn sinh vật phù du, trứng cá và ốc nhỏ.
+    visual: Con sứa vươn xúc tu bắt những chấm phù du nhỏ và trứng cá
+    on_screen_text: ăn phù du, trứng cá
+    source_ids:
+    - SRC7
+    est_duration_s: 2.5
+  - id: S02-05
+    kind: voice
+    text: 'Sứa bình thường sống theo một chiều: trứng, ấu trùng, polyp bám đáy, rồi thành sứa trưởng thành.'
+    visual: 'Sơ đồ vòng đời một chiều: trứng → ấu trùng → polyp → sứa'
+    on_screen_text: vòng đời một chiều
+    source_ids:
+    - SRC3
+    est_duration_s: 4.0
+  - id: S02-06
+    kind: voice
+    text: Đẻ trứng xong là sứa chết.
+    visual: Con sứa mờ dần, chìm xuống
+    on_screen_text: đẻ xong là chết
+    source_ids:
+    - SRC3
+    est_duration_s: 1.4
+  - id: S02-07
+    kind: voice
+    text: Nhưng sứa bất tử làm được điều chưa loài nào làm được.
+    visual: Sứa bất tử sáng lên giữa đám sứa mờ; Khỉ thắc mắc
+    on_screen_text: nó làm gì khác?
+    sfx:
+    - pop
+    est_duration_s: 2.7
+- id: S03
+  title: Quay ngược
+  purpose: Co lại thành cục tròn, mọc lại thành polyp nhờ tế bào đổi loại
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Khi bị thương, đói hay già yếu, nó chìm xuống đáy và co lại thành một cục tròn.
+    visual: Sứa chìm xuống đáy, xúc tu rút lại, co thành cục tròn
+    on_screen_text: co thành cục tròn
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S03-02
+    kind: voice
+    text: Chỉ trong một ngày rưỡi, cục tròn ấy mọc lại thành polyp, giai đoạn bé của nó.
+    visual: Cục tròn mọc thành polyp như cây nhỏ bám đáy; đồng hồ 36 giờ
+    on_screen_text: '1,5 ngày: thành polyp'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S03-03
+    kind: voice
+    text: Rồi từ polyp lại nảy ra những con sứa mới, giống hệt về gen.
+    visual: Polyp nảy ra nhiều sứa con bơi lên
+    on_screen_text: sứa mới giống hệt gen
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 3.1
+  - id: S03-04
+    kind: voice
+    text: Về lý thuyết, vòng quay ngược này có thể lặp lại mãi mãi.
+    visual: Vòng tròn mũi tên sứa → cục tròn → polyp → sứa quay mãi
+    on_screen_text: lặp lại mãi mãi
+    source_ids:
+    - SRC6
+    est_duration_s: 2.9
+  - id: S03-05
+    kind: voice
+    text: 'Bí mật là tế bào tự đổi nghề: tế bào của sứa trưởng thành biến thành tế bào của polyp.'
+    visual: Các tế bào hình tròn đổi màu, xếp lại từ hình sứa sang hình polyp
+    on_screen_text: tế bào tự đổi nghề
+    source_ids:
+    - SRC1
+    est_duration_s: 4.4
+  - id: S03-06
+    kind: voice
+    text: Hiện tượng này gọi là chuyển biệt hoá, cực kỳ hiếm trong thế giới động vật.
+    visual: Nhãn thuật ngữ, nhiều con vật mờ, chỉ sứa sáng
+    on_screen_text: cực kỳ hiếm
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+  - id: S03-07
+    kind: voice
+    text: Vậy ai đã phát hiện ra bí mật này?
+    visual: Kính lúp soi chiếc lọ; Khỉ thắc mắc
+    on_screen_text: ai phát hiện?
+    sfx:
+    - pop
+    est_duration_s: 2.0
+- id: S04
+  title: Phát hiện
+  purpose: Tình cờ ở Ý thập niên 1980, gen sửa chữa ADN năm 2022
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Những năm tám mươi, một sinh viên người Đức nuôi sứa trong lọ ở Ý rồi quên mất.
+    visual: Phòng thí nghiệm ven biển, sinh viên đặt lọ sứa lên kệ rồi đi
+    on_screen_text: '1980s: nuôi rồi quên'
+    source_ids:
+    - SRC3
+    est_duration_s: 4.0
+  - id: S04-02
+    kind: voice
+    text: Khi quay lại, sứa đâu không thấy, đáy lọ chỉ toàn polyp mới!
+    visual: 'Chiếc lọ: không còn sứa, đáy đầy polyp nhỏ'
+    on_screen_text: chỉ toàn polyp mới!
+    source_ids:
+    - SRC3
+    est_duration_s: 2.9
+  - id: S04-03
+    kind: voice
+    text: Hoá ra những con sứa ấy đã tự biến ngược thành polyp.
+    visual: Mũi tên từ con sứa trong lọ xuống polyp dưới đáy
+    on_screen_text: sứa tự biến ngược!
+    source_ids:
+    - SRC3
+    - SRC7
+    est_duration_s: 2.7
+  - id: S04-04
+    kind: voice
+    text: Năm hai nghìn không trăm hai mươi hai, các nhà khoa học Tây Ban Nha giải mã toàn bộ gen của nó.
+    visual: Chuỗi xoắn gen dài cuộn ra; nhãn 2022
+    on_screen_text: '2022: giải mã gen'
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 4.9
+  - id: S04-05
+    kind: voice
+    text: Nó có gấp đôi số gen sửa chữa và bảo vệ ADN so với một loài họ hàng không bất tử.
+    visual: 'Hai cột so sánh: sứa thường và sứa bất tử, cột bất tử cao gấp đôi'
+    on_screen_text: gấp đôi gen sửa ADN
+    source_ids:
+    - SRC5
+    - SRC4
+    est_duration_s: 4.6
+  - id: S04-06
+    kind: voice
+    text: Các nhà khoa học hy vọng nó giúp hiểu thêm về sự lão hoá ở người.
+    visual: Nhà khoa học nhìn kính hiển vi, bóng nghĩ hình người già và trẻ
+    on_screen_text: hiểu thêm về lão hoá
+    source_ids:
+    - SRC6
+    est_duration_s: 3.5
+- id: S05
+  title: Giới hạn
+  purpose: Bất tử không có nghĩa là không chết; lan khắp đại dương theo tàu
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy nó có thật sự sống mãi?
+    visual: Sứa bất tử bơi một mình, dấu hỏi lớn; Khỉ thắc mắc
+    on_screen_text: sống mãi thật không?
+    sfx:
+    - pop
+    est_duration_s: 1.6
+  - id: S05-02
+    kind: voice
+    text: Nhưng bất tử không có nghĩa là không chết.
+    visual: Sứa bất tử bơi, bóng con cá lớn tiến tới
+    on_screen_text: vẫn chết được
+    source_ids:
+    - SRC6
+    est_duration_s: 2.0
+  - id: S05-03
+    kind: voice
+    text: Sứa vẫn bị cá ăn hay chết vì bệnh, chỉ là không chết vì già.
+    visual: Con cá đớp, sứa né; nhãn
+    on_screen_text: chỉ không chết vì già
+    source_ids:
+    - SRC6
+    est_duration_s: 3.3
+  - id: S05-04
+    kind: voice
+    text: Nhờ đi nhờ trong nước dằn của tàu biển, nó đã lan ra khắp các đại dương.
+    visual: Con tàu hàng trên biển, khoang nước dằn có sứa, đường đi vòng quanh
+    on_screen_text: lan khắp đại dương
+    source_ids:
+    - SRC2
+    est_duration_s: 3.8
+  - id: S05-05
+    kind: voice
+    text: Ngày nay, người ta tìm thấy những con sứa giống hệt nhau về gen ở nhiều đại dương xa nhau.
+    visual: 'Nhiều chấm sứa giống nhau sáng lên ở các vùng biển xa nhau (không bản đồ: các con sóng và đảo)'
+    on_screen_text: giống hệt gen, khắp nơi
+    source_ids:
+    - SRC2
+    est_duration_s: 4.4
+- id: S06
+  title: Kết
+  purpose: Mời bình luận, hứa tập sau, theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Nếu được quay về tuổi bé như sứa, bạn muốn quay về năm mấy tuổi? Bình luận cho Khỉ nhé!
+    visual: Bạn nhỏ cười cạnh bể sứa; bong bóng bình luận; Khỉ vui
+    on_screen_text: bạn muốn về mấy tuổi?
+    sfx:
+    - pop
+    est_duration_s: 4.4
+  - id: S06-02
+    kind: voice
+    text: 'Tập sau: gấu túi có vân tay giống hệt người.'
+    visual: Gấu túi ôm cành bạch đàn, ngón tay có vân
+    on_screen_text: 'tập sau: gấu túi'
+    est_duration_s: 2.2
+  - id: S06-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    est_duration_s: 2.5

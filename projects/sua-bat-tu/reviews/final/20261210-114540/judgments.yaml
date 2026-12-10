@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 30/30 mục; phụ đề master trùng từng chữ với 01_script/script.yaml (432/432 từ, FIN-A08 đạt). Không bìa tĩnh: phụ đề đầu tiên bắt đầu từ khung 0 cùng lời.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (30 khung hình + khung cuối). Mạch một chiều: móc ''Có loài sứa không bao giờ chết vì già'' trên sứa lớn ngay khung 0 + leo thang ''quay ngược về thời bé'' (0–5,6 s); bể sứa, nhỏ hơn móng tay út, dạ dày đỏ, ăn phù du (5,7–19,8 s); vòng đời một chiều → móc 1 ''nó làm gì khác?'' (19,9–29,0 s), trả lời trong 5 s: co thành cục tròn → polyp → sứa mới giống hệt gen, lặp mãi mãi (29,1–45,0 s); tế bào tự đổi nghề, cực kỳ hiếm → móc 2 ''ai phát hiện?'' (45,0–55,6 s), trả lời: lọ polyp 1980s bị quên → tự biến ngược (55,7–63,2 s); điều kinh ngạc nửa sau: giải mã gen 2022, gấp đôi gen sửa ADN, hiểu thêm lão hoá (63,3–79,5 s); móc 3 ''sống mãi?'' → vẫn chết được vì cá ăn, chỉ không chết vì già (79,6–86,9 s); lan theo tàu biển, giống hệt gen khắp nơi (87,0–95,4 s); hỏi bình luận ''bạn muốn về mấy tuổi?'', teaser gấu túi, theo dõi để không lỡ tập sau (95,5–106,1 s).'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn tĩnh dài nhất 3,7 s (56,0–59,7 s, phòng thí nghiệm có người đứng nói) — không nền vàng hay đỏ (FIN-A09 đạt). Lần dựng trước có 4,5 s ở 91,0–95,5 s (sứa khắp nơi) và 4,1 s ở sơ đồ cột → đã tăng chuyển động ở 06 và dựng lại 07–10. freezedetect n=0,002 d=3: không có đoạn nào.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''không chết vì già!'', ''Động vật kỳ lạ #3'', ''nhỏ hơn móng tay út'', ''dạ dày đỏ, 90 xúc tu'', ''nó làm gì khác?'', ''1,5 ngày: thành polyp'', ''tế bào tự đổi nghề'', ''ai phát hiện?'', ''1980s: nuôi rồi quên'', ''2022: giải mã gen'', ''gấp đôi gen sửa ADN'', ''vẫn chết được'', ''giống hệt gen, khắp nơi'', ''bạn muốn về mấy tuổi?'', ''tập sau: gấu túi'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''). Nhỏ nhất là nhãn loạt 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án quyết định bỏ nhãn trên hình, trong mô tả và khai báo từ 08/12/2026 (kênh không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); chủ dự án tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Khung cuối 106,1 s chỉ có logo, lời cảm ơn và nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 89/100.
+
+    - Nội dung 19/20: 7 nguồn từ 6 nơi (đã bỏ một mục trùng có link sai) (Natural History Museum London, AMNH, Boero — Royal Society of Biology, Pascual-Torner et al. PNAS 2022, Phys.org, Smithsonian); 3 ý chính với 3 câu hỏi móc, mỗi câu trả lời trong ≤ 5 s; nói rõ giới hạn ''vẫn chết được''. Trừ 1: ''gấp đôi gen'' là đơn giản hoá (nhiều bản sao gen sửa ADN và bảo vệ).
+
+    - Hình ảnh 18/20: sứa vẽ thật (chuông trong suốt, dạ dày đỏ cam, xúc tu trắng), sơ đồ không quá 2 liền nhau, Khỉ 3 lần. Trừ 2: người và phòng thí nghiệm còn phẳng, cảnh 56–60 s ít chuyển động (3,7 s).
+
+    - Âm thanh 17/20: −14,0 LUFS, LRA 2,8 LU, SFX thấp hơn giọng ≥ 18 dB. Trừ 3: cao độ giọng lệch 3,29 nửa cung giữa các đoạn, S02-07 (câu hỏi 1) thấp 108,5 Hz — chủ dự án nghe lại.
+
+    - Nhịp độ 17/20: 106,1 s trong khung 90–120 s, câu hỏi móc ở 26,2 / 53,4 / 79,6 s (mỗi ~27 s), đổi hình trung bình 3,5 s. Trừ 3: đoạn 45–55 s nhiều thông tin liên tiếp.
+
+    - Hoàn thiện 18/20: phụ đề khớp 432/432 từ, ngắt dòng đúng cụm, màn kết đủ. Trừ 2: phụ đề tiếng Anh chưa kiểm bằng người bản ngữ.
+
+    Ba việc nên cải thiện: (1) đồng đều cao độ giọng, tạo lại câu lệch; (2) thêm chuyển động cho cảnh có người đứng nói; (3) chèn một hình ''dừng thở'' sau cụm thông tin dày 45–55 s.'
+  fix: ''
