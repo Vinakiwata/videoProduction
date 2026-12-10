@@ -568,3 +568,155 @@ def sea_bg():
     return (f'<rect width="540" height="960" fill="{SEA_D}"/>' + "".join(f'<rect width="540" height="{h}" fill="{SEA_M}" fill-opacity="0.18"/>' for h in (160, 300, 440, 580))
             + "".join(f'<path d="M{x} 0 L{x + 50} 0 L{x - 60} 900 L{x - 110} 900Z" fill="{W}" fill-opacity="0.05"/>' for x in (130, 320, 480))
             + "".join(f'<circle cx="{(k * 97) % 540}" cy="{(k * 151) % 960}" r="{1 + k % 3}" fill="{W}" fill-opacity="0.35"/>' for k in range(40)))
+
+
+def seabed(y=800):
+    return (f'<path d="M0 {y} Q140 {y - 25} 270 {y} T540 {y - 8} L540 960 L0 960Z" fill="#E3BC78"/>'
+            f'<path d="M0 {y + 50} Q160 {y + 34} 300 {y + 60} T540 {y + 50} L540 960 L0 960Z" fill="#8A5A2B" fill-opacity="0.3"/>'
+            + "".join(f'<ellipse cx="{x}" cy="{y + 18}" rx="{r}" ry="{r * 0.6:.0f}" fill="{GREY}"/>' for x, r in ((70, 26), (430, 34), (500, 18))))
+
+
+def polyp(x, y, s=1.0, buds=0):
+    """Polyp sứa: thân ống mảnh bám đáy, đầu tròn đỏ cam với vòng xúc tu trắng ngắn; buds: số sứa con đang nảy ra."""
+    out = (f'<path d="M0 0 Q-6 -40 0 -80 Q6 -110 0 -130" stroke="#E3BC78" stroke-width="10" fill="none" stroke-linecap="round"/>'
+           f'<ellipse cx="0" cy="-140" rx="14" ry="18" fill="{STOM}"/>'
+           + "".join(f'<path d="M0 -150 l{14 * math.cos(a):.0f} {-14 * abs(math.sin(a)) - 8:.0f}" stroke="{W}" stroke-width="3" stroke-linecap="round"/>' for a in [k * math.pi / 7 for k in range(8)]))
+    for k in range(buds):
+        out += jelly(18 + 14 * k, -175 - 26 * k, 0.12, 0.9, 10)
+    return f'<g transform="translate({x} {y}) scale({s})">{out}</g>'
+
+
+def blob(x, y, s=1.0):
+    return (f'<g transform="translate({x} {y}) scale({s})"><ellipse cx="0" cy="0" rx="40" ry="30" fill="{W}" fill-opacity="0.35"/>'
+            f'<ellipse cx="0" cy="0" rx="40" ry="30" fill="none" stroke="{W}" stroke-opacity="0.8" stroke-width="4"/>'
+            f'<ellipse cx="0" cy="2" rx="20" ry="14" fill="{STOM}"/></g>')
+
+
+def tank_room(mood="open", n=3):
+    wall = f'<rect width="540" height="960" fill="{WALL}"/><rect y="700" width="540" height="260" fill="{WOOD}"/>'
+    tank = (f'<rect x="40" y="250" width="380" height="350" rx="10" fill="{SEA_M}"/><rect x="40" y="250" width="380" height="40" fill="{W}" fill-opacity="0.3"/>'
+            f'<rect x="30" y="600" width="400" height="22" rx="6" fill="{DEEP}"/><rect x="60" y="622" width="22" height="80" fill="{DEEP}"/><rect x="378" y="622" width="22" height="80" fill="{DEEP}"/>')
+    jl = "".join(jelly(x, y, 0.28) for x, y in ((140, 380), (260, 450), (340, 360))[:n])
+    kid = stand_kid(470, 900, 0.95, mood)
+    return svg(VB, g("room", wall, tank), g("jelly", jl), g("kid", kid))
+
+
+def ngon_ut():
+    """Ngón tay út cạnh con sứa nhỏ hơn móng tay."""
+    bg = sea_bg()
+    sleeve = f'<path d="M150 640 Q140 800 110 1000" stroke="{ORANGE}" stroke-width="86" fill="none" stroke-linecap="round"/>'
+    hd = hand(150, 500, 1.1)
+    j = jelly(330, 300, 0.32)
+    ring = f'<circle cx="330" cy="320" r="70" fill="none" stroke="{Y}" stroke-width="6" stroke-dasharray="14 10"/>'
+    return svg(VB, g("sea", bg), g("kid", sleeve, hd), g("jelly", j, ring))
+
+
+def sua_an():
+    bg = sea_bg()
+    j = jelly(270, 420, 1.4)
+    food = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>' for x, y, r, c in ((120, 720, 7, "#7CC36A"), (200, 760, 6, "#F2D49B"), (330, 740, 8, "#7CC36A"), (420, 700, 7, "#F2D49B"), (260, 800, 9, "#FF7A2F"), (380, 790, 6, "#F2D49B")))
+    return svg(VB, g("sea", bg), g("jelly", j), g("food", food))
+
+
+def dan_sua():
+    bg = sea_bg()
+    faint = "".join(jelly(x, y, 0.45, 0.3) for x, y in ((110, 330), (420, 300), (140, 640), (430, 620), (280, 820)))
+    bright = jelly(275, 470, 0.85)
+    glow = f'<circle cx="275" cy="460" r="170" fill="{Y}" fill-opacity="0.12"/>'
+    return svg(VB, g("sea", bg, faint), g("jelly", glow, bright), g("fx", sparkle(420, 440, 0.9) + sparkle(130, 470, 0.7, W)))
+
+
+def sua_chim():
+    bg = sea_bg() + seabed(800)
+    j = jelly(250, 420, 0.75, 0.55)
+    arrow = f'<path d="M250 600 L250 700" stroke="{W}" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/><path d="M234 690 L250 712 L266 690" stroke="{W}" stroke-width="8" fill="none" stroke-linecap="round"/>'
+    b = blob(250, 780, 1.1)
+    return svg(VB, g("sea", bg), g("jelly", j, arrow), g("fx", b))
+
+
+def polyp_sc(buds=0):
+    bg = sea_bg() + seabed(800)
+    rock = f'<path d="M120 820 Q170 740 280 745 Q390 750 420 820Z" fill="{GREY}"/>'
+    ps = "".join(polyp(x, y, s, buds) for x, y, s in ((200, 760, 1.4), (270, 752, 1.7), (345, 762, 1.3)))
+    return svg(VB, g("sea", bg, rock), g("polyp", ps), g("fx", ""))
+
+
+def jar(x, y, s, jellies=True):
+    body = (f'<rect x="-70" y="-120" width="140" height="200" rx="26" fill="{ICE}" fill-opacity="0.35"/>'
+            f'<rect x="-70" y="-120" width="140" height="200" rx="26" fill="none" stroke="{W}" stroke-width="6"/>'
+            f'<rect x="-50" y="-140" width="100" height="24" rx="8" fill="{WOOD_D}"/>')
+    inner = "".join(jelly(dx, dy, 0.13) for dx, dy in ((-20, -40), (24, -10))) if jellies else \
+        "".join(polyp(dx, 74, 0.32) for dx in (-44, -22, 0, 22, 44))
+    return f'<g transform="translate({x} {y}) scale({s})">{body}{inner}</g>'
+
+
+def lab80():
+    wall = (f'<rect width="540" height="960" fill="{SAND}"/><rect x="60" y="150" width="200" height="150" rx="8" fill="{SKY}"/>'
+            f'<path d="M60 250 Q120 230 160 250 T260 250 L260 300 L60 300Z" fill="{BLUE}"/><rect x="60" y="150" width="200" height="150" rx="8" fill="none" stroke="{W}" stroke-width="10"/>'
+            f'<rect y="700" width="540" height="260" fill="{WOOD}"/><rect x="0" y="560" width="540" height="22" fill="{WOOD_D}"/>')
+    jars = jar(150, 480, 0.6) + jar(270, 480, 0.6) + jar(390, 480, 0.6)
+    kid = stand_kid(450, 900, 0.95, "smile")
+    return svg(VB, g("room", wall), g("jars", jars), g("kid", kid))
+
+
+def lo_polyp():
+    wall = f'<rect width="540" height="960" fill="{SAND}"/><rect y="700" width="540" height="260" fill="{WOOD}"/>'
+    j = jar(270, 470, 1.9, jellies=False)
+    return svg(VB, g("room", wall), g("jars", j), g("fx", sparkle(420, 330, 1.0) + sparkle(130, 380, 0.8, W)))
+
+
+def nha_kh():
+    wall = f'<rect width="540" height="960" fill="{WALL}"/><rect y="700" width="540" height="260" fill="{WOOD}"/><rect x="0" y="640" width="540" height="24" fill="{WOOD_D}"/>'
+    s = 1.5
+    body, arm, hd = figure(330, 300, s, W, GREY_D, GREY, "girl", "sofa", "reach", adult=True, mood="smile")
+    sci = f'<g transform="translate(660 0) scale(-1 1)">{body}{arm}</g>' + hd
+    micro = (f'<rect x="120" y="600" width="120" height="40" rx="8" fill="{GREY_D}"/><path d="M200 600 L200 470 L150 430" stroke="{GREY_D}" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+             f'<rect x="120" y="400" width="44" height="60" rx="10" fill="{GREY_D}" transform="rotate(-35 142 430)"/><rect x="130" y="560" width="100" height="14" fill="{GREY}"/>')
+    bub = (f'<circle cx="150" cy="230" r="90" fill="{W}"/><circle cx="210" cy="340" r="14" fill="{W}"/><circle cx="240" cy="370" r="8" fill="{W}"/>'
+           + jelly(150, 225, 0.35))
+    return svg(VB, g("room", wall), g("kid", micro, sci), g("fx", bub))
+
+
+def ca_sua():
+    bg = sea_bg()
+    fish = (f'<g transform="translate(150 640)"><ellipse cx="0" cy="0" rx="150" ry="80" fill="{GREY}"/><path d="M130 0 L230 -70 L230 70Z" fill="{GREY}"/>'
+            f'<path d="M-150 0 Q-120 20 -90 10" stroke="{DEEP}" stroke-width="6" fill="none"/><circle cx="-90" cy="-26" r="14" fill="{W}"/><circle cx="-92" cy="-26" r="7" fill="{DEEP}"/>'
+            f'<path d="M-40 -76 Q0 -130 50 -78" fill="{GREY_D}"/></g>')
+    j = jelly(360, 330, 0.7)
+    return svg(VB, g("sea", bg), g("jelly", j), g("fish", fish))
+
+
+def tau():
+    sky = f'<rect width="540" height="960" fill="{SKY}"/><rect y="420" width="540" height="540" fill="{SEA_M}"/>'
+    hull = (f'<path d="M30 330 L510 330 L470 470 L70 470Z" fill="{DEEP}"/><rect x="70" y="250" width="70" height="80" fill="{ORANGE}"/><rect x="150" y="270" width="80" height="60" fill="{Y}"/>'
+            f'<rect x="240" y="270" width="80" height="60" fill="{BLUE}"/><rect x="330" y="270" width="80" height="60" fill="{LEAF}"/><rect x="420" y="220" width="60" height="110" fill="{W}"/>')
+    tank_w = f'<rect x="150" y="390" width="240" height="60" rx="8" fill="{ICE}" fill-opacity="0.8"/>' + "".join(jelly(x, 412, 0.1) for x in (200, 260, 320))
+    waves = "".join(f'<path d="M{x} 470 q30 -14 60 0" stroke="{W}" stroke-width="6" fill="none"/>' for x in (0, 120, 420))
+    return svg(VB, g("sea", sky), g("ship", hull, tank_w), g("fx", waves))
+
+
+def khap_noi():
+    bg = sea_bg()
+    isles = "".join(f'<path d="M{x - 60} {y} Q{x} {y - 50} {x + 60} {y}Z" fill="{LEAF}"/><path d="M{x - 70} {y} L{x + 70} {y}" stroke="{SAND}" stroke-width="10"/>' for x, y in ((110, 300), (430, 520), (160, 760)))
+    js = "".join(jelly(x, y, 0.22) for x, y in ((260, 260), (90, 450), (330, 680), (460, 330), (250, 470)))
+    return svg(VB, g("sea", bg, isles), g("jelly", js), g("fx", "".join(sparkle(x, y - 60, 0.5) for x, y in ((260, 260), (90, 450), (330, 680), (460, 330), (250, 470)))))
+
+
+def sua_can():
+    return svg(VB, g("sea", sea_bg()), g("jelly", jelly(270, 470, 1.85)), g("fx", ""))
+
+
+S = {"A-SUA-CAN": sua_can(), "A-BE-SUA": tank_room("open"), "A-BE-SUA-VUI": tank_room("smile"), "A-NGON-UT": ngon_ut(), "A-SUA-AN": sua_an(),
+     "A-DAN-SUA": dan_sua(), "A-SUA-CHIM": sua_chim(), "A-POLYP": polyp_sc(0), "A-POLYP-NAY": polyp_sc(3), "A-LAB-80": lab80(), "A-LO-POLYP": lo_polyp(),
+     "A-NHA-KH": nha_kh(), "A-CA-SUA": ca_sua(), "A-TAU": tau(), "A-KHAP-NOI": khap_noi()}
+import re as _re
+LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
+_B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
+_T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
+MOTION = {"A-SUA-CAN": [_B("jelly", 22, 0, 2.4)], "A-BE-SUA": [_B("jelly", 12, 0, 2.0), _B("kid", 3, 0, 2.2)], "A-BE-SUA-VUI": [_B("jelly", 12, 0, 2.0), _B("kid", 5, 3, 1.2)],
+          "A-NGON-UT": [_B("jelly", 12, 0, 1.8), _T("jelly", 0.6, 1.0)], "A-SUA-AN": [_B("jelly", 18, 0, 2.2), _T("food", 0.3, 0.8)],
+          "A-DAN-SUA": [_B("jelly", 16, 0, 2.2), _T("fx", 0.2, 0.8)], "A-SUA-CHIM": [_B("jelly", 20, 0, 1.6), _T("fx", 0.5, 1.0)],
+          "A-POLYP": [_B("polyp", 6, 6, 1.8)], "A-POLYP-NAY": [_B("polyp", 8, 6, 1.6)], "A-LAB-80": [_B("kid", 4, 0, 2.0), _T("jars", 0.7, 1.4)],
+          "A-LO-POLYP": [_T("fx", 0.2, 0.8), _B("jars", 6, 0, 2.0)], "A-NHA-KH": [_B("fx", 12, 0, 1.6), _B("kid", 3, 0, 2.2)],
+          "A-CA-SUA": [_B("fish", 26, 30, 1.6), _B("jelly", 16, 0, 1.4)], "A-TAU": [_B("ship", 8, 0, 2.0), _B("fx", 6, 20, 1.6)],
+          "A-KHAP-NOI": [_T("fx", 0.2, 0.8), _B("jelly", 12, 0, 2.0)]}
