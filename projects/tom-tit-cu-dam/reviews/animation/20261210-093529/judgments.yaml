@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 17 asset (12 khung). assets.yaml đủ 17 mục (animation sync): 13 SVG vẽ bằng _src/canh.py và ve_hinh.py (6 cảnh: bể đấm nứt kính, bàn tay cạnh tôm tít, rạn đá với ốc, vỏ ốc vỡ, bể vỡ trong phòng, bể còn nguyên; 5 sơ đồ: tốc độ, lò xo, bong bóng, bong bóng vỡ, sứa; bong bóng bình luận; nút THEO DÕI) + 4 PNG linh vật chép nguyên từ kho kênh (ANI-A07).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 12 khung bằng hình thật theo box storyboard (/tmp/tt/ghep.png). Sửa sau khi xem: tôm tít khung 0 thu nhỏ để thấy trọn đuôi; bàn tay có tay áo nối từ dưới lên (không lơ lửng), tôm tít dài bằng bàn tay, bỏ thước đo gây hiểu nhầm; tôm tít trên rạn đá thu nhỏ để không tràn mép; Khỉ dời khỏi càng tôm và vào vùng an toàn; màu nước, thân tôm, chân, san hô đổi về bảng màu cảnh; mặt sứa đổi thành cười.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease (chữ fade, Khỉ pop, hình scale_in 0,3 s) được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có một chuyển động chính có nghĩa và mềm: tôm tít nhún như đang đấm, vết nứt nhấp nháy; bọt nổi; tay đấm vung theo vòng cung; lò xo nén bật sáng tối; bong bóng nhấp nháy; loé sáng và sóng; mảnh vỏ ốc lấp lánh; nước phụt nhấp nháy; bạn nhỏ vẫy; sứa trôi. Không dùng rise/fall.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn ở mọi đường. Không bộ lọc nhoè. Hình lặp lại dùng chung hàm: mantis() cho mọi con tôm tít, tank_inside() cho lòng bể, club() cho tay đấm ở sơ đồ, hand()/head()/stand_kid() cho bạn nhỏ.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 13 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung nên không vỡ.
+  fix: ''

@@ -541,26 +541,53 @@ WATER, WATER_D, SANDB, CORAL, CORAL2, SHELL_C = "#3FA7E0", "#1F7FC4", "#F2D49B",
 MS_BODY, MS_BODY2, MS_TAIL, MS_LEG = "#3E9B4F", "#7CC36A", "#0078E0", "#FD8305"
 
 
-def mantis(x, y, s=1.0, punch=False, flip=False):
-    """Tôm tít công (nhìn nghiêng, quay trái): thân đốt xanh lá, đuôi quạt xanh lam viền cam, chân đỏ cam,
-    mắt tròn trên cuống, càng đấm gập dưới đầu (punch=True: duỗi ra trước)."""
-    sx = -s if flip else s
-    segs = "".join(f'<path d="M{-60 + k * 42} -46 Q{-40 + k * 42} 0 {-60 + k * 42} 46" stroke="{MS_BODY}" stroke-width="9" fill="none" stroke-linecap="round"/>' for k in range(1, 6))
-    body = (f'<path d="M-120 -36 Q-40 -66 120 -46 Q190 -36 210 0 Q190 40 120 48 Q-40 64 -120 36Z" fill="{MS_BODY2}"/>{segs}'
-            f'<path d="M200 -10 L290 -70 Q310 -10 290 50 L200 14Z" fill="{MS_TAIL}"/>'
-            f'<path d="M290 -70 Q310 -10 290 50" stroke="{ORANGE}" stroke-width="10" fill="none" stroke-linecap="round"/>')
-    legs = "".join(f'<path d="M{lx} 40 q-6 34 -18 50" stroke="{MS_LEG}" stroke-width="10" fill="none" stroke-linecap="round"/>' for lx in (0, 40, 80, 120))
-    head = (f'<path d="M-180 -30 Q-130 -60 -100 -38 L-100 36 Q-130 54 -180 30 Q-200 0 -180 -30Z" fill="{MS_BODY}"/>'
-            f'<path d="M-170 -30 L-186 -82" stroke="{MS_BODY}" stroke-width="12" stroke-linecap="round"/><path d="M-140 -40 L-140 -92" stroke="{MS_BODY}" stroke-width="12" stroke-linecap="round"/>'
-            + "".join(f'<ellipse cx="{ex}" cy="{ey}" rx="17" ry="14" fill="{Y}"/><rect x="{ex - 17}" y="{ey - 3}" width="34" height="6" fill="{DEEP}"/>' for ex, ey in ((-188, -94), (-140, -104)))
-            + f'<path d="M-196 -10 Q-250 -60 -300 -80" stroke="{ORANGE}" stroke-width="5" fill="none"/><path d="M-196 0 Q-260 -30 -310 -30" stroke="{ORANGE}" stroke-width="5" fill="none"/>')
+def mantis(x, y, s=1.0, punch=False, flip=False, rot=None):
+    """Tôm tít công nhìn từ trên xuống (đầu hướng lên trước khi xoay), theo hình thật:
+    vảy râu cam như mái chèo, mắt to trên cuống có dải giữa, giáp đầu xanh lá có đốm, hai càng đấm gập
+    sát hai bên đầu kiểu bọ ngựa (punch: duỗi thẳng ra trước), chân cam, 6 đốt bụng xanh viền vàng,
+    đuôi quạt xanh lam viền cam. rot: góc xoay (mặc định -90 = quay trái; flip: quay phải)."""
+    if rot is None:
+        rot = 90 if flip else -90
+    G1, G2, SPOT, EYE = "#3E9B4F", "#7CC36A", "#2F7A3A", "#1F7FC4"
+    RED, PINK = ORANGE, ORANGE
+    parts = []
+    # râu và vảy râu
+    parts.append(f'<path d="M-14 -250 Q-60 -360 -40 -470 M14 -250 Q60 -360 40 -470" stroke="{PINK}" stroke-width="5" fill="none" stroke-linecap="round"/>')
+    parts.append("".join(f'<ellipse cx="{sx * 62}" cy="-300" rx="22" ry="52" fill="{ORANGE}" transform="rotate({sx * 28} {sx * 62} -300)"/>'
+                         f'<path d="M{sx * 50} -262 L{sx * 74} -338" stroke="{Y}" stroke-width="4" stroke-linecap="round" transform="rotate({sx * 28} {sx * 62} -300)"/>' for sx in (-1, 1)))
+    # mắt trên cuống
+    parts.append("".join(f'<path d="M{sx * 14} -240 L{sx * 30} -282" stroke="{G1}" stroke-width="16" stroke-linecap="round"/>'
+                         f'<ellipse cx="{sx * 34}" cy="-296" rx="24" ry="22" fill="{EYE}"/>'
+                         f'<path d="M{sx * 34 - 22} -296 Q{sx * 34} -290 {sx * 34 + 22} -296" stroke="{Y}" stroke-width="5" fill="none"/>'
+                         f'<circle cx="{sx * 34 - 6}" cy="-304" r="5" fill="{W}"/>' for sx in (-1, 1)))
+    # càng đấm
     if punch:
-        club = (f'<path d="M-150 30 L-230 60 L-330 40" stroke="{MS_LEG}" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
-                f'<ellipse cx="-344" cy="38" rx="30" ry="22" fill="{CORAL}"/>')
+        parts.append("".join(f'<path d="M{sx * 40} -150 L{sx * 70} -230 L{sx * 30} -400" stroke="{RED}" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+                             f'<ellipse cx="{sx * 28}" cy="-412" rx="24" ry="30" fill="{Y}"/><ellipse cx="{sx * 28}" cy="-418" rx="10" ry="12" fill="{W}" fill-opacity="0.6"/>' for sx in (-1, 1)))
     else:
-        club = (f'<path d="M-150 30 L-200 80 L-150 92" stroke="{MS_LEG}" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
-                f'<ellipse cx="-140" cy="92" rx="26" ry="20" fill="{CORAL}"/>')
-    return f'<g transform="translate({x} {y}) scale({sx} {s})">{legs}{body}{head}{club}</g>'
+        parts.append("".join(f'<path d="M{sx * 40} -150 L{sx * 96} -200 L{sx * 70} -120" stroke="{RED}" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+                             f'<ellipse cx="{sx * 96}" cy="-206" rx="22" ry="26" fill="{Y}"/>' for sx in (-1, 1)))
+    # chân bò
+    parts.append("".join(f'<path d="M{sx * 50} {ly} q{sx * 50} 10 {sx * 70} 40" stroke="{RED}" stroke-width="9" fill="none" stroke-linecap="round"/>' for sx in (-1, 1) for ly in (-90, -65, -40)))
+    # giáp đầu có đốm
+    parts.append(f'<path d="M-30 -250 Q0 -262 30 -250 L58 -110 Q0 -92 -58 -110Z" fill="{G1}"/>'
+                 f'<path d="M-30 -250 Q0 -262 30 -250 L36 -220 Q0 -230 -36 -220Z" fill="{G2}"/>'
+                 + "".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{SPOT}"/>' for cx, cy, r in ((-22, -190, 7), (18, -176, 8), (-8, -150, 6), (30, -140, 5), (-34, -130, 5), (6, -120, 5))))
+    # ngực và 6 đốt bụng
+    for k in range(7):
+        y0 = -104 + k * 46
+        w = 62 + min(k, 4) * 8
+        col = G2 if k % 2 else G1
+        parts.append(f'<rect x="{-w}" y="{y0}" width="{2 * w}" height="50" rx="26" fill="{col}"/>'
+                     f'<path d="M{-w + 8} {y0 + 44} L{w - 8} {y0 + 44}" stroke="{Y}" stroke-width="5" stroke-linecap="round"/>'
+                     f'<path d="M{-w} {y0 + 24} l-14 10 M{w} {y0 + 24} l14 10" stroke="{G1}" stroke-width="8" stroke-linecap="round"/>')
+    # đuôi quạt
+    ty = -104 + 7 * 46
+    parts.append("".join(f'<path d="M{sx * 30} {ty} Q{sx * 120} {ty + 40} {sx * 110} {ty + 110} Q{sx * 60} {ty + 100} {sx * 20} {ty + 40}Z" fill="{MS_TAIL}"/>'
+                         f'<path d="M{sx * 120} {ty + 40} Q{sx * 124} {ty + 80} {sx * 110} {ty + 110}" stroke="{RED}" stroke-width="10" fill="none" stroke-linecap="round"/>' for sx in (-1, 1))
+                 + f'<path d="M-40 {ty} L40 {ty} Q46 {ty + 70} 0 {ty + 104} Q-46 {ty + 70} -40 {ty}Z" fill="{G1}"/>'
+                 + "".join(f'<circle cx="{cx}" cy="{ty + cy}" r="7" fill="{Y}"/>' for cx, cy in ((-14, 30), (14, 30), (0, 60))))
+    return f'<g transform="translate({x} {y}) rotate({rot}) scale({s})">{"".join(parts)}</g>'
 
 
 def tank_inside():
@@ -588,14 +615,14 @@ def cracks(x, y, n=9, L=170, seed=3):
 def be_nut():
     base, bub = tank_inside()
     glass = f'<rect x="0" y="0" width="34" height="960" fill="{W}" fill-opacity="0.35"/>'
-    sh = mantis(345, 520, 0.8, punch=True)
+    sh = mantis(330, 520, 0.6, punch=True)
     return svg(VB, g("tank", base, glass), g("shrimp", sh), g("fx", cracks(40, 560), bub))
 
 
 def ban_tay():
     """Bàn tay bạn nhỏ áp lên kính bể, cạnh con tôm tít dài đúng bằng bàn tay."""
     base, bub = tank_inside()
-    sh = mantis(395, 460, 0.43)
+    sh = mantis(390, 470, 0.3)
     sleeve = f'<path d="M150 600 Q140 780 110 1000" stroke="{ORANGE}" stroke-width="86" fill="none" stroke-linecap="round"/>'
     hd = hand(150, 470, 1.0, rot=0)
     kid = head(420, 900, 120, HAIR, "girl", "open")
@@ -616,7 +643,7 @@ def snail(x, y, s=1.0, broken=False):
 def ran_san(broken=False):
     base, bub = tank_inside()
     rock = f'<path d="M-20 760 Q60 640 200 650 Q300 660 330 760Z" fill="{GREY}"/>'
-    sh = mantis(370, 600, 0.55, punch=broken)
+    sh = mantis(385, 600, 0.38, punch=broken)
     sn = snail(140, 610, 1.0, broken)
     fx = (sparkle(150, 560, 1.4) + sparkle(110, 600, 0.8, W)) if broken else ""
     return svg(VB, g("tank", base, rock), g("shrimp", sh, sn), g("fx", fx, bub))
@@ -627,7 +654,7 @@ def phong_be(mode="vo"):
     tank = (f'<rect x="40" y="300" width="380" height="300" rx="10" fill="{WATER}"/><rect x="40" y="300" width="380" height="40" fill="{W}" fill-opacity="0.4"/>'
             f'<path d="M40 560 Q150 540 230 560 T420 550 L420 600 L40 600Z" fill="{SANDB}"/><rect x="30" y="600" width="400" height="22" rx="6" fill="{DEEP}"/>'
             f'<rect x="60" y="622" width="22" height="80" fill="{DEEP}"/><rect x="378" y="622" width="22" height="80" fill="{DEEP}"/>')
-    sh = mantis(260, 480, 0.42, punch=(mode == "vo"))
+    sh = mantis(250, 470, 0.25, punch=(mode == "vo"))
     kid = stand_kid(470, 900, 0.95, "open" if mode == "vo" else "smile")
     fx = ""
     if mode == "vo":
