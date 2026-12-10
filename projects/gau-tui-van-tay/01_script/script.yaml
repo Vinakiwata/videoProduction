@@ -1,0 +1,307 @@
+meta:
+  title: Gấu túi có vân tay giống hệt người 🐨
+  language: vi
+  target_duration_s: 105
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 100 giây, người xem giải thích lại được gấu túi là thú có túi nhưng có vân tay giống người tới mức soi kính hiển vi cũng khó phân biệt, dù họ hàng gần như chuột túi không có; đó là tiến hoá hội tụ, có thể giúp nó cầm nắm khi chọn lá bạch đàn; và chuyện cảnh sát nhầm vân tay gấu túi chỉ là tin đồn; rồi bình luận và bấm Theo dõi để không lỡ tập sau.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: PBS NOVA - Koalas have fingerprints almost identical to ours
+  url: https://www.pbs.org/wgbh/nova/article/koala-fingerprints
+  accessed: '2026-12-10'
+  note: koalas only non-primates with fingerprints; mid-1990s Henneberg near Adelaide; microscope can't distinguish; wombats and kangaroos lack them; split >100 million years ago; convergent evolution; grasping leaves hypothesis; Ennos 2009 prints may reduce friction; Paris physicists vibration; picky eaters, leaves of specific age; detectives could mix them up
+- id: SRC2
+  title: 'Henneberg M., Lambert K., Leigh C. (1997) - Fingerprint homoplasy: Koalas and humans, Natural Science 1:4 (University of Adelaide)'
+  url: https://digital.library.adelaide.edu.au/dspace/handle/2440/5433
+  accessed: '2026-12-10'
+  note: fingerprints are patterns formed by parallel ridges on bare skin of fingertips; koala dermatoglyphs microscopically and macroscopically similar to human
+- id: SRC3
+  title: Snopes - Koala fingerprints and crime scenes (fact check)
+  url: https://www.snopes.com/fact-check/koala-fingerprints-crime-scene/
+  accessed: '2026-12-10'
+  note: scanning electron microscope; complexity and individuality rival humans; no evidence investigators ever confused them
+- id: SRC4
+  title: Queensland Government (DETSI) - Koala facts
+  url: https://www.detsi.qld.gov.au/our-department/news-media/down-to-earth/koala-facts
+  accessed: '2026-12-10'
+  note: two opposable thumbs on each front paw, grip on smooth gum tree trunks; closest living relatives are wombats
+- id: SRC5
+  title: National Geographic - Koalas 101
+  url: https://www.nationalgeographic.com/animals/mammals/facts/koala
+  accessed: '2026-12-10'
+  note: koala is not a bear, it is a marsupial; two opposing thumbs on hands
+- id: SRC6
+  title: 'PBS Nature - Cracking the koala code: koala fact sheet'
+  url: https://www.pbs.org/wnet/nature/cracking-the-koala-code-koala-fact-sheet/7681
+  accessed: '2026-12-10'
+  note: native to eastern and southern Australia, eucalypt forests; five digits on front paws, two opposable; one of few mammals apart from primates with fingerprints
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ và nâng lên
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Gấu túi có vân tay giống hệt người.
+    visual: 'Khung 0: cận đầu ngón tay gấu túi có đường vân xoáy, chiếm gần nửa khung, bên cạnh vân tay người; nhãn loạt ''Động vật kỳ lạ #4'''
+    on_screen_text: vân tay như người!
+    sfx:
+    - whoosh
+    source_ids:
+    - SRC1
+    est_duration_s: 1.8
+  - id: S01-02
+    kind: voice
+    text: Giống tới mức soi kính hiển vi cũng khó phân biệt!
+    visual: Kính hiển vi soi hai dấu vân tay đặt cạnh nhau, dấu hỏi
+    on_screen_text: kính hiển vi cũng bó tay
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.5
+- id: S02
+  title: Nó là ai
+  purpose: Gấu túi là thú có túi, hai ngón cái, có vân tay
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Gấu túi sống trên những cây bạch đàn ở miền đông và nam nước Úc.
+    visual: Gấu túi ôm cành bạch đàn; bạn nhỏ đứng dưới gốc ngước nhìn
+    on_screen_text: sống trên cây bạch đàn
+    source_ids:
+    - SRC6
+    est_duration_s: 3.3
+  - id: S02-02
+    kind: voice
+    text: Tên là gấu, nhưng nó không phải gấu, mà là thú có túi.
+    visual: Gấu túi mẹ có con nhỏ trong túi; nhãn gạch chữ 'gấu'
+    on_screen_text: thú có túi
+    sfx:
+    - pop
+    source_ids:
+    - SRC5
+    est_duration_s: 2.9
+  - id: S02-03
+    kind: voice
+    text: Mỗi bàn tay trước có tới hai ngón cái, giúp nó ôm chặt thân cây trơn.
+    visual: 'Bàn tay gấu túi: hai ngón cái tách khỏi ba ngón dài, ôm thân cây'
+    on_screen_text: hai ngón cái
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 3.5
+  - id: S02-04
+    kind: voice
+    text: Vân tay là những đường gờ nhỏ chạy song song trên da đầu ngón.
+    visual: 'Phóng to đầu ngón: các đường gờ song song uốn vòng'
+    on_screen_text: vân tay = đường gờ nhỏ
+    source_ids:
+    - SRC2
+    est_duration_s: 3.1
+  - id: S02-05
+    kind: voice
+    text: Và đầu ngón tay gấu túi cũng có vân móc, vân xoáy, y như của bạn.
+    visual: 'Ba kiểu vân xếp trên xuống: vân móc, vân xoáy; tay bạn nhỏ đặt cạnh'
+    on_screen_text: vân móc, vân xoáy
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.5
+  - id: S02-06
+    kind: voice
+    text: Nhưng vì sao một con thú có túi lại có vân tay giống người?
+    visual: Khỉ thắc mắc bên cạnh gấu túi và bàn tay người
+    on_screen_text: vì sao lại giống?
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+- id: S03
+  title: Phát hiện
+  purpose: Nhà khoa học soi kính hiển vi; tin đồn cảnh sát; họ hàng không có
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Giữa những năm chín mươi, một nhà khoa học ở Úc để ý thấy gấu túi trong công viên có vân tay.
+    visual: Nhà khoa học trong công viên động vật cầm tay gấu túi soi kính lúp
+    on_screen_text: '1990s: công viên ở Úc'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.9
+  - id: S03-02
+    kind: voice
+    text: Ông soi chúng dưới kính hiển vi điện tử.
+    visual: Kính hiển vi điện tử, màn hình hiện đường vân
+    on_screen_text: kính hiển vi điện tử
+    source_ids:
+    - SRC3
+    est_duration_s: 2.0
+  - id: S03-03
+    kind: voice
+    text: Đường vân của gấu túi phức tạp và riêng biệt chẳng kém gì vân tay người.
+    visual: Hai dấu vân tay phóng to cạnh nhau, khó phân biệt
+    on_screen_text: phức tạp như người
+    source_ids:
+    - SRC3
+    - SRC2
+    est_duration_s: 3.5
+  - id: S03-04
+    kind: voice
+    text: Năm một nghìn chín trăm bảy mươi lăm, cảnh sát Luân Đôn còn từng lấy dấu vân tay của tinh tinh trong vườn thú.
+    visual: Tay tinh tinh in dấu mực lên tờ thẻ cảnh sát; nhãn 1975
+    on_screen_text: '1975: vân tay tinh tinh'
+    source_ids:
+    - SRC1
+    est_duration_s: 5.3
+  - id: S03-05
+    kind: voice
+    text: Nhà khoa học ấy lo rằng thám tử có thể nhầm vân tay gấu túi với vân tay người.
+    visual: Kính lúp thám tử soi dấu vân tay trên cốc
+    on_screen_text: thám tử nhầm được?
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+  - id: S03-06
+    kind: voice
+    text: Nhưng yên tâm, chưa có vụ án nào bị nhầm vì gấu túi cả.
+    visual: Dấu tích xanh; gấu túi ngủ trên cành
+    on_screen_text: chưa có vụ nào
+    sfx:
+    - pop
+    source_ids:
+    - SRC3
+    est_duration_s: 3.1
+  - id: S03-07
+    kind: voice
+    text: Lạ hơn nữa, họ hàng gần của nó như chuột túi lại không hề có vân tay.
+    visual: Chuột túi bên cạnh, đầu ngón trơn, dấu gạch
+    on_screen_text: 'chuột túi: không có'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S03-08
+    kind: voice
+    text: Còn tổ tiên gấu túi và tổ tiên loài người đã tách nhau hơn một trăm triệu năm trước.
+    visual: 'Cây tiến hoá tách hai nhánh: người và gấu túi'
+    on_screen_text: tách nhau 100 triệu năm
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+- id: S04
+  title: Tiến hoá hội tụ
+  purpose: 'Cùng bài toán, cùng lời giải: cầm nắm lá'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Vậy làm sao hai loài xa nhau thế lại có chung vân tay?
+    visual: Hai nhánh cây tiến hoá cùng nở ra dấu vân tay ở đầu nhánh
+    on_screen_text: làm sao lại chung?
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S04-02
+    kind: voice
+    text: Các nhà khoa học gọi đó là tiến hoá hội tụ.
+    visual: Hai mũi tên từ hai phía hội về một dấu vân tay
+    on_screen_text: tiến hoá hội tụ
+    source_ids:
+    - SRC1
+    est_duration_s: 2.5
+  - id: S04-03
+    kind: voice
+    text: Hai loài khác nhau gặp cùng một bài toán, rồi tự tìm ra cùng một lời giải.
+    visual: Hai bạn nhỏ ở hai bên quả địa cầu vẽ ra cùng một bức tranh
+    on_screen_text: cùng bài toán, cùng lời giải
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S04-04
+    kind: voice
+    text: Bài toán của gấu túi là cầm nắm cành cây và lá.
+    visual: Bàn tay gấu túi nắm cành bạch đàn
+    on_screen_text: cầm nắm cành và lá
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.7
+  - id: S04-05
+    kind: voice
+    text: Nó rất kén ăn, chỉ chọn lá bạch đàn ở đúng độ tuổi.
+    visual: Gấu túi với tay chọn một chiếc lá giữa nhiều lá
+    on_screen_text: kén ăn
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S04-06
+    kind: voice
+    text: Vân tay có thể giúp nó giữ chắc cành trong lúc chọn từng chiếc lá.
+    visual: Ngón tay có vân nắm cành, tay kia hái lá
+    on_screen_text: giữ chắc khi chọn lá
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+- id: S05
+  title: Bất ngờ
+  purpose: Vân tay để làm gì vẫn còn tranh luận
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy vân tay giúp ta bám chắc hơn?
+    visual: Bàn tay người nắm thanh xà, dấu hỏi
+    on_screen_text: bám chắc hơn?
+    source_ids:
+    - SRC1
+    est_duration_s: 1.8
+  - id: S05-02
+    kind: voice
+    text: Bất ngờ là chưa chắc. Một nghiên cứu năm hai nghìn không trăm linh chín cho thấy vân tay có thể còn làm giảm ma sát.
+    visual: Đầu ngón tay trên mặt kính, chỉ phần đỉnh gờ chạm; nhãn 2009
+    on_screen_text: '2009: ma sát giảm?'
+    source_ids:
+    - SRC1
+    est_duration_s: 5.7
+  - id: S05-03
+    kind: voice
+    text: 'Một giả thuyết khác: đường vân giúp ngón tay cảm nhận rung động khi lướt trên mặt nhám.'
+    visual: Ngón tay lướt trên vải nhám, sóng rung lan vào đầu ngón
+    on_screen_text: cảm nhận rung động
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S05-04
+    kind: voice
+    text: Đến nay, vân tay để làm gì vẫn là câu hỏi chưa có lời giải cuối cùng.
+    visual: Dấu vân tay lớn với dấu hỏi; gấu túi và bạn nhỏ cùng nhìn
+    on_screen_text: vẫn chưa có lời giải
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+- id: S06
+  title: Kết
+  purpose: Mời bình luận, teaser, theo dõi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Theo bạn, vân tay giúp ích cho bạn nhiều nhất ở việc gì? Bình luận cho Khỉ nhé!
+    visual: Khỉ vui chỉ vào bàn tay bạn nhỏ
+    on_screen_text: vân tay giúp bạn gì?
+    sfx:
+    - pop
+    source_ids: []
+    est_duration_s: 4.0
+  - id: S06-02
+    kind: voice
+    text: 'Tập sau: cá mập có mặt trên Trái Đất trước cả cây cối.'
+    visual: Cá mập cổ bơi dưới biển, đất liền trơ trụi
+    on_screen_text: 'tập sau: cá mập'
+    source_ids: []
+    est_duration_s: 2.9
+  - id: S06-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - click
+    source_ids: []
+    est_duration_s: 2.5
