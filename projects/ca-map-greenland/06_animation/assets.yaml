@@ -1,0 +1,435 @@
+assets:
+- id: A-CM-BANG
+  file: assets/A-CM-BANG.svg
+  kind: scene
+  description: 'Biển Bắc Cực tối dưới lớp băng: cá mập Greenland lớn choán khung bơi chậm, hạt lơ lửng trong nước'
+  layers:
+  - specks
+  - shark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 16
+    ax: 6
+    period_s: 2.4
+  - layer: specks
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.6
+- id: A-CM-DONG-HO
+  file: assets/A-CM-DONG-HO.svg
+  kind: scene
+  description: Cá mập bơi dưới băng, đồng hồ cát gỗ lớn bên trên, cát chảy rất chậm
+  layers:
+  - specks
+  - hourglass
+  - sand
+  - shark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 14
+    ax: 6
+    period_s: 2.4
+  - layer: sand
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: hourglass
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+- id: A-CM-KHAI-SINH
+  file: assets/A-CM-KHAI-SINH.svg
+  kind: scene
+  description: Tờ giấy khai sinh trống trôi trong nước lạnh phía trên cá mập
+  layers:
+  - specks
+  - paper
+  - shark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: paper
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.8
+  - layer: shark
+    recipe: bob
+    amp: 14
+    ax: 6
+    period_s: 2.4
+- id: A-CM-THUOC
+  file: assets/A-CM-THUOC.svg
+  kind: scene
+  description: Cá mập và cây thước dài đặt dưới thân, vạch cam ở cuối thước nhích rất chậm
+  layers:
+  - specks
+  - shark
+  - ruler
+  - mark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 2.4
+  - layer: mark
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.0
+  - layer: mark
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-CM-BONG
+  file: assets/A-CM-BONG.svg
+  kind: scene
+  description: Cá mập thành bóng tối, một chấm sáng nhấp nháy ở chỗ con mắt
+  layers:
+  - specks
+  - shark
+  - glow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 2.6
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.9
+- id: A-CM-MAT
+  file: assets/A-CM-MAT.svg
+  kind: scene
+  description: 'Cận đầu cá mập: mõm tù, con mắt bé xíu có ký sinh vàng nhạt bám'
+  layers:
+  - specks
+  - shark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 2.4
+  - layer: specks
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 1.2
+- id: A-CM-HAT
+  file: assets/A-CM-HAT.svg
+  kind: scene
+  description: Cá mập trong biển, các hạt cát vàng nhạt (cacbon) từ nước trôi về phía con mắt, vòng sáng quanh mắt
+  layers:
+  - specks
+  - shark
+  - dots
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 2.4
+  - layer: dots
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 1.2
+  - layer: ring
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+- id: A-CM-28
+  file: assets/A-CM-28.svg
+  kind: scene
+  description: 28 cá mập xếp 4 hàng từ nhỏ tới lớn trong biển sâu; 3 con nhỏ nhất màu cam
+  layers:
+  - specks
+  - sharks
+  - small
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sharks
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.2
+  - layer: small
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+- id: A-CM-5M
+  file: assets/A-CM-5M.svg
+  kind: scene
+  description: Cá mập lớn nhất phía trên thước 5 mét chia 5 vạch, người lặn nhỏ bên dưới để so cỡ
+  layers:
+  - specks
+  - shark
+  - ruler
+  - diver
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shark
+    recipe: bob
+    amp: 14
+    ax: 6
+    period_s: 2.4
+  - layer: diver
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-CHIM
+  file: assets/A-CHIM.svg
+  kind: scene
+  description: 'Teaser: chim choắt mỏ dài nâu bay trên biển rộng, vệt đường bay nét đứt dài phía sau'
+  layers:
+  - path
+  - wings
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wings
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.6
+  - layer: bird
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: path
+    recipe: dashflow
+    speed: 60
+- id: A-VONG
+  file: assets/A-VONG.svg
+  kind: diagram
+  description: 'Sơ đồ: mặt cắt thân cây có vòng gỗ ở trên; mặt cắt đốt sống có vòng ở dưới, chấm nâu đếm từng vòng'
+  layers:
+  - stump
+  - vert
+  - count
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: count
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.9
+  - layer: stump
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+- id: A-DOT-MEM
+  file: assets/A-DOT-MEM.svg
+  kind: diagram
+  description: 'Sơ đồ: đốt sống trắng trơn, không có vòng; dấu gạch chéo cam'
+  layers:
+  - vert
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: vert
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-THUY-TINH
+  file: assets/A-THUY-TINH.svg
+  kind: diagram
+  description: 'Sơ đồ mặt cắt con mắt: thuỷ tinh thể nhiều lớp như củ hành, lõi vàng ở giữa nhấp nháy; tia sáng nét đứt đi vào'
+  layers:
+  - eye
+  - layers
+  - core
+  - ray
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: core
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+  - layer: ray
+    recipe: dashflow
+    speed: 80
+  - layer: layers
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+  - layer: layers
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 1.2
+  - layer: core
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 1.2
+  - layer: eye
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.0
+- id: A-DO-THI
+  file: assets/A-DO-THI.svg
+  kind: diagram
+  description: 'Sơ đồ đường: lượng cacbon trong biển nằm phẳng rồi vọt lên sau vạch 1955, chấm cam ở đỉnh, rồi giảm dần; không vẽ vụ nổ'
+  layers:
+  - axes
+  - line
+  - spike
+  - tick
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: spike
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.8
+  - layer: spike
+    recipe: bob
+    amp: 34
+    ax: 0
+    period_s: 0.8
+  - layer: line
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+  - layer: tick
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+- id: A-TINH-NGUOC
+  file: assets/A-TINH-NGUOC.svg
+  kind: diagram
+  description: 'Sơ đồ: hàng cá mập từ nhỏ tới lớn (3 con nhỏ cam), mũi tên vàng chạy ngược từ con lớn về con nhỏ có các mốc'
+  layers:
+  - sharks
+  - arrow
+  - ticks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sharks
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+  - layer: ticks
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — làm sao biết tuổi?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — chỉ 3 con nhỏ nhất có dấu / vẫn đang bơi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

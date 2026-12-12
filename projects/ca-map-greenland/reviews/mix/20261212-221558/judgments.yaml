@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,06 s và lời cuối ở 78,04 s, đuôi im tới 79,13 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: Không dùng nhạc nền (quyết định của chủ dự án). Stem SFX có 7 tiếng ngắn. Bản mix −13,93 LUFS; đỉnh thật trong giới hạn (lint đạt).
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh nhẹ 0,00 −33,5/−15,3; pop 3,23 −30,2/−14,8 (150 tuổi); pop 8,33 −30,2/−14,7 (Khỉ thắc mắc); whoosh 32,00 −31,5/−16,5 (đẩy vào mắt); pop 50,90 −34,2/−16,3 (Khỉ ngạc nhiên); pop 67,30 −30,2/−14,9; click 76,53 −46,0/−18,8. Mọi SFX thấp hơn giọng ≥ 15 dB, không đè từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu ở 0,06 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Con''. 2 giây cuối: lời kêu gọi kết thúc 78,04 s; đuôi ~1 s, fade ra 250 ms.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Ghép 30 cue phụ đề được 332 từ, trùng từng từ và đúng thứ tự với lời đọc (332 từ). Đọc lại cue 1, cue ''một thứ chưa từng thay đổi,'', cue ''con mắt bé xíu kia.'', cue thử bom, cue cuối: ngắt sau dấu câu, không tách cụm.'
+  fix: ''

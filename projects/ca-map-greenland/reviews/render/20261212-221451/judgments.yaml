@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung từ MP4 (2 s, 37 s, 47 s, 50,5 s) và so với contact.png của 07: khớp — cá mập lớn + chữ móc + nhãn loạt; mặt cắt thuỷ tinh thể lõi vàng; đường cacbon vọt sau 1955 với đỉnh nảy; hàng 28 cá mập.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'CRF 18, H.264 yuv420p BT.709, 1080×1920, 2374 khung (79,13 s) = timeline (RND-A05). PSNR độ sáng ≥ 40 dB ở mọi khung mốc (RND-A06). Soi vùng cắt cỡ thật 540×540 ở hàng cá mập nhỏ (/tmp/gl/crop.png): nét sạch, không vỡ khối. freezedetect n=0,002 d=3 sạch sau khi thêm chuyển động cho sơ đồ thử bom (bản đầu tĩnh 4,9 s ở 44,9 s).'
+  fix: ''

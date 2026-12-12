@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: phụ đề master trùng từng chữ với script.yaml (332/332 từ, FIN-A08 đạt). Lời vào từ 0,06 s.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết contact.png và mobile.png: móc ''sinh trước vua Quang Trung?'' trên cá mập lớn ngay khung 0 → ''150 tuổi mới trưởng thành'' 3,2 s → câu hỏi chính 7,3 s → loại 2 cách sai: vòng (12,7–20,7 s), chiều dài (20,7 s) → thu hẹp: thứ không đổi, trong mắt (26,4–35,5 s) → lời giải: thuỷ tinh thể, hạt cacbon, thử bom, 3 con nhỏ, tính ngược (35,5–61,1 s) → 272 năm → quay về cá mập dưới băng 66,2 s → teaser chim → màn kết. Không khung trống hay rối.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'activity: đoạn tĩnh dài nhất 2,1 s (màn kết). Hai lần sửa: sơ đồ thử bom tĩnh 4,9 s (freezedetect ở render đầu) và mặt cắt mắt 5,5 s (QC lần đầu) → tăng chuyển động ở 06, dựng lại 07–10. freezedetect d=3: không đoạn nào.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png 400 px: mọi chữ trên tấm nền đọc rõ (''sinh trước vua Quang Trung?'', ''Động vật kỳ lạ #7'', ''150 tuổi mới trưởng thành!'', ''biết tuổi bằng cách nào?'', ''không có vòng nào!'', ''lõi thuỷ tinh thể'', ''dấu của các vụ thử bom'', ''chỉ 3 con nhỏ nhất có dấu'', ''ít nhất 272 năm'', ''THEO DÕI''); nhỏ nhất ''1955'' và nhãn loạt 48 px vẫn đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án bỏ từ 08/12/2026; chủ dự án tự gắn nhãn AI trên nền tảng. Khung cuối 79,1 s có logo, lời cảm ơn, nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 88/100.
+
+    - Nội dung 19/20: 5 nguồn (Science 2016, Nature News, VIMS, National Geographic, Britannica); cấu trúc bí ẩn → loại 2 cách sai → lời giải chi tiết → quay lại câu móc; giữ độ chắc (''có thể'', ''ít nhất 272''). Trừ 1: ''cộng với tốc độ lớn'' giản lược mô hình hiệu chỉnh của nghiên cứu.
+
+    - Hình ảnh 18/20: cá mập theo bản duyệt, 10 cảnh + 5 sơ đồ xen kẽ, Khỉ 3 lần. Trừ 2: hàng 28 cá mập nhỏ trên điện thoại; sơ đồ tính ngược đơn giản.
+
+    - Âm thanh 18/20: −13,9 LUFS, SFX thấp hơn giọng ≥ 15 dB, phụ đề khớp 332/332 từ. Trừ 2: chưa có tai người nghe ngữ điệu.
+
+    - Nhịp độ 16/20: đổi hình mỗi 3–6 s, câu hỏi mới mỗi 4–8 s, tĩnh dài nhất 2,1 s. Trừ 4: 79 s dài; tên cơ chế ở 35,5 s (45% tổng, 49% phần nội dung trước teaser).
+
+    - Hoàn thiện 17/20: gói theo chuẩn kênh. Trừ 3: chim teaser vẽ đơn giản; khung đầu S01-02 chữ vào sau 0,3 s.
+
+    3 việc cải thiện: (1) giữ tên cơ chế sau 50% kể cả phần kết; (2) vẽ hàng cá mập to hơn hoặc ít con hơn; (3) gọt S04 để tổng ≤ 75 s.'
+  fix: ''

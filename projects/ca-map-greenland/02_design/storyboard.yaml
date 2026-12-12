@@ -1,0 +1,865 @@
+meta:
+  title: Có con cá mập có thể đã sinh ra trước cả vua Quang Trung
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cá mập Greenland vẽ theo bản chủ dự án duyệt 12/12/2026 (camap.py — thân dày, mõm tù, mắt rất nhỏ có ký sinh vàng nhạt, vây lưng nhỏ thấp, đuôi lệch, da xám đốm). Cảnh biển Bắc Cực dưới băng dùng màu tự nhiên; sơ đồ (vòng gỗ, đốt sống mềm, mặt cắt mắt, đường cacbon, tính ngược) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #7' ở khung đầu; Khỉ phản ứng 3 lần và ở cảnh kết; không ảnh bìa tĩnh; không nhãn AI; không vẽ vụ nổ
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-CM-BANG
+  kind: scene
+  description: 'Biển Bắc Cực tối dưới lớp băng: cá mập Greenland lớn choán khung bơi chậm, hạt lơ lửng trong nước'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-CM-DONG-HO
+  kind: scene
+  description: Cá mập bơi dưới băng, đồng hồ cát gỗ lớn bên trên, cát chảy rất chậm
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-CM-KHAI-SINH
+  kind: scene
+  description: Tờ giấy khai sinh trống trôi trong nước lạnh phía trên cá mập
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-CM-THUOC
+  kind: scene
+  description: Cá mập và cây thước dài đặt dưới thân, vạch cam ở cuối thước nhích rất chậm
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CM-BONG
+  kind: scene
+  description: Cá mập thành bóng tối, một chấm sáng nhấp nháy ở chỗ con mắt
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-CM-MAT
+  kind: scene
+  description: 'Cận đầu cá mập: mõm tù, con mắt bé xíu có ký sinh vàng nhạt bám'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-CM-HAT
+  kind: scene
+  description: Cá mập trong biển, các hạt cát vàng nhạt (cacbon) từ nước trôi về phía con mắt, vòng sáng quanh mắt
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-CM-28
+  kind: scene
+  description: 28 cá mập xếp 4 hàng từ nhỏ tới lớn trong biển sâu; 3 con nhỏ nhất màu cam
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CM-5M
+  kind: scene
+  description: Cá mập lớn nhất phía trên thước 5 mét chia 5 vạch, người lặn nhỏ bên dưới để so cỡ
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHIM
+  kind: scene
+  description: 'Teaser: chim choắt mỏ dài nâu bay trên biển rộng, vệt đường bay nét đứt dài phía sau'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-VONG
+  kind: diagram
+  description: 'Sơ đồ: mặt cắt thân cây có vòng gỗ ở trên; mặt cắt đốt sống có vòng ở dưới, chấm nâu đếm từng vòng'
+  colors:
+  - '#0078E0'
+  - '#5E270E'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DOT-MEM
+  kind: diagram
+  description: 'Sơ đồ: đốt sống trắng trơn, không có vòng; dấu gạch chéo cam'
+  colors:
+  - '#0078E0'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-THUY-TINH
+  kind: diagram
+  description: 'Sơ đồ mặt cắt con mắt: thuỷ tinh thể nhiều lớp như củ hành, lõi vàng ở giữa nhấp nháy; tia sáng nét đứt đi vào'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-DO-THI
+  kind: diagram
+  description: 'Sơ đồ đường: lượng cacbon trong biển nằm phẳng rồi vọt lên sau vạch 1955, chấm cam ở đỉnh, rồi giảm dần; không vẽ vụ nổ'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TINH-NGUOC
+  kind: diagram
+  description: 'Sơ đồ: hàng cá mập từ nhỏ tới lớn (3 con nhỏ cam), mũi tên vàng chạy ngược từ con lớn về con nhỏ có các mốc'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — làm sao biết tuổi?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — chỉ 3 con nhỏ nhất có dấu / vẫn đang bơi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: sinh trước vua Quang Trung'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CM-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sinh trước
+
+      vua Quang Trung?'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #7'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: cá mập lớn dưới băng; chữ móc 5 từ 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Tăng độ lạ: 150 tuổi mới trưởng thành; đồng hồ cát'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CM-DONG-HO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '150 tuổi
+
+      mới trưởng thành!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi chính: biết tuổi bằng cách nào? Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-KHAI-SINH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'biết tuổi
+
+      bằng cách nào?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Cách thường dùng: đếm vòng như vòng gỗ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'đếm vòng
+
+      như vòng gỗ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-VONG
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Cách 1 thất bại: đốt sống mềm, không vòng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: không có vòng nào!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-DOT-MEM
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Cách 2 thất bại: lớn quá chậm, khác nhau'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-THUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mỗi năm
+
+      chỉ khoảng 1 cm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thu hẹp: một thứ không đổi từ trước khi sinh'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-BONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'không đổi
+
+      từ trước khi sinh'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Gợi ý: nằm trong con mắt bé xíu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nằm trong mắt
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: whoosh
+    target: e0
+    event: enter
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lời giải: lõi thuỷ tinh thể hình thành trong bụng mẹ'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'lõi
+
+      thuỷ tinh thể'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THUY-TINH
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Lõi giữ lượng cacbon của nước biển năm đó
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-HAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giữ dấu năm sinh
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mốc: dấu cacbon các vụ thử bom'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'dấu của
+
+      các vụ thử bom'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-DO-THI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+  - id: e5
+    text: '1955'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 48
+      y: 64
+      w: 20
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0.3
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Chỉ 3 con nhỏ nhất mang dấu; Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-28
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chỉ 3 con
+
+      nhỏ nhất có dấu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 63
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S04-05-a
+  segment: S04-05
+  span:
+  - 0
+  - 1
+  purpose: Lấy làm mốc, tính ngược tuổi con lớn
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tính ngược
+
+      ra tuổi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TINH-NGUOC
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Kết quả: ít nhất 272 năm, có thể gần 400'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-5M
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ít nhất 272 năm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Quay lại câu móc: vẫn đang bơi dưới băng; Khỉ ngạc nhiên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CM-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vẫn đang bơi
+
+      dưới băng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 60
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Teaser: chim bay không nghỉ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CHIM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tập sau:
+
+      bay không nghỉ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

@@ -467,3 +467,13 @@ def test_split_lines_keeps_hippo_compounds():
         lines = split_lines(text)
         for x, y in zip(lines, lines[1:]):
             assert not (x.split()[-1] == a and y.split()[0] == b), lines
+
+
+def test_split_lines_keeps_shark_compounds():
+    # 'chưa / từng', 'con / mắt', 'kem / chống' (ca-map-greenland, ha-ma-mo-hoi-do — 12/12/2026)
+    for text, a, b in (("Trong cơ thể nó có một thứ chưa từng thay đổi, kể từ trước khi nó chào đời.", "chưa", "từng"),
+                       ("Gợi ý: thứ đó nằm sâu bên trong con mắt bé xíu kia.", "con", "mắt"),
+                       ("Chính màu đỏ ấy là lớp kem chống nắng của hà mã!", "kem", "chống")):
+        lines = split_lines(text)
+        for x, y in zip(lines, lines[1:]):
+            assert not (x.split()[-1] == a and y.split()[0] == b), lines

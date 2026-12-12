@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **29** video.
+Tổng cộng: **30** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="ca-map-greenland/thumbnail.jpg" width="60"> | **Có con cá mập có thể đã sinh ra trước cả vua Quang Trung** (`ca-map-greenland`) | 79,1 giây | 88/100 | 12/12 | 2026-12-12 | [ca-map-greenland_goi_dang.zip](ca-map-greenland/ca-map-greenland_goi_dang.zip) (8,4 MB) |
 | <img src="ha-ma-mo-hoi-do/thumbnail.jpg" width="60"> | **Có con vật đổ mồ hôi màu đỏ như máu 🦛** (`ha-ma-mo-hoi-do`) | 68,6 giây | 89/100 | 12/12 | 2026-12-10 | [ha-ma-mo-hoi-do_goi_dang.zip](ha-ma-mo-hoi-do/ha-ma-mo-hoi-do_goi_dang.zip) (7,6 MB) |
 | <img src="ech-dong-bang/thumbnail.jpg" width="60"> | **Có loài ếch đóng băng cả mùa đông rồi sống lại 🐸** (`ech-dong-bang`) | 107,2 giây | 90/100 | 12/12 | 2026-12-10 | [ech-dong-bang_goi_dang.zip](ech-dong-bang/ech-dong-bang_goi_dang.zip) (14,2 MB) |
 | <img src="gau-tui-van-tay/thumbnail.jpg" width="60"> | **Gấu túi có vân tay giống hệt người 🐨** (`gau-tui-van-tay`) | 100,6 giây | 90/100 | 12/12 | 2026-12-10 | [gau-tui-van-tay_goi_dang.zip](gau-tui-van-tay/gau-tui-van-tay_goi_dang.zip) (15,2 MB) |

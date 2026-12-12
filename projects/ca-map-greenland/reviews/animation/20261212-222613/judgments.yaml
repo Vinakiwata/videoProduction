@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 19 asset (17 khung). assets.yaml đủ 19 mục (animation sync): 16 SVG vẽ bằng _src/canh.py, camap.py và ve_hinh.py (10 cảnh, 5 sơ đồ, nút THEO DÕI) + 3 PNG linh vật chép nguyên từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png ở hai nền và ghép thử cả 17 khung bằng hình thật theo box storyboard (/tmp/gl/c1–c2.png). Cá mập theo bản chủ dự án duyệt 12/12; đã sửa khi tự soát: 28 con chồng lên nhau (thu nhỏ, đẩy hàng lên để Khỉ không che), người lặn chìm màu nền (đổi xám, phóng 1,7 lần), A-VONG 5 màu (chấm đếm đổi nâu).'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Các lượt vào không ghi ease được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung có chuyển động chính mềm: cá mập nhấp nhô 12–16 px chu kỳ 2,2–2,6 s, hạt nước nhấp nháy, cát đồng hồ chảy, giấy trôi, vạch thước nhích, chấm sáng mắt đập, hạt cacbon trôi về mắt, lõi mắt nhấp nháy và tia sáng chạy, đỉnh đồ thị nảy, 3 con cam nhấp nháy, cánh chim vỗ 0,6 s, đường bay chạy. Sơ đồ thử bom: đỉnh nảy 34 px, cả đường nhấp nhô 16 px, vạch 1955 nhấp nháy (sửa sau khi freezedetect bắt 4,9 s tĩnh ở bản render đầu). Mặt cắt mắt: các lớp và lõi nhấp nhô 22 px chu kỳ 1,2 s, nhãn cầu 10 px (sửa sau khi QC đo 5,5 s ít đổi ở 35,7 s).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn; không bộ lọc nhoè. Hình lặp lại dùng chung hàm: shark() cho mọi cá mập (kể cả bóng tối và 28 con), arctic()/specks() cho mọi cảnh biển băng, vertebra() cho đốt sống.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 16 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 3 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung.
+  fix: ''

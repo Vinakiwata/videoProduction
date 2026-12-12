@@ -142,6 +142,19 @@ Mỗi công đoạn:
 
 - **10/12/2026 20:09 — thử Short ngắn ~60 giây** (chủ dự án): số liệu YouTube cho thấy 65% người lướt qua ngay (video thìa) và người xem trung bình chỉ xem ~21 giây của video 100 giây. Ngắn nhưng không nông: chỉ đào sâu MỘT câu hỏi, mỗi ý có hình bằng chứng, nguồn gốc vẫn đầy đủ; bằng chứng hình ở giây 2; câu hỏi móc mỗi ~15 giây. Mục tiêu đo: ở lại xem ≥ 55%, xem trung bình ≥ 70% độ dài.
 
+## 3b. Cảm giác kênh: tò mò ngay → vỡ oà cuối (chủ dự án chốt 11/12/2026)
+Số liệu "Buổi sáng bạn cao hơn" (43 s): ở lại xem 52,8%, giữ 100% tới giây 3 rồi rơi còn ~62% ở giây 8, sau đó giảm đều. **Không rút ngắn thời lượng** để chữa: giữ độ dài, sửa cách kể.
+- **Giây 0–3:** câu móc lạ + bằng chứng hình (giữ luật cũ).
+- **Giây 3–8 (vùng mất người nhiều nhất):** câu 2 làm bí ẩn *khó hơn*, không giải thích, không dẫn dắt. Có hình đổi mạnh ở giây 3–4.
+- **Hứa hẹn rõ trước giây 10:** người xem biết cuối video sẽ có lời giải ("và câu trả lời nằm ở…").
+- **Phần giữa là chuỗi manh mối, khoảng 8–10 s mở một câu hỏi nhỏ mới:** mỗi manh mối loại một giả thuyết sai hoặc thêm một mảnh ghép, chưa lộ đáp án.
+- **Lời giải ở 1/3 cuối, kể chi tiết:** cơ chế từng bước, có hình mô phỏng, có con số. Mọi manh mối trước đó phải "khớp vào" lời giải: người xem tự nối được → cảm giác vỡ oà.
+- **Câu chốt quay lại câu móc** với nghĩa mới, rồi mới tới giới thiệu tập sau và lời kêu gọi.
+- Kiểm kịch bản bằng bảng: giây → điều người xem đang thắc mắc. Không ô nào được trống.
+- **Số liệu 12/12 (3 video):** người xem bỏ đi đúng lúc video lộ thủ phạm. Sáng cao hơn: nói "đĩa đệm" ở giây 5,3 → rơi giây 3–8. Ngón tay nhăn: nói "dây thần kinh" ở giây 2 → rơi giây 3–7. Gương: 1 giây ảnh bìa im lặng + câu mở đời thường → rơi ngay từ giây 0,5; cấu trúc "ba lý do" khiến người xem biết còn dài. **Luật:** không nêu tên thủ phạm/cơ chế trước 50% thời lượng; không mở bằng ảnh bìa im lặng; không dùng cấu trúc liệt kê "có N lý do". (Luật "trả lời trước giây 25" ở mục 3 bỏ, thay bằng luật này.)
+- **Số liệu 12/12 (cù lét, 40 s, ở lại 44,6%):** rơi từ giây 3 tới giây 13 (còn ~35%) — đúng đoạn nói "tiểu não đoán trước" (giây 6–10). Thêm hai luật: (1) không bảo người xem "thử ngay đi" ở đầu video — họ rời màn hình để thử; để lời mời thử ở cuối. (2) Chi tiết lạ nhất (thí nghiệm rô bốt trễ 1/5 giây) phải đưa lên giây 3–8 làm bí ẩn, không chôn ở giây 18–24. Câu móc không được là điều nhiều người đã biết; nếu đã quen, móc bằng nghịch lý mới.
+- **Số liệu 12/12 (sứa bất tử, 1:45, ở lại 34,5%, xem TB 22 s):** câu 2 lộ luôn cơ chế ("quay ngược về thời bé"), rồi giây 6–25 là đoạn "lý lịch" (tên, cỡ 4,5 mm, màu, xúc tu, thức ăn) không phục vụ bí ẩn. **Luật:** cấm đoạn lý lịch con vật (nơi sống, kích thước, thức ăn) ở nửa đầu; mỗi chi tiết mô tả chỉ được xuất hiện khi nó là manh mối cho bí ẩn. Các tập gấu túi/ếch/hà mã có câu 3 kiểu "Đó là… sống ở…": theo dõi số liệu của chúng để xác nhận.
+
 ## 4. Khi cổng trượt hoặc phải sửa ngược
 - Sửa ở **đúng công đoạn gây lỗi**, rồi dựng lại và **duyệt lại lần lượt mọi công đoạn sau nó**. Đổi một file làm cổng sau đóng (niêm phong bằng mã băm).
 - **Duyệt lại sau khi sửa nhỏ:**

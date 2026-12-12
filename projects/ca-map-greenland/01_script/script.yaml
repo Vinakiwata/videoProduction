@@ -1,0 +1,209 @@
+meta:
+  title: Có con cá mập có thể đã sinh ra trước cả vua Quang Trung 🦈
+  language: vi
+  target_duration_s: 65
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 65 giây, người xem giải thích lại được vì sao nhà khoa học biết cá mập Greenland sống ít nhất 272 năm, có thể gần 400 năm (lõi thủy tinh thể mắt hình thành từ trong bụng mẹ, giữ lượng
+    cacbon của nước biển năm đó; dấu các vụ thử bom làm mốc), và theo dõi kênh
+  pronunciation:
+    cacbon: các bon
+    Greenland: grin len
+sources:
+- id: SRC1
+  title: Nielsen J. et al. (2016) - Eye lens radiocarbon reveals centuries of longevity in the Greenland shark, Science 353:702-704
+  url: https://ora.ox.ac.uk/objects/uuid:6c040460-9519-4720-9669-9911bdd03b09
+  accessed: '2026-12-12'
+  note: 28 female sharks 81-502 cm; lifespan at least 272 years; maturity at least 156 ± 22 years; largest 502 cm estimated 392 ± 120 years
+- id: SRC2
+  title: Nature News (2016) - Greenland shark found to be at least 272 years old
+  url: https://www.nature.com/articles/nature.2016.20406
+  accessed: '2026-12-12'
+  note: vertebrae too soft for countable layers; measured carbon-14 in centre of eye lens, reflecting ocean radiocarbon when lens formed
+- id: SRC3
+  title: 'VIMS (2016) - Old and cold: extreme longevity in Greenland sharks'
+  url: https://www.vims.edu/newsandevents/topstories/2016/greenland_sharks.php
+  accessed: '2026-12-12'
+  note: grow less than half an inch per year; only 3 smallest of 28 had bomb radiocarbon (born after ~1960); lens proteins formed before birth and not replaced; vertebrae not calcified; collected 2010-2013;
+    caught incidentally in North Atlantic fisheries
+- id: SRC4
+  title: National Geographic (2016) - 272-Year-Old Shark Is Longest-Lived Vertebrate on Earth
+  url: https://www.nationalgeographic.com/news/2016/08/greenland-sharks-animals-science-age/
+  accessed: '2026-12-12'
+  note: lens embryonic nucleus formed when shark was a young pup / before birth; do not reproduce until ~150 years old
+- id: SRC5
+  title: 'Báo Nghệ An (2016) - Emperor Quang Trung: Nguyen Hue (1753-1792)'
+  url: https://baonghean.vn/en/print/10112013.html
+  accessed: '2026-12-12'
+  note: Nguyễn Huệ sinh năm Quý Dậu (1753); cá mập lớn nhất sinh khoảng 1500–1740 nên sinh trước
+scenes:
+- id: S01
+  title: Móc
+  purpose: Khẳng định lạ, bằng chứng hình ngay giây đầu
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Con cá mập này có thể đã chào đời trước cả vua Quang Trung.
+    visual: 'Khung 0: cá mập Greenland to choán khung bơi chậm dưới băng Bắc Cực; nhãn loạt Động vật kỳ lạ #7'
+    on_screen_text: sinh trước vua Quang Trung?
+    source_ids:
+    - SRC1
+    - SRC5
+    sfx:
+    - whoosh
+    est_duration_s: 3.1
+  - id: S01-02
+    kind: voice
+    text: Đó là cá mập Greenland, loài phải khoảng một trăm năm mươi tuổi mới trưởng thành!
+    visual: Đồng hồ cát lớn bên cạnh cá mập, số 150 bật lên
+    on_screen_text: 150 tuổi mới trưởng thành!
+    source_ids:
+    - SRC1
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 3.5
+- id: S02
+  title: Bí ẩn
+  purpose: 'Biến con số thành câu hỏi: làm sao biết tuổi?'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Nhưng khoan đã. Cá mập đâu có giấy khai sinh. Vậy làm sao các nhà khoa học biết nó bao nhiêu tuổi?
+    visual: Tờ giấy khai sinh trống có dấu hỏi lớn trôi ngang cá mập; Khỉ thắc mắc
+    on_screen_text: biết tuổi bằng cách nào?
+    source_ids:
+    - SRC2
+    est_duration_s: 4.9
+  - id: S02-02
+    kind: voice
+    text: Với cây, người ta đếm vòng gỗ. Với nhiều loài cá mập, người ta đếm vòng trên đốt sống.
+    visual: Mặt cắt thân cây có vòng gỗ; bên dưới mặt cắt đốt sống cá mập có các vòng
+    on_screen_text: đếm vòng như vòng gỗ
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.2
+  - id: S02-03
+    kind: voice
+    text: Nhưng đốt sống của loài này quá mềm, chẳng có vòng nào để đếm.
+    visual: Đốt sống mềm, trơn, không có vòng; dấu gạch chéo đỏ
+    on_screen_text: không có vòng nào!
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - click
+    est_duration_s: 3.1
+  - id: S02-04
+    kind: voice
+    text: Đo chiều dài cũng không ổn. Mỗi năm nó chỉ dài thêm khoảng một xăng ti mét, lại nhanh chậm khác nhau.
+    visual: Thước dài đặt dọc cá mập; vạch 1 cm nhích rất chậm
+    on_screen_text: mỗi năm chỉ khoảng 1 cm
+    source_ids:
+    - SRC3
+    est_duration_s: 4.9
+- id: S03
+  title: Manh mối
+  purpose: Thu hẹp chỗ tìm, chưa nói tên
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Vậy còn cách nào? Trong cơ thể nó có một thứ chưa từng thay đổi, kể từ trước khi nó chào đời.
+    visual: Cá mập mờ dần thành bóng; một chấm sáng nhỏ trong đầu nhấp nháy
+    on_screen_text: thứ không đổi từ trước khi sinh
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 4.9
+  - id: S03-02
+    kind: voice
+    text: 'Gợi ý: thứ đó nằm sâu bên trong con mắt bé xíu kia.'
+    visual: Camera đẩy vào con mắt nhỏ của cá mập (có ký sinh vàng)
+    on_screen_text: nằm trong mắt
+    source_ids:
+    - SRC2
+    sfx:
+    - whoosh
+    est_duration_s: 2.9
+- id: S04
+  title: Lời giải
+  purpose: 'Cơ chế từng bước: lõi thuỷ tinh thể, dấu cacbon, mốc thử bom, tính ngược'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Đó là lõi của thủy tinh thể, phần trong suốt giúp mắt nhìn rõ. Lõi này hình thành từ khi cá mập còn trong bụng mẹ.
+    visual: 'Mặt cắt con mắt: thuỷ tinh thể như củ hành nhiều lớp, lõi giữa sáng lên'
+    on_screen_text: lõi thuỷ tinh thể
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 5.7
+  - id: S04-02
+    kind: voice
+    text: Lõi ấy giữ lại lượng cacbon của nước biển đúng vào năm nó được tạo ra.
+    visual: Hạt cacbon từ nước biển đi vào lõi rồi khoá lại; nhãn năm sinh
+    on_screen_text: giữ dấu năm sinh
+    source_ids:
+    - SRC2
+    est_duration_s: 3.5
+  - id: S04-03
+    kind: voice
+    text: Những năm năm mươi, sáu mươi, các vụ thử bom hạt nhân đã để lại một dấu cacbon trong nước biển.
+    visual: Biểu đồ đường cacbon trong biển bằng phẳng rồi vọt lên sau 1955; không vẽ vụ nổ
+    on_screen_text: dấu của các vụ thử bom
+    source_ids:
+    - SRC3
+    est_duration_s: 4.6
+  - id: S04-04
+    kind: voice
+    text: Trong hai mươi tám con cá mập được đo, chỉ ba con nhỏ nhất mang dấu ấy, tức là sinh sau năm một nghìn chín trăm sáu mươi.
+    visual: 28 bóng cá mập xếp theo cỡ; 3 con nhỏ nhất sáng màu cam
+    on_screen_text: chỉ 3 con nhỏ nhất có dấu
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 6.2
+  - id: S04-05
+    kind: voice
+    text: Lấy chúng làm mốc, cộng với tốc độ lớn cực chậm, các nhà khoa học tính ngược ra tuổi những con lớn.
+    visual: Mũi tên từ 3 con nhỏ chạy dọc hàng tới con lớn nhất; vạch năm lùi dần
+    on_screen_text: tính ngược ra tuổi
+    source_ids:
+    - SRC1
+    est_duration_s: 4.9
+- id: S05
+  title: Chốt
+  purpose: Quay lại câu móc với nghĩa mới; giới thiệu tập sau; CTA
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Con lớn nhất dài năm mét, sống ít nhất hai trăm bảy mươi hai năm, có thể gần bốn trăm năm.
+    visual: Con cá mập lớn nhất và thước 5 m; số 272 rồi gần 400
+    on_screen_text: ít nhất 272 năm
+    source_ids:
+    - SRC1
+    est_duration_s: 4.6
+  - id: S05-02
+    kind: voice
+    text: Khi nó chào đời, vua Quang Trung có lẽ còn chưa sinh ra. Và đồng loại của nó có thể vẫn đang bơi dưới băng lúc này.
+    visual: Cá mập bơi chậm dưới băng; Khỉ ngạc nhiên
+    on_screen_text: vẫn đang bơi dưới băng
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 5.9
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: có con chim bay hơn mười ba nghìn ki lô mét mà không hề đáp xuống.'
+    visual: Bóng chim bay trên biển, vệt đường bay dài
+    on_screen_text: 'tập sau: bay không nghỉ'
+    source_ids: []
+    est_duration_s: 4.0
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ, nút đăng ký'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    est_duration_s: 2.5
