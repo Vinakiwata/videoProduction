@@ -66,4 +66,4 @@
 - **SRC2** Nature News (2016) - Greenland shark found to be at least 272 years old — https://www.nature.com/articles/nature.2016.20406
 - **SRC3** VIMS (2016) - Old and cold: extreme longevity in Greenland sharks — https://www.vims.edu/newsandevents/topstories/2016/greenland_sharks.php
 - **SRC4** National Geographic (2016) - 272-Year-Old Shark Is Longest-Lived Vertebrate on Earth — https://www.nationalgeographic.com/news/2016/08/greenland-sharks-animals-science-age/
-- **SRC5** Britannica - Quang Trung (Nguyen Hue), born 1753 — https://www.britannica.com/biography/Nguyen-Van-Hue
+- **SRC5** Báo Nghệ An (2016) - Emperor Quang Trung: Nguyen Hue (1753-1792) — https://baonghean.vn/en/print/10112013.html

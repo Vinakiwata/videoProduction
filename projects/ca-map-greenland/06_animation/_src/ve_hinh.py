@@ -44,7 +44,7 @@ def stump(cx, cy, r):
     return o + f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * 0.8:.0f}" fill="none" stroke="{D}" stroke-width="10"/>'
 
 
-A["A-VONG"] = svg(BV, g("stump", stump(300, 190, 150)), g("vert", vertebra(300, 500, 130)), g("count", "".join(f'<circle cx="{300 + 130 * k / 8:.0f}" cy="500" r="8" fill="{O}"/>' for k in range(2, 8))))
+A["A-VONG"] = svg(BV, g("stump", stump(300, 190, 150)), g("vert", vertebra(300, 500, 130)), g("count", "".join(f'<circle cx="{300 + 130 * k / 8:.0f}" cy="500" r="8" fill="{D}"/>' for k in range(2, 8))))
 xm = f'<path d="M180 340 L420 580 M420 340 L180 580" stroke="{O}" stroke-width="26"{RC}/>'
 A["A-DOT-MEM"] = svg(BV, g("vert", vertebra(300, 460, 170, rings=False) + f'<circle cx="300" cy="460" r="170" fill="none" stroke="{N}" stroke-width="8"/>'), g("x", xm))
 
@@ -90,8 +90,8 @@ BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "a
 MOTION = {
     "A-VONG": [TW("count", 0.1, 0.9), BOB("stump", 8, 0, 2.0)],
     "A-DOT-MEM": [{"layer": "x", "recipe": "pulse_opacity", "lo": 0.4, "hi": 1.0, "period_s": 0.8}, BOB("vert", 10, 0, 1.6)],
-    "A-THUY-TINH": [{"layer": "core", "recipe": "pulse_opacity", "lo": 0.4, "hi": 1.0, "period_s": 0.9}, {"layer": "ray", "recipe": "dashflow", "speed": 80}, TW("layers", 0.5, 1.4)],
-    "A-DO-THI": [{"layer": "spike", "recipe": "pulse_opacity", "lo": 0.3, "hi": 1.0, "period_s": 0.8}, BOB("spike", 12, 0, 0.8)],
+    "A-THUY-TINH": [{"layer": "core", "recipe": "pulse_opacity", "lo": 0.4, "hi": 1.0, "period_s": 0.9}, {"layer": "ray", "recipe": "dashflow", "speed": 80}, TW("layers", 0.3, 1.0), BOB("layers", 22, 0, 1.2), BOB("core", 22, 0, 1.2), BOB("eye", 10, 0, 2.0)],
+    "A-DO-THI": [{"layer": "spike", "recipe": "pulse_opacity", "lo": 0.2, "hi": 1.0, "period_s": 0.8}, BOB("spike", 34, 0, 0.8), BOB("line", 16, 0, 1.4), TW("tick", 0.2, 0.6)],
     "A-TINH-NGUOC": [BOB("sharks", 10, 0, 1.4), TW("ticks", 0.2, 0.7)],
 }
 
