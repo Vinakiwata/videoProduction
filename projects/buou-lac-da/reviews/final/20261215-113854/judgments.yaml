@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: phụ đề master trùng từng chữ với script.yaml (223/223 từ, FIN-A08 đạt). Lời vào từ 0,07 s.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem contact.png và mobile.png: móc ''không một giọt nước!'' khung 0 → ''không uống!'' 2,1 s → ''ở đâu?'' 4,0 s → loại dạ dày, bướu (6,1–11,9 s) → manh mối (11,9–19,1 s) → ''giọt máu!'' 19,1 s → lời giải hồng cầu 6 bước (21,2–45,0 s) → chốt → gấu Bắc Cực → màn kết.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'activity: đoạn tĩnh dài nhất 2,5 s (42,4 s); freezedetect d=3 không đoạn nào.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png 400 px: mọi chữ đọc rõ (''không một giọt nước!'', ''Động vật kỳ lạ #10'', ''ở đâu?'', ''dạ dày? sai!'', ''hồng cầu tròn: vỡ!'', ''phồng gấp đôi, không vỡ'', ''THEO DÕI'').'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án bỏ từ 08/12/2026, tự gắn trên nền tảng. Khung cuối 54,3 s có logo, lời cảm ơn, nút THEO DÕI.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 89/100.
+
+    - Nội dung 19/20: 6 nguồn; câu hỏi chính 3,6 s; 2 giả thuyết sai; 2 manh mối; lời giải 6 bước, mỗi bước một câu hỏi nhỏ; không lý lịch. Trừ 1: ''máu có thể bị hỏng'' là cách nói giản lược.
+
+    - Hình ảnh 18/20: lạc đà theo bản duyệt, hình hồng cầu rõ, Khỉ 3 lần. Trừ 2: cảnh ốc đảo dùng lại hai lần; mạch máu đơn giản.
+
+    - Âm thanh 18/20: giọng mức giữa nhanh hơn 7% (4,7 âm tiết/giây) sau khi chủ dự án chê bản 15% dồn âm, chọn lượt lên xuống nhiều nhất, −14,0 LUFS, SFX thấp hơn giọng ≥ 17 dB, phụ đề khớp 223/223. Trừ 2: chưa có tai người nghe ngữ điệu sau khi đổi cách chọn lượt.
+
+    - Nhịp độ 19/20: đổi hình mỗi 2–4 s, câu hỏi chính 4,0 s, ngắt câu 0,25–0,3 s, 54,4 s, tĩnh dài nhất 2,5 s. Trừ 1: câu hỏi chính chậm hơn bản nhanh 0,4 s.
+
+    - Hoàn thiện 15/20: gói theo chuẩn kênh. Trừ 5: hồng cầu vỡ nhấp nháy nên có lúc mờ; nhãn sơ đồ không có tấm nền; lạc đà còn cứng dáng.
+
+    3 việc cải thiện: (1) chủ dự án nghe để xác nhận giọng nhấn nhá hơn; (2) vẽ hoạt ảnh bước chân lạc đà; (3) thêm chuyển động cho sơ đồ cuối.'
+  fix: ''
