@@ -433,17 +433,11 @@ shots:
       w: 100
       h: 100
   - id: e2
-    text: 'lựu đạn
-
-      khí cay!'
+    text: lựu đạn!
     style: label
     font_px: 72
     color: '#FFC907'
-    box: &id003
-      x: 7
-      y: 12
-      w: 76
-      h: 10.5
+    box: *id001
     enter:
       anim: fade
       at: 0.0
@@ -550,7 +544,11 @@ shots:
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id003
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
     enter:
       anim: fade
       at: 0.0
