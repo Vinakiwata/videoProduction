@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png (20 hình, hai nền) đối chiếu mô tả storyboard: ớt theo bản duyệt 15/12 (thân dài cong, đài và cuống xanh, vệt bóng); lửa ảo; chim sẻ ngậm ớt; não xám dấu hỏi cam; huy chương không chữ không logo; hai đĩa ớt đỏ/xanh với chuột và chim; chim gieo hạt, mầm cây; khiên ớt chặn chuột (gạch chéo); tàu lượn; cốc sữa có giọt đỏ; ớt bốc khói; tỏi và tia chớp; lưỡi có công tắc; chìa khoá giả lên não; địa cầu chấm cam; giọt dầu và sóng nước; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; quả ớt dùng chung hàm ot() ở mọi cảnh, chim chim(), chuột chuot(); cảnh chỉ scene_palette (gồm đỏ ớt đã duyệt), sơ đồ ≤ 4 màu nhận diện; animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: cảnh (flames, chili, bird, branch, brain, q, medal, ribbon, shine, plates, mouse, seeds, sprouts, shield, x, track, car, glass, drops, smoke, garlic, bolt) và sơ đồ (tongue, switches, on, cup, steam; brain, flame, signal, switch, key; globe, dots; drops, water). Mỗi khung có bob/pulse/twinkle/rotate/dashflow.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/ot/c1.png, c2.png, comp.png): vật chính trong vùng an toàn, Khỉ không che vật chính, chữ có tấm nền, cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính trừ rotate/dashflow.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py + ot.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

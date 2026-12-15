@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: stem voice.wav có lời đầu ở 0,06 s (S01-01 bắt đầu khung 0), lời cuối 70,74 s, tổng 71,83 s = 2155 khung. Toàn bài −13,9 LUFS, đỉnh −1,5 dBFS (ebur128 trên video.mp4).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: 'Không dùng nhạc nền (timeline music: [], theo quyết định của chủ dự án cho kênh).'
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh 0,00 −33,7/−15,9; pop 3,27 −34,4/−14,0; pop 6,43 −34,4/−15,7; click 12,30 −42,2/−14,9; pop 33,93 −34,4/−19,3; pop 48,03 −34,4/−15,5; pop 56,67 −30,4/−23,3; click 69,23 −46,2/−28,3. Mọi SFX thấp hơn giọng ≥ 7,1 dB, mix lint A08 SẠCH.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: whoosh nhẹ khung 0 dưới lời, lời bắt đầu 0,06 s. Khoảng ngắt 63,3–64,3 s không lời trước câu nối tập sau. 2 giây cuối: CTA kết 70,7 s, đuôi 1 s, fade ra 250 ms.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Chữ: ghép 29 cue phụ đề được 300 từ, trùng từng từ và đúng thứ tự với 300 từ kịch bản (do_mix.py equal True).'
+  fix: ''

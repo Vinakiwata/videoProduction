@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 14 khung từ MP4 ở 0,5 / 7 / 13 / 19 / 26 / 34 / 40 / 48 / 54 / 58 / 62 / 63,8 / 66 / 70 s (/tmp/ot_rnd.png) và so với contact.png của 07: khớp từng khung — khung 0 ớt + lửa + chữ móc + nhãn loạt; não + Khỉ thắc mắc; chìa khoá giả; huy chương; hai đĩa; khiên + Khỉ; địa cầu; tàu lượn; dầu nước; sữa; ớt bốc khói; khoảng ngắt 63,8 s không chữ; tỏi; màn kết. Chữ hai dòng ngắt đúng. render lint SẠCH (2155 khung = timeline, PSNR độ sáng ≥ 40 dB, đúng bản 07 hiện tại).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'freezedetect n=0,002 d=3 trên cả video: không đoạn đứng hình nào ≥ 3 s. H.264 CRF 18 yuv420p BT.709, 1080×1920 30 fps, dựng 260 s; không vỡ khối ở cảnh lửa bập bùng và hạt rơi.'
+  fix: ''

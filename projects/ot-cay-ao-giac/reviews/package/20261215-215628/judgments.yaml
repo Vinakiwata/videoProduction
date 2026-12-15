@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 = khung 0 của master. Thu về 108×192 rồi xem (/tmp/ot_th.png): chữ ''ớt không hề nóng!'' trên tấm nền vẫn đọc được, quả ớt đỏ và lửa nổi rõ trên nền xanh đêm.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Ớt không hề nóng, vậy sao miệng bạn lại bỏng? 🌶️' 47 ký tự (≤ 70), trùng câu móc và chữ ảnh bìa, mở bằng khẳng định lạ (không mở bằng 'Vì sao'), có từ khoá 'ớt'; video trả lời đúng câu hỏi.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.435 ký tự, dưới 5.000). Mô tả mở bằng câu móc, tóm đúng thứ tự 4 tầng của video (công tắc và Nobel, thí nghiệm chuột/chim, tàu lượn, mẹo uống sữa), câu nối tập sau và CTA giống video; 6 nguồn không trùng tên; không lỗi chính tả. Hashtag theo luật 15/12: 5 thẻ mỗi nền tảng — chủ đề (#otcay), rộng tiếng Việt (#amthuc, #khoahoc, #kienthuc), TikTok thêm #hoccungtiktok #learnontiktok, YouTube #shorts cuối. Chú thích TikTok/Reels có từ khoá ớt, cay, mẹo.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: kênh bỏ nhãn AI trên video và chữ đăng từ 08/12/2026 theo quyết định chủ dự án (ai_disclosure false); chủ dự án tự bật khai báo nội dung AI trên từng nền tảng khi đăng — nhắc trong báo cáo, bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học thực phẩm, ''sữa'' nói chung, không sản phẩm hay thương hiệu; paid_promotion false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'made_for_kids: false, lý do theo brief: khán giả học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi.'
+  fix: ''

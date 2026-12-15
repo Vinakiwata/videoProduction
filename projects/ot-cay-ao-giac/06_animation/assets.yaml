@@ -1,0 +1,456 @@
+assets:
+- id: A-OT-LUA
+  file: assets/A-OT-LUA.svg
+  kind: scene
+  description: 'Nền xanh đêm: quả ớt sừng đỏ to giữa khung, ba ngọn lửa ảo cam vàng bập bùng quanh'
+  layers:
+  - flames
+  - chili
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flames
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.6
+  - layer: flames
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.4
+  - layer: chili
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 1.2
+- id: A-CHIM-OT
+  file: assets/A-CHIM-OT.svg
+  kind: scene
+  description: 'Trời xanh nhạt: chú chim sẻ nâu xám đậu cành, mỏ ngậm quả ớt đỏ, mặt tỉnh bơ'
+  layers:
+  - branch
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 0.9
+  - layer: branch
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-NAO-OT
+  file: assets/A-NAO-OT.svg
+  kind: scene
+  description: 'Nền xanh đêm: bộ não xám to, dấu hỏi cam giữa não, quả ớt nhỏ ở góc dưới'
+  layers:
+  - brain
+  - q
+  - chili
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: brain
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: chili
+    recipe: bob
+    amp: 10
+    ax: 10
+    period_s: 1.1
+- id: A-HUY-CHUONG
+  file: assets/A-HUY-CHUONG.svg
+  kind: scene
+  description: 'Nền xanh đêm: huy chương tròn vàng nhạt chung chung (không chữ, không logo) treo dải ruy băng đỏ'
+  layers:
+  - ribbon
+  - medal
+  - shine
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: medal
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 1.2
+  - layer: ribbon
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 1.2
+  - layer: shine
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+- id: A-HAI-DIA
+  file: assets/A-HAI-DIA.svg
+  kind: scene
+  description: 'Bàn gỗ: hai đĩa trắng — đĩa trái ớt đỏ cay, đĩa phải ớt xanh không cay; chuột xám bên trái, chim sẻ bên phải'
+  layers:
+  - plates
+  - mouse
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mouse
+    recipe: bob
+    amp: 6
+    ax: 20
+    period_s: 1.0
+  - layer: bird
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 0.7
+  - layer: plates
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-GIEO-HAT
+  file: assets/A-GIEO-HAT.svg
+  kind: scene
+  description: 'Trời và cỏ: chim sẻ bay, ba hạt ớt rơi xuống, ba mầm cây nhú trên cỏ'
+  layers:
+  - sprouts
+  - seeds
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 20
+    ax: 30
+    period_s: 1.0
+  - layer: seeds
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.0
+  - layer: sprouts
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+- id: A-KHIEN
+  file: assets/A-KHIEN.svg
+  kind: scene
+  description: 'Cỏ: quả ớt đỏ giữa khung với quầng đỏ như tấm khiên; chuột bên trái bị dấu gạch chéo cam, chim sẻ bên phải'
+  layers:
+  - shield
+  - chili
+  - mouse
+  - x
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shield
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: bird
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.8
+  - layer: mouse
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 1.0
+- id: A-TAU-LUON
+  file: assets/A-TAU-LUON.svg
+  kind: scene
+  description: 'Trời xanh: đường ray tàu lượn uốn lượn, toa đỏ có hai người giơ tay lao dốc'
+  layers:
+  - track
+  - car
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: car
+    recipe: bob
+    amp: 30
+    ax: 20
+    period_s: 1.0
+  - layer: track
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-SUA
+  file: assets/A-SUA.svg
+  kind: scene
+  description: 'Bàn gỗ: cốc sữa trắng, ba giọt đỏ (chất cay) bị kéo vào trong sữa'
+  layers:
+  - glass
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drops
+    recipe: bob
+    amp: 30
+    ax: 10
+    period_s: 0.9
+  - layer: glass
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-OT-KHOI
+  file: assets/A-OT-KHOI.svg
+  kind: scene
+  description: 'Nền xanh đêm: quả ớt đỏ, ba làn khói xám bốc lên thay cho lửa đã tắt'
+  layers:
+  - smoke
+  - chili
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smoke
+    recipe: bob
+    amp: 20
+    ax: 10
+    period_s: 1.4
+  - layer: smoke
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+  - layer: chili
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-TOI
+  file: assets/A-TOI.svg
+  kind: scene
+  description: 'Teaser: củ tỏi trắng to trên nền xanh đêm, tia chớp vàng nhạt bên cạnh'
+  layers:
+  - garlic
+  - bolt
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: garlic
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: bolt
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.6
+- id: A-LUOI
+  file: assets/A-LUOI.svg
+  kind: diagram
+  description: 'Sơ đồ: chiếc lưỡi cam có ba công tắc nhỏ; cốc nước nóng bốc hơi chạm tới, một công tắc bật sáng vàng'
+  layers:
+  - tongue
+  - switches
+  - 'on'
+  - cup
+  - steam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: 'on'
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.0
+  - layer: cup
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.0
+  - layer: steam
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.8
+- id: A-CHIA-KHOA
+  file: assets/A-CHIA-KHOA.svg
+  kind: diagram
+  description: 'Sơ đồ: chìa khoá cam (chất cay) trượt vào công tắc vàng, tín hiệu nét đứt chạy lên bộ não có ngọn lửa'
+  layers:
+  - brain
+  - flame
+  - signal
+  - switch
+  - key
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: key
+    recipe: bob
+    amp: 0
+    ax: 30
+    period_s: 1.0
+  - layer: signal
+    recipe: dashflow
+    speed: 80
+  - layer: flame
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.5
+  - layer: brain
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-QUA-DIA-CAU
+  file: assets/A-QUA-DIA-CAU.svg
+  kind: diagram
+  description: 'Sơ đồ: quả địa cầu xanh dương có lục địa xanh lá, tám chấm cam nhấp nháy khắp nơi'
+  layers:
+  - globe
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.6
+  - layer: dots
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.8
+  - layer: globe
+    recipe: bob
+    amp: 16
+    ax: 10
+    period_s: 1.2
+- id: A-DAU-NUOC
+  file: assets/A-DAU-NUOC.svg
+  kind: diagram
+  description: 'Sơ đồ: lưỡi cam có ba giọt dầu cam đậm bám chặt, hai làn sóng nước xanh trôi ngang qua'
+  layers:
+  - tongue
+  - drops
+  - water
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: water
+    recipe: bob
+    amp: 30
+    ax: 80
+    period_s: 0.8
+  - layer: drops
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+  - layer: tongue
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — ai lừa não?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — vị cay là vũ khí
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — sợ mà vẫn thích
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
