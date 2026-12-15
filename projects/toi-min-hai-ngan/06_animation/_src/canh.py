@@ -112,7 +112,7 @@ _T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "peri
 _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.0, "period_s": p}
 MOTION = {
     "A-TOI-NO": [_B("waves", 30, 0, 0.7), _T("waves", 0.2, 0.5), _B("clove", 12, 8, 0.6)],
-    "A-ONG-THONG": [_B("breath", 24, 14, 0.9), _T("breath", 0.3, 0.8), _B("tube", 6, 0, 1.4)],
+    "A-ONG-THONG": [_B("breath", 50, 20, 0.8), _P("breath", 0.0, 0.8), _B("tube", 16, 0, 1.0), _B("bed", 8, 0, 1.2)],
     "A-CU-HOI": [_B("q", 24, 0, 0.9), _B("bulb", 8, 0, 1.4)],
     "A-SAU-DAT": [_B("worm", 4, 40, 1.0), _B("clove", 6, 0, 1.6)],
     "A-SAU-CHAY": [_B("burst", 24, 0, 0.5), _P("burst", 0.3, 0.5), _B("worm", 6, 40, 0.5)],

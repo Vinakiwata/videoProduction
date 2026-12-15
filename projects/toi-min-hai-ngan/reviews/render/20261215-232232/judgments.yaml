@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 15 khung từ MP4 ở 0,5 / 6 / 11 / 19 / 24 / 28 / 32 / 36 / 40 / 45 / 50 / 54 / 56 / 58 / 62 s (/tmp/toi_rnd.png) và so với contact.png của 07: khớp từng khung — khung 0 tép tỏi + sóng mùi + chữ móc + nhãn loạt; ống thông; củ tỏi dấu hỏi + Khỉ; vỡ vách; sâu trong đất; cắn là nổ + Khỉ; cơ thể; phổi; bàn chải + Khỉ; thớt; táo; tép yên; khoảng ngắt 56 s không chữ; hành; màn kết. Chữ hai dòng ngắt đúng. render lint SẠCH (1909 khung = timeline, PSNR độ sáng ≥ 40 dB, đúng bản 07 hiện tại).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'freezedetect n=0,002 d=3 trên cả video: bản đầu có 4,9 s đứng hình ở cảnh ống thông (4,7–9,5 s) → tăng chuyển động ở 06 (hơi thở bay rộng và chớp, ống và giường nhún), dựng lại 07–08; bản này không còn đoạn đứng hình ≥ 3 s. H.264 CRF 18 yuv420p BT.709, 1080×1920 30 fps.'
+  fix: ''

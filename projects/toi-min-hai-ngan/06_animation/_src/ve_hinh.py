@@ -53,7 +53,7 @@ def mat_cat(mix=False):
 s1, w1, d1 = mat_cat()
 A["A-HAI-NGAN"] = svg(BV, g("shell", s1), g("wall", w1), g("dots", d1))
 s2, w2, d2 = mat_cat(True)
-waves = "".join(f'<path d="M{300 - r} 150 A{r} {r} 0 0 1 {300 + r} 150" stroke="{Y}" stroke-width="12" fill="none"{RC} stroke-opacity="{0.9 - 0.2 * k}"/>' for k, r in enumerate((90, 140, 190)))
+waves = "".join(f'<path d="M{300 - r} 150 A{r} {r} 0 0 1 {300 + r} 150" stroke="{O}" stroke-width="12" fill="none"{RC} stroke-opacity="{0.9 - 0.2 * k}"/>' for k, r in enumerate((90, 140, 190)))
 A["A-VO-VACH"] = svg(BV, g("shell", s2), g("wall", w2), g("dots", d2), g("waves", waves))
 
 body = (f'<circle cx="300" cy="110" r="70" fill="{W}"/><path d="M190 640 C170 420 200 220 300 200 C400 220 430 420 410 640Z" fill="{W}"/>')

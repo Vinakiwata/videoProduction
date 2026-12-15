@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án nghe ở bản cuối (dặn 29/11). Kiểm bằng số đo: 36 câu trong 15 đoạn, mỗi câu 4 lượt tạo trên Mac (vieneu-mac), nhập đủ 144 file. Đếm đỉnh âm tiết so với kịch bản: 15/15 đoạn 0,82–1,00, không sót chữ.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Không có tên nước ngoài; không đọc thuật ngữ allicin/alliinase. Số viết bằng chữ (mười phút).
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 15 đoạn. Đỉnh cao nhất −1,5 dBFS, không méo. 10 ms đầu thấp hơn mức đoạn ≥ 31,7 dB. 10 ms cuối: 9 đoạn ≥ 30 dB; S01-02, S02-01, S02-02, S03-01, S05-01, S05-05 thấp hơn 20–30 dB — dư âm nhỏ sau khi lời tắt (như các tập trước), không cắt chữ; bản mix có fade và nhịp thở che phần này. Lặng giữa câu tối đa 0,44 s (nghỉ câu cố ý 0,4 s).'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset Xuân Vĩnh +2,5 nửa cung cho mọi đoạn. Cao độ 118,5–130,1 Hz, độ lệch 1,62 nửa cung. Tốc độ tính cả nghỉ 3,95–4,82 âm tiết/giây, trung vị 4,31 — chậm và rõ theo dặn 15/12 'nhịp nhàng, ngắt quãng' (tempo 1.04, nghỉ câu 0,4 s, nghỉ hỏi 0,5 s). Chọn lượt có biên độ cao độ lớn nhất (--lively 1.0).
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: kịch bản viết câu ngắn mỗi ý một câu nên máy đọc ngắt ở từng dấu chấm (''Đập một cái. Cả bếp nồng nặc!'', ''Hai chất gặp nhau.'', ''Mìn nổ ngay.'', ''Nó lọt vào máu.''); câu hỏi ''mùi tỏi từ đâu mà ra?'', ''sao cây tỏi lại gài mìn?'', ''Còn khi ta ăn tỏi?'' có nghỉ hỏi 0,5 s.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
