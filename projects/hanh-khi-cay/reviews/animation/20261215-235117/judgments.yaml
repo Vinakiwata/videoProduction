@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png (19 hình, hai nền) đối chiếu mô tả storyboard: hành theo hanh.py (củ tím đỏ, nửa củ vòng lớp, màn sương); giọt nước mắt; tế bào hai ngăn thêm chất thứ ba vàng; khí cay bốc lên; dao nén lớp hành phụt sương trắng; chuột chũi dưới đất; vòng khí lựu đạn; con mắt, dây thần kinh, tuyến lệ; nước mắt cuốn trôi; hành cười + cúp chung chung; dao sắc; tủ lạnh có tuyết; hành yên; dứa; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; hành dùng chung cu_hanh()/nua_hanh()/suong(), dao dao(), giọt giot(); cảnh chỉ scene_palette, sơ đồ ≤ 4 màu nhận diện (vách tế bào đổi sang nâu để đủ 4 màu); animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: cảnh (onion, tear, half, mist, layer, knife, gas, mole, ring, cup, drops, fridge, snow, glow, crown, pine) và sơ đồ (cell, wall, dots, third, gas; eye, nerve, gland, tears, bits, wash). Mỗi khung có bob/pulse/twinkle/dashflow.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/hk/c1.png, c2.png): vật chính trong vùng an toàn, Khỉ không che vật chính, chữ có tấm nền, cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính trừ dashflow.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py + hanh.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 ở 0,5 / 4 / 9 / 13 / 17 / 24 / 27 / 31 / 36 / 40 / 45 / 48 / 51 / 53 / 55 / 59 s (/tmp/hk_rnd.png) và so với contact.png của 07: khớp từng khung — khung 0 hành + giọt nước mắt + chữ móc + nhãn loạt; sương + Khỉ; chất thứ ba; khí cay; dao nén; chuột chũi; lựu đạn + Khỉ; mắt; nước mắt; hành cười + Khỉ; dao sắc; tủ lạnh; hành yên; khoảng ngắt 53 s không chữ; dứa; màn kết. render lint SẠCH (1808 khung = timeline, PSNR độ sáng ≥ 40 dB, đúng bản 07 hiện tại).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'freezedetect n=0,002 d=3 trên cả video: bản đầu có 5,4 s đứng hình ở sơ đồ con mắt (29,1–34,5 s) → tăng chuyển động ở 06 (nước mắt rơi xa, mắt và tuyến lệ nhún, dây thần kinh chớp), dựng lại 07–08; bản này không còn đoạn đứng hình ≥ 3 s. H.264 CRF 18 yuv420p BT.709, 1080×1920 30 fps.'
+  fix: ''

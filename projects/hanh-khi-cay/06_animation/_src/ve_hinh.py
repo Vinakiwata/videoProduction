@@ -39,11 +39,11 @@ def arrow(x1, y1, x2, y2, col, w=12, head=22):
 
 
 cell = f'<rect x="80" y="140" width="440" height="420" rx="60" fill="{W}"/>'
-wall = f'<path d="M300 150 L300 550" stroke="{N}" stroke-width="14"{RC}/>'
+wall = f'<path d="M300 150 L300 550" stroke="{D}" stroke-width="14"{RC}/>'
 two = "".join(f'<circle cx="{300 - a}" cy="{b}" r="20" fill="{D}"/><circle cx="{300 + a}" cy="{b}" r="20" fill="{O}"/>' for a, b in ((70, 220), (130, 300), (90, 400), (150, 480)))
 third = "".join(f'<circle cx="{x}" cy="{y}" r="24" fill="{Y}" stroke="{D}" stroke-width="6"/>' for x, y in ((230, 500), (370, 200)))
 A["A-BA-CHAT"] = svg(BV, g("cell", cell), g("wall", wall), g("dots", two), g("third", third))
-wall2 = f'<path d="M300 150 L286 250 L314 350 L288 450 L300 550" stroke="{N}" stroke-width="14" fill="none" stroke-dasharray="40 30"{RC}/>'
+wall2 = f'<path d="M300 150 L286 250 L314 350 L288 450 L300 550" stroke="{D}" stroke-width="14" fill="none" stroke-dasharray="40 30"{RC}/>'
 mix = "".join(f'<circle cx="{x}" cy="{y}" r="20" fill="{c}"/>' for x, y, c in ((230, 300, D), (270, 330, O), (330, 300, Y), (360, 380, D), (240, 420, O), (310, 440, Y), (380, 480, O)))
 gas = "".join(f'<path d="M{220 + 80 * k} 120 C{200 + 80 * k} 80 {240 + 80 * k} 40 {220 + 80 * k} 0" stroke="{Y}" stroke-width="16" fill="none"{RC}/>' for k in range(3))
 A["A-KHI-CAY"] = svg("0 -80 600 700", g("cell", cell), g("wall", wall2), g("dots", mix), g("gas", gas))
@@ -69,7 +69,7 @@ BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "a
 MOTION = {
     "A-BA-CHAT": [BOB("third", 24, 0, 0.7), TW("third", 0.2, 0.6), BOB("dots", 10, 0, 1.1)],
     "A-KHI-CAY": [BOB("dots", 20, 24, 0.6), BOB("gas", 40, 0, 0.6), TW("gas", 0.2, 0.5)],
-    "A-MAT": [{"layer": "nerve", "recipe": "dashflow", "speed": 90}, BOB("tears", 40, 0, 0.8), TW("gland", 0.3, 0.7)],
+    "A-MAT": [{"layer": "nerve", "recipe": "dashflow", "speed": 90}, TW("nerve", 0.2, 0.6), BOB("tears", 80, 0, 0.7), BOB("eye", 16, 10, 1.0), BOB("gland", 14, 0, 0.8)],
     "A-NUOC-MAT": [BOB("wash", 10, 60, 0.7), BOB("bits", 20, 60, 0.7), TW("bits", 0.2, 0.6)],
 }
 
