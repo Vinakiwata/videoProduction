@@ -61,11 +61,11 @@ TW = lambda layer, lo=0.3, p=0.8, hi=1: {"layer": layer, "recipe": "twinkle", "l
 BOB = lambda layer, amp, ax, p: {"layer": layer, "recipe": "bob", "amp": amp, "ax": ax, "period_s": p}
 DF = lambda layer, sp: {"layer": layer, "recipe": "dashflow", "speed": sp}
 MOTION = {
-    "A-ONG-HUT": [DF("ray", -80), TW("sun", 0.5, 0.8), BOB("hair", 8, 0, 1.6)],
+    "A-ONG-HUT": [DF("ray", -80), TW("sun", 0.3, 0.8), BOB("hair", 20, 0, 1.2), BOB("sun", 20, 0, 1.0)],
     "A-ONG-SAI": [DF("ray", -80), {"layer": "x", "recipe": "pulse_opacity", "lo": 0.4, "hi": 1.0, "period_s": 0.8}, BOB("hair", 8, 0, 1.6)],
     "A-HAT": [DF("rays", -90), BOB("bub", 14, 8, 1.4)],
     "A-LONG": [DF("rays", -90), BOB("hair", 10, 0, 1.6)],
-    "A-LONG-TAO": [BOB("dots", 30, 0, 1.2), TW("dots", 0.4, 0.8), BOB("hair", 8, 0, 1.6)],
+    "A-LONG-TAO": [BOB("dots", 60, 0, 1.0), TW("dots", 0.1, 0.6), BOB("hair", 30, 0, 1.4), {"layer": "hair", "recipe": "pulse_opacity", "lo": 0.6, "hi": 1.0, "period_s": 0.9}],
 }
 
 A.update(canh.S)

@@ -1,0 +1,399 @@
+assets:
+- id: A-GB-BANG
+  file: assets/A-GB-BANG.svg
+  kind: scene
+  description: 'Băng Bắc Cực: gấu Bắc Cực to choán khung, một sợi lông phóng to trong suốt rỗng ruột bên cạnh, tuyết rơi'
+  layers:
+  - snow
+  - bear
+  - hair
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 8
+    ax: 16
+    period_s: 1.8
+  - layer: hair
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.2
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 120
+    period_s: 3.0
+- id: A-GB-DA
+  file: assets/A-GB-DA.svg
+  kind: scene
+  description: Cận bộ lông trắng được vén sang hai bên để lộ mảng da đen
+  layers:
+  - fur
+  - skin
+  - part
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: part
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.0
+  - layer: skin
+    recipe: pulse_opacity
+    lo: 0.7
+    hi: 1.0
+    period_s: 0.8
+  - layer: fur
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.4
+- id: A-GB-HOI
+  file: assets/A-GB-HOI.svg
+  kind: scene
+  description: Gấu Bắc Cực đứng trên băng, dấu hỏi trắng lớn trên trời, tuyết rơi
+  layers:
+  - snow
+  - q
+  - bear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: q
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+  - layer: bear
+    recipe: bob
+    amp: 8
+    ax: 16
+    period_s: 1.8
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 120
+    period_s: 3.0
+- id: A-GB-XANH
+  file: assets/A-GB-XANH.svg
+  kind: scene
+  description: 'Chuồng vườn thú nóng ẩm có cây xanh và hồ: gấu Bắc Cực ngả màu xanh rêu'
+  layers:
+  - sun
+  - trees
+  - bear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 8
+    ax: 16
+    period_s: 1.8
+  - layer: trees
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
+  - layer: sun
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.2
+- id: A-GB-DA-BAO
+  file: assets/A-GB-DA-BAO.svg
+  kind: scene
+  description: 'Bàn bếp gỗ: cục đá trong suốt bên trái, mảnh đá văng, đống đá bào trắng xoá bên phải'
+  layers:
+  - cube
+  - bits
+  - pile
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bits
+    recipe: bob
+    amp: 18
+    ax: 10
+    period_s: 0.7
+  - layer: pile
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 0.9
+  - layer: cube
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-GB-BOT
+  file: assets/A-GB-BOT.svg
+  kind: scene
+  description: 'Bàn bếp gỗ: ly nước trong bên trái, đống bọt xà phòng trắng bên phải'
+  layers:
+  - glass
+  - foam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: foam
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 1.0
+  - layer: glass
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+- id: A-GB-DI
+  file: assets/A-GB-DI.svg
+  kind: scene
+  description: Gấu Bắc Cực đi trên băng dưới nắng, tuyết rơi
+  layers:
+  - snow
+  - sun
+  - bear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 10
+    ax: 30
+    period_s: 1.6
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 120
+    period_s: 3.0
+  - layer: sun
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.2
+- id: A-WOMBAT
+  file: assets/A-WOMBAT.svg
+  kind: scene
+  description: 'Teaser: gấu túi mũi trần (wombat) nâu trên đồi cỏ, vài khối vuông nhỏ bên cạnh'
+  layers:
+  - wombat
+  - cubes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wombat
+    recipe: bob
+    amp: 8
+    ax: 12
+    period_s: 1.4
+  - layer: cubes
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.9
+- id: A-ONG-HUT
+  file: assets/A-ONG-HUT.svg
+  kind: diagram
+  description: 'Sơ đồ: sợi lông như ống hút đứng trên mảng da nâu sẫm, tia nắng vàng nét đứt chạy từ mặt trời xuống da'
+  layers:
+  - skin
+  - hair
+  - ray
+  - sun
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ray
+    recipe: dashflow
+    speed: -80
+  - layer: sun
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: hair
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.2
+  - layer: sun
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.0
+- id: A-ONG-SAI
+  file: assets/A-ONG-SAI.svg
+  kind: diagram
+  description: 'Sơ đồ: tia nắng dừng ngay đầu sợi lông, dấu gạch chéo cam'
+  layers:
+  - skin
+  - hair
+  - ray
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ray
+    recipe: dashflow
+    speed: -80
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: hair
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-HAT
+  file: assets/A-HAT.svg
+  kind: diagram
+  description: 'Sơ đồ: tia sáng vàng chạm vào cụm bọt tròn, bật tung ra mọi hướng'
+  layers:
+  - bub
+  - rays
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: dashflow
+    speed: -90
+  - layer: bub
+    recipe: bob
+    amp: 14
+    ax: 8
+    period_s: 1.4
+- id: A-LONG
+  file: assets/A-LONG.svg
+  kind: diagram
+  description: 'Sơ đồ: một sợi lông trong suốt rỗng ruột đầy bọt khí, tia sáng hắt ra mọi hướng'
+  layers:
+  - hair
+  - rays
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: dashflow
+    speed: -90
+  - layer: hair
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-LONG-TAO
+  file: assets/A-LONG-TAO.svg
+  kind: diagram
+  description: 'Sơ đồ: sợi lông rỗng có tảo xanh mọc trong lõi, chấm tảo nhấp nhô'
+  layers:
+  - hair
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 60
+    ax: 0
+    period_s: 1.0
+  - layer: dots
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.6
+  - layer: hair
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 1.4
+  - layer: hair
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao lại trắng tinh?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — gấu hoá xanh lá
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — gấu chỉ trông trắng thôi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

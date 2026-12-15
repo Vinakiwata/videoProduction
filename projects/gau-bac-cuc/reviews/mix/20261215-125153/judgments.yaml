@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: lời đầu 0,06 s, lời cuối 55,64 s, đuôi tới 56,70 s; khoảng ngắt 50,0–51,0 s không lời. Video -c:v copy (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: Không dùng nhạc nền (quyết định của chủ dự án). 8 SFX ngắn. Bản mix −13,94 LUFS; đỉnh trong giới hạn (lint đạt).
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh nhẹ 0,00 −33,8/−19,5; pop 2,00 −34,5/−15,9; pop 4,30 −34,5/−15,1; pop 6,77 −30,5/−18,5; click 13,63 −42,3/−14,0; pop 37,30 −34,5/−20,4; pop 47,50 −30,5/−14,8; click 54,13 −46,3/−21,7. Mọi SFX thấp hơn giọng ≥ 12 dB.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời vào 0,06 s cùng whoosh nhẹ. 2 giây cuối: lời kêu gọi kết thúc 55,64 s; đuôi ~1 s, fade ra 250 ms.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: Ghép 21 cue phụ đề được 229 từ, trùng từng từ và đúng thứ tự với lời đọc (229 từ). Đọc lại cue đầu, 'Sai!', 'Vậy đấy!', cue cuối.
+  fix: ''
