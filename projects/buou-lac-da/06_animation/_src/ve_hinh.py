@@ -76,7 +76,7 @@ MOTION = {
     "A-DA-DAY": [BOB("stom", 12, 0, 1.4), {"layer": "x", "recipe": "pulse_opacity", "lo": 0.4, "hi": 1.0, "period_s": 0.8}],
     "A-BUOU-MO": [BOB("blobs", 16, 10, 1.2), BOB("hump", 8, 0, 2.0)],
     "A-HC-HAI": [BOB("round", 20, 0, 1.2), BOB("oval", 20, 0, 1.2)],
-    "A-HC-ONG": [BOB("stuck", 4, 4, 0.5), {"layer": "flow", "recipe": "rise", "dx": 180, "dy": 0, "period_s": 1.0}],
+    "A-HC-ONG": [BOB("stuck", 4, 4, 0.5), BOB("flow", 0, 60, 1.0)],
     "A-HC-PHONG": [{"layer": "big", "recipe": "pulse_opacity", "lo": 0.5, "hi": 1.0, "period_s": 0.9}, TW("arrows", 0.2, 0.6), BOB("big", 14, 0, 1.2)],
     "A-HC-VO": [{"layer": "cell", "recipe": "pulse_opacity", "lo": 0.5, "hi": 1.0, "period_s": 0.5}, BOB("frag", 24, 24, 0.8)],
     "A-MO-NUOC": [BOB("drop", 30, 0, 1.0), TW("gauge", 0.4, 0.8), BOB("hump", 6, 0, 2.0)],
