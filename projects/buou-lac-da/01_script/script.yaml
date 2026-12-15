@@ -1,0 +1,208 @@
+meta:
+  title: Bướu lạc đà không chứa một giọt nước nào 🐪
+  language: vi
+  target_duration_s: 50
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 50 giây, người xem giải thích lại được lạc đà giữ nước ở đâu (bướu chứa mỡ làm kho năng lượng; hồng cầu hình bầu dục vẫn trôi khi máu đặc và phồng to mà không vỡ khi uống ồ ạt) và theo dõi kênh
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Library of Congress - How much water does a camel's hump hold?
+  url: https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/
+  accessed: '2026-12-15'
+  note: bướu không chứa nước mà chứa mỡ; dùng mỡ thì bướu xẹp, gục xuống; ăn nghỉ đủ thì bướu đầy lại
+- id: SRC2
+  title: EarthSky - Do camels store water in their humps?
+  url: https://earthsky.org/earth/do-camels-store-water-in-there-humps
+  accessed: '2026-12-15'
+  note: nhiều nhà khoa học từng tin lạc đà trữ nước trong dạ dày; hồng cầu vẫn lưu thông khi máu đặc; hồng cầu có thể phồng to gấp hơn hai lần khi uống, bướu không đổi
+- id: SRC3
+  title: KSL (dẫn All About Camels) - Curious things about camels
+  url: https://www.ksl.com/article/20657666/curious-things-about-camels
+  accessed: '2026-12-15'
+  note: hồng cầu lạc đà bầu dục, thú khác tròn; vẫn chảy khi mất nước; ít vỡ khi uống nhiều; thú khác uống lượng lớn như vậy hồng cầu sẽ vỡ
+- id: SRC4
+  title: Watchtower Online Library - The camel
+  url: https://wol.jw.org/en/wol/d/r1/lp-e/101976927
+  accessed: '2026-12-15'
+  note: nhịn nước lâu có thể uống khoảng 102 lít trong chừng mười phút; hồng cầu người hình đĩa, lạc đà bầu dục
+- id: SRC5
+  title: HowStuffWorks - Camel humps and other water-saving tactics
+  url: https://animals.howstuffworks.com/mammals/camel-go-without-water1.htm
+  accessed: '2026-12-15'
+  note: bướu chứa mỡ như bình xăng dự phòng; nhịn lâu bướu xẹp; hồng cầu bầu dục giúp máu tiếp tục lưu thông
+- id: SRC6
+  title: A-Z Animals - What's really inside a desert camel's hump?
+  url: https://a-z-animals.com/articles/whats-really-inside-a-desert-camels-hump/
+  accessed: '2026-12-15'
+  note: đốt mỡ trong bướu sinh ra một lượng nhỏ nước chuyển hoá; nước không được trữ trực tiếp trong bướu
+scenes:
+- id: S01
+  title: Móc
+  purpose: Hai điều lạ và câu hỏi chính trước giây 6
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Bướu lạc đà không chứa một giọt nước nào!
+    visual: 'Khung 0: lạc đà to giữa sa mạc, bướu soi xuyên thấy rỗng nước, giọt nước bị gạch chéo'
+    on_screen_text: không một giọt nước!
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Vậy mà nó đi giữa sa mạc nhiều ngày, không uống một ngụm! Nước giấu ở đâu?
+    visual: Lạc đà bước giữa đồi cát dưới nắng gắt, mặt trời lớn; rồi dấu hỏi lớn trên thân lạc đà, Khỉ thắc mắc
+    on_screen_text: nhiều ngày không uống! / nước giấu ở đâu?
+    source_ids:
+    - SRC1
+    - SRC2
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 3.8
+- id: S02
+  title: Loại giả thuyết
+  purpose: Loại hai chỗ người ta hay đoán
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Trong dạ dày? Các nhà khoa học từng nghĩ vậy. Sai!
+    visual: Mặt cắt dạ dày ba ngăn, dấu gạch chéo cam
+    on_screen_text: dạ dày? sai!
+    source_ids:
+    - SRC2
+    sfx:
+    - click
+    est_duration_s: 2.5
+  - id: S02-02
+    kind: voice
+    text: Trong bướu? Cũng không. Bên trong toàn là mỡ!
+    visual: 'Mặt cắt bướu: khối mỡ vàng, không có nước'
+    on_screen_text: bướu toàn là mỡ
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 2.0
+- id: S03
+  title: Manh mối
+  purpose: Hai manh mối dẫn tới máu
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Đói lâu, bướu xẹp dần, rồi gục sang một bên.
+    visual: Lạc đà gầy, bướu xẹp và gục
+    on_screen_text: bướu xẹp khi đói
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+  - id: S03-02
+    kind: voice
+    text: Gặp nước, nó uống cả trăm lít trong mười phút! Con vật khác mà uống như thế, máu có thể bị hỏng.
+    visual: Lạc đà uống bên ốc đảo, vạch đo nước tụt nhanh
+    on_screen_text: 100 lít, 10 phút!
+    source_ids:
+    - SRC3
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 4.9
+  - id: S03-03
+    kind: voice
+    text: Bí mật nằm trong từng giọt máu.
+    visual: Camera đẩy vào một giọt máu đỏ; Khỉ ngạc nhiên
+    on_screen_text: trong từng giọt máu
+    source_ids:
+    - SRC3
+    sfx:
+    - whoosh
+    est_duration_s: 1.6
+- id: S04
+  title: Lời giải
+  purpose: 'Hồng cầu bầu dục: trôi khi máu đặc, phồng không vỡ khi uống; bướu là kho mỡ'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Hồng cầu của người tròn như cái đĩa. Còn của lạc đà thì hình bầu dục!
+    visual: 'Hai hồng cầu cạnh nhau: tròn và bầu dục'
+    on_screen_text: tròn và bầu dục
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 3.5
+  - id: S04-02
+    kind: voice
+    text: Khi thiếu nước, máu đặc lại. Hồng cầu tròn dễ kẹt, còn hình bầu dục vẫn trôi đều.
+    visual: 'Ống mạch máu đặc: hồng cầu tròn kẹt, hồng cầu bầu dục lướt qua'
+    on_screen_text: vẫn trôi đều
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.0
+  - id: S04-03
+    kind: voice
+    text: Uống ồ ạt, nước tràn vào máu rất nhanh. Ở nhiều loài thú, hồng cầu hút nước, phồng căng rồi vỡ.
+    visual: Hồng cầu tròn hút nước phồng căng rồi vỡ toác
+    on_screen_text: 'hồng cầu tròn: vỡ!'
+    source_ids:
+    - SRC3
+    sfx:
+    - click
+    est_duration_s: 4.6
+  - id: S04-04
+    kind: voice
+    text: Còn hồng cầu lạc đà phồng to gấp đôi mà không vỡ!
+    visual: Hồng cầu bầu dục phồng to gấp đôi, không vỡ
+    on_screen_text: phồng gấp đôi, không vỡ
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 2.7
+  - id: S04-05
+    kind: voice
+    text: Còn bướu mỡ? Đó là kho lương thực. Đói thì lấy mỡ ra dùng.
+    visual: Bướu mỡ như kho, mũi tên năng lượng chạy ra chân
+    on_screen_text: bướu là kho mỡ
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 3.1
+  - id: S04-06
+    kind: voice
+    text: Đốt mỡ cũng tạo ra một ít nước. Nhưng chỉ một ít thôi, không đủ để sống qua sa mạc.
+    visual: Giọt nước nhỏ xíu rơi ra từ bướu, vạch đo chỉ nhích chút ít
+    on_screen_text: một ít nước, không đủ
+    source_ids:
+    - SRC6
+    est_duration_s: 4.4
+- id: S05
+  title: Chốt
+  purpose: Quay lại câu móc; teaser; CTA
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy đấy! Bướu chứa mỡ, còn máu mới là chỗ giấu bí mật chống khát.
+    visual: Lạc đà đứng trên đỉnh đồi cát lúc hoàng hôn; Khỉ vui
+    on_screen_text: máu giấu bí mật
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.3
+  - id: S05-02
+    kind: voice
+    text: 'Tập sau: lông gấu Bắc Cực không hề có màu trắng.'
+    visual: 'Teaser: gấu Bắc Cực trên băng'
+    on_screen_text: 'tập sau: gấu Bắc Cực'
+    source_ids: []
+    est_duration_s: 2.5
+  - id: S05-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ, nút đăng ký'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    est_duration_s: 2.5

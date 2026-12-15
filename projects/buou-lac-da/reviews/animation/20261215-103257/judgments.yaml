@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 21 asset (17 khung). assets.yaml đủ 21 mục (animation sync): 17 SVG vẽ bằng _src/canh.py, lacda.py và ve_hinh.py (9 cảnh, 7 sơ đồ, nút THEO DÕI) + 4 PNG linh vật chép nguyên từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png và ghép thử 17 khung bằng hình thật theo box storyboard (/tmp/ld/c1–c2.png). Lạc đà theo bản duyệt 15/12. Sửa khi tự soát: vòng soi đặt vào bướu, giọt máu đổi màu thuộc bảng cảnh, thêm hình hồng cầu vỡ trên cảnh ốc đảo.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lượt vào không ghi ease được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Chuyển động chính mềm: lạc đà nhấp nhô/bước 6–30 px; vòng soi chạy; giọt gạch chéo nảy; hơi nóng bốc; dấu hỏi nhảy 24 px; bọt mỡ trôi; cột nước nhấp nháy; giọt máu nảy 20 px; hồng cầu nhấp nhô, trôi qua mạch, vỡ văng mảnh, phồng đập; mũi tên năng lượng chạy; giọt nhỏ rơi 30 px; mặt trời nhấp nháy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn; không bộ lọc nhoè. Hình lặp dùng chung hàm: camel() cho mọi lạc đà, desert()/sun()/drop() cho cảnh sa mạc, cell_round()/cell_oval() cho mọi hồng cầu.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 17 SVG vector thuần (ANI-A02 đạt). Cảnh 540×960 phóng lên 1080×1920 không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung.
+  fix: ''

@@ -1,0 +1,470 @@
+assets:
+- id: A-LD-SOI
+  file: assets/A-LD-SOI.svg
+  kind: scene
+  description: 'Sa mạc: lạc đà to choán khung, vòng soi nét đứt trắng quanh bướu, giọt nước xanh bên trong bị gạch chéo cam'
+  layers:
+  - sun
+  - camel
+  - xray
+  - nodrop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: camel
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.6
+  - layer: xray
+    recipe: dashflow
+    speed: 60
+  - layer: nodrop
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.0
+  - layer: sun
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.4
+- id: A-LD-NANG
+  file: assets/A-LD-NANG.svg
+  kind: scene
+  description: Lạc đà bước giữa đồi cát dưới mặt trời cam lớn, hơi nóng bốc lên
+  layers:
+  - sun
+  - heat
+  - camel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: camel
+    recipe: bob
+    amp: 8
+    ax: 30
+    period_s: 1.2
+  - layer: heat
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.6
+  - layer: heat
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: sun
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-LD-HOI
+  file: assets/A-LD-HOI.svg
+  kind: scene
+  description: Lạc đà đứng trên cát, dấu hỏi trắng lớn trên trời nhảy nhót
+  layers:
+  - q
+  - camel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: q
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+  - layer: camel
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.6
+- id: A-LD-GAY
+  file: assets/A-LD-GAY.svg
+  kind: scene
+  description: Lạc đà đói, bướu xẹp gục, đứng dưới nắng
+  layers:
+  - sun
+  - camel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: camel
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 2.0
+  - layer: sun
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.2
+- id: A-LD-UONG
+  file: assets/A-LD-UONG.svg
+  kind: scene
+  description: 'Ốc đảo có hai cây chà là: lạc đà cúi uống bên hồ, cột đo nước nhấp nháy'
+  layers:
+  - palms
+  - pond
+  - camel
+  - gauge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: camel
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.7
+  - layer: gauge
+    recipe: bob
+    amp: 0
+    ax: 0
+    period_s: 1.0
+  - layer: gauge
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+  - layer: palms
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
+  - layer: pond
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 0.9
+- id: A-LD-GIOT
+  file: assets/A-LD-GIOT.svg
+  kind: scene
+  description: Giọt máu đỏ lớn nhấp nhô trên sa mạc, lạc đà nhỏ phía dưới
+  layers:
+  - drop
+  - camel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drop
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.0
+  - layer: drop
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 0.8
+  - layer: camel
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.6
+- id: A-LD-KHO
+  file: assets/A-LD-KHO.svg
+  kind: scene
+  description: Lạc đà, bướu sáng cam như kho, mũi tên năng lượng nét đứt chạy xuống chân
+  layers:
+  - camel
+  - glow
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: arrows
+    recipe: dashflow
+    speed: 70
+  - layer: camel
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.6
+- id: A-LD-HOANG-HON
+  file: assets/A-LD-HOANG-HON.svg
+  kind: scene
+  description: Lạc đà trên đồi cát lúc hoàng hôn, mặt trời cam lớn
+  layers:
+  - sun
+  - camel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: camel
+    recipe: bob
+    amp: 8
+    ax: 20
+    period_s: 1.6
+  - layer: sun
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.4
+  - layer: sun
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.0
+- id: A-GAU-BAC-CUC
+  file: assets/A-GAU-BAC-CUC.svg
+  kind: scene
+  description: 'Teaser: gấu Bắc Cực trắng đứng trên tảng băng giữa biển'
+  layers:
+  - sun
+  - bear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bear
+    recipe: bob
+    amp: 10
+    ax: 12
+    period_s: 1.6
+  - layer: sun
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+- id: A-DA-DAY
+  file: assets/A-DA-DAY.svg
+  kind: diagram
+  description: 'Sơ đồ: dạ dày ba ngăn màu cam, dấu gạch chéo trắng'
+  layers:
+  - stom
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stom
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+- id: A-BUOU-MO
+  file: assets/A-BUOU-MO.svg
+  kind: diagram
+  description: 'Sơ đồ: mặt cắt bướu, vỏ trắng, bên trong toàn khối mỡ vàng có bọt nhạt'
+  layers:
+  - hump
+  - blobs
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blobs
+    recipe: bob
+    amp: 16
+    ax: 10
+    period_s: 1.2
+  - layer: hump
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+- id: A-HC-HAI
+  file: assets/A-HC-HAI.svg
+  kind: diagram
+  description: 'Sơ đồ: hồng cầu tròn bên trái, hồng cầu bầu dục bên phải'
+  layers:
+  - round
+  - oval
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: round
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.2
+  - layer: oval
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.2
+- id: A-HC-ONG
+  file: assets/A-HC-ONG.svg
+  kind: diagram
+  description: 'Sơ đồ: ống mạch máu, hồng cầu tròn chen kẹt bên trái, hồng cầu bầu dục trôi đều bên phải'
+  layers:
+  - tube
+  - stuck
+  - flow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stuck
+    recipe: bob
+    amp: 4
+    ax: 4
+    period_s: 0.5
+  - layer: flow
+    recipe: bob
+    amp: 0
+    ax: 60
+    period_s: 1.0
+- id: A-HC-PHONG
+  file: assets/A-HC-PHONG.svg
+  kind: diagram
+  description: 'Sơ đồ: hồng cầu bầu dục phồng to gấp đôi (bóng cỡ cũ mờ), bốn mũi tên trắng chỉ ra ngoài'
+  layers:
+  - small
+  - big
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: big
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: big
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+- id: A-HC-VO
+  file: assets/A-HC-VO.svg
+  kind: diagram
+  description: 'Hình nhỏ: hồng cầu tròn cam nứt toác, mảnh vỡ văng ra bốn góc'
+  layers:
+  - cell
+  - frag
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cell
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.5
+  - layer: frag
+    recipe: bob
+    amp: 24
+    ax: 24
+    period_s: 0.8
+- id: A-MO-NUOC
+  file: assets/A-MO-NUOC.svg
+  kind: diagram
+  description: 'Sơ đồ: bướu mỡ vàng, một giọt nước xanh nhỏ rơi ra, cột đo chỉ có chút nước'
+  layers:
+  - hump
+  - drop
+  - gauge
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drop
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 1.0
+  - layer: gauge
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+  - layer: hump
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 2.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — nước giấu ở đâu?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — bí mật trong từng giọt máu
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — máu giấu bí mật chống khát
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

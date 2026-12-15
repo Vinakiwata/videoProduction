@@ -162,6 +162,20 @@ def loudnorm(a: np.ndarray, tempo: float = 1.0, pitch_semitones: float = 0.0) ->
 
 def f0_median(a: np.ndarray) -> float | None:
     """Cao độ trung vị (Hz) của phần có tiếng — tự tương quan trên khung 40 ms, đã hạ mẫu 16 kHz cho nhanh."""
+    out = _f0_track(a)
+    return float(np.median(out)) if out else None
+
+
+def f0_range(a: np.ndarray) -> float:
+    """Độ lên xuống của giọng: khoảng phân vị 10–90 của cao độ (nửa cung), chặn 10 để bỏ lỗi nhảy quãng tám."""
+    out = _f0_track(a)
+    if len(out) < 5:
+        return 0.0
+    st = 12 * np.log2(np.asarray(out) / np.median(out))
+    return float(min(10.0, np.percentile(st, 90) - np.percentile(st, 10)))
+
+
+def _f0_track(a: np.ndarray) -> list:
     sr = 16000
     x = a[:: SR // sr].astype(np.float64)
     fr, hop = int(0.04 * sr), int(0.02 * sr)
@@ -179,7 +193,7 @@ def f0_median(a: np.ndarray) -> float | None:
         k = lo + int(np.argmax(c[lo:hi]))
         if c[0] > 0 and c[k] > 0.4 * c[0]:
             out.append(sr / k)
-    return float(np.median(out)) if out else None
+    return out
 
 
 def measure(a: np.ndarray, text: str) -> dict:
@@ -238,7 +252,8 @@ def target_speed(project: Path, channels_dir: Path | None = None) -> float:
 def synth_all(project: Path, engine, takes: int = 1, only: set[str] | None = None, check_gate: bool = True,
               tempo: float = 1.0, pause_sentence: float = 0.45, pause_question: float = 0.55,
               per_sentence: bool = True, pitch_semitones: float | None = None,
-              even_speed: float = 0.0, max_tempo_adjust: float = 0.10) -> dict:
+              even_speed: float = 0.0, max_tempo_adjust: float = 0.10, lively: float = 0.0) -> dict:
+    """lively > 0: thưởng lượt có giọng lên xuống nhiều (trừ lively × độ lên xuống, nửa cung, khỏi điểm phạt)."""
     project = Path(project)
     if check_gate:
         g = review.gate(project, "animatic")
@@ -292,7 +307,7 @@ def synth_all(project: Path, engine, takes: int = 1, only: set[str] | None = Non
     def pick(opts):
         def sc(o):
             pen = abs(12 * np.log2(o[2] / ref_f0)) if (ref_f0 and o[2]) else 0.0
-            return _score(o[1], target_sps) + pen
+            return _score(o[1], target_sps) + pen - (lively * f0_range(o[0]) if lively else 0.0)
         return min(opts, key=sc)
 
     built = {}
