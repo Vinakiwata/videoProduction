@@ -1,0 +1,197 @@
+meta:
+  title: Củ hành bắn sương làm bạn khóc 🧅
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao cắt hành làm chảy nước mắt (vỡ ngăn, một enzyme riêng tạo khí cay mắt, lưỡi dao nén lớp hành làm sương phụt ra), vì sao cây hành làm vậy (đuổi kẻ đào bới), vì sao mắt chảy nước (mắt tự vệ rửa trôi chất lạ), biết dùng dao sắc cắt chậm và để hành lạnh, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Imai S. et al. (2002) An onion enzyme that makes the eyes water, Nature 419:685
+  url: https://www.nature.com/articles/419685a
+  accessed: '2026-12-15'
+  note: chất cay mắt của hành do một enzyme riêng chưa biết trước đó (lachrymatory-factor synthase) tạo ra, không phải phụ phẩm của alliinase; có thể tạo hành không cay mắt mà vẫn giữ vị
+- id: SRC2
+  title: Cornell Chronicle (2025) - Mist opportunity reveals how onions make cooks cry
+  url: https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry
+  accessed: '2026-12-15'
+  note: cắt hành phụt sương xa tới hai phần ba mét; lưỡi dao nén các lớp, vỡ lớp vỏ thì sương phụt ra 5–40 m/s trong khi dao đầu bếp chỉ 1 m/s; lời khuyên cắt chậm bằng dao sắc
+- id: SRC3
+  title: Wu Z. et al. (2025) Droplet Outbursts from Onion Cutting (PNAS; arXiv 2505.06016)
+  url: https://arxiv.org/abs/2505.06016
+  accessed: '2026-12-15'
+  note: dao nhanh hoặc cùn làm tăng rõ số giọt và năng lượng giọt bắn ra; xác nhận mài dao bớt cay mắt
+- id: SRC4
+  title: Scientific American - What is the chemical process that causes my eyes to tear when I peel an onion?
+  url: https://www.scientificamerican.com/article/what-is-the-chemical-proc/
+  accessed: '2026-12-15'
+  note: đầu dây thần kinh trên giác mạc phát hiện chất cay mắt, não hiểu là cảm giác rát; dây thần kinh kích tuyến lệ tiết nước mắt
+- id: SRC5
+  title: Texas A&M Vital Record - Why do onions make you cry?
+  url: https://vitalrecord.tamu.edu/asked-onions-make-cry
+  accessed: '2026-12-15'
+  note: khí bay lên từ hành bị cắt hay bị cắn giúp xua đuổi con vật; mắt phản ứng bằng nước mắt để rửa trôi
+- id: SRC6
+  title: McGill Office for Science and Society - onion tears (Joe Schwarcz)
+  url: https://www.mcgill.ca/oss/node/8947
+  accessed: '2026-12-15'
+  note: chất cay mắt rất dễ bay hơi, bay hơi theo nhiệt độ nên cắt hành để lạnh bớt cay mắt; dao rất sắc làm ít tế bào vỡ hơn
+- id: SRC7
+  title: Scientific American blog (2013) - IgNobels 2013, The Tearless Onion
+  url: https://www.scientificamerican.com/blog/scicurious-brain/ignobels-2013-the-tearless-onion/
+  accessed: '2026-12-15'
+  note: nhóm Imai nhận giải Ig Nobel Hoá học 2013; tạo được củ hành thiếu enzyme cay mắt, không làm chảy nước mắt
+scenes:
+- id: S01
+  title: Nghịch lý
+  purpose: Sự thật lạ về bạn và củ hành, điều lạ thứ hai, câu hỏi chính trước giây 8
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Cắt hành, bạn khóc. Dù chẳng buồn gì cả!
+    visual: 'Khung 0: củ hành tím to trên nền xanh đêm, giọt nước mắt rơi'
+    on_screen_text: khóc vì hành!
+    source_ids:
+    - SRC4
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Củ hành vừa bắn vào mắt bạn một màn sương. Màn sương ấy là gì?
+    visual: Nửa củ hành cắt ngang, màn sương giọt li ti phụt lên, dấu hỏi; Khỉ thắc mắc
+    on_screen_text: sương gì?
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 3.3
+- id: S02
+  title: Cơ chế
+  purpose: Họ hàng của tỏi, thêm một enzyme; lớp hành như túi nén
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Hành là họ hàng của tỏi. Cũng có mìn hai ngăn. Nhưng hành còn giấu thêm một chất thứ ba.
+    visual: Mặt cắt tế bào hành hai ngăn, thêm một chấm vàng thứ ba
+    on_screen_text: thêm chất thứ ba
+    source_ids:
+    - SRC1
+    est_duration_s: 4.4
+  - id: S02-02
+    kind: voice
+    text: Khi tế bào vỡ, chất thứ ba biến hỗn hợp thành khí cay mắt.
+    visual: Vách vỡ, ba loại chấm gặp nhau, khí cay bốc lên
+    on_screen_text: khí cay mắt!
+    source_ids:
+    - SRC1
+    sfx:
+    - click
+    est_duration_s: 3.1
+  - id: S02-03
+    kind: voice
+    text: Mỗi lớp hành như một túi bị nén. Lưỡi dao ấn xuống. Vỏ lớp rách. Sương phụt ra, nhanh hơn lưỡi dao rất nhiều lần!
+    visual: Mặt cắt lớp hành bị dao ấn cong xuống, vỡ, sương phụt lên
+    on_screen_text: nhanh hơn dao!
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 5.5
+- id: S03
+  title: Tiến hoá
+  purpose: Lựu đạn khí cay để tự vệ
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Sao củ hành lại làm vậy? Nó nằm dưới đất. Ai đào bới, cắn vào, sẽ hứng khí cay.
+    visual: Củ hành dưới đất, con chuột chũi đào tới, khí cay bốc lên, chuột chũi lùi lại
+    on_screen_text: đuổi kẻ đào bới
+    source_ids:
+    - SRC5
+    est_duration_s: 4.2
+  - id: S03-02
+    kind: voice
+    text: Củ hành là một quả lựu đạn khí cay!
+    visual: Củ hành có vòng khí cay quanh; Khỉ ngạc nhiên
+    on_screen_text: lựu đạn khí cay!
+    source_ids:
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 2.0
+- id: S04
+  title: Con người
+  purpose: Nước mắt là mắt tự vệ; hành không cay mắt
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Còn nước mắt của bạn? Mắt có những dây thần kinh canh gác. Chúng báo cho não. Não mở vòi nước mắt.
+    visual: Sơ đồ con mắt, dây thần kinh sáng lên, tuyến lệ tiết nước mắt
+    on_screen_text: mắt canh gác
+    source_ids:
+    - SRC4
+    est_duration_s: 4.9
+  - id: S04-02
+    kind: voice
+    text: Nước mắt rửa trôi chất lạ. Bạn khóc vì mắt đang tự vệ.
+    visual: Dòng nước mắt cuốn trôi các giọt khí cay
+    on_screen_text: mắt tự vệ
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 2.9
+  - id: S04-03
+    kind: voice
+    text: Các nhà khoa học còn tạo ra củ hành không làm chảy nước mắt. Họ được một giải thưởng vui nhộn!
+    visual: Củ hành mỉm cười không có khí cay, cúp giải thưởng nhỏ; Khỉ vui
+    on_screen_text: hành không cay mắt!
+    source_ids:
+    - SRC1
+    - SRC7
+    sfx:
+    - pop
+    est_duration_s: 4.6
+- id: S05
+  title: Mẹo khép vòng
+  purpose: Dao sắc cắt chậm, hành lạnh; câu cuối vòng về câu móc
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Mẹo nhỏ. Dùng dao thật sắc. Cắt chậm thôi. Sương sẽ bắn ít hơn.
+    visual: Dao sắc cắt chậm, rất ít giọt sương
+    on_screen_text: dao sắc, cắt chậm
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.1
+  - id: S05-02
+    kind: voice
+    text: Để hành vào tủ lạnh trước khi cắt. Khí cay khó bay lên hơn.
+    visual: Tủ lạnh mở, củ hành bên trong phủ tuyết nhẹ
+    on_screen_text: để hành lạnh
+    source_ids:
+    - SRC6
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S05-03
+    kind: voice
+    text: Bạn không khóc vì buồn. Mắt bạn chỉ đang tự vệ.
+    visual: Củ hành nằm yên trên nền xanh đêm, giọt nước mắt khô dần
+    on_screen_text: không phải vì buồn
+    est_duration_s: 2.5
+  - id: S05-04
+    kind: silent
+    est_duration_s: 1.0
+    visual: Củ hành nằm yên, không chữ
+  - id: S05-05
+    kind: voice
+    text: Hành tấn công mắt. Tập sau, có loại quả tấn công thẳng vào thịt.
+    visual: 'Teaser: quả dứa vàng có vương miện lá xanh'
+    on_screen_text: tấn công vào thịt
+    est_duration_s: 3.1
+  - id: S05-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI
+    est_duration_s: 2.5
