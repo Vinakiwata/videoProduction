@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png (19 hình, hai nền) đối chiếu mô tả storyboard: tỏi theo bản duyệt 15/12 (củ, tép, mặt cắt hai ngăn); sóng mùi; bệnh nhân giản lược với ống thông và hơi thở; củ tỏi dấu hỏi; mặt cắt nguyên và vỡ vách; sâu trong đất và bỏ chạy; cơ thể có mạch máu; phổi thở ra; bàn chải gạch chéo + đồng hồ; thớt tỏi đập + đồng hồ; táo cắn dở; tép yên; hành; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; tỏi dùng chung tep_toi()/cu_toi(), sâu sau(), đồng hồ dong_ho(), sóng song(); cảnh chỉ scene_palette, sơ đồ ≤ 4 màu nhận diện; animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: cảnh (waves, clove, bed, tube, breath, bulb, q, worm, burst, brush, x, clock, board, apple, glow, onion, tear) và sơ đồ (shell, wall, dots, waves; body, stomach, vessel, dot; lungs, breath). Mỗi khung có bob/pulse/twinkle/rotate/dashflow.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/toi/c1.png, c2.png, comp.png): vật chính trong vùng an toàn, Khỉ không che vật chính, chữ có tấm nền, cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính trừ rotate/dashflow.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py + toi.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

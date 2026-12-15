@@ -1,0 +1,196 @@
+meta:
+  title: Tép tỏi nguyên không có mùi 🧄
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao tép tỏi nguyên không có mùi mà đập ra lại nồng (hai chất ở hai ngăn, vỡ vách mới gặp nhau tạo allicin), vì sao cây tỏi làm vậy (chất tự vệ khi bị cắn phá), vì sao hơi thở có mùi tỏi cả ngày (một chất vào máu rồi thoát ra từ phổi), biết đập tỏi chờ rồi mới nấu và ăn táo sống để bớt mùi, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Borlinghaus J. et al. (2021) Allicin, the Odor of Freshly Crushed Garlic, Molecules 26(6):1505
+  url: https://pubmed.ncbi.nlm.nih.gov/33801955/
+  accessed: '2026-12-15'
+  note: allicin là chất tự vệ sinh ra khi mô tỏi bị phá (mầm bệnh, sâu bọ); allicin là mùi của tỏi vừa đập
+- id: SRC2
+  title: US Patent 7179632 - Process for the production of allicin (dẫn Stoll & Seebeck 1949)
+  url: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7179632
+  accessed: '2026-12-15'
+  note: củ tỏi nguyên gần như không mùi; tép nguyên không có allicin mà có alliin không mùi; alliin và alliinase ở hai ngăn khác nhau, cắt hay đập làm vỡ ngăn cho chúng gặp nhau
+- id: SRC3
+  title: Purdue University - Research in the 1990s, The Chemistry of Garlic
+  url: https://chemed.chem.purdue.edu/genchem/topicreview/bp/2organic/garlic.html
+  accessed: '2026-12-15'
+  note: alliin trong tế bào chất, alliinase trong không bào; tế bào vỡ thì enzyme thoát ra biến alliin thành allicin
+- id: SRC4
+  title: Popular Science - Why is it so hard to get rid of garlic breath?
+  url: https://www.popsci.com/why-is-it-so-hard-to-get-rid-garlic-breath/
+  accessed: '2026-12-15'
+  note: năm 1936 bác sĩ ghi nhận bệnh nhân ăn súp tỏi qua ống thông vẫn có hơi thở mùi tỏi vài giờ sau; 24 giờ sau vẫn ngửi thấy (Barringer, Ohio State); chất vào máu rồi bay hơi qua phổi
+- id: SRC5
+  title: Mirondo R. & Barringer S. (2016) Deodorization of Garlic Breath by Foods, J Food Sci 81(10):C2425
+  url: https://pubmed.ncbi.nlm.nih.gov/27649517/
+  accessed: '2026-12-15'
+  note: táo sống, xà lách sống, lá bạc hà ăn ngay sau tỏi làm giảm rõ các chất gây mùi trong hơi thở
+- id: SRC6
+  title: American Chemical Society / ScienceDaily (2007) - Recipe for healthy garlic, crush before cooking
+  url: https://www.sciencedaily.com/releases/2007/02/070220034516.htm
+  accessed: '2026-12-15'
+  note: đập tỏi trước khi nấu cho enzyme kịp làm việc trước khi nhiệt phá enzyme; tỏi nguyên nấu mất nhiều nhất
+- id: SRC7
+  title: Wikipedia - Garlic breath
+  url: https://en.wikipedia.org/wiki/Garlic_breath
+  accessed: '2026-12-15'
+  note: allyl methyl sulfide không phân giải nhanh, vào máu tới phổi, thận, da; nước súc miệng ít tác dụng vì mùi ra từ máu
+scenes:
+- id: S01
+  title: Nghịch lý
+  purpose: Sự thật lạ về tép tỏi, điều lạ thứ hai, câu hỏi chính trước giây 8
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Tép tỏi nguyên vẹn gần như không có mùi. Đập một cái. Cả bếp nồng nặc!
+    visual: 'Khung 0: tép tỏi trắng to trên nền xanh đêm; cú đập, sóng mùi bùng ra'
+    on_screen_text: tỏi nguyên không mùi!
+    source_ids:
+    - SRC2
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.5
+  - id: S01-02
+    kind: voice
+    text: Lạ hơn nữa. Có người ăn tỏi qua ống, thẳng vào dạ dày. Vậy mà hơi thở vẫn sặc mùi tỏi.
+    visual: Bệnh nhân nằm, ống thông dẫn thẳng xuống bụng; hơi thở tỏi bay ra từ miệng
+    on_screen_text: không qua miệng!
+    source_ids:
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 4.6
+  - id: S01-03
+    kind: voice
+    text: Vậy rốt cuộc, mùi tỏi từ đâu mà ra?
+    visual: Củ tỏi với dấu hỏi; Khỉ thắc mắc
+    on_screen_text: mùi từ đâu?
+    est_duration_s: 2.0
+- id: S02
+  title: Cơ chế
+  purpose: Mìn hai ngăn
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Mỗi tép tỏi giống một quả mìn hai ngăn. Ngăn này chứa một chất không mùi. Ngăn kia chứa chất kích nổ.
+    visual: Mặt cắt tép tỏi, vách ngăn giữa; chấm xám bên trái, chấm cam bên phải
+    on_screen_text: mìn hai ngăn
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.9
+  - id: S02-02
+    kind: voice
+    text: Khi bạn cắt hay đập, vách ngăn vỡ. Hai chất gặp nhau. Chỉ vài giây, mùi tỏi bùng lên!
+    visual: Vách vỡ, chấm xám và cam trộn lẫn, sóng mùi tỏa ra
+    on_screen_text: vỡ vách, bùng mùi!
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - click
+    est_duration_s: 4.2
+- id: S03
+  title: Tiến hoá
+  purpose: Mìn để tự vệ
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng sao cây tỏi lại gài mìn? Vì đây là vũ khí tự vệ.
+    visual: Con sâu bò tới tép tỏi trong đất
+    on_screen_text: vũ khí tự vệ
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S03-02
+    kind: voice
+    text: Sâu bọ hay nấm mốc cắn vào. Mìn nổ ngay. Kẻ cắn đầu tiên lãnh đủ!
+    visual: Sâu cắn, chất cay bùng ra, sâu bỏ chạy; Khỉ ngạc nhiên
+    on_screen_text: cắn là nổ!
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 3.5
+- id: S04
+  title: Con người
+  purpose: Mùi đi theo máu ra phổi — lời giải chuyện ống thông
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Còn khi ta ăn tỏi? Có một chất mùi rất nhỏ. Nó lọt vào máu.
+    visual: Sơ đồ cơ thể, chấm cam đi từ bụng vào mạch máu
+    on_screen_text: vào máu
+    source_ids:
+    - SRC7
+    - SRC4
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: Máu chở nó lên phổi. Rồi mỗi hơi thở ra lại mang mùi tỏi.
+    visual: Chấm cam theo mạch máu lên phổi, hơi thở bay ra
+    on_screen_text: thở ra từ phổi
+    source_ids:
+    - SRC7
+    - SRC4
+    est_duration_s: 3.1
+  - id: S04-03
+    kind: voice
+    text: Vì thế người ăn qua ống vẫn thở ra mùi tỏi. Đánh răng cũng không hết. Cả ngày sau vẫn còn!
+    visual: Bàn chải đánh răng gạch chéo, đồng hồ quay tròn; Khỉ ngạc nhiên đổi thành vui
+    on_screen_text: cả ngày sau!
+    source_ids:
+    - SRC4
+    - SRC7
+    sfx:
+    - pop
+    est_duration_s: 4.6
+- id: S05
+  title: Mẹo khép vòng
+  purpose: Đập rồi chờ; ăn táo khử mùi; câu cuối vòng về câu móc
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Mẹo nhỏ. Đập tỏi xong, chờ chừng mười phút rồi mới nấu. Mìn kịp nổ, món ăn đậm vị hơn.
+    visual: Tỏi đập dập trên thớt, đồng hồ mười phút
+    on_screen_text: đập rồi chờ
+    source_ids:
+    - SRC6
+    est_duration_s: 4.4
+  - id: S05-02
+    kind: voice
+    text: Ăn tỏi xong, nhai vài miếng táo sống. Mùi tỏi trong hơi thở giảm hẳn.
+    visual: Quả táo đỏ cắn dở, sóng mùi tỏi tan dần
+    on_screen_text: nhai táo sống!
+    source_ids:
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S05-03
+    kind: voice
+    text: Tỏi chỉ nổ khi bị tấn công. Và mùi của nó theo bạn tới tận phổi.
+    visual: Tép tỏi nguyên nằm yên trên nền xanh đêm
+    on_screen_text: nổ khi bị tấn công
+    est_duration_s: 3.5
+  - id: S05-04
+    kind: silent
+    est_duration_s: 1.0
+    visual: Tép tỏi nằm yên, không chữ
+  - id: S05-05
+    kind: voice
+    text: Tỏi nổ trong miệng. Tập sau, họ hàng của nó nổ ngay vào mắt bạn.
+    visual: 'Teaser: củ hành tím, giọt nước mắt'
+    on_screen_text: nổ vào mắt
+    est_duration_s: 3.3
+  - id: S05-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI
+    est_duration_s: 2.5
