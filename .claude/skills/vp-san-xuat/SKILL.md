@@ -17,6 +17,13 @@ Trả lời tiếng Việt, ngắn gọn.
 3. **Nhánh git `video/<slug>`** tách từ nhánh mới nhất. Chạy `python3 -m pytest -q` phải xanh trước khi bắt đầu.
 4. **Lập danh sách việc** 12 công đoạn + xuất sản phẩm. Đánh dấu xong từng mục khi cổng ĐẠT.
 
+## 0b. Loạt (từ 15/12/2026)
+- Kênh có **hai loạt riêng biệt** ghi ở `channels/khi-kham-pha/loat_san_xuat.yaml`: "Động vật kỳ lạ" và "Vị giác kỳ lạ".
+- Chủ dự án gọi tên loạt nào thì làm **tập kế tiếp của đúng loạt đó** (tập `ke_hoach` đầu tiên); không trộn chủ đề. Không gọi tên thì hỏi một câu: làm loạt nào.
+- Trong một loạt các tập phải **liên kết**: câu giới thiệu tập sau lấy từ `cau_noi` — là câu hỏi tập này để lại, dẫn sang tập kế tiếp. Nhãn khung 0 = `<nhan> #<so>`.
+- Vị giác kỳ lạ: mỗi tập đi 4 tầng nối nhân quả (nghịch lý → cơ chế → tiến hoá → con người) rồi mẹo làm theo khép vòng về câu móc; mỗi tầng trả lời câu hỏi tầng trước để lại.
+- Bắt đầu tập: đổi `trang_thai` thành `dang_lam`; xuất xong đổi thành `da_lam`.
+
 ## 1. Mười hai công đoạn
 
 | # | Công đoạn | Skill | Lệnh chính | Điểm dừng chờ chủ dự án |
