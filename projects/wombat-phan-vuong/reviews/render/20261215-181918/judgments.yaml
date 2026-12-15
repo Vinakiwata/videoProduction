@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 11 khung từ MP4 ở 0,5 / 8 / 12 / 19 / 25 / 30 / 36 / 42 / 45,5 / 47 / 50 s (/tmp/wb_rnd.png) và so với contact.png của 07: khớp từng khung — khung 0 wombat + khối vuông + ''phân khối vuông!'' + nhãn loạt; ống vs khối + Khỉ thắc mắc; lỗ vuông bị gạch; đoạn ruột cuối; bóng trong ruột + Khỉ ngạc nhiên; túi đất nặn có que kem; mặt cắt ruột; wombat bên đá + Khỉ vui; khoảng ngắt 45,5 s không chữ; cá heo; màn kết logo + nút. Chữ hai dòng ngắt đúng. render lint SẠCH (1544 khung = timeline, PSNR độ sáng ≥ 40 dB, đúng bản 07 hiện tại).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'freezedetect n=0,002 d=3 trên cả video: không đoạn đứng hình nào ≥ 3 s. H.264 CRF 18 yuv420p BT.709, 1080×1920 30 fps, dựng 165 s; không vỡ khối ở cảnh khối bay và mặt cắt xoay.'
+  fix: ''

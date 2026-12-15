@@ -142,6 +142,8 @@ Mỗi công đoạn:
 
 - **10/12/2026 20:09 — thử Short ngắn ~60 giây** (chủ dự án): số liệu YouTube cho thấy 65% người lướt qua ngay (video thìa) và người xem trung bình chỉ xem ~21 giây của video 100 giây. Ngắn nhưng không nông: chỉ đào sâu MỘT câu hỏi, mỗi ý có hình bằng chứng, nguồn gốc vẫn đầy đủ; bằng chứng hình ở giây 2; câu hỏi móc mỗi ~15 giây. Mục tiêu đo: ở lại xem ≥ 55%, xem trung bình ≥ 70% độ dài.
 
+- **Khung 0 theo số liệu 28 ngày (15/12/2026):** (1) vật lạ to, màu tương phản mạnh (nâu/cam/vàng) trên nền tối hoặc đậm (rừng xanh đậm, xanh #0B3D91), chữ ≤ 5 từ cỡ 80 px; (2) câu móc được xưng "bạn" kèm sự thật con vật ("Phân của bạn hình gì? Con vật này…") — các video có "bạn" đứng đầu bảng ở lại xem; (3) không mở bằng yêu cầu người xem làm gì ("Nhìn…", "Thử…") — nhóm này thấp nhất.
+
 ## 3b. Cảm giác kênh: tò mò ngay → vỡ oà cuối (chủ dự án chốt 11/12/2026)
 Số liệu "Buổi sáng bạn cao hơn" (43 s): ở lại xem 52,8%, giữ 100% tới giây 3 rồi rơi còn ~62% ở giây 8, sau đó giảm đều. **Không rút ngắn thời lượng** để chữa: giữ độ dài, sửa cách kể.
 - **Giây 0–3:** câu móc lạ + bằng chứng hình (giữ luật cũ).
