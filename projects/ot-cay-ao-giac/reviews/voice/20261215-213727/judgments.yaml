@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án nghe ở bản cuối (dặn 29/11). Kiểm bằng số đo: 31 câu trong 18 đoạn, mỗi câu 4 lượt tạo trên Mac (vieneu-mac), nhập đủ 124 file. Đếm đỉnh âm tiết so với kịch bản: 18/18 đoạn 0,83–1,00, không sót chữ.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'Tên riêng khai phát âm: Nobel ''Nô ben'', Rozin ''Rô din'' (pronunciation_applied). Số viết bằng chữ (hai nghìn hai mươi mốt, hơn hai tỷ). Không đọc thuật ngữ capsaicin/TRPV1.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 18 đoạn. Đỉnh cao nhất −1,5 dBFS, không méo. 10 ms đầu thấp hơn mức đoạn ≥ 27,4 dB. 10 ms cuối: 11 đoạn ≥ 30 dB; S01-01, S02-02, S03-01, S04-02, S04-03, S05-01, S05-06 thấp hơn 22–30 dB — dư âm nhỏ sau khi lời tắt (như tập trước), không cắt chữ; bản mix có fade và nhịp thở che phần này. Lặng giữa câu tối đa 0,36 s.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset Xuân Vĩnh +2,5 nửa cung cho mọi đoạn. Cao độ 119,9–132,2 Hz, độ lệch 1,69 nửa cung. Tốc độ 4,07–5,18 âm tiết/giây, trung vị 4,62 — đúng nhịp chậm chủ dự án chốt (lượt đọc lần này nhanh hơn nên dùng tempo 1.02 thay 1.07; ở 1.07 trung vị 4,85, nhanh quá). Chọn lượt có biên độ cao độ lớn nhất (--lively 1.0) để giọng lên xuống.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: ngừng sau câu chấm/hỏi ở mọi đoạn nhiều câu (S01-01, S02-02, S03-01, S03-02, S03-03, S03-04, S04-01, S05-01, S05-02, S05-03, S05-05). Câu hỏi ''Vậy cái gì đang đánh lừa não bạn?'', ''sao cây ớt lại làm ra chất ấy?'', ''sao con người lại mê?'' có nghỉ hỏi 0,4 s.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'
