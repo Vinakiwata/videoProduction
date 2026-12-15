@@ -1,0 +1,198 @@
+meta:
+  title: Có con chim bay 13.560 km không hề đáp xuống 🐦
+  language: vi
+  target_duration_s: 70
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 70 giây, người xem giải thích lại được vì sao chim choắt mỏ thẳng đuôi vằn bay 11 ngày qua Thái Bình Dương không ăn không nghỉ (ăn tích mỡ tới hơn một nửa cơ thể, tự thu nhỏ dạ dày, gan, ruột để nhẹ đi, rồi đốt mỡ trong lúc bay) và theo dõi kênh
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Guinness World Records - Longest non-stop migration by a bird
+  url: https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird
+  accessed: '2026-12-15'
+  note: 234684, 13.560 km Alaska → Tasmania, 5 tháng tuổi, 13/10/2022, 11 ngày 1 giờ; ăn 2 tháng ở Alaska, chim trống có thể to gấp đôi; thu nhỏ nội tạng nhường chỗ cho mỡ, có thể đốt hơn nửa trọng lượng
+- id: SRC2
+  title: 'Te Ara – Encyclopedia of New Zealand: Bar-tailed godwits migration route'
+  url: https://teara.govt.nz/en/map/9184/bar-tailed-godwits-migration-route
+  accessed: '2026-12-15'
+  note: khác chim biển, chúng không thể nghỉ trên mặt nước hay kiếm ăn trên biển
+- id: SRC3
+  title: IFLScience (2025) - Godwits shrink their organs for an 11,000-km flight (dẫn nghiên cứu The Auk 1998)
+  url: https://www.iflscience.com/these-birds-self-cannibalize-their-own-organs-to-complete-their-non-stop-11000-kilometer-migration-81236
+  accessed: '2026-12-15'
+  note: chim chết do va vào mái vòm radar ở bán đảo Alaska ngay sau khi cất cánh; mề, gan, thận, ruột teo; cơ ngực và tim giữ khoẻ; mỡ tới 55% khối lượng; nội tạng mọc lại sau khi tới nơi
+- id: SRC4
+  title: Đại học Groningen (2022) - Pacific Ocean as the extreme theater of bird migration
+  url: https://www.rug.nl/research/gelifes/_news/2022/20220208-bird-migration?lang=en
+  accessed: '2026-12-15'
+  note: khi rời Alaska trung bình 485 g, tới New Zealand chỉ còn 215 g
+- id: SRC5
+  title: The Jena Times (2023) dẫn Eric Woehler, BirdLife Tasmania
+  url: https://thejenatimes.net/2023/02/07/this-just-in
+  accessed: '2026-12-15'
+  note: chim choắt không có màng chân; rơi xuống biển là chết
+scenes:
+- id: S01
+  title: Móc
+  purpose: Hai điều lạ liên tiếp và câu hỏi chính trước giây 8
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Có con chim bay hơn mười ba nghìn ki lô mét mà không hề đáp xuống.
+    visual: 'Khung 0: chim bay to giữa khung trên biển; đường bay nét đứt vẽ ra ngay từ Alaska vắt ngang Thái Bình Dương'
+    on_screen_text: 13.560 km không đáp!
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.5
+  - id: S01-02
+    kind: voice
+    text: Và chú chim choắt ấy mới chỉ năm tháng tuổi!
+    visual: Chú chim non đứng trên bãi bùn Alaska, số 5 tháng bật lên
+    on_screen_text: mới 5 tháng tuổi!
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 2.2
+  - id: S01-03
+    kind: voice
+    text: Mười một ngày không ăn, không uống, không nghỉ. Vậy nó lấy sức từ đâu?
+    visual: Lịch 11 ngày lật nhanh cạnh chim đang bay; Khỉ thắc mắc
+    on_screen_text: lấy sức từ đâu?
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+- id: S02
+  title: Loại giả thuyết
+  purpose: Loại hai cách giải thích sai
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Ăn dọc đường ư? Bên dưới nó chỉ toàn là biển, không một hòn đảo nào để kiếm ăn.
+    visual: Chim nhỏ giữa biển mênh mông, không đảo; dấu gạch chéo lên giả thuyết
+    on_screen_text: ăn dọc đường? không!
+    source_ids:
+    - SRC2
+    est_duration_s: 4.2
+  - id: S02-02
+    kind: voice
+    text: Đậu xuống mặt nước nghỉ ư? Nó không phải chim biển. Chân không có màng, rơi xuống nước là không cất cánh lại được.
+    visual: Cận chân dài không màng của chim; giọt nước và dấu gạch chéo
+    on_screen_text: đậu trên biển? không!
+    source_ids:
+    - SRC2
+    - SRC5
+    sfx:
+    - click
+    est_duration_s: 5.3
+- id: S03
+  title: Manh mối
+  purpose: Hai manh mối dẫn tới lời giải
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Manh mối đầu tiên: trước chuyến bay, nó ăn liền hai tháng ở Alaska. Có con béo lên gần gấp đôi.'
+    visual: Chim gầy rồi phồng to dần trên bãi bùn có giun và ốc
+    on_screen_text: ăn liền hai tháng
+    source_ids:
+    - SRC1
+    est_duration_s: 4.6
+  - id: S03-02
+    kind: voice
+    text: 'Manh mối thứ hai: năm một nghìn chín trăm chín mươi tám, vài con chim va vào một trạm ra đa ngay sau khi cất cánh.'
+    visual: Mái vòm trạm ra đa trên bờ biển Alaska, đàn chim bay ngang
+    on_screen_text: một trạm ra đa
+    source_ids:
+    - SRC3
+    est_duration_s: 5.7
+  - id: S03-03
+    kind: voice
+    text: Các nhà khoa học xem bên trong cơ thể chúng, và thấy một điều chưa từng gặp.
+    visual: Kính lúp soi vào bóng chim, dấu chấm hỏi; Khỉ ngạc nhiên
+    on_screen_text: điều chưa từng gặp
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.8
+- id: S04
+  title: Lời giải
+  purpose: 'Cơ chế từng bước: mỡ, nội tạng teo, giữ tim và cơ ngực, đốt mỡ'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Mỡ chiếm tới hơn một nửa cơ thể, nhiều hiếm thấy ở loài chim.
+    visual: 'Mặt cắt cơ thể chim: phần mỡ vàng phủ hơn nửa'
+    on_screen_text: mỡ hơn nửa cơ thể
+    source_ids:
+    - SRC3
+    est_duration_s: 3.1
+  - id: S04-02
+    kind: voice
+    text: Còn mề, gan, thận và ruột thì tự teo nhỏ lại, nhường chỗ cho mỡ và giúp cơ thể nhẹ hơn.
+    visual: Các cơ quan tiêu hoá co nhỏ lại, mỡ lấn vào chỗ trống
+    on_screen_text: dạ dày tự teo lại
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.6
+  - id: S04-03
+    kind: voice
+    text: Chỉ tim và cơ ngực, thứ cần để vỗ cánh, là vẫn được giữ khoẻ.
+    visual: Tim và cơ ngực sáng lên giữa mặt cắt
+    on_screen_text: giữ tim và cơ ngực
+    source_ids:
+    - SRC3
+    est_duration_s: 3.3
+  - id: S04-04
+    kind: voice
+    text: Suốt mười một ngày, nó đốt dần lớp mỡ ấy như đốt xăng.
+    visual: Thanh mỡ vàng vơi dần theo đường bay trên bản đồ
+    on_screen_text: đốt mỡ như xăng
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S04-05
+    kind: voice
+    text: Trung bình, chim choắt cất cánh nặng chừng bốn trăm tám mươi lăm gam. Khi tới nơi, chỉ còn khoảng hai trăm mười lăm gam.
+    visual: 'Cân: 485 g lúc đi, 215 g lúc đến'
+    on_screen_text: 485 g, còn 215 g
+    source_ids:
+    - SRC4
+    est_duration_s: 5.5
+- id: S05
+  title: Chốt
+  purpose: Quay lại câu móc; teaser; CTA
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Tới nơi, các cơ quan ấy lại mọc lại, để chim ăn và sống tiếp như bình thường.
+    visual: Chim đứng trên bãi bùn Tasmania ăn giun
+    on_screen_text: nội tạng mọc lại
+    source_ids:
+    - SRC3
+    est_duration_s: 4.0
+  - id: S05-02
+    kind: voice
+    text: Một chú chim năm tháng tuổi, tự biến mình thành cỗ máy bay, vượt cả Thái Bình Dương.
+    visual: Chim bay qua biển lúc bình minh, đường bay hoàn tất; Khỉ vui
+    on_screen_text: cỗ máy bay 5 tháng tuổi
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: bướu lạc đà không chứa một giọt nước nào.'
+    visual: 'Teaser: lạc đà một bướu trên đồi cát, dấu hỏi trên bướu'
+    on_screen_text: 'tập sau: bướu lạc đà'
+    source_ids: []
+    est_duration_s: 2.5
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ, nút đăng ký'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    est_duration_s: 2.5

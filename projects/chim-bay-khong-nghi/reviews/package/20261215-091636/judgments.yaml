@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 trùng khung 0 của master (PKG-A05): chim choắt bay to, đường bay nét đứt, chữ móc ''13.560 km không đáp!'' 80 px, nhãn loạt ''#8''. Thu về 108×192 (/tmp/cb/th.png): chữ vàng trên tấm nền xanh đậm đọc được, dáng chim và đường bay rõ.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Có con chim bay 13.560 km không hề đáp xuống 🐦' (46 ký tự ≤ 70), khẳng định lạ có con số, trùng câu móc; video chứng minh bằng kỷ lục Guinness và nghiên cứu 1998.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem: câu móc; tóm tắt đúng thứ tự video: 5 tháng tuổi → 11 ngày không ăn → không kiếm ăn được, không đậu trên nước → ăn 2 tháng → trạm ra đa 1998 → mỡ hơn nửa, nội tạng teo, giữ tim và cơ ngực → đốt mỡ 485 → 215 g (trung bình) → mọc lại → teaser lạc đà → lời kêu gọi giống video. 5 nguồn rút gọn không trùng tên. TikTok/Reels 1 câu móc; hashtag ≤ 5.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: chủ dự án bỏ nhãn trong video và chữ đăng từ 08/12/2026, tự gắn nhãn AI bằng công cụ của nền tảng khi tải lên. Không tự tải lên nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về chim di cư; không thương hiệu hay nhà tài trợ. metadata paid_promotion: false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'metadata made_for_kids: false theo brief. UPLOAD.md hướng dẫn chọn ''Không, nội dung này không dành cho trẻ em''. Chim chết vì trạm ra đa chỉ nhắc bằng lời, không có hình xác chim.'
+  fix: ''

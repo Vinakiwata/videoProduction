@@ -1,0 +1,462 @@
+assets:
+- id: A-CB-BAY
+  file: assets/A-CB-BAY.svg
+  kind: scene
+  description: 'Trời và biển rộng: chim choắt bay to giữa khung vỗ cánh, đường bay nét đứt trắng chạy từ góc dưới trái lên, mây trôi, sóng lấp lánh'
+  layers:
+  - clouds
+  - waves
+  - path
+  - bird_up
+  - bird_down
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - &id001
+    layer: bird_up
+    recipe: pulse_opacity
+    lo: 0
+    hi: 1
+    period_s: 0.5
+  - &id002
+    layer: bird_down
+    recipe: pulse_opacity
+    lo: 1
+    hi: 0
+    period_s: 0.5
+  - layer: bird_up
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+  - layer: bird_down
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+  - layer: path
+    recipe: dashflow
+    speed: 90
+  - layer: clouds
+    recipe: bob
+    amp: 20
+    ax: 6
+    period_s: 3.0
+  - layer: waves
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+- id: A-CB-BUN
+  file: assets/A-CB-BUN.svg
+  kind: scene
+  description: 'Bãi bùn Alaska ven biển, đồi cỏ phía sau: chim choắt non đứng nghiêng quay phải'
+  layers:
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-CB-LICH
+  file: assets/A-CB-LICH.svg
+  kind: scene
+  description: Tờ lịch trắng 11 ô trên trời, chim bay vỗ cánh phía dưới trên biển
+  layers:
+  - clouds
+  - cal
+  - bird_up
+  - bird_down
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - *id001
+  - *id002
+  - layer: bird_up
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: bird_down
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: cal
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+  - layer: clouds
+    recipe: bob
+    amp: 16
+    ax: 6
+    period_s: 3.0
+- id: A-CB-BIEN
+  file: assets/A-CB-BIEN.svg
+  kind: scene
+  description: Biển mênh mông không một hòn đảo, chim bay rất nhỏ phía trên
+  layers:
+  - waves
+  - bird_up
+  - bird_down
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - *id001
+  - *id002
+  - layer: bird_up
+    recipe: bob
+    amp: 50
+    ax: 60
+    period_s: 2.4
+  - layer: bird_down
+    recipe: bob
+    amp: 50
+    ax: 60
+    period_s: 2.4
+  - layer: waves
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.9
+  - layer: waves
+    recipe: bob
+    amp: 18
+    ax: 30
+    period_s: 1.8
+- id: A-CB-CHAN
+  file: assets/A-CB-CHAN.svg
+  kind: scene
+  description: Cận đôi chân dài xám không có màng chạm mặt nước, gợn sóng toả ra
+  layers:
+  - ripple
+  - legs
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ripple
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.8
+  - layer: ripple
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: legs
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-CB-AN
+  file: assets/A-CB-AN.svg
+  kind: scene
+  description: Bãi bùn có giun cam ngoe nguẩy, chim choắt mổ ăn
+  layers:
+  - worms
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: worms
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 0.6
+- id: A-CB-RADA
+  file: assets/A-CB-RADA.svg
+  kind: scene
+  description: Bờ biển Alaska có mái vòm trạm ra đa trắng, đàn chim bay ngang trời
+  layers:
+  - dome
+  - flock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flock
+    recipe: bob
+    amp: 24
+    ax: 6
+    period_s: 1.6
+  - layer: dome
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+- id: A-CB-SOI
+  file: assets/A-CB-SOI.svg
+  kind: scene
+  description: 'Bàn nghiên cứu: đèn bàn cam chiếu sáng, kính lúp soi bóng chim xám, sổ ghi chép'
+  layers:
+  - light
+  - lamp
+  - note
+  - sil
+  - glass
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glass
+    recipe: bob
+    amp: 22
+    ax: 6
+    period_s: 1.6
+  - layer: light
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.4
+- id: A-CB-TIM
+  file: assets/A-CB-TIM.svg
+  kind: scene
+  description: Chim bay vỗ cánh trên biển, ngực có chấm cam sáng đập như nhịp tim
+  layers:
+  - clouds
+  - waves
+  - bird_up
+  - bird_down
+  - glow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - *id001
+  - *id002
+  - layer: bird_up
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: bird_down
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+  - layer: glow
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+  - layer: waves
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.2
+- id: A-LAC-DA
+  file: assets/A-LAC-DA.svg
+  kind: scene
+  description: 'Teaser: lạc đà một bướu nâu trên đồi cát, mặt trời cam'
+  layers:
+  - sun
+  - camel
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: camel
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 1.6
+  - layer: sun
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.4
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: diagram
+  description: 'Sơ đồ: dáng chim trắng, nửa dưới thân tô vàng là mỡ, vạch nét đứt cam đánh dấu một nửa'
+  layers:
+  - body
+  - fat
+  - line
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fat
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.2
+  - layer: line
+    recipe: dashflow
+    speed: 60
+  - layer: body
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 2.0
+- id: A-NOI-TANG
+  file: assets/A-NOI-TANG.svg
+  kind: diagram
+  description: 'Sơ đồ: mề, gan, ruột cỡ cũ mờ phía sau, cỡ mới nhỏ hơn nửa ở trước, bốn mũi tên trắng chỉ vào trong'
+  layers:
+  - before
+  - after
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: after
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.0
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.7
+  - layer: before
+    recipe: twinkle
+    lo: 0.2
+    hi: 0.6
+    period_s: 1.4
+- id: A-BAN-DO
+  file: assets/A-BAN-DO.svg
+  kind: diagram
+  description: 'Sơ đồ bản đồ: bờ đất xanh hai đầu, đường bay nét đứt chạy, chấm cam di chuyển; thanh nhiên liệu vàng phía trên'
+  layers:
+  - land
+  - route
+  - fuel
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: route
+    recipe: dashflow
+    speed: 80
+  - layer: dot
+    recipe: bob
+    amp: 24
+    ax: 24
+    period_s: 1.6
+  - layer: fuel
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+- id: A-CAN
+  file: assets/A-CAN.svg
+  kind: diagram
+  description: 'Sơ đồ cân đĩa: quả nặng to bên trái (485 g), quả nhỏ bên phải (215 g)'
+  layers:
+  - scale
+  - pans
+  - big
+  - small
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pans
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+  - layer: big
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+  - layer: small
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.4
+  - layer: small
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.8
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — lấy sức từ đâu?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — điều chưa từng gặp
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — chú chim 5 tháng tuổi vượt Thái Bình Dương
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

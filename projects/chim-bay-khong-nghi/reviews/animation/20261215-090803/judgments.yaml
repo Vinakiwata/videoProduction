@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 19 asset (17 khung). assets.yaml đủ 19 mục (animation sync): 15 SVG vẽ bằng _src/canh.py, chim.py và ve_hinh.py (10 cảnh, 4 sơ đồ, nút THEO DÕI) + 4 PNG linh vật chép nguyên từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png và ghép thử 17 khung bằng hình thật theo box storyboard (/tmp/cb/c1–c2.png). Chim theo bản chủ dự án duyệt 15/12. Sửa khi tự soát: nội tạng quá nhỏ (phóng gấp đôi), mũi tên chữ X (đổi mũi tên chỉ vào), vạch mỡ đặt giữa thân, bỏ chữ ''?'' vẽ trong SVG lạc đà, biểu cảm Khỉ ''vui'' đổi sang ''vui-mung'' có trong bộ nhận diện.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lượt vào không ghi ease được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Chuyển động chính mềm: chim vỗ cánh bằng hai lớp cánh đổi pha 0,5 s + nhấp nhô 12–30 px; đường bay và tuyến trên bản đồ chạy; mây trôi; sóng, gợn nước nhấp nháy; giun ngoe nguẩy; đàn chim bay ngang; kính lúp lướt; ngực đập 0,7 s; mỡ, nội tạng, đĩa cân nhấp nhô; mặt trời nhấp nháy. Cảnh biển trống: chim bay lượn 50 px dọc, 60 px ngang, sóng trôi 18–30 px (sửa sau khi QC đo 4,2 s ít đổi ở 10,1 s).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn; không bộ lọc nhoè. Hình lặp dùng chung hàm: godwit_stand()/godwit_fly() cho mọi con chim (kể cả bóng xám và đàn chim), sky_sea()/clouds()/waves() cho mọi cảnh trời biển, bun() cho bãi bùn.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 15 SVG vector thuần (ANI-A02 đạt). Cảnh vẽ trên 540×960 rồi phóng lên 1080×1920, không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px); ô linh vật lớn nhất 22% bề rộng khung.
+  fix: ''

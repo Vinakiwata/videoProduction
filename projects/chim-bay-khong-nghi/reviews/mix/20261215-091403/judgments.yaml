@@ -1,0 +1,20 @@
+MIX-C01:
+  verdict: pass
+  evidence: 'Giọng đặt đúng mẫu theo timeline: lời đầu 0,07 s, lời cuối 72,66 s, đuôi im tới 73,77 s. Video -c:v copy dài bằng tiếng (lint SẠCH).'
+  fix: ''
+MIX-C02:
+  verdict: pass
+  evidence: Không dùng nhạc nền (quyết định của chủ dự án). 7 SFX ngắn. Bản mix −13,92 LUFS; đỉnh thật trong giới hạn (lint đạt).
+  fix: ''
+MIX-C03:
+  verdict: pass
+  evidence: 'Đo từng mốc SFX trên stem, cửa sổ 0,4 s (SFX / giọng, dBFS): whoosh nhẹ 0,00 −33,5/−15,0; pop 3,50 −30,2/−15,6; pop 6,50 −34,2/−15,4; click 14,40 −42,0/−16,9; pop 33,03 −34,2/−14,4; pop 64,03 −34,2/−16,4; click 71,10 −46,0/−20,0. Mọi SFX thấp hơn giọng ≥ 14 dB, không đè từ khoá.'
+  fix: ''
+MIX-C04:
+  verdict: pass
+  evidence: '2 giây đầu: lời bắt đầu 0,07 s cùng whoosh nhẹ, fade vào 10 ms không cắt âm tiết ''Có''. 2 giây cuối: lời kêu gọi kết thúc 72,66 s; đuôi ~1 s, fade ra 250 ms.'
+  fix: ''
+MIX-C05:
+  verdict: pass
+  evidence: 'Ghép 27 cue phụ đề được 294 từ, trùng từng từ và đúng thứ tự với lời đọc (294 từ). Đọc lại cue 1, cue ''trạm ra đa / ngay sau khi cất cánh.'', cue cân 485/215 g, cue cuối: ngắt sau dấu câu, không tách cụm.'
+  fix: ''
