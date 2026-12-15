@@ -1,0 +1,760 @@
+meta:
+  title: Lông gấu Bắc Cực không hề có màu trắng
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Gấu Bắc Cực vẽ theo bản chủ dự án duyệt 15/12/2026 (gau.py — thân dài nặng, cổ dài, đầu nhỏ thuôn, mũi đen, lông trắng ngà; bản gấu vườn thú ngả xanh rêu); sợi lông là ống trong suốt rỗng ruột có bọt khí. Cảnh băng, vườn thú, bàn bếp dùng màu tự nhiên; sơ đồ (ống hút ánh sáng, tia bị chặn, ánh sáng hắt tung, sợi lông, tảo) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; giải thích bằng ví dụ đời thường (đá bào, bọt xà phòng); mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #11'; Khỉ phản ứng 3 lần và ở cảnh kết; khoảng ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-GB-BANG
+  kind: scene
+  description: 'Băng Bắc Cực: gấu Bắc Cực to choán khung, một sợi lông phóng to trong suốt rỗng ruột bên cạnh, tuyết rơi'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-GB-DA
+  kind: scene
+  description: Cận bộ lông trắng được vén sang hai bên để lộ mảng da đen
+  colors:
+  - '#0A2A66'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-GB-HOI
+  kind: scene
+  description: Gấu Bắc Cực đứng trên băng, dấu hỏi trắng lớn trên trời, tuyết rơi
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-GB-XANH
+  kind: scene
+  description: 'Chuồng vườn thú nóng ẩm có cây xanh và hồ: gấu Bắc Cực ngả màu xanh rêu'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+- id: A-GB-DA-BAO
+  kind: scene
+  description: 'Bàn bếp gỗ: cục đá trong suốt bên trái, mảnh đá văng, đống đá bào trắng xoá bên phải'
+  colors:
+  - '#4A98D6'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-GB-BOT
+  kind: scene
+  description: 'Bàn bếp gỗ: ly nước trong bên trái, đống bọt xà phòng trắng bên phải'
+  colors:
+  - '#1F7FC4'
+  - '#4A98D6'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-GB-DI
+  kind: scene
+  description: Gấu Bắc Cực đi trên băng dưới nắng, tuyết rơi
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-WOMBAT
+  kind: scene
+  description: 'Teaser: gấu túi mũi trần (wombat) nâu trên đồi cỏ, vài khối vuông nhỏ bên cạnh'
+  colors:
+  - '#0A2A66'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#F2D49B'
+- id: A-ONG-HUT
+  kind: diagram
+  description: 'Sơ đồ: sợi lông như ống hút đứng trên mảng da nâu sẫm, tia nắng vàng nét đứt chạy từ mặt trời xuống da'
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-ONG-SAI
+  kind: diagram
+  description: 'Sơ đồ: tia nắng dừng ngay đầu sợi lông, dấu gạch chéo cam'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAT
+  kind: diagram
+  description: 'Sơ đồ: tia sáng vàng chạm vào cụm bọt tròn, bật tung ra mọi hướng'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LONG
+  kind: diagram
+  description: 'Sơ đồ: một sợi lông trong suốt rỗng ruột đầy bọt khí, tia sáng hắt ra mọi hướng'
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-LONG-TAO
+  kind: diagram
+  description: 'Sơ đồ: sợi lông rỗng có tảo xanh mọc trong lõi, chấm tảo nhấp nhô'
+  colors:
+  - '#669F2D'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — sao lại trắng tinh?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — gấu hoá xanh lá
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — gấu chỉ trông trắng thôi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: lông không trắng, sợi lông trong suốt ngay khung 0'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GB-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'lông
+
+      không trắng!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #11'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: gấu to, sợi lông trong suốt phóng to; chữ móc 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Điều lạ thứ hai: da màu đen'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GB-DA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: da màu đen!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi chính: sao lại trắng tinh? Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GB-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: trắng tinh?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Manh mối lạ: gấu hoá xanh lá; Khỉ ngạc nhiên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GB-XANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: hoá xanh lá!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Giả thuyết: lông như ống hút ánh sáng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: lông như ống hút?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-ONG-HUT
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Đo thử năm 1998: sai'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: sai!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-ONG-SAI
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Ví dụ 1: đá trong suốt, đá bào trắng xoá'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GB-DA-BAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đá bào
+
+      trắng xoá'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Ví dụ 2: nước trong, bọt trắng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GB-BOT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nước trong,
+
+      bọt trắng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: 'Vì sao: ánh sáng hắt ra mọi hướng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'hắt ra
+
+      mọi hướng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAT
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lời giải: lông rỗng ruột đầy bọt khí'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: 'rỗng ruột,
+
+      đầy bọt khí'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-LONG
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Hàng triệu sợi như đá bào: gấu trắng tinh'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_out
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GB-BANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: như đống đá bào
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Khép manh mối: tảo sống trong lông rỗng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'tảo sống
+
+      trong lông'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-LONG-TAO
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chốt: chỉ trông trắng thôi; Khỉ vui'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GB-DI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chỉ trông
+
+      trắng thôi!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GB-DI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Teaser: phân khối vuông'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-WOMBAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tập sau:
+
+      phân khối vuông'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

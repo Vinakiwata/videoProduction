@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **32** video.
+Tổng cộng: **33** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="gau-bac-cuc/thumbnail.jpg" width="60"> | **Lông gấu Bắc Cực không hề có màu trắng** (`gau-bac-cuc`) | 56,7 giây | 89/100 | 12/12 | 2026-12-15 | [gau-bac-cuc_goi_dang.zip](gau-bac-cuc/gau-bac-cuc_goi_dang.zip) (7,7 MB) |
 | <img src="buou-lac-da/thumbnail.jpg" width="60"> | **Bướu lạc đà không chứa một giọt nước nào** (`buou-lac-da`) | 54,4 giây | 89/100 | 12/12 | 2026-12-15 | [buou-lac-da_goi_dang.zip](buou-lac-da/buou-lac-da_goi_dang.zip) (6,8 MB) |
 | <img src="chim-bay-khong-nghi/thumbnail.jpg" width="60"> | **Có con chim bay 13.560 km không hề đáp xuống** (`chim-bay-khong-nghi`) | 73,8 giây | 88/100 | 12/12 | 2026-12-15 | [chim-bay-khong-nghi_goi_dang.zip](chim-bay-khong-nghi/chim-bay-khong-nghi_goi_dang.zip) (8,3 MB) |
 | <img src="ca-map-greenland/thumbnail.jpg" width="60"> | **Có con cá mập có thể đã sinh ra trước cả vua Quang Trung** (`ca-map-greenland`) | 79,1 giây | 88/100 | 12/12 | 2026-12-12 | [ca-map-greenland_goi_dang.zip](ca-map-greenland/ca-map-greenland_goi_dang.zip) (8,4 MB) |

@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard dùng 18 asset (16 khung). assets.yaml đủ 18 mục (animation sync): 14 SVG vẽ bằng _src/canh.py, gau.py và ve_hinh.py (8 cảnh, 5 sơ đồ, nút THEO DÕI) + 4 PNG linh vật chép nguyên từ bộ nhận diện.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png và ghép thử 16 khung bằng hình thật theo box storyboard (/tmp/gb/c1–c2.png). Gấu theo bản duyệt 15/12. Sửa khi tự soát: đỉnh băng che đầu gấu, màu đen ngoài bảng cảnh, màu tảo trong sơ đồ.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lượt vào không ghi ease được motion_defaults (chép từ hồ sơ đã duyệt của kênh) phủ hết: fade ease_out, pop back_out, scale_in ease_out.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Chuyển động chính mềm: gấu nhấp nhô/bước 8–30 px; tuyết rơi lặp; sợi lông nảy; lông vén đập; dấu hỏi nhảy; cây rung; tia sáng chạy; mảnh đá văng; bọt nảy; chấm tảo nhấp nhô; wombat lắc. Sơ đồ tảo: sợi lông nảy 30 px, chấm tảo trôi 60 px và nhấp nháy; sơ đồ ống hút: sợi lông, mặt trời nảy 20 px (sửa sau khi QC đo 5,6 s ít đổi ở 41,2 s).'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phẳng, nét tròn; không bộ lọc nhoè. Hình lặp dùng chung hàm: bear() cho mọi gấu (kể cả gấu xanh), hair() cho mọi sợi lông, arctic()/snow() cho mọi cảnh băng.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: 14 SVG vector thuần (ANI-A02 đạt). Cảnh 540×960 phóng lên 1080×1920 không vỡ. 4 PNG linh vật RGBA 512 px (logo 1024 px).
+  fix: ''

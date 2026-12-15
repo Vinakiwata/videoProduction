@@ -1,0 +1,138 @@
+{
+ "video_sha256": "be6a793403aba75e71f6ec2ebf58e395bc220ce5febea91fc75b583bed2d5fe5",
+ "timeline_sha256": "de7a0b805ae88260bcdca7903e540e49e9d6920ce24fd05c917c24aea215eddb",
+ "inputs": {
+  "04_voice/segments/S01-01.wav": "b71f4233cb6efffb7a0f0fbd9b31770dcdf5ede4bcbfd1c2697f0437bad5612c",
+  "04_voice/segments/S01-02.wav": "5dbeed0b1086d48c38037ab0493ad02159ca183323b69aa571142f4aef138b4b",
+  "04_voice/segments/S01-03.wav": "ba142b10e5a7765f684ffe48fbbd0324abdae7a1cc31f1324cf864c1d61d99a6",
+  "04_voice/segments/S02-01.wav": "488562902815f7bc1869e335902b971e842bda0249119b0f4e8e40e1cf278a8f",
+  "04_voice/segments/S02-02.wav": "3d31766522de822052a8798d32a3db737f2b19965913c36b0c45edd718831c32",
+  "04_voice/segments/S02-03.wav": "09272bf1597e2ab55c1d023069453ff617245b65c84e6c6d961729397172619b",
+  "04_voice/segments/S03-01.wav": "d53e0c5be4152491c4dafe46e94880a702da8219f189af75e51714d6cbc5629b",
+  "04_voice/segments/S03-02.wav": "dfaa0c868c1b0ca22b56fe9fea7ddccd650f6792c10f0738b9f4c4bb4a8a7ff6",
+  "04_voice/segments/S03-03.wav": "c41990b4d05189b799cb6162d33a50679e0795cb641f3735562abb55bc7b89bf",
+  "04_voice/segments/S04-01.wav": "dd56748aae2d31a1d43a6f5a5dda3b9e33d036a32359b76209e5e9c04a87f834",
+  "04_voice/segments/S04-02.wav": "f7bc11dcb77899d43549a294bfaf8c0789fcfbaf865a1dc288dc8447b2878782",
+  "04_voice/segments/S04-03.wav": "6670399180948cd5488808cf594c8ad09f622de3176f2acb672dd6c7b54c8a40",
+  "04_voice/segments/S05-01.wav": "a4d4ebeb8c9beb2092d25c506527d5ab3e584a9ec5168a78e2fd06a0f01075a8",
+  "04_voice/segments/S05-03.wav": "d907e17c2964b9a7a1d6bb029453da75d5950fe193cb8bce57536ade1f7bb78a",
+  "04_voice/segments/S05-04.wav": "3aeecd84c8999247edc33383076e66f2b850e665aae4b2b7a2ea8881fb3b341c",
+  "@channels/khi-kham-pha/sfx.yaml": "b5e01e1c83167f7a624283afadee3945dd1e234ad64c335c86709d982aee20c7"
+ },
+ "channel": "khi-kham-pha",
+ "voice_lufs": -16.7,
+ "sfx": [
+  {
+   "name": "whoosh nhẹ",
+   "recipe": "whoosh",
+   "shot": "S01-01-a",
+   "event": "enter",
+   "frame": 0,
+   "sample": 0,
+   "target_lufs": -31.7,
+   "gain_db": -12.448,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-02-a",
+   "event": "enter",
+   "frame": 60,
+   "sample": 96000,
+   "target_lufs": -28.7,
+   "gain_db": -11.082,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-03-a",
+   "event": "enter",
+   "frame": 129,
+   "sample": 206400,
+   "target_lufs": -28.7,
+   "gain_db": -11.082,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S02-01-a",
+   "event": "enter",
+   "frame": 203,
+   "sample": 324800,
+   "target_lufs": -24.7,
+   "gain_db": -7.082,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "click",
+   "recipe": "click",
+   "shot": "S02-03-a",
+   "event": "enter",
+   "frame": 409,
+   "sample": 654400,
+   "target_lufs": -26.7,
+   "gain_db": -7.81,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S04-02-a",
+   "event": "enter",
+   "frame": 1119,
+   "sample": 1790400,
+   "target_lufs": -28.7,
+   "gain_db": -11.082,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S05-01-a",
+   "event": "enter",
+   "frame": 1425,
+   "sample": 2280000,
+   "target_lufs": -24.7,
+   "gain_db": -7.082,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "click",
+   "recipe": "click",
+   "shot": "S05-04-a",
+   "event": "enter",
+   "frame": 1624,
+   "sample": 2598400,
+   "target_lufs": -30.7,
+   "gain_db": -11.81,
+   "ducked": true,
+   "truncated": false
+  }
+ ],
+ "loudnorm": {
+  "target_i": -14.0,
+  "target_tp": -1.5,
+  "input_i": -13.74,
+  "input_tp": -1.48,
+  "output_i": -13.94,
+  "output_tp": -1.76,
+  "normalization_type": "linear"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "channels": 2
+ },
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+}
