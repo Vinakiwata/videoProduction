@@ -26,7 +26,7 @@ V = "0 0 540 960"
 
 def sky_sea(horizon=620):
     o = f'<rect width="540" height="960" fill="{SKY}"/>'
-    o += "".join(f'<rect y="{k * 50}" width="540" height="{horizon - k * 50}" fill="{SKY2}" fill-opacity="0.06"/>' for k in range(8))
+    o += "".join(f'<rect y="{k * 50}" width="540" height="{horizon - k * 50}" fill="{SKY2}" fill-opacity="0.06"/>' for k in range(8) if horizon - k * 50 > 0)
     o += f'<rect y="{horizon}" width="540" height="{960 - horizon}" fill="{SEA}"/>'
     o += f'<rect y="{horizon + 120}" width="540" height="{840 - horizon}" fill="{SEA2}" fill-opacity="0.5"/>'
     return o
@@ -152,7 +152,7 @@ MOTION = {
     "A-CB-BAY": FLAP + [_B("bird_up", 16, 0, 1.4), _B("bird_down", 16, 0, 1.4), {"layer": "path", "recipe": "dashflow", "speed": 90}, _B("clouds", 20, 6, 3.0), _T("waves", 0.3, 1.2)],
     "A-CB-BUN": [_B("bird", 6, 0, 1.6)],
     "A-CB-LICH": FLAP + [_B("bird_up", 12, 0, 1.4), _B("bird_down", 12, 0, 1.4), _B("cal", 10, 0, 1.0), _B("clouds", 16, 6, 3.0)],
-    "A-CB-BIEN": FLAP + [_B("bird_up", 30, 6, 2.0), _B("bird_down", 30, 6, 2.0), _T("waves", 0.2, 1.4)],
+    "A-CB-BIEN": FLAP + [_B("bird_up", 50, 60, 2.4), _B("bird_down", 50, 60, 2.4), _T("waves", 0.1, 0.9), _B("waves", 18, 30, 1.8)],
     "A-CB-CHAN": [_T("ripple", 0.2, 0.8), _B("ripple", 10, 0, 1.2), _B("legs", 8, 0, 1.6)],
     "A-CB-AN": [_B("bird", 10, 0, 0.8), _B("worms", 6, 6, 0.6)],
     "A-CB-RADA": [_B("flock", 24, 6, 1.6), _T("dome", 0.6, 1.2)],
