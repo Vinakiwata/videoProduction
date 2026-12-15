@@ -368,3 +368,38 @@ def test_only_keeps_track_speed_and_pitch_reference(project, monkeypatch, good_s
     e = next(x for x in m["segments"] if x["id"] == last)
     assert e["tempo"] < 1.0                                             # được cân theo trung vị cả bài
     assert _f0(project / "04_voice" / e["file"]) == pytest.approx(120, rel=0.04)
+
+
+class SwingEngine(FakeEngine):
+    """Lượt 1 và 3 đọc đều đều (cao độ phẳng 120 Hz), lượt 2 lên xuống (trượt 100 -> 150 Hz) cùng độ dài."""
+    def __init__(self, **kw):
+        super().__init__(**kw)
+        self.k = 0
+
+    def synth(self, text, voice_name):
+        self.k += 1
+        n = syllables(text)
+        t = np.arange(int(n * self.spsyl * SR)) / SR
+        if self.k % 3 == 2:
+            f = 100 + 50 * (0.5 + 0.5 * np.sin(2 * np.pi * 1.5 * t))
+            speech = 0.3 * np.sin(2 * np.pi * np.cumsum(f) / SR)
+        else:
+            speech = 0.3 * np.sin(2 * np.pi * 120 * t)
+        pad = np.zeros(int(0.5 * SR))
+        return np.concatenate([pad, speech, pad]).astype(np.float32), SR
+
+
+def test_lively_prefers_expressive_take(project, monkeypatch):
+    """lively > 0: chọn lượt giọng lên xuống nhiều nhất (chủ dự án 15/12/2026: giọng phải nhấn nhá)."""
+    gate_open(monkeypatch)
+    m = voice.synth_all(project, SwingEngine(), takes=3, lively=1.0)
+    for e in m["segments"]:
+        a = voice._read_wav(project / "04_voice" / e["file"])
+        assert voice.f0_range(a) > 3.0, e["id"]
+
+
+def test_lively_zero_keeps_old_choice(project, monkeypatch):
+    gate_open(monkeypatch)
+    m = voice.synth_all(project, SwingEngine(), takes=3)
+    a = voice._read_wav(project / "04_voice" / m["segments"][0]["file"])
+    assert voice.f0_range(a) < 1.5
