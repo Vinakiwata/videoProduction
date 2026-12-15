@@ -1,0 +1,213 @@
+meta:
+  title: Ớt không hề nóng 🌶️
+  language: vi
+  target_duration_s: 65
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 65 giây, người xem giải thích lại được vì sao ớt làm miệng thấy bỏng dù không nóng (chất cay bấm công tắc báo nóng), vì sao cây ớt tạo ra vị cay (vũ khí đuổi loài nhai nát hạt, chim không thấy cay nên mang hạt đi gieo), vì sao con người vẫn mê ăn cay, biết uống sữa thay vì nước khi ăn quá cay, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation:
+    Nobel: Nô ben
+    Rozin: Rô din
+sources:
+- id: SRC1
+  title: NobelPrize.org (2021) - Press release, Nobel Prize in Physiology or Medicine 2021 (David Julius, Ardem Patapoutian)
+  url: https://www.nobelprize.org/prizes/medicine/2021/press-release/
+  accessed: '2026-12-15'
+  note: David Julius dùng capsaicin của ớt để tìm TRPV1 — kênh ion ở đầu dây thần kinh bật khi gặp nhiệt độ gây đau (bỏng)
+- id: SRC2
+  title: Tewksbury J. J. & Nabhan G. P. (2001) Directed deterrence by capsaicin in chillies, Nature 412:403
+  url: https://www.nature.com/articles/35086653
+  accessed: '2026-12-15'
+  note: capsaicin ngăn loài có vú (chuột) ăn quả mà không ngăn chim; chim thải hạt còn nảy mầm, chuột nhai nát hạt; giống ớt không cay thì chuột ăn ngay
+- id: SRC3
+  title: University of Florida News (2001) - For peppers, 'hot' quite literally the spice of life
+  url: https://archive.news.ufl.edu/articles/2001/07/for-peppers-hot-quite-literally-the-spice-of-life-uf-research-shows.html
+  accessed: '2026-12-15'
+  note: chim không bị capsaicin tác động nên ăn ớt và thải hạt sẵn sàng nảy mầm; loài có vú nhai nát hoặc làm hỏng hạt
+- id: SRC4
+  title: Rozin P. et al. (2013) Glad to be sad, and other examples of benign masochism, Judgment and Decision Making 8(4):439
+  url: https://www.sas.upenn.edu/~baron/journal/12/12502a/jdm12502a.html
+  accessed: '2026-12-15'
+  note: hơn 2 tỷ người lớn thích cái "bỏng" của ớt; benign masochism — thích trải nghiệm mà cơ thể tưởng nguy hiểm nhưng thật ra an toàn ("mind over body")
+- id: SRC5
+  title: Penn State News (2019) - Milk best drink to reduce burn from chili peppers
+  url: https://news.psu.edu/story/578794/2019/06/25/research/milk-best-drink-reduce-burn-chili-peppers
+  accessed: '2026-12-15'
+  note: 72 người thử; sữa nguyên kem và sữa tách béo giảm cảm giác bỏng nhiều nhất
+- id: SRC6
+  title: Penn State News (2024) - Proteins in milk, not just fat, may help reduce oral burn from spicy food
+  url: https://www.psu.edu/news/research/story/proteins-milk-not-just-fat-may-help-reduce-oral-burn-spicy-food
+  accessed: '2026-12-15'
+  note: đạm trong sữa (cả sữa đậu nành) góp phần giảm cay; capsaicin ưa dầu, không tan trong nước
+scenes:
+- id: S01
+  title: Nghịch lý
+  purpose: Sự thật lạ về bạn + quả ớt, điều lạ thứ hai, câu hỏi chính trước giây 8
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Quả ớt không hề nóng. Vậy mà miệng bạn lại thấy như đang bị bỏng!
+    visual: 'Khung 0: quả ớt đỏ to trên nền xanh đậm, ngọn lửa ảo bùng quanh'
+    on_screen_text: ớt không hề nóng!
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.3
+  - id: S01-02
+    kind: voice
+    text: Lạ hơn nữa, có loài ăn ớt cay nhất mà chẳng thấy gì.
+    visual: Chú chim nhỏ ngậm quả ớt, mặt tỉnh bơ
+    on_screen_text: chim không thấy cay!
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 2.9
+  - id: S01-03
+    kind: voice
+    text: Vậy cái gì đang đánh lừa não bạn?
+    visual: Bộ não với dấu hỏi; Khỉ thắc mắc
+    on_screen_text: ai lừa não?
+    est_duration_s: 1.8
+- id: S02
+  title: Cơ chế
+  purpose: Chất cay bấm công tắc báo nóng
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Trên lưỡi bạn có những công tắc báo nóng. Chúng chỉ bật khi gặp thứ đủ nóng để gây bỏng.
+    visual: Sơ đồ lưỡi phóng to, các công tắc nhỏ; cốc nước sôi chạm vào thì công tắc bật sáng
+    on_screen_text: công tắc báo nóng
+    source_ids:
+    - SRC1
+    est_duration_s: 4.4
+  - id: S02-02
+    kind: voice
+    text: Chất cay trong ớt bấm đúng công tắc ấy. Não nhận tin báo bỏng, dù chẳng có ngọn lửa nào.
+    visual: Hạt chất cay khớp vào công tắc như chìa vào ổ khoá; tín hiệu chạy lên não, não hiện ngọn lửa
+    on_screen_text: chìa khoá giả!
+    source_ids:
+    - SRC1
+    sfx:
+    - click
+    est_duration_s: 4.4
+  - id: S02-03
+    kind: voice
+    text: Tìm ra công tắc này, nhà khoa học đã được giải Nobel năm hai nghìn hai mươi mốt.
+    visual: Huy chương tròn vàng có chữ 2021
+    on_screen_text: Nobel 2021
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+- id: S03
+  title: Tiến hoá
+  purpose: Vị cay là vũ khí chọn ai được ăn quả
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng sao cây ớt lại làm ra chất ấy? Các nhà khoa học cho chuột và chim ăn thử.
+    visual: Chuột và chim đứng trước hai đĩa ớt
+    on_screen_text: chuột hay chim?
+    source_ids:
+    - SRC2
+    est_duration_s: 4.2
+  - id: S03-02
+    kind: voice
+    text: Chuột né ớt cay, nhưng ăn ngon lành giống ớt không cay. Còn chim ăn hết cả hai.
+    visual: Chuột quay lưng đĩa ớt cay, ăn đĩa ớt không cay; chim mổ cả hai đĩa
+    on_screen_text: chuột né, chim ăn
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+  - id: S03-03
+    kind: voice
+    text: Chuột nhai nát hạt. Chim thì nuốt cả hạt, rồi bay đi gieo khắp nơi.
+    visual: Hạt vỡ dưới răng chuột (gạch chéo); chim bay, hạt rơi xuống đất nảy mầm
+    on_screen_text: chim gieo hạt
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.3
+  - id: S03-04
+    kind: voice
+    text: Chim không có công tắc ấy. Vị cay là vũ khí, để cây chọn ai được ăn quả của mình!
+    visual: Quả ớt như tấm khiên chắn chuột, mở cửa cho chim; Khỉ ngạc nhiên
+    on_screen_text: vị cay là vũ khí!
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 4.4
+- id: S04
+  title: Con người
+  purpose: Vì sao ta vẫn mê cơn đau giả
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Đã là vũ khí, sao con người lại mê? Hơn hai tỷ người lớn thích cái bỏng của ớt.
+    visual: Bản đồ thế giới nhiều đĩa ớt nhỏ bật lên
+    on_screen_text: hơn 2 tỷ người
+    source_ids:
+    - SRC4
+    est_duration_s: 4.2
+  - id: S04-02
+    kind: voice
+    text: Nhà tâm lý học Paul Rozin giải thích, cơ thể tưởng mình gặp nguy, nhưng ta biết mình an toàn.
+    visual: Người đi tàu lượn hét to nhưng cười; bên cạnh là người ăn ớt đỏ mặt mà cười
+    on_screen_text: tưởng nguy, mà an toàn
+    source_ids:
+    - SRC4
+    est_duration_s: 4.4
+  - id: S04-03
+    kind: voice
+    text: Giống như đi tàu lượn, sợ mà vẫn thích. Ta mê chính cái bẫy của cây ớt.
+    visual: Tàu lượn lao xuống, Khỉ vui
+    on_screen_text: mê cái bẫy
+    source_ids:
+    - SRC4
+    est_duration_s: 3.8
+- id: S05
+  title: Mẹo khép vòng
+  purpose: Uống sữa, không uống nước; câu cuối vòng về câu móc
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Lỡ ăn quá cay, đừng vội uống nước. Chất cay bám như dầu, nước trôi qua mà không cuốn đi.
+    visual: Giọt dầu đỏ trên lưỡi, dòng nước trôi qua không mang đi
+    on_screen_text: nước không ăn thua
+    source_ids:
+    - SRC6
+    est_duration_s: 4.4
+  - id: S05-02
+    kind: voice
+    text: Hãy uống sữa. Đạm trong sữa kéo chất cay ra khỏi lưỡi.
+    visual: Cốc sữa trắng, giọt dầu đỏ bị kéo theo dòng sữa
+    on_screen_text: uống sữa!
+    source_ids:
+    - SRC5
+    - SRC6
+    sfx:
+    - pop
+    est_duration_s: 2.7
+  - id: S05-03
+    kind: voice
+    text: Lửa trong miệng bạn chỉ là ảo giác. Và một ngụm sữa sẽ dập tắt nó.
+    visual: Ngọn lửa quanh quả ớt tắt dần thành làn khói
+    on_screen_text: lửa ảo!
+    est_duration_s: 3.5
+  - id: S05-04
+    kind: silent
+    est_duration_s: 1.0
+    visual: Quả ớt nằm yên, làn khói tan, không chữ
+  - id: S05-05
+    kind: voice
+    text: Ớt giấu vũ khí trong vị cay. Tập sau, có loại cây chỉ lắp vũ khí khi bị cắn.
+    visual: 'Teaser: củ tỏi trắng, một tia chớp nhỏ'
+    on_screen_text: vũ khí giấu kín
+    est_duration_s: 4.2
+  - id: S05-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI
+    est_duration_s: 2.5

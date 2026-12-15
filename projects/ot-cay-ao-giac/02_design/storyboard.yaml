@@ -1,0 +1,901 @@
+meta:
+  title: Ớt không hề nóng
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Quả ớt sừng đỏ vẽ theo bản chủ dự án duyệt 15/12/2026 (ot.py — thân dài cong, chóp nhọn vểnh, đài và cuống xanh, vệt bóng trắng); đỏ ớt #E0362B/#A8231B thêm vào màu cảnh (duyệt 15/12/2026). Khung đầu tương phản mạnh (ớt đỏ và lửa ảo cam vàng trên nền xanh đêm) và câu móc nhắc 'bạn'. Cảnh (chim, chuột, đĩa ớt, tàu lượn, cốc sữa, tỏi) dùng màu tự nhiên; sơ đồ (lưỡi có công tắc báo nóng, chìa khoá giả bật công tắc, quả địa cầu chấm ớt, giọt dầu trên lưỡi) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; giải thích bằng ví dụ đời thường (công tắc, chìa khoá giả, tàu lượn, dầu và nước); mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #1'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-OT-LUA
+  kind: scene
+  description: 'Nền xanh đêm: quả ớt sừng đỏ to giữa khung, ba ngọn lửa ảo cam vàng bập bùng quanh'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#A8231B'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CHIM-OT
+  kind: scene
+  description: 'Trời xanh nhạt: chú chim sẻ nâu xám đậu cành, mỏ ngậm quả ớt đỏ, mặt tỉnh bơ'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NAO-OT
+  kind: scene
+  description: 'Nền xanh đêm: bộ não xám to, dấu hỏi cam giữa não, quả ớt nhỏ ở góc dưới'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-HUY-CHUONG
+  kind: scene
+  description: 'Nền xanh đêm: huy chương tròn vàng nhạt chung chung (không chữ, không logo) treo dải ruy băng đỏ'
+  colors:
+  - '#0A2A66'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-HAI-DIA
+  kind: scene
+  description: 'Bàn gỗ: hai đĩa trắng — đĩa trái ớt đỏ cay, đĩa phải ớt xanh không cay; chuột xám bên trái, chim sẻ bên phải'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-GIEO-HAT
+  kind: scene
+  description: 'Trời và cỏ: chim sẻ bay, ba hạt ớt rơi xuống, ba mầm cây nhú trên cỏ'
+  colors:
+  - '#0A2A66'
+  - '#3E9B4F'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHIEN
+  kind: scene
+  description: 'Cỏ: quả ớt đỏ giữa khung với quầng đỏ như tấm khiên; chuột bên trái bị dấu gạch chéo cam, chim sẻ bên phải'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-TAU-LUON
+  kind: scene
+  description: 'Trời xanh: đường ray tàu lượn uốn lượn, toa đỏ có hai người giơ tay lao dốc'
+  colors:
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#E0362B'
+  - '#F2D49B'
+- id: A-SUA
+  kind: scene
+  description: 'Bàn gỗ: cốc sữa trắng, ba giọt đỏ (chất cay) bị kéo vào trong sữa'
+  colors:
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-OT-KHOI
+  kind: scene
+  description: 'Nền xanh đêm: quả ớt đỏ, ba làn khói xám bốc lên thay cho lửa đã tắt'
+  colors:
+  - '#0A2A66'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-TOI
+  kind: scene
+  description: 'Teaser: củ tỏi trắng to trên nền xanh đêm, tia chớp vàng nhạt bên cạnh'
+  colors:
+  - '#0A2A66'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-LUOI
+  kind: diagram
+  description: 'Sơ đồ: chiếc lưỡi cam có ba công tắc nhỏ; cốc nước nóng bốc hơi chạm tới, một công tắc bật sáng vàng'
+  colors:
+  - '#0B3D91'
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-CHIA-KHOA
+  kind: diagram
+  description: 'Sơ đồ: chìa khoá cam (chất cay) trượt vào công tắc vàng, tín hiệu nét đứt chạy lên bộ não có ngọn lửa'
+  colors:
+  - '#0B3D91'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-QUA-DIA-CAU
+  kind: diagram
+  description: 'Sơ đồ: quả địa cầu xanh dương có lục địa xanh lá, tám chấm cam nhấp nháy khắp nơi'
+  colors:
+  - '#0078E0'
+  - '#669F2D'
+  - '#FD8305'
+- id: A-DAU-NUOC
+  kind: diagram
+  description: 'Sơ đồ: lưỡi cam có ba giọt dầu cam đậm bám chặt, hai làn sóng nước xanh trôi ngang qua'
+  colors:
+  - '#0078E0'
+  - '#5E270E'
+  - '#FD8305'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — ai lừa não?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — vị cay là vũ khí
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — sợ mà vẫn thích
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Khẳng định lạ: ớt không nóng mà miệng thấy bỏng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-OT-LUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ớt không
+
+      hề nóng!'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Vị giác kỳ lạ #1'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Khung móc kiêm ảnh đại diện: ớt đỏ to, lửa ảo cam vàng trên nền xanh đêm; chữ móc 80 px; nhãn loạt.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Điều lạ thứ hai: chim ăn ớt không thấy cay'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHIM-OT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chim không
+
+      thấy cay!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id003
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi chính: cái gì lừa não? Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NAO-OT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lừa não?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 60
+      y: 60
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Trên lưỡi có công tắc báo nóng, bật khi gặp thứ đủ nóng gây bỏng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: công tắc báo nóng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-LUOI
+    box: &id002
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Chất cay là chìa khoá giả bật công tắc, não báo bỏng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e3
+    text: chìa khoá giả!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CHIA-KHOA
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Tìm ra công tắc này được giải Nobel 2021
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HUY-CHUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: Nobel 2021
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thí nghiệm: cho chuột và chim ăn thử'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HAI-DIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chuột hay chim?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Chuột né ớt cay, chim ăn cả hai
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-DIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chuột né,
+
+      chim ăn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Chuột nhai nát hạt, chim mang hạt đi gieo
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GIEO-HAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chim gieo hạt
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Vị cay là vũ khí chọn ai được ăn; Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KHIEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vị cay
+
+      là vũ khí!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Hơn hai tỷ người lớn thích cái bỏng của ớt
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: hơn 2 tỷ người
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-QUA-DIA-CAU
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Cơ thể tưởng nguy, ta biết an toàn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TAU-LUON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tưởng nguy,
+
+      mà an toàn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Như tàu lượn: sợ mà vẫn thích; Khỉ vui'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TAU-LUON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mê cái bẫy
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Uống nước không ăn thua: chất cay bám như dầu'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'nước không
+
+      ăn thua'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-DAU-NUOC
+    box: *id002
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Uống sữa: đạm kéo chất cay ra'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: uống sữa!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Lửa chỉ là ảo giác, ngụm sữa dập tắt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-OT-KHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lửa ảo!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-OT-KHOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Nối tập sau: cây chỉ lắp vũ khí khi bị cắn (tỏi)'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vũ khí
+
+      giấu kín'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id003
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter
