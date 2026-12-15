@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png (17 hình, hai nền) đối chiếu từng mô tả storyboard: wombat theo bản chủ dự án duyệt (thân tròn, chân ngắn, mũi trần xám); khối phân nhìn chéo ba mặt; đống 6 khối + 3 khối bay; X-quang có xương hông nét đứt và dấu gạch cam; túi đất nặn có đủ 4 que kem, bản vuông que thành 4 cạnh; đá có 3 khối; cá heo nổi mặt biển, mắt nhắm; 5 sơ đồ đúng mô tả; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; wombat và khối vuông dùng chung hàm wombat()/cube() trong wombat.py; cảnh dùng scene_palette, sơ đồ chỉ 7 màu nhận diện (không #1B1B1F, không đỏ); animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách đúng cho chuyển động: cảnh (wombat, cube, fly, pile, bones, x, hands, bag, sticks, cubes, dolphin, waves) và sơ đồ (tube/box/q, hole/x, gut/blobs/glow/cubes, wall/balloon, ring/core/round). Mỗi khung có chuyển động bob/pulse/rotate/dashflow/twinkle để không có đoạn tĩnh ≥ 4 s.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử bằng hình thật theo ô storyboard (/tmp/wb/c1.png, c2.png): vật chính trong vùng an toàn, Khỉ ở góc phải dưới không che sơ đồ, chữ có tấm nền, cảnh luôn lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out khi vào, ease_in khi ra); không chuyển động tuyến tính trừ rotate/dashflow.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py + wombat.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

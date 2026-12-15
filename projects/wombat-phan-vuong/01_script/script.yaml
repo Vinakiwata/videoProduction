@@ -1,0 +1,172 @@
+meta:
+  title: Con vật này thải ra phân hình khối vuông 🟫
+  language: vi
+  target_duration_s: 48
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 48 giây, người xem giải thích lại được vì sao gấu túi mũi trần (wombat) thải ra phân hình khối vuông (đoạn cuối ruột có những dải cứng mềm xen kẽ, co bóp không đều nên nặn phân thành mặt phẳng và góc cạnh) và theo dõi kênh
+  pronunciation:
+    wombat: om bát
+sources:
+- id: SRC1
+  title: Yang P. J. et al. (2021) Intestines of non-uniform stiffness mold the corners of wombat feces, Soft Matter 17:475
+  url: https://pubs.rsc.org/en/content/articlehtml/2021/sm/d0sm01230k
+  accessed: '2026-12-15'
+  note: 'khối vuông hình thành ở 17% đoạn cuối ruột; thành ruột có dải cứng và mềm xen kẽ (dày gấp đôi, cứng gấp bốn); các giả thuyết cũ: ép giữa xương chậu, cơ vòng hình vuông'
+- id: SRC2
+  title: Smithsonian Magazine (2021) - Scientists have solved the mystery of how wombats poop cubes
+  url: https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/
+  accessed: '2026-12-15'
+  note: 4–8 viên mỗi lần, tới 100 viên mỗi ngày; phần cứng và phần đàn hồi co bóp tốc độ khác nhau tạo hình khối và góc; 2018 bơm bóng vào ruột thấy thành ruột đàn hồi khác nhau
+- id: SRC3
+  title: PBS NOVA - Wombats poop in cubes. Scientists are figuring out how
+  url: https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes
+  accessed: '2026-12-15'
+  note: loài duy nhất được biết thải phân khối vuông; khoảng 1 × 1 × 1,5 inch; chưa thống nhất vì sao, giả thuyết hiện nay là dùng phân đánh dấu
+- id: SRC4
+  title: Physics World - Biophysicists strain to reveal why wombats have cube-shaped poo
+  url: https://physicsworld.com/a/biophysicists-strain-to-reveal-why-wombats-have-cube-shaped-poo/
+  accessed: '2026-12-15'
+  note: khảo sát ruột hai con wombat chết do bị xe tông ở Tasmania; bơm bóng vào đoạn ruột cuối
+scenes:
+- id: S01
+  title: Móc
+  purpose: Câu hỏi về người xem + điều lạ, điều lạ 2, câu hỏi chính trước giây 7
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Phân của bạn hình gì? Con vật này thải ra phân hình khối vuông!
+    visual: 'Khung 0: wombat nâu to bên khối vuông lớn trên nền rừng xanh đậm'
+    on_screen_text: phân khối vuông!
+    source_ids:
+    - SRC3
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.1
+  - id: S01-02
+    kind: voice
+    text: Mỗi viên to chừng hai, ba xăng ti mét. Mỗi ngày, tới cả trăm viên!
+    visual: Các khối vuông nhỏ bật ra xếp thành đống
+    on_screen_text: cả trăm viên!
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S01-03
+    kind: voice
+    text: Ruột thì mềm và tròn. Làm sao lại ra được góc vuông?
+    visual: Ống ruột mềm tròn bên cạnh khối vuông, dấu hỏi; Khỉ thắc mắc
+    on_screen_text: sao ra góc vuông?
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+- id: S02
+  title: Loại giả thuyết
+  purpose: Loại hai giả thuyết cũ
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Lỗ ra hình vuông chăng? Các nhà khoa học kiểm tra rồi. Không!
+    visual: Lỗ tròn ở cuối ống, dấu gạch chéo cam lên hình vuông
+    on_screen_text: lỗ vuông? không!
+    source_ids:
+    - SRC1
+    sfx:
+    - click
+    est_duration_s: 2.9
+  - id: S02-02
+    kind: voice
+    text: Bị xương hông ép thành khối? Cũng không!
+    visual: Hai thanh xương ép hai bên ống, dấu gạch chéo
+    on_screen_text: xương ép? không!
+    source_ids:
+    - SRC1
+    est_duration_s: 1.8
+- id: S03
+  title: Manh mối
+  purpose: Đoạn ruột cuối và thành ruột cứng mềm
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Các nhà khoa học xem ruột của hai con wombat bị xe tông. Ở đoạn đầu, phân vẫn mềm và chưa có hình. Khối vuông chỉ thành hình ở đoạn ruột cuối cùng.
+    visual: 'Ống ruột dài: phân tròn ở đầu, dần thành khối vuông ở đoạn cuối sáng lên'
+    on_screen_text: đoạn ruột cuối
+    source_ids:
+    - SRC1
+    - SRC3
+    - SRC4
+    est_duration_s: 7.3
+  - id: S03-02
+    kind: voice
+    text: Họ bơm một quả bóng vào trong ruột. Thành ruột chỗ cứng, chỗ mềm! Có dải dày gấp đôi, cứng gấp bốn.
+    visual: Quả bóng phồng trong ống ruột, thành ruột có dải cứng sẫm và dải mềm sáng xen kẽ; Khỉ ngạc nhiên
+    on_screen_text: chỗ cứng, chỗ mềm!
+    source_ids:
+    - SRC2
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 4.9
+- id: S04
+  title: Lời giải
+  purpose: Ví dụ túi đất nặn có que kem, rồi áp vào ruột wombat
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Tưởng tượng bạn bóp một túi đất nặn, có dán bốn que kem dọc thân túi.
+    visual: Tay bóp túi đất nặn có bốn que kem dọc thân
+    on_screen_text: túi có que kem
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+  - id: S04-02
+    kind: voice
+    text: Chỗ mềm bị ép phẳng thành mặt. Chỗ có que cứng thì thành cạnh.
+    visual: Túi bóp lại thành hình vuông, bốn que thành bốn cạnh
+    on_screen_text: mặt phẳng, cạnh cứng
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.1
+  - id: S04-03
+    kind: voice
+    text: Ruột wombat cũng vậy. Những dải cứng mềm xen kẽ, co bóp mỗi chỗ một nhịp, nặn phân thành khối vuông!
+    visual: 'Mặt cắt ruột: dải cứng mềm co bóp lệch nhịp, khối tròn dần vuông'
+    on_screen_text: nặn thành khối vuông!
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 4.6
+- id: S05
+  title: Chốt
+  purpose: Vì sao có ích; ngắt; teaser; CTA
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Các nhà khoa học cho rằng, khối vuông nằm yên trên đá, trên khúc gỗ, không lăn đi. Giúp wombat đánh dấu lãnh thổ!
+    visual: Wombat bên đống khối vuông trên tảng đá, khối không lăn; Khỉ vui
+    on_screen_text: không lăn đi!
+    source_ids:
+    - SRC3
+    est_duration_s: 5.3
+  - id: S05-02
+    kind: silent
+    est_duration_s: 1.0
+    visual: Wombat đứng nhìn đống khối vuông, không lời — khoảng ngắt trước giới thiệu tập sau
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: cá heo ngủ mà vẫn bơi.'
+    visual: 'Teaser: cá heo nổi gần mặt biển, một mắt nhắm'
+    on_screen_text: 'tập sau: cá heo ngủ'
+    source_ids: []
+    est_duration_s: 1.8
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ, nút đăng ký'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    est_duration_s: 2.5

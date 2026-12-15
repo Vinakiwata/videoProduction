@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án nghe ở bản cuối (dặn 29/11). Kiểm bằng số đo: 26 câu trong 13 đoạn, mỗi câu 4 lượt tạo trên Mac (vieneu-mac), nhập đủ 104 file. Đếm đỉnh âm tiết so với kịch bản: 12/13 đoạn 0,85–1,12; S01-03 0,75 (12 âm tiết đo được 9 đỉnh do ''mềm và tròn'' nối liền), thời lượng 2,64 s đúng 4,55 âm tiết/giây nên không sót chữ.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: Tên nước ngoài duy nhất 'wombat' khai phát âm 'om bát' (pronunciation_applied). Số viết bằng chữ ('hai', 'ba', 'cả trăm', 'gấp đôi', 'gấp bốn').
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo cả 13 đoạn. Đỉnh cao nhất −1,5 dBFS, không méo. 10 ms đầu thấp hơn mức đoạn ≥ 35,4 dB. 10 ms cuối: 7 đoạn ≥ 30 dB; S02-01, S02-02, S03-01, S04-02 thấp hơn 28–30 dB; S03-02 17,3 dB và S05-04 25,9 dB — đường bao 20 ms cho thấy lời đã tắt xuống −49…−52 dBFS, chỉ còn một gợn nhỏ −44 dBFS ở 20 ms cuối (dư âm xử lý tempo), không cắt chữ; bản mix có fade và nhịp thở che phần này. Lặng giữa câu tối đa 0,36 s.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset Xuân Vĩnh +2,5 nửa cung cho mọi đoạn. Cao độ 122,6–135,6 Hz, trung vị 127 Hz, độ lệch 1,74 nửa cung. Tốc độ 4,01–5,10 âm tiết/giây, trung vị 4,55, đúng nhịp chậm chủ dự án chốt (tempo 1.07, nghỉ câu 0,3 s, nghỉ hỏi 0,4 s). Chọn lượt có biên độ cao độ lớn nhất (--lively 1.0) để giọng lên xuống, nhấn nhá.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Nhịp theo dấu câu: ngừng sau câu chấm/hỏi ở mọi đoạn nhiều câu (S01-03 sau ''mềm và tròn.'', S02-01 sau ''chăng?'' và trước ''Không!'', S03-02, S04-02, S05-01). Câu hỏi ''Làm sao lại ra được góc vuông?'' và ''Lỗ ra hình vuông chăng?'' có nghỉ hỏi 0,4 s.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

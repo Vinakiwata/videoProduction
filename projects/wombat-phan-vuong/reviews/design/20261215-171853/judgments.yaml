@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng SVG thật + PNG linh vật (/tmp/wb/c1.png, c2.png; _src/ve_hinh.py + canh.py) cả 14 khung, mỗi khung một điểm nhìn chính: khung 0 wombat nâu + khối phân vuông lớn trên rừng xanh đậm, chữ ''phân khối vuông!'' 80 px, nhãn ''Động vật kỳ lạ #13''; đống khối vuông có khối bật bay; ống tròn vs khối + dấu hỏi + Khỉ thắc mắc; lỗ tròn bị gạch; wombat mờ có xương hông nét đứt bị gạch; đoạn ruột cuối tô sáng; thành ruột dải cứng mềm + bóng cam + Khỉ ngạc nhiên; túi đất nặn có que kem; túi bị bóp vuông; mặt cắt ruột xoay; wombat bên đá có khối vuông + Khỉ vui; khoảng ngắt 1 giây cùng cảnh không chữ; cá heo; màn kết. Không quá 2 sơ đồ liền nhau (S01-03/S02-01, S03-01/S03-02, S04-03 đứng riêng). Không khung rối hay trùng nhau liền kề.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng lời và nguồn: khối vuông thành hình ở khoảng 8% cuối ruột, không phải ở hậu môn (Yang et al. 2021 Soft Matter SRC1; Smithsonian SRC2); bơm bóng vào ruột thấy thành ruột có vùng cứng, vùng mềm xen kẽ (SRC1, PBS NOVA SRC3); phân khô, không lăn, dùng đánh dấu lãnh thổ trên đá (SRC2, Physics World SRC4). Lỗ tròn và xương hông bị gạch đúng giả thuyết sai trong SRC2/SRC3. Túi đất nặn có que kem là ví dụ đời thường, ghi rõ là minh hoạ. Sơ đồ ruột giản lược, không đúng tỉ lệ.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '8 SFX, mỗi cái gắn một hành động: whoosh nhẹ khung 0; pop chữ ''cả trăm viên''; pop Khỉ thắc mắc; click lỗ vuông bị gạch; pop Khỉ ngạc nhiên; pop chữ ''nặn thành khối vuông''; pop Khỉ vui; click nút THEO DÕI. Tối đa 3 mỗi 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; wombat vẽ theo bản chủ dự án duyệt 15/12 (wombat.py); cảnh rừng, bàn gỗ, biển chỉ dùng scene_palette; sơ đồ chỉ dùng 7 màu nhận diện trên nền #0B3D91; không #1B1B1F, không đỏ; chữ là phần tử chữ thật có tấm nền; khung 0 tương phản mạnh theo bài học số liệu 28 ngày.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá, ≤ 5 từ/dòng: ''phân khối vuông!'', ''cả trăm viên!'', ''góc vuông?'', ''lỗ vuông? không!'', ''xương? không!'', ''đoạn ruột cuối'', ''chỗ cứng, chỗ mềm!'', ''túi có que kem'', ''mặt phẳng, cạnh cứng'', ''nặn thành khối vuông!'', ''không lăn đi!'', ''cá heo!'', ''Cảm ơn bạn đã xem!''. Không ''='' hay ''→''. design lint DSN-A07 SẠCH (đủ thời gian đọc).'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (13 SVG + PNG Khỉ/logo) và ghép đúng ô (/tmp/wb/c1.png, c2.png): wombat và vật chính nằm trong vùng an toàn; Khỉ ở góc phải dưới không che sơ đồ; chữ trong khung đỏ vùng an toàn; cảnh luôn là lớp dưới cùng.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: wombat, cá heo, túi đất nặn, que kem giản lược; không logo, không nhân vật có bản quyền; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 47 s, không khung nào dài quá 6 s mà không đổi: S03-01 dài nhất (~7 s) có viên tròn trôi ngang dọc ruột, khối vuông trôi, vùng tô sáng nhấp nháy; sơ đồ có bob/pulse/rotate; cảnh có wombat bob, khối bật bay, tay bóp. Câu hỏi chính ở ~8 s, cơ chế sau ~50%, lời giải ví dụ đời thường ở 1/3 cuối, khoảng ngắt 1 s trước teaser.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: rừng cùng nền ở khung 0, đống phân, X-quang, đá (wombat cùng hướng nhìn phải); túi đất nặn cùng bàn S04-01 → S04-02 (tròn → vuông, cùng que kem); cảnh đá S05-01 giữ nguyên qua khoảng ngắt S05-02; câu cuối vòng về khung 0 (khối vuông). Nhân quả đi trái → phải (viên tròn → khối vuông dọc ruột).'
+  fix: ''

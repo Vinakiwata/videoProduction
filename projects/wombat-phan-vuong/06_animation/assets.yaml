@@ -1,0 +1,358 @@
+assets:
+- id: A-WB-KHOI
+  file: assets/A-WB-KHOI.svg
+  kind: scene
+  description: 'Rừng xanh đậm: wombat nâu to bên một khối phân vuông lớn nhìn chéo ba mặt'
+  layers:
+  - wombat
+  - cube
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wombat
+    recipe: bob
+    amp: 8
+    ax: 10
+    period_s: 1.4
+  - layer: cube
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 1.0
+- id: A-WB-DONG
+  file: assets/A-WB-DONG.svg
+  kind: scene
+  description: 'Rừng: đống khối vuông nhỏ xếp chồng, vài khối bật bay ra'
+  layers:
+  - pile
+  - fly
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fly
+    recipe: bob
+    amp: 40
+    ax: 20
+    period_s: 0.8
+  - layer: pile
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+- id: A-WB-XRAY
+  file: assets/A-WB-XRAY.svg
+  kind: scene
+  description: Wombat mờ, viền xương hông nét đứt trắng, dấu gạch chéo cam lớn
+  layers:
+  - wombat
+  - bones
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: bones
+    recipe: dashflow
+    speed: 40
+  - layer: wombat
+    recipe: bob
+    amp: 6
+    ax: 8
+    period_s: 1.6
+- id: A-WB-TUI
+  file: assets/A-WB-TUI.svg
+  kind: scene
+  description: 'Bàn gỗ: hai bàn tay bóp một túi đất nặn cam tròn có bốn que kem dán dọc thân'
+  layers:
+  - bag
+  - sticks
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hands
+    recipe: bob
+    amp: 0
+    ax: 24
+    period_s: 0.8
+  - layer: bag
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: sticks
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+- id: A-WB-TUI-VUONG
+  file: assets/A-WB-TUI-VUONG.svg
+  kind: scene
+  description: 'Bàn gỗ: túi đất nặn bị bóp thành hình vuông, bốn que kem thành bốn cạnh'
+  layers:
+  - bag
+  - sticks
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hands
+    recipe: bob
+    amp: 0
+    ax: 18
+    period_s: 0.8
+  - layer: sticks
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.7
+  - layer: bag
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+- id: A-WB-DA
+  file: assets/A-WB-DA.svg
+  kind: scene
+  description: 'Rừng: wombat bên tảng đá xám có vài khối vuông nằm yên trên đỉnh'
+  layers:
+  - rock
+  - cubes
+  - wombat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wombat
+    recipe: bob
+    amp: 8
+    ax: 16
+    period_s: 1.4
+  - layer: cubes
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-CA-HEO
+  file: assets/A-CA-HEO.svg
+  kind: scene
+  description: 'Teaser: cá heo xám nổi sát mặt biển, mắt nhắm'
+  layers:
+  - dolphin
+  - waves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dolphin
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.8
+  - layer: waves
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+- id: A-ONG-KHOI
+  file: assets/A-ONG-KHOI.svg
+  kind: diagram
+  description: 'Sơ đồ: ống mềm tròn bên trái, khối vuông bên phải, dấu hỏi vàng'
+  layers:
+  - tube
+  - box
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+  - layer: box
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+  - layer: tube
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+- id: A-LO
+  file: assets/A-LO.svg
+  kind: diagram
+  description: 'Sơ đồ: lỗ tròn, khung vuông nét đứt bên trong, dấu gạch chéo cam'
+  layers:
+  - hole
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: hole
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+- id: A-RUOT
+  file: assets/A-RUOT.svg
+  kind: diagram
+  description: 'Sơ đồ: ống ruột uốn lượn, viên tròn ở đầu, khối vuông nhỏ ở đoạn cuối được tô sáng'
+  layers:
+  - gut
+  - blobs
+  - glow
+  - cubes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blobs
+    recipe: bob
+    amp: 0
+    ax: 30
+    period_s: 1.2
+  - layer: cubes
+    recipe: bob
+    amp: 0
+    ax: 20
+    period_s: 1.2
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+- id: A-BONG
+  file: assets/A-BONG.svg
+  kind: diagram
+  description: 'Sơ đồ: thành ruột có dải cứng nâu và dải mềm sáng xen kẽ, quả bóng cam phồng ở giữa'
+  layers:
+  - wall
+  - balloon
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: balloon
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: balloon
+    recipe: bob
+    amp: 0
+    ax: 20
+    period_s: 1.0
+  - layer: wall
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+- id: A-CAT-RUOT
+  file: assets/A-CAT-RUOT.svg
+  kind: diagram
+  description: 'Sơ đồ mặt cắt ruột: vòng chia tám dải cứng mềm xen kẽ xoay chậm, khối tròn mờ dần thành khối vuông cam ở giữa'
+  layers:
+  - ring
+  - core
+  - round
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: rotate
+    center:
+    - 300
+    - 340
+    period_s: 6
+  - layer: round
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.2
+  - layer: core
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao ra góc vuông?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — thành ruột chỗ cứng chỗ mềm
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — khối vuông không lăn đi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

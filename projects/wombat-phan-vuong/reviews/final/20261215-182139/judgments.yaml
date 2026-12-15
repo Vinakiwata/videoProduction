@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 13/13 đoạn giọng; phụ đề master trùng từng chữ với script.yaml (211/211 từ). Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (14 khung hình + khung cuối). Mạch đi một chiều: móc hai sự thật lạ (0–7 s) → câu hỏi chính ''góc vuông?'' 7 s → loại hai giả thuyết (10–16 s) → hai manh mối ruột cuối, chỗ cứng chỗ mềm (16–28 s) → ví dụ túi đất nặn que kem (28–35 s) → ruột nặn khối vuông (35–40 s) → lợi ích không lăn đi (40–45 s) → ngắt 1 s → teaser cá heo → theo dõi.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn dưới ngưỡng dài nhất 2,3 s (32,0–34,3 s túi vuông; 49,2–51,4 s đuôi màn kết), không đoạn nào ≥ 4 s. freezedetect 3 s trên bản render: không có.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''phân khối vuông!'', ''cả trăm viên!'', ''góc vuông?'', ''lỗ vuông? không!'', ''xương? không!'', ''đoạn ruột cuối'', ''chỗ cứng, chỗ mềm!'', ''túi có que kem'', ''mặt phẳng, cạnh cứng'', ''nặn thành khối vuông!'', ''không lăn đi!'', ''cá heo!'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''); nhãn loạt ''Động vật kỳ lạ #13'' đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: kênh bỏ nhãn AI trên video từ 08/12/2026 theo quyết định chủ dự án (không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); khung cuối 51,4 s trong mobile.png không có nhãn, đúng quyết định. Chủ dự án tự gắn nhãn AI trên từng nền tảng khi đăng.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 89/100.
+
+    - Nội dung 19/20: hai sự thật lạ ở móc, loại hai giả thuyết sai, hai manh mối từ nghiên cứu bình duyệt (Yang 2021 Soft Matter) và 3 nguồn báo khoa học; lời giải bằng ví dụ túi đất nặn que kem dễ hiểu; câu cuối vòng về khối vuông. Trừ 1: chưa nói vì sao phân khô (ruột hút nước) — cắt để giữ nhịp.
+
+    - Hình ảnh 17/20: khung 0 tương phản mạnh, wombat đúng bản duyệt, sơ đồ rõ. Trừ 3: sơ đồ ruột còn giản lược, mặt cắt ruột (35 s) hơi trừu tượng; X-quang xương mờ.
+
+    - Âm thanh 18/20: −14,0 LUFS, đỉnh −1,4 dBFS; giọng 4,55 âm tiết/giây theo nhịp chậm đã chốt, chọn lượt nhấn nhá nhất; SFX thấp hơn giọng ≥ 7,9 dB. Trừ 2: hai đoạn có gợn nhỏ −44 dBFS ở 20 ms cuối; chủ dự án chưa nghe xác nhận độ nhấn nhá.
+
+    - Nhịp độ 18/20: câu hỏi chính 7 s, đổi hình 2–5 s, không đoạn tĩnh ≥ 2,3 s, ngắt 1 s trước teaser. Trừ 2: S03-01 dài 6,8 s một khung.
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, nhãn loạt, màn kết. Trừ 3: teaser cá heo hình đơn giản.
+
+    3 việc cải thiện: (1) cảnh mặt cắt có hình cơ thể con vật làm khung tham chiếu; (2) tách khung >6 s thành hai; (3) teaser có chi tiết hé lộ hấp dẫn hơn.'
+  fix: ''
