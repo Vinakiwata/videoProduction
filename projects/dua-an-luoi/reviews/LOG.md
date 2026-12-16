@@ -19,3 +19,7 @@
 | 2026-12-16T22:07:44+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261216-220738/report.md](mix/20261216-220738/report.md) |
 | 2026-12-16T22:09:26+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261216-220908/report.md](final/20261216-220908/report.md) |
 | 2026-12-16T22:10:03+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261216-221001/report.md](package/20261216-221001/report.md) |
+| 2026-12-16T23:02:31+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261216-230230/report.md](brief/20261216-230230/report.md) |
+| 2026-12-16T23:02:34+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261216-230233/report.md](script/20261216-230233/report.md) |
+| 2026-12-16T23:02:54+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261216-230252/report.md](design/20261216-230252/report.md) |
+| 2026-12-16T23:03:29+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261216-230327/report.md](animatic/20261216-230327/report.md) |

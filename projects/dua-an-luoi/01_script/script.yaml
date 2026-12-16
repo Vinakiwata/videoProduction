@@ -1,13 +1,11 @@
 meta:
   title: Ăn dứa thì dứa cũng ăn bạn 🍍
   language: vi
-  target_duration_s: 85
+  target_duration_s: 75
   audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
-  goal: Sau khoảng 85 giây, người xem giải thích lại được vì sao dứa tươi làm rát lưỡi và làm thạch không đông (bromelain là kéo cắt đạm, cắt lớp nhầy trong miệng và gelatin), vì sao dứa hộp thì không (nhiệt làm hỏng enzyme), biết dùng dứa làm mềm thịt mà không ướp quá lâu, hiểu vì sao dạ dày không tự tiêu hoá chính nó (lớp nhầy và tế bào thay mới), và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
+  goal: Sau khoảng 75 giây, người xem giải thích lại được vì sao dứa tươi làm rát lưỡi (enzim bromelain cắt các sợi đạm của lớp nhầy bảo vệ lưỡi), thấy cùng cơ chế ở thạch không đông, hiểu vì sao dứa hộp thì không (nấu nóng làm enzim mất hình dạng), biết nướng hoặc luộc dứa để ăn không rát, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
   pronunciation:
     bromelain: brô mê lanh
-    pepsin: pép xin
-    gelatin: giê la tin
 sources:
 - id: SRC1
   title: 'Live Science: Why does eating pineapple make your mouth tingle?'
@@ -24,238 +22,186 @@ sources:
   url: https://www.dole.com/en-gb/blog/why-pineapples-burn-your-tongue
   accessed: '2026-12-16'
   note: cảm giác rát chỉ có ở dứa chưa chế biến, dứa hộp không gây rát; nướng hoặc luộc dứa vì bromelain không chịu được nhiệt cao
-- id: SRC4
-  title: 'Academy of Nutrition and Dietetics (eatright.org): All about pineapple'
-  url: https://www.eatright.org/food/food-groups/fruits/all-about-pineapple
-  accessed: '2026-12-16'
-  note: bromelain trong dứa tươi làm mềm thịt, nhất là miếng thịt dai rẻ tiền, bằng cách cắt sợi collagen; dứa hộp không làm mềm thịt được
-- id: SRC5
-  title: 'America''s Test Kitchen: Marinating myths'
-  url: https://www.americastestkitchen.com/how-tos/5562-marinating-myths
-  accessed: '2026-12-16'
-  note: enzyme như bromelain cắt collagen nhưng chỉ ở mặt thịt, để lâu làm mặt thịt nhão
-- id: SRC6
-  title: 'McGill Office for Science and Society: Why does pineapple make your mouth tickle?'
-  url: https://mcgill.ca/x/UqN
-  accessed: '2026-12-16'
-  note: dứa có kim tinh thể canxi oxalat (raphide) chích vào miệng, cùng bromelain và độ chua
-- id: SRC7
-  title: 'Joe Pastry: The case of the man-eating pineapple'
-  url: https://joepastry.com/?p=17755
-  accessed: '2026-12-16'
-  note: chưa ai biết chắc vì sao dứa có bromelain; một giả thuyết là chống côn trùng ăn dứa
-- id: SRC8
-  title: Allen A. & Flemström G. (1988) Gastroduodenal mucus bicarbonate barrier, PubMed 3053885
-  url: https://pubmed.ncbi.nlm.nih.gov/3053885/
-  accessed: '2026-12-16'
-  note: lớp gel nhầy phủ liên tục niêm mạc dạ dày, dày trung vị 180 micromet ở người; là hàng rào chặn pepsin, không cho cắt tế bào bên dưới
-- id: SRC9
-  title: 'University of Alaska Fairbanks, Alaska Science Forum: Why doesn''t the stomach digest itself?'
-  url: https://www.gi.alaska.edu/alaska-science-forum/why-doesnt-stomach-digest-itself
-  accessed: '2026-12-16'
-  note: lớp tế bào lót dạ dày liên tục hi sinh để bảo vệ lớp sâu; mỗi phút bong khoảng 500.000 tế bào, thay hết trong ba ngày
 - id: SRC10
   title: 'Mashed: What you can do to keep pineapple from hurting your tongue'
   url: https://mashed.com/370647/what-you-can-do-to-keep-pineapple-from-hurting-your-tongue
   accessed: '2026-12-16'
   note: tổn thương do bromelain tự hồi phục khi cơ thể tái tạo tế bào, không để lại triệu chứng kéo dài
+- id: SRC11
+  title: 'Pearson (Timberlake, Chemistry: An Introduction to General, Organic, and Biological Chemistry): fresh pineapple contains the enzyme bromelain'
+  url: https://www.pearson.com/channels/gob/textbook-solutions/timberlake-13th-edition-9780134421353/ch16-amino-acids-proteins-and-enzymes/fresh-pineapple-contains-the-enzyme-bromelain-that-hydrolyzes-peptide-bonds-in-p
+  accessed: '2026-12-16'
+  note: enzyme là chất xúc tác sinh học; nhiệt độ cao làm enzyme biến tính, đổi cấu trúc nên không còn cắt được liên kết đạm
 scenes:
 - id: S01
   title: Mở đầu
-  purpose: 'Đảo ngược: dứa ăn lại bạn; bằng chứng thạch; câu hỏi tươi và hộp; lời hứa dạ dày'
+  purpose: Đảo ngược; bằng chứng rát lưỡi với dứa tươi mà dứa hộp thì không; câu hỏi; lời hứa mẹo ăn không rát
   segments:
   - id: S01-01
     kind: voice
-    text: Khi bạn ăn dứa, quả dứa cũng đang ăn lại bạn.
-    visual: 'Khung 0 đang chuyển động: miếng dứa vàng bị cắn dở, những chiếc kéo nhỏ từ dứa nhảy lên lưỡi đỏ rát'
-    on_screen_text: dứa ăn lại bạn?
+    text: Mỗi miếng dứa bạn ăn, nó cũng đang ăn lại lưỡi bạn.
+    visual: 'Khung 0 đang chuyển động: cận cảnh chiếc lưỡi hồng, miếng dứa tươi mọng nước đặt lên, vài chấm đỏ rát hiện dần'
+    on_screen_text: dứa ăn lại lưỡi bạn?
     source_ids:
     - SRC1
     sfx:
     - whoosh nhẹ
-    est_duration_s: 2.5
+    est_duration_s: 2.7
   - id: S01-02
     kind: voice
-    text: Thả dứa tươi vào thạch, thạch không đông. Thả dứa hộp vào, thạch đông bình thường.
-    visual: 'Hai bát thạch: bát dứa tươi lỏng sóng sánh, bát dứa hộp đông rung rinh'
-    on_screen_text: 'tươi: không đông'
+    text: Ăn vài miếng dứa tươi, lưỡi đã rát. Vậy mà dứa đóng hộp, ăn cả lon cũng chẳng sao.
+    visual: Bên trái lưỡi đỏ rát cạnh miếng dứa tươi, bên phải lưỡi hồng bình thường cạnh lon dứa
+    on_screen_text: tươi rát, hộp không
     source_ids:
-    - SRC2
+    - SRC3
     sfx:
     - pop
-    est_duration_s: 3.5
+    est_duration_s: 4.2
   - id: S01-03
     kind: voice
-    text: Cùng là dứa. Vì sao một loại làm tan thạch, làm rát lưỡi, còn loại kia thì không?
-    visual: 'Hai miếng dứa cạnh nhau: tươi và hộp, dấu hỏi; Khỉ thắc mắc'
-    on_screen_text: cùng là dứa?
-    est_duration_s: 4.0
+    text: Cùng một loại quả. Vì sao dứa tươi làm rát, còn dứa hộp thì không?
+    visual: Miếng dứa tươi và lon dứa đứng cạnh nhau, dấu hỏi giữa; Khỉ thắc mắc
+    on_screen_text: vì sao?
+    est_duration_s: 3.3
   - id: S01-04
     kind: voice
-    text: Câu trả lời còn giải thích vì sao dạ dày bạn không tự tiêu hoá chính nó.
-    visual: Dạ dày giản lược có dấu hỏi
-    on_screen_text: dạ dày tự ăn mình?
-    source_ids:
-    - SRC8
-    est_duration_s: 3.8
+    text: Hiểu điều này, bạn sẽ biết cách ăn dứa tươi mà không rát lưỡi.
+    visual: Miếng dứa vàng trên đĩa, dấu tích
+    on_screen_text: ăn không rát
+    est_duration_s: 3.1
 - id: S02
-  title: Chiếc kéo cắt đạm
-  purpose: Bromelain là kéo cắt đạm; thạch là đạm nên tan; lưỡi là đạm, kéo cắt lớp nhầy nên rát; dứa còn có kim
+  title: Tấm áo mưa của lưỡi
+  purpose: Lưỡi phủ lớp nhầy như áo mưa, dệt từ sợi đạm
   segments:
   - id: S02-01
     kind: voice
-    text: Thủ phạm là brô mê lanh, một chiếc kéo cắt chất đạm có trong dứa tươi.
-    visual: Chuỗi hạt đạm dài, chiếc kéo vàng cắt thành từng mảnh
-    on_screen_text: kéo cắt đạm
+    text: Bắt đầu từ chính lưỡi bạn. Bề mặt lưỡi phủ một lớp nhầy mỏng, giống tấm áo mưa bảo vệ.
+    visual: 'Máy quay phóng vào lưỡi: vòng kính lúp mở ra, bên trong là hàng tế bào hồng phủ lớp nhầy trong suốt'
+    on_screen_text: tấm áo mưa
     source_ids:
     - SRC1
-    est_duration_s: 3.5
+    est_duration_s: 4.4
   - id: S02-02
     kind: voice
-    text: Thạch cũng làm từ đạm. Bị cắt vụn, thạch mất khung, không đông được.
-    visual: Lưới sợi đạm của thạch bị kéo cắt đứt, thạch chảy ra
-    on_screen_text: thạch mất khung
+    text: Tấm áo ấy được dệt từ những sợi đạm, đan vào nhau thành lưới.
+    visual: Trong kính lúp, lớp nhầy hiện rõ là các sợi đạm đan chéo thành lưới
+    on_screen_text: dệt từ sợi đạm
     source_ids:
-    - SRC2
+    - SRC1
     est_duration_s: 3.1
-  - id: S02-03
+- id: S03
+  title: Chiếc kéo của dứa
+  purpose: Dứa tươi có bromelain cắt sợi đạm; cắt áo mưa nên lưỡi rát
+  segments:
+  - id: S03-01
     kind: voice
-    text: Miệng bạn có lớp nhầy bảo vệ, cũng là đạm. Kéo cắt dần lớp ấy, nên lưỡi rát.
-    visual: 'Mặt cắt lưỡi: lớp nhầy mỏng dần dưới kéo, đỏ lên'
-    on_screen_text: cắt lớp nhầy
+    text: Dứa tươi lại mang theo một nhóm enzim tên là brô mê lanh. Việc của nó là cắt đứt sợi đạm, như kéo cắt chỉ.
+    visual: Từ miếng dứa, những hạt enzim vàng hình kéo nhỏ bay xuống lưới sợi đạm
+    on_screen_text: enzim cắt đạm
+    source_ids:
+    - SRC1
+    est_duration_s: 5.5
+  - id: S03-02
+    kind: voice
+    text: Ăn dứa, enzim cắt dần tấm áo mưa. Lớp thịt lưỡi bên dưới lộ ra, nên bạn thấy rát.
+    visual: Trong kính lúp, kéo cắt đứt từng sợi, lưới thủng dần, tế bào hồng lộ ra ửng đỏ
+    on_screen_text: áo thủng, lưỡi rát
     source_ids:
     - SRC1
     sfx:
     - click
-    est_duration_s: 4.0
-  - id: S02-04
-    kind: voice
-    text: Dứa còn có kim tinh thể li ti, chích vào miệng khi nhai.
-    visual: Kim tinh thể trắng nhỏ trong thịt dứa, phóng to
-    on_screen_text: kim li ti
-    source_ids:
-    - SRC6
-    est_duration_s: 2.9
-- id: S03
-  title: Nhiệt phá kéo
-  purpose: Dứa hộp được đun nóng, nhiệt làm kéo biến dạng; mẹo nướng hoặc luộc dứa
+    est_duration_s: 4.2
+- id: S04
+  title: Thấy tận mắt bằng thạch
+  purpose: Thạch cũng dệt từ sợi đạm; dứa tươi làm thạch không đông — bằng chứng cùng cơ chế
   segments:
-  - id: S03-01
+  - id: S04-01
     kind: voice
-    text: Còn dứa hộp thì đã được đun nóng. Nhiệt làm kéo biến dạng, hết cắt được.
-    visual: Nồi đun hộp dứa, chiếc kéo cong vẹo mềm oặt
-    on_screen_text: nhiệt bẻ cong kéo
+    text: Muốn tận mắt thấy chiếc kéo ấy? Hãy nhìn bát thạch. Thạch đông lại cũng nhờ lưới sợi đạm.
+    visual: Bát thạch đỏ đông, kính lúp cho thấy bên trong là lưới sợi đạm giữ nước
+    on_screen_text: thạch cũng là lưới
     source_ids:
     - SRC2
-    - SRC3
-    est_duration_s: 3.5
-  - id: S03-02
+    est_duration_s: 4.2
+  - id: S04-02
     kind: voice
-    text: Vì thế dứa hộp không làm tan thạch, cũng chẳng làm rát lưỡi.
-    visual: Bát thạch dứa hộp đông, lưỡi bình thường; dấu tích
+    text: Thả dứa tươi vào, enzim cắt nát lưới, thạch cứ lỏng mãi, không đông được.
+    visual: 'Thả miếng dứa tươi vào bát thạch thứ hai: lưới bị cắt, thạch lỏng sóng sánh'
+    on_screen_text: thạch không đông
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 3.3
+- id: S05
+  title: Vì sao dứa hộp vô hại
+  purpose: Đóng hộp có nấu nóng; enzim cũng là đạm cuộn, gặp nóng duỗi ra mất hình, hết cắt; thạch đông bình thường
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Còn dứa hộp? Khi đóng hộp, dứa được nấu nóng.
+    visual: Nồi nóng bốc hơi, lon dứa bên cạnh
+    on_screen_text: dứa hộp đã nấu
+    source_ids:
+    - SRC2
+    est_duration_s: 2.2
+  - id: S05-02
+    kind: voice
+    text: Bản thân enzim cũng là một sợi đạm cuộn thành hình chiếc kéo. Gặp nóng, nó duỗi ra, mất hình, hết cắt được.
+    visual: Trong kính lúp, chiếc kéo enzim duỗi thẳng thành sợi chỉ mềm oặt khi lửa nóng
+    on_screen_text: nóng làm kéo hỏng
+    source_ids:
+    - SRC11
+    - SRC2
+    est_duration_s: 5.1
+  - id: S05-03
+    kind: voice
+    text: Vì thế dứa hộp không làm rát lưỡi, thả vào thạch thì thạch vẫn đông.
+    visual: Bát thạch có dứa hộp đông bình thường, lưỡi hồng; dấu tích
     on_screen_text: 'hộp: vô hại'
     source_ids:
     - SRC2
     - SRC3
-    est_duration_s: 2.9
-  - id: S03-03
+    est_duration_s: 3.3
+- id: S06
+  title: Mẹo và kết
+  purpose: 'Lời hứa: nướng hoặc luộc cho nóng đều; lưỡi tự lành; khép vòng; teaser; CTA'
+  segments:
+  - id: S06-01
     kind: voice
-    text: 'Mẹo cho bạn: nướng hay luộc dứa một chút, lưỡi sẽ đỡ rát.'
-    visual: Lát dứa nướng có vệt cháy trên vỉ
-    on_screen_text: nướng dứa!
+    text: Vậy muốn ăn dứa tươi không rát, hãy nướng hoặc luộc qua cho nóng đều. Chiếc kéo sẽ hỏng trước khi chạm tới lưỡi bạn.
+    visual: Lát dứa trên chảo nóng xèo xèo, vệt nướng vàng nâu
+    on_screen_text: nướng qua là hết rát
     source_ids:
     - SRC3
     sfx:
     - pop
-    est_duration_s: 2.9
-- id: S04
-  title: Vì sao cây có kéo, và người dùng kéo
-  purpose: 'Câu hỏi giữa video: vì sao cây có kéo (chưa chắc, giả thuyết chống côn trùng); dùng kéo làm mềm thịt, ướp lâu thì nhão'
-  segments:
-  - id: S04-01
+    est_duration_s: 5.5
+  - id: S06-02
     kind: voice
-    text: Nhưng vì sao cây dứa lại mang kéo? Các nhà khoa học vẫn chưa chắc.
-    visual: Cây dứa trên đồi, dấu hỏi lớn; Khỉ ngạc nhiên
-    on_screen_text: vì sao mang kéo?
-    source_ids:
-    - SRC7
-    est_duration_s: 3.3
-  - id: S04-02
-    kind: voice
-    text: 'Một giả thuyết: kéo giúp cây chống sâu bọ, vì thân sâu cũng làm từ đạm.'
-    visual: Con sâu bò tới lá dứa, kéo vàng chặn lại
-    on_screen_text: chống sâu bọ?
-    source_ids:
-    - SRC7
-    est_duration_s: 3.5
-  - id: S04-03
-    kind: voice
-    text: 'Con người thì đưa kéo ấy vào bếp: ướp thịt dai với dứa tươi, thịt mềm hơn.'
-    visual: Miếng thịt bò dai, nước dứa rưới lên, sợi thịt tách ra
-    on_screen_text: ướp thịt mềm
-    source_ids:
-    - SRC4
-    est_duration_s: 3.8
-  - id: S04-04
-    kind: voice
-    text: Nhưng ướp quá lâu, mặt thịt bị cắt nát, nhão bở. Ướp ngắn thôi, rồi nấu ngay.
-    visual: Đồng hồ chạy, mặt thịt nhão; dấu gạch chéo rồi đồng hồ ngắn có tích
-    on_screen_text: ướp ngắn thôi
-    source_ids:
-    - SRC5
-    est_duration_s: 3.8
-- id: S05
-  title: Dạ dày của bạn
-  purpose: 'Lời hứa: dạ dày có kéo pepsin; lớp nhầy chặn kéo; tế bào thay mới; miệng cũng tự lành'
-  segments:
-  - id: S05-01
-    kind: voice
-    text: Còn dạ dày? Nó cũng tiết ra kéo cắt đạm, tên là pép xin. Sao nó không tự cắt mình?
-    visual: Dạ dày giản lược, kéo đỏ bên trong; dấu hỏi
-    on_screen_text: kéo trong dạ dày
-    source_ids:
-    - SRC8
-    est_duration_s: 4.4
-  - id: S05-02
-    kind: voice
-    text: Vì thành dạ dày phủ một lớp nhầy dày chặn kéo. Còn tế bào bên dưới, ba ngày là thay mới hết.
-    visual: 'Mặt cắt thành dạ dày: lớp nhầy như tấm khiên, kéo bật ra; tế bào mới đẩy lên'
-    on_screen_text: khiên nhầy
-    source_ids:
-    - SRC8
-    - SRC9
-    sfx:
-    - pop
-    est_duration_s: 4.9
-  - id: S05-03
-    kind: voice
-    text: Miệng bạn cũng tự làm mới như thế. Ăn dứa xong, lưỡi rát một chút rồi sẽ tự lành.
-    visual: Lưỡi đỏ dần trở lại hồng; Khỉ vui
+    text: Lỡ rát rồi cũng đừng lo. Tấm áo mưa tự dệt lại rất nhanh, rát chỉ một lúc thôi.
+    visual: 'Kính lúp: lưới sợi đạm dệt lại, lưỡi hồng trở lại; Khỉ vui'
     on_screen_text: lưỡi tự lành
     source_ids:
     - SRC10
     est_duration_s: 4.2
-- id: S06
-  title: Kết
-  purpose: Khép vòng câu mở; lặng 1 s; teaser chuối; CTA
-  segments:
-  - id: S06-01
+  - id: S06-03
     kind: voice
-    text: Quả dứa ăn bạn thật. Nhưng nó chỉ gặm được lớp áo ngoài, còn cơ thể bạn may lại ngay.
-    visual: Miếng dứa với kéo nhỏ; lưỡi có tấm khiên hồng
+    text: Dứa tươi ăn lưỡi bạn thật. Nhưng chỉ khi chiếc kéo của nó còn nguyên vẹn.
+    visual: Lưỡi và miếng dứa như cảnh mở đầu, chiếc kéo nhỏ
     on_screen_text: dứa ăn bạn thật!
-    est_duration_s: 4.4
-  - id: S06-02
+    est_duration_s: 3.5
+  - id: S06-04
     kind: silent
     est_duration_s: 1.0
     visual: Miếng dứa nằm yên, không chữ
-  - id: S06-03
+  - id: S06-05
     kind: voice
     text: 'Dứa đánh kẻ ăn. Tập sau: có quả lại muốn được ăn, và nó ra hiệu bằng khí.'
     visual: 'Teaser: quả chuối vàng, làn khí nhẹ lan ra'
     on_screen_text: 'tập sau: quả ra hiệu'
     est_duration_s: 4.0
-  - id: S06-04
+  - id: S06-06
     kind: voice
     text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
     visual: Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI

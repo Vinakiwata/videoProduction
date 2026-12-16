@@ -5,135 +5,244 @@ palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B
 fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
 scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
 text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
-style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Dứa vẽ mới (miếng nêm thịt vàng, vỏ nâu, lõi nhạt; quả nguyên mắt chéo, vương miện lá xanh); bromelain vẽ thành những chiếc kéo nhỏ. Khung đầu đang chuyển động (kéo nhỏ nhảy từ miếng dứa lên lưỡi) theo bài học giữ chân 16/12/2026. Cảnh bếp nền trời xanh nhạt để dứa vàng nổi; sơ đồ (dạ dày, kéo cắt chuỗi đạm, lớp nhầy, kim tinh thể, sâu, khiên nhầy) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #4'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng, bóng), nét tròn. Bản làm lại 16/12 tối theo nhận xét chủ dự án, một mạch hình liền — chiếc lưỡi thật và miếng dứa tươi, rồi kính lúp phóng vào bề mặt lưỡi thấy lớp nhầy là lưới sợi đạm trắng trên hàng tế bào hồng; enzim brô mê lanh vẽ thành những chiếc kéo nhỏ màu cam cắt lưới; thạch cũng nhìn qua kính lúp thấy cùng lưới sợi; nhiệt làm chiếc kéo duỗi thành sợi chỉ. Không dùng sơ đồ trừu tượng nền xanh. Khung đầu đang chuyển động (máy quay phóng dần, chấm rát nhấp nháy, kéo nhảy). Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #4'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
 # Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
 assets:
-- id: A-DUA-CAN
+- id: A-LUOI-DUA
   kind: scene
-  description: 'Bếp nền trời xanh nhạt: miếng dứa vàng hình nêm bị cắn một miếng, ba chiếc kéo nhỏ màu xám nhảy xuống chiếc lưỡi đỏ bên dưới'
+  description: Cận cảnh chiếc lưỡi hồng có khối, rãnh giữa, gai vị giác li ti; miếng dứa tươi vàng mọng nước đặt lên; ba chiếc kéo enzim cam nhỏ; chấm đỏ rát nhấp nháy
   colors:
-  - '#5E5E66'
+  - '#5B7DB1'
   - '#6B4A2E'
   - '#8A5A2B'
   - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-SO-SANH
+  kind: scene
+  description: 'Chia đôi bằng nét đứt: trái lưỡi đỏ rát với miếng dứa tươi, phải lưỡi hồng bình thường với lon dứa bạc'
+  colors:
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
   - '#A8231B'
   - '#B4B4BC'
   - '#E0362B'
   - '#E3BC78'
   - '#F2D49B'
   - '#FF7A2F'
-- id: A-HAI-BAT
-  kind: scene
-  description: 'Bàn gỗ: hai bát trắng — bát trái thạch đỏ lỏng sóng sánh có miếng dứa tươi, bát phải thạch đỏ đông thành khối có miếng dứa hộp'
-  colors:
-  - '#6B4A2E'
-  - '#8A5A2B'
-  - '#8AA6CF'
-  - '#A8231B'
-  - '#B4B4BC'
-  - '#E0362B'
-  - '#E3BC78'
   - '#FFFFFF'
-- id: A-TUOI-HOP
+- id: A-HOI
   kind: scene
-  description: 'Bàn gỗ: miếng dứa tươi bên trái, lon dứa hộp màu bạc bên phải'
+  description: 'Bàn gỗ: miếng dứa tươi bên trái, lon dứa bên phải, dấu hỏi cam lớn ở giữa'
   colors:
+  - '#5B7DB1'
   - '#6B4A2E'
   - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
+  - '#A8231B'
   - '#B4B4BC'
+  - '#E0362B'
   - '#E3BC78'
   - '#F2D49B'
   - '#FF7A2F'
-- id: A-THACH-TAN
-  kind: scene
-  description: 'Bàn gỗ: bát thạch lỏng to, các sợi lưới thạch đỏ đứt đoạn, chiếc kéo xám lớn phía trên'
-  colors:
-  - '#5E5E66'
-  - '#6B4A2E'
-  - '#8A5A2B'
-  - '#8AA6CF'
-  - '#A8231B'
-  - '#B4B4BC'
-  - '#E0362B'
-  - '#E3BC78'
   - '#FFFFFF'
-- id: A-NOI-DUN
+- id: A-DIA-DUA
   kind: scene
-  description: 'Bếp: nồi xám trên bếp lửa cam bốc hơi, chiếc kéo xám bị cong oặt phía trên'
-  colors:
-  - '#5E5E66'
-  - '#6B4A2E'
-  - '#8A5A2B'
-  - '#8AA6CF'
-  - '#8C8C94'
-  - '#B4B4BC'
-  - '#FF7A2F'
-  - '#FFFFFF'
-- id: A-BAT-DONG
-  kind: scene
-  description: 'Bàn gỗ: bát thạch đỏ đông thành khối có miếng dứa hộp, dấu tích xanh lá'
+  description: 'Bàn gỗ: đĩa trắng ba miếng dứa vàng, dấu tích xanh lá'
   colors:
   - '#5AA84C'
+  - '#5B7DB1'
   - '#6B4A2E'
   - '#8A5A2B'
   - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
   - '#B4B4BC'
   - '#E0362B'
   - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
   - '#FFFFFF'
-- id: A-DUA-NUONG
+- id: A-KL-AO
   kind: scene
-  description: 'Bếp: hai lát dứa tròn trên vỉ nướng có vệt cháy, lửa cam bên dưới'
+  description: 'Kính lúp lớn đặt trên chiếc lưỡi: bên trong là hàng tế bào hồng, phủ một lớp nhầy xanh trong là lưới sợi đạm trắng đan chéo'
   colors:
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5B7DB1'
   - '#5E5E66'
   - '#6B4A2E'
   - '#8A5A2B'
   - '#8AA6CF'
   - '#8C8C94'
-  - '#E3BC78'
-  - '#F2D49B'
-  - '#FF7A2F'
-- id: A-CAY-DUA
-  kind: scene
-  description: 'Ruộng: cây dứa có quả vàng mắt chéo, vương miện lá xanh, lá dài toả ra'
-  colors:
-  - '#2F7A3A'
-  - '#5AA84C'
-  - '#8A5A2B'
-  - '#8AA6CF'
-  - '#E3BC78'
-- id: A-UOP-THIT
-  kind: scene
-  description: 'Bàn gỗ: miếng thịt bò đỏ sẫm trên thớt, giọt nước dứa rơi từ miếng dứa phía trên'
-  colors:
-  - '#6B4A2E'
-  - '#8A5A2B'
-  - '#8AA6CF'
   - '#A8231B'
+  - '#E0362B'
   - '#E3BC78'
   - '#F2D49B'
   - '#FF7A2F'
   - '#FFFFFF'
-- id: A-THIT-NHAO
+- id: A-KL-KEO
   kind: scene
-  description: 'Bếp: bát thịt nhão đỏ nhạt lổn nhổn, đồng hồ treo tường kim chạy'
+  description: Như kính lúp lớp nhầy, thêm năm chiếc kéo enzim cam bay xuống lưới; miếng dứa ở góc trên
   colors:
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5B7DB1'
   - '#5E5E66'
   - '#6B4A2E'
   - '#8A5A2B'
   - '#8AA6CF'
+  - '#8C8C94'
   - '#A8231B'
   - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
   - '#FFFFFF'
-- id: A-AN-DUA
+- id: A-KL-THUNG
   kind: scene
-  description: 'Bàn gỗ: đĩa trắng ba miếng dứa vàng'
+  description: 'Kính lúp: lưới sợi đạm bị cắt đứt nhiều chỗ, tế bào bên dưới ửng đỏ; lưỡi phía sau có chấm rát'
   colors:
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5B7DB1'
+  - '#5E5E66'
   - '#6B4A2E'
   - '#8A5A2B'
   - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-THACH-DONG
+  kind: scene
+  description: 'Bàn gỗ: bát thạch đỏ đông thành khối bóng; kính lúp nhỏ góc trên thấy lưới sợi đạm trắng giữ các giọt nước'
+  colors:
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-THACH-LONG
+  kind: scene
+  description: 'Bàn gỗ: miếng dứa tươi rơi vào bát thạch lỏng sóng sánh; kính lúp nhỏ thấy lưới bị kéo enzim cắt nát'
+  colors:
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NOI
+  kind: scene
+  description: 'Bếp: nồi inox bốc hơi trên lửa, lon dứa trong nồi'
+  colors:
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KL-DUOI
+  kind: scene
+  description: 'Kính lúp: chiếc kéo enzim cam lớn, mũi tên trắng, rồi kéo duỗi thành sợi chỉ cam ngoằn ngoèo; lửa bên dưới'
+  colors:
+  - '#4A98D6'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-THACH-HOP
+  kind: scene
+  description: 'Bàn gỗ: bát thạch đỏ đông bình thường có các khoanh dứa hộp, dấu tích xanh lá'
+  colors:
+  - '#5AA84C'
+  - '#5B7DB1'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHAO
+  kind: scene
+  description: 'Bếp: chảo nóng hai lát dứa có vệt nướng nâu, hơi bốc, lửa nhỏ dưới chảo'
+  colors:
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KL-LANH
+  kind: scene
+  description: 'Kính lúp trên lưỡi: lưới sợi đạm dệt lại đầy đủ, tế bào hồng tươi'
+  colors:
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#E0362B'
   - '#E3BC78'
   - '#F2D49B'
   - '#FF7A2F'
@@ -145,53 +254,7 @@ assets:
   - '#145A9E'
   - '#8A5A2B'
   - '#E3BC78'
-  - '#FFFFFF'
-- id: A-DA-DAY-HOI
-  kind: diagram
-  description: 'Sơ đồ: dạ dày cam giản lược và dấu hỏi vàng'
-  colors:
-  - '#FD8305'
-  - '#FFC907'
-- id: A-KEO-CAT
-  kind: diagram
-  description: 'Sơ đồ: chuỗi hạt đạm trắng dài, chiếc kéo vàng cắt đứt, bên dưới là các mảnh hạt rời'
-  colors:
-  - '#FFC907'
-  - '#FFFFFF'
-- id: A-LOP-NHAY
-  kind: diagram
-  description: Sơ đồ mặt cắt lưỡi cam với lớp nhầy trắng mỏng phía trên, chiếc kéo vàng cắt vào lớp nhầy
-  colors:
-  - '#FD8305'
-  - '#FFC907'
-  - '#FFFFFF'
-- id: A-KIM
-  kind: diagram
-  description: 'Sơ đồ: miếng dứa vàng phóng to, các kim tinh thể trắng li ti bên trong'
-  colors:
-  - '#FFC907'
-  - '#FFFFFF'
-- id: A-SAU
-  kind: diagram
-  description: 'Sơ đồ: lá dứa xanh lá, con sâu trắng bò tới, chiếc kéo vàng chặn, dấu gạch chéo cam'
-  colors:
-  - '#669F2D'
-  - '#FD8305'
-  - '#FFC907'
-  - '#FFFFFF'
-- id: A-DA-DAY-KEO
-  kind: diagram
-  description: 'Sơ đồ: dạ dày cam có chiếc kéo trắng bên trong và dấu hỏi vàng'
-  colors:
-  - '#FD8305'
-  - '#FFC907'
-  - '#FFFFFF'
-- id: A-KHIEN-NHAY
-  kind: diagram
-  description: 'Sơ đồ mặt cắt thành dạ dày: hàng tế bào cam, lớp nhầy trắng như tấm khiên phía trên, chiếc kéo vàng bị chặn'
-  colors:
-  - '#FD8305'
-  - '#FFC907'
+  - '#F2D49B'
   - '#FFFFFF'
 - id: A-NUT-THEO-DOI
   kind: ui
@@ -201,7 +264,7 @@ assets:
   - '#FFC907'
 - id: A-KHI-THAM-HOI
   kind: mascot
-  description: Khỉ thắc mắc — cùng là dứa?
+  description: Khỉ thắc mắc — vì sao tươi rát, hộp không?
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -209,7 +272,7 @@ assets:
   expression: tham-hoi
 - id: A-KHI-NGAC-NHIEN
   kind: mascot
-  description: Khỉ ngạc nhiên — vì sao cây dứa mang kéo?
+  description: Khỉ ngạc nhiên — áo mưa bị cắt thủng
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -239,24 +302,25 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Đảo ngược ngay khung 0: dứa đang ăn lại bạn, kéo nhỏ nhảy lên lưỡi'
+  purpose: 'Đảo ngược ngay khung 0: miếng dứa đang ăn lại lưỡi bạn'
   background: '#0B3D91'
   focal: e0
   camera:
-    move: static
+    move: zoom_in
+    amount: 0.08
   transition_in: cut
   elements:
   - id: e0
-    asset: A-DUA-CAN
+    asset: A-LUOI-DUA
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'dứa ăn
+    text: 'dứa ăn lại
 
-      lại bạn?'
+      lưỡi bạn?'
     style: label
     font_px: 80
     color: '#FFC907'
@@ -279,13 +343,13 @@ shots:
   - name: whoosh nhẹ
     target: e0
     event: enter
-  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (kéo nhảy, lưỡi đỏ nhấp nháy); chữ móc 80 px; nhãn loạt.
+  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (máy quay phóng dần, chấm rát nhấp nháy, kéo nhảy); chữ móc 80 px; nhãn loạt.
 - id: S01-02-a
   segment: S01-02
   span:
   - 0
   - 1
-  purpose: 'Bằng chứng: dứa tươi làm thạch không đông, dứa hộp thì đông'
+  purpose: 'Bằng chứng: dứa tươi làm rát, dứa hộp ăn cả lon không sao'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -293,22 +357,24 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-HAI-BAT
+    asset: A-SO-SANH
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'tươi: không đông'
+    text: 'tươi rát,
+
+      hộp không'
     style: label
     font_px: 72
     color: '#FFC907'
-    box: &id001
+    box: &id002
       x: 7
       y: 12
       w: 76
-      h: 6
+      h: 10.5
     enter:
       anim: fade
       at: 0.0
@@ -322,7 +388,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Câu hỏi: cùng là dứa, vì sao khác nhau; Khỉ thắc mắc'
+  purpose: 'Câu hỏi: cùng loại quả, vì sao khác; Khỉ thắc mắc'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -330,18 +396,22 @@ shots:
   transition_in: cut
   elements:
   - id: e0
-    asset: A-TUOI-HOP
+    asset: A-HOI
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: cùng là dứa?
+    text: vì sao?
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id001
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 6
     enter:
       anim: fade
       at: 0.0
@@ -349,8 +419,8 @@ shots:
   - id: e7
     asset: A-KHI-THAM-HOI
     box:
-      x: 38
-      y: 22
+      x: 8
+      y: 62
       w: 22
       h: 12.38
     enter:
@@ -367,55 +437,52 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Lời hứa: vì sao dạ dày không tự tiêu hoá'
+  purpose: 'Lời hứa: biết cách ăn dứa tươi không rát'
   background: '#0B3D91'
-  focal: e2
+  focal: e0
   camera:
     move: static
   transition_in: crossfade
   elements:
-  - id: e3
-    text: 'dạ dày
-
-      tự ăn mình?'
+  - id: e0
+    asset: A-DIA-DUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ăn không rát
     style: label
     font_px: 72
     color: '#FFC907'
-    box: &id003
-      x: 7
-      y: 12
-      w: 76
-      h: 10.5
+    box: *id001
     enter:
       anim: fade
       at: 0.0
       dur_s: 0.3
-  - id: e2
-    asset: A-DA-DAY-HOI
-    box: &id002
-      x: 7
-      y: 22
-      w: 76
-      h: 49.88
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
 - id: S02-01-a
   segment: S02-01
   span:
   - 0
   - 1
-  purpose: Bromelain là kéo cắt đạm
+  purpose: 'Phóng vào lưỡi: lớp nhầy như tấm áo mưa'
   background: '#0B3D91'
-  focal: e2
+  focal: e0
   camera:
-    move: static
-  transition_in: crossfade
+    move: zoom_in
+    amount: 0.06
+  transition_in: zoom_through
   elements:
-  - id: e3
-    text: kéo cắt đạm
+  - id: e0
+    asset: A-KL-AO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tấm áo mưa
     style: label
     font_px: 72
     color: '#FFC907'
@@ -424,113 +491,44 @@ shots:
       anim: fade
       at: 0.0
       dur_s: 0.3
-  - id: e2
-    asset: A-KEO-CAT
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
 - id: S02-02-a
   segment: S02-02
   span:
   - 0
   - 1
-  purpose: Thạch là đạm, bị cắt mất khung nên không đông
+  purpose: Áo mưa dệt từ sợi đạm đan thành lưới
   background: '#0B3D91'
   focal: e0
   camera:
-    move: static
-  transition_in: crossfade
+    move: zoom_in
+    amount: 0.12
+  transition_in: cut
   elements:
   - id: e0
-    asset: A-THACH-TAN
+    asset: A-KL-AO
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: thạch mất khung
+    text: 'dệt từ
+
+      sợi đạm'
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-- id: S02-03-a
-  segment: S02-03
-  span:
-  - 0
-  - 1
-  purpose: Kéo cắt lớp nhầy bảo vệ trong miệng nên lưỡi rát
-  background: '#0B3D91'
-  focal: e2
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e3
-    text: cắt lớp nhầy
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-  - id: e2
-    asset: A-LOP-NHAY
     box: *id002
     enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
-  sfx:
-  - name: click
-    target: e2
-    event: enter
-- id: S02-04-a
-  segment: S02-04
-  span:
-  - 0
-  - 1
-  purpose: Dứa còn có kim tinh thể li ti
-  background: '#0B3D91'
-  focal: e2
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e3
-    text: kim li ti
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id001
-    enter:
       anim: fade
       at: 0.0
       dur_s: 0.3
-  - id: e2
-    asset: A-KIM
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
 - id: S03-01-a
   segment: S03-01
   span:
   - 0
   - 1
-  purpose: Dứa hộp được đun nóng, nhiệt bẻ cong kéo
+  purpose: Dứa tươi có enzim brô mê lanh, cắt sợi đạm như kéo
   background: '#0B3D91'
   focal: e0
   camera:
@@ -538,20 +536,20 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-NOI-DUN
+    asset: A-KL-KEO
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'nhiệt bẻ
+    text: 'enzim
 
-      cong kéo'
+      cắt đạm'
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.0
@@ -561,7 +559,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Dứa hộp không làm tan thạch, không rát lưỡi
+  purpose: Enzim cắt thủng áo mưa, tế bào lộ ra nên rát; Khỉ ngạc nhiên
   background: '#0B3D91'
   focal: e0
   camera:
@@ -569,7 +567,185 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-BAT-DONG
+    asset: A-KL-THUNG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'áo thủng,
+
+      lưỡi rát'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+  - name: pop
+    target: e7
+    event: enter
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Thạch cũng đông nhờ lưới sợi đạm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THACH-DONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thạch
+
+      cũng là lưới'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Thả dứa tươi vào, lưới bị cắt, thạch không đông
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THACH-LONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thạch
+
+      không đông'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Dứa hộp đã được nấu nóng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'dứa hộp
+
+      đã nấu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Enzim cũng là đạm cuộn; gặp nóng duỗi ra, hết cắt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KL-DUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nóng làm
+
+      kéo hỏng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Dứa hộp không rát, thạch vẫn đông
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THACH-HOP
     box:
       x: 0
       y: 0
@@ -585,12 +761,12 @@ shots:
       anim: fade
       at: 0.0
       dur_s: 0.3
-- id: S03-03-a
-  segment: S03-03
+- id: S06-01-a
+  segment: S06-01
   span:
   - 0
   - 1
-  purpose: 'Mẹo: nướng hay luộc dứa'
+  purpose: 'Mẹo: nướng hoặc luộc cho nóng đều'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -598,18 +774,20 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-DUA-NUONG
+    asset: A-CHAO
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: nướng dứa!
+    text: 'nướng qua
+
+      là hết rát'
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id001
+    box: *id002
     enter:
       anim: fade
       at: 0.0
@@ -618,12 +796,12 @@ shots:
   - name: pop
     target: e2
     event: enter
-- id: S04-01-a
-  segment: S04-01
+- id: S06-02-a
+  segment: S06-02
   span:
   - 0
   - 1
-  purpose: 'Câu hỏi giữa video: vì sao cây dứa mang kéo; Khỉ ngạc nhiên'
+  purpose: Lưỡi tự dệt lại áo mưa; Khỉ vui
   background: '#0B3D91'
   focal: e0
   camera:
@@ -631,208 +809,7 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-CAY-DUA
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-  - id: e2
-    text: 'vì sao
-
-      mang kéo?'
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id003
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-  - id: e7
-    asset: A-KHI-NGAC-NHIEN
-    box:
-      x: 62
-      y: 56
-      w: 22
-      h: 12.38
-    enter:
-      anim: pop
-      at: 0.2
-      dur_s: 0.4
-      ease: back_out
-  sfx:
-  - name: pop
-    target: e7
-    event: enter
-- id: S04-02-a
-  segment: S04-02
-  span:
-  - 0
-  - 1
-  purpose: 'Một giả thuyết: kéo chống sâu bọ'
-  background: '#0B3D91'
-  focal: e2
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e3
-    text: chống sâu bọ?
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-  - id: e2
-    asset: A-SAU
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
-- id: S04-03-a
-  segment: S04-03
-  span:
-  - 0
-  - 1
-  purpose: Ướp thịt dai với dứa tươi, thịt mềm hơn
-  background: '#0B3D91'
-  focal: e0
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e0
-    asset: A-UOP-THIT
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-  - id: e2
-    text: ướp thịt mềm
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-- id: S04-04-a
-  segment: S04-04
-  span:
-  - 0
-  - 1
-  purpose: 'Ướp quá lâu thịt nhão: ướp ngắn rồi nấu ngay'
-  background: '#0B3D91'
-  focal: e0
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e0
-    asset: A-THIT-NHAO
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-  - id: e2
-    text: ướp ngắn thôi
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-- id: S05-01-a
-  segment: S05-01
-  span:
-  - 0
-  - 1
-  purpose: Dạ dày cũng có kéo pepsin, sao không tự cắt mình
-  background: '#0B3D91'
-  focal: e2
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e3
-    text: 'kéo trong
-
-      dạ dày'
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id003
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-  - id: e2
-    asset: A-DA-DAY-KEO
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
-- id: S05-02-a
-  segment: S05-02
-  span:
-  - 0
-  - 1
-  purpose: Lớp nhầy chặn kéo, tế bào ba ngày thay mới
-  background: '#0B3D91'
-  focal: e2
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e3
-    text: khiên nhầy
-    style: label
-    font_px: 72
-    color: '#FFC907'
-    box: *id001
-    enter:
-      anim: fade
-      at: 0.0
-      dur_s: 0.3
-  - id: e2
-    asset: A-KHIEN-NHAY
-    box: *id002
-    enter:
-      anim: scale_in
-      at: 0.0
-      dur_s: 0.3
-      ease: ease_out
-  sfx:
-  - name: pop
-    target: e2
-    event: enter
-- id: S05-03-a
-  segment: S05-03
-  span:
-  - 0
-  - 1
-  purpose: Miệng cũng tự làm mới, lưỡi tự lành; Khỉ vui
-  background: '#0B3D91'
-  focal: e0
-  camera:
-    move: static
-  transition_in: crossfade
-  elements:
-  - id: e0
-    asset: A-AN-DUA
+    asset: A-KL-LANH
     box:
       x: 0
       y: 0
@@ -851,8 +828,8 @@ shots:
   - id: e7
     asset: A-KHI-VUI
     box:
-      x: 62
-      y: 20
+      x: 8
+      y: 62
       w: 22
       h: 12.38
     enter:
@@ -860,12 +837,12 @@ shots:
       at: 0.2
       dur_s: 0.4
       ease: back_out
-- id: S06-01-a
-  segment: S06-01
+- id: S06-03-a
+  segment: S06-03
   span:
   - 0
   - 1
-  purpose: 'Khép vòng: dứa ăn bạn thật, nhưng cơ thể may lại ngay'
+  purpose: 'Khép vòng: dứa ăn lưỡi thật, khi kéo còn nguyên'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -873,7 +850,7 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-DUA-CAN
+    asset: A-LUOI-DUA
     box:
       x: 0
       y: 0
@@ -886,13 +863,13 @@ shots:
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.0
       dur_s: 0.3
-- id: S06-02-a
-  segment: S06-02
+- id: S06-04-a
+  segment: S06-04
   span:
   - 0
   - 1
@@ -904,14 +881,14 @@ shots:
   transition_in: cut
   elements:
   - id: e0
-    asset: A-AN-DUA
+    asset: A-DIA-DUA
     box:
       x: 0
       y: 0
       w: 100
       h: 100
-- id: S06-03-a
-  segment: S06-03
+- id: S06-05-a
+  segment: S06-05
   span:
   - 0
   - 1
@@ -936,13 +913,13 @@ shots:
     style: label
     font_px: 72
     color: '#FFC907'
-    box: *id003
+    box: *id002
     enter:
       anim: fade
       at: 0.0
       dur_s: 0.3
-- id: S06-04-a
-  segment: S06-04
+- id: S06-06-a
+  segment: S06-06
   span:
   - 0
   - 1
