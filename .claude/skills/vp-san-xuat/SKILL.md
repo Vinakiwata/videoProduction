@@ -207,3 +207,13 @@ Số liệu "Buổi sáng bạn cao hơn" (43 s): ở lại xem 52,8%, giữ 100
   - bỏ `--lively` (không làm sinh động bằng độ to); độ to đều cả bài;
   - `--pause-sentence 0.45`; timeline `--breath-scene 1.1` khi chuyển vấn đề, kèm tiếng chuyển nhẹ và đổi hình;
   - câu 10–20 âm tiết, không cắt vụn câu chỉ để tạo nhịp.
+
+## 7. Bài học từ số liệu giữ chân TikTok (16/12/2026)
+Cá mập Greenland: 45,9% ở lại, xem trung bình 22 s/79 s, còn 25% ở giây 30. Chim choắt: 48% ở lại, 28 s/74 s, còn 34% ở giây 30. Ai qua được giây 30 thì xem gần hết, nên lỗi nằm ở 0–30 s.
+- **Khung 0 phải đang chuyển động** (hành động, vật đang bay/ăn/rơi). Không mở bằng ảnh bìa đứng yên; ảnh bìa xuất riêng ở công đoạn đóng gói.
+- **Không trả lời câu móc trong mở đầu.** Cá mập lộ "150 tuổi mới trưởng thành" ở giây 3, sau đó đổi sang câu hỏi khác là "làm sao biết tuổi", nên người xem đã được trả công và rời đi. Giữ một ẩn số tới sau giây 15, và không đổi câu hỏi giữa chừng.
+- **Không rào đón ở câu đầu** ("có thể", "có lẽ"). Nói điều chắc chắn có nguồn.
+- **Con số lớn phải quy đổi** ra thứ người xem cảm được: đời người, quãng đường quen thuộc, vật trong nhà. Không bắt người xem tự tính nhẩm.
+- **Đoạn "các cách không dùng được" hoặc "đoán sai" tối đa 1 câu (khoảng 4 s).** Câu trả lời đầu tiên có trước giây 20 (cá mập 31,5 s, chim 32 s là quá muộn).
+- **Lời hứa phải có yếu tố bất ngờ**, ví dụ: "câu trả lời nằm trong con mắt nó, và liên quan tới bom hạt nhân".
+- **Chỉ số mục tiêu:** ở lại ≥ 60%; còn ≥ 45% ở giây 30. Sau mỗi tập, chủ dự án gửi ảnh biểu đồ để đối chiếu.
