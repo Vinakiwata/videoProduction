@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png (18 hình, hai nền) đối chiếu mô tả storyboard: cá heo theo bản duyệt 16/12 (mắt mở/nhắm); bong bóng; sóng âm; đồng hồ tám tiếng + sóng não; bãi cát gạch chéo; cận mặt một mắt nhắm một mắt mở; não chia đôi và đổi ca; cá mập mờ; xe khách hai tài xế; nước phun; mẹ con; trăng sao; hồng hạc xám; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; cá heo dùng chung ca_heo(), não chia đôi dùng chung nao(); cảnh chỉ scene_palette, sơ đồ ≤ 4 màu nhận diện; animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: cảnh (dolphin, bubbles, sonar, x, head, closed, open, shark, bus, drivers, spout, flow, mom, calf, moon, stars, bird, q) và sơ đồ (clock, arc, wave; left, right, slow, fast; waves, swap). Mỗi khung có bob/pulse/twinkle.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/ch/c1.png, c2.png): vật chính trong vùng an toàn, Khỉ không che vật chính, chữ có tấm nền, cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py + ca_heo.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

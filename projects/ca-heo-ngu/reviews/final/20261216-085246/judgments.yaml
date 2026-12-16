@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 14/14 đoạn giọng; phụ đề master trùng từng chữ với script.yaml (224/224 từ). Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và mobile.png (15 khung hình + khung cuối). Mạch một chiều: hai sự thật lạ và câu hỏi ''ngủ lúc nào?'' ~7 s → loại hai giả thuyết sai (9–18 s) → manh mối một mắt mở (18 s) → cơ chế nửa não ngủ, mắt canh, đổi ca (23–34 s) → lời giải ví dụ lái xe thay nhau, nửa thức lo thở, mẹ kéo con (34–48 s) → câu kết vòng về câu móc → ngắt 1 s → nối tập sau hồng hạc → theo dõi.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn dưới ngưỡng dài nhất 2,3 s (52,3–54,6 s hồng hạc; 55,6–57,8 s đuôi màn kết), không đoạn nào ≥ 4 s; freezedetect 3 s không có.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''ngủ say là chết!'', ''ngủ lúc nào?'', ''cần ngủ 8 tiếng'', ''lên bờ? không!'', ''một mắt mở!'', ''nửa não ngủ'', ''mắt canh chừng'', ''đổi ca!'', ''thay nhau cầm lái'', ''nhớ để thở'', ''mẹ kéo con đi'', ''nửa ngủ, nửa thức'', ''hồng hạc!'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''); nhãn loạt ''Động vật kỳ lạ #15'' đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: kênh bỏ nhãn AI trên video từ 08/12/2026 theo quyết định chủ dự án (không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); khung cuối không có nhãn, đúng quyết định. Chủ dự án tự gắn nhãn AI trên từng nền tảng khi đăng.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 90/100.
+
+    - Nội dung 19/20: đúng khuôn loạt (hai sự thật lạ, loại giả thuyết sai, manh mối, cơ chế sau ~40%, lời giải ví dụ đời thường, câu kết vòng); nguồn PLoS ONE 2012, tổng quan PMC, Scientific American, UT Marine Science. Trừ 1: chưa nói cá heo có ngủ nằm yên ở mặt nước (logging).
+
+    - Hình ảnh 17/20: cá heo đúng bản duyệt, sơ đồ não chia đôi rõ. Trừ 3: cận mặt cá heo trông hơi giống hải cẩu; hồng hạc giản lược.
+
+    - Âm thanh 18/20: −13,9 LUFS, đỉnh −1,6 dBFS; câu ngắn, ngắt quãng, 4,46 âm tiết/giây tính cả nghỉ, độ lệch cao độ 1,2 nửa cung; SFX thấp hơn giọng ≥ 15 dB. Trừ 2: chủ dự án chưa nghe xác nhận.
+
+    - Nhịp độ 19/20: câu hỏi chính ~7 s, đổi hình 3–5 s, không đoạn tĩnh ≥ 2,3 s, ngắt 1 s trước câu nối. Trừ 1: phần giả thuyết sai hơi dài (9 s).
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, nhãn loạt, màn kết. Trừ 3: ít SFX ở nửa sau (chỉ 1 pop giữa 19–55 s).
+
+    3 việc cải thiện: (1) cận mặt con vật cần đặc trưng loài rõ hơn; (2) thêm điểm nhấn âm thanh ở nửa sau; (3) rút phần giả thuyết sai còn ~6 s.'
+  fix: ''

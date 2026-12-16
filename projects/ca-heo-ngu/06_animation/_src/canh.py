@@ -100,10 +100,10 @@ MOTION = {
     "A-CH-SONG-AM": [_B("sonar", 10, 40, 0.6), _P("sonar", 0.2, 0.6), _B("dolphin", 14, 10, 1.0)],
     "A-BAI-CAT": [_P("x", 0.4, 0.8), _B("dolphin", 20, 30, 1.0)],
     "A-MOT-MAT": [_B("closed", 20, 0, 1.0), _P("open", 0.5, 0.9), _B("head", 8, 0, 1.6)],
-    "A-MAT-CANH": [_B("dolphin", 16, 20, 1.2), _B("shark", 6, 60, 1.6)],
-    "A-XE-KHACH": [_B("bus", 8, 0, 0.4), _B("drivers", 6, 0, 0.6)],
+    "A-MAT-CANH": [_B("dolphin", 24, 30, 1.0), _B("shark", 10, 80, 1.2)],
+    "A-XE-KHACH": [_B("bus", 14, 30, 0.5), _B("drivers", 10, 30, 0.5)],
     "A-NGOI-THO": [_B("spout", 30, 0, 0.6), _P("spout", 0.3, 0.6), _B("dolphin", 14, 0, 1.0)],
     "A-ME-CON": [_B("flow", 10, 60, 1.0), _B("mom", 16, 20, 1.2), _B("calf", 16, 20, 1.2)],
-    "A-TRANG": [_B("dolphin", 10, 0, 1.8), _T("stars", 0.2, 0.9), _P("moon", 0.6, 2.0)],
+    "A-TRANG": [_B("dolphin", 24, 30, 1.4), _T("stars", 0.0, 0.7), _P("moon", 0.4, 1.2)],
     "A-HONG-HAC": [_B("bird", 8, 0, 1.4), _B("q", 22, 0, 0.9)],
 }

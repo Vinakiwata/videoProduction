@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 = khung 0 của master. Thu về 108×192 rồi xem (/tmp/ch_th.png): chữ ''ngủ say là chết!'' trên tấm nền vẫn đọc được, cá heo xám nổi rõ trên biển xanh đậm.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Cá heo ngủ say là chết đuối. Vậy nó ngủ kiểu gì? 🐬' 50 ký tự (≤ 70), trùng câu móc và chữ ảnh bìa, mở bằng khẳng định lạ, có từ khoá 'cá heo ngủ'; video trả lời đúng.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.216 ký tự, dưới 5.000). Mô tả mở bằng câu móc, tóm đúng thứ tự ý video (giả thuyết sai, một mắt mở, nửa não, đổi ca, ví dụ lái xe, cá heo con), câu nối tập sau và CTA giống video; 5 nguồn không trùng tên; không lỗi chính tả. Hashtag theo luật 15/12: 5 thẻ mỗi nền tảng — tên con vật (#caheo), rộng tiếng Việt (#dongvat, #khoahoc, #kienthuc), TikTok thêm #hoccungtiktok #learnontiktok, YouTube #shorts cuối. Chú thích TikTok/Reels có từ khoá cá heo ngủ.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: kênh bỏ nhãn AI trên video và chữ đăng từ 08/12/2026 theo quyết định chủ dự án (ai_disclosure false); chủ dự án tự bật khai báo nội dung AI trên từng nền tảng khi đăng — nhắc trong báo cáo, bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học động vật, không sản phẩm hay thương hiệu; paid_promotion false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'made_for_kids: false, lý do theo brief: khán giả học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi.'
+  fix: ''
