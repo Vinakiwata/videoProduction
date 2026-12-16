@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'assets_preview.png có đủ 25 hình đúng mã storyboard: 20 cảnh A-BO-CHONG…A-CA-NGUA, nút THEO DÕI, 3 biểu cảm Khỉ và logo; 0 hình thiếu (animation lint SẠCH).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Xem từng ô ở hai nền: không vỡ nét hay hình méo. Lỗi đã sửa trước đó: miệng bọ ở A-KL-MIENG bị vòng kính cắt, đã dời vào trong và tô xám có hàm. Bọ trong hộp kính xếp hai tầng, không chồng lên nhau. Chân bọ chạm đúng mặt cồn.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: Chuyển động lớp là bob/twinkle/pulse có chu kỳ 0,6–2 s (đều là dao động sin, không tuyến tính); lượt vào/ra theo motion_defaults ease_out/back_out; camera zoom_in ở khung 0 và S04-02.
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi cảnh chỉ 2–3 lớp động, có phân cấp: sương trôi chậm làm nền, vật chính (giọt, dấu hỏi, tích) nhún hoặc nhấp nháy. Riêng giọt ở A-KL-MIENG đi dọc đường rãnh về phía miệng, khớp với lời.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Cùng phong cách tập dứa: phẳng có khối, gradient giữa các màu cảnh đã duyệt, nét tròn; Khỉ là PNG gốc của kênh.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Toàn bộ là SVG vector, viewBox 540×960 (cảnh) và riêng cho nút; Khỉ là PNG 512 px, đặt ≤ 44% chiều cao.
+  fix: ''

@@ -403,3 +403,16 @@ def test_lively_zero_keeps_old_choice(project, monkeypatch):
     m = voice.synth_all(project, SwingEngine(), takes=3)
     a = voice._read_wav(project / "04_voice" / m["segments"][0]["file"])
     assert voice.f0_range(a) < 1.5
+
+
+def test_loudnorm_doan_ngan_dat_muc_16_lufs():
+    """Câu ngắn ~2 s: loudnorm 1 lượt (chế độ động) thường hụt 3–4 LU; phải bù về −16 ± 0,7."""
+    import numpy as np
+    from vp import voice
+    sr = voice.SR
+    t = np.arange(int(2.0 * sr)) / sr
+    env = (np.sin(2 * np.pi * 3 * t) > 0).astype(np.float32)
+    a = (0.03 * np.sin(2 * np.pi * 220 * t) * env).astype(np.float32)
+    out = voice.loudnorm(a)
+    assert abs(voice.lufs(out) + 16) <= 0.7
+    assert np.max(np.abs(out)) <= 10 ** (-1.0 / 20)

@@ -156,8 +156,31 @@ def loudnorm(a: np.ndarray, tempo: float = 1.0, pitch_semitones: float = 0.0) ->
                         "-af", af, "-ar", str(SR), "-f", "f32le", "-"],
                        input=a.astype(np.float32).tobytes(), capture_output=True, check=True)
     out = np.frombuffer(r.stdout, dtype=np.float32).copy()
+    # loudnorm 1 lượt ở chế độ động hụt mức với câu ngắn (2–3 s hụt 3–4 LU): bù tuyến tính về −16, giữ đỉnh ≤ −1,5 dBFS.
+    cur = lufs(out)
+    if cur is not None and np.isfinite(cur):
+        g = 10 ** ((-16.0 - cur) / 20)
+        out = out * g
+        if float(np.max(np.abs(out))) > 10 ** (-1.5 / 20):
+            # câu ngắn có một âm nhấn vượt đỉnh: hạn biên mềm (5 ms bắt, 50 ms nhả) thay vì hạ cả câu
+            r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                                "-af", "alimiter=limit=0.8:attack=5:release=50:level=disabled", "-f", "f32le", "-"],
+                               input=out.astype(np.float32).tobytes(), capture_output=True, check=True)
+            lim = np.frombuffer(r.stdout, dtype=np.float32).copy()
+            out = np.pad(lim, (0, max(0, len(out) - len(lim))))[: len(out)]
     n = int(round(len(a) / tempo))
     return out[:n] if len(out) >= n else np.pad(out, (0, n - len(out)))
+
+
+def lufs(a: np.ndarray) -> float | None:
+    """Độ to tích hợp (LUFS, BS.1770) đo bằng ffmpeg ebur128."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                        "-af", "ebur128", "-f", "null", "-"], input=a.astype(np.float32).tobytes(), capture_output=True)
+    m = re.findall(r"I:\s+(-?[\d.]+|-inf) LUFS", r.stderr.decode(errors="ignore"))
+    try:
+        return float(m[-1]) if m else None
+    except ValueError:
+        return None
 
 
 def f0_median(a: np.ndarray) -> float | None:

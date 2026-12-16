@@ -13,7 +13,7 @@
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
 | 00:00.0 | S01-01 | 🎙️ giọng | Con bọ này trồng cây chuối để uống nước. <sub>[SRC1]</sub> | Khung 0 đang chuyển động: con bọ đen chổng mông trên đỉnh cồn cát, sương mù trôi ngang qua | whoosh nhẹ | 2 |
-| 00:02.0 | S01-02 | 🎙️ giọng | Nó sống ở sa mạc Na míp, có chỗ cả năm mưa chưa tới một lóng tay. <sub>[SRC1]</sub> | Cồn cát đỏ cam trải dài dưới trời nắng, thước nhỏ chỉ mực mưa chưa tới đốt ngón tay |  | 3.8 |
+| 00:02.0 | S01-02 | 🎙️ giọng | Nó sống ở sa mạc Namib, có chỗ cả năm mưa chưa tới một lóng tay. <sub>[SRC1]</sub> | Cồn cát đỏ cam trải dài dưới trời nắng, thước nhỏ chỉ mực mưa chưa tới đốt ngón tay |  | 3.8 |
 | 00:05.8 | S01-03 | 🎙️ giọng | Vậy nước từ đâu ra? Và vì sao phải chổng ngược người? | Con bọ cận cảnh, dấu hỏi; Khỉ thắc mắc |  | 2.7 |
 | 00:08.5 | S01-04 | 🎙️ giọng | Và con người đang dùng đúng mẹo ấy để mang nước về cho cả làng. <sub>[SRC5]</sub> | Tấm lưới lớn căng trên sườn núi có sương |  | 3.3 |
 

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 22 khung, cứ 4 s một khung, từ MP4 (/tmp/bn_strip.png), so với contact.png của 07: cùng bố cục, chữ, Khỉ và màu ở mọi cảnh, từ khung móc 0 s tới cảnh kết. render lint SẠCH (RND-A05 số khung 2647 = timeline, RND-A06 PSNR độ sáng ≥ 40 dB).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'Bitrate trung bình 1,28 Mbit/s cho minh hoạ phẳng (CRF 18). Cắt 600×600 cỡ thật ở 1,0 s (sương trôi chồng lớp, cánh bọ có gradient): mép elip mịn, gradient không phân dải, không vỡ khối. freezedetect (4 s, 0,002) không báo đoạn đứng hình nào.'
+  fix: ''
