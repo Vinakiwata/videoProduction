@@ -1,0 +1,20 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Xem check/contact.png (khung mốc đầu/giữa/cuối mỗi khung hình và giữa mỗi chuyển cảnh) đối chiếu 02_design/frames: 22 khung đúng bố cục storyboard, chữ trong vùng an toàn có tấm nền, Khỉ ở vị trí đã sửa (không che lon, quả, đĩa dứa), không phần tử nào bị cắt; khung 0 đã chuyển động ở các mốc 0 s, 1,2 s, 2,5 s (kéo nhảy, lưỡi nhấp nháy).'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: 'Chuyển cảnh mượt: cut ở 6,6 s (câu hỏi), 79,3 s (khoảng ngắt giữ cảnh đĩa dứa, không chữ); crossfade ở các mốc còn lại 2,5–84,9 s.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026) và sẽ xem bản cuối. Người duyệt đối chiếu khung mốc với giọng thật: hình mới vào đúng câu ở mọi khung (thạch 2,5 s, tươi/hộp 6,6 s, dạ dày 11,2 s, kéo 15,6 s, thạch mất khung 19,6 s, lớp nhầy 23,2 s, kim 27,6 s, nồi 31,4 s, bát đông 35,2 s, nướng 38,3 s, cây dứa 42,3 s, sâu 45,8 s, ướp 49,8 s, thịt nhão 54,0 s, kéo dạ dày 59,2 s, khiên 64,6 s, lưỡi lành 69,5 s, dứa ăn bạn 74,8 s, chuối 80,3 s), chữ vào ≤ 0,3 s sau đầu câu.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: Font Be Vietnam Pro nhúng base64, chữ tiếng Việt đủ dấu ('dứa ăn lại bạn?', 'nhiệt bẻ cong kéo', 'dạ dày tự ăn mình?'); không ký tự thiếu font.
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần: thắc mắc S01-03 (cùng là dứa?), ngạc nhiên S04-01 (vì sao mang kéo), vui S05-03 (lưỡi tự lành); màn kết có logo và nút THEO DÕI. presentation lint SẠCH.'
+  fix: ''
