@@ -1,0 +1,172 @@
+meta:
+  title: Cá heo ngủ mà vẫn bơi 🐬
+  language: vi
+  target_duration_s: 55
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 55 giây, người xem giải thích lại được vì sao cá heo không thể ngủ say (phải tự nhớ để thở), cá heo ngủ bằng cách cho từng nửa não ngủ luân phiên, mắt mở nối với nửa não thức để canh chừng, và theo dõi kênh để xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: University of Texas Marine Science Institute - Science and the Sea, Sleeping Dolphins
+  url: https://utmsi.utexas.edu/science-and-the-sea/radio-program/sleeping-dolphins/
+  accessed: '2026-12-16'
+  note: cá heo phải lên mặt nước thở nên chủ động điều khiển từng hơi thở kể cả khi ngủ, nếu không sẽ hít nước chết đuối; cá heo mũi chai cần khoảng tám giờ ngủ mỗi ngày; ngủ bằng nửa não
+- id: SRC2
+  title: Branstetter B. K. et al. (2012) Dolphins Can Maintain Vigilant Behavior through Echolocation for 15 Days without Interruption or Cognitive Impairment, PLoS ONE 7(10):e47478
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3474785
+  accessed: '2026-12-16'
+  note: cá heo định vị bằng tiếng vang liên tục, phát hiện mục tiêu chính xác ít nhất 15 ngày không gián đoạn, không dấu hiệu mệt
+- id: SRC3
+  title: Ridgway S. et al. / Lyamin O. et al. - Unihemispheric slow wave sleep in cetaceans, review (PMC8742503)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8742503
+  accessed: '2026-12-16'
+  note: sóng ngủ chỉ ở một nửa não, nửa kia như lúc thức; mỗi nửa não khoảng 4 giờ ngủ sâu mỗi ngày ở cá heo mũi chai; Lilly ghi nhận cá heo ngủ một mắt nhắm một mắt mở
+- id: SRC4
+  title: Scientific American - Meet the Animals That Literally Sleep with One Eye Open
+  url: https://www.scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open/
+  accessed: '2026-12-16'
+  note: con mắt mở nối với nửa não đang thức (bên đối diện), giúp cá heo canh kẻ săn mồi và bơi cùng bầy trong khi nửa kia ngủ
+- id: SRC5
+  title: Scientific American - How do whales and dolphins sleep without drowning?
+  url: https://www.scientificamerican.com/article/how-do-whales-and-dolphin/
+  accessed: '2026-12-16'
+  note: lỗ thở đóng mở có chủ ý; cá heo con nghỉ, ăn, ngủ trong khi mẹ bơi, được kéo theo dòng nước sau lưng mẹ
+scenes:
+- id: S01
+  title: Móc
+  purpose: Hai sự thật lạ, câu hỏi chính trước giây 8
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Cá heo phải tự nhớ để thở. Nếu ngủ say như bạn, nó sẽ chết đuối!
+    visual: 'Khung 0: cá heo xám to giữa biển xanh đậm, bong bóng nhỏ, lỗ thở mở'
+    on_screen_text: ngủ say là chết!
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.5
+  - id: S01-02
+    kind: voice
+    text: Vậy mà có con cá heo canh gác suốt mười lăm ngày liền. Không nghỉ. Vậy nó ngủ lúc nào?
+    visual: Cá heo phát sóng âm vòng cung, lịch số 15, dấu hỏi; Khỉ thắc mắc
+    on_screen_text: ngủ lúc nào?
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 4.4
+- id: S02
+  title: Loại giả thuyết sai
+  purpose: Không phải không ngủ, không phải lên bờ
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Không ngủ chút nào ư? Sai. Đo sóng não, cá heo cũng cần ngủ khoảng tám tiếng mỗi ngày.
+    visual: Đồng hồ tám tiếng, sóng não lượn
+    on_screen_text: cần ngủ 8 tiếng
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+  - id: S02-02
+    kind: voice
+    text: Lên bờ mà ngủ ư? Cũng sai. Cá heo sống cả đời dưới nước.
+    visual: Bãi cát bị gạch chéo, cá heo dưới nước
+    on_screen_text: lên bờ? không!
+    source_ids:
+    - SRC1
+    sfx:
+    - click
+    est_duration_s: 3.1
+- id: S03
+  title: Manh mối
+  purpose: Một mắt nhắm, một mắt mở
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Manh mối nằm ở đôi mắt. Khi ngủ, cá heo nhắm một mắt. Mắt kia vẫn mở.
+    visual: Cá heo nổi ngủ, một mắt nhắm, mắt bên kia mở to; Khỉ ngạc nhiên
+    on_screen_text: một mắt mở!
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.8
+- id: S04
+  title: Cơ chế
+  purpose: Nửa não ngủ, nửa não thức, đổi ca
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Các nhà khoa học đo sóng não. Một nửa não ngủ sâu. Nửa kia vẫn thức.
+    visual: Sơ đồ não chia đôi, nửa trái sóng chậm tối, nửa phải sóng nhanh sáng
+    on_screen_text: nửa não ngủ
+    source_ids:
+    - SRC3
+    est_duration_s: 3.5
+  - id: S04-02
+    kind: voice
+    text: Mắt đang mở nối với nửa não đang thức. Nó canh chừng kẻ săn mồi.
+    visual: Đường nối từ mắt mở sang nửa não sáng; bóng cá mập xa xa
+    on_screen_text: mắt canh chừng
+    source_ids:
+    - SRC4
+    est_duration_s: 3.3
+  - id: S04-03
+    kind: voice
+    text: Ngủ xong, hai nửa đổi ca. Mỗi nửa được ngủ khoảng bốn tiếng một ngày.
+    visual: Hai nửa não đổi màu cho nhau, mũi tên vòng
+    on_screen_text: đổi ca!
+    source_ids:
+    - SRC3
+    est_duration_s: 3.3
+- id: S05
+  title: Lời giải
+  purpose: Ví dụ đời thường, thở có chủ ý, cá heo con
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Giống hai người lái xe đường dài. Thay nhau cầm lái. Xe không bao giờ dừng, mà ai cũng được nghỉ.
+    visual: Xe khách chạy đường dài, hai tài xế đổi chỗ
+    on_screen_text: thay nhau cầm lái
+    est_duration_s: 4.6
+  - id: S05-02
+    kind: voice
+    text: Nửa não thức lo việc thở. Nó nhớ ngoi lên, mở lỗ thở, hít một hơi.
+    visual: Cá heo ngoi lên mặt nước, lỗ thở phun tia nước
+    on_screen_text: nhớ để thở
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 3.5
+  - id: S05-03
+    kind: voice
+    text: Cá heo con còn ngủ ngay sát bên mẹ. Mẹ bơi, dòng nước kéo con đi theo.
+    visual: Cá heo mẹ bơi, cá heo con sát bên, đường nước lượn; Khỉ vui
+    on_screen_text: mẹ kéo con đi
+    source_ids:
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 3.8
+  - id: S05-04
+    kind: voice
+    text: Cá heo không bao giờ ngủ say như bạn. Nhưng cũng chẳng bao giờ thức trắng.
+    visual: Cá heo trôi yên, một mắt nhắm, trăng trên mặt biển
+    on_screen_text: nửa ngủ, nửa thức
+    est_duration_s: 3.5
+  - id: S05-05
+    kind: silent
+    est_duration_s: 1.0
+    visual: Cá heo trôi yên dưới trăng, không chữ
+  - id: S05-06
+    kind: voice
+    text: Tập sau, chim hồng hạc sinh ra không hề màu hồng.
+    visual: 'Teaser: chim hồng hạc đứng một chân'
+    on_screen_text: hồng hạc!
+    est_duration_s: 2.5
+  - id: S05-07
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI
+    est_duration_s: 2.5
