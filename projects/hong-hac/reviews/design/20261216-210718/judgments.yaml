@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Xem storyboard.png và ảnh ghép bằng SVG thật + PNG linh vật (/tmp/hhc1–5.png) 25 khung, mỗi khung một điểm nhìn: khung 0 đang chuyển động — bố mẹ hồng mớm giọt sữa đỏ cho chim con xám, chữ ''sữa đỏ như máu?'' 80 px, nhãn ''Động vật kỳ lạ #12''; chim con lấm đỏ + dấu chấm than; bố mẹ phai; mũi tên màu + Khỉ thắc mắc (đặt góc dưới trái, không che chim); cà rốt; lọc nước; sắc tố cà rốt; chuỗi tảo–tôm–lông; vườn thú; hai chim nhạt/đậm; hai mỏ; mớm cận cảnh; màu chảy sang con; thanh thời gian; soi nước + Khỉ ngạc nhiên; tuyến dầu; cọ lông; thước đo + mặt trời; tay cầm cà rốt; bàn tay vàng cam; mắt trắng + Khỉ vui; trao màu; ngắt 1 s; bọ Namib; màn kết. Không quá 2 sơ đồ liền nhau (SAC-TO, CHUOI | cảnh; HAI-MO | cảnh; THOI-GIAN | cảnh; TUYEN-DAU | cảnh; THUOC-DO | cảnh; BAN-TAY, MAT-TRANG | cảnh).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình đúng nguồn: sữa đỏ, chim con lấm đỏ bị tưởng chảy máu, mỏ con thẳng (SRC1); con xám, carotenoid ở cà rốt, tảo → tôm → hồng hạc (SRC2); cả bố mẹ mớm, cuối mùa gần trắng (SRC3, SRC7); vườn thú trộn sắc tố (SRC7); con 2–3 năm mới hồng (SRC8); tuyến dầu gần đuôi chứa sắc tố, cọ má rồi xoa cổ, ngực, lưng, cọ nhiều đậm hơn, nắng làm phai (SRC4–6); lòng bàn tay vàng cam, mắt vẫn trắng (SRC9). Màu hồng vẽ bằng trắng phủ đỏ trong suốt, không thêm màu mới.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '8 SFX gắn hành động: whoosh nhẹ khung 0; pop chữ ''tưởng chảy máu''; pop Khỉ thắc mắc; pop ''màu chảy sang con''; pop Khỉ ngạc nhiên; click nút THEO DÕI. Tối đa 3 mỗi 10 giây, không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Đúng brand.style: phẳng, nét tròn; hồng hạc ở hong_hac.py (hồng = trắng phủ đỏ ớt đã duyệt, không đổi bộ nhận diện); cảnh chỉ dùng scene_palette; sơ đồ chỉ màu nhận diện trên nền #0B3D91 (màu hồng trong sơ đồ = trắng phủ cam trong suốt); chữ là phần tử chữ thật có tấm nền; khung 0 tương phản mạnh và đang chuyển động.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá ≤ 5 từ/dòng: ''sữa đỏ như máu?'', ''tưởng chảy máu!'', ''bố mẹ phai màu'', ''hồng từ đâu ra?'', ''củ cà rốt?'', ''không tự làm ra màu'', ''sắc tố của cà rốt'', ''tảo, tôm, lông'', ''phải trộn sắc tố'', ''tấm gương bữa ăn'', ''mỏ chưa lọc được'', ''cả bố lẫn mẹ'', ''màu chảy sang con'', ''2–3 năm mới hồng'', ''biết trang điểm!'', ''dầu hồng gần đuôi'', ''xoa lên lông'', ''cọ càng nhiều, càng đậm'', ''người cũng đổi màu?'', ''bàn tay vàng cam'', ''mắt vẫn trắng'', ''sữa đỏ trao màu'', ''tập sau: bọ uống sương''. Không ''='' hay ''→''. DSN-A07 SẠCH.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ (24 SVG + PNG Khỉ/logo) và ghép đúng ô: vật chính trong vùng an toàn (đã dời Khỉ thắc mắc khỏi thân chim, hạ chim soi nước để đầu không bị chữ che, nâng chim con ở cảnh mớm cận vào vùng an toàn); chữ trong vùng an toàn; cảnh lớp dưới cùng.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: 'Mọi hình là thiết kế gốc: hồng hạc, chim con, cà rốt, tôm, tảo, bàn tay, con mắt, bọ, máng thức ăn giản lược; nút THEO DÕI tự thiết kế; Khỉ và logo của kênh.'
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Theo ước tính 85,5 s, không khung nào dài quá 5,5 s mà không đổi; mọi khung có chuyển động lớp (giọt sữa rơi, chim nhún, màu hồng phai/đậm, tôm bơi, hạt sắc tố bay, chấm chạy dọc chuỗi, vệt hồng nhấp nháy, mặt trời, bàn tay đổi màu). Khung 0 đang chuyển động. Mở đầu 4 bước: đảo ngược 0 s, bằng chứng 2,9 s, câu hỏi 9,8 s, lời hứa 13,3 s; câu trả lời đầu tiên 15,7 s; câu móc giữa video 47,6 s; cà rốt ở người ~65 s; ngắt 1 s trước teaser.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: cùng một thiết kế hồng hạc và chim con xuyên suốt; khung mớm sữa ở mở đầu và câu kết (bố mẹ đã nhạt, con ửng hồng) khép vòng; cà rốt ở lời hứa và ở góc con người; chuỗi tảo, tôm, lông đi trên xuống.'
+  fix: ''

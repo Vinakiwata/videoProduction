@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png (29 hình, hai nền) đối chiếu mô tả storyboard: hồng hạc vẽ ở hong_hac.py (hồng = trắng phủ đỏ trong suốt; bố mẹ đậm/nhạt; chim con xám mỏ thẳng; tư thế đứng, mớm, lọc nước, cọ lưng); mớm sữa đỏ; chim con lấm đỏ; bố mẹ phai; mũi tên màu; cà rốt; lọc nước có tôm; vườn thú; hai chim nhạt/đậm; mớm cận; màu chảy sang con; soi nước; cọ lông; tay cầm cà rốt; trao màu; đàn hồ; bọ Namib; sơ đồ sắc tố, chuỗi tảo–tôm–lông, hai mỏ, thanh thời gian, tuyến dầu, thước đo, bàn tay, con mắt; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; mọi hồng hạc dùng chung hong_hac()/chim_con()/giot_sua(); cảnh chỉ scene_palette (không thêm màu mới), sơ đồ ≤ 4 màu nhận diện; animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: cảnh (parent, chick, milk, dots, excl, pale, pink, arrow, q, carrot, hand, shrimp, bird, flock, trough, deep, head, refl, streak, beetle, drop) và sơ đồ (carrot, dots, chain, arrows, dot, chick, adult, x, comb, line, birds, ticks, gland, drop, bars, sun, fade, hand, tint, eye, palm, check). Mỗi khung có bob/pulse/twinkle; khung 0 giọt sữa rơi + bố mẹ nhún ngay từ khung đầu.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/hong-hac_khung_1–3.png, /tmp/hhc4–5.png): vật chính trong vùng an toàn, đã dời Khỉ thắc mắc khỏi thân chim, hạ chim soi nước để chữ không che đầu, nâng chim con cảnh mớm cận; chữ có tấm nền; cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py + hong_hac.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

@@ -81,7 +81,7 @@
 - **SRC2** Smithsonian National Zoo: Why are flamingos pink? And other flamingo facts — https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts
 - **SRC3** Discover Wildlife: Facts about flamingos — https://www.discoverwildlife.com/wildlife/birds/facts-about-flamingo
 - **SRC4** Smithsonian Magazine: Pink flamingoes attract mates with make-up — https://www.smithsonianmag.com/legacy_blog/pink-flamingoes-attract-mates-with-make-up/
-- **SRC5** Amat J. A. và cộng sự (2011) Greater flamingos use uropygial secretions as make-up, Behavioral Ecology and Sociobiology 65:665-673 — https://digital.csic.es/handle/10261/53491
+- **SRC5** Amat J. A. và cộng sự (2011) Greater flamingos use uropygial secretions as make-up, Behavioral Ecology and Sociobiology 65:665-673 — https://doi.org/10.1007/s00265-010-1068-z
 - **SRC6** Discover Magazine: Flamingos get their blush from oily rump glands (trích Amat với BBC) — https://www.discovermagazine.com/dont-try-this-at-home-flamingos-get-their-blush-from-oily-rump-glands-28799
 - **SRC7** Los Angeles Zoo: Flamingos — https://lazoo.org/?p=3952
 - **SRC8** San Diego Zoo Wildlife Alliance: Growing up flamingo — https://blogs.sandiegozoo.org/zoonooz/growing-up-flamingo/

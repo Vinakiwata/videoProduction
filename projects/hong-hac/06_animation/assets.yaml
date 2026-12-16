@@ -1,0 +1,664 @@
+assets:
+- id: A-MOM-SUA
+  file: assets/A-MOM-SUA.svg
+  kind: scene
+  description: 'Hồ nước nông, bờ cỏ: hồng hạc bố mẹ hồng cúi cổ mớm cho chim con lông xám, chuỗi giọt sữa đỏ rơi từ mỏ xuống mỏ con'
+  layers:
+  - parent
+  - chick
+  - milk
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: milk
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 0.7
+  - layer: parent
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+  - layer: chick
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.9
+- id: A-CON-DINH
+  file: assets/A-CON-DINH.svg
+  kind: scene
+  description: 'Hồ nước: chim con lông tơ xám to giữa khung, lấm tấm đỏ trên lông, dấu chấm than cam'
+  layers:
+  - chick
+  - excl
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chick
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.9
+  - layer: excl
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+- id: A-BO-ME-PHAI
+  file: assets/A-BO-ME-PHAI.svg
+  kind: scene
+  description: 'Hồ nước: hai hồng hạc bố mẹ đứng cạnh nhau, màu hồng phai dần thành gần trắng, chim con xám bên phải'
+  layers:
+  - pale
+  - pink
+  - chick
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pink
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 2.0
+  - layer: chick
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.9
+- id: A-MAU-TU-DAU
+  file: assets/A-MAU-TU-DAU.svg
+  kind: scene
+  description: 'Như cảnh bố mẹ phai: mũi tên đứt đỏ cong từ bố mẹ sang chim con và dấu hỏi cam'
+  layers:
+  - pale
+  - pink
+  - chick
+  - arrow
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: q
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: chick
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.9
+  - layer: pink
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 2.0
+- id: A-CA-ROT
+  file: assets/A-CA-ROT.svg
+  kind: scene
+  description: 'Bếp: củ cà rốt cam lá xanh trên thớt gỗ, hạt sắc tố cam li ti bay lên'
+  layers:
+  - carrot
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.9
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+  - layer: carrot
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-LOC-NUOC
+  file: assets/A-LOC-NUOC.svg
+  kind: scene
+  description: 'Hồ nước: hồng hạc cúi đầu lộn ngược xuống nước lọc thức ăn, tôm nhỏ cam bơi quanh'
+  layers:
+  - shrimp
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shrimp
+    recipe: bob
+    amp: 30
+    ax: 40
+    period_s: 0.9
+  - layer: bird
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-VUON-THU
+  file: assets/A-VUON-THU.svg
+  kind: scene
+  description: 'Vườn thú: máng gỗ đầy hạt thức ăn màu cam, ba hồng hạc hồng đậm quanh máng'
+  layers:
+  - flock
+  - trough
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flock
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.1
+  - layer: trough
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.8
+- id: A-HAI-CHIM
+  file: assets/A-HAI-CHIM.svg
+  kind: scene
+  description: 'Hồ nước: hai hồng hạc cạnh nhau, một con nhạt gần trắng, một con hồng đậm'
+  layers:
+  - pale
+  - deep
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pale
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+  - layer: deep
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+  - layer: deep
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+- id: A-MOM-GAN
+  file: assets/A-MOM-GAN.svg
+  kind: scene
+  description: 'Cận cảnh: đầu và cổ hồng hạc cúi xuống, mỏ nhỏ giọt sữa đỏ vào mỏ chim con xám ngửa lên'
+  layers:
+  - chick
+  - head
+  - milk
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: milk
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 0.7
+  - layer: head
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: chick
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.9
+- id: A-MAU-CHAY
+  file: assets/A-MAU-CHAY.svg
+  kind: scene
+  description: 'Hồ nước: bố mẹ hồng nhạt mớm con, các chấm đỏ (sắc tố) rời thân bố mẹ chạy theo dòng sữa sang con'
+  layers:
+  - parent
+  - chick
+  - milk
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 40
+    ax: 60
+    period_s: 0.9
+  - layer: milk
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 0.7
+  - layer: parent
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+- id: A-SOI-NUOC
+  file: assets/A-SOI-NUOC.svg
+  kind: scene
+  description: 'Hồ nước phẳng: hồng hạc đứng soi bóng xuống mặt nước'
+  layers:
+  - refl
+  - bird
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+  - layer: refl
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+  - layer: refl
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+- id: A-CO-LONG
+  file: assets/A-CO-LONG.svg
+  kind: scene
+  description: 'Hồ nước: hồng hạc vặn cổ ra sau cọ má lên lưng, vệt hồng đậm dần trên lông'
+  layers:
+  - bird
+  - streak
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bird
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+  - layer: streak
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.7
+  - layer: streak
+    recipe: bob
+    amp: 20
+    ax: 30
+    period_s: 0.7
+- id: A-TAY-CA-ROT
+  file: assets/A-TAY-CA-ROT.svg
+  kind: scene
+  description: 'Bếp: bàn tay cầm củ cà rốt trên thớt, hạt sắc tố cam bay lên'
+  layers:
+  - carrot
+  - dots
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.0
+  - layer: dots
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.9
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+- id: A-TRAO-MAU
+  file: assets/A-TRAO-MAU.svg
+  kind: scene
+  description: 'Hồ nước: bố mẹ nhạt gần trắng mớm sữa đỏ, chim con ửng hồng'
+  layers:
+  - parent
+  - chick
+  - milk
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: milk
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 0.7
+  - layer: parent
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+  - layer: chick
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.9
+- id: A-HO-DAN
+  file: assets/A-HO-DAN.svg
+  kind: scene
+  description: 'Hồ nước: đàn hồng hạc đứng yên trong nắng chiều, một chim con xám'
+  layers:
+  - flock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flock
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.4
+- id: A-BO-NAMIB
+  file: assets/A-BO-NAMIB.svg
+  kind: scene
+  description: 'Teaser: đồi cát sa mạc trong sương mù, con bọ đen chúc đầu xuống, giọt nước xanh đọng'
+  layers:
+  - beetle
+  - drop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drop
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.9
+  - layer: beetle
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+- id: A-SAC-TO
+  file: assets/A-SAC-TO.svg
+  kind: diagram
+  description: 'Sơ đồ: củ cà rốt cam lá xanh, các hạt sắc tố vàng bay lên từ củ'
+  layers:
+  - carrot
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.9
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+  - layer: carrot
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-CHUOI
+  file: assets/A-CHUOI.svg
+  kind: diagram
+  description: 'Sơ đồ chuỗi từ trên xuống: chùm tảo xanh lá, mũi tên trắng, con tôm cam, mũi tên trắng, chiếc lông hồng cam; chấm vàng chạy dọc chuỗi'
+  layers:
+  - chain
+  - arrows
+  - dot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dot
+    recipe: bob
+    amp: 120
+    ax: 0
+    period_s: 1.6
+  - layer: arrows
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: chain
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-HAI-MO
+  file: assets/A-HAI-MO.svg
+  kind: diagram
+  description: 'Sơ đồ: đầu chim con mỏ thẳng nhỏ (dấu gạch chéo cam: chưa lọc được) trên, đầu chim lớn mỏ cong có lược lọc vàng dưới'
+  layers:
+  - chick
+  - adult
+  - x
+  - comb
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.8
+  - layer: comb
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.9
+  - layer: chick
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+- id: A-THOI-GIAN
+  file: assets/A-THOI-GIAN.svg
+  kind: diagram
+  description: 'Sơ đồ thanh thời gian: chim con trắng xám, chim hồng nhạt, chim hồng đậm lớn dần trên trục có ba mốc vàng'
+  layers:
+  - line
+  - birds
+  - ticks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ticks
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: birds
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-TUYEN-DAU
+  file: assets/A-TUYEN-DAU.svg
+  kind: diagram
+  description: 'Sơ đồ: dáng chim trắng, tuyến dầu gần đuôi sáng vàng, giọt dầu cam nhỏ xuống'
+  layers:
+  - bird
+  - gland
+  - drop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gland
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.7
+  - layer: drop
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.9
+  - layer: bird
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-THUOC-DO
+  file: assets/A-THUOC-DO.svg
+  kind: diagram
+  description: 'Sơ đồ: bốn cột cam đậm dần (số lần cọ), mặt trời vàng, cột cuối bị phủ trắng phai'
+  layers:
+  - bars
+  - sun
+  - fade
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sun
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.0
+  - layer: fade
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+  - layer: bars
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+- id: A-BAN-TAY
+  file: assets/A-BAN-TAY.svg
+  kind: diagram
+  description: 'Sơ đồ: lòng bàn tay trắng chuyển dần sang vàng cam'
+  layers:
+  - hand
+  - tint
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tint
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 1.2
+  - layer: hand
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-MAT-TRANG
+  file: assets/A-MAT-TRANG.svg
+  kind: diagram
+  description: 'Sơ đồ: con mắt lòng trắng vẫn trắng, bàn tay cam nhỏ, dấu tích xanh lá'
+  layers:
+  - eye
+  - palm
+  - check
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: check
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: eye
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+  - layer: palm
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.1
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — màu hồng từ đâu ra?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — hồng hạc biết trang điểm
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mắt vẫn trắng, vô hại
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
