@@ -184,3 +184,26 @@ Số liệu "Buổi sáng bạn cao hơn" (43 s): ở lại xem 52,8%, giữ 100
 1. `vp xuat projects/<slug>` → gửi file zip gói đăng cho chủ dự án và nhắc mở `UPLOAD.md`. Không tự tải lên nền tảng.
 2. `python3 -m pytest -q` xanh → đẩy nhánh và mở PR: `gh api repos/Vinakiwata/videoProduction/pulls …`, cuối PR có dòng attribution.
 3. **Báo ngắn:** tên video, thời lượng, điểm QC, 3 việc nên cải thiện cho video sau. Ghi bài học mới vào mục 3 của skill này nếu có.
+
+## 6. Luật chiều sâu và mở đầu (chủ dự án duyệt 16/12/2026)
+- **Thời lượng 75–90 giây**, ưu tiên chất lượng hơn độ ngắn.
+- **Mở đầu 15 giây, 4 bước:**
+  1. 0–3 s **đảo ngược**: trái điều người xem tưởng biết, không nhắc điều ai cũng biết;
+  2. 3–8 s **bằng chứng lạ**: con số, loài có tên hoặc thí nghiệm cụ thể;
+  3. 8–12 s **câu hỏi chính**: có mâu thuẫn bên trong, không đoán được, không lộ đáp án; tránh "từ đâu ra / là gì";
+  4. 12–15 s **lời hứa**: xem hết được gì, chạm tới chính người xem.
+- **Duyệt mở đầu trước:** gửi riêng 15 giây mở đầu kèm bảng tự chấm (Ơ lạ thế? / Thật không? / Vậy là sao?) để chủ dự án duyệt, rồi mới viết toàn bài.
+- **Mở thêm câu hỏi giữa video:** khoảng 25–30 giây một lần, mở câu hỏi nhỏ trước khi trả lời câu cũ.
+- **Ít tầng nhưng sâu.** Mỗi tầng gồm:
+  - ví dụ đời thường;
+  - cơ chế thật (một bước sâu hơn phép ví dụ);
+  - chứng cứ: ai đo, đo thế nào;
+  - hệ quả.
+  Giữa các tầng có câu chuyển ý nối nhân quả.
+- **Nhiều góc cạnh, có liên kết:** mỗi góc trả lời câu hỏi góc trước để lại; mỗi tập có ít nhất một góc chạm tới người xem (cơ thể, đời sống của họ). Không lặp cùng một khuôn giữa các tập trong loạt.
+- **Không nhắc tên** giải thưởng hay nhà khoa học nếu không nói được họ tìm ra gì.
+- **Mẹo nào cũng có một câu "vì sao".**
+- **Giọng:**
+  - bỏ `--lively` (không làm sinh động bằng độ to); độ to đều cả bài;
+  - `--pause-sentence 0.45`; timeline `--breath-scene 1.1` khi chuyển vấn đề, kèm tiếng chuyển nhẹ và đổi hình;
+  - câu 10–20 âm tiết, không cắt vụn câu chỉ để tạo nhịp.

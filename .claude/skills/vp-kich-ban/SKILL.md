@@ -79,3 +79,6 @@ python -m vp script lint projects/<dự án>    # phải báo SẠCH
   sfx: [whoosh nhẹ]
   source_ids: [SRC1]
 ```
+
+## Luật chiều sâu và mở đầu (16/12/2026)
+Theo mục 6 của skill `vp-san-xuat`: 75–90 giây; mở đầu 4 bước (đảo ngược → bằng chứng lạ → câu hỏi có mâu thuẫn → lời hứa), duyệt riêng trước; mở thêm câu hỏi giữa video mỗi 25–30 giây; mỗi tầng có ví dụ, cơ chế thật, chứng cứ, hệ quả; nhiều góc liên kết, có góc chạm người xem; mẹo có lý do; câu 10–20 âm tiết.
