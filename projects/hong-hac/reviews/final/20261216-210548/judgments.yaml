@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 24/24 đoạn giọng; phụ đề master trùng từng chữ với script.yaml (381/381 từ). Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và khung trích render (/tmp/hh_rnd.png). Mạch một chiều: khung 0 mớm sữa đỏ + câu đảo ngược → bằng chứng (tưởng chảy máu, con xám, bố mẹ phai) → câu hỏi 10,6 s → lời hứa cà rốt 14,4 s → câu trả lời đầu tiên 17,6 s (không tự làm màu, sắc tố cà rốt, tảo–tôm–lông, vườn thú, tấm gương) → sữa đỏ chở màu sang con (37,8–53 s) → câu móc giữa video ''biết trang điểm'' 53,4 s (tuyến dầu, cọ lông, Tây Ban Nha đo) → góc người xem cà rốt (70–83 s) → câu kết vòng về sữa đỏ → ngắt 1 s → nối tập bọ Namib → theo dõi.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn dưới ngưỡng dài nhất 3,8 s (89,3–93,1 s bọ Namib teaser), 2,7 s (38,1–40,8 s sơ đồ hai mỏ), 2,1 s (đuôi màn kết); không đoạn nào ≥ 4 s; freezedetect 3 s ở render không có.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''sữa đỏ như máu?'', ''tưởng chảy máu!'', ''hồng từ đâu ra?'', ''sắc tố của cà rốt'', ''tảo, tôm, lông'', ''màu chảy sang con'', ''2–3 năm mới hồng'', ''biết trang điểm!'', ''cọ càng nhiều, càng đậm'', ''mắt vẫn trắng'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''); nhãn loạt ''Động vật kỳ lạ #12'' đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: kênh bỏ nhãn AI trên video từ 08/12/2026 theo quyết định chủ dự án (không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); khung cuối không có nhãn, đúng quyết định. Chủ dự án tự gắn nhãn AI trên từng nền tảng khi đăng.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 89/100.
+
+    - Nội dung 19/20: mở đầu 4 bước và bài học giữ chân (khung 0 động, không lộ đáp án, trả lời đầu tiên 17,6 s, không đoạn đoán sai); 4 góc nối nhân quả có chứng cứ (vườn thú trộn sắc tố, thí nghiệm Tây Ban Nha, Cleveland Clinic); có góc chạm người xem. Trừ 1: chưa nói vì sao chim mẹ chấp nhận phai (đánh đổi sinh sản) sâu hơn.
+
+    - Hình ảnh 17/20: hồng hạc vẽ mới nhất quán, khung 0 chuyển động, sơ đồ rõ. Trừ 3: tư thế cọ lưng và mớm cận còn giản lược; sơ đồ hai mỏ hơi trống.
+
+    - Âm thanh 18/20: −13,9 LUFS, đỉnh −1,6 dBFS; độ to từng đoạn lệch chuẩn 0,9 LU (đều, không --lively); đếm âm tiết 0,88–1,06; SFX thấp hơn giọng ≥ 14 dB. Trừ 2: chủ dự án chưa nghe xác nhận.
+
+    - Nhịp độ 17/20: đổi hình 3–5 s, nghỉ 1,1 s khi chuyển vấn đề, không đoạn tĩnh ≥ 4 s. Trừ 3: tổng 96,2 s vượt khung 75–90 s.
+
+    - Hoàn thiện 18/20: phụ đề khớp 100%, nhãn loạt, màn kết. Trừ 2: phụ đề cue 6 xuống dòng giữa ''cà / rốt''; ít SFX ở nửa sau.
+
+    3 việc cải thiện: (1) giữ tổng ≤ 90 s bằng cách viết kịch bản ước tính ~78 s khi nghỉ 1,1 s; (2) thêm điểm nhấn âm thanh ở nửa sau; (3) tránh từ ghép bị ngắt dòng phụ đề.'
+  fix: ''

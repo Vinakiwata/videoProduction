@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **38** video.
+Tổng cộng: **39** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="hong-hac/thumbnail.jpg" width="60"> | **Hồng hạc nuôi con bằng sữa đỏ** (`hong-hac`) | 96,2 giây | 89/100 | 12/12 | 2026-12-16 | [hong-hac_goi_dang.zip](hong-hac/hong-hac_goi_dang.zip) (9,3 MB) |
 | <img src="ca-heo-ngu/thumbnail.jpg" width="60"> | **Cá heo ngủ mà vẫn bơi** (`ca-heo-ngu`) | 57,9 giây | 90/100 | 12/12 | 2026-12-16 | [ca-heo-ngu_goi_dang.zip](ca-heo-ngu/ca-heo-ngu_goi_dang.zip) (6,1 MB) |
 | <img src="hanh-khi-cay/thumbnail.jpg" width="60"> | **Củ hành bắn sương làm bạn khóc** (`hanh-khi-cay`) | 60,3 giây | 90/100 | 12/12 | 2026-12-16 | [hanh-khi-cay_goi_dang.zip](hanh-khi-cay/hanh-khi-cay_goi_dang.zip) (7,2 MB) |
 | <img src="toi-min-hai-ngan/thumbnail.jpg" width="60"> | **Tép tỏi nguyên không có mùi** (`toi-min-hai-ngan`) | 63,6 giây | 89/100 | 12/12 | 2026-12-15 | [toi-min-hai-ngan_goi_dang.zip](toi-min-hai-ngan/toi-min-hai-ngan_goi_dang.zip) (7,2 MB) |

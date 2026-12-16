@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 15 khung từ MP4 ở 0,5 / 4 / 8 / 12 / 16 / 23 / 31 / 39 / 45 / 50 / 55 / 62 / 72 / 79 / 90 s (/tmp/hh_rnd.png) và so với contact.png của 07: khớp từng khung — khung 0 mớm sữa đỏ + chữ móc + nhãn loạt; chim con lấm đỏ; bố mẹ phai; câu hỏi + Khỉ; cà rốt; sắc tố; vườn thú; hai mỏ; màu chảy sang con; thanh thời gian; trang điểm + Khỉ; cọ lông; tay cà rốt; mắt trắng + Khỉ; bọ Namib. render lint SẠCH (2887 khung = timeline, PSNR độ sáng ≥ 40 dB, đúng bản 07 hiện tại).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'freezedetect n=0,002 d=3 trên cả video: không đoạn đứng hình nào ≥ 3 s. H.264 CRF 18 yuv420p BT.709, 1080×1920 30 fps, dựng 318 s.'
+  fix: ''
