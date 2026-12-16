@@ -53,7 +53,7 @@ chunk = f'<path d="M80 600 L520 600 L420 200 L180 200Z" fill="{Y}" fill-opacity=
 needles = "".join(f'<path d="M{x} {y} l{40 if i % 2 else -40} -50" stroke="{W}" stroke-width="7"{RC}/>' for i, (x, y) in enumerate(((220, 330), (300, 280), (380, 340), (260, 450), (350, 470), (420, 520), (190, 540))))
 A["A-KIM"] = svg(BV, g("chunk", chunk), g("needles", needles))
 leaf = f'<path d="M40 560 C200 420 420 420 560 300" stroke="{G}" stroke-width="40" fill="none"{RC}/>'
-worm = "".join(f'<circle cx="{150 + i * 34}" cy="{470 - i * 6}" r="26" fill="{W}"/>' for i in range(5)) + f'<circle cx="320" cy="430" r="8" fill="{D}"/>'
+worm = "".join(f'<circle cx="{150 + i * 34}" cy="{470 - i * 6}" r="26" fill="{W}"/>' for i in range(5)) + f'<circle cx="320" cy="430" r="8" fill="{G}"/>'
 A["A-SAU"] = svg(BV, g("leaf", leaf), g("worm", worm), g("scis", keo(430, 300, 1.2, 160)), g("x", f'<path d="M140 220 L220 300 M220 220 L140 300" stroke="{O}" stroke-width="18"{RC}/>'))
 A["A-DA-DAY-KEO"] = svg(BV, g("stomach", stomach(260, 380, 1.3)), g("scis", keo(220, 380, 1.0, 20, W)), g("q", q(440, 120)))
 wall = f'<rect x="40" y="420" width="520" height="220" fill="{O}"/>'

@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png đối chiếu mô tả storyboard: dứa vẽ mới (miếng nêm bị cắn, quả nguyên vương miện lá, lát tròn nướng); kéo nhỏ; hai bát thạch lỏng/đông; lon dứa không nhãn; thạch mất khung; nồi đun kéo cong; bát đông + tích; vỉ nướng; cây dứa; ướp thịt; thịt nhão + đồng hồ; đĩa dứa; chuối; sơ đồ dạ dày, chuỗi đạm bị cắt, lớp nhầy, kim tinh thể, sâu, kéo trong dạ dày, khiên nhầy; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất: phẳng, nét tròn; dứa dùng chung mieng_dua()/qua_dua(), kéo dùng chung keo(); cảnh chỉ scene_palette, sơ đồ ≤ 4 màu nhận diện; animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: cảnh (tongue, piece, scis, soft, firm, fresh, can, bowl, net, stove, pot, steam, tick, fire, grill, slices, leaves, fruit, board, meat, drops, clock, hands, plate, pieces, banana, gas) và sơ đồ (stomach, q, chain, pieces, scis, tongue, mucus, chunk, needles, leaf, worm, x, wall, cells, shield). Mỗi khung có bob/pulse/twinkle; khung 0 kéo nhảy và lưỡi nhấp nháy ngay từ khung đầu.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/dua_khung_1–3.png, /tmp/du_fix.png): vật chính trong vùng an toàn, đã đưa thạch lỏng lên trên miệng bát, dời Khỉ khỏi lon, quả và đĩa dứa; chữ có tấm nền; cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

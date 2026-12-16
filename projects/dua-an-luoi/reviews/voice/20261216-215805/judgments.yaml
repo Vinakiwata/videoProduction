@@ -1,0 +1,24 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Chủ dự án nghe ở bản cuối (dặn 29/11). Kiểm bằng số đo: 34 câu trong 21 đoạn, mỗi câu 4 lượt tạo trên Mac (vieneu-mac), nhập đủ 136 file. Đếm đỉnh âm tiết so với kịch bản: 21/21 đoạn 0,87–1,06, không sót chữ.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'Phát âm: bromelain ''brô mê lanh'', pepsin ''pép xin'' trong meta.pronunciation; số viết chữ (ba ngày).'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: Đo cả 21 đoạn. Đỉnh cao nhất −1,49 dBFS, không méo. 10 ms đầu và cuối thấp hơn mức đoạn ≥ 30 dB ở mọi đoạn. Lặng giữa câu tối đa 0,48 s (nghỉ câu 0,45 s cố ý).
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Một preset Xuân Vĩnh +2,5 nửa cung cho mọi đoạn. Cao độ trung vị đoạn 117,6–130,1 Hz (1,75 nửa cung). Tốc độ tính cả nghỉ 3,98–5,07 âm tiết/giây, trung vị 4,45 (tempo 1,04, nghỉ câu 0,45 s, nghỉ hỏi 0,5 s). Không dùng --lively (mặc định 0); độ to tích hợp từng đoạn −19,1 đến −15,3 LUFS, độ lệch chuẩn 0,9 LU — đều.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: Nhịp theo dấu câu, câu 10–20 âm tiết; câu hỏi 'Cùng là dứa…?', 'Còn dứa hộp', 'Vì sao cây dứa lại mang kéo?', 'Sao nó không tự cắt mình?' có nghỉ hỏi 0,5 s; chuyển vấn đề có nhịp thở cảnh 1,1 s ở timeline.
+  fix: ''
+VOI-C07:
+  verdict: na
+  fix: ''
+  evidence: 'Không dùng giọng nhân bản: preset có sẵn ''Xuân Vĩnh'' của VieNeu-TTS v3 Turbo (brand.voice), không lấy mẫu giọng người thật.'

@@ -1,0 +1,539 @@
+assets:
+- id: A-DUA-CAN
+  file: assets/A-DUA-CAN.svg
+  kind: scene
+  description: 'Bếp nền trời xanh nhạt: miếng dứa vàng hình nêm bị cắn một miếng, ba chiếc kéo nhỏ màu xám nhảy xuống chiếc lưỡi đỏ bên dưới'
+  layers:
+  - tongue
+  - piece
+  - scis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scis
+    recipe: bob
+    amp: 40
+    ax: 30
+    period_s: 0.7
+  - layer: piece
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
+  - layer: tongue
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.8
+- id: A-HAI-BAT
+  file: assets/A-HAI-BAT.svg
+  kind: scene
+  description: 'Bàn gỗ: hai bát trắng — bát trái thạch đỏ lỏng sóng sánh có miếng dứa tươi, bát phải thạch đỏ đông thành khối có miếng dứa hộp'
+  layers:
+  - soft
+  - firm
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: soft
+    recipe: bob
+    amp: 14
+    ax: 30
+    period_s: 0.6
+  - layer: firm
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+- id: A-TUOI-HOP
+  file: assets/A-TUOI-HOP.svg
+  kind: scene
+  description: 'Bàn gỗ: miếng dứa tươi bên trái, lon dứa hộp màu bạc bên phải'
+  layers:
+  - fresh
+  - can
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fresh
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.1
+  - layer: can
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.3
+- id: A-THACH-TAN
+  file: assets/A-THACH-TAN.svg
+  kind: scene
+  description: 'Bàn gỗ: bát thạch lỏng to, các sợi lưới thạch đỏ đứt đoạn, chiếc kéo xám lớn phía trên'
+  layers:
+  - bowl
+  - net
+  - scis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scis
+    recipe: bob
+    amp: 40
+    ax: 40
+    period_s: 0.7
+  - layer: net
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 0.9
+  - layer: bowl
+    recipe: bob
+    amp: 8
+    ax: 30
+    period_s: 0.6
+- id: A-NOI-DUN
+  file: assets/A-NOI-DUN.svg
+  kind: scene
+  description: 'Bếp: nồi xám trên bếp lửa cam bốc hơi, chiếc kéo xám bị cong oặt phía trên'
+  layers:
+  - stove
+  - pot
+  - steam
+  - scis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: steam
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.8
+  - layer: stove
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.5
+  - layer: scis
+    recipe: bob
+    amp: 20
+    ax: 30
+    period_s: 1.0
+- id: A-BAT-DONG
+  file: assets/A-BAT-DONG.svg
+  kind: scene
+  description: 'Bàn gỗ: bát thạch đỏ đông thành khối có miếng dứa hộp, dấu tích xanh lá'
+  layers:
+  - bowl
+  - tick
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bowl
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+  - layer: tick
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+- id: A-DUA-NUONG
+  file: assets/A-DUA-NUONG.svg
+  kind: scene
+  description: 'Bếp: hai lát dứa tròn trên vỉ nướng có vệt cháy, lửa cam bên dưới'
+  layers:
+  - fire
+  - grill
+  - slices
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fire
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.5
+  - layer: fire
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.4
+  - layer: slices
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+- id: A-CAY-DUA
+  file: assets/A-CAY-DUA.svg
+  kind: scene
+  description: 'Ruộng: cây dứa có quả vàng mắt chéo, vương miện lá xanh, lá dài toả ra'
+  layers:
+  - leaves
+  - fruit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 8
+    ax: 20
+    period_s: 1.4
+  - layer: fruit
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-UOP-THIT
+  file: assets/A-UOP-THIT.svg
+  kind: scene
+  description: 'Bàn gỗ: miếng thịt bò đỏ sẫm trên thớt, giọt nước dứa rơi từ miếng dứa phía trên'
+  layers:
+  - board
+  - meat
+  - drops
+  - piece
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drops
+    recipe: bob
+    amp: 50
+    ax: 0
+    period_s: 0.8
+  - layer: piece
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: meat
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-THIT-NHAO
+  file: assets/A-THIT-NHAO.svg
+  kind: scene
+  description: 'Bếp: bát thịt nhão đỏ nhạt lổn nhổn, đồng hồ treo tường kim chạy'
+  layers:
+  - bowl
+  - meat
+  - clock
+  - hands
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hands
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.6
+  - layer: meat
+    recipe: bob
+    amp: 12
+    ax: 30
+    period_s: 0.8
+  - layer: clock
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.0
+- id: A-AN-DUA
+  file: assets/A-AN-DUA.svg
+  kind: scene
+  description: 'Bàn gỗ: đĩa trắng ba miếng dứa vàng'
+  layers:
+  - plate
+  - pieces
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pieces
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+- id: A-CHUOI
+  file: assets/A-CHUOI.svg
+  kind: scene
+  description: 'Teaser: quả chuối vàng trên nền xanh đêm, ba làn khí mờ bốc lên'
+  layers:
+  - banana
+  - gas
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gas
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.9
+  - layer: gas
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+  - layer: banana
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.3
+- id: A-DA-DAY-HOI
+  file: assets/A-DA-DAY-HOI.svg
+  kind: diagram
+  description: 'Sơ đồ: dạ dày cam giản lược và dấu hỏi vàng'
+  layers:
+  - stomach
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: stomach
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-KEO-CAT
+  file: assets/A-KEO-CAT.svg
+  kind: diagram
+  description: 'Sơ đồ: chuỗi hạt đạm trắng dài, chiếc kéo vàng cắt đứt, bên dưới là các mảnh hạt rời'
+  layers:
+  - chain
+  - pieces
+  - scis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scis
+    recipe: bob
+    amp: 40
+    ax: 60
+    period_s: 0.7
+  - layer: pieces
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+  - layer: chain
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 1.0
+- id: A-LOP-NHAY
+  file: assets/A-LOP-NHAY.svg
+  kind: diagram
+  description: Sơ đồ mặt cắt lưỡi cam với lớp nhầy trắng mỏng phía trên, chiếc kéo vàng cắt vào lớp nhầy
+  layers:
+  - tongue
+  - mucus
+  - scis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mucus
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+  - layer: scis
+    recipe: bob
+    amp: 30
+    ax: 40
+    period_s: 0.7
+  - layer: tongue
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-KIM
+  file: assets/A-KIM.svg
+  kind: diagram
+  description: 'Sơ đồ: miếng dứa vàng phóng to, các kim tinh thể trắng li ti bên trong'
+  layers:
+  - chunk
+  - needles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: needles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.6
+  - layer: needles
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 0.8
+  - layer: chunk
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-SAU
+  file: assets/A-SAU.svg
+  kind: diagram
+  description: 'Sơ đồ: lá dứa xanh lá, con sâu trắng bò tới, chiếc kéo vàng chặn, dấu gạch chéo cam'
+  layers:
+  - leaf
+  - worm
+  - scis
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: worm
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: scis
+    recipe: bob
+    amp: 30
+    ax: 30
+    period_s: 0.7
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+- id: A-DA-DAY-KEO
+  file: assets/A-DA-DAY-KEO.svg
+  kind: diagram
+  description: 'Sơ đồ: dạ dày cam có chiếc kéo trắng bên trong và dấu hỏi vàng'
+  layers:
+  - stomach
+  - scis
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scis
+    recipe: bob
+    amp: 30
+    ax: 40
+    period_s: 0.7
+  - layer: q
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.9
+  - layer: stomach
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-KHIEN-NHAY
+  file: assets/A-KHIEN-NHAY.svg
+  kind: diagram
+  description: 'Sơ đồ mặt cắt thành dạ dày: hàng tế bào cam, lớp nhầy trắng như tấm khiên phía trên, chiếc kéo vàng bị chặn'
+  layers:
+  - wall
+  - cells
+  - shield
+  - scis
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scis
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 0.6
+  - layer: cells
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.0
+  - layer: shield
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — cùng là dứa?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — vì sao cây dứa mang kéo?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — lưỡi tự lành
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
