@@ -1,0 +1,20 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Xem check/contact.png (khung mốc đầu/giữa/cuối mỗi khung hình và giữa mỗi chuyển cảnh) đối chiếu 02_design/frames: 19 khung đúng bố cục storyboard, chữ trong vùng an toàn có tấm nền, Khỉ góc dưới trái không che kính lúp, không phần tử nào bị cắt; khung 0 chuyển động (máy quay phóng, chấm rát nhấp nháy). Lần chụp trước phát hiện nút THEO DÕI bị bẹp (viewBox sai do dùng chung hàm svg của cảnh) — đã sửa ve_hinh.py, dựng lại 06 và 07, nút hiển thị đúng.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: 'Chuyển cảnh mượt: zoom_through 15,3 s từ đĩa dứa vào kính lúp trên lưỡi; cut ở 7,4 s, 19,8 s (cùng kính lúp, máy quay phóng tiếp), 70,9 s (khoảng ngắt); crossfade ở các mốc còn lại.'
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Chủ dự án giao việc chấm (29/11/2026) và sẽ xem bản cuối. Người duyệt đối chiếu khung mốc với giọng thật: hình mới vào đúng câu ở mọi khung (so sánh 2,8 s, dấu hỏi 7,4 s, đĩa 11,0 s, áo mưa 15,3 s, lưới 19,8 s, kéo 23,6 s, áo thủng 29,1 s, thịt 34,5 s, ướp 39,3 s, nồi 45,4 s, kéo duỗi 48,2 s, hộp vô hại 53,3 s, chảo 57,6 s, lưới lành 63,0 s, lưỡi khép vòng 67,6 s, chuối 71,9 s, màn kết 76,6 s), chữ vào ≤ 0,3 s sau đầu câu.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: Font Be Vietnam Pro nhúng base64, chữ tiếng Việt đủ dấu ('dứa ăn lại lưỡi bạn?', 'áo thủng, lưỡi rát', 'nướng qua là hết rát'); không ký tự thiếu font.
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần: thắc mắc S01-03 (vì sao?), ngạc nhiên S03-02 (áo thủng), vui S06-02 (lưỡi tự lành); màn kết có logo và nút THEO DÕI. presentation lint SẠCH.'
+  fix: ''

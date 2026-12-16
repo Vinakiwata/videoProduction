@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg 1080×1920 = khung 0 của master. Thu về 108×192 rồi xem (/tmp/du_th.png): chữ ''dứa ăn lại lưỡi bạn?'' trên tấm nền vẫn đọc được, miếng dứa vàng trên chiếc lưỡi hồng có chấm rát và kéo enzim nổi rõ.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 'Ăn dứa thì dứa cũng đang ăn lưỡi bạn! Vì sao dứa làm rát lưỡi? 🍍' 64 ký tự (≤ 70), trùng câu móc và chữ ảnh bìa, có từ khoá người ta hay tìm 'dứa làm rát lưỡi'; video trả lời đúng.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt như người xem (2.880 ký tự, dưới 5.000). Mô tả mở bằng câu móc, tóm đúng thứ tự ý video bản làm lại (lớp nhầy áo mưa, bromelain cắt sợi đạm, thịt bò ướp dứa, dứa hộp nấu nóng làm enzim mất hình, mẹo nướng, lưỡi tự lành), câu nối tập sau và CTA giống video; nguồn không trùng tên (SRC1–5, 10, 11), đã kiểm từng URL; không lỗi chính tả. Hashtag theo luật 15/12: #dua #amthuc #khoahoc #kienthuc, TikTok thêm #hoccungtiktok #learnontiktok, Reels #khikhampha, YouTube #shorts cuối. Phụ đề tiếng Anh 31 cue cùng mốc thời gian.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Nhãn AI: kênh bỏ nhãn AI trên video và chữ đăng từ 08/12/2026 theo quyết định chủ dự án (ai_disclosure false); chủ dự án tự bật khai báo nội dung AI trên từng nền tảng khi đăng — nhắc trong báo cáo, bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md.'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: 'brief.is_advertising = false: video khoa học về thực phẩm, không sản phẩm hay thương hiệu (lon dứa không nhãn); paid_promotion false.'
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: 'made_for_kids: false, lý do theo brief: khán giả học sinh trung học và người lớn tò mò, không nhắm trẻ dưới 13 tuổi.'
+  fix: ''

@@ -1,0 +1,36 @@
+FIN-C01:
+  verdict: pass
+  evidence: '10_final/qc/script_diff.md: KHỚP 18/18 đoạn giọng; phụ đề master trùng từng chữ với script.yaml (318/318 từ). Không câu thiếu, thừa hay khác chữ.'
+  fix: ''
+FIN-C02:
+  verdict: pass
+  evidence: 'Xem hết theo contact.png và khung trích render (/tmp/du_rnd.png) như người xem lần đầu: một câu hỏi (vì sao dứa tươi rát, hộp không) và một cơ chế (kéo enzim cắt lưới sợi đạm) đi liền: lưỡi → kính lúp áo mưa → kéo cắt → áo thủng rát → thịt bò ướp dứa mềm (cùng sợi đạm, ví dụ quen với người Việt) → nồi nấu → kéo duỗi hỏng → hộp vô hại → mẹo nướng → lưới tự dệt lại → câu kết về đúng cảnh lưỡi. Không ý ngoài lề; mỗi cảnh cơ chế đặt trong kính lúp trên chính vật thật nên luôn biết đang xem gì.'
+  fix: ''
+FIN-C03:
+  verdict: pass
+  evidence: 'qc activity: đoạn dưới ngưỡng dài nhất 2,1 s (77,5–79,6 s đuôi màn kết); không đoạn nào ≥ 4 s; freezedetect 3 s ở render không có.'
+  fix: ''
+FIN-C04:
+  verdict: pass
+  evidence: 'mobile.png rộng 400 px: mọi chữ trên tấm nền đọc rõ (''dứa ăn lại lưỡi bạn?'', ''tấm áo mưa'', ''enzim cắt đạm'', ''ướp dứa, thịt mềm'', ''nóng làm kéo hỏng'', ''nướng qua là hết rát'', ''Cảm ơn bạn đã xem!'', ''THEO DÕI''); nhãn loạt ''Vị giác kỳ lạ #4'' đọc được.'
+  fix: ''
+FIN-C05:
+  verdict: pass
+  evidence: 'Nhãn trên hình: kênh bỏ nhãn AI trên video từ 08/12/2026 theo quyết định chủ dự án (không còn brand.ai_disclosure, DSN-A12 tự bỏ qua); khung cuối không có nhãn, đúng quyết định. Chủ dự án tự gắn nhãn AI trên từng nền tảng khi đăng.'
+  fix: ''
+FIN-C06:
+  verdict: pass
+  evidence: 'Bảng điểm 88/100 (chấm theo người xem, sau khi chủ dự án chê bản trước).
+
+    - Nội dung 18/20: một cơ chế giải thích từng bước, mọi phần nối nhân quả, bằng chứng quen với người Việt (ướp thịt bò với dứa), lời hứa ở đầu được trả bằng mẹo nướng. Trừ 2: câu ''enzim cũng là sợi đạm cuộn'' hơi trừu tượng.
+
+    - Hình ảnh 17/20: hình có khối và đổ sáng, một mạch kính lúp liền trên vật thật, lưỡi/dứa/thịt nhận ra ngay. Trừ 3: vẫn là minh hoạ vẽ bằng mã, chưa giống ảnh thật; cảnh kéo duỗi khá đơn giản.
+
+    - Âm thanh 18/20: −13,9 LUFS, đỉnh −1,4 dBFS; độ to từng đoạn lệch 1,1 LU; không sót chữ. Trừ 2: chủ dự án chưa nghe xác nhận.
+
+    - Nhịp độ 18/20: 79,7 s, câu trả lời đầu tiên 15,3 s, không đoạn tĩnh ≥ 2,1 s. Trừ 2: không có câu móc giữa video riêng (chuỗi nhân quả tự kéo).
+
+    - Hoàn thiện 17/20: phụ đề khớp 100%, nhãn loạt, màn kết (đã sửa lỗi nút THEO DÕI bị bẹp phát hiện khi chụp kiểm). Trừ 3: phụ đề hiện ''brô mê lanh'' theo phiên âm; vài dòng ngắt giữa cụm.
+
+    3 việc cải thiện: (1) thêm một câu móc giữa video; (2) phụ đề hiện đúng tên khoa học; (3) tiếp tục nâng chi tiết hình (kết cấu bề mặt).'
+  fix: ''

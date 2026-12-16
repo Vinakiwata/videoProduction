@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Xem assets_preview.png đối chiếu mô tả storyboard: lưỡi có khối (rãnh giữa, gai vị giác, chấm rát), miếng dứa chuyển màu có thớ, lõi, vỏ mắt, giọt nước; so sánh tươi/hộp; dấu hỏi; đĩa dứa; kính lúp lớp nhầy (tế bào hồng, lưới sợi trắng); kéo enzim cam; lưới thủng tế bào đỏ; thịt bò vân mỡ + kính lúp bó sợi; thịt ướp, kéo cắt bó sợi; nồi inox; kéo duỗi trong lửa; lưỡi + lon + tích; chảo nướng; lưới dệt lại; chuối; nút THEO DÕI; 3 biểu cảm Khỉ + logo chép từ kho kênh.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Phong cách thống nhất mới: phẳng có khối (gradient giữa màu cảnh đã duyệt, đổ sáng); lưỡi, dứa, lon, kính lúp, lưới sợi, kéo enzim, thịt dùng chung hàm; gradient có tiền tố riêng mỗi asset để không trùng id trên trang; cảnh chỉ scene_palette; animation lint SẠCH.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lớp tách cho chuyển động: tongue, sore, chunk, enz, left, right, mid, q, can, plate, pieces, tick, lens, net, new, meat, board, drops, fire, pot, steam, heat, pan, banana, gas. Mỗi khung có bob/pulse/twinkle; khung 0 có máy quay zoom_in, chấm rát nhấp nháy, kéo nhảy.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Ghép thử theo ô storyboard (/tmp/dua_moi_khung_1–3.png, /tmp/dua_thit.png): vật chính trong vùng an toàn, kính lúp thịt hạ xuống để chữ không che, khe bó sợi bị cắt nới rộng cho thấy rõ; Khỉ góc dưới trái không che kính lúp; chữ có tấm nền; cảnh lớp dưới cùng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: motion_defaults có trong assets.yaml (ease_out vào, ease_in ra); không chuyển động tuyến tính.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Script sinh hình _src/ve_hinh.py + canh.py, đặt sys.dont_write_bytecode; không có __pycache__ trong 06_animation; vẽ lại cả bộ bằng một lệnh.
+  fix: ''

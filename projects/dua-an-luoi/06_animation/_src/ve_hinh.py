@@ -17,7 +17,11 @@ N, Y, W, D = "#0078E0", "#FFC907", "#FFFFFF", "#5E270E"
 O, G, NV = "#FD8305", "#669F2D", "#0B3D91"
 OUT = Path(__file__).resolve().parents[1] / "assets"
 FONT = "Be Vietnam Pro, DejaVu Sans, sans-serif"
-svg, g = canh.svg, canh.g
+g = canh.g
+
+
+def svg(vb, *parts):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">\n' + "\n".join(parts) + "\n</svg>\n"
 BV = "0 0 600 700"
 RC = ' stroke-linecap="round" stroke-linejoin="round"'
 A = {}

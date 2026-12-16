@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 16 khung từ MP4 ở 0,5 / 4 / 9 / 13 / 17 / 21 / 26 / 31 / 36 / 41 / 47 / 50 / 55 / 60 / 65 / 78,5 s (/tmp/du_rnd.png) và so với contact.png của 07: khớp từng khung — khung 0 lưỡi + dứa + chữ móc + nhãn loạt; so sánh; dấu hỏi + Khỉ; đĩa; kính lúp áo mưa; lưới sợi; kéo enzim; áo thủng + Khỉ; thịt qua kính lúp; ướp dứa cắt sợi; nồi; kéo duỗi; hộp vô hại; chảo; lưới lành + Khỉ; màn kết có nút THEO DÕI đúng tỉ lệ. render lint SẠCH (2391 khung = timeline, PSNR độ sáng ≥ 40 dB, đúng bản 07 hiện tại).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'freezedetect n=0,002 d=3 trên cả video: không đoạn đứng hình nào ≥ 3 s. H.264 CRF 18 yuv420p BT.709, 1080×1920 30 fps, dựng 650 s (gradient làm chậm hơn bản phẳng).'
+  fix: ''
