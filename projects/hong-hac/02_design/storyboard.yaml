@@ -1,0 +1,1177 @@
+meta:
+  title: Hồng hạc nuôi con bằng sữa đỏ
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Hồng hạc vẽ ở hong_hac.py; màu hồng tạo bằng nền trắng phủ đỏ #E0362B trong suốt (không thêm màu mới vào bộ nhận diện): bố mẹ hồng đậm, bố mẹ nuôi con nhạt gần trắng, chim con lông tơ xám mỏ thẳng; sữa đỏ #E0362B. Khung đầu đang chuyển động (bố mẹ mớm giọt sữa đỏ cho con) theo bài học giữ chân 16/12/2026. Cảnh dùng màu tự nhiên; sơ đồ (sắc tố cà rốt, chuỗi tảo–tôm–lông, hai mỏ, thanh thời gian, tuyến dầu, thước đo màu, bàn tay, con mắt) dùng bảng màu Khỉ Khám Phá trên nền xanh đậm #0B3D91, không quá 2 sơ đồ liền nhau; mọi chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #12'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-MOM-SUA
+  kind: scene
+  description: 'Hồ nước nông, bờ cỏ: hồng hạc bố mẹ hồng cúi cổ mớm cho chim con lông xám, chuỗi giọt sữa đỏ rơi từ mỏ xuống mỏ con'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-CON-DINH
+  kind: scene
+  description: 'Hồ nước: chim con lông tơ xám to giữa khung, lấm tấm đỏ trên lông, dấu chấm than cam'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BO-ME-PHAI
+  kind: scene
+  description: 'Hồ nước: hai hồng hạc bố mẹ đứng cạnh nhau, màu hồng phai dần thành gần trắng, chim con xám bên phải'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-MAU-TU-DAU
+  kind: scene
+  description: 'Như cảnh bố mẹ phai: mũi tên đứt đỏ cong từ bố mẹ sang chim con và dấu hỏi cam'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CA-ROT
+  kind: scene
+  description: 'Bếp: củ cà rốt cam lá xanh trên thớt gỗ, hạt sắc tố cam li ti bay lên'
+  colors:
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#F2D49B'
+  - '#FF7A2F'
+- id: A-LOC-NUOC
+  kind: scene
+  description: 'Hồ nước: hồng hạc cúi đầu lộn ngược xuống nước lọc thức ăn, tôm nhỏ cam bơi quanh'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-VUON-THU
+  kind: scene
+  description: 'Vườn thú: máng gỗ đầy hạt thức ăn màu cam, ba hồng hạc hồng đậm quanh máng'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-HAI-CHIM
+  kind: scene
+  description: 'Hồ nước: hai hồng hạc cạnh nhau, một con nhạt gần trắng, một con hồng đậm'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-MOM-GAN
+  kind: scene
+  description: 'Cận cảnh: đầu và cổ hồng hạc cúi xuống, mỏ nhỏ giọt sữa đỏ vào mỏ chim con xám ngửa lên'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-MAU-CHAY
+  kind: scene
+  description: 'Hồ nước: bố mẹ hồng nhạt mớm con, các chấm đỏ (sắc tố) rời thân bố mẹ chạy theo dòng sữa sang con'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-SOI-NUOC
+  kind: scene
+  description: 'Hồ nước phẳng: hồng hạc đứng soi bóng xuống mặt nước'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-CO-LONG
+  kind: scene
+  description: 'Hồ nước: hồng hạc vặn cổ ra sau cọ má lên lưng, vệt hồng đậm dần trên lông'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-TAY-CA-ROT
+  kind: scene
+  description: 'Bếp: bàn tay cầm củ cà rốt trên thớt, hạt sắc tố cam bay lên'
+  colors:
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+- id: A-TRAO-MAU
+  kind: scene
+  description: 'Hồ nước: bố mẹ nhạt gần trắng mớm sữa đỏ, chim con ửng hồng'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-HO-DAN
+  kind: scene
+  description: 'Hồ nước: đàn hồng hạc đứng yên trong nắng chiều, một chim con xám'
+  colors:
+  - '#0A2A66'
+  - '#4A98D6'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-BO-NAMIB
+  kind: scene
+  description: 'Teaser: đồi cát sa mạc trong sương mù, con bọ đen chúc đầu xuống, giọt nước xanh đọng'
+  colors:
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-SAC-TO
+  kind: diagram
+  description: 'Sơ đồ: củ cà rốt cam lá xanh, các hạt sắc tố vàng bay lên từ củ'
+  colors:
+  - '#669F2D'
+  - '#FD8305'
+  - '#FFC907'
+- id: A-CHUOI
+  kind: diagram
+  description: 'Sơ đồ chuỗi từ trên xuống: chùm tảo xanh lá, mũi tên trắng, con tôm cam, mũi tên trắng, chiếc lông hồng cam; chấm vàng chạy dọc chuỗi'
+  colors:
+  - '#669F2D'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-MO
+  kind: diagram
+  description: 'Sơ đồ: đầu chim con mỏ thẳng nhỏ (dấu gạch chéo cam: chưa lọc được) trên, đầu chim lớn mỏ cong có lược lọc vàng dưới'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-THOI-GIAN
+  kind: diagram
+  description: 'Sơ đồ thanh thời gian: chim con trắng xám, chim hồng nhạt, chim hồng đậm lớn dần trên trục có ba mốc vàng'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-TUYEN-DAU
+  kind: diagram
+  description: 'Sơ đồ: dáng chim trắng, tuyến dầu gần đuôi sáng vàng, giọt dầu cam nhỏ xuống'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-THUOC-DO
+  kind: diagram
+  description: 'Sơ đồ: bốn cột cam đậm dần (số lần cọ), mặt trời vàng, cột cuối bị phủ trắng phai'
+  colors:
+  - '#FD8305'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-BAN-TAY
+  kind: diagram
+  description: 'Sơ đồ: lòng bàn tay trắng chuyển dần sang vàng cam'
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-MAT-TRANG
+  kind: diagram
+  description: 'Sơ đồ: con mắt lòng trắng vẫn trắng, bàn tay cam nhỏ, dấu tích xanh lá'
+  colors:
+  - '#5E270E'
+  - '#669F2D'
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — màu hồng từ đâu ra?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — hồng hạc biết trang điểm
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mắt vẫn trắng, vô hại
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Đảo ngược ngay khung 0: hồng hạc nuôi con bằng sữa đỏ, hình đang mớm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MOM-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sữa đỏ
+
+      như máu?'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #12'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (giọt sữa rơi, bố mẹ nhún); chữ móc 80 px; nhãn loạt.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bằng chứng lạ: khách tưởng chim con chảy máu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CON-DINH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tưởng
+
+      chảy máu!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Chim con xám; bố mẹ nuôi con phai gần trắng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BO-ME-PHAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bố mẹ
+
+      phai màu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi: màu hồng từ đâu, vì sao chảy sang con; Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MAU-TU-DAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hồng
+
+      từ đâu ra?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S01-05-a
+  segment: S01-05
+  span:
+  - 0
+  - 1
+  purpose: 'Lời hứa: câu trả lời trong củ cà rốt nhà bạn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CA-ROT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: củ cà rốt?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Hồng hạc không tự làm ra màu hồng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LOC-NUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'không tự
+
+      làm ra màu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Sắc tố carotenoid là thứ làm cà rốt màu cam
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'sắc tố
+
+      của cà rốt'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-SAC-TO
+    box: &id003
+      x: 7
+      y: 22
+      w: 76
+      h: 49.88
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Chuỗi tảo, tôm, lông: sắc tố đi vào lông'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: tảo, tôm, lông
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-CHUOI
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: 'Bằng chứng: vườn thú phải trộn sắc tố vào thức ăn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-VUON-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'phải trộn
+
+      sắc tố'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: 'Ăn càng tốt, lông càng hồng: màu là tấm gương bữa ăn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HAI-CHIM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tấm gương
+
+      bữa ăn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Chim con mỏ thẳng chưa lọc được tôm
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'mỏ chưa
+
+      lọc được'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-HAI-MO
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Cả bố lẫn mẹ tiết sữa, mớm từ mỏ sang mỏ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MOM-GAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cả bố
+
+      lẫn mẹ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: 'Sữa đỏ chở sắc tố: màu rời bố mẹ chảy sang con'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAU-CHAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'màu chảy
+
+      sang con'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Bố mẹ gần trắng; con 2–3 năm mới hồng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: '2–3 năm
+
+      mới hồng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THOI-GIAN
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu móc giữa video: hồng hạc biết trang điểm; Khỉ ngạc nhiên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SOI-NUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'biết
+
+      trang điểm!'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Tuyến dầu gần đuôi chứa sắc tố hồng
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'dầu hồng
+
+      gần đuôi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-TUYEN-DAU
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mùa tìm bạn: cọ má rồi xoa lên cổ, ngực, lưng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CO-LONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: xoa lên lông
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: 'Tây Ban Nha đo: cọ càng nhiều càng đậm; ngừng thì phai dưới nắng'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'cọ càng nhiều,
+
+      càng đậm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-THUOC-DO
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lời hứa cà rốt: người ăn nhiều cũng đổi màu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TAY-CA-ROT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'người cũng
+
+      đổi màu?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Ăn rất nhiều vài tuần: lòng bàn tay ngả vàng cam'
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: 'bàn tay
+
+      vàng cam'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-BAN-TAY
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Vô hại, tự hết; lòng trắng mắt vẫn trắng; Khỉ vui
+  background: '#0B3D91'
+  focal: e2
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e3
+    text: mắt vẫn trắng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e2
+    asset: A-MAT-TRANG
+    box: *id003
+    enter:
+      anim: scale_in
+      at: 0.0
+      dur_s: 0.3
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 58
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khép vòng: hồng nhờ bữa ăn, trao màu cho con bằng sữa đỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TRAO-MAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sữa đỏ
+
+      trao màu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HO-DAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: 'Nối tập sau: bọ sống giữa sa mạc vẫn uống được nước'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BO-NAMIB
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tập sau:
+
+      bọ uống sương'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-04-a
+  segment: S06-04
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter
