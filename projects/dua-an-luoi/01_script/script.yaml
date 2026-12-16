@@ -3,7 +3,7 @@ meta:
   language: vi
   target_duration_s: 75
   audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
-  goal: Sau khoảng 75 giây, người xem giải thích lại được vì sao dứa tươi làm rát lưỡi (enzim bromelain cắt các sợi đạm của lớp nhầy bảo vệ lưỡi), thấy cùng cơ chế ở thạch không đông, hiểu vì sao dứa hộp thì không (nấu nóng làm enzim mất hình dạng), biết nướng hoặc luộc dứa để ăn không rát, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
+  goal: Sau khoảng 75 giây, người xem giải thích lại được vì sao dứa tươi làm rát lưỡi (enzim bromelain cắt các sợi đạm của lớp nhầy bảo vệ lưỡi), thấy cùng cơ chế khi ướp thịt bò với dứa cho mềm, hiểu vì sao dứa hộp thì không (nấu nóng làm enzim mất hình dạng), biết nướng hoặc luộc dứa để ăn không rát, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
   pronunciation:
     bromelain: brô mê lanh
 sources:
@@ -32,6 +32,16 @@ sources:
   url: https://www.pearson.com/channels/gob/textbook-solutions/timberlake-13th-edition-9780134421353/ch16-amino-acids-proteins-and-enzymes/fresh-pineapple-contains-the-enzyme-bromelain-that-hydrolyzes-peptide-bonds-in-p
   accessed: '2026-12-16'
   note: enzyme là chất xúc tác sinh học; nhiệt độ cao làm enzyme biến tính, đổi cấu trúc nên không còn cắt được liên kết đạm
+- id: SRC4
+  title: 'Academy of Nutrition and Dietetics (eatright.org): All about pineapple'
+  url: https://www.eatright.org/food/food-groups/fruits/all-about-pineapple
+  accessed: '2026-12-16'
+  note: bromelain trong dứa tươi làm mềm thịt, nhất là miếng thịt dai rẻ tiền, bằng cách cắt sợi collagen; dứa hộp không làm mềm thịt được
+- id: SRC5
+  title: 'America''s Test Kitchen: Marinating myths'
+  url: https://www.americastestkitchen.com/how-tos/5562-marinating-myths
+  accessed: '2026-12-16'
+  note: enzyme như bromelain cắt collagen nhưng chỉ ở mặt thịt, để lâu làm mặt thịt nhão
 scenes:
 - id: S01
   title: Mở đầu
@@ -112,27 +122,28 @@ scenes:
     - click
     est_duration_s: 4.2
 - id: S04
-  title: Thấy tận mắt bằng thạch
-  purpose: Thạch cũng dệt từ sợi đạm; dứa tươi làm thạch không đông — bằng chứng cùng cơ chế
+  title: Thấy tận mắt bằng thịt bò
+  purpose: Thịt bò cũng dệt từ sợi đạm; ướp dứa tươi thì thịt mềm, ướp lâu thì nhão — cùng cơ chế với lưỡi
   segments:
   - id: S04-01
     kind: voice
-    text: Muốn tận mắt thấy chiếc kéo ấy? Hãy nhìn bát thạch. Thạch đông lại cũng nhờ lưới sợi đạm.
-    visual: Bát thạch đỏ đông, kính lúp cho thấy bên trong là lưới sợi đạm giữ nước
-    on_screen_text: thạch cũng là lưới
+    text: Muốn tận mắt thấy chiếc kéo ấy? Hãy nhìn miếng thịt bò. Thịt cũng được dệt từ những sợi đạm.
+    visual: Miếng thịt bò đỏ trên thớt, kính lúp cho thấy các bó sợi đạm nằm song song
+    on_screen_text: thịt cũng là sợi đạm
     source_ids:
-    - SRC2
-    est_duration_s: 4.2
+    - SRC4
+    est_duration_s: 4.4
   - id: S04-02
     kind: voice
-    text: Thả dứa tươi vào, enzim cắt nát lưới, thạch cứ lỏng mãi, không đông được.
-    visual: 'Thả miếng dứa tươi vào bát thạch thứ hai: lưới bị cắt, thạch lỏng sóng sánh'
-    on_screen_text: thạch không đông
+    text: Ướp thịt bò với dứa tươi, kéo cắt bớt sợi đạm, thịt mềm hẳn. Ướp quá lâu thì mặt thịt bị cắt nhão.
+    visual: Nước dứa rưới lên thịt, kính lúp thấy kéo enzim cắt đứt các bó sợi
+    on_screen_text: ướp dứa, thịt mềm
     source_ids:
-    - SRC2
+    - SRC4
+    - SRC5
     sfx:
     - pop
-    est_duration_s: 3.3
+    est_duration_s: 5.1
 - id: S05
   title: Vì sao dứa hộp vô hại
   purpose: Đóng hộp có nấu nóng; enzim cũng là đạm cuộn, gặp nóng duỗi ra mất hình, hết cắt; thạch đông bình thường
@@ -156,12 +167,12 @@ scenes:
     est_duration_s: 5.1
   - id: S05-03
     kind: voice
-    text: Vì thế dứa hộp không làm rát lưỡi, thả vào thạch thì thạch vẫn đông.
-    visual: Bát thạch có dứa hộp đông bình thường, lưỡi hồng; dấu tích
+    text: Vì thế dứa hộp không làm rát lưỡi, và cũng chẳng làm mềm được thịt.
+    visual: Lon dứa bên lưỡi hồng bình thường, dấu tích; miếng thịt vẫn nguyên
     on_screen_text: 'hộp: vô hại'
     source_ids:
-    - SRC2
     - SRC3
+    - SRC4
     est_duration_s: 3.3
 - id: S06
   title: Mẹo và kết

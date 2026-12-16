@@ -5,7 +5,7 @@ palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B
 fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
 scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
 text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
-style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng, bóng), nét tròn. Bản làm lại 16/12 tối theo nhận xét chủ dự án, một mạch hình liền — chiếc lưỡi thật và miếng dứa tươi, rồi kính lúp phóng vào bề mặt lưỡi thấy lớp nhầy là lưới sợi đạm trắng trên hàng tế bào hồng; enzim brô mê lanh vẽ thành những chiếc kéo nhỏ màu cam cắt lưới; thạch cũng nhìn qua kính lúp thấy cùng lưới sợi; nhiệt làm chiếc kéo duỗi thành sợi chỉ. Không dùng sơ đồ trừu tượng nền xanh. Khung đầu đang chuyển động (máy quay phóng dần, chấm rát nhấp nháy, kéo nhảy). Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #4'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng, bóng), nét tròn. Bản làm lại 16/12 tối theo nhận xét chủ dự án, một mạch hình liền — chiếc lưỡi thật và miếng dứa tươi, rồi kính lúp phóng vào bề mặt lưỡi thấy lớp nhầy là lưới sợi đạm trắng trên hàng tế bào hồng; enzim brô mê lanh vẽ thành những chiếc kéo nhỏ màu cam cắt lưới; thịt bò cũng nhìn qua kính lúp thấy cùng sợi đạm; nhiệt làm chiếc kéo duỗi thành sợi chỉ. Không dùng sơ đồ trừu tượng nền xanh. Khung đầu đang chuyển động (máy quay phóng dần, chấm rát nhấp nháy, kéo nhảy). Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #4'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
 # Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
 assets:
 - id: A-LUOI-DUA
@@ -126,11 +126,10 @@ assets:
   - '#F2D49B'
   - '#FF7A2F'
   - '#FFFFFF'
-- id: A-THACH-DONG
+- id: A-THIT
   kind: scene
-  description: 'Bàn gỗ: bát thạch đỏ đông thành khối bóng; kính lúp nhỏ góc trên thấy lưới sợi đạm trắng giữ các giọt nước'
+  description: 'Thớt gỗ: miếng thịt bò đỏ có vân mỡ; kính lúp thấy các bó sợi đạm đỏ nằm song song'
   colors:
-  - '#3FA7E0'
   - '#5B7DB1'
   - '#5E5E66'
   - '#6B4A2E'
@@ -138,17 +137,15 @@ assets:
   - '#8AA6CF'
   - '#8C8C94'
   - '#A8231B'
-  - '#B4B4BC'
   - '#E0362B'
   - '#E3BC78'
   - '#F2D49B'
   - '#FF7A2F'
   - '#FFFFFF'
-- id: A-THACH-LONG
+- id: A-THIT-UOP
   kind: scene
-  description: 'Bàn gỗ: miếng dứa tươi rơi vào bát thạch lỏng sóng sánh; kính lúp nhỏ thấy lưới bị kéo enzim cắt nát'
+  description: 'Thớt gỗ: miếng dứa nhỏ nước dứa xuống thịt bò; kính lúp thấy kéo enzim cắt đứt các bó sợi'
   colors:
-  - '#3FA7E0'
   - '#5B7DB1'
   - '#5E5E66'
   - '#6B4A2E'
@@ -156,7 +153,6 @@ assets:
   - '#8AA6CF'
   - '#8C8C94'
   - '#A8231B'
-  - '#B4B4BC'
   - '#E0362B'
   - '#E3BC78'
   - '#F2D49B'
@@ -196,9 +192,9 @@ assets:
   - '#F2D49B'
   - '#FF7A2F'
   - '#FFFFFF'
-- id: A-THACH-HOP
+- id: A-HOP-VO-HAI
   kind: scene
-  description: 'Bàn gỗ: bát thạch đỏ đông bình thường có các khoanh dứa hộp, dấu tích xanh lá'
+  description: Lưỡi hồng bình thường bên trái, lon dứa bên phải, dấu tích xanh lá
   colors:
   - '#5AA84C'
   - '#5B7DB1'
@@ -609,7 +605,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Thạch cũng đông nhờ lưới sợi đạm
+  purpose: Thịt bò cũng dệt từ sợi đạm
   background: '#0B3D91'
   focal: e0
   camera:
@@ -617,16 +613,16 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-THACH-DONG
+    asset: A-THIT
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'thạch
+    text: 'thịt cũng
 
-      cũng là lưới'
+      là sợi đạm'
     style: label
     font_px: 72
     color: '#FFC907'
@@ -640,7 +636,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Thả dứa tươi vào, lưới bị cắt, thạch không đông
+  purpose: Ướp dứa tươi, kéo cắt sợi đạm, thịt mềm; ướp lâu thì nhão
   background: '#0B3D91'
   focal: e0
   camera:
@@ -648,16 +644,16 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-THACH-LONG
+    asset: A-THIT-UOP
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'thạch
+    text: 'ướp dứa,
 
-      không đông'
+      thịt mềm'
     style: label
     font_px: 72
     color: '#FFC907'
@@ -737,7 +733,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: Dứa hộp không rát, thạch vẫn đông
+  purpose: Dứa hộp không rát lưỡi, không làm mềm thịt
   background: '#0B3D91'
   focal: e0
   camera:
@@ -745,7 +741,7 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-THACH-HOP
+    asset: A-HOP-VO-HAI
     box:
       x: 0
       y: 0

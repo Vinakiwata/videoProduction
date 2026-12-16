@@ -250,10 +250,51 @@ def c_chuoi(p="cu"):
     return svg(o, g("banana", banana), g("gas", gas))
 
 
+def thit(p, x, y, s=1.0):
+    """Miếng thịt bò: khối đỏ sẫm có khối, vân mỡ trắng, thớ chéo."""
+    o = (f'<path d="M-170 40 C-180 -60 -90 -110 10 -100 C120 -92 190 -40 180 30 C170 90 60 110 -40 100 C-120 92 -164 80 -170 40Z" fill="{RED_D}"/>'
+         f'<path d="M-170 40 C-180 -60 -90 -110 10 -100 C120 -92 190 -40 180 30 C170 90 60 110 -40 100 C-120 92 -164 80 -170 40Z" fill="{RED}" fill-opacity="0.45"/>'
+         + "".join(f'<path d="M{a} -80 C{a + 30} -30 {a - 20} 20 {a + 10} 90" stroke="{W}" stroke-width="7" fill="none" stroke-opacity="0.55"{RC}/>' for a in (-110, -40, 40, 110))
+         + "".join(f'<path d="M{a} -60 L{a + 60} 60" stroke="{RED_D}" stroke-width="4" stroke-opacity="0.6"/>' for a in range(-150, 150, 30))
+         + f'<path d="M-120 -60 C-80 -90 -20 -96 30 -92" stroke="{W}" stroke-width="12" fill="none" stroke-opacity="0.4"{RC}/>')
+    return f'<g transform="translate({x} {y}) scale({s})">{o}</g>'
+
+
+def bo_soi(cut=0.0):
+    """Bó sợi đạm cơ thịt nằm ngang trong kính lúp; cut = tỉ lệ bị cắt."""
+    o = f'<rect x="100" y="210" width="440" height="360" fill="{RED_D}" fill-opacity="0.85"/>'
+    for i in range(8):
+        y = 235 + i * 42
+        broken = ((i * 5 + 2) % 10) / 10 < cut
+        if broken:
+            o += f'<rect x="110" y="{y}" width="150" height="30" rx="15" fill="{RED}"/><rect x="350" y="{y + 6}" width="180" height="30" rx="15" fill="{RED}"/>'
+        else:
+            o += f'<rect x="110" y="{y}" width="420" height="30" rx="15" fill="{RED}"/><path d="M130 {y + 9} L510 {y + 9}" stroke="{W}" stroke-width="4" stroke-opacity="0.4"{RC}/>'
+    return o
+
+
+def c_thit(p="tb", cut=None):
+    board = f'<rect x="40" y="600" width="460" height="90" rx="20" fill="url(#{p}wood)"/>'
+    parts = [defs(p), nen(p, 660), g("board", board), g("meat", thit(p, 260, 560, 1.15))]
+    inner = bo_soi(cut or 0.0)
+    if cut:
+        inner += "".join(keo_enzim(x, y, 1.3, r) for x, y, r in ((230, 300, 80), (390, 380, 110), (300, 460, 95)))
+        parts.append(g("drops", "".join(f'<path d="M{x} {y} c-9 16 -9 26 0 30 c9 -4 9 -14 0 -30z" fill="{SAND2}"/>' for x, y in ((150, 420), (210, 380), (120, 360)))))
+        parts.append(g("chunk", mieng(p, 140, 280, 0.5, -15)))
+    clip, body, frame = kinh_lup(p, inner, 330, 380, 150, handle=False)
+    parts += [clip, g("lens", body, frame)]
+    return svg(*parts)
+
+
+def c_hop_vo_hai(p="hv"):
+    t, _ = luoi(p, 160, 640, 0.6, 0)
+    return svg(defs(p), nen(p), g("tongue", t), g("can", lon(p, 390, 560, 0.85)), g("tick", tich(270, 260, 1.3)))
+
+
 S = {"A-LUOI-DUA": c_luoi_dua(), "A-SO-SANH": c_so_sanh(), "A-HOI": c_hoi(), "A-DIA-DUA": c_dia(),
      "A-KL-AO": c_kl_ao(), "A-KL-KEO": c_kl_keo("kk", 0.0), "A-KL-THUNG": c_kl_keo("kt", 0.6, 0.35),
-     "A-THACH-DONG": c_thach("td", True, "none", 0.0), "A-THACH-LONG": c_thach("tl", False, "drop", 0.9),
-     "A-NOI": c_noi(), "A-KL-DUOI": c_kl_duoi(), "A-THACH-HOP": c_thach("tc", True, "can"),
+     "A-THIT": c_thit("tb"), "A-THIT-UOP": c_thit("tu", 0.7),
+     "A-NOI": c_noi(), "A-KL-DUOI": c_kl_duoi(), "A-HOP-VO-HAI": c_hop_vo_hai(),
      "A-CHAO": c_chao(), "A-KL-LANH": c_kl_lanh(), "A-CHUOI": c_chuoi()}
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
@@ -267,11 +308,11 @@ MOTION = {
     "A-KL-AO": [_B("lens", 8, 0, 1.4), _T("lens", 0.85, 1.0)],
     "A-KL-KEO": [_B("enz", 40, 30, 0.6), _B("chunk", 10, 0, 1.2), _B("lens", 6, 0, 1.4)],
     "A-KL-THUNG": [_B("enz", 30, 40, 0.6), _P("sore", 0.3, 0.8), _B("lens", 6, 0, 1.4)],
-    "A-THACH-DONG": [_B("bowl", 6, 0, 1.0), _B("lens", 8, 0, 1.3)],
-    "A-THACH-LONG": [_B("bowl", 12, 30, 0.6), _B("chunk", 40, 0, 1.0), _B("lens", 8, 0, 1.0)],
+    "A-THIT": [_B("meat", 6, 0, 1.2), _B("lens", 8, 0, 1.3)],
+    "A-THIT-UOP": [_B("drops", 40, 0, 0.8), _B("chunk", 10, 0, 1.2), _B("lens", 8, 0, 1.0)],
     "A-NOI": [_B("steam", 30, 0, 0.8), _T("fire", 0.5, 0.4), _B("pot", 6, 0, 1.2)],
     "A-KL-DUOI": [_B("heat", 16, 0, 0.5), _T("heat", 0.5, 0.4), _B("lens", 6, 0, 1.4)],
-    "A-THACH-HOP": [_B("bowl", 6, 0, 1.0), _P("tick", 0.4, 0.8)],
+    "A-HOP-VO-HAI": [_B("can", 8, 0, 1.2), _P("tick", 0.4, 0.8), _B("tongue", 6, 0, 1.4)],
     "A-CHAO": [_B("steam", 30, 0, 0.8), _T("fire", 0.5, 0.4), _B("pan", 6, 0, 1.2)],
     "A-KL-LANH": [_P("new", 0.0, 1.2), _B("lens", 6, 0, 1.4)],
     "A-CHUOI": [_B("gas", 30, 0, 0.9), _P("gas", 0.2, 0.9), _B("banana", 8, 0, 1.3)],

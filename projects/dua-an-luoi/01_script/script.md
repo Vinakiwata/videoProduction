@@ -3,7 +3,7 @@
 > Bản đọc tự động sinh từ `script.yaml` bằng `python -m vp script view`. Đừng sửa file này bằng tay.
 
 - **Khán giả:** Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
-- **Mục tiêu:** Sau khoảng 75 giây, người xem giải thích lại được vì sao dứa tươi làm rát lưỡi (enzim bromelain cắt các sợi đạm của lớp nhầy bảo vệ lưỡi), thấy cùng cơ chế ở thạch không đông, hiểu vì sao dứa hộp thì không (nấu nóng làm enzim mất hình dạng), biết nướng hoặc luộc dứa để ăn không rát, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
+- **Mục tiêu:** Sau khoảng 75 giây, người xem giải thích lại được vì sao dứa tươi làm rát lưỡi (enzim bromelain cắt các sợi đạm của lớp nhầy bảo vệ lưỡi), thấy cùng cơ chế khi ướp thịt bò với dứa cho mềm, hiểu vì sao dứa hộp thì không (nấu nóng làm enzim mất hình dạng), biết nướng hoặc luộc dứa để ăn không rát, và theo dõi kênh để xem tập sau của loạt Vị giác kỳ lạ.
 - **Thời lượng mục tiêu:** 75 giây
 
 ## S01 · Mở đầu
@@ -35,14 +35,14 @@
 | 00:20.8 | S03-01 | 🎙️ giọng | Dứa tươi lại mang theo một nhóm enzim tên là brô mê lanh. Việc của nó là cắt đứt sợi đạm, như kéo cắt chỉ. <sub>[SRC1]</sub> | Từ miếng dứa, những hạt enzim vàng hình kéo nhỏ bay xuống lưới sợi đạm |  | 5.5 |
 | 00:26.3 | S03-02 | 🎙️ giọng | Ăn dứa, enzim cắt dần tấm áo mưa. Lớp thịt lưỡi bên dưới lộ ra, nên bạn thấy rát. <sub>[SRC1]</sub> | Trong kính lúp, kéo cắt đứt từng sợi, lưới thủng dần, tế bào hồng lộ ra ửng đỏ | click | 4.2 |
 
-## S04 · Thấy tận mắt bằng thạch
+## S04 · Thấy tận mắt bằng thịt bò
 
-*Mục đích:* Thạch cũng dệt từ sợi đạm; dứa tươi làm thạch không đông — bằng chứng cùng cơ chế
+*Mục đích:* Thịt bò cũng dệt từ sợi đạm; ướp dứa tươi thì thịt mềm, ướp lâu thì nhão — cùng cơ chế với lưỡi
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:30.5 | S04-01 | 🎙️ giọng | Muốn tận mắt thấy chiếc kéo ấy? Hãy nhìn bát thạch. Thạch đông lại cũng nhờ lưới sợi đạm. <sub>[SRC2]</sub> | Bát thạch đỏ đông, kính lúp cho thấy bên trong là lưới sợi đạm giữ nước |  | 4.2 |
-| 00:34.7 | S04-02 | 🎙️ giọng | Thả dứa tươi vào, enzim cắt nát lưới, thạch cứ lỏng mãi, không đông được. <sub>[SRC2]</sub> | Thả miếng dứa tươi vào bát thạch thứ hai: lưới bị cắt, thạch lỏng sóng sánh | pop | 3.3 |
+| 00:30.5 | S04-01 | 🎙️ giọng | Muốn tận mắt thấy chiếc kéo ấy? Hãy nhìn miếng thịt bò. Thịt cũng được dệt từ những sợi đạm. <sub>[SRC4]</sub> | Miếng thịt bò đỏ trên thớt, kính lúp cho thấy các bó sợi đạm nằm song song |  | 4.4 |
+| 00:34.9 | S04-02 | 🎙️ giọng | Ướp thịt bò với dứa tươi, kéo cắt bớt sợi đạm, thịt mềm hẳn. Ướp quá lâu thì mặt thịt bị cắt nhão. <sub>[SRC4, SRC5]</sub> | Nước dứa rưới lên thịt, kính lúp thấy kéo enzim cắt đứt các bó sợi | pop | 5.1 |
 
 ## S05 · Vì sao dứa hộp vô hại
 
@@ -50,9 +50,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:38.0 | S05-01 | 🎙️ giọng | Còn dứa hộp? Khi đóng hộp, dứa được nấu nóng. <sub>[SRC2]</sub> | Nồi nóng bốc hơi, lon dứa bên cạnh |  | 2.2 |
-| 00:40.2 | S05-02 | 🎙️ giọng | Bản thân enzim cũng là một sợi đạm cuộn thành hình chiếc kéo. Gặp nóng, nó duỗi ra, mất hình, hết cắt được. <sub>[SRC11, SRC2]</sub> | Trong kính lúp, chiếc kéo enzim duỗi thẳng thành sợi chỉ mềm oặt khi lửa nóng |  | 5.1 |
-| 00:45.3 | S05-03 | 🎙️ giọng | Vì thế dứa hộp không làm rát lưỡi, thả vào thạch thì thạch vẫn đông. <sub>[SRC2, SRC3]</sub> | Bát thạch có dứa hộp đông bình thường, lưỡi hồng; dấu tích |  | 3.3 |
+| 00:40.0 | S05-01 | 🎙️ giọng | Còn dứa hộp? Khi đóng hộp, dứa được nấu nóng. <sub>[SRC2]</sub> | Nồi nóng bốc hơi, lon dứa bên cạnh |  | 2.2 |
+| 00:42.2 | S05-02 | 🎙️ giọng | Bản thân enzim cũng là một sợi đạm cuộn thành hình chiếc kéo. Gặp nóng, nó duỗi ra, mất hình, hết cắt được. <sub>[SRC11, SRC2]</sub> | Trong kính lúp, chiếc kéo enzim duỗi thẳng thành sợi chỉ mềm oặt khi lửa nóng |  | 5.1 |
+| 00:47.3 | S05-03 | 🎙️ giọng | Vì thế dứa hộp không làm rát lưỡi, và cũng chẳng làm mềm được thịt. <sub>[SRC3, SRC4]</sub> | Lon dứa bên lưỡi hồng bình thường, dấu tích; miếng thịt vẫn nguyên |  | 3.3 |
 
 ## S06 · Mẹo và kết
 
@@ -60,14 +60,14 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:48.6 | S06-01 | 🎙️ giọng | Vậy muốn ăn dứa tươi không rát, hãy nướng hoặc luộc qua cho nóng đều. Chiếc kéo sẽ hỏng trước khi chạm tới lưỡi bạn. <sub>[SRC3]</sub> | Lát dứa trên chảo nóng xèo xèo, vệt nướng vàng nâu | pop | 5.5 |
-| 00:54.1 | S06-02 | 🎙️ giọng | Lỡ rát rồi cũng đừng lo. Tấm áo mưa tự dệt lại rất nhanh, rát chỉ một lúc thôi. <sub>[SRC10]</sub> | Kính lúp: lưới sợi đạm dệt lại, lưỡi hồng trở lại; Khỉ vui |  | 4.2 |
-| 00:58.3 | S06-03 | 🎙️ giọng | Dứa tươi ăn lưỡi bạn thật. Nhưng chỉ khi chiếc kéo của nó còn nguyên vẹn. | Lưỡi và miếng dứa như cảnh mở đầu, chiếc kéo nhỏ |  | 3.5 |
-| 01:01.8 | S06-04 | 🔇 im lặng |  | Miếng dứa nằm yên, không chữ |  | 1 |
-| 01:02.8 | S06-05 | 🎙️ giọng | Dứa đánh kẻ ăn. Tập sau: có quả lại muốn được ăn, và nó ra hiệu bằng khí. | Teaser: quả chuối vàng, làn khí nhẹ lan ra |  | 4 |
-| 01:06.8 | S06-06 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI |  | 2.5 |
+| 00:50.6 | S06-01 | 🎙️ giọng | Vậy muốn ăn dứa tươi không rát, hãy nướng hoặc luộc qua cho nóng đều. Chiếc kéo sẽ hỏng trước khi chạm tới lưỡi bạn. <sub>[SRC3]</sub> | Lát dứa trên chảo nóng xèo xèo, vệt nướng vàng nâu | pop | 5.5 |
+| 00:56.1 | S06-02 | 🎙️ giọng | Lỡ rát rồi cũng đừng lo. Tấm áo mưa tự dệt lại rất nhanh, rát chỉ một lúc thôi. <sub>[SRC10]</sub> | Kính lúp: lưới sợi đạm dệt lại, lưỡi hồng trở lại; Khỉ vui |  | 4.2 |
+| 01:00.3 | S06-03 | 🎙️ giọng | Dứa tươi ăn lưỡi bạn thật. Nhưng chỉ khi chiếc kéo của nó còn nguyên vẹn. | Lưỡi và miếng dứa như cảnh mở đầu, chiếc kéo nhỏ |  | 3.5 |
+| 01:03.8 | S06-04 | 🔇 im lặng |  | Miếng dứa nằm yên, không chữ |  | 1 |
+| 01:04.8 | S06-05 | 🎙️ giọng | Dứa đánh kẻ ăn. Tập sau: có quả lại muốn được ăn, và nó ra hiệu bằng khí. | Teaser: quả chuối vàng, làn khí nhẹ lan ra |  | 4 |
+| 01:08.8 | S06-06 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI |  | 2.5 |
 
-**Tổng thời lượng: 69.3 giây**
+**Tổng thời lượng: 71.3 giây**
 
 ## Nguồn
 
@@ -76,3 +76,5 @@
 - **SRC3** Dole: Why pineapples burn your tongue — https://www.dole.com/en-gb/blog/why-pineapples-burn-your-tongue
 - **SRC10** Mashed: What you can do to keep pineapple from hurting your tongue — https://mashed.com/370647/what-you-can-do-to-keep-pineapple-from-hurting-your-tongue
 - **SRC11** Pearson (Timberlake, Chemistry: An Introduction to General, Organic, and Biological Chemistry): fresh pineapple contains the enzyme bromelain — https://www.pearson.com/channels/gob/textbook-solutions/timberlake-13th-edition-9780134421353/ch16-amino-acids-proteins-and-enzymes/fresh-pineapple-contains-the-enzyme-bromelain-that-hydrolyzes-peptide-bonds-in-p
+- **SRC4** Academy of Nutrition and Dietetics (eatright.org): All about pineapple — https://www.eatright.org/food/food-groups/fruits/all-about-pineapple
+- **SRC5** America's Test Kitchen: Marinating myths — https://www.americastestkitchen.com/how-tos/5562-marinating-myths
