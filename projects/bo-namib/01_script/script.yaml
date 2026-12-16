@@ -1,0 +1,263 @@
+meta:
+  title: Con bọ trồng cây chuối để uống nước 🪲
+  language: vi
+  target_duration_s: 85
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 85 giây, người xem giải thích lại được vì sao bọ Namib sống được ở sa mạc gần như không mưa (uống sương mù từ biển), con bọ biết trước sương tới và lên đỉnh cồn, dùng tư thế chổng ngược để tấm lưng hứng sương thành giọt chảy vào miệng, nhớ được chi tiết uống 30% cân nặng trong một đêm, biết thí nghiệm cho thấy tư thế quan trọng hơn cấu tạo lưng, biết lưới hứng sương ở Morocco dùng cùng nguyên lý, và theo dõi kênh để xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation:
+    Namib: Na míp
+    Morocco: Ma rốc
+sources:
+- id: SRC1
+  title: 'Wikipedia: Onymacris unguicularis (fog-basking beetle)'
+  url: https://en.wikipedia.org/wiki/Onymacris_unguicularis
+  accessed: '2026-12-16'
+  note: Namib mưa dưới 50 mm/năm, nửa tây 0–12 mm; bọ chổng người nghiêng khoảng 23 độ, sương đọng trên cánh cứng chảy xuống miệng; có con uống tới 34% khối lượng cơ thể
+- id: SRC2
+  title: 'Smithsonian Magazine (2024): Move over Dune sandworms, these desert beetles conjure water from thin air'
+  url: https://www.smithsonianmag.com/blogs/smithsonian-books/2024/04/04/move-over-dune-dandworms/
+  accessed: '2026-12-16'
+  note: sương xuất hiện khoảng một lần mỗi tháng; bọ chui lên trước khi sương tới, vài giờ trước nửa đêm, lóng ngóng vì lạnh bò lên đỉnh cồn; gió đổi hướng ngay trước khi sương tới; một lần sương tăng 30% khối lượng, tương đương người uống 20 lít
+- id: SRC3
+  title: Nørgaard T. & Dacke M. (2010) Fog-basking behaviour and water collection efficiency in Namib Desert Darkling beetles, Frontiers in Zoology 7:23
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2918599
+  accessed: '2026-12-16'
+  note: dòng Benguela lạnh làm Namib cực khô; bốn loài bọ trong buồng tạo sương, chỉ O. unguicularis chổng người và phải có sương mới làm; tư thế quan trọng hơn cấu tạo lưng; các loài không hứng sương giảm dưới 1% khi hạn, loài hứng sương vẫn đông
+- id: SRC4
+  title: 'Wikipedia: Namib'
+  url: https://en.wikipedia.org/wiki/Namib
+  accessed: '2026-12-16'
+  note: sương hình thành ngoài khơi khi dòng Benguela lạnh gặp không khí ấm, tạo dải sương phủ sa mạc; ven biển có thể hơn 180 ngày sương dày mỗi năm
+- id: SRC5
+  title: 'UNFCCC: Women-led fog harvesting for a resilient, sustainable ecosystem, Morocco'
+  url: https://unfccc.int/node/10018
+  accessed: '2026-12-16'
+  note: 600 m² lưới thu trung bình 6.300 lít mỗi ngày; trước dự án phụ nữ mất hơn 3 giờ/ngày lấy nước ở giếng xa
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: bọ trồng cây chuối để uống nước; bằng chứng khô hạn; câu hỏi; lời hứa làng có nước'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Con bọ này trồng cây chuối để uống nước.
+    visual: 'Khung 0 đang chuyển động: con bọ đen chổng mông trên đỉnh cồn cát, sương mù trôi ngang qua'
+    on_screen_text: 'trồng cây chuối
+
+      để uống nước?'
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Nó sống ở sa mạc Namib, có chỗ cả năm mưa chưa tới một lóng tay.
+    visual: Cồn cát đỏ cam trải dài dưới trời nắng, thước nhỏ chỉ mực mưa chưa tới đốt ngón tay
+    on_screen_text: 'mưa chưa tới
+
+      một lóng tay'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S01-03
+    kind: voice
+    text: Vậy nước từ đâu ra? Và vì sao phải chổng ngược người?
+    visual: Con bọ cận cảnh, dấu hỏi; Khỉ thắc mắc
+    on_screen_text: nước từ đâu?
+    est_duration_s: 2.7
+  - id: S01-04
+    kind: voice
+    text: Và con người đang dùng đúng mẹo ấy để mang nước về cho cả làng.
+    visual: Tấm lưới lớn căng trên sườn núi có sương
+    on_screen_text: cả làng có nước?
+    source_ids:
+    - SRC5
+    est_duration_s: 3.3
+- id: S02
+  title: Nước đến bằng đường không khí
+  purpose: Biển lạnh tạo sương, gió đẩy sương vào sa mạc; sâu trong đất liền khoảng một lần mỗi tháng
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Nước đến từ biển. Biển ở đây rất lạnh, hơi ẩm hoá thành sương mù, rồi gió đẩy sương vào sa mạc.
+    visual: Biển xanh lạnh, làn sương trắng dâng lên và trôi vào bờ phủ cồn cát
+    on_screen_text: biển lạnh sinh sương
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 4.9
+  - id: S02-02
+    kind: voice
+    text: Nhưng sâu trong sa mạc, sương chỉ tới khoảng một lần mỗi tháng. Lỡ một đêm là khát cả tháng.
+    visual: Lịch tháng với một ô duy nhất có giọt nước, các ô khác khô
+    on_screen_text: một lần mỗi tháng
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 4.4
+- id: S03
+  title: Con bọ biết trước sương
+  purpose: 'Câu móc giữa video: bọ chui lên trước khi sương tới, nhờ gió đổi hướng; bò lên đỉnh cồn'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Lạ là con bọ biết trước sương tới. Vài giờ trước nửa đêm, chúng đã chui khỏi cát.
+    visual: Đêm trên cồn cát, trăng; nhiều con bọ chui lên từ cát
+    on_screen_text: biết trước sương!
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 4.0
+  - id: S03-02
+    kind: voice
+    text: 'Dấu hiệu là gió: ngay trước khi sương tới, gió đổi hướng.'
+    visual: Mũi tên gió quay chiều trên cồn cát, cờ cỏ khô đổi hướng
+    on_screen_text: gió đổi hướng
+    source_ids:
+    - SRC2
+    est_duration_s: 2.7
+  - id: S03-03
+    kind: voice
+    text: Cả đàn lóng ngóng vì lạnh, bò lên đỉnh cồn, nơi sương đọng nhiều nhất.
+    visual: Đàn bọ bò thành hàng lên đỉnh cồn trong đêm
+    on_screen_text: lên đỉnh cồn
+    source_ids:
+    - SRC2
+    est_duration_s: 3.3
+- id: S04
+  title: Tấm lưng thành lưới hứng sương
+  purpose: Quay mặt vào gió, chổng mông nghiêng 23 độ; hạt sương đọng trên lưng gom thành giọt lăn xuống miệng
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Lên tới nơi, nó quay mặt vào gió, chổng mông lên.
+    visual: Con bọ chổng mông, cung đo góc 23 độ; mũi tên gió mang sương
+    on_screen_text: nghiêng 23 độ
+    source_ids:
+    - SRC1
+    est_duration_s: 2.5
+  - id: S04-02
+    kind: voice
+    text: Hạt sương li ti đọng trên lưng, nhập lại thành giọt to dần.
+    visual: 'Kính lúp phóng vào lưng bọ: hạt sương nhỏ bám, nhập thành giọt lớn'
+    on_screen_text: sương thành giọt
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S04-03
+    kind: voice
+    text: Giọt nặng rồi, theo rãnh trên lưng lăn thẳng xuống miệng.
+    visual: Trong kính lúp, giọt nước trượt theo rãnh lưng xuống tới miệng bọ
+    on_screen_text: lăn vào miệng
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 2.5
+- id: S05
+  title: Uống 30% cân nặng
+  purpose: 'Chi tiết thật á: một đêm uống 30% cân nặng, như người uống 20 lít'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Có con chỉ một đêm đã uống lượng nước bằng ba mươi phần trăm cân nặng.
+    visual: Con bọ cạnh giọt nước to bằng gần một phần ba thân
+    on_screen_text: 30% cân nặng
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 3.5
+  - id: S05-02
+    kind: voice
+    text: Đổi ra người, như thể bạn uống hai mươi lít nước một lúc.
+    visual: Hai mươi chai nước một lít xếp hàng cạnh một người; Khỉ ngạc nhiên
+    on_screen_text: như uống 20 lít!
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 2.9
+- id: S06
+  title: Thí nghiệm gỡ hiểu lầm
+  purpose: Trên mạng hay nói bí quyết ở lưng có u; thí nghiệm buồng sương cho thấy tư thế mới là bí quyết
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Trên mạng hay nói bí quyết là tấm lưng có u. Các nhà khoa học Thuỵ Điển đã thử bốn loài bọ trong buồng tạo sương.
+    visual: Hộp kính có sương bên trong, bốn con bọ khác nhau
+    on_screen_text: buồng tạo sương
+    source_ids:
+    - SRC3
+    est_duration_s: 5.7
+  - id: S06-02
+    kind: voice
+    text: Chỉ loài này chổng ngược người, và chỉ khi có sương. Bí quyết là dáng đứng, không phải cái lưng.
+    visual: Trong hộp kính, một con bọ chổng người có dấu tích, ba con nằm yên
+    on_screen_text: 'bí quyết là
+
+      dáng đứng'
+    source_ids:
+    - SRC3
+    est_duration_s: 4.4
+- id: S07
+  title: Bằng chứng sống còn
+  purpose: Năm hạn, loài không hứng sương giảm dưới 1%, loài hứng sương vẫn đông
+  segments:
+  - id: S07-01
+    kind: voice
+    text: Những năm hạn, các loài bọ khác gần như biến mất, còn loài này vẫn đông đúc.
+    visual: 'Hai đồi cát: một bên vài con bọ lẻ loi, một bên đàn bọ đông'
+    on_screen_text: hạn hán vẫn sống
+    source_ids:
+    - SRC3
+    est_duration_s: 3.8
+- id: S08
+  title: Lưới hứng sương và kết
+  purpose: 'Lời hứa: lưới Morocco cùng nguyên lý, 6.300 lít/ngày, phụ nữ đỡ 3 giờ; khép vòng; teaser; CTA'
+  segments:
+  - id: S08-01
+    kind: voice
+    text: Ở vùng núi khô của Ma rốc, người ta căng lưới đón sương theo đúng nguyên lý ấy.
+    visual: Sườn núi đá có những tấm lưới lớn căng thẳng, sương trôi qua
+    on_screen_text: lưới đón sương
+    source_ids:
+    - SRC5
+    est_duration_s: 4.0
+  - id: S08-02
+    kind: voice
+    text: Sáu trăm mét vuông lưới cho sáu nghìn ba trăm lít nước mỗi ngày. Trước đó, phụ nữ mất hơn ba giờ mỗi ngày đi lấy nước.
+    visual: Giọt nước chảy từ lưới xuống máng, vào bể; đồng hồ ba giờ gạch chéo
+    on_screen_text: 6.300 lít mỗi ngày
+    source_ids:
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 5.9
+  - id: S08-03
+    kind: voice
+    text: Con bọ và tấm lưới, cùng uống nước từ không khí.
+    visual: Con bọ chổng người bên trái, tấm lưới bên phải, cùng một làn sương
+    on_screen_text: 'uống nước
+
+      từ không khí'
+    est_duration_s: 2.5
+  - id: S08-04
+    kind: silent
+    est_duration_s: 1.0
+    visual: Đỉnh cồn cát trong sương, không chữ
+  - id: S08-05
+    kind: voice
+    text: 'Tập sau: có loài cá mà con bố mới là con mang bầu.'
+    visual: 'Teaser: con cá ngựa bố bụng tròn dưới nước'
+    on_screen_text: 'tập sau:
+
+      bố mang bầu?'
+    est_duration_s: 2.9
+  - id: S08-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: Màn kết logo, Cảm ơn bạn đã xem, nút THEO DÕI
+    est_duration_s: 2.5
