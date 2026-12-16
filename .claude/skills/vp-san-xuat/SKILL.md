@@ -217,3 +217,11 @@ Cá mập Greenland: 45,9% ở lại, xem trung bình 22 s/79 s, còn 25% ở gi
 - **Đoạn "các cách không dùng được" hoặc "đoán sai" tối đa 1 câu (khoảng 4 s).** Câu trả lời đầu tiên có trước giây 20 (cá mập 31,5 s, chim 32 s là quá muộn).
 - **Lời hứa phải có yếu tố bất ngờ**, ví dụ: "câu trả lời nằm trong con mắt nó, và liên quan tới bom hạt nhân".
 - **Chỉ số mục tiêu:** ở lại ≥ 60%; còn ≥ 45% ở giây 30. Sau mỗi tập, chủ dự án gửi ảnh biểu đồ để đối chiếu.
+
+## 8. Bài học từ tập dứa bị chê và làm lại (16/12/2026)
+- **Một video chỉ một cơ chế**, kể được trong 3 câu nhân quả; ý nào không nằm trong chuỗi đó thì bỏ dù hay. Gửi chủ dự án **câu chuyện 3 câu và khung chính vẽ thật trước khi thu giọng**.
+- **Ví dụ và bằng chứng phải quen với người Việt** (ướp thịt bò với dứa), không lấy thí nghiệm của bếp phương Tây (thạch).
+- **Hình đi một mạch trên vật thật:** cơ chế đặt trong kính lúp ngay trên vật (lưỡi, thịt), máy quay zoom_through vào; không nhảy sang sơ đồ trừu tượng nền xanh.
+- **Hình có khối:** gradient giữa các màu đã duyệt và đổ sáng (ANI-A03 chấp nhận vì chỉ đếm mã màu); id gradient phải có tiền tố riêng mỗi asset. Render chậm gấp đôi (~11 phút): chạy nền, không dùng timeout 590.
+- **ve_hinh.py giữ hàm svg(vb, …) riêng**; dùng svg của canh.py (viewBox cố định 540×960) làm bẹp nút THEO DÕI.
+- **QC chấm theo người xem**: nghe một lần có hiểu không, nhìn có biết là gì không, các phần có nối nhau không.
