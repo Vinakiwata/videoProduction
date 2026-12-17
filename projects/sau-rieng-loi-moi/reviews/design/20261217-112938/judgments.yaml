@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Ghép đủ 26 khung bằng hình thật (/tmp/sr_c1.png, /tmp/sr_c2.png, rồi ghép lại các khung đã sửa). Mỗi khung có một vật chính lớn nhất: quả rơi dưới gốc (S01-01), biển cấm (S01-02), quả bổ dọc + dấu hỏi (S01-03), kính lúp gen (S02-01/02), hai chuỗi gen dưới hai cây (S02-03), vòng mùi (S03-01), voi đánh hơi (S03-02, S04-02), chuông đỏ (S04-01), quả cam nứt trên cây (S05), làn mùi lớn/nhỏ (S06), kính lúp rãnh gai (S07-01), củ sắn (S08-03).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Đối chiếu từng khung với lời: vỏ sầu riêng chín xanh vàng ngả nâu, gai nâu (đã sửa từ màu be); bổ dọc thấy bốn múi vàng trong ngăn trắng (đã sửa, bản đầu trông như tổ trứng); loài rừng nứt năm mảnh trên cành, cơm đỏ, dấu X không mùi đúng SRC4; Monthong làn mùi nhỏ, Musang King làn mùi lớn đúng SRC2; củ sắn đặt trên nền sáng, có vết cắn lộ ruột trắng (đã sửa, bản đầu trông như thuyền rồi lẫn vào nền nâu).'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: 'SFX: whoosh khung 0 (làn mùi bay), pop Khỉ S01-03, pop ''giải mã gen'' S02-01, pop hạt nảy mầm S03-03, pop ''sầu riêng không mùi'' S05-01, pop Khỉ S05-02 và S07-02, click nút theo dõi; mỗi âm gắn với lúc hình mới vào, không quá 5 âm trong 10 s.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Phẳng có khối, cùng phong cách các tập trước: vỏ quả gradient tâm sáng, gai chóp có mặt sáng/tối, múi gradient vàng cam, thân voi gradient xám; rừng có thân cây và tán xếp lớp.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: Chữ chỉ là từ khoá 2–5 từ; câu móc rút thành 'không dành cho bạn' để vừa 2 dòng 80 px (DSN-A07 SẠCH).
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: SVG từ canh.py/sr.py; chuyển động lớp bob/pulse/twinkle, camera zoom_in/zoom_out/zoom_through đều có trong bộ dựng.
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Mọi hình vẽ gốc; biển cấm là biểu tượng chung tự vẽ, không phải biển thật của cơ quan nào; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung 0 chuyển động ngay (làn mùi bay, máy quay phóng). Đoạn dài nhất S08-01 ~5,7 s có làn mùi bay, voi và người nhún; các khung khác ≤ 4,6 s.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: Cùng một quả sầu riêng (sr.py) và cùng một khu rừng xuyên suốt; zoom_through từ quả rơi vào kính lúp ở S02-01; làn mùi là ký hiệu thống nhất cho độ nồng ở mọi cảnh (bay xa, so giống, thang chín).
+  fix: ''

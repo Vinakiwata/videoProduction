@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem tờ khung mỗi 3 s (~79 s): khung đổi đều 1,6–4,9 s; S02-01→S02-04 bốn bước cơ chế mỗi bước 2,5–4,4 s, không dồn. Đoạn dài nhất S08-01 ~5,7 s có làn mùi bay và thú nhún trong hình thật.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Che lời, chỉ đọc chuỗi hình và chữ: không dành cho bạn → bị cấm lên tàu xe → mùi trứng thối? → lúc quả rơi → giải mã gen → nhiều gen làm mùi → họ hàng ca cao → chín càng nồng → bay rất xa → khách được mời → mang hạt đi → chuông báo đồ hỏng → lời gọi đã chín → sầu riêng không mùi → nứt trên cây → rơi mới nứt → ngoài chợ → Monthong/Musang King → ngửi rãnh gai → đậm là chín → non thì không mùi → thư mời cho cả khu rừng. Mạch hiểu được không cần lời.'
+  fix: ''
+ATC-C03:
+  verdict: na
+  fix: ''
+  evidence: manifest.voice_source = estimate, chưa có giọng; kiểm ở cổng voice và mix.
+ATC-C04:
+  verdict: pass
+  evidence: '0 s: quả sầu riêng dưới gốc, làn mùi bay, máy quay phóng, chữ ''không dành cho bạn'' + whoosh; 1,6 s đổi sang phố có biển cấm; 6,2 s câu hỏi + Khỉ thắc mắc + pop; trả lời đầu tiên lúc ~15,4 s (nhiều gen làm mùi).'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 8 phần một mạch nhân quả; ước tính ~79 s, giọng thật dự kiến ~87 s, trong khung 75–90 s.
+  fix: ''
+ATC-C06:
+  verdict: fail
+  fix: Kiểm lại nhịp ở cổng voice và timeline khi có giọng VieNeu từ máy chủ dự án.
+  evidence: Nhịp đang theo ước tính âm tiết (voice_source = estimate).

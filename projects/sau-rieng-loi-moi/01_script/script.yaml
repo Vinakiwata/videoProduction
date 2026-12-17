@@ -1,0 +1,304 @@
+meta:
+  title: Mùi sầu riêng không dành cho bạn
+  language: vi
+  target_duration_s: 85
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 85 giây, người xem giải thích lại được vì sao sầu riêng có mùi nồng (khi chín, quả bật mạnh nhóm gen làm khí lưu huỳnh; khí bay xa gọi thú rừng tới ăn quả rơi và mang hạt đi), biết mùi ấy với người là chuông báo đồ hỏng nhưng với thú là tín hiệu đã chín, biết loài sầu riêng rừng nứt trên cây thì không có mùi, biết chọn quả chín bằng cách ngửi rãnh gai, và theo dõi kênh xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation:
+    Monthong: Môn thong
+    Musang King: Mu xăng Kinh
+sources:
+- id: SRC1
+  title: Teh B.T. et al. (2017) The draft genome of tropical fruit durian (Durio zibethinus), Nature Genetics 49:1633
+  url: https://www.nature.com/articles/ng.3972
+  accessed: '2026-12-17'
+  note: sầu riêng có gen MGL (methionine γ-lyase) nhân bản riêng, gắn với tạo khí lưu huỳnh bay hơi; mùi mô tả như hành, lưu huỳnh; đường chuyển hoá lưu huỳnh, ethylene bật mạnh trong quả
+- id: SRC2
+  title: 'Nature News (2017): How the durian got its sulfuric stench'
+  url: https://www.nature.com/news/how-the-durian-got-its-sulfuric-stench-1.22785
+  accessed: '2026-12-17'
+  note: nhiều bản sao gen tạo khí lưu huỳnh hơn họ hàng ca cao; disulfide tăng cùng gen chín; gen mùi bật mạnh ở Musang King hơn Monthong ngọt hơn; nhiều khả năng tiến hoá để hút voi và dơi
+- id: SRC3
+  title: 'Scientific American (2017): How the Durian Got Its Sulfuric Stench'
+  url: https://www.scientificamerican.com/article/how-the-durian-got-its-sulfuric-stench/
+  accessed: '2026-12-17'
+  note: người mới tới đôi khi tưởng rò gas hoặc cống; mùi như hành thối, trứng thối, lưu huỳnh; bị cấm ở khách sạn, phương tiện công cộng Singapore và Malaysia
+- id: SRC4
+  title: 'Research Institute for Humanity and Nature: seed dispersal of Durio graveolens and D. zibethinus by mammals (Borneo), Chapter 3'
+  url: https://chikyu.repo.nii.ac.jp/record/2391/files/Chapter3_34.pdf
+  accessed: '2026-12-17'
+  note: D. graveolens nứt thành 5 mảnh ngay trên cây, cơm đỏ không ngọt không mùi; D. zibethinus nứt sau khi rơi, cơm trắng ngọt mùi nồng
+- id: SRC5
+  title: 'University of Bristol, Molecule of the Month (2017): Methanethiol and other stinky components of durian'
+  url: https://www.chm.bris.ac.uk/motm/durian/durianh.htm
+  accessed: '2026-12-17'
+  note: mùi sầu riêng chín ngửi thấy từ rất xa tuỳ hướng gió; ngoài tự nhiên hút dơi, chim, khỉ, cả voi tới ăn và phát tán hạt; có thành phần mùi trứng thối hydrogen sulfide
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: mùi sầu riêng không dành cho người; bằng chứng tưởng rò gas; câu hỏi mâu thuẫn; lời hứa dưới gốc cây'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Mùi sầu riêng không dành cho bạn.
+    visual: 'Khung 0 đang chuyển động: quả sầu riêng nằm dưới gốc cây giữa rừng, làn mùi xanh vàng cuộn bay lên'
+    on_screen_text: 'không dành
+
+      cho bạn'
+    source_ids:
+    - SRC2
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 1.6
+  - id: S01-02
+    kind: voice
+    text: Ở Singapore, mang sầu riêng lên tàu xe còn bị cấm. Người ngửi lần đầu tưởng có chỗ rò khí ga.
+    visual: Góc phố có quầy sầu riêng, làn mùi bay qua, biển cấm mang sầu riêng
+    on_screen_text: bị cấm lên tàu xe
+    source_ids:
+    - SRC3
+    est_duration_s: 4.6
+  - id: S01-03
+    kind: voice
+    text: Quả muốn được ăn, sao lại toả mùi như trứng thối?
+    visual: Quả sầu riêng bổ đôi, múi vàng, dấu hỏi cam; Khỉ thắc mắc
+    on_screen_text: mùi trứng thối?
+    source_ids:
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 2.5
+  - id: S01-04
+    kind: voice
+    text: Câu trả lời nằm dưới gốc cây, ngay lúc quả rơi.
+    visual: Cây sầu riêng cao trong rừng, một quả rơi xuống thảm lá
+    on_screen_text: lúc quả rơi
+    source_ids:
+    - SRC4
+    est_duration_s: 2.5
+- id: S02
+  title: Gen làm mùi
+  purpose: 'Giải mã gen: sầu riêng có thêm nhiều bản sao gen làm khí lưu huỳnh; chín càng bật mạnh'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Năm hai nghìn không trăm mười bảy, các nhà khoa học giải mã toàn bộ gen của sầu riêng.
+    visual: 'Kính lúp đặt lên múi sầu riêng: thấy chuỗi gen xoắn'
+    on_screen_text: giải mã gen
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 4.2
+  - id: S02-02
+    kind: voice
+    text: Họ thấy nó có thêm nhiều bản sao của một gen làm ra khí lưu huỳnh.
+    visual: 'Trong kính lúp: một đoạn gen sáng vàng được nhân lên thành nhiều bản'
+    on_screen_text: 'nhiều gen
+
+      làm mùi'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.5
+  - id: S02-03
+    kind: voice
+    text: Sầu riêng là họ hàng gần của cây ca cao, nhưng ca cao không có nhiều bản sao như vậy.
+    visual: 'Hai cây cạnh nhau: cây ca cao có quả nâu và cây sầu riêng; trên sầu riêng nhiều đoạn gen sáng vàng hơn'
+    on_screen_text: họ hàng ca cao
+    source_ids:
+    - SRC2
+    est_duration_s: 4.4
+  - id: S02-04
+    kind: voice
+    text: Quả càng chín, gen ấy bật càng mạnh, mùi càng nồng.
+    visual: Ba quả sầu riêng từ xanh tới chín, làn mùi to dần theo từng quả
+    on_screen_text: chín càng nồng
+    source_ids:
+    - SRC2
+    est_duration_s: 2.5
+- id: S03
+  title: Lời mời bay xa
+  purpose: Khí lưu huỳnh bay xa theo gió, thú rừng lần theo, ăn cơm và mang hạt đi
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Khí ấy bay theo gió, lan rất xa qua cả khu rừng.
+    visual: 'Bản đồ rừng nhìn từ trên: quả sầu riêng ở giữa, các vòng mùi lan rộng theo gió'
+    on_screen_text: bay rất xa
+    source_ids:
+    - SRC5
+    est_duration_s: 2.7
+  - id: S03-02
+    kind: voice
+    text: Voi, đười ươi, dơi lần theo mùi mà tìm đến.
+    visual: Voi, đười ươi và dơi đi theo làn mùi về phía quả rơi
+    on_screen_text: khách được mời
+    source_ids:
+    - SRC2
+    - SRC5
+    est_duration_s: 2.2
+  - id: S03-03
+    kind: voice
+    text: Chúng ăn phần cơm ngọt, rồi mang hạt đi khắp rừng.
+    visual: Voi ăn quả, rồi đi xa; hạt rơi lại nảy mầm ở chỗ mới
+    on_screen_text: mang hạt đi
+    source_ids:
+    - SRC5
+    sfx:
+    - pop
+    est_duration_s: 2.5
+- id: S04
+  title: Vì sao ta thấy hôi
+  purpose: Với người mùi lưu huỳnh là chuông báo hỏng, với thú rừng là tín hiệu đã chín
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Với mũi người, mùi lưu huỳnh giống chuông báo đồ đã hỏng.
+    visual: Quả trứng thối có làn mùi và chuông báo đỏ rung
+    on_screen_text: 'chuông báo
+
+      đồ hỏng'
+    source_ids:
+    - SRC3
+    - SRC5
+    est_duration_s: 2.7
+  - id: S04-02
+    kind: voice
+    text: 'Nhưng với thú rừng, đó là lời gọi: bữa ăn đã chín.'
+    visual: Con voi giơ vòi đánh hơi, làn mùi dẫn tới quả sầu riêng
+    on_screen_text: 'lời gọi
+
+      đã chín'
+    source_ids:
+    - SRC2
+    est_duration_s: 2.7
+- id: S05
+  title: Loài không mùi
+  purpose: 'Câu móc giữa video: loài sầu riêng rừng nứt trên cây thì không mùi; sầu riêng ta ăn rơi mới nứt nên phải gọi bằng mùi'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Lạ hơn nữa: có một loài sầu riêng rừng gần như không có mùi.'
+    visual: Cây sầu riêng rừng quả màu cam nhạt treo trên cành
+    on_screen_text: 'sầu riêng
+
+      không mùi?'
+    source_ids:
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S05-02
+    kind: voice
+    text: Quả nó tự nứt ngay trên cây, khoe cơm đỏ, không ngọt, không mùi.
+    visual: Quả cam nhạt nứt thành năm mảnh trên cành, lộ cơm đỏ
+    on_screen_text: nứt trên cây
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S05-03
+    kind: voice
+    text: Còn sầu riêng ta ăn phải rơi xuống đất mới nứt, nên nó gọi khách bằng mùi.
+    visual: Quả sầu riêng xanh nằm dưới đất giữa lá, làn mùi bay lên
+    on_screen_text: rơi mới nứt
+    source_ids:
+    - SRC4
+    est_duration_s: 3.8
+- id: S06
+  title: Ở chợ
+  purpose: 'Bằng chứng gần gũi: sầu riêng Thái Monthong ngọt, ít mùi vì gen mùi bật yếu hơn'
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Bạn có thể thấy điều này ngay ngoài chợ.
+    visual: Sạp trái cây chợ Việt có sầu riêng các loại
+    on_screen_text: ngay ngoài chợ
+    source_ids:
+    - SRC2
+    est_duration_s: 2.0
+  - id: S06-02
+    kind: voice
+    text: Sầu riêng Thái Monthong ngọt và ít mùi, vì gen làm mùi của nó bật yếu hơn.
+    visual: 'Hai quả sầu riêng đặt cạnh nhau: quả Monthong làn mùi nhỏ, quả kia làn mùi lớn'
+    on_screen_text: 'Monthong:
+
+      gen mùi yếu'
+    source_ids:
+    - SRC2
+    est_duration_s: 3.8
+  - id: S06-03
+    kind: voice
+    text: Còn giống Musang King của Ma lai xi a thì gen ấy bật mạnh, mùi nồng hơn hẳn.
+    visual: Quả Musang King làn mùi lớn bốc cao bên cạnh quả Monthong làn mùi nhỏ
+    on_screen_text: 'Musang King:
+
+      mùi nồng'
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+- id: S07
+  title: Mẹo chọn quả
+  purpose: 'Mẹo kèm lý do: ngửi rãnh gai, mùi đậm là chín'
+  segments:
+  - id: S07-01
+    kind: voice
+    text: Muốn chọn quả chín, hãy ngửi ở rãnh giữa các gai.
+    visual: Bàn tay cầm quả sầu riêng đưa lên mũi, kính lúp vào rãnh gai
+    on_screen_text: ngửi rãnh gai
+    source_ids:
+    - SRC2
+    est_duration_s: 2.5
+  - id: S07-02
+    kind: voice
+    text: Mùi càng đậm, khí lưu huỳnh càng nhiều, quả càng chín.
+    visual: Thang ba nấc mùi từ nhạt tới đậm, nấc đậm có dấu tích; Khỉ vui
+    on_screen_text: đậm là chín
+    source_ids:
+    - SRC2
+    est_duration_s: 2.5
+  - id: S07-03
+    kind: voice
+    text: Quả còn non thì gần như không mùi, vì gen làm mùi chưa bật.
+    visual: Quả sầu riêng non xanh không có làn mùi, dấu X nhỏ
+    on_screen_text: non thì không mùi
+    source_ids:
+    - SRC2
+    est_duration_s: 3.1
+- id: S08
+  title: Khép và tập sau
+  purpose: Khép câu móc; giới thiệu tập sau sắn; lời mời theo dõi
+  segments:
+  - id: S08-01
+    kind: voice
+    text: 'Lần sau ngửi thấy mùi sầu riêng, hãy nhớ: đó là thư mời gửi cho cả khu rừng, và chúng ta chỉ là khách đến sau.'
+    visual: Voi và người cùng ngồi dưới gốc cây sầu riêng, quả bổ đôi
+    on_screen_text: 'thư mời
+
+      cho cả khu rừng'
+    source_ids:
+    - SRC2
+    - SRC5
+    est_duration_s: 5.7
+  - id: S08-02
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: lá rừng lay nhẹ'
+  - id: S08-03
+    kind: voice
+    text: 'Tập sau: có củ thì ngược lại, ai cắn vỡ là bị đầu độc.'
+    visual: Củ sắn bị cắn vỡ, khói độc xám bốc lên
+    on_screen_text: 'tập sau:
+
+      cắn là trúng độc?'
+    source_ids: []
+    est_duration_s: 3.1
+  - id: S08-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Cảnh kết: logo Khỉ Khám Phá, Cảm ơn bạn đã xem, nút theo dõi'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
