@@ -1,0 +1,1313 @@
+meta:
+  title: Hải sâm phun ruột để thoát thân
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Hải sâm vẽ giống con thật, thân dài thon hai đầu, lưng nâu sẫm có gai thịt hình nón, bụng nhạt có hàng chân ống, đầu có vòng xúc tu phân nhánh, đuôi có lỗ hậu môn; cua đỏ có càng to, mắt cuống; ruột bị phun là ống mềm màu kem cuộn vòng; sợi dính màu trắng. Cách dẫn hình tập này là góc nhìn của con cua (càng cua ở tiền cảnh) và kính lúp đặt lên đuôi, khác các tập trước. Một mạch hình liền trên đáy cát, phun ruột, cua khựng, mặt cắt thân rỗng, lịch sáu tuần, da cứng, bóp thân, rách, ruột ra, sợi dính quấn cua, thằn lằn bỏ đuôi, ruột mới mọc, thở bằng hậu môn, bốn cốc nước, cá chui vào, đừng bóp, tập sau ếch. Khung đầu đang chuyển động và chữ đọc được khi tắt tiếng. Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #19'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-MO
+  kind: scene
+  description: Đáy cát; hải sâm nâu thật (thân dài, gai thịt, xúc tu đầu trái) co thân, đuôi quay về con cua đỏ đang giơ càng; chùm ruột kem cuộn vòng phun ra từ hậu môn về phía cua
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHUNG
+  kind: scene
+  description: Đống ruột kem nằm trên cát trước con cua khựng lại; hải sâm bò sang trái
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-HOI
+  kind: scene
+  description: 'Mặt cắt dọc thân hải sâm: khoang trong sẫm gần rỗng, chỉ còn dải màng xám; dấu hỏi cam'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LICH
+  kind: scene
+  description: Tờ lịch số 6 và mặt cắt thân hải sâm có ống ruột mới màu cam đang mọc
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHAM
+  kind: scene
+  description: Hải sâm bò chậm để lại vệt cát; con cua chạy nhanh phía trên có vạch tốc độ
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DA-CUNG
+  kind: scene
+  description: Cua chạm vào da hải sâm, thân co sần lại; mười thanh tăng dần từ trắng sang cam (cứng gấp mười)
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KEP
+  kind: scene
+  description: Cua kẹp vào đuôi hải sâm, hải sâm co rút; bọt nước
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-QUAY
+  kind: scene
+  description: Hải sâm quay đuôi về cua, thân co phồng có vòng cơ hằn rõ, mũi tên trắng ép từ trên và dưới
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-RACH
+  kind: scene
+  description: 'Kính lúp đặt lên đuôi hải sâm: bó sợi mô nâu, giữa bó bung lỏng và khe rách mở ra'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-DAY-RA
+  kind: scene
+  description: 'Mặt cắt thân: còn nửa ruột cuộn bên trong, chùm ruột kem trượt ra qua lỗ sau'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-GOC-CUA
+  kind: scene
+  description: 'Góc nhìn của con cua: hai càng đỏ to ở tiền cảnh hai góc dưới, hải sâm nhỏ ở xa trên cát'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-SOI
+  kind: scene
+  description: Chùm sợi trắng bung từ đuôi hải sâm về phía cua; bên trên chấm trắng nhỏ và vạch trắng dài (gấp 20)
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-QUAN
+  kind: scene
+  description: Sợi trắng quấn quanh càng, chân cua; cua giãy; hải sâm nhỏ bên trái
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BO-DI
+  kind: scene
+  description: Cua vướng sợi ở bên phải, sợi đứt trên cát; hải sâm bò đi về trái
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-THAN-LAN
+  kind: scene
+  description: 'Trên: thằn lằn xanh với đuôi đứt rời; dấu bằng trắng; dưới: hải sâm với chùm ruột rời'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-MANG
+  kind: scene
+  description: 'Mặt cắt thân: dải màng xám dọc thân, ống ruột mới màu cam mọc dài từ mép dải'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LANH
+  kind: scene
+  description: Hải sâm lành lặn, xúc tu xúc cát, bụi cát bay; tờ lịch số 6 ở góc
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-THO
+  kind: scene
+  description: Đuôi hải sâm phóng to, lỗ hậu môn; dòng chấm trắng nước biển chạy vào
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-CAY-HH
+  kind: scene
+  description: 'Mặt cắt thân: hai cây hô hấp xám phân nhánh như cây từ lỗ sau, dòng chấm nước chảy vào'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BON-COC
+  kind: scene
+  description: Bốn cốc nước xếp hàng phía trên; hải sâm bên dưới, chấm nước chảy vào đuôi
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-CA
+  kind: scene
+  description: Cá ngọc trai mảnh, trong mờ màu bạc chui vào lỗ sau của hải sâm
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-DUNG-BOP
+  kind: scene
+  description: Bàn tay mở rụt lên phía trên, dấu cấm trắng bên trái; hải sâm nằm yên trên cát
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-NGAT
+  kind: scene
+  description: 'Ngắt nghỉ: đáy cát, hải sâm nhỏ, bong bóng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-ECH
+  kind: scene
+  description: 'Teaser: bờ ao, ếch xanh ngậm con dế, hai mắt ấn xuống; dấu hỏi trắng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — mất ruột sống sao?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — chiêu lạ nhất
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — thở bằng hậu môn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Đảo ngược ngay khung 0, đọc được khi tắt tiếng: hải sâm phun cả ruột ra trước con cua'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'phun cả ruột
+
+      ra ngoài'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #19'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (ruột phun, cua giơ càng, máy quay phóng); chữ 80 px nói trọn ý khi tắt tiếng; nhãn loạt.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Đảo ngược: không phải tự sát, là cách thoát thân'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHUNG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'không phải
+
+      tự sát'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi: mất ruột sống sao; Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vẫn sống?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: 'Câu trả lời sớm: mọc lại trong khoảng sáu tuần'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LICH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mọc lại
+
+      trong 6 tuần'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Hải sâm chậm, không vũ khí
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CHAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chậm, không
+
+      vũ khí'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Lớp phòng thủ đầu: da cứng gấp mười khi bị chạm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DA-CUNG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'da cứng
+
+      gấp 10 lần'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Kẻ thù không buông: chiêu cuối'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KEP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chiêu cuối
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Quay đuôi về kẻ thù, bóp mạnh thân
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-QUAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bóp mạnh
+
+      thân'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  purpose: 'Kính lúp: thành ruột mềm ra rồi rách'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-RACH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mềm ra
+
+      rồi rách'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-06-a
+  segment: S02-06
+  span:
+  - 0
+  - 1
+  purpose: Ruột bị đẩy ra qua hậu môn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAY-RA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đẩy ra qua
+
+      hậu môn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Câu móc giữa video, góc nhìn của con cua; Khỉ ngạc nhiên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-GOC-CUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: còn nữa!
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Vài loài bắn sợi trắng, dài gấp 20 lần
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-SOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'dài gấp
+
+      20 lần'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Sợi dính chặt con cua, có độc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-QUAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'dính chặt,
+
+      có độc'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Cua gỡ mãi không ra, hải sâm bò đi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BO-DI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hải sâm
+
+      bò đi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'So sánh: thằn lằn bỏ đuôi, hải sâm bỏ ruột'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THAN-LAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'như thằn lằn
+
+      bỏ đuôi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Ruột mới mọc từ dải màng còn sót
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mọc từ
+
+      dải màng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Sáu tuần sau lại ăn uống bình thường
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '6 tuần
+
+      như mới'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chi tiết đáng chia sẻ: thở bằng hậu môn; Khỉ vui'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thở bằng
+
+      hậu môn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Nước biển vào cây hô hấp thay phổi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CAY-HH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cây hô hấp
+
+      thay phổi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Tới bốn cốc nước mỗi giờ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BON-COC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '4 cốc
+
+      mỗi giờ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Cá ngọc trai chui vào ở
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cá ở trong
+
+      hậu môn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: bubble
+    target: e0
+    event: enter
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo kèm lý do: đừng bóp hải sâm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DUNG-BOP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đừng bóp
+
+      hải sâm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S05-07-a
+  segment: S05-07
+  span:
+  - 0
+  - 1
+  purpose: 'Nối tập sau: ếch nuốt mồi bằng mắt'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ECH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nuốt mồi
+
+      bằng mắt?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-08-a
+  segment: S05-08
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter
