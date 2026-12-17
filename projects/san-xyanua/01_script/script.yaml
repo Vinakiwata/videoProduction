@@ -1,0 +1,270 @@
+meta:
+  title: Củ sắn bạn luộc có chứa chất sinh ra xyanua
+  language: vi
+  target_duration_s: 70
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 70 giây, người xem giải thích lại được vì sao củ sắn có thể gây say (chất linamarin và men nằm ở hai ngăn riêng trong tế bào; cắn, gọt, giã làm vỡ tế bào, hai thứ gặp nhau sinh ra khí xyanua), hiểu vì sao ba bước bóc vỏ bỏ hai đầu, ngâm nước, luộc mở vung làm sắn an toàn, biết sắn đắng và lá sắn nhiều độc hơn, và theo dõi kênh xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation:
+    xyanua: xi a nua
+    linamarin: li na ma rin
+sources:
+- id: SRC1
+  title: 'Food Standards Australia New Zealand: Cyanogenic glycosides in cassava and bamboo shoots (Technical report)'
+  url: https://www.foodstandards.gov.au/sites/default/files/publications/Documents/Cyanogenic%20glycosides.doc
+  accessed: '2026-12-17'
+  note: sắn chứa linamarin, phân giải khi tế bào bị phá vỡ thành hydrogen cyanide; gọt, thái làm vỡ tế bào giải phóng khí; nấu chín hoặc lên men loại bỏ được; giống sắn khác nhau, giống ngọt khoảng 15–50 mg/kg, có loại tới 400 mg/kg
+- id: SRC2
+  title: 'Montagnac J.A. et al.: Processing techniques to reduce toxicity and antinutrients of cassava for use as a staple food (DFID research output, GOV.UK)'
+  url: https://www.gov.uk/dfid-research-outputs/processing-techniques-to-reduce-toxicity-and-antinutrients-of-cassava-for-use-as-a-staple-food
+  accessed: '2026-12-17'
+  note: giã, nghiền làm vỡ ngăn tế bào cho linamarin gặp men linamarase; lá sắn có chất sinh xyanua nhiều gấp khoảng 10 lần củ
+- id: SRC3
+  title: 'Nnebe N. (McGill University): Thermostability of cassava linamarase'
+  url: https://escholarship.mcgill.ca/downloads/tm70mz32z
+  accessed: '2026-12-17'
+  note: men linamarase nằm ở thành tế bào; acetone cyanohydrin tự phân rã thành khí HCN khi trên 30 độ C
+- id: SRC4
+  title: 'VnExpress: Những thực phẩm dễ gây độc'
+  url: https://vnexpress.net/nhung-thuc-pham-de-gay-doc-2258509.html
+  accessed: '2026-12-17'
+  note: không ăn sắn đắng; bỏ vỏ và hai đầu; ngâm nước để acid cyanhydric tan vào nước; luộc mở nắp nồi để hơi acid thoát ra
+- id: SRC5
+  title: 'Vinmec: Cảnh giác ngộ độc sắn'
+  url: https://www.vinmec.com/vie/bai-viet/canh-giac-ngo-doc-san-vi
+  accessed: '2026-12-17'
+  note: ngộ độc nặng thường do ăn sắn sống, chưa chín, cả vỏ; sắn càng đắng càng nhiều độc; bóc vỏ, ngâm rồi luộc chín, thấy đắng thì bỏ
+- id: SRC6
+  title: 'VietNamNet: 4 không khi ăn sắn luộc'
+  url: https://vietnamnet.vn/4-khong-khi-an-san-luoc-nhat-la-luc-doi-2448447.html
+  accessed: '2026-12-17'
+  note: ngộ độc khi ăn sắn sống, chưa chín, cả vỏ; cắt bỏ hai đầu, lột vỏ, ngâm vài giờ thay nước; bỏ xơ; ngộ độc nặng không cấp cứu kịp có thể tử vong
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: món quen chứa chất sinh xyanua; bằng chứng say sắn; câu hỏi; lời hứa'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Củ sắn bạn luộc hôm qua có chứa chất sinh ra xyanua.
+    visual: 'Khung 0 đang chuyển động: rổ sắn luộc bốc hơi trên bàn, một làn khí xám mờ bay lên từ củ sắn sống bị bẻ đôi bên cạnh'
+    on_screen_text: 'sắn sinh ra
+
+      xyanua'
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.7
+  - id: S01-02
+    kind: voice
+    text: Đó là lý do có người ăn sắn xong bị say, nặng thì phải đi cấp cứu.
+    visual: Bát sắn luộc, bên cạnh biểu tượng chóng mặt xoáy và chữ thập đỏ cấp cứu
+    on_screen_text: say sắn
+    source_ids:
+    - SRC5
+    - SRC6
+    est_duration_s: 3.8
+  - id: S01-03
+    kind: voice
+    text: Vậy sao bao đời nay ta vẫn ăn sắn mà không sao?
+    visual: Mâm cơm quê có đĩa sắn luộc, dấu hỏi cam; Khỉ thắc mắc
+    on_screen_text: 'sao vẫn
+
+      ăn được?'
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 2.7
+  - id: S01-04
+    kind: voice
+    text: Vì chất độc trong sắn bị khoá, và chỉ cần ba bước để tháo ngòi.
+    visual: Một ổ khoá trên củ sắn, ba con số 1, 2, 3 xếp bên cạnh
+    on_screen_text: '3 bước
+
+      tháo ngòi'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.3
+- id: S02
+  title: Mìn hai ngăn
+  purpose: Trong tế bào sắn, chất linamarin và men nằm ở hai ngăn riêng, như mìn hai ngăn của tép tỏi
+  segments:
+  - id: S02-01
+    kind: voice
+    text: 'Nhìn vào một tế bào sắn: nó giống mìn hai ngăn trong tép tỏi ở tập trước.'
+    visual: Mặt cắt một tế bào sắn phóng to như chiếc két có hai ngăn
+    on_screen_text: mìn hai ngăn
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.8
+  - id: S02-02
+    kind: voice
+    text: Một ngăn chứa chất linamarin. Còn men để kích nổ nằm ở thành tế bào.
+    visual: Một ngăn màu vàng chứa hạt linamarin; thành tế bào có các hạt men màu xanh
+    on_screen_text: 'tách riêng
+
+      hai ngăn'
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.3
+  - id: S02-03
+    kind: voice
+    text: Khi còn nguyên vẹn, hai thứ không gặp nhau, củ sắn vô hại.
+    visual: Hai ngăn yên lặng, dấu tích xanh
+    on_screen_text: 'nguyên vẹn
+
+      là vô hại'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+- id: S03
+  title: Cắn vỡ thì nổ
+  purpose: Gọt, cắn, giã làm vỡ tế bào, men gặp linamarin, sinh khí xyanua bay ra
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng khi gọt, cắn hay giã, tế bào vỡ ra.
+    visual: Con dao gọt và hàm răng cắn vào củ sắn, các tế bào vỡ toác
+    on_screen_text: tế bào vỡ
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.2
+  - id: S03-02
+    kind: voice
+    text: Men gặp linamarin, cắt nó ra, và sinh ra khí xyanua.
+    visual: Hạt men xanh bám vào hạt linamarin vàng, tách ra, làn khí xám bốc lên
+    on_screen_text: 'sinh khí
+
+      xyanua'
+    source_ids:
+    - SRC1
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 2.5
+  - id: S03-03
+    kind: voice
+    text: Kẻ nào cắn sống củ sắn sẽ nuốt luôn quả mìn ấy.
+    visual: Con chuột cắn củ sắn sống, quanh đầu có làn khí xám
+    on_screen_text: 'cắn sống
+
+      là trúng mìn'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+- id: S04
+  title: Ba bước tháo ngòi
+  purpose: 'Mẹo kèm lý do: bóc vỏ bỏ hai đầu vì vỏ nhiều độc; ngâm vì chất độc tan trong nước; luộc mở vung vì khí bay hơi'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Bước một: bóc vỏ, bỏ hai đầu và xơ, vì đó là chỗ nhiều độc nhất.'
+    visual: Bàn tay bóc lớp vỏ nâu, con dao cắt hai đầu củ, sợi xơ giữa được rút ra
+    on_screen_text: '1. bóc vỏ,
+
+      bỏ hai đầu'
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 3.5
+  - id: S04-02
+    kind: voice
+    text: 'Bước hai: ngâm nước vài giờ, thay nước, vì chất độc tan vào nước.'
+    visual: Chậu nước ngâm khúc sắn, nước đổi màu đục và được thay
+    on_screen_text: 2. ngâm nước
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 3.1
+  - id: S04-03
+    kind: voice
+    text: 'Bước ba: luộc thật chín và mở vung, để khí xyanua bay đi.'
+    visual: Nồi luộc sắn mở vung, làn khí xám bay lên khỏi nồi; Khỉ vui
+    on_screen_text: 3. luộc mở vung
+    source_ids:
+    - SRC4
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 2.9
+- id: S05
+  title: Lá sắn và sắn đắng
+  purpose: 'Câu móc giữa video: lá sắn độc gấp khoảng 10 lần củ; sắn đắng càng nhiều độc'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Lạ hơn: lá sắn chứa chất này nhiều gấp khoảng mười lần củ.'
+    visual: Cành lá sắn xoè bên cạnh củ sắn, thanh so sánh lá cao gấp mười lần củ; Khỉ ngạc nhiên
+    on_screen_text: 'lá: gấp 10 lần'
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 2.9
+  - id: S05-02
+    kind: voice
+    text: Nên lá sắn phải giã và luộc kỹ hơn nhiều.
+    visual: Cối giã lá sắn, rồi nồi luộc mở vung
+    on_screen_text: giã, luộc kỹ
+    source_ids:
+    - SRC2
+    est_duration_s: 2.2
+  - id: S05-03
+    kind: voice
+    text: 'Còn khi nếm thấy sắn đắng, hãy bỏ đi: vị đắng báo nhiều độc.'
+    visual: Miếng sắn có biểu tượng lưỡi nhăn, dấu X đỏ, cho vào thùng rác
+    on_screen_text: đắng thì bỏ
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.1
+- id: S06
+  title: Khép và tập sau
+  purpose: Lời khuyên y tế; khép câu móc; chi tiết đáng chia sẻ; tập sau rau mùi
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Nếu ăn sắn xong thấy chóng mặt, buồn nôn, hãy đến cơ sở y tế ngay.
+    visual: Biểu tượng chữ thập xanh của trạm y tế và mũi tên chỉ đường
+    on_screen_text: đến cơ sở y tế
+    source_ids:
+    - SRC6
+    est_duration_s: 3.5
+  - id: S06-02
+    kind: voice
+    text: Lần tới luộc sắn, nhớ mở vung, và nói với cả nhà vì sao.
+    visual: Nồi sắn mở vung bốc hơi trên bếp, cả nhà quanh mâm
+    on_screen_text: 'luộc sắn
+
+      nhớ mở vung'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S06-03
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: hơi nước bay lên từ nồi'
+  - id: S06-04
+    kind: voice
+    text: 'Tập sau: có lá chỉ lừa được một số người, và họ thấy vị xà phòng.'
+    visual: Bó rau mùi xanh, bên cạnh bánh xà phòng có bong bóng
+    on_screen_text: 'tập sau:
+
+      rau có vị xà phòng?'
+    source_ids: []
+    est_duration_s: 3.5
+  - id: S06-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Cảnh kết: logo Khỉ Khám Phá, Cảm ơn bạn đã xem, nút theo dõi'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
