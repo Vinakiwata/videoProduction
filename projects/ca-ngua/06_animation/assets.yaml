@@ -3,154 +3,436 @@ assets:
   file: assets/A-DE.svg
   kind: scene
   description: Cỏ biển và đáy cát; cá ngựa bố cam bụng tròn, miệng túi mở, đàn cá ngựa con tí hon tuôn ra toả sang phải
-  layers: []
+  layers:
+  - bubbles
+  - dad
+  - babies
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: babies
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.2
+  - layer: dad
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.9
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
 - id: A-CO-THAT
   file: assets/A-CO-THAT.svg
   kind: scene
   description: Bụng bố nhỏ lại, đàn cá con đông hơn toả rộng
-  layers: []
+  layers:
+  - bubbles
+  - dad
+  - babies
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: babies
+    recipe: bob
+    amp: 44
+    ax: 0
+    period_s: 1.0
+  - layer: dad
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.6
 - id: A-HOI-CN
   file: assets/A-HOI-CN.svg
   kind: scene
   description: Cá ngựa bố bụng tròn và cá ngựa mẹ bụng thon đối mặt nhau, dấu hỏi cam
-  layers: []
+  layers:
+  - dad
+  - mom
+  - q
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.9
+  - layer: dad
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
+  - layer: mom
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
 - id: A-TUI
   file: assets/A-TUI.svg
   kind: scene
   description: Cá ngựa bố rất to, vòng đứt khoanh quanh cái túi bụng
-  layers: []
+  layers:
+  - dad
+  - ring
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: dad
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
 - id: A-TRAO
   file: assets/A-TRAO.svg
   kind: scene
   description: Hai con mặt đối mặt, đuôi quấn nhau; dòng trứng cam theo vòng cung từ ống của mẹ vào miệng túi bố
-  layers: []
+  layers:
+  - dad
+  - mom
+  - eggs
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: eggs
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.6
+  - layer: dad
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: mom
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
 - id: A-KHEP
   file: assets/A-KHEP.svg
   kind: scene
   description: Bố bụng tròn, túi khép, trứng mờ bên trong
-  layers: []
+  layers:
+  - dad
+  - eggs
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: eggs
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+  - layer: dad
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.6
 - id: A-CAT-MACH
   file: assets/A-CAT-MACH.svg
   kind: scene
   description: 'Mặt cắt túi phóng to: thành túi dày chuyển màu, mạch máu đỏ xanh chằng chịt quanh sáu quả trứng'
-  layers: []
+  layers:
+  - wall
+  - vessels
+  - eggs
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: vessels
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: eggs
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
 - id: A-CAT-OXY
   file: assets/A-CAT-OXY.svg
   kind: scene
   description: 'Mặt cắt túi: chấm xanh ô xi đi vào trứng, chấm xám khí thải đi ra'
-  layers: []
+  layers:
+  - wall
+  - vessels
+  - eggs
+  - flow
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: flow
+    recipe: bob
+    amp: 50
+    ax: 30
+    period_s: 1.0
+  - layer: vessels
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
 - id: A-CAT-NUOI
   file: assets/A-CAT-NUOI.svg
   kind: scene
   description: 'Mặt cắt túi: hạt vàng và hạt trắng đi vào trứng, phôi cá ngựa con cuộn đuôi lớn rõ'
-  layers: []
+  layers:
+  - wall
+  - vessels
+  - eggs
+  - flow
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: flow
+    recipe: bob
+    amp: 50
+    ax: 210
+    period_s: 1.0
+  - layer: eggs
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
 - id: A-CAT-MAN
   file: assets/A-CAT-MAN.svg
   kind: scene
   description: Mặt cắt túi, dưới có đồng hồ độ mặn, kim ở vùng xanh
-  layers: []
+  layers:
+  - wall
+  - vessels
+  - eggs
+  - gauge
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: gauge
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.0
+  - layer: eggs
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
 - id: A-HORMONE
   file: assets/A-HORMONE.svg
   kind: scene
   description: Cá ngựa bố với các chấm hormone sáng lan khắp người, bên cạnh bình sữa
-  layers: []
+  layers:
+  - dad
+  - dots
+  - bottle
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+  - layer: bottle
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: dad
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
 - id: A-GEN
   file: assets/A-GEN.svg
   kind: scene
   description: Cá ngựa bố và con mèo mẹ, dưới mỗi con một chuỗi gene có cùng các bậc sáng
-  layers: []
+  layers:
+  - animals
+  - dna
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: dna
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: animals
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
 - id: A-ME-LUA
   file: assets/A-ME-LUA.svg
   kind: scene
   description: Mẹ bụng thon có lứa trứng mới lớn dần bên trong, bố bụng tròn bên cạnh
-  layers: []
+  layers:
+  - dad
+  - mom
+  - eggs
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: eggs
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: mom
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: dad
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
 - id: A-LICH
   file: assets/A-LICH.svg
   kind: scene
   description: 'Hai tấm lịch: hôm nay bố đẻ ra đàn con, hôm sau túi bố lại tròn'
-  layers: []
+  layers:
+  - cards
+  - babies
+  - arrow
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: babies
+    recipe: bob
+    amp: 40
+    ax: 60
+    period_s: 1.0
+  - layer: arrow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
 - id: A-VONG
   file: assets/A-VONG.svg
   kind: scene
   description: 'Vòng mũi tên đứt quanh bố và mẹ: thay phiên lặp lại'
-  layers: []
+  layers:
+  - ring
+  - pair
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+  - layer: pair
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
 - id: A-SONG-SOT
   file: assets/A-SONG-SOT.svg
   kind: scene
   description: Cá xám lớn lướt qua, chỉ còn vài cá ngựa con
-  layers: []
+  layers:
+  - fish
+  - babies
+  - bubbles
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: fish
+    recipe: bob
+    amp: 40
+    ax: 180
+    period_s: 1.4
+  - layer: babies
+    recipe: bob
+    amp: 30
+    ax: 60
+    period_s: 1.0
 - id: A-CHAO
   file: assets/A-CHAO.svg
   kind: scene
   description: Cá ngựa bố bụng tròn, trái tim đỏ nhỏ
-  layers: []
+  layers:
+  - dad
+  - heart
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: heart
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.7
+  - layer: dad
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.2
 - id: A-NGAT
   file: assets/A-NGAT.svg
   kind: scene
   description: 'Ngắt nghỉ: cỏ biển, bong bóng'
-  layers: []
+  layers:
+  - bubbles
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
 - id: A-SAO-BIEN
   file: assets/A-SAO-BIEN.svg
   kind: scene
   description: 'Teaser: sao biển cam ôm con sò, dạ dày trắng lộ ra ngoài'
-  layers: []
+  layers:
+  - clam
+  - star
+  - stomach
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
+  motion:
+  - layer: stomach
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
 - id: A-NUT-THEO-DOI
   file: assets/A-NUT-THEO-DOI.svg
   kind: ui
@@ -191,3 +473,24 @@ assets:
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
   notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

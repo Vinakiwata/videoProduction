@@ -63,7 +63,7 @@ def dong_con(ox, oy, n=14, reach=1.0, seed=0):
     o = ""
     for i in range(n):
         t = ((i * 37 + seed * 11) % 100) / 100
-        a = -0.9 + ((i * 53 + seed) % 100) / 100 * 1.3  # góc toả: từ chếch lên tới ngang phải
+        a = -0.45 + ((i * 53 + seed) % 100) / 100 * 0.95  # góc toả: hơi chếch lên tới chếch xuống, luôn thấp hơn đầu bố
         import math
         d = 40 + t * 220 * reach
         o += ca_con(ox + d * math.cos(a), oy + d * math.sin(a), 0.9 + (i % 3) * 0.25)
@@ -214,11 +214,11 @@ _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "peri
 _T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
 _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.0, "period_s": p}
 MOTION = {
-    "A-DE": [_B("babies", 60, 60, 1.2), _B("dad", 10, 0, 0.9), _T("bubbles", 0.3, 0.8)],
-    "A-CO-THAT": [_B("babies", 70, 60, 1.0), _B("dad", 12, 0, 0.6)],
+    "A-DE": [_B("babies", 40, 0, 1.2), _B("dad", 10, 0, 0.9), _T("bubbles", 0.3, 0.8)],
+    "A-CO-THAT": [_B("babies", 44, 0, 1.0), _B("dad", 12, 0, 0.6)],
     "A-HOI-CN": [_B("q", 22, 0, 0.9), _B("dad", 10, 0, 1.6), _B("mom", 10, 0, 1.4)],
     "A-TUI": [_P("ring", 0.3, 0.8), _B("dad", 8, 0, 1.6)],
-    "A-TRAO": [_B("eggs", 16, 200, 0.9), _B("dad", 8, 0, 1.4), _B("mom", 8, 0, 1.2)],
+    "A-TRAO": [_T("eggs", 0.3, 0.6), _B("dad", 8, 0, 1.4), _B("mom", 8, 0, 1.2)],
     "A-KHEP": [_P("eggs", 0.3, 1.0), _B("dad", 10, 0, 1.6)],
     "A-CAT-MACH": [_P("vessels", 0.5, 0.8), _B("eggs", 6, 0, 1.6)],
     "A-CAT-OXY": [_B("flow", 50, 30, 1.0), _P("vessels", 0.6, 0.9)],
