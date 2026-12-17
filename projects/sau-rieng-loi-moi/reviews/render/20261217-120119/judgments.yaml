@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 22 khung, cứ 4 s một khung, từ MP4 (/tmp/sr_strip.png), so với contact.png của 07: cùng bố cục, chữ, Khỉ, từ phố có biển cấm tới cảnh kết; render lint SẠCH (số khung 2642 = timeline, PSNR độ sáng ≥ 40 dB).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'Bitrate trung bình 1,07 Mbit/s (CRF 18). Cắt 600×600 cỡ thật ở 3 s (quả sầu riêng trên quầy): gai chóp nét, gradient vỏ mịn, mép mái đỏ sạch, không vỡ khối hay phân dải. freezedetect (4 s, 0,002) không báo đoạn đứng hình nào.'
+  fix: ''

@@ -1,0 +1,629 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: Rừng nhiệt đới, quả sầu riêng chín nằm dưới gốc cây, ba sợi mùi xanh lượn sóng bay lên
+  layers:
+  - tree
+  - fruit
+  - smell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+  - layer: smell
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.2
+  - layer: tree
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-PHO
+  file: assets/A-PHO.svg
+  kind: scene
+  description: Góc phố có nhà, quầy sầu riêng mái đỏ, biển tròn cấm sầu riêng, làn mùi bay qua
+  layers:
+  - stall
+  - sign
+  - smell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+  - layer: sign
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
+- id: A-HOI-SR
+  file: assets/A-HOI-SR.svg
+  kind: scene
+  description: Quả sầu riêng bổ dọc thấy bốn múi vàng, làn mùi bay lên, dấu hỏi cam
+  layers:
+  - fruit
+  - smell
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.9
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+- id: A-ROI
+  file: assets/A-ROI.svg
+  kind: scene
+  description: Cây sầu riêng cao, quả rơi theo đường đứt xuống thảm lá, vệt chạm đất
+  layers:
+  - tree
+  - trail
+  - fruit
+  - thud
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fruit
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.6
+  - layer: thud
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 0.6
+  - layer: trail
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.6
+- id: A-KL-GEN
+  file: assets/A-KL-GEN.svg
+  kind: scene
+  description: 'Kính lúp đặt lên múi sầu riêng bổ dọc: thấy chuỗi gen xoắn kép'
+  layers:
+  - fruit
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-KL-NHAN
+  file: assets/A-KL-NHAN.svg
+  kind: scene
+  description: 'Kính lúp: chuỗi gen có nhiều bậc sáng cam, là các bản sao gen làm mùi'
+  layers:
+  - fruit
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-CA-CAO
+  file: assets/A-CA-CAO.svg
+  kind: scene
+  description: Cây ca cao quả cam cạnh cây sầu riêng; dưới mỗi cây một chuỗi gen, sầu riêng nhiều bậc sáng hơn
+  layers:
+  - cacao
+  - durian
+  - dna
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dna
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
+  - layer: cacao
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.8
+- id: A-BA-QUA
+  file: assets/A-BA-QUA.svg
+  kind: scene
+  description: Ba quả sầu riêng từ xanh non tới chín, làn mùi to dần
+  layers:
+  - fruits
+  - smell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+  - layer: smell
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+- id: A-BAN-DO
+  file: assets/A-BAN-DO.svg
+  kind: scene
+  description: Rừng nhìn từ trên cao, quả sầu riêng ở giữa, các vòng mùi lan rộng theo mũi tên gió
+  layers:
+  - rings
+  - wind
+  - fruit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rings
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+  - layer: wind
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 1.0
+- id: A-THU
+  file: assets/A-THU.svg
+  kind: scene
+  description: Voi giơ vòi đánh hơi, đười ươi, hai con dơi bay về phía quả sầu riêng dưới đất
+  layers:
+  - bats
+  - smell
+  - ele
+  - ora
+  - fruit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bats
+    recipe: bob
+    amp: 20
+    ax: 30
+    period_s: 0.6
+  - layer: ele
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+- id: A-HAT
+  file: assets/A-HAT.svg
+  kind: scene
+  description: Voi đi xa khỏi quả đã ăn, đường đứt nối tới các hạt nảy mầm ở chỗ mới
+  layers:
+  - trail
+  - seeds
+  - ele
+  - fruit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ele
+    recipe: bob
+    amp: 20
+    ax: 90
+    period_s: 1.6
+  - layer: seeds
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.0
+- id: A-CHUONG
+  file: assets/A-CHUONG.svg
+  kind: scene
+  description: Quả trứng nứt có làn mùi xám và chuông báo đỏ rung
+  layers:
+  - egg
+  - smell
+  - bell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bell
+    recipe: bob
+    amp: 10
+    ax: 90
+    period_s: 0.25
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+- id: A-VOI-NGUI
+  file: assets/A-VOI-NGUI.svg
+  kind: scene
+  description: Voi giơ vòi đánh hơi, làn mùi dẫn tới quả sầu riêng
+  layers:
+  - smell
+  - ele
+  - fruit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ele
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+- id: A-RUNG-CAY
+  file: assets/A-RUNG-CAY.svg
+  kind: scene
+  description: Cây sầu riêng rừng treo quả tròn màu cam nhạt
+  layers:
+  - tree
+  - fruits
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fruits
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: tree
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-RUNG-NUT
+  file: assets/A-RUNG-NUT.svg
+  kind: scene
+  description: Quả cam nhạt nứt năm mảnh ngay trên cành, lộ cơm đỏ; dấu X đỏ là không có mùi
+  layers:
+  - tree
+  - fruits
+  - nosmell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fruits
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: nosmell
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+- id: A-ROI-NUT
+  file: assets/A-ROI-NUT.svg
+  kind: scene
+  description: Quả sầu riêng to nằm dưới đất giữa lá, làn mùi lớn bay lên
+  layers:
+  - smell
+  - fruit
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smell
+    recipe: bob
+    amp: 60
+    ax: 0
+    period_s: 1.2
+  - layer: smell
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.8
+  - layer: fruit
+    recipe: bob
+    amp: 14
+    ax: 90
+    period_s: 0.9
+- id: A-CHO
+  file: assets/A-CHO.svg
+  kind: scene
+  description: 'Sạp chợ Việt mái đỏ: sầu riêng chất trên bàn gỗ, trái cây khác bên dưới'
+  layers:
+  - table
+  - fruits
+  - smell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smell
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.2
+  - layer: fruits
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-MONTHONG
+  file: assets/A-MONTHONG.svg
+  kind: scene
+  description: 'Hai quả sầu riêng: quả trái làn mùi nhỏ có vạch sáng dưới chân (Monthong), quả phải làn mùi lớn'
+  layers:
+  - fruits
+  - small
+  - big
+  - hl
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: small
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+  - layer: big
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.6
+  - layer: hl
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+- id: A-MUSANG
+  file: assets/A-MUSANG.svg
+  kind: scene
+  description: 'Hai quả sầu riêng: vạch sáng dưới quả phải làn mùi lớn (Musang King)'
+  layers:
+  - fruits
+  - small
+  - big
+  - hl
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: small
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+  - layer: big
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+  - layer: hl
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+- id: A-NGUI
+  file: assets/A-NGUI.svg
+  kind: scene
+  description: Bàn tay cầm quả sầu riêng, kính lúp phóng vào rãnh giữa các gai có làn mùi
+  layers:
+  - fruit
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: fruit
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-THANG
+  file: assets/A-THANG.svg
+  kind: scene
+  description: 'Ba nấc mùi: quả non mùi nhạt, quả chín vừa, quả chín đậm; dấu tích xanh'
+  layers:
+  - steps
+  - tick
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: steps
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: tick
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+- id: A-NON
+  file: assets/A-NON.svg
+  kind: scene
+  description: Quả sầu riêng non xanh không có làn mùi, dấu X đỏ
+  layers:
+  - fruit
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fruit
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+- id: A-KHACH
+  file: assets/A-KHACH.svg
+  kind: scene
+  description: 'Dưới gốc cây sầu riêng: voi và một người cùng bên quả bổ đôi'
+  layers:
+  - tree
+  - ele
+  - person
+  - fruit
+  - smell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: smell
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.6
+  - layer: ele
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: person
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: cây sầu riêng trong rừng'
+  layers:
+  - tree
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tree
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-SAN
+  file: assets/A-SAN.svg
+  kind: scene
+  description: 'Teaser: cụm củ sắn nâu, một củ bị cắn vỡ lộ ruột trắng, khói xám bốc lên'
+  layers:
+  - root
+  - fume
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fume
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.4
+  - layer: fume
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers: []
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao lại toả mùi trứng thối?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — sầu riêng không mùi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — đậm là chín
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
