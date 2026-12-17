@@ -1,0 +1,647 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: Đáy cát; hải sâm nâu thật (thân dài, gai thịt, xúc tu đầu trái) co thân, đuôi quay về con cua đỏ đang giơ càng; chùm ruột kem cuộn vòng phun ra từ hậu môn về phía cua
+  layers:
+  - bubbles
+  - crab
+  - body
+  - guts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: guts
+    recipe: bob
+    amp: 14
+    ax: 16
+    period_s: 0.7
+  - layer: crab
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 0.9
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-KHUNG
+  file: assets/A-KHUNG.svg
+  kind: scene
+  description: Đống ruột kem nằm trên cát trước con cua khựng lại; hải sâm bò sang trái
+  layers:
+  - guts
+  - crab
+  - body
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 22
+    period_s: 1.6
+  - layer: crab
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.2
+  - layer: guts
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.0
+- id: A-HOI
+  file: assets/A-HOI.svg
+  kind: scene
+  description: 'Mặt cắt dọc thân hải sâm: khoang trong sẫm gần rỗng, chỉ còn dải màng xám; dấu hỏi cam'
+  layers:
+  - cut
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.9
+  - layer: cut
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-LICH
+  file: assets/A-LICH.svg
+  kind: scene
+  description: Tờ lịch số 6 và mặt cắt thân hải sâm có ống ruột mới màu cam đang mọc
+  layers:
+  - cal
+  - cut
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cal
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 0.6
+  - layer: cut
+    recipe: pulse_opacity
+    lo: 0.7
+    hi: 1.0
+    period_s: 1.0
+- id: A-CHAM
+  file: assets/A-CHAM.svg
+  kind: scene
+  description: Hải sâm bò chậm để lại vệt cát; con cua chạy nhanh phía trên có vạch tốc độ
+  layers:
+  - trail
+  - body
+  - crab
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: crab
+    recipe: bob
+    amp: 6
+    ax: 40
+    period_s: 0.6
+  - layer: body
+    recipe: bob
+    amp: 3
+    ax: 6
+    period_s: 2.0
+  - layer: trail
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.2
+- id: A-DA-CUNG
+  file: assets/A-DA-CUNG.svg
+  kind: scene
+  description: Cua chạm vào da hải sâm, thân co sần lại; mười thanh tăng dần từ trắng sang cam (cứng gấp mười)
+  layers:
+  - body
+  - crab
+  - bars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.6
+  - layer: crab
+    recipe: bob
+    amp: 8
+    ax: 10
+    period_s: 0.7
+  - layer: body
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.5
+- id: A-KEP
+  file: assets/A-KEP.svg
+  kind: scene
+  description: Cua kẹp vào đuôi hải sâm, hải sâm co rút; bọt nước
+  layers:
+  - body
+  - crab
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: crab
+    recipe: bob
+    amp: 12
+    ax: 8
+    period_s: 0.5
+  - layer: body
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.6
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+- id: A-QUAY
+  file: assets/A-QUAY.svg
+  kind: scene
+  description: Hải sâm quay đuôi về cua, thân co phồng có vòng cơ hằn rõ, mũi tên trắng ép từ trên và dưới
+  layers:
+  - crab
+  - body
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.5
+  - layer: body
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.5
+  - layer: crab
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.0
+- id: A-RACH
+  file: assets/A-RACH.svg
+  kind: scene
+  description: 'Kính lúp đặt lên đuôi hải sâm: bó sợi mô nâu, giữa bó bung lỏng và khe rách mở ra'
+  layers:
+  - body
+  - fibers
+  - tear
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tear
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.6
+  - layer: fibers
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.8
+- id: A-DAY-RA
+  file: assets/A-DAY-RA.svg
+  kind: scene
+  description: 'Mặt cắt thân: còn nửa ruột cuộn bên trong, chùm ruột kem trượt ra qua lỗ sau'
+  layers:
+  - cut
+  - guts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: guts
+    recipe: bob
+    amp: 16
+    ax: 20
+    period_s: 0.8
+  - layer: cut
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-GOC-CUA
+  file: assets/A-GOC-CUA.svg
+  kind: scene
+  description: 'Góc nhìn của con cua: hai càng đỏ to ở tiền cảnh hai góc dưới, hải sâm nhỏ ở xa trên cát'
+  layers:
+  - body
+  - bubbles
+  - claws
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: claws
+    recipe: bob
+    amp: 18
+    ax: 8
+    period_s: 1.0
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 10
+    period_s: 1.8
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-SOI
+  file: assets/A-SOI.svg
+  kind: scene
+  description: Chùm sợi trắng bung từ đuôi hải sâm về phía cua; bên trên chấm trắng nhỏ và vạch trắng dài (gấp 20)
+  layers:
+  - crab
+  - body
+  - threads
+  - ruler
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: threads
+    recipe: bob
+    amp: 12
+    ax: 18
+    period_s: 0.6
+  - layer: ruler
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: crab
+    recipe: bob
+    amp: 8
+    ax: 8
+    period_s: 0.8
+- id: A-QUAN
+  file: assets/A-QUAN.svg
+  kind: scene
+  description: Sợi trắng quấn quanh càng, chân cua; cua giãy; hải sâm nhỏ bên trái
+  layers:
+  - body
+  - threads
+  - crab
+  - wrap
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: crab
+    recipe: bob
+    amp: 14
+    ax: 14
+    period_s: 0.4
+  - layer: wrap
+    recipe: bob
+    amp: 10
+    ax: 10
+    period_s: 0.4
+  - layer: threads
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.9
+- id: A-BO-DI
+  file: assets/A-BO-DI.svg
+  kind: scene
+  description: Cua vướng sợi ở bên phải, sợi đứt trên cát; hải sâm bò đi về trái
+  layers:
+  - crab
+  - loose
+  - body
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 24
+    period_s: 1.6
+  - layer: crab
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 0.5
+  - layer: loose
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.0
+- id: A-THAN-LAN
+  file: assets/A-THAN-LAN.svg
+  kind: scene
+  description: 'Trên: thằn lằn xanh với đuôi đứt rời; dấu bằng trắng; dưới: hải sâm với chùm ruột rời'
+  layers:
+  - lizard
+  - eq
+  - body
+  - guts
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lizard
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 1.0
+  - layer: guts
+    recipe: bob
+    amp: 10
+    ax: 10
+    period_s: 0.8
+  - layer: eq
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+- id: A-MANG
+  file: assets/A-MANG.svg
+  kind: scene
+  description: 'Mặt cắt thân: dải màng xám dọc thân, ống ruột mới màu cam mọc dài từ mép dải'
+  layers:
+  - cut
+  - newgut
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: newgut
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.9
+  - layer: cut
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-LANH
+  file: assets/A-LANH.svg
+  kind: scene
+  description: Hải sâm lành lặn, xúc tu xúc cát, bụi cát bay; tờ lịch số 6 ở góc
+  layers:
+  - cal
+  - body
+  - puff
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: puff
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.7
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 1.6
+  - layer: cal
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+- id: A-THO
+  file: assets/A-THO.svg
+  kind: scene
+  description: Đuôi hải sâm phóng to, lỗ hậu môn; dòng chấm trắng nước biển chạy vào
+  layers:
+  - body
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 6
+    ax: 30
+    period_s: 0.8
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-CAY-HH
+  file: assets/A-CAY-HH.svg
+  kind: scene
+  description: 'Mặt cắt thân: hai cây hô hấp xám phân nhánh như cây từ lỗ sau, dòng chấm nước chảy vào'
+  layers:
+  - cut
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: bob
+    amp: 6
+    ax: 30
+    period_s: 0.8
+  - layer: cut
+    recipe: pulse_opacity
+    lo: 0.75
+    hi: 1.0
+    period_s: 1.2
+- id: A-BON-COC
+  file: assets/A-BON-COC.svg
+  kind: scene
+  description: Bốn cốc nước xếp hàng phía trên; hải sâm bên dưới, chấm nước chảy vào đuôi
+  layers:
+  - cups
+  - body
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cups
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+  - layer: dots
+    recipe: bob
+    amp: 4
+    ax: 20
+    period_s: 0.7
+  - layer: body
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-CA
+  file: assets/A-CA.svg
+  kind: scene
+  description: Cá ngọc trai mảnh, trong mờ màu bạc chui vào lỗ sau của hải sâm
+  layers:
+  - body
+  - fish
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fish
+    recipe: bob
+    amp: 8
+    ax: 24
+    period_s: 0.9
+  - layer: body
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-DUNG-BOP
+  file: assets/A-DUNG-BOP.svg
+  kind: scene
+  description: Bàn tay mở rụt lên phía trên, dấu cấm trắng bên trái; hải sâm nằm yên trên cát
+  layers:
+  - hand
+  - 'no'
+  - body
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.0
+  - layer: 'no'
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: body
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: đáy cát, hải sâm nhỏ, bong bóng'
+  layers:
+  - body
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+  - layer: body
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-ECH
+  file: assets/A-ECH.svg
+  kind: scene
+  description: 'Teaser: bờ ao, ếch xanh ngậm con dế, hai mắt ấn xuống; dấu hỏi trắng'
+  layers:
+  - frog
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frog
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.8
+  - layer: q
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — mất ruột sống sao?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — chiêu lạ nhất
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — thở bằng hậu môn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
