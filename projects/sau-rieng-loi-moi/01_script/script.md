@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|---|
 | 00:48.6 | S06-01 | 🎙️ giọng | Bạn có thể thấy điều này ngay ngoài chợ. <sub>[SRC2]</sub> | Sạp trái cây chợ Việt có sầu riêng các loại |  | 2 |
 | 00:50.6 | S06-02 | 🎙️ giọng | Sầu riêng Thái Monthong ngọt và ít mùi, vì gen làm mùi của nó bật yếu hơn. <sub>[SRC2]</sub> | Hai quả sầu riêng đặt cạnh nhau: quả Monthong làn mùi nhỏ, quả kia làn mùi lớn |  | 3.8 |
-| 00:54.4 | S06-03 | 🎙️ giọng | Còn giống Musang King của Ma lai xi a thì gen ấy bật mạnh, mùi nồng hơn hẳn. <sub>[SRC2]</sub> | Quả Musang King làn mùi lớn bốc cao bên cạnh quả Monthong làn mùi nhỏ |  | 4 |
+| 00:54.4 | S06-03 | 🎙️ giọng | Còn giống Musang King của Malaysia thì gen ấy bật mạnh, mùi nồng hơn hẳn. <sub>[SRC2]</sub> | Quả Musang King làn mùi lớn bốc cao bên cạnh quả Monthong làn mùi nhỏ |  | 3.3 |
 
 ## S07 · Mẹo chọn quả
 
@@ -73,9 +73,9 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 00:58.4 | S07-01 | 🎙️ giọng | Muốn chọn quả chín, hãy ngửi ở rãnh giữa các gai. <sub>[SRC2]</sub> | Bàn tay cầm quả sầu riêng đưa lên mũi, kính lúp vào rãnh gai |  | 2.5 |
-| 01:00.9 | S07-02 | 🎙️ giọng | Mùi càng đậm, khí lưu huỳnh càng nhiều, quả càng chín. <sub>[SRC2]</sub> | Thang ba nấc mùi từ nhạt tới đậm, nấc đậm có dấu tích; Khỉ vui |  | 2.5 |
-| 01:03.4 | S07-03 | 🎙️ giọng | Quả còn non thì gần như không mùi, vì gen làm mùi chưa bật. <sub>[SRC2]</sub> | Quả sầu riêng non xanh không có làn mùi, dấu X nhỏ |  | 3.1 |
+| 00:57.7 | S07-01 | 🎙️ giọng | Muốn chọn quả chín, hãy ngửi ở rãnh giữa các gai. <sub>[SRC2]</sub> | Bàn tay cầm quả sầu riêng đưa lên mũi, kính lúp vào rãnh gai |  | 2.5 |
+| 01:00.2 | S07-02 | 🎙️ giọng | Mùi càng đậm, khí lưu huỳnh càng nhiều, quả càng chín. <sub>[SRC2]</sub> | Thang ba nấc mùi từ nhạt tới đậm, nấc đậm có dấu tích; Khỉ vui |  | 2.5 |
+| 01:02.7 | S07-03 | 🎙️ giọng | Quả còn non thì gần như không mùi, vì gen làm mùi chưa bật. <sub>[SRC2]</sub> | Quả sầu riêng non xanh không có làn mùi, dấu X nhỏ |  | 3.1 |
 
 ## S08 · Khép và tập sau
 
@@ -83,12 +83,12 @@
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
-| 01:06.5 | S08-01 | 🎙️ giọng | Lần sau ngửi thấy mùi sầu riêng, hãy nhớ: đó là thư mời gửi cho cả khu rừng, và chúng ta chỉ là khách đến sau. <sub>[SRC2, SRC5]</sub> | Voi và người cùng ngồi dưới gốc cây sầu riêng, quả bổ đôi |  | 5.7 |
-| 01:12.2 | S08-02 | 🔇 im lặng |  | Ngắt 1 giây: lá rừng lay nhẹ |  | 1 |
-| 01:13.2 | S08-03 | 🎙️ giọng | Tập sau: có củ thì ngược lại, ai cắn vỡ là bị đầu độc. | Củ sắn bị cắn vỡ, khói độc xám bốc lên |  | 3.1 |
-| 01:16.3 | S08-04 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Cảnh kết: logo Khỉ Khám Phá, Cảm ơn bạn đã xem, nút theo dõi | click | 2.5 |
+| 01:05.8 | S08-01 | 🎙️ giọng | Lần sau ngửi thấy mùi sầu riêng, hãy nhớ: đó là thư mời gửi cho cả khu rừng, và chúng ta chỉ là khách đến sau. <sub>[SRC2, SRC5]</sub> | Voi và người cùng ngồi dưới gốc cây sầu riêng, quả bổ đôi |  | 5.7 |
+| 01:11.5 | S08-02 | 🔇 im lặng |  | Ngắt 1 giây: lá rừng lay nhẹ |  | 1 |
+| 01:12.5 | S08-03 | 🎙️ giọng | Tập sau: có củ thì ngược lại, ai cắn vỡ là bị đầu độc. | Củ sắn bị cắn vỡ, khói độc xám bốc lên |  | 3.1 |
+| 01:15.6 | S08-04 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Cảnh kết: logo Khỉ Khám Phá, Cảm ơn bạn đã xem, nút theo dõi | click | 2.5 |
 
-**Tổng thời lượng: 78.8 giây**
+**Tổng thời lượng: 78.1 giây**
 
 ## Nguồn
 

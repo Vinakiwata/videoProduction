@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'assets_preview.png có đủ 30 hình đúng mã storyboard: 25 cảnh A-MO…A-SAN, nút THEO DÕI, 3 biểu cảm Khỉ và logo; animation lint SẠCH.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Xem từng ô ở hai nền: không vỡ nét hay méo. Vỏ quả xanh vàng ngả nâu có gai nâu; quả bổ dọc thấy bốn múi vàng; loài rừng nứt năm mảnh lộ cơm đỏ; củ sắn trên nền sáng có vết cắn. Các lỗi màu và hình đã sửa ở bước thiết kế.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: Chuyển động lớp bob/pulse/twinkle là dao động sin chu kỳ 0,25–2 s (chuông rung 0,25 s; quả rơi S05-03 lắc 0,9 s cùng làn mùi bay biên độ 60 px để không có đoạn tĩnh > 4 s), không tuyến tính; lượt vào/ra theo motion_defaults; camera zoom_in khung 0, zoom_through vào kính lúp ở S02-01, zoom_out ở bản đồ rừng.
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi cảnh 2–3 lớp động có phân cấp: làn mùi bay là chuyển động mang nghĩa xuyên suốt; vật chính (quả rơi, chuông, thú, dấu tích, dấu X) chuyển động riêng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Đồng bộ phong cách các tập trước: phẳng có khối, gradient giữa các màu cảnh đã duyệt, nét tròn; Khỉ là PNG gốc của kênh.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: SVG vector viewBox 540×960 cho cảnh; nút có viewBox riêng; Khỉ PNG 512 px đặt ≤ 44% chiều cao.
+  fix: ''

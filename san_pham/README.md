@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **42** video.
+Tổng cộng: **43** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="sau-rieng-loi-moi/thumbnail.jpg" width="60"> | **Mùi sầu riêng không dành cho bạn** (`sau-rieng-loi-moi`) | 88,1 giây | — | 12/12 | 2026-12-17 | [sau-rieng-loi-moi_goi_dang.zip](sau-rieng-loi-moi/sau-rieng-loi-moi_goi_dang.zip) (14,3 MB) |
 | <img src="bach-tuoc-tim/thumbnail.jpg" width="60"> | **Bạch tuộc bơi thì tim ngừng đập** (`bach-tuoc-tim`) | 84,5 giây | — | 12/12 | 2026-12-17 | [bach-tuoc-tim_goi_dang.zip](bach-tuoc-tim/bach-tuoc-tim_goi_dang.zip) (19,0 MB) |
 | <img src="bo-namib/thumbnail.jpg" width="60"> | **Con bọ trồng cây chuối để uống nước** (`bo-namib`) | 88,2 giây | — | 12/12 | 2026-12-17 | [bo-namib_goi_dang.zip](bo-namib/bo-namib_goi_dang.zip) (16,1 MB) |
 | <img src="dua-an-luoi/thumbnail.jpg" width="60"> | **Ăn dứa thì dứa cũng ăn bạn** (`dua-an-luoi`) | 79,7 giây | 88/100 | 12/12 | 2026-12-16 | [dua-an-luoi_goi_dang.zip](dua-an-luoi/dua-an-luoi_goi_dang.zip) (17,0 MB) |

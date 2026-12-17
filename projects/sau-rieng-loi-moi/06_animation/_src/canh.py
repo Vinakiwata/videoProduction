@@ -225,7 +225,7 @@ MOTION = {
     "A-CA-CAO": [_P("dna", 0.6, 0.9), _B("cacao", 4, 0, 1.8)], "A-BA-QUA": [SM(), _P("smell", 0.3, 1.0)], "A-BAN-DO": [_P("rings", 0.3, 1.0), _B("wind", 30, 0, 1.0)],
     "A-THU": [_B("bats", 20, 30, 0.6), _B("ele", 6, 0, 1.4), SM()], "A-HAT": [_B("ele", 20, 90, 1.6), _P("seeds", 0.4, 1.0)], "A-CHUONG": [_B("bell", 10, 90, 0.25), SM()],
     "A-VOI-NGUI": [_B("ele", 8, 0, 1.0), SM()], "A-RUNG-CAY": [_B("fruits", 8, 0, 1.4), _B("tree", 4, 0, 2.0)], "A-RUNG-NUT": [_B("fruits", 8, 0, 1.4), _P("nosmell", 0.4, 0.9)],
-    "A-ROI-NUT": [SM(), _P("smell", 0.4, 1.0)], "A-CHO": [_P("smell", 0.3, 1.2), _B("fruits", 4, 0, 1.6)], "A-MONTHONG": [_B("small", 10, 0, 1.4), _B("big", 20, 0, 1.6), _P("hl", 0.4, 0.8)],
+    "A-ROI-NUT": [_B("smell", 60, 0, 1.2), _P("smell", 0.2, 0.8), _B("fruit", 14, 90, 0.9)], "A-CHO": [_P("smell", 0.3, 1.2), _B("fruits", 4, 0, 1.6)], "A-MONTHONG": [_B("small", 10, 0, 1.4), _B("big", 20, 0, 1.6), _P("hl", 0.4, 0.8)],
     "A-MUSANG": [_B("small", 10, 0, 1.4), _B("big", 26, 0, 1.6), _P("hl", 0.4, 0.8)], "A-NGUI": [_B("lens", 6, 0, 1.2), _B("fruit", 8, 0, 1.6)], "A-THANG": [_B("steps", 6, 0, 1.6), _P("tick", 0.4, 0.8)],
     "A-NON": [_B("fruit", 6, 0, 1.6), _P("x", 0.4, 0.9)], "A-KHACH": [SM(), _B("ele", 6, 0, 1.6), _B("person", 4, 0, 1.4)], "A-NGAT": [_B("tree", 6, 0, 1.6)], "A-SAN": [_B("fume", 26, 0, 1.4), _P("fume", 0.4, 0.9)],
 }

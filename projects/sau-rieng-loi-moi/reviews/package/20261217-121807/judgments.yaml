@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'Thu thumbnail.jpg về 108×192: vẫn đọc được ''không dành cho bạn'', thấy quả sầu riêng có gai và làn mùi; khớp khung móc 0 s. Ảnh bìa không có chữ ''sầu riêng'', nhưng hình quả và tiêu đề nói rõ.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 51 ký tự, lật ngược điều người xem tưởng, có từ khoá 'mùi sầu riêng'; video trả lời 'dành cho ai'. Chú thích TikTok/Reels 1 câu móc, không hứa điều video không có.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: Mô tả tóm 6 ý theo đúng thứ tự video (gen 2017 và ca cao, chín càng nồng gọi thú, chuông báo hay lời gọi, loài không mùi, Monthong/Musang King, mẹo ngửi rãnh gai). 5 nguồn nối tự động, tên không trùng; ghi công font và SFX, hình tự tạo.
+  fix: ''
+PKG-C04:
+  verdict: pass
+  fix: ''
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video; chủ dự án tự bật khai báo AI trên từng nền tảng khi tải lên (nhắc bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md).'
+PKG-C05:
+  verdict: na
+  fix: ''
+  evidence: brief.is_advertising = false; Monthong, Musang King là tên giống cây, không phải thương hiệu hay nhà tài trợ.
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người lớn), có ghi lý do.
+  fix: ''
