@@ -1,0 +1,281 @@
+meta:
+  title: Ăn rau mùi thấy vị xà phòng không phải kén ăn
+  language: vi
+  target_duration_s: 75
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 75 giây, người xem giải thích lại được vì sao có người thấy rau mùi (ngò rí) có vị xà phòng (lá chứa nhóm chất anđehit giống chất thơm trong xà phòng; mỗi người có bộ thụ thể mùi khác nhau, một biến thể gen gần thụ thể OR6A2 làm dễ ngửi ra mùi này; người ghét rau mùi thiếu phần mùi thơm che nó đi), biết chất ấy là vũ khí diệt vi khuẩn của cây, biết mẹo giã hoặc băm nhỏ rau mùi để bớt mùi xà phòng, và theo dõi kênh xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation:
+    anđehit: an đê hít
+    Salmonella: xan mô nê la
+sources:
+- id: SRC1
+  title: 'Eriksson và cs. (23andMe), Flavour 2012: A genetic variant near olfactory receptor genes influences cilantro preference'
+  url: https://flavourjournal.biomedcentral.com/articles/10.1186/2044-7248-1-22
+  accessed: '2026-12-17'
+  note: mùi rau mùi chủ yếu do các anđehit; một biến thể gen nằm trong cụm gen thụ thể mùi, trong đó OR6A2 bắt rất nhạy các anđehit của rau mùi, liên quan tới việc thấy vị xà phòng; độ di truyền thấp, khoảng 0,087; ghét rau mùi chủ yếu do mùi
+- id: SRC2
+  title: 'Mauer và El-Sohemy, Flavour 2012: Prevalence of cilantro disliking among different ethnocultural groups'
+  url: https://flavourjournal.biomedcentral.com/articles/10.1186/2044-7248-1-8
+  accessed: '2026-12-17'
+  note: tỉ lệ không thích rau mùi từ 3 tới 21 phần trăm; cao nhất ở người gốc Đông Á, 21 phần trăm
+- id: SRC3
+  title: 'NBC News: Who hates cilantro? Study aims to find out'
+  url: https://www.nbcnews.com/health/body-odd/who-hates-cilantro-study-aims-find-out-flna775011
+  accessed: '2026-12-17'
+  note: khảo sát gần 1.400 người trẻ ở Canada; nhóm gốc Đông Á gồm cả người Việt có tỉ lệ ghét cao nhất, 21 phần trăm
+- id: SRC4
+  title: 'McGill Office for Science and Society: Love it or hate it'
+  url: https://www.mcgill.ca/oss/article/environment-food-health-history/love-it-or-hate-it
+  accessed: '2026-12-17'
+  note: 'vị là do thụ thể trên lưỡi và trong mũi; anđehit của rau mùi cũng có trong xà phòng, nước thơm; thí nghiệm ở Monell: ai cũng ngửi được anđehit mùi xà phòng, người ghét rau mùi không ngửi được các chất làm rau thơm'
+- id: SRC5
+  title: 'ACS ChemMatters: Cilantro, Delicious or Disgusting?'
+  url: https://www.acs.org/education/chemmatters/articles/cilantro-delicious-or-disgusting.html
+  accessed: '2026-12-17'
+  note: thụ thể đáp ứng với anđehit; xà phòng thường được tạo mùi bằng anđehit và este; côn trùng cũng tiết anđehit nên có người thấy mùi bọ
+- id: SRC6
+  title: 'Kubo và cs., J. Agric. Food Chem. 2004: Antibacterial activity of coriander volatile compounds against Salmonella'
+  url: https://pubs.acs.org/doi/10.1021/jf0354186
+  accessed: '2026-12-17'
+  note: các anđehit từ lá rau mùi tươi diệt khuẩn Salmonella; dodecenal mạnh nhất
+- id: SRC7
+  title: 'ScienceDaily 2004: Cilantro compound kills Salmonella'
+  url: https://www.sciencedaily.com/releases/2004/05/040525060756.htm
+  accessed: '2026-12-17'
+  note: trong phòng thí nghiệm, dodecenal mạnh gấp đôi kháng sinh gentamicin khi diệt Salmonella
+- id: SRC8
+  title: Daily Herald, dẫn Harold McGee (The New York Times)
+  url: https://www.dailyherald.com/?p=321432
+  accessed: '2026-12-17'
+  note: mùi rau mùi chung chất thơm với xà phòng; chữ coriander được cho là bắt nguồn từ tiếng Hy Lạp chỉ con rệp; giã dập rau mùi giúp bớt các chất mùi xà phòng
+- id: SRC9
+  title: 'The Old Farmer''s Almanac / Farmers'' Almanac: The Cilantro Debate'
+  url: https://www.farmersalmanac.com/love-it-loathe-it-cilantro-debate
+  accessed: '2026-12-17'
+  note: giã hoặc băm nhỏ lá giải phóng men phân giải anđehit thành chất dịu hơn, bớt mùi xà phòng
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: thấy vị xà phòng không phải kén ăn; lá chứa chất thơm của xà phòng; câu hỏi; trả lời sớm: mũi mỗi người khác nhau'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Bạn ăn rau mùi, hay ngò rí, mà thấy vị xà phòng? Bạn không hề kén ăn.
+    visual: 'Khung 0 đang chuyển động: bó rau mùi xanh tươi, bọt xà phòng trắng bay lên từ lá, dấu hỏi'
+    on_screen_text: 'rau mùi
+
+      vị xà phòng?'
+    source_ids:
+    - SRC1
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 3.8
+  - id: S01-02
+    kind: voice
+    text: Lá rau mùi chứa đúng nhóm chất thơm mà người ta cho vào xà phòng.
+    visual: Lá rau mùi bên trái, bánh xà phòng bên phải, cùng một chùm phân tử nhỏ bay ra từ cả hai
+    on_screen_text: 'chất thơm
+
+      của xà phòng'
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.3
+  - id: S01-03
+    kind: voice
+    text: Vậy sao người khác ăn lại thấy thơm mát?
+    visual: 'Hai người ăn cùng bát phở có rau mùi: một người nhăn mặt, một người cười; Khỉ thắc mắc'
+    on_screen_text: 'người khác
+
+      thấy thơm?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.0
+  - id: S01-04
+    kind: voice
+    text: Vì mũi mỗi người được lắp những bộ cảm biến mùi khác nhau.
+    visual: Hai cái mũi cắt ngang, mỗi cái có hàng ổ khoá nhỏ khác màu
+    on_screen_text: 'mũi mỗi người
+
+      mỗi khác'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+- id: S02
+  title: Ổ khoá trong mũi
+  purpose: Vị rau mùi chủ yếu do mũi; thụ thể như ổ khoá; một thụ thể bắt nhạy anđehit; biến thể gen; ai cũng ngửi được mùi xà phòng nhưng người ghét thiếu mùi thơm che đi
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Cái ta gọi là vị rau mùi, phần lớn đến từ mũi chứ không phải lưỡi.
+    visual: 'Mặt cắt đầu nghiêng: miếng rau trong miệng, mùi bay ngược lên mũi theo mũi tên'
+    on_screen_text: 'vị đến
+
+      từ mũi'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.5
+  - id: S02-02
+    kind: voice
+    text: Trong mũi có rất nhiều thụ thể mùi, giống những ổ khoá nhỏ.
+    visual: 'Phóng to niêm mạc mũi: hàng ổ khoá nhiều hình dạng, phân tử như chìa khoá bay tới'
+    on_screen_text: 'thụ thể
+
+      như ổ khoá'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S02-03
+    kind: voice
+    text: Có một ổ khoá bắt rất nhạy nhóm chất anđehit trong lá rau mùi.
+    visual: Chìa khoá anđehit tra vừa một ổ khoá, ổ sáng lên, nhãn OR6A2
+    on_screen_text: 'bắt nhạy
+
+      anđehit'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S02-04
+    kind: voice
+    text: Người mang một biến thể gen nằm sát ổ khoá này dễ thấy vị xà phòng hơn.
+    visual: Sợi ADN có một vạch khác màu nằm cạnh ổ khoá; mũi tên tới bánh xà phòng
+    on_screen_text: 'một biến thể
+
+      gen'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S02-05
+    kind: voice
+    text: Thật ra ai cũng ngửi được mùi xà phòng ấy. Người ghét rau mùi chỉ thiếu phần mùi thơm để che nó đi.
+    visual: 'Hai thanh mùi: người thích có thanh xà phòng bị thanh thơm xanh phủ lên; người ghét chỉ còn thanh xà phòng'
+    on_screen_text: 'thiếu mùi thơm
+
+      che đi'
+    source_ids:
+    - SRC4
+    est_duration_s: 5.1
+- id: S03
+  title: Vũ khí của cái lá
+  purpose: 'Câu móc giữa video: vì sao lá có chất của xà phòng; vì đó là vũ khí diệt vi khuẩn; chi tiết đáng chia sẻ: tên gọi từ con rệp'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng vì sao một cái lá lại mang mùi xà phòng?
+    visual: Một lá rau mùi to giữa khung, dấu hỏi; Khỉ ngạc nhiên
+    on_screen_text: 'vì sao
+
+      lá có mùi này?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.5
+  - id: S03-02
+    kind: voice
+    text: Vì đó là vũ khí. Các chất anđehit trong lá rau mùi diệt được vi khuẩn Salmonella.
+    visual: 'Đĩa thí nghiệm: vi khuẩn hình que đỏ, giọt tinh dầu xanh nhỏ xuống, vùng sạch lan ra'
+    on_screen_text: 'diệt
+
+      vi khuẩn'
+    source_ids:
+    - SRC6
+    est_duration_s: 3.8
+  - id: S03-03
+    kind: voice
+    text: Trong phòng thí nghiệm, một chất trong số đó mạnh gấp đôi một loại kháng sinh.
+    visual: 'Hai lọ thuốc trên cân: lọ rau mùi nặng gấp đôi lọ kháng sinh'
+    on_screen_text: 'mạnh gấp đôi
+
+      kháng sinh'
+    source_ids:
+    - SRC7
+    est_duration_s: 3.5
+  - id: S03-04
+    kind: voice
+    text: Côn trùng cũng tiết anđehit. Tên tiếng Hy Lạp của rau mùi được cho là bắt nguồn từ chữ chỉ con rệp.
+    visual: Con rệp nhỏ cạnh lá rau mùi, cùng chùm phân tử bay ra
+    on_screen_text: 'tên gọi
+
+      từ con rệp'
+    source_ids:
+    - SRC5
+    - SRC8
+    sfx:
+    - pop
+    est_duration_s: 4.9
+- id: S04
+  title: Con người
+  purpose: 'Khảo sát: người gốc Đông Á, kể cả người Việt, ghét nhiều nhất; gen chỉ là một phần, thói quen có thể đổi'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Trong một khảo sát ở Canada, khoảng một phần năm người gốc Đông Á, kể cả người Việt, không thích rau mùi.
+    visual: Năm hình người, một người đổi màu cam cầm lá rau mùi lắc đầu; bản đồ nhỏ Đông Á
+    on_screen_text: '1 trong 5 người
+
+      gốc Đông Á'
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.9
+  - id: S04-02
+    kind: voice
+    text: Nhưng gen chỉ giải thích một phần nhỏ. Bữa ăn quen thuộc cũng dạy mũi bạn thích gì.
+    visual: Thanh gen nhỏ, thanh thói quen lớn; bát canh có rau mùi quen thuộc
+    on_screen_text: 'gen chỉ là
+
+      một phần'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+- id: S05
+  title: Mẹo và tập sau
+  purpose: 'Mẹo kèm lý do: giã hoặc băm nhỏ để men phân giải anđehit; tập sau kem đánh răng và nước cam'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Mẹo cho người sợ vị xà phòng: giã hoặc băm thật nhỏ rau mùi trước khi ăn.'
+    visual: Cối chày giã rau mùi, dao băm nhỏ trên thớt
+    on_screen_text: 'giã hoặc
+
+      băm thật nhỏ'
+    source_ids:
+    - SRC8
+    - SRC9
+    est_duration_s: 3.8
+  - id: S05-02
+    kind: voice
+    text: Khi lá dập ra, men trong lá phân giải bớt anđehit, mùi xà phòng sẽ nhạt đi.
+    visual: Chùm phân tử xà phòng vỡ nhỏ thành hạt mờ; thanh mùi xà phòng ngắn lại
+    on_screen_text: 'mùi xà phòng
+
+      nhạt đi'
+    source_ids:
+    - SRC8
+    - SRC9
+    est_duration_s: 3.8
+  - id: S05-03
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: bó rau mùi đung đưa'
+  - id: S05-04
+    kind: voice
+    text: 'Tập sau: thứ bạn dùng mỗi sáng làm nước cam hoá đắng.'
+    visual: Bàn chải có kem đánh răng cạnh cốc nước cam, dấu hỏi
+    on_screen_text: 'kem đánh răng
+
+      làm cam đắng?'
+    source_ids: []
+    est_duration_s: 2.7
+  - id: S05-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ vẫy tay, nút đăng ký'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
