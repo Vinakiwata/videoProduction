@@ -1,0 +1,331 @@
+meta:
+  title: Hải sâm phun ruột để thoát thân
+  language: vi
+  target_duration_s: 75
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 75 giây, người xem giải thích lại được vì sao hải sâm phun ruột không phải tự sát mà là cách thoát thân (bóp thân, thành ruột mềm ra rồi rách, đẩy ruột hoặc sợi dính có độc ra cho kẻ thù bận rộn, rồi mọc lại ruột trong khoảng sáu tuần), và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: 'Wikipedia: Evisceration (autotomy)'
+  url: https://en.wikipedia.org/wiki/Evisceration_(autotomy)
+  accessed: '2026-12-17'
+  note: hải sâm phun một phần ruột để doạ và chống kẻ thù như cua, cá; quay lưng về kẻ tấn công, co mạnh cơ thân làm thành ổ nhớp rách; mô mềm ra do collagen đổi trạng thái; bị bóp mạnh cũng có thể phun ruột
+- id: SRC2
+  title: 'UT Marine Science Institute, Science and the Sea: This Cool Cucumber Regrows Itself'
+  url: https://utmsi.utexas.edu/science-and-the-sea/print-article/this-cool-cucumber-regrows-itself/
+  accessed: '2026-12-17'
+  note: hải sâm không có não, mắt; khi cần tự vệ thì phun ruột, cơ quan sinh sản và hô hấp, rồi mọc lại trong khoảng sáu tuần
+- id: SRC3
+  title: 'PBS NOVA, Gross Science: Sea Cucumber Evisceration'
+  url: https://www.pbs.org/wgbh/nova/nature/sea-cucumbers.html
+  accessed: '2026-12-17'
+  note: tuỳ loài, hải sâm phun ruột qua đầu hoặc qua hậu môn (ổ nhớp)
+- id: SRC4
+  title: 'Wikipedia: Cuvierian tubules'
+  url: https://en.wikipedia.org/wiki/Cuvierian_tubules
+  accessed: '2026-12-17'
+  note: một số loài có hàng trăm ống Cuvier, phun qua hậu môn khi bị doạ, dài ra tới 20 lần, dính chặt trong chưa tới mười giây, quấn cá nhỏ, cua; hải sâm bò đi; chứa chất độc holothurin
+- id: SRC5
+  title: 'UT Marine Science Institute, Science and the Sea: Slippery Characters'
+  url: https://utmsi.utexas.edu/science-and-the-sea/print-article/slippery-characters/
+  accessed: '2026-12-17'
+  note: hải sâm chậm, thân mềm; da cứng hơn 10 lần khi bị chạm; phun nội tạng làm kẻ thù rối để bò tới chỗ trốn; mọc lại phần đã phun trong vài tuần
+- id: SRC6
+  title: 'PBS NOVA, Gross Science: Sea Cucumber Butts'
+  url: https://www.pbs.org/wgbh/nova/nature/sea-cucumber-butts.html
+  accessed: '2026-12-17'
+  note: 'hải sâm thở bằng hậu môn: cơ ổ nhớp bơm nước vào các cây hô hấp thay cho phổi'
+- id: SRC7
+  title: 'Smithsonian Ocean: Pearlfish from a Sea Cucumber'
+  url: https://ocean.si.edu/ocean-life/invertebrates/pearlfish-sea-cucumber
+  accessed: '2026-12-17'
+  note: cá ngọc trai sống trong hậu môn hải sâm, chờ hải sâm mở để thở rồi bơi vào
+- id: SRC8
+  title: 'García-Arrarás và cs., PMC6987020: tái tạo ruột ở Holothuria glaberrima'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6987020/
+  accessed: '2026-12-17'
+  note: sau khi phun, chỉ còn đoạn thực quản, ổ nhớp và màng treo; ruột mới mọc ra từ mép màng treo
+- id: SRC9
+  title: 'UT Marine Science Institute, Science and the Sea: Juggling Five Jobs from Behind'
+  url: https://utmsi.utexas.edu/science-and-the-sea/print-article/juggling-five-jobs-from-behind/
+  accessed: '2026-12-17'
+  note: cơ gần hậu môn bơm nước ra vào cây hô hấp; một số loài hút tới bốn cốc nước mỗi giờ
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Khung 0 đang chuyển động: hải sâm phun ruột trước con cua; đảo ngược "tự sát"; câu hỏi; trả lời sớm: mọc lại trong sáu tuần'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Bị cua tấn công, con hải sâm này phun cả ruột ra ngoài.
+    visual: 'Khung 0 đang chuyển động: hải sâm nâu trên cát, cua đỏ giơ càng; từ phía sau hải sâm bung ra một chùm ruột hồng nhạt'
+    on_screen_text: 'phun cả ruột
+
+      ra ngoài'
+    source_ids:
+    - SRC1
+    - SRC3
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.9
+  - id: S01-02
+    kind: voice
+    text: Nghe như tự sát. Nhưng thật ra, đây là cách nó thoát thân.
+    visual: Cua khựng lại trước đống ruột; hải sâm bắt đầu bò đi
+    on_screen_text: 'không phải
+
+      tự sát'
+    source_ids:
+    - SRC1
+    - SRC5
+    est_duration_s: 2.9
+  - id: S01-03
+    kind: voice
+    text: Mất cả bộ ruột, làm sao nó sống tiếp?
+    visual: Mặt cắt thân hải sâm gần rỗng; dấu hỏi cam; Khỉ thắc mắc
+    on_screen_text: 'mất ruột
+
+      sống sao?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.0
+  - id: S01-04
+    kind: voice
+    text: 'Câu trả lời: nó mọc lại bộ ruột mới, chỉ trong khoảng sáu tuần.'
+    visual: Lịch 6 tuần lật nhanh; ruột mới vẽ dần trong thân
+    on_screen_text: 'mọc lại
+
+      trong 6 tuần'
+    source_ids:
+    - SRC2
+    est_duration_s: 3.1
+- id: S02
+  title: Phun ruột
+  purpose: 'Vì sao phải phun: chậm, không vũ khí; cách phun: bóp thân, thành ổ nhớp rách, ruột bị đẩy ra'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Hải sâm bò rất chậm, lại không có gai hay răng để đánh trả.
+    visual: Hải sâm bò chậm, vệt cát; bên cạnh cua chạy nhanh
+    on_screen_text: 'chậm, không
+
+      vũ khí'
+    source_ids:
+    - SRC5
+    est_duration_s: 3.1
+  - id: S02-02
+    kind: voice
+    text: 'Lớp phòng thủ đầu tiên là da: bị chạm vào, da nó cứng lên gấp mười lần.'
+    visual: Ngón càng cua chạm vào da hải sâm, da co lại sần cứng, vạch đo độ cứng ×10
+    on_screen_text: 'da cứng
+
+      gấp 10 lần'
+    source_ids:
+    - SRC5
+    est_duration_s: 3.8
+  - id: S02-03
+    kind: voice
+    text: Nếu kẻ thù vẫn không buông, nó dùng tới chiêu cuối.
+    visual: Cua kẹp chặt hơn; hải sâm co rút
+    on_screen_text: chiêu cuối
+    source_ids:
+    - SRC1
+    est_duration_s: 2.5
+  - id: S02-04
+    kind: voice
+    text: Bị doạ, nó quay đuôi về phía kẻ thù rồi bóp mạnh cơ thân.
+    visual: Hải sâm xoay đuôi về cua; vòng cơ thân siết lại, mũi tên ép vào trong
+    on_screen_text: 'bóp mạnh
+
+      thân'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S02-05
+    kind: voice
+    text: Một chỗ ở thành ruột mềm hẳn ra, rồi rách.
+    visual: 'Phóng to thành ổ nhớp: sợi mô dai bung lỏng, khe rách mở'
+    on_screen_text: 'mềm ra
+
+      rồi rách'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+  - id: S02-06
+    kind: voice
+    text: Ruột và nhiều cơ quan bên trong bị đẩy ra qua hậu môn.
+    visual: 'Mặt cắt: ruột cuộn hồng trượt ra qua lỗ sau, thân xẹp bớt'
+    on_screen_text: 'đẩy ra qua
+
+      hậu môn'
+    source_ids:
+    - SRC1
+    - SRC3
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.9
+- id: S03
+  title: Sợi dính
+  purpose: 'Câu móc giữa video: vài loài bắn sợi dính có độc, quấn cua, hải sâm bò đi'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng đó chưa phải chiêu lạ nhất.
+    visual: 'Góc nhìn của con cua: hải sâm ở xa, Khỉ nhướn mày'
+    on_screen_text: 'chưa phải
+
+      chiêu lạ nhất'
+    source_ids: []
+    est_duration_s: 1.6
+  - id: S03-02
+    kind: voice
+    text: Vài loài còn bắn ra hàng trăm sợi trắng, gặp nước là dài gấp hai mươi lần.
+    visual: Từ đuôi hải sâm bung ra chùm sợi trắng, kéo dài nhanh về phía cua; thước 1 lần → 20 lần
+    on_screen_text: 'dài gấp
+
+      20 lần'
+    source_ids:
+    - SRC4
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.8
+  - id: S03-03
+    kind: voice
+    text: Chưa tới mười giây, sợi đã dính chặt lấy con cua, lại còn chứa chất độc.
+    visual: Sợi trắng quấn quanh càng và chân cua; cua giãy
+    on_screen_text: 'dính chặt,
+
+      có độc'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.5
+  - id: S03-04
+    kind: voice
+    text: Trong lúc cua gỡ mãi không ra, hải sâm bò đi chỗ khác.
+    visual: Cua vướng sợi; hải sâm bò khỏi khung, để lại sợi đứt
+    on_screen_text: 'hải sâm
+
+      bò đi'
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 2.9
+- id: S04
+  title: Mọc lại
+  purpose: So sánh thằn lằn bỏ đuôi; ruột mới mọc từ phần màng còn sót; sáu tuần ăn lại
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Giống thằn lằn bỏ đuôi, hải sâm bỏ ruột để giữ mạng.
+    visual: Bên trái thằn lằn bỏ đuôi, bên phải hải sâm bỏ ruột, dấu bằng
+    on_screen_text: 'như thằn lằn
+
+      bỏ đuôi'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+  - id: S04-02
+    kind: voice
+    text: Trong thân chỉ còn một dải màng mỏng, và ruột mới mọc ra từ chính dải đó.
+    visual: 'Mặt cắt thân: dải màng mỏng dọc thân, ống ruột mới mọc dài dần từ mép dải'
+    on_screen_text: 'mọc từ
+
+      dải màng'
+    source_ids:
+    - SRC8
+    est_duration_s: 3.8
+  - id: S04-03
+    kind: voice
+    text: Khoảng sáu tuần sau, nó lại ăn uống như chưa có chuyện gì.
+    visual: Hải sâm lành lặn, xúc tu quanh miệng xúc cát; lịch dừng ở 6
+    on_screen_text: '6 tuần
+
+      như mới'
+    source_ids:
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 2.9
+- id: S05
+  title: Khép và tập sau
+  purpose: 'Chi tiết đáng chia sẻ: thở bằng hậu môn, cá sống trong đó; mẹo kèm lý do; tập sau ếch'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Thêm một điều lạ: hải sâm thở bằng hậu môn.'
+    visual: Đuôi hải sâm mở ra khép vào, dòng chấm nước đi vào
+    on_screen_text: 'thở bằng
+
+      hậu môn'
+    source_ids:
+    - SRC6
+    sfx:
+    - pop
+    est_duration_s: 2.2
+  - id: S05-02
+    kind: voice
+    text: Nó bơm nước biển qua lối sau vào các cây hô hấp, thay cho phổi.
+    visual: 'Mặt cắt: dòng chấm nước chảy vào cây hô hấp phân nhánh như cây'
+    on_screen_text: 'cây hô hấp
+
+      thay phổi'
+    source_ids:
+    - SRC6
+    est_duration_s: 3.3
+  - id: S05-03
+    kind: voice
+    text: Có loài hút vào tới bốn cốc nước mỗi giờ.
+    visual: Bốn cốc nước xếp hàng, đồng hồ 1 giờ quay; dòng chấm chảy vào đuôi hải sâm
+    on_screen_text: '4 cốc nước
+
+      mỗi giờ'
+    source_ids:
+    - SRC9
+    est_duration_s: 2.2
+  - id: S05-04
+    kind: voice
+    text: Có loài cá còn chờ nó mở lối sau để chui vào ở.
+    visual: Con cá ngọc trai mảnh, trong suốt bơi đuôi trước vào lỗ sau
+    on_screen_text: 'cá ở trong
+
+      hậu môn'
+    source_ids:
+    - SRC7
+    sfx:
+    - bubble
+    est_duration_s: 2.9
+  - id: S05-05
+    kind: voice
+    text: 'Vì vậy, khi lặn biển, đừng bóp hải sâm: nó có thể phun ruột, và sợi dính có độc.'
+    visual: Bàn tay hoạt hình rụt lại, hải sâm nằm yên trên cát
+    on_screen_text: 'đừng bóp
+
+      hải sâm'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 4.2
+  - id: S05-06
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: cát gợn nhẹ, bọt nước'
+  - id: S05-07
+    kind: voice
+    text: 'Tập sau: có con vật phải dùng cả mắt mới nuốt được mồi.'
+    visual: Con ếch xanh ngậm con dế, hai mắt ấn xuống; dấu hỏi
+    on_screen_text: 'nuốt mồi
+
+      bằng mắt?'
+    source_ids: []
+    est_duration_s: 2.9
+  - id: S05-08
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ vẫy tay, nút đăng ký'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
