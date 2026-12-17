@@ -1,0 +1,516 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: Căn bếp; bó rau mùi thật (cuống mảnh, lá ba thuỳ tròn mép khía) buộc dây cam trên bàn gỗ, bọt xà phòng trắng bay lên từ lá, dấu hỏi cam
+  layers:
+  - bunch
+  - bubbles
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubbles
+    recipe: bob
+    amp: 30
+    ax: 6
+    period_s: 1.0
+  - layer: bunch
+    recipe: bob
+    amp: 5
+    ax: 4
+    period_s: 1.6
+  - layer: q
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+- id: A-XA-PHONG
+  file: assets/A-XA-PHONG.svg
+  kind: scene
+  description: Bếp; lá rau mùi to bên trái, bánh xà phòng xanh nhạt bên phải, hai phân tử anđehit (chuỗi hạt xám, đầu đỏ) bay ra
+  layers:
+  - leaf
+  - soap
+  - mol
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mol
+    recipe: bob
+    amp: 20
+    ax: 10
+    period_s: 1.0
+  - layer: leaf
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: soap
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-HAI-NGUOI
+  file: assets/A-HAI-NGUOI.svg
+  kind: scene
+  description: 'Bếp; bát phở có rau mùi; hai mặt người hoạt hình: một nhăn mặt, một cười'
+  layers:
+  - bowl
+  - sad
+  - happy
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sad
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 0.6
+  - layer: happy
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: bowl
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-HAI-MUI
+  file: assets/A-HAI-MUI.svg
+  kind: scene
+  description: Nền tối; hai mặt nghiêng có mũi, trong khoang mũi một hàng ổ khoá nhỏ khác màu ở mỗi người
+  layers:
+  - noseA
+  - noseB
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: noseA
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: noseB
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+- id: A-DAU
+  file: assets/A-DAU.svg
+  kind: scene
+  description: 'Nền tối; mặt cắt đầu nghiêng: lá rau trong khoang miệng đỏ, chuỗi chấm trắng đi từ miệng ra sau họng rồi lên khoang mũi tối'
+  layers:
+  - head
+  - leaf
+  - flow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flow
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 0.7
+  - layer: leaf
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.2
+- id: A-NIEM-MAC
+  file: assets/A-NIEM-MAC.svg
+  kind: scene
+  description: Nền tối; tám ổ khoá nhiều màu, mỗi ổ một lỗ khoá khác; ba phân tử chìa khoá bay tới
+  layers:
+  - locks
+  - mols
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mols
+    recipe: bob
+    amp: 24
+    ax: 16
+    period_s: 1.0
+  - layer: locks
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.2
+- id: A-KHOA-VUA
+  file: assets/A-KHOA-VUA.svg
+  kind: scene
+  description: Nền tối; ổ khoá xanh lá to sáng lên, chìa khoá anđehit đang tra vào; hai ổ nhỏ khác màu ở dưới
+  layers:
+  - lock
+  - key
+  - small
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: key
+    recipe: bob
+    amp: 20
+    ax: 24
+    period_s: 0.9
+  - layer: lock
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.8
+  - layer: small
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-ADN
+  file: assets/A-ADN.svg
+  kind: scene
+  description: Nền tối; chuỗi ADN xoắn có một bậc màu cam khác, cạnh ổ khoá xanh và bánh xà phòng
+  layers:
+  - dna
+  - lock
+  - soap
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dna
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: lock
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: soap
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+- id: A-THANH-MUI
+  file: assets/A-THANH-MUI.svg
+  kind: scene
+  description: 'Nền tối; hai cặp thanh: người thích có thanh xanh (mùi thơm) cao hơn thanh xà phòng; người ghét chỉ còn thanh xà phòng; mặt cười và mặt nhăn'
+  layers:
+  - bars
+  - faces
+  - soapdots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
+  - layer: faces
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: soapdots
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.0
+- id: A-LA-HOI
+  file: assets/A-LA-HOI.svg
+  kind: scene
+  description: Bếp; một lá rau mùi rất to, dấu hỏi cam
+  layers:
+  - leaf
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+  - layer: leaf
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 1.6
+- id: A-DIA
+  file: assets/A-DIA.svg
+  kind: scene
+  description: Nền tối; đĩa thí nghiệm có vi khuẩn hình que đỏ, giọt tinh dầu xanh nhỏ xuống, vùng sạch tròn ở giữa
+  layers:
+  - bacteria
+  - clear
+  - drop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drop
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.8
+  - layer: clear
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+  - layer: bacteria
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.7
+- id: A-CAN
+  file: assets/A-CAN.svg
+  kind: scene
+  description: 'Nền tối; cân đĩa: hai lọ chất từ rau mùi bên trái hạ thấp, một lọ kháng sinh xanh lam bên phải nâng lên'
+  layers:
+  - scale
+  - left
+  - right
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: left
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+  - layer: right
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+  - layer: scale
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.0
+- id: A-REP
+  file: assets/A-REP.svg
+  kind: scene
+  description: Bếp; lá rau mùi và con rệp nâu (thân dẹt bầu dục có vằn, sáu chân, hai râu), cùng phân tử bay ra
+  layers:
+  - leaf
+  - bug
+  - mol
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bug
+    recipe: bob
+    amp: 6
+    ax: 14
+    period_s: 0.8
+  - layer: mol
+    recipe: bob
+    amp: 18
+    ax: 8
+    period_s: 1.0
+  - layer: leaf
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-NAM-NGUOI
+  file: assets/A-NAM-NGUOI.svg
+  kind: scene
+  description: Bếp; năm hình người xám, người giữa màu cam cầm lá rau mùi, dấu chéo đỏ trên đầu
+  layers:
+  - people
+  - odd
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: odd
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.7
+  - layer: people
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-GEN
+  file: assets/A-GEN.svg
+  kind: scene
+  description: Bếp; thanh cam nhỏ có ADN bên dưới (gen), thanh xanh cao có bát phở bên dưới (bữa ăn quen)
+  layers:
+  - bars
+  - dna
+  - bowl
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: bowl
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+  - layer: dna
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.2
+- id: A-GIA
+  file: assets/A-GIA.svg
+  kind: scene
+  description: Bếp; cối đá xám có lá rau mùi và chày gỗ; thớt có rau băm nhỏ và con dao
+  layers:
+  - mortar
+  - pestle_in
+  - knife
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mortar
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.5
+  - layer: knife
+    recipe: bob
+    amp: 18
+    ax: 8
+    period_s: 0.45
+- id: A-PHAN-GIAI
+  file: assets/A-PHAN-GIAI.svg
+  kind: scene
+  description: Nền tối; phân tử anđehit mờ dần, vỡ thành hạt nhỏ; thanh mùi xà phòng ngắn lại, mũi tên
+  layers:
+  - mol
+  - bits
+  - bars
+  - leafbits
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bits
+    recipe: bob
+    amp: 20
+    ax: 16
+    period_s: 0.8
+  - layer: mol
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.9
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+  - layer: leafbits
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 1.0
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: bó rau mùi trên bàn bếp đung đưa'
+  layers:
+  - bunch
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bunch
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.6
+- id: A-TEASER
+  file: assets/A-TEASER.svg
+  kind: scene
+  description: 'Teaser: bàn chải có kem đánh răng cạnh cốc nước cam, dấu hỏi cam'
+  layers:
+  - brush
+  - glass
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+  - layer: glass
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: brush
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao người khác thấy thơm?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — lá có mùi xà phòng
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — khảo sát người Đông Á
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
