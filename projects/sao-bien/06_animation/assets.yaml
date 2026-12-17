@@ -1,0 +1,558 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: Vũng đá ven biển; sao biển cam đỏ thật (cánh thon, ba hàng gai) nhìn chếch, nằm ôm trên con vẹm xanh đen trên tảng đá, chân ống bám vỏ, túi dạ dày màu kem phồng ra dưới thân thả xuống khe
+    vỏ
+  layers:
+  - bubbles
+  - shell
+  - feet
+  - star
+  - stomach
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stomach
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: star
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+  - layer: feet
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 0.6
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-MIENG
+  file: assets/A-MIENG.svg
+  kind: scene
+  description: 'Mặt dưới sao biển: miệng tròn nhỏ ở giữa không răng, năm rãnh có hai hàng chân ống, vòng đứt trắng khoanh quanh miệng'
+  layers:
+  - star
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: star
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-HOI-VEM
+  file: assets/A-HOI-VEM.svg
+  kind: scene
+  description: Con vẹm xanh đen khép chặt vỏ, ổ khoá xám bên dưới, dấu hỏi cam
+  layers:
+  - shell
+  - lock
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.9
+  - layer: lock
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+  - layer: shell
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-KEO-CO
+  file: assets/A-KEO-CO.svg
+  kind: scene
+  description: 'Sao biển và con vẹm hai đầu một sợi dây thừng nâu, cờ đỏ giữa dây: trận kéo co'
+  layers:
+  - rope
+  - star
+  - shell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rope
+    recipe: bob
+    amp: 10
+    ax: 14
+    period_s: 0.7
+  - layer: star
+    recipe: bob
+    amp: 8
+    ax: 10
+    period_s: 0.7
+  - layer: shell
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.9
+- id: A-BAM
+  file: assets/A-BAM.svg
+  kind: scene
+  description: 'Nhìn chếch: sao biển nằm trùm lên vẹm trên đá, hai hàng chân ống trong suốt đầu tròn dính vào hai mảnh vỏ'
+  layers:
+  - shell
+  - feet
+  - star
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: feet
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.6
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+- id: A-GONG
+  file: assets/A-GONG.svg
+  kind: scene
+  description: Như A-BAM; chân ống kéo theo nhịp, cơ khép vỏ đỏ bên trong vẹm nhấp nháy căng
+  layers:
+  - shell
+  - muscle
+  - feet
+  - star
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: feet
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.5
+  - layer: muscle
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.4
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.0
+- id: A-KHE
+  file: assets/A-KHE.svg
+  kind: scene
+  description: Như A-BAM; mảnh vỏ trên hé lên, vạch sáng trắng ở khe, thịt vẹm cam lộ ra
+  layers:
+  - shell
+  - muscle
+  - feet
+  - star
+  - glow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.7
+  - layer: feet
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+  - layer: star
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-LON-TAT
+  file: assets/A-LON-TAT.svg
+  kind: scene
+  description: 'Trái: chiếc tất xanh xám đang lộn trái; phải: mặt dưới sao biển với túi dạ dày màu kem lộn ra từ miệng'
+  layers:
+  - sock
+  - star
+  - stomach
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sock
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+  - layer: stomach
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.0
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-TRONG-VO
+  file: assets/A-TRONG-VO.svg
+  kind: scene
+  description: 'Góc máy trong vỏ vẹm: hai mảnh vỏ tối trên dưới, khe sáng giữa, màng dạ dày kem tràn qua khe phủ xuống thịt vẹm cam'
+  layers:
+  - meat
+  - film
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: film
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.2
+  - layer: meat
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+- id: A-TIEU
+  file: assets/A-TIEU.svg
+  kind: scene
+  description: 'Phóng to trong vỏ: màng dạ dày bao lấy thịt vẹm, giọt dịch vàng nhỏ xuống'
+  layers:
+  - meat
+  - film
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: drops
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.8
+  - layer: film
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+  - layer: meat
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+- id: A-SUP
+  file: assets/A-SUP.svg
+  kind: scene
+  description: Thịt vẹm co nhỏ, vũng nước sệt màu kem, chuỗi chấm chảy về màng dạ dày
+  layers:
+  - soup
+  - meat
+  - film
+  - flow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flow
+    recipe: bob
+    amp: 24
+    ax: 0
+    period_s: 0.7
+  - layer: meat
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 0.9
+  - layer: film
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-THU-VE
+  file: assets/A-THU-VE.svg
+  kind: scene
+  description: 'Nhìn chếch: vỏ vẹm rỗng hé mở, dạ dày thu dần về giữa thân sao biển, chuỗi chấm chạy lên miệng'
+  layers:
+  - shell
+  - feet
+  - star
+  - stomach
+  - flow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flow
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.6
+  - layer: stomach
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.2
+  - layer: feet
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.0
+- id: A-DA-DAY-2
+  file: assets/A-DA-DAY-2.svg
+  kind: scene
+  description: 'Sao biển nhìn từ trên: dạ dày thứ hai ở giữa, năm nhánh tuyến tiêu hoá xanh lá chạy dọc năm cánh'
+  layers:
+  - star
+  - glands
+  - stom2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glands
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.7
+  - layer: stom2
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-MUOI-CON
+  file: assets/A-MUOI-CON.svg
+  kind: scene
+  description: Mười vỏ vẹm rỗng hé mở xếp hai cột, sao biển nhỏ ở góc dưới
+  layers:
+  - shells
+  - star
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shells
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.6
+  - layer: star
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.0
+- id: A-KHONG-NAO
+  file: assets/A-KHONG-NAO.svg
+  kind: scene
+  description: Sao biển nhìn từ trên với vòng thần kinh trắng quanh miệng và năm dây dọc cánh; hình bộ não bị gạch chéo đỏ
+  layers:
+  - star
+  - nerve
+  - brain
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nerve
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+  - layer: brain
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 1.0
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-KHONG-MAU
+  file: assets/A-KHONG-MAU.svg
+  kind: scene
+  description: Sao biển với vòng ống và năm ống xanh nước biển dọc cánh, chấm trắng chạy trong ống
+  layers:
+  - star
+  - canal
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dots
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+  - layer: canal
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+- id: A-THA-NUOC
+  file: assets/A-THA-NUOC.svg
+  kind: scene
+  description: Sao biển được thả nhẹ xuống vũng nước giữa đá, mũi tên trắng chỉ xuống, bọt khí
+  layers:
+  - star
+  - arrow
+  - bub
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: star
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 1.4
+  - layer: arrow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+  - layer: bub
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.6
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: vũng đá, sao biển nhỏ, bong bóng'
+  layers:
+  - star
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+  - layer: star
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-ECH
+  file: assets/A-ECH.svg
+  kind: scene
+  description: 'Teaser: con ếch xanh phủ sương trắng trong khối băng mờ, nền tuyết, dấu hỏi trắng'
+  layers:
+  - frog
+  - ice
+  - frost
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: frost
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+  - layer: q
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+  - layer: ice
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — làm sao ăn được vẹm?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — tiêu hoá bên ngoài
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — sao biển không có não
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

@@ -7,17 +7,20 @@ import sys
 sys.dont_write_bytecode = True
 
 W = "#FFFFFF"
-SAND, SAND2, BROWN, BROWN_D = "#F2D49B", "#E3BC78", "#8A5A2B", "#6B4A2E"
+SAND, SAND2, BROWN, BROWN_D = "#F2D49B", "#E3BC78", "#8A5A2B", "#8A5A2B"
 ORG, RED, RED_D, NAVY = "#FF7A2F", "#E0362B", "#A8231B", "#0A2A66"
-GRASS, GRASS2, GRASS3, GRASS4 = "#5AA84C", "#2F7A3A", "#7CC36A", "#3E9B4F"
-BLUE, SEA, SEA2, SKY = "#3FA7E0", "#1F7FC4", "#145A9E", "#4A98D6"
+GRASS, GRASS2, GRASS3, GRASS4 = "#5AA84C", "#2F7A3A", "#7CC36A", "#2F7A3A"
+BLUE, SEA, SEA2, SKY = "#3FA7E0", "#1F7FC4", "#145A9E", "#3FA7E0"
 GR1, GR2, GR3, SL1, SL2, SL3 = "#B4B4BC", "#8C8C94", "#5E5E66", "#6F879E", "#8AA6CF", "#5B7DB1"
 V = "0 0 540 960"
 RC = ' stroke-linecap="round" stroke-linejoin="round"'
 
 
 def svg(*parts):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{V}">\n' + "\n".join(parts) + "\n</svg>\n"
+    body = "\n".join(parts)
+    used = set(_re.findall(r'url\(#([^)]+)\)', body))
+    body = _re.sub(r'<(linear|radial)Gradient id="([^"]+)".*?</\1Gradient>', lambda m: m.group(0) if m.group(2) in used else "", body)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{V}">\n' + body + "\n</svg>\n"
 
 
 def g(id_, *parts):
@@ -27,7 +30,7 @@ def g(id_, *parts):
 def defs(p):
     return (f'<defs><linearGradient id="{p}sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{BLUE}"/><stop offset="0.55" stop-color="{SEA}"/><stop offset="1" stop-color="{SEA2}"/></linearGradient>'
             f'<linearGradient id="{p}sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{SAND}"/><stop offset="1" stop-color="{SAND2}"/></linearGradient>'
-            f'<linearGradient id="{p}rock" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="{GR1}"/><stop offset="0.5" stop-color="{GR2}"/><stop offset="1" stop-color="{GR3}"/></linearGradient>'
+            f'<linearGradient id="{p}rock" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="{GR1}"/><stop offset="0.5" stop-color="{GR2}"/><stop offset="1" stop-color="{SL1}"/></linearGradient>'
             f'<radialGradient id="{p}star" cx="0.42" cy="0.38" r="0.65"><stop offset="0" stop-color="{ORG}"/><stop offset="0.7" stop-color="{RED}"/><stop offset="1" stop-color="{RED_D}"/></radialGradient>'
             f'<linearGradient id="{p}shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{SL3}"/><stop offset="0.45" stop-color="{SEA2}"/><stop offset="1" stop-color="{NAVY}"/></linearGradient>'
             f'<radialGradient id="{p}stom" cx="0.45" cy="0.35" r="0.7"><stop offset="0" stop-color="{W}"/><stop offset="0.6" stop-color="{SAND}"/><stop offset="1" stop-color="{SAND2}"/></radialGradient>'
@@ -52,36 +55,50 @@ def bong(n=6, seed=1):
     return "".join(f'<circle cx="{(i * 97 + seed * 53) % 500 + 20}" cy="{(i * 151 + seed * 31) % 600 + 240}" r="{4 + (i + seed) % 5}" fill="{W}" fill-opacity="0.35"/>' for i in range(n))
 
 
-def sao(p, x, y, s=1.0, rot=0, arm=150, under=False):
-    """Sao biển nhìn từ trên: 5 cánh thon có khối, gai nhỏ, đĩa giữa; under=True: mặt dưới có miệng và rãnh chân ống."""
+def sao(p, x, y, s=1.0, rot=0, arm=150, under=False, sy=1.0):
+    """Sao biển thật: 5 cánh thon dần, mép cánh tối hơn, sống cánh sáng; 3 hàng gai sần dọc mỗi cánh,
+    đĩa giữa có tấm lọc nước (madreporite); under=True: mặt dưới với miệng và rãnh hai hàng chân ống. sy<1: nhìn chếch."""
     o = ""
     for k in range(5):
         a = math.radians(-90 + k * 72)
         ca, sa = math.cos(a), math.sin(a)
         px, py = -sa, ca
         tip = (arm * ca, arm * sa)
-        b1 = (34 * px, 34 * py)
-        b2 = (-34 * px, -34 * py)
-        m1 = (arm * 0.55 * ca + 20 * px, arm * 0.55 * sa + 20 * py)
-        m2 = (arm * 0.55 * ca - 20 * px, arm * 0.55 * sa - 20 * py)
-        o += (f'<path d="M{b1[0]:.0f} {b1[1]:.0f} Q{m1[0]:.0f} {m1[1]:.0f} {tip[0]:.0f} {tip[1]:.0f} Q{m2[0]:.0f} {m2[1]:.0f} {b2[0]:.0f} {b2[1]:.0f}Z" fill="url(#{p}star)"/>')
+        w0 = 38
+        pts = []
+        for t in (0.0, 0.3, 0.6, 0.85):
+            w = w0 * (1 - t) ** 0.8 + 4
+            pts.append((arm * t * ca, arm * t * sa, w))
+        L = " ".join(f"{cx_ + w * px:.0f},{cy_ + w * py:.0f}" for cx_, cy_, w in pts)
+        R = " ".join(f"{cx_ - w * px:.0f},{cy_ - w * py:.0f}" for cx_, cy_, w in reversed(pts))
+        o += f'<path d="M{L.split()[0]} C{L.split()[1]} {L.split()[2]} {L.split()[3]} Q{tip[0] + 6 * ca:.0f},{tip[1] + 6 * sa:.0f} {R.split()[0]} C{R.split()[1]} {R.split()[2]} {R.split()[3]}Z" fill="{RED_D}"/>'
+        L2 = [(cx_ + (w - 7) * px, cy_ + (w - 7) * py) for cx_, cy_, w in pts]
+        R2 = [(cx_ - (w - 7) * px, cy_ - (w - 7) * py) for cx_, cy_, w in reversed(pts)]
+        o += (f'<path d="M{L2[0][0]:.0f} {L2[0][1]:.0f} C{L2[1][0]:.0f} {L2[1][1]:.0f} {L2[2][0]:.0f} {L2[2][1]:.0f} {L2[3][0]:.0f} {L2[3][1]:.0f} '
+              f'Q{tip[0]:.0f} {tip[1]:.0f} {R2[0][0]:.0f} {R2[0][1]:.0f} C{R2[1][0]:.0f} {R2[1][1]:.0f} {R2[2][0]:.0f} {R2[2][1]:.0f} {R2[3][0]:.0f} {R2[3][1]:.0f}Z" fill="url(#{p}star)"/>')
         if under:
-            o += f'<path d="M{18 * ca:.0f} {18 * sa:.0f} L{arm * 0.92 * ca:.0f} {arm * 0.92 * sa:.0f}" stroke="{SAND2}" stroke-width="10"{RC}/>'
-            for j in range(3, 12):
-                d = arm * j / 13
+            o += f'<path d="M{16 * ca:.0f} {16 * sa:.0f} L{arm * 0.93 * ca:.0f} {arm * 0.93 * sa:.0f}" stroke="{SAND2}" stroke-width="11"{RC}/>'
+            for j in range(2, 14):
+                d = arm * j / 14.5
                 for side in (-1, 1):
-                    o += f'<circle cx="{d * ca + side * 7 * px:.1f}" cy="{d * sa + side * 7 * py:.1f}" r="{4.5 - j * 0.22:.1f}" fill="{SAND}"/>'
+                    o += f'<circle cx="{d * ca + side * 8 * px:.1f}" cy="{d * sa + side * 8 * py:.1f}" r="{4.8 - j * 0.22:.1f}" fill="{SAND}" stroke="{RED_D}" stroke-width="0.8"/>'
         else:
-            o += "".join(f'<circle cx="{arm * f * ca + (6 if i % 2 else -6) * px:.1f}" cy="{arm * f * sa + (6 if i % 2 else -6) * py:.1f}" r="{5 - f * 3:.1f}" fill="{SAND}" fill-opacity="0.9"/>'
-                         for i, f in enumerate((0.25, 0.38, 0.5, 0.62, 0.74, 0.85)))
-            o += f'<path d="M{arm * 0.2 * ca + 10 * px:.0f} {arm * 0.2 * sa + 10 * py:.0f} L{arm * 0.75 * ca + 4 * px:.0f} {arm * 0.75 * sa + 4 * py:.0f}" stroke="{W}" stroke-opacity="0.35" stroke-width="6"{RC}/>'
-    o += f'<circle cx="0" cy="0" r="42" fill="url(#{p}star)"/>'
+            o += f'<path d="M{arm * 0.08 * ca:.0f} {arm * 0.08 * sa:.0f} L{arm * 0.86 * ca:.0f} {arm * 0.86 * sa:.0f}" stroke="{ORG}" stroke-opacity="0.8" stroke-width="10"{RC}/>'
+            for row in (-1, 0, 1):
+                for j in range(1, 9):
+                    t = j / 9.5
+                    w = (w0 * (1 - t) ** 0.8) * 0.55 * row
+                    r = 4.6 - t * 3
+                    o += f'<circle cx="{arm * t * ca + w * px:.1f}" cy="{arm * t * sa + w * py:.1f}" r="{r:.1f}" fill="{SAND}"/><circle cx="{arm * t * ca + w * px + 1:.1f}" cy="{arm * t * sa + w * py + 1.2:.1f}" r="{r * 0.45:.1f}" fill="{RED_D}" fill-opacity="0.35"/>'
+            o += f'<circle cx="{arm * 0.97 * ca:.0f}" cy="{arm * 0.97 * sa:.0f}" r="3.5" fill="{RED_D}"/>'
+    o += f'<circle cx="0" cy="0" r="44" fill="url(#{p}star)"/>'
     if under:
-        o += f'<circle cx="0" cy="0" r="13" fill="{RED_D}"/><circle cx="0" cy="0" r="7" fill="{NAVY}"/>'
+        o += f'<circle cx="0" cy="0" r="15" fill="{RED_D}"/><circle cx="0" cy="0" r="8" fill="{NAVY}"/>'
     else:
-        o += f'<circle cx="12" cy="-14" r="7" fill="{SAND}"/>'
-    shadow = f'<ellipse cx="6" cy="{arm * 0.95:.0f}" rx="{arm * 0.9:.0f}" ry="{arm * 0.12:.0f}" fill="{NAVY}" fill-opacity="0.25"/>' if not under else ""
-    return f'<g transform="translate({x} {y}) rotate({rot}) scale({s})">{shadow}{o}</g>'
+        o += "".join(f'<circle cx="{22 * math.cos(math.radians(-90 + k * 72)):.0f}" cy="{22 * math.sin(math.radians(-90 + k * 72)):.0f}" r="4.5" fill="{SAND}"/>' for k in range(5))
+        o += f'<circle cx="0" cy="0" r="5" fill="{SAND}"/><circle cx="14" cy="-16" r="8" fill="{SAND2}" stroke="{RED_D}" stroke-width="1.5"/>'
+    shadow = f'<ellipse cx="6" cy="{arm * 0.95 * sy:.0f}" rx="{arm * 0.9:.0f}" ry="{arm * 0.12:.0f}" fill="{NAVY}" fill-opacity="0.25"/>' if not under and sy == 1.0 else ""
+    return f'<g transform="translate({x} {y})">{shadow}<g transform="scale({s} {s * sy}) rotate({rot})">{o}</g></g>'
 
 
 def vem(p, x, y, s=1.0, gap=0, rot=0):
@@ -125,7 +142,7 @@ def c_hoi(p="hc"):
     return svg(defs(p), bien(p), g("shell", shell), g("lock", lock), g("q", hoi(380, 360, 1.2)))
 
 
-def rope(x1, x2, y, sag=10):
+def rope(x1, x2, y, sag=10, BROWN_D=SAND2, BROWN=SAND2):
     return (f'<path d="M{x1} {y} Q{(x1 + x2) / 2} {y + sag} {x2} {y}" stroke="{BROWN}" stroke-width="14" fill="none"{RC}/>'
             + "".join(f'<path d="M{x1 + (x2 - x1) * k / 12:.0f} {y - 5} l10 10" stroke="{BROWN_D}" stroke-width="4"{RC}/>' for k in range(1, 12)))
 
@@ -134,7 +151,7 @@ def c_keoco(p="kc"):
     shell = vem(p, 290, 520, 0.7, 0)
     star = sao(p, 120, 520, 0.6, 10, 150)
     r = rope(185, 292, 515, 10)
-    flag = f'<path d="M238 520 L238 590" stroke="{RED}" stroke-width="8"/><path d="M238 524 L270 540 L238 556Z" fill="{RED}"/>'
+    flag = f'<path d="M238 520 L238 590" stroke="{RED_D}" stroke-width="8"/><path d="M238 524 L270 540 L238 556Z" fill="{RED_D}"/>'
     return svg(defs(p), bien(p), g("rope", r, flag), g("star", star), g("shell", shell))
 
 
@@ -148,10 +165,10 @@ def nghieng(p, gap=0, feet_on=True, stom=0.0, meat_k=1.0, flow=False, empty=Fals
           + f'<path d="M{cx - 110} {cy - 50} C{cx - 40} {cy - 72} {cx + 40} {cy - 72} {cx + 100} {cy - 52}" stroke="{W}" stroke-opacity="0.3" stroke-width="7" fill="none"{RC}/></g>')
     mk = max(0.0, meat_k)
     meat = "" if empty or mk == 0 or gap <= 1 else f'<ellipse cx="{cx - 10}" cy="{cy - 6}" rx="{120 * mk:.0f}" ry="{8 + gap * 1.5 * mk:.0f}" fill="url(#{p}meat)"/>'
-    muscle = "" if empty else f'<rect x="{cx + 95}" y="{cy - 30 - gap * 3:.0f}" width="24" height="{62 + gap * 3:.0f}" rx="10" fill="{RED}"/>'
+    muscle = "" if empty else f'<rect x="{cx + 80}" y="{cy - 22 - gap * 3:.0f}" width="20" height="{40 + gap * 3:.0f}" rx="10" fill="{RED}"/>'
     shell = low + meat
     # sao biển: đĩa giữa + hai cánh trái phải ôm xuống + cánh sau mờ
-    D = cy - 230
+    D = cy - 125
     def arm(sign, back=False):
         x0 = cx + sign * 40
         tipx, tipy = cx + sign * 188, cy + 40
@@ -163,15 +180,15 @@ def nghieng(p, gap=0, feet_on=True, stom=0.0, meat_k=1.0, flow=False, empty=Fals
     disc = f'<ellipse cx="{cx}" cy="{D}" rx="92" ry="64" fill="url(#{p}star)"/>'
     spines = "".join(f'<circle cx="{cx + dx}" cy="{D + dy}" r="6" fill="{SAND}"/>' for dx, dy in ((-50, -20), (-15, -38), (25, -30), (55, -8), (0, 0), (-35, 14), (40, 18)))
     spines += "".join(f'<circle cx="{cx + sgn * (110 + k * 22)}" cy="{D - 10 + k * 40}" r="{6 - k * 0.6:.1f}" fill="{SAND}"/>' for sgn in (-1, 1) for k in range(5))
-    body = arm(-1) + arm(1) + disc + spines
+    body = sao(p, cx, D, 1.3, 0, 165, sy=0.5)
     feet = ""
     if feet_on:
         for sgn in (-1, 1):
             for k in range(5):
                 t = 0.25 + k * 0.15
-                fx = cx + sgn * (70 + 115 * t)
-                fy0 = D + 40 + 190 * t
-                tx = cx + sgn * (60 + 95 * t)
+                fx = cx + sgn * (40 + 95 * t)
+                fy0 = D + 20 + 25 * t
+                tx = cx + sgn * (45 + 90 * t)
                 ty = cy - 70 + 40 * t + (0 if sgn < 0 else gap * 2)
                 feet += f'<path d="M{fx:.0f} {fy0:.0f} L{tx:.0f} {ty:.0f}" stroke="{SAND}" stroke-opacity="0.85" stroke-width="8"{RC}/><circle cx="{tx:.0f}" cy="{ty:.0f}" r="8" fill="{SAND2}"/>'
     st = ""
