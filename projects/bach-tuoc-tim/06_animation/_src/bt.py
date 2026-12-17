@@ -53,9 +53,18 @@ def bach_tuoc(p, x, y, s=1.0, pose="float", squeeze=False, blink=False, rot=None
               f'<ellipse cx="{-rx * 0.35:.0f}" cy="{-ry * 1.45:.0f}" rx="{rx * 0.32:.0f}" ry="{ry * 0.22:.0f}" fill="{W}" fill-opacity="0.35"/>'
               + "".join(f'<circle cx="{c[0] * rx:.0f}" cy="{-ry - 5 + c[1] * ry:.0f}" r="{c[2]}" fill="{RED_D}" fill-opacity="0.45"/>' for c in ((0.4, -0.3, 6), (-0.2, 0.1, 5), (0.15, 0.5, 7), (0.55, 0.2, 4))))
     head = f'<ellipse cx="0" cy="8" rx="{rx * 0.85:.0f}" ry="30" fill="url(#{p}arm)"/>'
-    eye = (f'<ellipse cx="34" cy="0" rx="17" ry="{3 if blink else 15}" fill="{W}"/>'
-           + ("" if blink else f'<rect x="24" y="-4" width="20" height="8" rx="4" fill="{NAVY}"/>')
-           + f'<path d="M18 -14 C28 -22 42 -22 50 -12" stroke="{RED_D}" stroke-width="5" fill="none"{RC}/>')
+    def _mat(cx, far=False):
+        op = ' fill-opacity="0.75"' if far else ""
+        o = f'<ellipse cx="{cx}" cy="-4" rx="22" ry="20" fill="url(#{p}man)"{op}/>'  # u mắt nổi trên đầu
+        o += f'<ellipse cx="{cx}" cy="0" rx="14" ry="{3 if blink else 12}" fill="{W}"{op}/>'
+        if not blink:
+            o += f'<rect x="{cx - 9}" y="-3" width="18" height="7" rx="3.5" fill="{NAVY}"{op}/>'
+        o += f'<path d="M{cx - 16} -14 C{cx - 8} -22 {cx + 8} -22 {cx + 16} -14" stroke="{RED_D}" stroke-width="5" fill="none"{RC}/>'
+        return o
+    if pose == "swim":
+        eye = _mat(-30, far=True) + _mat(34)  # nhìn nghiêng: mắt xa hé sau đầu
+    else:
+        eye = _mat(-38) + _mat(38)  # nhìn chính diện: đủ hai mắt
     siphon = f'<path d="M-{rx * 0.8:.0f} 10 C-{rx + 14:.0f} 10 -{rx + 22:.0f} 24 -{rx + 16:.0f} 36" stroke="{RED_D}" stroke-width="16" fill="none"{RC}/>'
     hv = ""
     if heart:
