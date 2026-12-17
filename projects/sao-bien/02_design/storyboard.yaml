@@ -1,0 +1,1144 @@
+meta:
+  title: Sao biển nôn dạ dày ra ngoài để ăn
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Sao biển cam đỏ năm cánh thon có gai nhỏ, nhìn từ trên hoặc nhìn nghiêng khom lưng ôm con vẹm; vẹm vỏ xanh đen có vân, thịt cam, cơ khép vỏ đỏ; dạ dày là màng mỏng màu kem gấp nếp. Cách dẫn hình tập này là góc máy đặt bên trong vỏ vẹm nhìn ra khe, khác mặt cắt túi và kính lúp các tập trước. Một mạch hình liền trên vũng đá ven biển, kéo co, khe hé, lộn dạ dày như lộn tất, tiêu hoá trong vỏ, thu dạ dày về, dạ dày thứ hai, mười con mỗi ngày, không não, nước biển thay máu, thả lại vào nước. Khung đầu đang chuyển động và chữ đọc được khi tắt tiếng. Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #17'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-MO
+  kind: scene
+  description: Vũng đá ven biển; sao biển cam đỏ nhìn nghiêng khom lưng ôm con vẹm xanh đen trên tảng đá, chân ống bám vỏ, túi dạ dày màu kem phồng ra dưới thân thả xuống khe vỏ
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-MIENG
+  kind: scene
+  description: 'Mặt dưới sao biển: miệng tròn nhỏ ở giữa không răng, năm rãnh có hai hàng chân ống, vòng đứt trắng khoanh quanh miệng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-HOI-VEM
+  kind: scene
+  description: Con vẹm xanh đen khép chặt vỏ, ổ khoá xám bên dưới, dấu hỏi cam
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KEO-CO
+  kind: scene
+  description: 'Sao biển và con vẹm hai đầu một sợi dây thừng nâu, cờ đỏ giữa dây: trận kéo co'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BAM
+  kind: scene
+  description: 'Nhìn nghiêng: sao biển trùm lên vẹm trên đá, hai hàng chân ống trong suốt đầu tròn dính vào hai mảnh vỏ'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-GONG
+  kind: scene
+  description: Như A-BAM; chân ống kéo theo nhịp, cơ khép vỏ đỏ bên trong vẹm nhấp nháy căng
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHE
+  kind: scene
+  description: Như A-BAM; mảnh vỏ trên hé lên, vạch sáng trắng ở khe, thịt vẹm cam lộ ra
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LON-TAT
+  kind: scene
+  description: 'Trái: chiếc tất xanh xám đang lộn trái; phải: mặt dưới sao biển với túi dạ dày màu kem lộn ra từ miệng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#6F879E'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-TRONG-VO
+  kind: scene
+  description: 'Góc máy trong vỏ vẹm: hai mảnh vỏ tối trên dưới, khe sáng giữa, màng dạ dày kem tràn qua khe phủ xuống thịt vẹm cam'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-TIEU
+  kind: scene
+  description: 'Phóng to trong vỏ: màng dạ dày bao lấy thịt vẹm, giọt dịch vàng nhỏ xuống'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-SUP
+  kind: scene
+  description: Thịt vẹm co nhỏ, vũng nước sệt màu kem, chuỗi chấm chảy về màng dạ dày
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-THU-VE
+  kind: scene
+  description: 'Nhìn nghiêng: vỏ vẹm rỗng hé mở, dạ dày thu dần về giữa thân sao biển, chuỗi chấm chạy lên miệng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DA-DAY-2
+  kind: scene
+  description: 'Sao biển nhìn từ trên: dạ dày thứ hai ở giữa, năm nhánh tuyến tiêu hoá xanh lá chạy dọc năm cánh'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-MUOI-CON
+  kind: scene
+  description: Mười vỏ vẹm rỗng hé mở xếp hai cột, sao biển nhỏ ở góc dưới
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHONG-NAO
+  kind: scene
+  description: Sao biển nhìn từ trên với vòng thần kinh trắng quanh miệng và năm dây dọc cánh; hình bộ não bị gạch chéo đỏ
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHONG-MAU
+  kind: scene
+  description: Sao biển với vòng ống và năm ống xanh nước biển dọc cánh, chấm trắng chạy trong ống
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#4A98D6'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-THA-NUOC
+  kind: scene
+  description: Sao biển được thả nhẹ xuống vũng nước giữa đá, mũi tên trắng chỉ xuống, bọt khí
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NGAT
+  kind: scene
+  description: 'Ngắt nghỉ: vũng đá, sao biển nhỏ, bong bóng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-ECH
+  kind: scene
+  description: 'Teaser: con ếch xanh phủ sương trắng trong khối băng mờ, nền tuyết, dấu hỏi trắng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5B7DB1'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — làm sao ăn được vẹm?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — tiêu hoá bên ngoài
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — sao biển không có não
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Đảo ngược ngay khung 0, đọc được khi tắt tiếng: sao biển ăn bằng dạ dày lộn ra ngoài'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ăn bằng dạ dày
+
+      lộn ra ngoài'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Động vật kỳ lạ #17'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (dạ dày phập phồng, máy quay phóng); chữ 80 px nói trọn ý khi tắt tiếng; nhãn loạt.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bằng chứng: không răng, không hàm, miệng nhỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MIENG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'không răng,
+
+      không hàm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi mâu thuẫn: vỏ khép chặt thì ăn bằng cách nào; Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HOI-VEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'vỏ khép chặt
+
+      ăn bằng cách nào?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: 'Lời hứa: một trận kéo co'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KEO-CO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'một trận
+
+      kéo co'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Chân ống như giác hút bám hai mảnh vỏ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-BAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hàng trăm
+
+      chân ống'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Chân ống thay phiên kéo, cơ vẹm gồng không nghỉ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cơ vẹm
+
+      gồng không nghỉ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Cơ mỏi, vỏ hé một khe nhỏ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hé một khe
+
+      là đủ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Lộn dạ dày ra như lộn chiếc tất
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LON-TAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'lộn dạ dày
+
+      như lộn tất'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Góc máy trong vỏ vẹm: dạ dày lách qua khe phủ thịt vẹm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-TRONG-VO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'lách qua
+
+      khe hẹp'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu móc giữa video: tiêu hoá ngay bên ngoài cơ thể; Khỉ ngạc nhiên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TIEU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tiêu hoá
+
+      bên ngoài'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 20
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: bubble
+    target: e0
+    event: enter
+  - name: pop
+    target: e7
+    event: enter
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Thịt vẹm tan thành nước sệt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SUP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tan thành
+
+      nước sệt'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Hút nước sệt vào, thu dạ dày về
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-THU-VE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'hút vào,
+
+      thu dạ dày về'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Dạ dày thứ hai và tuyến dọc năm cánh tiêu hoá nốt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DA-DAY-2
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'dạ dày thứ hai
+
+      trong thân'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: Một con ăn tới mười con sò, vẹm mỗi ngày
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MUOI-CON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tới 10 con
+
+      mỗi ngày'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chi tiết đáng chia sẻ: không có não; Khỉ vui'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KHONG-NAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: không có não
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Nước biển chạy trong thân thay cho máu
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHONG-MAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nước biển
+
+      thay máu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo kèm lý do: đừng nhấc khỏi nước lâu, nó thở bằng da và chân ống'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-THA-NUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đừng nhấc
+
+      khỏi nước lâu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Nối tập sau: ếch đông cứng rồi sống lại'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-ECH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ếch đông cứng
+
+      rồi sống lại?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter
