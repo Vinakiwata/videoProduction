@@ -5,7 +5,7 @@ palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B
 fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
 scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
 text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
-style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Sao biển cam đỏ năm cánh thon có gai nhỏ, nhìn từ trên hoặc nhìn chếch nằm ôm con vẹm, vẽ giống sao biển thật, cánh thon có mép sẫm, ba hàng gai sần, tấm lọc nước trên đĩa giữa; vẹm vỏ xanh đen có vân, thịt cam, cơ khép vỏ đỏ; dạ dày là màng mỏng màu kem gấp nếp. Cách dẫn hình tập này là góc máy đặt bên trong vỏ vẹm nhìn ra khe, khác mặt cắt túi và kính lúp các tập trước. Một mạch hình liền trên vũng đá ven biển, kéo co, khe hé, lộn dạ dày như lộn tất, tiêu hoá trong vỏ, thu dạ dày về, dạ dày thứ hai, mười con mỗi ngày, không não, nước biển thay máu, thả lại vào nước. Khung đầu đang chuyển động và chữ đọc được khi tắt tiếng. Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #17'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Sao biển cam đỏ năm cánh thon có gai nhỏ, nhìn từ trên hoặc nhìn chếch nằm ôm con vẹm, vẽ giống sao biển thật, cánh thon có mép sẫm, ba hàng gai sần, tấm lọc nước trên đĩa giữa; vẹm vỏ xanh đen có vân, thịt cam, cơ khép vỏ đỏ; dạ dày là màng mỏng màu kem gấp nếp. Cách dẫn hình tập này là góc máy đặt bên trong vỏ vẹm nhìn ra khe, khác mặt cắt túi và kính lúp các tập trước. Một mạch hình liền trên vũng đá ven biển, kéo co, khe hé, lộn dạ dày như lộn tất, tiêu hoá trong vỏ, thu dạ dày về, dạ dày thứ hai, mười con mỗi ngày, không não, nước biển thay máu, thả lại vào nước, tập sau chim lia. Khung đầu đang chuyển động và chữ đọc được khi tắt tiếng. Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Động vật kỳ lạ #17'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
 # Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
 assets:
 - id: A-MO
@@ -313,16 +313,21 @@ assets:
   - '#F2D49B'
   - '#FF7A2F'
   - '#FFFFFF'
-- id: A-ECH
+- id: A-CHIM-LIA
   kind: scene
-  description: 'Teaser: con ếch xanh phủ sương trắng trong khối băng mờ, nền tuyết, dấu hỏi trắng'
+  description: 'Teaser: chim lia nâu đậu trên cành, đuôi dài hai lông cong hình đàn lia, sóng âm trắng từ mỏ, cái cưa máy nhỏ, dấu hỏi trắng'
   colors:
   - '#0A2A66'
-  - '#2F7A3A'
-  - '#5AA84C'
-  - '#5B7DB1'
-  - '#7CC36A'
-  - '#8AA6CF'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
   - '#FFFFFF'
 - id: A-NUT-THEO-DOI
   kind: ui
@@ -1000,7 +1005,7 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Nối tập sau: ếch đông cứng rồi sống lại'
+  purpose: 'Nối tập sau: chim bắt chước tiếng máy cưa'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -1008,16 +1013,16 @@ shots:
   transition_in: crossfade
   elements:
   - id: e0
-    asset: A-ECH
+    asset: A-CHIM-LIA
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'ếch đông cứng
+    text: 'chim bắt chước
 
-      rồi sống lại?'
+      tiếng máy cưa?'
     style: label
     font_px: 72
     color: '#FFC907'
