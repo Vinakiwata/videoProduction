@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'assets_preview.png có đủ 26 hình đúng mã storyboard: 21 cảnh A-PHUT…A-CA-NGUA, nút THEO DÕI, 3 biểu cảm Khỉ và logo; animation lint SẠCH.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Xem từng ô ở hai nền: không vỡ nét. Bạch tuộc đủ hai mắt khi nhìn chính diện (lơ lửng, bò), khi bơi nhìn nghiêng thì mắt xa mờ sau đầu (sửa theo góp ý chủ dự án). Tia nước luôn phụt phía sau tay, kính lúp đặt trên thân, vòi nước tắt khi bị đạp. Các lỗi đè chữ đã sửa ở bước thiết kế.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: Chuyển động lớp bob/pulse/twinkle là dao động sin chu kỳ 0,45–2 s, không tuyến tính; lượt vào/ra theo motion_defaults ease_out/back_out; camera zoom_in ở khung 0, zoom_through vào kính lúp ở S02-01, S04-01, S05-02.
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi cảnh 2–4 lớp động có phân cấp: bong bóng nhấp nháy làm nền; vật chính (bạch tuộc lao, tia nước, máy đo, mức ô xi, mực) chuyển động mang nghĩa.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Đồng bộ với tập bọ Namib và dứa: phẳng có khối, gradient giữa các màu cảnh đã duyệt, nét tròn; Khỉ là PNG gốc của kênh.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: SVG vector viewBox 540×960 cho cảnh; nút có viewBox riêng (svg cục bộ của ve_hinh.py); Khỉ PNG 512 px đặt ≤ 44% chiều cao.
+  fix: ''
