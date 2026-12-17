@@ -1,5 +1,5 @@
 // Tool 08: tua trang trình chiếu tuần tự 0…total−1, chụp từng khung PNG và ghi liên tiếp ra stdout (image2pipe cho ffmpeg).
-// Dùng: node render.mjs <spec.json>   spec: {url, width, height, total, chrome?}
+// Dùng: node render.mjs <spec.json>   spec: {url, width, height, total, start?, chrome?}  (start: khung bắt đầu, mặc định 0)
 // Trang có lỗi JS (vp.errors) → in lỗi ra stderr, thoát mã 3; không ghi thêm khung nào.
 import { readFileSync } from 'node:fs';
 import { openPage } from './cdp.mjs';
@@ -11,7 +11,7 @@ let page, code = 0;
 process.stdout.on('error', e => { console.error('đầu ra bị đóng: ' + e.code); if (page) page.close(); process.exit(4); });
 try {
   page = await openPage({ ...spec, timeoutMs: spec.step_timeout_ms || 60000 });
-  for (let f = 0; f < spec.total; f++) {
+  for (let f = spec.start || 0; f < spec.total; f++) {
     const n = await page.evaluate(`vp.seek(${f}).then(() => vp.errors.length)`);
     if (n || page.consoleMsgs.some(m => m.startsWith('exception'))) {
       const errs = await page.evaluate('vp.errors.slice()');

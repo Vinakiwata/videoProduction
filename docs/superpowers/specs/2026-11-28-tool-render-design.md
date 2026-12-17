@@ -29,3 +29,11 @@ Biến trang trình chiếu đã duyệt (07) thành video chưa có tiếng, đ
 ## Để lại cho người xây
 - Mã nguồn chụp dùng chung với `capture.mjs` khi hợp lý.
 - Ngưỡng PSNR độ sáng 40 dB: video mẫu đạt 47–50 dB. Thấp hơn nghĩa là sai khung, mờ hoặc vỡ khối.
+
+## Render lại một phần (17/12/2026, chủ dự án yêu cầu)
+- Sửa nhỏ (đổi một câu, một hình ở cuối video) không phải chụp lại cả video.
+- Mỗi lần render ghi `08_render/render_snapshot.json`: dấu vân tay phần chung (canvas, font, mã player) và từng khung hình (nội dung khung + byte mọi hình nó dùng).
+- Lần sau, `render build` so dấu vân tay → khung đổi đầu tiên N (lùi thêm độ dài chuyển cảnh + 1 khung). Phần chung đổi → dựng lại toàn bộ.
+- Lấy keyframe K ≤ N của video cũ, chép luồng khung 0…K−1, chỉ chụp lại K…hết rồi ghép (concat, GOP đóng của x264). Mã hoá đặt keyframe mỗi 1 giây (`-g fps`) để luôn có chỗ cắt gần.
+- `manifest.json` ghi `reused_frames`. `--full` buộc dựng lại toàn bộ.
+- Cổng 08 không đổi: RND-A05 đếm khung, RND-A06 so PSNR khung mốc rải khắp video (cả phần giữ lại) với trang 07, RND-A07 build_hash.

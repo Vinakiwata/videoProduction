@@ -2,6 +2,7 @@
 Thiết kế: docs/superpowers/specs/2026-11-28-tool-render-design.md"""
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import subprocess
@@ -15,6 +16,7 @@ DIR = "08_render"
 JS = Path(__file__).resolve().parent / "js" / "render.mjs"
 CRF = 18
 PRESET = "veryfast"
+GOP_S = 1  # keyframe mỗi 1 giây: chỗ cắt để render lại một phần (chép luồng phần đầu)
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 
 
@@ -28,8 +30,58 @@ def _need(tools: dict[str, str]) -> None:
         raise RenderError("Thiếu công cụ để render: " + ", ".join(miss))
 
 
-def build(project: Path, check_gate: bool = True, step_timeout_s: float = 60) -> Path:
-    """Dựng 08_render/video_silent.mp4 (+ preview_voice.mp4, manifest.json) từ 07_presentation."""
+SNAP = "render_snapshot.json"
+_GLOBAL_SKIP = {"shots", "assets", "input_hash", "total_frames"}
+
+
+def _sha(b: bytes) -> str:
+    return hashlib.sha256(b).hexdigest()
+
+
+def snapshot(pres: Path, comp: dict) -> dict:
+    """Dấu vân tay của bản trình chiếu theo từng khung hình: phần chung (canvas, font, mã player…) + mỗi khung hình
+    (nội dung khung + mọi hình nó dùng, kể cả byte của file). Hai bản có cùng dấu ở một khung hình thì khung hình đó vẽ ra giống hệt."""
+    g = hashlib.sha256(json.dumps({k: v for k, v in comp.items() if k not in _GLOBAL_SKIP}, sort_keys=True).encode())
+    for f in sorted(pres.iterdir()):
+        if f.is_file() and f.name not in ("presentation.json", "data.js"):
+            g.update(f.name.encode()); g.update(_sha(f.read_bytes()).encode())
+    def asset_fp(aid):
+        a = comp["assets"].get(aid, {})
+        f = pres / a["file"] if a.get("file") else None
+        return [a, _sha(f.read_bytes()) if f and f.is_file() else None]
+    shots = []
+    for s in comp["shots"]:
+        used = sorted({e["asset"] for e in s.get("elements", []) if e.get("asset")})
+        h = _sha(json.dumps([s, [asset_fp(a) for a in used]], sort_keys=True, ensure_ascii=False).encode())
+        shots.append({"start": s["start"], "end": s["end"], "trans": int((s.get("transition") or {}).get("frames", 0)), "hash": h})
+    return {"globals": g.hexdigest(), "shots": shots}
+
+
+def first_changed_frame(old: dict | None, new: dict) -> int | None:
+    """Khung đầu tiên có thể vẽ khác giữa hai bản; None nếu giống hệt. Lùi thêm độ dài chuyển cảnh vào khung hình đổi
+    (khung trước đó bị pha trong lượt chuyển) và 1 khung dự phòng."""
+    if not old or old.get("globals") != new.get("globals"):
+        return 0
+    for a, b in zip(old["shots"], new["shots"]):
+        if a != b:
+            return max(0, min(a["start"], b["start"]) - max(a["trans"], b["trans"]) - 1)
+    if len(old["shots"]) != len(new["shots"]):
+        n = min(len(old["shots"]), len(new["shots"]))
+        last = (new["shots"] if len(new["shots"]) > n else old["shots"])[n]
+        return max(0, last["start"] - last["trans"] - 1)
+    return None
+
+
+def _keyframes(video: Path, fps: int) -> list[int]:
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-skip_frame", "nokey", "-show_entries", "frame=pts_time",
+                        "-of", "csv=p=0", str(video)], capture_output=True, text=True, check=True)
+    return sorted({round(float(x.strip(",")) * fps) for x in r.stdout.split() if x.strip(",").strip()})
+
+
+def build(project: Path, check_gate: bool = True, step_timeout_s: float = 60, full: bool = False) -> Path:
+    """Dựng 08_render/video_silent.mp4 (+ preview_voice.mp4, manifest.json) từ 07_presentation.
+    Mặc định chỉ dựng lại từ keyframe đứng trước khung đổi đầu tiên (so dấu vân tay với lần render trước), giữ nguyên
+    phần đầu video cũ bằng chép luồng; full=True dựng lại toàn bộ."""
     project = Path(project)
     if check_gate:
         g = review.gate(project, "presentation")
@@ -44,10 +96,17 @@ def build(project: Path, check_gate: bool = True, step_timeout_s: float = 60) ->
     tmp_mp4 = out_dir / "video_silent.tmp.mp4"
     final = out_dir / "video_silent.mp4"
     t0 = time.time()
+    snap = snapshot(pres, comp)
+    start = 0
+    old_snap = json.loads((out_dir / SNAP).read_text(encoding="utf-8")) if (out_dir / SNAP).is_file() else None
+    if not full and final.is_file() and old_snap:
+        n = first_changed_frame(old_snap, snap)
+        n = total if n is None else min(n, total)
+        start = max([k for k in _keyframes(final, cv["fps"]) if k <= n] or [0])
     with tempfile.TemporaryDirectory() as tmp:
         spec = Path(tmp) / "spec.json"
         spec.write_text(json.dumps({"url": (pres / "index.html").resolve().as_uri() + "?render=1", "width": cv["width"],
-                                    "height": cv["height"], "total": total, "chrome": shutil.which("google-chrome"),
+                                    "height": cv["height"], "total": total, "start": start, "chrome": shutil.which("google-chrome"),
                                     "step_timeout_ms": int(step_timeout_s * 1000)}), encoding="utf-8")
         log = Path(tmp) / "node.log"
         node = ff = None
@@ -56,7 +115,7 @@ def build(project: Path, check_gate: bool = True, step_timeout_s: float = 60) ->
             node = subprocess.Popen(["node", str(JS), str(spec)], stdout=subprocess.PIPE, stderr=errf)
             ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(cv["fps"]), "-c:v", "png", "-i", "-",
                                    "-vf", "scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int+full_chroma_inp,format=yuv420p",
-                                   "-c:v", "libx264", "-crf", str(CRF), "-preset", PRESET, "-pix_fmt", "yuv420p", *COLOR,
+                                   "-c:v", "libx264", "-crf", str(CRF), "-preset", PRESET, "-g", str(cv["fps"] * GOP_S), "-pix_fmt", "yuv420p", *COLOR,
                                    "-r", str(cv["fps"]), "-movflags", "+faststart", str(tmp_mp4)],
                                   stdin=node.stdout, stderr=subprocess.PIPE)
             node.stdout.close()
@@ -82,7 +141,10 @@ def build(project: Path, check_gate: bool = True, step_timeout_s: float = 60) ->
             key = [l for l in lines if l.startswith(("lỗi trang", "Error")) or "quá thời gian" in l or "mất kết nối" in l]
             why = key[-3:] or lines[-5:]
         raise RenderError("Render thất bại:\n" + "\n".join(why))
+    if start > 0:
+        _join_head(final, start, tmp_mp4, out_dir)
     tmp_mp4.replace(final)
+    (out_dir / SNAP).write_text(json.dumps(snap, indent=1), encoding="utf-8")
     voice = pres / "audio" / "voice.wav"
     if voice.is_file():
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(final), "-i", str(voice), "-map", "0:v", "-map", "1:a",
@@ -92,8 +154,25 @@ def build(project: Path, check_gate: bool = True, step_timeout_s: float = 60) ->
     (out_dir / "manifest.json").write_text(json.dumps({
         "build_hash": presentation_tools.build_hash(project), "frames": total, "fps": cv["fps"],
         "size": [cv["width"], cv["height"]], "crf": CRF, "preset": PRESET, "seconds": round(time.time() - t0, 1), "thumbnail": thumb,
+        "reused_frames": start,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     return final
+
+
+def _join_head(old: Path, start: int, tail: Path, out_dir: Path) -> None:
+    """Ghép start khung đầu của video cũ (chép luồng, cắt đúng keyframe — x264 GOP đóng) với phần đuôi vừa dựng → tail."""
+    head = out_dir / "head.tmp.mp4"
+    lst = out_dir / "concat.tmp.txt"
+    joined = out_dir / "joined.tmp.mp4"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(old), "-map", "0:v", "-frames:v", str(start), "-c", "copy", str(head)], check=True)
+        lst.write_text(f"file '{head.resolve()}'\nfile '{tail.resolve()}'\n", encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", *COLOR,
+                        "-movflags", "+faststart", str(joined)], check=True)
+        joined.replace(tail)
+    finally:
+        for f in (head, lst, joined):
+            f.unlink(missing_ok=True)
 
 
 def _export_thumbnail(project: Path, pres: Path, cv: dict, out_dir: Path) -> str | None:

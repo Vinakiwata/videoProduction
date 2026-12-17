@@ -225,3 +225,53 @@ def test_render_exports_thumbnail_png_when_first_shot_marked(built):
     assert im.size == (1920, 1080) and im.format == "PNG"
     man = json.loads((built / "08_render" / "manifest.json").read_text(encoding="utf-8"))
     assert man["thumbnail"] == "thumbnail.png"
+
+
+# ---------------- render lại một phần (chỉ dựng từ khung đổi đầu tiên) ----------------
+def _snap(shots, g="G"):
+    return {"globals": g, "shots": [{"start": a, "end": b, "trans": t, "hash": h} for a, b, t, h in shots]}
+
+
+def test_first_changed_frame_none_when_identical():
+    s = _snap([(0, 60, 0, "a"), (60, 120, 8, "b")])
+    assert rt.first_changed_frame(s, s) is None
+
+
+def test_first_changed_frame_starts_before_transition_of_changed_shot():
+    old = _snap([(0, 60, 0, "a"), (60, 120, 8, "b"), (120, 200, 8, "c")])
+    new = _snap([(0, 60, 0, "a"), (60, 120, 8, "b"), (120, 190, 8, "C")])
+    assert rt.first_changed_frame(old, new) == 120 - 8 - 1
+
+
+def test_first_changed_frame_zero_when_globals_differ_or_no_snapshot():
+    s = _snap([(0, 60, 0, "a")])
+    assert rt.first_changed_frame(s, _snap([(0, 60, 0, "a")], g="H")) == 0
+    assert rt.first_changed_frame(None, s) == 0
+
+
+@NEED
+def test_partial_render_reuses_head_and_matches_page(rendered):
+    """Đổi chữ ở khung hình sau → chỉ dựng lại từ keyframe trước khung đổi; video ghép vẫn đủ khung và giống trang 07."""
+    import yaml
+    sb = rendered / "02_design" / "storyboard.yaml"
+    d = yaml.safe_load(sb.read_text(encoding="utf-8"))
+    d["shots"][1]["elements"].append({"id": "e2", "text": "Mới", "style": "label", "font_px": 64, "color": "#FFFFFF",
+                                      "box": {"x": 10, "y": 80, "w": 80, "h": 10}})
+    sb.write_text(yaml.safe_dump(d, allow_unicode=True), encoding="utf-8")
+    pt.build(rendered)
+    rt.build(rendered, check_gate=False)
+    man = json.loads((rendered / "08_render" / "manifest.json").read_text(encoding="utf-8"))
+    assert 0 < man["reused_frames"] <= 60 - 1
+    v = _probe(rendered / "08_render" / "video_silent.mp4", "-count_frames", "-select_streams", "v:0")[0]
+    assert int(v["nb_read_frames"]) == 120
+    pt.check(rendered)
+    r = _rc("render_matches_presentation", rendered, min_psnr=40, max_frames=8)
+    assert r.status == "pass", r.evidence
+    assert _rc("render_in_sync", rendered).status == "pass"
+
+
+@NEED
+def test_full_flag_forces_complete_render(rendered):
+    rt.build(rendered, check_gate=False, full=True)
+    man = json.loads((rendered / "08_render" / "manifest.json").read_text(encoding="utf-8"))
+    assert man["reused_frames"] == 0

@@ -18,7 +18,7 @@
   voice calibrate <dự án> [--apply] · voice to-animatic <dự án>
   animation init|sync|preview|lint <dự án>     Tool 6: danh mục hình (SVG + linh vật PNG), tờ xem trước, kiểm nhanh
   presentation build|check|preview|lint <dự án>  Tool 7: trang trình chiếu tất định, chụp kiểm bằng Chrome, tờ khung mốc
-  render build|lint <dự án>                   Tool 8: chụp trang trình chiếu từng khung → video_silent.mp4 (+ bản xem nhanh có giọng)
+  render build|lint <dự án> [--full]          Tool 8: chụp trang trình chiếu từng khung → video_silent.mp4; chỉ dựng lại từ khung đổi đầu tiên
   mix sfx|build|lint <dự án>                  Tool 9: SFX tự tổng hợp + giọng → −14 LUFS, ghép với video 08 → 09_mix/video.mp4
   final build|lint <dự án>                    Tool 10: master (chép từ 09) + hồ sơ QC tổng (tờ khung, tờ điện thoại, hoạt động hình, so kịch bản)
   package init|build|lint <dự án>             Tool 11: gói xuất bản — metadata, chữ đăng YouTube/TikTok/Reels, ảnh bìa dọc, UPLOAD.md
@@ -179,8 +179,10 @@ def cmd_timeline(a):
 def cmd_render(a):
     p = Path(a.project)
     if a.action == "build":
-        out = render_tools.build(p)
-        print(f"Đã render {out} — {json.loads((p / render_tools.DIR / 'manifest.json').read_text(encoding='utf-8'))['seconds']} giây")
+        out = render_tools.build(p, full=a.full)
+        m = json.loads((p / render_tools.DIR / 'manifest.json').read_text(encoding='utf-8'))
+        reuse = f", giữ nguyên {m['reused_frames']} khung đầu của bản trước" if m.get("reused_frames") else ""
+        print(f"Đã render {out} — {m['seconds']} giây{reuse}")
     else:
         _print_lint(render_tools.lint(p))
 
@@ -311,7 +313,9 @@ def main(argv=None):
     pr = sub.add_parser("presentation"); pr.add_argument("action", choices=["build", "check", "preview", "lint"])
     pr.add_argument("project"); pr.set_defaults(fn=cmd_presentation)
     rn = sub.add_parser("render"); rn.add_argument("action", choices=["build", "lint"])
-    rn.add_argument("project"); rn.set_defaults(fn=cmd_render)
+    rn.add_argument("project")
+    rn.add_argument("--full", action="store_true", help="dựng lại toàn bộ, không giữ phần đầu của bản render trước")
+    rn.set_defaults(fn=cmd_render)
     mx = sub.add_parser("mix"); mx.add_argument("action", choices=["sfx", "build", "lint"])
     mx.add_argument("project"); mx.set_defaults(fn=cmd_mix)
     xu = sub.add_parser("xuat"); xu.add_argument("project"); xu.set_defaults(fn=cmd_xuat)
