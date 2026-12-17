@@ -225,3 +225,15 @@ Cá mập Greenland: 45,9% ở lại, xem trung bình 22 s/79 s, còn 25% ở gi
 - **Hình có khối:** gradient giữa các màu đã duyệt và đổ sáng (ANI-A03 chấp nhận vì chỉ đếm mã màu); id gradient phải có tiền tố riêng mỗi asset. Render chậm gấp đôi (~11 phút): chạy nền, không dùng timeout 590.
 - **ve_hinh.py giữ hàm svg(vb, …) riêng**; dùng svg của canh.py (viewBox cố định 540×960) làm bẹp nút THEO DÕI.
 - **QC chấm theo người xem**: nghe một lần có hiểu không, nhìn có biết là gì không, các phần có nối nhau không.
+
+## 9. Bài học 17/12/2026 (bọ Namib, bạch tuộc, sầu riêng, số liệu Facebook)
+- **Chủ đề phải lật ngược điều người xem tưởng đã biết.** Nghe tựa đoán được kết ("chuối làm trái cây chín") là bỏ. Câu móc khung 0 là một sự thật ngược đời ("Mùi sầu riêng không dành cho bạn").
+- **Khung 0 đọc được khi tắt tiếng:** Facebook gấu Bắc Cực 62,6% bỏ qua, rơi mạnh 3–12 s. Chữ khung 0 phải là nguyên ý câu móc (≤ 2 dòng 80 px), không chỉ một từ khoá.
+- **Một chi tiết đáng chia sẻ** mỗi tập (mẹo dùng được ngay hoặc đối chứng bất ngờ). Meta dùng dự đoán chia sẻ để xếp Reels.
+- **Chống khuôn mẫu** (YouTube "nội dung không xác thực" xét cả kênh): đổi kiểu mở đầu, bố cục, vật dẫn chuyện giữa các tập; không lặp y một khung cảnh.
+- **Chữ trong kịch bản viết đúng chính tả, cách đọc để ở `meta.pronunciation`** (Namib, Malaysia). Viết "Na míp" vào lời là phụ đề sai.
+- **Không tin lượt máy tự chọn:** đoạn có tỉ lệ âm tiết < 0,8 thì đếm cả 4 lượt thô, chọn lượt đủ chữ (dời tạm lượt khác ra, `voice synth --only`), rồi trả file về.
+- **Bù độ to câu ngắn** đã nằm trong `vp/voice.py`: độ lệch LUFS giữa các đoạn phải ≤ 0,3 LU.
+- **Sau `final build` đọc `activity.json` dead_segments**: đoạn ≥ 4 s là sửa motion của cảnh đó (biên độ ≥ 40 px hoặc vật chính lắc), không để vàng.
+- **Giải phẫu đúng:** con vật nhìn chính diện phải đủ hai mắt; vật bơi phản lực thì tia nước ở phía sau. Soát giải phẫu trước khi gửi khung.
+- **Đoạn tài liệu số liệu thật của kênh:** `claude/thuat-toan-youtube-facebook.md` trong Project.

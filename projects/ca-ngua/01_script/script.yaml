@@ -1,0 +1,260 @@
+meta:
+  title: Cá ngựa bố đang đẻ con
+  language: vi
+  target_duration_s: 65
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 65 giây, người xem giải thích lại được vì sao cá ngựa bố mang bầu thật sự (túi trên bụng bố dày lên như nhau thai: máu bố mang ô xi, chất béo, can xi tới trứng, giữ đúng độ mặn; cơ thể bố tăng prolactin), biết vì sao lại là bố (mẹ rảnh làm lứa trứng mới, cả cặp đẻ liên tục), và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.'
+  pronunciation:
+    prolactin: prô lắc tin
+sources:
+- id: SRC1
+  title: 'University of Sydney (2021): Pregnant male seahorses support growing babies by forming placentas (nghiên cứu đăng trên Placenta)'
+  url: https://sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html
+  accessed: '2026-12-17'
+  note: túi của cá ngựa bố tạo cấu trúc như nhau thai, nhiều mạch máu, cấp ô xi và lấy khí CO2; thai kỳ khoảng 30 ngày; đẻ tới 1.000 con
+- id: SRC2
+  title: Whittington C.M. et al. (2015) Seahorse brood pouch transcriptome reveals common genes associated with vertebrate pregnancy, Molecular Biology and Evolution 32:3114
+  url: https://pubmed.ncbi.nlm.nih.gov/26330546/
+  accessed: '2026-12-17'
+  note: 'gene bật trong túi tương đồng gene sinh sản của thú có vú, bò sát mang thai: chung bộ công cụ gene mang thai'
+- id: SRC3
+  title: 'Live Science: Male seahorses act like pregnant mammals, study suggests'
+  url: https://www.livescience.com/52107-male-seahorses-act-like-pregnant-mammals.html
+  accessed: '2026-12-17'
+  note: mẹ đặt trứng vào túi trên bụng bố, bố thụ tinh; gene vận chuyển dinh dưỡng tăng; chất béo và can xi chuyển từ bố sang phôi
+- id: SRC4
+  title: 'Science News: Pregnant — and still macho'
+  url: https://www.sciencenews.org/article/pregnant-and-still-macho
+  accessed: '2026-12-17'
+  note: cơ thể bố tràn prolactin, hormone điều khiển tiết sữa ở phụ nữ mang thai; túi cấp ô xi; mẹ bơm trứng vào túi; bụng bố co thắt đẩy con non ra
+- id: SRC5
+  title: 'UT Marine Science Institute, Science and the Sea: Dad does the dirty work'
+  url: https://utmsi.utexas.edu/science-and-the-sea/print-article/dad-does-the-dirty-work/
+  accessed: '2026-12-17'
+  note: mẹ dùng ống đẻ trứng đưa trứng vào túi; túi như nhau thai, cấp dinh dưỡng, ô xi, độ mặn phù hợp; bố thường mang bầu lại ngay hôm sau; có thể để mẹ có thời gian làm lứa trứng mới
+- id: SRC6
+  title: 'BBC Wildlife (Discover Wildlife): How and why do male seahorses get pregnant?'
+  url: https://www.discoverwildlife.com/animal-facts/fish/male-seahorses-get-pregnant/
+  accessed: '2026-12-17'
+  note: mẹ trao trứng cho bố để dồn sức làm lứa mới, bố vừa đẻ xong là mang bầu tiếp; con non chỉ một phần rất nhỏ sống tới trưởng thành
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược ngay khung 0: bố đang đẻ; bằng chứng co thắt và nghìn con; câu hỏi mâu thuẫn; lời hứa cái túi'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Con cá ngựa này là bố, và bố đang đẻ con.
+    visual: 'Khung 0 đang chuyển động: cá ngựa bố bụng tròn, miệng túi mở, từng đàn cá ngựa con tí hon phụt ra'
+    on_screen_text: 'bố đang
+
+      đẻ con'
+    source_ids:
+    - SRC4
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.5
+  - id: S01-02
+    kind: voice
+    text: Bụng bố co thắt từng đợt, đẩy ra có khi tới một nghìn con.
+    visual: Bụng bố co lại, đợt cá con mới phụt ra, đám cá con lan rộng
+    on_screen_text: tới 1.000 con
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.1
+  - id: S01-03
+    kind: voice
+    text: Nhưng trứng là do mẹ đẻ ra. Sao bố lại là người mang bầu?
+    visual: Cá ngựa mẹ bụng thon bên cạnh cá ngựa bố bụng tròn, dấu hỏi cam; Khỉ thắc mắc
+    on_screen_text: 'sao bố
+
+      mang bầu?'
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S01-04
+    kind: voice
+    text: Bí mật nằm trong cái túi trên bụng bố, và nó không chỉ là cái túi.
+    visual: Phóng vào túi trên bụng bố
+    on_screen_text: 'không chỉ là
+
+      cái túi'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+- id: S02
+  title: Mẹ trao trứng
+  purpose: Mẹ bơm trứng vào túi bố, bố thụ tinh trong túi
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Cá ngựa mẹ dùng một cái ống nhỏ, bơm trứng vào túi trên bụng bố.
+    visual: Hai con mặt đối mặt quấn đuôi vào nhau, từ ống nhỏ của mẹ dòng trứng cam chảy vào miệng túi bố
+    on_screen_text: 'mẹ bơm trứng
+
+      vào túi bố'
+    source_ids:
+    - SRC5
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S02-02
+    kind: voice
+    text: Bố thụ tinh ngay trong túi, rồi túi khép kín lại.
+    visual: Miệng túi khép lại, trứng nằm gọn bên trong
+    on_screen_text: túi khép lại
+    source_ids:
+    - SRC3
+    est_duration_s: 2.5
+- id: S03
+  title: Túi như nhau thai
+  purpose: 'Mặt cắt túi: mạch máu như nhau thai, mang ô xi, chất béo, can xi, giữ độ mặn'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhìn vào trong, thành túi dày lên, chằng chịt mạch máu, giống nhau thai ở người mẹ.
+    visual: 'Mặt cắt túi: thành túi đỏ hồng dày, mạch máu chằng chịt bao quanh từng quả trứng'
+    on_screen_text: như nhau thai
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S03-02
+    kind: voice
+    text: Máu bố đưa ô xi tới từng quả trứng, và mang khí thải đi.
+    visual: Chấm xanh ô xi chạy từ mạch máu vào trứng, chấm xám đi ra
+    on_screen_text: 'bố thở
+
+      cho con'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S03-03
+    kind: voice
+    text: Bố còn chuyển chất béo và can xi, để con lớn lên trong túi.
+    visual: Hạt vàng (chất béo) và hạt trắng (can xi) đi vào trứng, phôi lớn dần thành cá ngựa con cuộn đuôi
+    on_screen_text: 'chất béo,
+
+      can xi'
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S03-04
+    kind: voice
+    text: Nước trong túi được giữ đúng độ mặn, cho trứng phát triển an toàn.
+    visual: Thang độ mặn bên túi, kim chỉ ổn định ở vùng xanh
+    on_screen_text: đúng độ mặn
+    source_ids:
+    - SRC5
+    est_duration_s: 3.1
+- id: S04
+  title: Hormone và gene của mẹ
+  purpose: 'Câu móc giữa video: bố có prolactin như mẹ cho con bú; gene trong túi chung bộ gene mang thai của thú'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: người bố tràn đầy prolactin, đúng hormone giúp người mẹ tiết sữa.'
+    visual: Cá ngựa bố có các chấm hormone tím sáng lan khắp người, bên cạnh biểu tượng bình sữa; Khỉ ngạc nhiên
+    on_screen_text: 'hormone
+
+      của mẹ'
+    source_ids:
+    - SRC4
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: Các gene bật lên trong túi cũng là bộ gene giúp thú có vú mang thai.
+    visual: 'Hai chuỗi gene cạnh nhau: của cá ngựa bố và của một con thú mẹ, cùng các bậc sáng'
+    on_screen_text: 'chung gene
+
+      mang thai'
+    source_ids:
+    - SRC2
+    est_duration_s: 3.5
+- id: S05
+  title: Vì sao là bố
+  purpose: Mẹ rảnh làm lứa trứng mới; bố đẻ xong hôm sau mang bầu tiếp; cả cặp đẻ liên tục
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy sao lại là bố? Vì khi bố mang bầu, mẹ rảnh tay làm lứa trứng tiếp theo.
+    visual: Mẹ bụng nhỏ, bên trong lứa trứng mới lớn dần; bố bụng tròn bên cạnh
+    on_screen_text: 'mẹ làm
+
+      lứa mới'
+    source_ids:
+    - SRC6
+    - SRC5
+    est_duration_s: 4.0
+  - id: S05-02
+    kind: voice
+    text: Bố vừa đẻ xong, hôm sau đã có thể mang bầu lứa mới.
+    visual: 'Lịch hai ngày: hôm nay đẻ, hôm sau túi lại đầy trứng'
+    on_screen_text: 'hôm sau
+
+      mang bầu tiếp'
+    source_ids:
+    - SRC5
+    - SRC6
+    est_duration_s: 2.9
+  - id: S05-03
+    kind: voice
+    text: Hai vợ chồng thay phiên, đẻ liên tục suốt cả mùa.
+    visual: 'Vòng quay hai con: mẹ làm trứng, bố mang bầu, lặp lại'
+    on_screen_text: đẻ liên tục
+    source_ids:
+    - SRC6
+    est_duration_s: 2.5
+- id: S06
+  title: Khép và tập sau
+  purpose: 'Hậu quả: con non rất ít sống sót nên phải đẻ nhiều; chi tiết đáng chia sẻ; tập sau sao biển'
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Đẻ nhiều như vậy là vì trong cả nghìn con, chỉ rất ít sống được tới lúc trưởng thành.
+    visual: Đàn cá con trôi đi, cá lớn đớp bớt, chỉ vài con còn lại
+    on_screen_text: 'rất ít
+
+      sống sót'
+    source_ids:
+    - SRC6
+    est_duration_s: 4.2
+  - id: S06-02
+    kind: voice
+    text: Lần tới có ai bảo đàn ông không thể mang bầu, hãy kể cho họ nghe về cá ngựa.
+    visual: Cá ngựa bố bụng tròn chào, cạnh đó trái tim nhỏ; Khỉ vui
+    on_screen_text: 'kể họ nghe
+
+      về cá ngựa'
+    source_ids:
+    - SRC4
+    est_duration_s: 4.2
+  - id: S06-03
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: cỏ biển lay nhẹ'
+  - id: S06-04
+    kind: voice
+    text: 'Tập sau: có con vật ăn bằng cách nôn cả dạ dày ra ngoài.'
+    visual: Sao biển cam trên con sò, dạ dày trắng lộ ra
+    on_screen_text: 'tập sau:
+
+      nôn dạ dày để ăn?'
+    source_ids: []
+    est_duration_s: 3.1
+  - id: S06-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Cảnh kết: logo Khỉ Khám Phá, Cảm ơn bạn đã xem, nút theo dõi'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5

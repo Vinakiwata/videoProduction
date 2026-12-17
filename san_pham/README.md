@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **43** video.
+Tổng cộng: **44** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="ca-ngua/thumbnail.jpg" width="60"> | **Cá ngựa bố đang đẻ con** (`ca-ngua`) | 69,8 giây | — | 12/12 | 2026-12-17 | [ca-ngua_goi_dang.zip](ca-ngua/ca-ngua_goi_dang.zip) (13,9 MB) |
 | <img src="sau-rieng-loi-moi/thumbnail.jpg" width="60"> | **Mùi sầu riêng không dành cho bạn** (`sau-rieng-loi-moi`) | 88,1 giây | — | 12/12 | 2026-12-17 | [sau-rieng-loi-moi_goi_dang.zip](sau-rieng-loi-moi/sau-rieng-loi-moi_goi_dang.zip) (14,3 MB) |
 | <img src="bach-tuoc-tim/thumbnail.jpg" width="60"> | **Bạch tuộc bơi thì tim ngừng đập** (`bach-tuoc-tim`) | 84,5 giây | — | 12/12 | 2026-12-17 | [bach-tuoc-tim_goi_dang.zip](bach-tuoc-tim/bach-tuoc-tim_goi_dang.zip) (19,0 MB) |
 | <img src="bo-namib/thumbnail.jpg" width="60"> | **Con bọ trồng cây chuối để uống nước** (`bo-namib`) | 88,2 giây | — | 12/12 | 2026-12-17 | [bo-namib_goi_dang.zip](bo-namib/bo-namib_goi_dang.zip) (16,1 MB) |

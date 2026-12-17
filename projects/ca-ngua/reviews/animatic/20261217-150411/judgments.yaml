@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem tờ khung mỗi 3 s (62,3 s, 21 ô): khung đổi đều 2,5–4,2 s; bốn khung mặt cắt túi S03-01→S03-04 mỗi khung ~3,1–3,8 s, không dồn. Không khung nào quá 4,2 s.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Che lời, chỉ đọc chuỗi hình và chữ: bố đang đẻ con → tới 1.000 con → sao bố mang bầu? → không chỉ là cái túi → mẹ bơm trứng vào túi bố → túi khép lại → như nhau thai → bố thở cho con → chất béo, can xi → đúng độ mặn → hormone của mẹ → chung gene mang thai → mẹ làm lứa mới → hôm sau mang bầu tiếp → đẻ liên tục → rất ít sống sót → kể họ nghe về cá ngựa. Mạch hiểu được không cần lời.'
+  fix: ''
+ATC-C03:
+  verdict: na
+  fix: ''
+  evidence: manifest.voice_source = estimate, chưa có giọng; kiểm ở cổng voice và mix.
+ATC-C04:
+  verdict: pass
+  evidence: '0 s: bố đẻ con, đàn cá con tuôn, zoom_in, chữ ''bố đang đẻ con'' + whoosh; 2,5 s đổi sang đàn con đông hơn; 5,6 s câu hỏi + Khỉ thắc mắc + pop; trả lời từ 12,2 s.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 6 phần một mạch nhân quả; ước tính 62,3 s, giọng thật dự kiến ~70 s, đúng ý thử bản ngắn ghi trong brief.
+  fix: ''
+ATC-C06:
+  verdict: fail
+  fix: Kiểm lại nhịp ở cổng voice và timeline khi có giọng VieNeu từ máy chủ dự án.
+  evidence: Nhịp đang theo ước tính âm tiết (voice_source = estimate).

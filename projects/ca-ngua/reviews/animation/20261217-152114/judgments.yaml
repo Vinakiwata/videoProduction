@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'assets_preview.png có đủ 24 hình đúng mã storyboard: 19 cảnh A-DE…A-SAO-BIEN, nút THEO DÕI, 3 biểu cảm Khỉ và logo; animation lint SẠCH.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Xem từng ô ở hai nền: không vỡ nét hay méo. Giải phẫu cá ngựa nhìn nghiêng đúng (một mắt, mõm chúi, mũ gai, đuôi cuộn); bố có túi, mẹ bụng thon; cá con tuôn từ miệng túi, toả ngang dưới đầu bố (đã sửa lần hai sau khi soát khung render cỡ thật ở 1 s: đàn con nhún ngược lên trùm qua mõm); dòng trứng đi từ ống của mẹ vào túi bố. Các lỗi vị trí đã sửa ở bước thiết kế.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: Chuyển động lớp bob/pulse/twinkle là dao động sin chu kỳ 0,6–1,6 s, không tuyến tính; lượt vào/ra theo motion_defaults; camera zoom_in khung 0 và S01-04, zoom_through vào mặt cắt S03-01 và S04-01.
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi cảnh 2–3 lớp động có phân cấp: đàn cá con, chấm ô xi, hạt dinh dưỡng, chấm hormone là chuyển động mang nghĩa (biên độ 40–50 px; đàn cá con chỉ nhún ngang); cá bố mẹ nhún nhẹ làm nền.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Đồng bộ phong cách các tập trước: phẳng có khối, gradient giữa các màu cảnh đã duyệt, nét tròn; Khỉ là PNG gốc của kênh.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: SVG vector viewBox 540×960 cho cảnh; nút có viewBox riêng; Khỉ PNG 512 px đặt ≤ 44% chiều cao.
+  fix: ''
