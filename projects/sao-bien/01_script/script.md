@@ -50,7 +50,7 @@
 
 ## S05 · Khép và tập sau
 
-*Mục đích:* Chi tiết đáng chia sẻ: không não, không máu; mẹo kèm lý do; tập sau chim lia bắt chước tiếng máy
+*Mục đích:* Chi tiết đáng chia sẻ: không não, không máu; mẹo kèm lý do; tập sau hải sâm phun ruột
 
 | Bắt đầu | Mã | Loại | Lời đọc | Hình | SFX | Dài (s) |
 |---|---|---|---|---|---|---|
@@ -58,10 +58,10 @@
 | 00:50.5 | S05-02 | 🎙️ giọng | Nó cũng không có máu. Nước biển chạy trong thân nó thay cho máu. <sub>[SRC8]</sub> | Dòng chấm xanh nước biển chạy qua các ống trong năm cánh |  | 3.1 |
 | 00:53.6 | S05-03 | 🎙️ giọng | Vì vậy, gặp sao biển ở bãi đá, đừng nhấc nó lên khỏi nước lâu: nó thở bằng da và chân ống. <sub>[SRC9, SRC8]</sub> | Bàn tay hoạt hình đặt sao biển nhẹ lại xuống vũng nước đá; chấm khí nhỏ quanh da |  | 4.9 |
 | 00:58.5 | S05-04 | 🔇 im lặng |  | Ngắt 1 giây: sóng nhẹ trên vũng đá |  | 1 |
-| 00:59.5 | S05-05 | 🎙️ giọng | Tập sau: có loài chim bắt chước được cả tiếng máy cưa và tiếng máy ảnh. | Chim lia nâu đậu trên cành, đuôi dài xoè hình đàn lia, sóng âm từ mỏ, dấu hỏi |  | 3.5 |
-| 01:03.0 | S05-06 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Khỉ vẫy tay, nút đăng ký | click | 2.5 |
+| 00:59.5 | S05-05 | 🎙️ giọng | Tập sau: họ hàng của sao biển phun cả ruột ra ngoài để thoát thân. | Con hải sâm nâu nằm trên cát, một cụm sợi trắng bung ra phía sau, con cua lùi lại, dấu hỏi |  | 3.3 |
+| 01:02.8 | S05-06 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Khỉ vẫy tay, nút đăng ký | click | 2.5 |
 
-**Tổng thời lượng: 65.5 giây**
+**Tổng thời lượng: 65.3 giây**
 
 ## Nguồn
 

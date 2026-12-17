@@ -337,26 +337,23 @@ def c_ngat(p="ng"):
     return svg(defs(p), bien(p, 780), g("star", sao(p, 270, 700, 0.6, 20, 150)), g("bubbles", bong(10, 3)))
 
 
-def c_chim(p="cl"):
-    """Teaser: chim lia nâu đậu trên cành, đuôi dài hai lông cong hình đàn lia, sóng âm từ mỏ, dấu hỏi."""
-    branch = f'<path d="M20 700 C160 680 360 690 520 660" stroke="{BROWN}" stroke-width="22" fill="none"{RC}/>'
-    tail = (f'<path d="M230 640 C140 560 90 420 130 300 C150 260 180 270 170 320 C150 420 190 540 250 630Z" fill="{BROWN}"/>'
-            f'<path d="M250 640 C330 560 380 420 340 300 C320 260 290 270 300 320 C320 420 280 540 230 630Z" fill="{BROWN}"/>'
-            + "".join(f'<path d="M240 630 C{220 + k * 8} 520 {210 + k * 10} 420 {225 + k * 6} {330 + k * 6}" stroke="{SAND2}" stroke-width="3" fill="none"/>' for k in range(4))
-            + f'<path d="M130 300 C120 280 140 262 160 272 M340 300 C350 280 330 262 310 272" stroke="{SAND}" stroke-width="6" fill="none"{RC}/>')
-    body = (f'<ellipse cx="250" cy="640" rx="70" ry="44" fill="{BROWN}"/><ellipse cx="236" cy="652" rx="44" ry="24" fill="{SAND2}"/>'
-            f'<circle cx="310" cy="600" r="30" fill="{BROWN}"/><circle cx="318" cy="594" r="6" fill="{NAVY}"/><circle cx="320" cy="592" r="2" fill="{W}"/>'
-            f'<path d="M336 600 L366 608 L336 612Z" fill="{GR3}"/><path d="M240 684 L236 700 M262 684 L266 700" stroke="{GR3}" stroke-width="6"{RC}/>')
-    waves = "".join(f'<path d="M{380 + k * 26} {570 + k * 4} C{392 + k * 26} {590} {392 + k * 26} {626 - k * 4} {380 + k * 26} {646 - k * 4}" stroke="{W}" stroke-width="7" fill="none"{RC}/>' for k in range(3))
-    saw = (f'<g transform="translate(420 760)"><rect x="-40" y="-18" width="58" height="36" rx="8" fill="{ORG}"/><rect x="18" y="-8" width="80" height="16" fill="{GR1}"/>'
-           + "".join(f'<path d="M{22 + k * 12} 8 l6 8 l6 -8" fill="{GR2}"/>' for k in range(6)) + '</g>')
-    return svg(defs(p), f'<rect width="540" height="960" fill="{GRASS4}"/>' + "".join(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * 1.3:.0f}" fill="{c}"/>' for x, y, r, c in ((60, 200, 120, GRASS), (480, 260, 140, GRASS), (300, 120, 110, GRASS3), (90, 820, 150, GRASS), (470, 880, 160, GRASS3))) + "".join(f'<path d="M{x} 0 L{x + 40} 0 L{x + 120} 960 L{x + 70} 960Z" fill="{W}" fill-opacity="0.08"/>' for x in (80, 330)), branch, g("tail", tail), g("bird", body), g("waves", waves), g("saw", saw), g("q", hoi(110, 220, 0.8, W)))
+def c_haisam(p="hs"):
+    """Teaser: hải sâm nâu sần nằm trên cát, cụm sợi trắng dính bung ra phía sau về phía con cua đang lùi, dấu hỏi."""
+    body = (f'<path d="M90 640 C80 580 170 560 260 570 C350 580 400 600 400 640 C400 690 320 700 240 700 C160 700 100 690 90 640Z" fill="{BROWN}"/>'
+            f'<path d="M110 625 C160 590 300 590 380 620" stroke="{SAND2}" stroke-opacity="0.45" stroke-width="10" fill="none"{RC}/>'
+            + "".join(f'<circle cx="{120 + k * 28}" cy="{610 + (k % 3) * 22}" r="7" fill="{SAND2}"/>' for k in range(10))
+            + "".join(f'<path d="M{70 + k * 8} {630 + k * 6} l-22 {-12 + k * 6}" stroke="{SAND}" stroke-width="6"{RC}/>' for k in range(4)))
+    guts = "".join(f'<path d="M400 640 C{430 + k * 6} {600 + k * 14} {450 + k * 10} {560 + k * 30} {470 + (k % 3) * 18} {520 + k * 34}" stroke="{W}" stroke-width="9" fill="none"{RC}/>' for k in range(6))
+    crab = (f'<g transform="translate(440 400)"><ellipse cx="0" cy="0" rx="46" ry="30" fill="{RED}"/><circle cx="-14" cy="-30" r="7" fill="{NAVY}"/><circle cx="14" cy="-30" r="7" fill="{NAVY}"/>'
+            f'<path d="M-46 -6 C-70 -30 -60 -60 -40 -56 M46 -6 C70 -30 60 -60 40 -56" stroke="{RED_D}" stroke-width="12" fill="none"{RC}/>'
+            + "".join(f'<path d="M{sx * 40} {8 + k * 9} l{sx * 26} {12}" stroke="{RED_D}" stroke-width="6"{RC}/>' for sx in (-1, 1) for k in range(3)) + '</g>')
+    return svg(defs(p), bien(p, 760, False), g("body", f'<g transform="translate(-50 0)">{body}</g>'), g("guts", f'<g transform="translate(-50 0)">{guts}</g>'), g("crab", f'<g transform="translate(-40 0)">{crab}</g>'), g("q", hoi(120, 330, 0.9, W)))
 
 
 S = {"A-MO": c_mo(), "A-MIENG": c_mieng(), "A-HOI-VEM": c_hoi(), "A-KEO-CO": c_keoco(),
      "A-BAM": c_bam(), "A-GONG": c_gong(), "A-KHE": c_khe(), "A-LON-TAT": c_lon(), "A-TRONG-VO": c_trong(), "A-TIEU": c_tieu(),
      "A-SUP": c_soup(), "A-THU-VE": c_thuve(), "A-DA-DAY-2": c_thu2(), "A-MUOI-CON": c_muoi(), "A-KHONG-NAO": c_khongnao(),
-     "A-KHONG-MAU": c_khongmau(), "A-THA-NUOC": c_tha(), "A-NGAT": c_ngat(), "A-CHIM-LIA": c_chim()}
+     "A-KHONG-MAU": c_khongmau(), "A-THA-NUOC": c_tha(), "A-NGAT": c_ngat(), "A-HAI-SAM": c_haisam()}
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 # bob: amp = px dọc, ax = px NGANG (không phải góc) — giữ ax nhỏ để hình không trôi
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
@@ -381,5 +378,5 @@ MOTION = {
     "A-KHONG-MAU": [_T("dots", 0.2, 0.5), _P("canal", 0.6, 1.0)],
     "A-THA-NUOC": [_B("star", 26, 0, 1.4), _P("arrow", 0.3, 0.7), _T("bub", 0.3, 0.6)],
     "A-NGAT": [_T("bubbles", 0.3, 0.9), _B("star", 6, 0, 1.6)],
-    "A-CHIM-LIA": [_P("waves", 0.2, 0.5), _B("q", 20, 0, 0.9), _B("tail", 6, 0, 1.4), _B("bird", 4, 0, 1.2)],
+    "A-HAI-SAM": [_B("guts", 16, 0, 0.8), _B("crab", 14, 10, 1.0), _B("q", 20, 0, 0.9), _B("body", 4, 0, 1.6)],
 }

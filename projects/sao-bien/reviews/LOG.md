@@ -23,3 +23,5 @@
 | 2026-12-17T20:14:13+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261217-201411/report.md](package/20261217-201411/report.md) |
 | 2026-12-17T20:25:56+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261217-202555/report.md](script/20261217-202555/report.md) |
 | 2026-12-17T20:26:18+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261217-202617/report.md](design/20261217-202617/report.md) |
+| 2026-12-17T20:32:22+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261217-203221/report.md](script/20261217-203221/report.md) |
+| 2026-12-17T20:32:39+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261217-203237/report.md](design/20261217-203237/report.md) |
