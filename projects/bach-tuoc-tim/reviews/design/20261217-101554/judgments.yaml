@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Ghép đủ 24 khung bằng hình thật (/tmp/bt_c1.png, /tmp/bt_c2.png, sau đó ghép lại các khung đã sửa). Mỗi khung một vật chính lớn nhất: bạch tuộc lao (S01-01), màn máy đo (S01-02), tim mờ trong thân (S01-03), kính lúp trên thân (S02, S04-01, S04-04, S05-02), trái tim máu dâng (S02-03), cột đỏ (S04-02), đôi chân đạp ống nước (S04-03), thanh ô xi (S06), hai nửa bơi/bò (S07-03), mực đen (S08-01), cá ngựa (S08-04).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Đối chiếu từng khung với lời: tia nước phụt ra phía sau, thân lao về trước (đã sửa, bản đầu tia nước bị đặt phía trước thân); kính lúp đặt trên thân, thấy hai tim nhỏ cạnh mang và tim lớn ở giữa đúng SRC3; mạch về tim bị ép dẹt; tim chính xẹp, viền đứt khi không đầy; vòi chỉ còn vài giọt và dấu X khi bị đạp lên ống (đã sửa, bản đầu vòi vẫn chảy); máy đo phẳng ở S04-04, nhấp nhô lại ở S05-02.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: 'SFX: whoosh khung 0 (bạch tuộc lao), pop Khỉ S01-03, pop ''3 quả tim'' S02-01, whoosh ''lao tới'' S03-02, pop ống nước S04-03, pop ''không chết!'' S05-01, pop Khỉ S07-02 và S08-02, click nút theo dõi; mỗi âm gắn với lúc hình mới vào, không quá 5 âm trong 10 s.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Phẳng có khối như tập bọ Namib: thân bạch tuộc gradient cam → đỏ → đỏ sẫm, có đốm và vệt sáng, tay 3 lớp nét có giác hút; nước biển có tia nắng; đáy cát chuyển màu.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ chỉ là từ khoá 2–5 từ (3 quả tim, đầy máu mới bóp, mạnh gấp 20–40 lần, chỉ vài mét, bơi: ngừng / bò: khoẻ). DSN-A07 SẠCH sau khi rút gọn 3 nhãn và kéo dài 2 câu.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: Toàn bộ là SVG từ canh.py/bt.py; chuyển động lớp bob/pulse/twinkle và camera zoom_in/zoom_through đều có trong bộ dựng.
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Bạch tuộc, cá, cá ngựa, ống nước đều vẽ gốc; không logo hay nhân vật có bản quyền; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung 0 chuyển động ngay (bạch tuộc lao, tia nước nhấp nháy, máy quay phóng). Đoạn dài nhất S02-02 ~4,9 s có chấm máu chạy qua mang; mọi khung khác ≤ 4,4 s, có lớp động.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: Cùng một con bạch tuộc (bt.py) và cùng một mặt cắt trong kính lúp ở S02-01, S02-02, S04-01, S04-04, S05-02 (zoom_through đi vào thân); hướng bơi thống nhất sang phải; ống nước là ví dụ đời thường duy nhất rồi quay lại kính lúp.
+  fix: ''
