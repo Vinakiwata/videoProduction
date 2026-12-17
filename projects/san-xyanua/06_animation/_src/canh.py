@@ -271,13 +271,13 @@ _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "peri
 _T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
 _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.0, "period_s": p}
 MOTION = {
-    "A-MO": [_B("gas", 40, 90, 1.4), _P("gas", 0.3, 1.0), _B("steam", 30, 90, 1.6)], "A-SAY": [{"layer": "spiral", "recipe": "rotate", "period_s": 2.0}, _P("cross", 0.5, 0.8)],
-    "A-MAM": [_B("q", 22, 90, 0.9), _B("tray", 4, 90, 1.6)], "A-KHOA": [_B("lock", 10, 90, 0.8), _T("nums", 0.4, 0.9)],
-    "A-CELL-NGAN": [_B("cell", 6, 90, 1.6)], "A-CELL-TACH": [_P("labels", 0.3, 0.8), _B("cell", 6, 90, 1.6)], "A-CELL-YEN": [_P("tick", 0.4, 0.8), _B("cell", 4, 90, 2.0)],
-    "A-CELL-VO": [_B("cell", 10, 0, 0.5), _P("crack", 0.3, 0.6)], "A-CELL-NO": [_B("gas", 50, 90, 1.2), _P("gas", 0.3, 0.8)],
-    "A-CHUOT": [_B("mouse", 8, 0, 0.6), _B("gas", 40, 90, 1.4)], "A-BOC": [_B("knife", 20, 120, 0.8), _B("peel", 14, 90, 1.0), _B("ends", 8, 90, 1.4)],
-    "A-NGAM": [_P("cloudy", 0.3, 1.0), _B("jug", 10, 90, 1.2)], "A-LUOC": [_B("gas", 50, 90, 1.2), _P("gas", 0.3, 0.8), _T("stove", 0.6, 0.4)],
-    "A-LA": [_B("leaf", 8, 0, 1.6), _P("bars", 0.6, 0.9)], "A-GIA": [_B("mortar", 30, 90, 0.5), _B("pot", 4, 90, 1.4)],
-    "A-DANG": [_P("x", 0.4, 0.8), _B("tongue", 8, 0, 0.6)], "A-Y-TE": [_P("sign", 0.5, 0.8), _B("arrow", 20, 0, 0.8)],
-    "A-CA-NHA": [_B("pot", 6, 90, 1.2), _B("people", 6, 90, 1.6)], "A-NGAT": [_B("steam", 30, 90, 1.6)], "A-RAU-MUI": [_B("bubbles", 40, 90, 1.2), _B("herb", 6, 0, 1.6)],
+    "A-MO": [_B("gas", 40, 0, 1.4), _P("gas", 0.3, 1.0), _B("steam", 30, 0, 1.6)], "A-SAY": [{"layer": "spiral", "recipe": "rotate", "period_s": 2.0}, _P("cross", 0.5, 0.8)],
+    "A-MAM": [_B("q", 22, 0, 0.9), _B("tray", 4, 0, 1.6)], "A-KHOA": [_B("lock", 10, 0, 0.8), _T("nums", 0.4, 0.9)],
+    "A-CELL-NGAN": [_B("cell", 6, 0, 1.6)], "A-CELL-TACH": [_P("labels", 0.3, 0.8), _B("cell", 6, 0, 1.6)], "A-CELL-YEN": [_P("tick", 0.4, 0.8), _B("cell", 4, 0, 2.0)],
+    "A-CELL-VO": [_B("cell", 4, 8, 0.5), _P("crack", 0.3, 0.6)], "A-CELL-NO": [_B("gas", 50, 0, 1.2), _P("gas", 0.3, 0.8)],
+    "A-CHUOT": [_B("mouse", 4, 8, 0.6), _B("gas", 40, 0, 1.4)], "A-BOC": [_B("knife", 14, 10, 0.8), _B("peel", 14, 0, 1.0), _B("ends", 8, 0, 1.4)],
+    "A-NGAM": [_P("cloudy", 0.3, 1.0), _B("jug", 10, 0, 1.2)], "A-LUOC": [_B("gas", 50, 0, 1.2), _P("gas", 0.3, 0.8), _T("stove", 0.6, 0.4)],
+    "A-LA": [_B("leaf", 4, 8, 1.6), _P("bars", 0.6, 0.9)], "A-GIA": [_B("mortar", 30, 0, 0.5), _B("pot", 4, 0, 1.4)],
+    "A-DANG": [_P("x", 0.4, 0.8), _B("tongue", 4, 6, 0.6)], "A-Y-TE": [_P("sign", 0.5, 0.8), _B("arrow", 0, 20, 0.8)],
+    "A-CA-NHA": [_B("pot", 6, 0, 1.2), _B("people", 6, 0, 1.6)], "A-NGAT": [_B("steam", 30, 0, 1.6)], "A-RAU-MUI": [_B("bubbles", 40, 0, 1.2), _B("herb", 4, 6, 1.6)],
 }

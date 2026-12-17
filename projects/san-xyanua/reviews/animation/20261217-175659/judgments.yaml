@@ -1,0 +1,24 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'assets_preview.png có đủ 25 hình đúng mã storyboard: 20 cảnh A-MO…A-RAU-MUI, nút THEO DÕI, 3 biểu cảm Khỉ và logo; animation lint SẠCH.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Xem từng ô ở hai nền: không vỡ nét hay méo. Khúc sắn luộc có lõi xơ, củ sống có vỏ vằn, két hai ngăn rõ túi vàng và men xanh lam, củ đang bóc nửa trắng nửa vỏ, hai cột có lá và khúc củ trên đỉnh. Các lỗi hình đã sửa ở bước thiết kế.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động lớp: bob dùng amp = biên độ dọc, ax = biên độ ngang theo pixel (đọc lại player.js sau khi thấy két lệch phải ở khung S02-01/02 bản render đầu). Khí, hơi bay lên chỉ dọc (amp 30–50, ax 0); lắc ngang tối đa 8–20 px ở dao, chuột, lá, mũi tên. Dao động sin chu kỳ 0,4–2 s, rotate cho vòng xoáy; camera zoom_in khung 0, zoom_through vào két S02-01.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi cảnh 2–3 lớp động có phân cấp: khí xám bay lên là chuyển động mang nghĩa xuyên suốt (biên độ 40–50 px); vật chính (két vỡ, chày giã, dao, dấu X) chuyển động riêng.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Đồng bộ phong cách các tập trước: phẳng có khối, gradient giữa các màu cảnh đã duyệt, nét tròn; Khỉ là PNG gốc của kênh.'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: SVG vector viewBox 540×960 cho cảnh; nút có viewBox riêng; Khỉ PNG 512 px đặt ≤ 44% chiều cao.
+  fix: ''
