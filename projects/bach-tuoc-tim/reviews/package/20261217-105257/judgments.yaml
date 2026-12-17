@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'Thu thumbnail.jpg về 108×192: vẫn đọc được ''bơi là tim ngừng?'', thấy bạch tuộc đang lao và ô nhịp tim phẳng; khớp khung móc 0 s.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 44 ký tự, trùng câu hỏi ảnh bìa, có từ khoá 'bạch tuộc', 'bơi', 'tim ngừng đập'; video trả lời đúng 'vì sao'. Chú thích TikTok/Reels 1 câu móc, không hứa điều video không có.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: Mô tả tóm 5 ý theo đúng thứ tự video (3 tim, cách bơi, cú bóp ép mạch như ống nước, tim ngừng rồi đập lại, vài mét nên chọn bò). 4 nguồn nối tự động, tên không trùng; ghi công font Be Vietnam Pro (OFL) và SFX, hình tự tạo.
+  fix: ''
+PKG-C04:
+  verdict: pass
+  fix: ''
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video; chủ dự án tự bật khai báo AI trên từng nền tảng khi tải lên (nhắc bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md).'
+PKG-C05:
+  verdict: na
+  fix: ''
+  evidence: brief.is_advertising = false, không có sản phẩm hay nhà tài trợ.
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người lớn), có ghi lý do.
+  fix: ''

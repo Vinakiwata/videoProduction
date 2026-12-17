@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem tờ khung mỗi 3 s (77,1 s, 26 ô): khung đổi đều 1,6–4,9 s; S04-01→S04-04 bốn bước cơ chế mỗi bước 2,9–3,8 s, không dồn. Đoạn dài nhất S02-02 ~4,9 s có chấm máu chạy qua mang trong hình thật.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Che lời, chỉ đọc chuỗi hình và chữ: bạch tuộc lao, tim ngừng → máy đo tắt → sao lại dừng → thà bò còn hơn bơi → 3 quả tim → tim chính → đầy máu mới bóp → hút vào, bóp phụt ra → lao tới → ép mạch máu → mạnh gấp 20–40 lần → như đạp lên ống nước → không đầy, không bóp → không chết → tim đập lại → ô xi dự trữ → chỉ vài mét → chọn bò → bò: máu chảy gấp đôi → bơi ngừng, bò khoẻ → để dành lúc thoát thân → bò để tim đập. Mạch hiểu được không cần lời.'
+  fix: ''
+ATC-C03:
+  verdict: na
+  fix: ''
+  evidence: manifest.voice_source = estimate, chưa có giọng; kiểm ở cổng voice và mix.
+ATC-C04:
+  verdict: pass
+  evidence: '0 s: bạch tuộc lao, tia nước phụt, máy quay phóng, chữ ''bơi là tim ngừng?'' + whoosh; 2,7 s đổi sang máy đo; 7,8 s câu hỏi + Khỉ thắc mắc + pop; câu trả lời đầu tiên lúc ~14,7 s (''ba quả tim'').'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 8 phần đúng một mạch nhân quả; ước tính 77,1 s, có giọng thật dự kiến ~86 s, trong khung 75–90 s.
+  fix: ''
+ATC-C06:
+  verdict: fail
+  fix: Kiểm lại nhịp ở cổng voice và timeline khi có giọng VieNeu từ máy chủ dự án.
+  evidence: Nhịp đang theo ước tính âm tiết (voice_source = estimate).

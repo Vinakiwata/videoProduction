@@ -1,0 +1,299 @@
+meta:
+  title: Bạch tuộc bơi thì tim ngừng đập 🐙
+  language: vi
+  target_duration_s: 85
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 85 giây, người xem giải thích lại được vì sao tim chính của bạch tuộc ngừng đập khi nó phụt nước để bơi (cú bóp thân dồn áp lực mạnh gấp hàng chục lần, chặn máu chảy về; tim chính chỉ bóp khi được đổ đầy máu), hiểu vì thế bạch tuộc chỉ phụt được vài mét và chọn bò bằng tám tay — lúc bò tim còn bơm mạnh gấp đôi, và theo dõi kênh để xem tập sau của loạt Động vật kỳ lạ.
+sources:
+- id: SRC1
+  title: Wells M.J., Duthie G.G., Houlihan D.F., Smith P.J.S., Wells J. (1987) Blood flow and pressure changes in exercising octopuses (Octopus vulgaris), Journal of Experimental Biology 131:175
+  url: https://cob.silverchair.com/jeb/article/131/1/175/5279/Blood-Flow-and-Pressure-Changes-in-Exercising
+  accessed: '2026-12-17'
+  note: đo áp lực và dòng máu ở động mạch chủ bạch tuộc tự do; khi bò áp lực, biên độ và dòng máu đều tăng gấp đôi; phụt nước mạnh luôn làm tim ngừng; áp lực trong thân khi phụt 4–8 kPa, tĩnh mạch lúc nghỉ hiếm khi quá 0,2 kPa; tĩnh mạch không đưa máu về được; nợ ô xi chịu được rất nhỏ nên không thể phụt quá vài mét, ngoài biển hiếm khi đi quá vài mét bằng phụt nước
+- id: SRC2
+  title: Wells M.J. (1980) Nervous control of the heartbeat in octopus, Journal of Experimental Biology 85:111
+  url: https://cob.silverchair.com/jeb/article/85/1/111/22767/Nervous-control-of-the-heartbeat-in-octopus
+  accessed: '2026-12-17'
+  note: tim chính (systemic heart) chỉ co bóp khi được đổ đầy máu
+- id: SRC3
+  title: 'Live Science: How many hearts does an octopus have?'
+  url: https://www.livescience.com/how-many-hearts-does-an-octopus-have
+  accessed: '2026-12-17'
+  note: ba quả tim; tim chính lớn nhất, ở giữa thân, bơm máu giàu ô xi đi khắp cơ thể (không qua mang)
+- id: SRC4
+  title: 'Smithsonian Magazine: Ten wild facts about octopuses'
+  url: https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/
+  accessed: '2026-12-17'
+  note: hai tim đẩy máu qua mang; tim thứ ba đưa máu đi cơ thể và ngừng khi bạch tuộc bơi, giải thích vì sao nó thích bò hơn bơi
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: bơi là tim ngừng; bằng chứng máy đo; câu hỏi mâu thuẫn; lời hứa thà bò còn hơn bơi'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Con bạch tuộc này vừa bơi đi, tim nó đã ngừng đập.
+    visual: 'Khung 0 đang chuyển động: bạch tuộc cam phụt nước lao vút qua làn nước xanh, góc trên có đường nhịp tim phẳng lại'
+    on_screen_text: 'bơi là
+
+      tim ngừng?'
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.7
+  - id: S01-02
+    kind: voice
+    text: Các nhà khoa học gắn máy đo vào mạch máu của nó. Mỗi lần nó phụt nước lao đi, nhịp tim tắt hẳn.
+    visual: 'Màn máy đo nhịp tim: đường nhấp nhô đều, bạch tuộc phụt nước thì đường kẻ phẳng lì'
+    on_screen_text: nhịp tim tắt
+    source_ids:
+    - SRC1
+    est_duration_s: 5.1
+  - id: S01-03
+    kind: voice
+    text: Bơi là lúc cơ thể cần máu nhất. Sao tim lại chọn đúng lúc ấy để dừng?
+    visual: Bạch tuộc lơ lửng giữa nước, quả tim đỏ mờ trong thân, dấu hỏi cam; Khỉ thắc mắc
+    on_screen_text: sao lại dừng?
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 3.8
+  - id: S01-04
+    kind: voice
+    text: Câu trả lời giải thích vì sao bạch tuộc thà bò còn hơn bơi.
+    visual: Bạch tuộc bò bằng tám tay trên đáy cát cạnh rạn san hô
+    on_screen_text: 'thà bò
+
+      còn hơn bơi'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+- id: S02
+  title: Ba quả tim
+  purpose: Bạch tuộc có ba tim; tim chính chỉ bóp khi được đổ đầy máu
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Bạch tuộc có tới ba quả tim, chứ không phải một.
+    visual: 'Kính lúp phóng vào thân bạch tuộc: ba quả tim đỏ lộ ra'
+    on_screen_text: 3 quả tim
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 2.5
+  - id: S02-02
+    kind: voice
+    text: Hai tim nhỏ đẩy máu qua mang để lấy ô xi. Quả tim lớn ở giữa đưa máu đi khắp cơ thể.
+    visual: 'Trong kính lúp: hai tim nhỏ cạnh hai mang, máu chạy qua mang rồi về quả tim lớn ở giữa, từ đó toả ra tám tay'
+    on_screen_text: tim chính
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 4.9
+  - id: S02-03
+    kind: voice
+    text: 'Tim chính có một điều kiện: phải được đổ đầy máu thì nó mới bóp.'
+    visual: 'Tim chính như cái túi: máu chảy vào đầy rồi tim co lại đẩy máu đi'
+    on_screen_text: 'đầy máu
+
+      mới bóp'
+    source_ids:
+    - SRC2
+    est_duration_s: 3.3
+- id: S03
+  title: Cách bơi
+  purpose: Bạch tuộc bơi bằng cách hút nước vào thân rồi bóp mạnh cho phụt ra
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Bạch tuộc bơi bằng cách hút nước vào thân, rồi bóp mạnh cho nước phụt ra qua một cái ống.
+    visual: Thân bạch tuộc phồng lên khi hút nước, rồi bóp lại, tia nước phụt ra từ ống bên hông
+    on_screen_text: 'hút vào,
+
+      bóp phụt ra'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.4
+  - id: S03-02
+    kind: voice
+    text: Nước phụt về sau, thân lao về trước.
+    visual: Mũi tên nước phụt sang trái, bạch tuộc lao sang phải, tám tay duỗi thẳng phía sau
+    on_screen_text: lao tới
+    source_ids:
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 1.8
+- id: S04
+  title: Cơ chế
+  purpose: Cú bóp ép mạch máu, máu không về, tim chính không đầy nên ngừng
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Nhìn vào trong thân: cú bóp ấy ép chặt lên các mạch máu đang chạy về tim.'
+    visual: 'Kính lúp phóng vào thân lúc đang bóp: thành thân siết vào, ống mạch máu xanh bị ép dẹt'
+    on_screen_text: ép mạch máu
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S04-02
+    kind: voice
+    text: Áp lực cú bóp mạnh gấp hai mươi đến bốn mươi lần áp lực dòng máu đang về tim.
+    visual: 'Hai cột so sánh: cột áp lực cú bóp cao vút, cột áp lực máu trong mạch thấp tí xíu'
+    on_screen_text: 'mạnh gấp
+
+      20–40 lần'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+  - id: S04-03
+    kind: voice
+    text: Giống như bạn đứng lên ống nước tưới cây, nước ở đầu kia ngừng chảy.
+    visual: Chiếc dép đạp lên ống nước tưới cây trong vườn, vòi ở đầu kia tắt nước
+    on_screen_text: 'như đạp lên
+
+      ống nước'
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S04-04
+    kind: voice
+    text: Máu không về được, tim chính không đầy, nên nó không bóp nữa.
+    visual: 'Quay lại kính lúp: tim chính xẹp, không còn co bóp; đường nhịp tim phẳng'
+    on_screen_text: 'không đầy,
+
+      không bóp'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.9
+- id: S05
+  title: Tim đập lại
+  purpose: 'Câu móc giữa video: tim ngừng nhưng không chết; thôi phụt thì máu về, tim đập lại'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Tim ngừng, nhưng bạch tuộc không chết.
+    visual: Bạch tuộc đã dừng, lơ lửng, mắt chớp
+    on_screen_text: không chết!
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 1.6
+  - id: S05-02
+    kind: voice
+    text: Thôi phụt nước, máu lại chảy về, tim đập lại.
+    visual: Thân giãn ra, mạch máu phồng lại, máu chảy về tim, đường nhịp tim nhấp nhô trở lại
+    on_screen_text: tim đập lại
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+- id: S06
+  title: Chỉ vài mét
+  purpose: Lúc tim dừng phải dùng ô xi dự trữ rất nhỏ, nên chỉ phụt được vài mét
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Có điều, trong lúc tim dừng, cơ bắp phải xài ô xi dự trữ.
+    visual: Thanh dự trữ ô xi trong thân tụt dần khi bạch tuộc phụt nước
+    on_screen_text: 'xài ô xi
+
+      dự trữ'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.1
+  - id: S06-02
+    kind: voice
+    text: Kho dự trữ ấy rất nhỏ, chỉ đủ phụt đi vài mét là hết hơi.
+    visual: 'Thước đo dưới đáy biển: bạch tuộc phụt được vài mét rồi dừng, thanh ô xi cạn'
+    on_screen_text: chỉ vài mét
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+- id: S07
+  title: Không phải lười
+  purpose: 'Gỡ hiểu lầm: không lười mà chọn bò; lúc bò dòng máu tăng gấp đôi'
+  segments:
+  - id: S07-01
+    kind: voice
+    text: Vậy bạch tuộc không lười. Nó chọn bò.
+    visual: Bạch tuộc đặt tám tay xuống cát, bắt đầu bò
+    on_screen_text: chọn bò
+    source_ids:
+    - SRC4
+    est_duration_s: 1.8
+  - id: S07-02
+    kind: voice
+    text: Lúc nó bò bằng tám tay, các nhà khoa học đo được dòng máu tăng gấp đôi.
+    visual: Bạch tuộc bò trên đáy, cạnh đó tim chính đập mạnh, đường nhịp tim cao gấp đôi; Khỉ ngạc nhiên
+    on_screen_text: 'bò: máu chảy
+
+      gấp đôi'
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 3.8
+  - id: S07-03
+    kind: voice
+    text: Bơi thì tim ngừng, còn bò thì tim lại khoẻ.
+    visual: 'Chia đôi: trên là bạch tuộc phụt nước với tim xẹp, dưới là bạch tuộc bò với tim đập khoẻ'
+    on_screen_text: 'bơi: ngừng
+
+      bò: khoẻ'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+- id: S08
+  title: Khép và tập sau
+  purpose: Khép câu móc; giới thiệu tập sau cá ngựa; lời mời theo dõi
+  segments:
+  - id: S08-01
+    kind: voice
+    text: Nên bạch tuộc để dành cú phụt nước cho lúc cần thoát thân.
+    visual: Cá lớn lao tới, bạch tuộc phụt nước và mực đen rồi biến mất
+    on_screen_text: 'để dành
+
+      lúc thoát thân'
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+  - id: S08-02
+    kind: voice
+    text: 'Lần sau thấy bạch tuộc bò chậm rãi, hãy nhớ: đó là cách giữ cho tim nó đập.'
+    visual: Bạch tuộc bò chậm qua rạn san hô, trái tim nhỏ nhịp đều cạnh nó; Khỉ vui
+    on_screen_text: 'bò để
+
+      tim đập'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 4.0
+  - id: S08-03
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: bạch tuộc bò khuất sau rạn'
+  - id: S08-04
+    kind: voice
+    text: 'Tập sau: có loài cá mà con bố mới là con mang bầu.'
+    visual: Cá ngựa cam bụng tròn dưới nước xanh
+    on_screen_text: 'tập sau:
+
+      bố mang bầu?'
+    source_ids: []
+    est_duration_s: 2.9
+  - id: S08-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Cảnh kết: logo Khỉ Khám Phá, Cảm ơn bạn đã xem, nút theo dõi'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5

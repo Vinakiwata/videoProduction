@@ -1,0 +1,577 @@
+assets:
+- id: A-PHUT
+  file: assets/A-PHUT.svg
+  kind: scene
+  description: Dưới biển xanh có tia nắng, bạch tuộc cam đỏ lao sang phải, thân đi trước, tay và tia nước phía sau; ô máy đo nhỏ góc trên đường nhịp tim nhấp nhô rồi phẳng
+  layers:
+  - bubbles
+  - jet
+  - oct
+  - ecg
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oct
+    recipe: bob
+    amp: 40
+    ax: 90
+    period_s: 0.9
+  - layer: jet
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.45
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+  - layer: ecg
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.2
+- id: A-MAY-DO
+  file: assets/A-MAY-DO.svg
+  kind: scene
+  description: 'Màn máy đo nhịp tim lớn: hai nhịp rồi đường phẳng; bạch tuộc nhỏ phụt nước bên dưới'
+  layers:
+  - bubbles
+  - screen
+  - oct
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: screen
+    recipe: pulse_opacity
+    lo: 0.7
+    hi: 1.0
+    period_s: 1.0
+  - layer: oct
+    recipe: bob
+    amp: 30
+    ax: 90
+    period_s: 0.9
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-HOI-BT
+  file: assets/A-HOI-BT.svg
+  kind: scene
+  description: Bạch tuộc lơ lửng, quả tim mờ thấy qua thân; rạn san hô
+  layers:
+  - oct
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oct
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-BO
+  file: assets/A-BO.svg
+  kind: scene
+  description: Bạch tuộc bò bằng tám tay xoè trên đáy cát cạnh rạn san hô
+  layers:
+  - oct
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oct
+    recipe: bob
+    amp: 30
+    ax: 90
+    period_s: 2.0
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-KL-3TIM
+  file: assets/A-KL-3TIM.svg
+  kind: scene
+  description: 'Kính lúp đặt lên thân bạch tuộc: thấy tim lớn ở giữa, hai tim nhỏ cạnh hai mang, mạch máu xanh'
+  layers:
+  - oct
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: pulse_opacity
+    lo: 0.85
+    hi: 1.0
+    period_s: 0.9
+  - layer: oct
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-KL-MANG
+  file: assets/A-KL-MANG.svg
+  kind: scene
+  description: 'Kính lúp: chấm máu chạy qua mang về tim lớn rồi toả đi'
+  layers:
+  - oct
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+  - layer: oct
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-TIM-DAY
+  file: assets/A-TIM-DAY.svg
+  kind: scene
+  description: 'Tim chính như cái túi: mạch xanh đổ máu vào, túi đầy rồi đẩy máu ra ống dưới'
+  layers:
+  - veins
+  - heart
+  - fill
+  - drops
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: fill
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+  - layer: drops
+    recipe: bob
+    amp: 30
+    ax: 60
+    period_s: 0.9
+- id: A-HUT-BOP
+  file: assets/A-HUT-BOP.svg
+  kind: scene
+  description: Bạch tuộc thân bóp lại, nước được hút vào phía trên và phụt ra ống bên hông
+  layers:
+  - inflow
+  - jet
+  - oct
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: inflow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: jet
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.5
+  - layer: oct
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+- id: A-LAO
+  file: assets/A-LAO.svg
+  kind: scene
+  description: Bạch tuộc lao sang phải, vệt bong bóng và tia nước phía sau, mũi tên chỉ hướng
+  layers:
+  - trail
+  - oct
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oct
+    recipe: bob
+    amp: 40
+    ax: 90
+    period_s: 0.8
+  - layer: trail
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.6
+  - layer: arrow
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+- id: A-KL-EP
+  file: assets/A-KL-EP.svg
+  kind: scene
+  description: 'Kính lúp: thành thân siết vào (mũi tên ép), mạch máu về tim bị ép dẹt'
+  layers:
+  - oct
+  - lens
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.7
+  - layer: oct
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.7
+- id: A-COT
+  file: assets/A-COT.svg
+  kind: scene
+  description: 'Hai cột so sánh: cột đỏ cao (áp lực cú bóp) và cột xanh rất thấp (áp lực máu về tim); biểu tượng bạch tuộc và mạch máu dưới chân cột'
+  layers:
+  - bars
+  - icons
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.7
+    hi: 1.0
+    period_s: 1.0
+  - layer: icons
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.2
+- id: A-ONG-NUOC
+  file: assets/A-ONG-NUOC.svg
+  kind: scene
+  description: 'Vườn nhà: đôi chân đứng lên ống nước tưới cây, vòi đầu kia chỉ nhỏ vài giọt, dấu X đỏ'
+  layers:
+  - hose
+  - water
+  - dep
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dep
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.8
+  - layer: water
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 0.8
+  - layer: hose
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-KL-XEP
+  file: assets/A-KL-XEP.svg
+  kind: scene
+  description: 'Kính lúp: tim chính xẹp, viền đứt, mạch ép dẹt; ô máy đo đường phẳng'
+  layers:
+  - oct
+  - lens
+  - ecg
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ecg
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.0
+  - layer: lens
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-LO-LUNG
+  file: assets/A-LO-LUNG.svg
+  kind: scene
+  description: Bạch tuộc lơ lửng, chớp mắt
+  layers:
+  - bubbles
+  - oct
+  - blink
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oct
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 1.6
+  - layer: blink
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.4
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-KL-VE
+  file: assets/A-KL-VE.svg
+  kind: scene
+  description: 'Kính lúp: mạch phồng lại, chấm máu chảy về tim, tim đỏ căng; máy đo nhấp nhô'
+  layers:
+  - oct
+  - lens
+  - ecg
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ecg
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.6
+  - layer: lens
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.0
+- id: A-OXY
+  file: assets/A-OXY.svg
+  kind: scene
+  description: Bạch tuộc phụt nước, thanh dự trữ ô xi bên trái tụt dần
+  layers:
+  - tank
+  - level
+  - jet
+  - oct
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: level
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.6
+  - layer: oct
+    recipe: bob
+    amp: 30
+    ax: 90
+    period_s: 0.9
+  - layer: jet
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.45
+- id: A-VAI-MET
+  file: assets/A-VAI-MET.svg
+  kind: scene
+  description: Thước đo dưới đáy cát, đường đi ngắn rồi bạch tuộc dừng, thanh ô xi gần cạn
+  layers:
+  - tank
+  - level
+  - ruler
+  - path
+  - oct
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: path
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.9
+  - layer: level
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 0.5
+  - layer: oct
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+- id: A-BO-TIM
+  file: assets/A-BO-TIM.svg
+  kind: scene
+  description: Bạch tuộc bò trên đáy cát, tim đỏ căng thấy qua thân
+  layers:
+  - oct
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: oct
+    recipe: bob
+    amp: 30
+    ax: 90
+    period_s: 2.0
+  - layer: bubbles
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-CHIA-DOI
+  file: assets/A-CHIA-DOI.svg
+  kind: scene
+  description: 'Chia đôi: trên bạch tuộc bơi với tim xẹp, dưới bạch tuộc bò với tim đỏ khoẻ'
+  layers:
+  - top
+  - bot
+  - heart
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: top
+    recipe: bob
+    amp: 20
+    ax: 90
+    period_s: 0.8
+  - layer: bot
+    recipe: bob
+    amp: 14
+    ax: 90
+    period_s: 2.0
+  - layer: heart
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+- id: A-THOAT
+  file: assets/A-THOAT.svg
+  kind: scene
+  description: Cá xám lớn bên trái, bạch tuộc phụt mực đen rồi lao lên phải
+  layers:
+  - fish
+  - ink
+  - oct
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ink
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+  - layer: oct
+    recipe: bob
+    amp: 40
+    ax: 120
+    period_s: 0.7
+  - layer: fish
+    recipe: bob
+    amp: 16
+    ax: 90
+    period_s: 1.0
+- id: A-CA-NGUA
+  file: assets/A-CA-NGUA.svg
+  kind: scene
+  description: 'Teaser: cá ngựa cam bụng tròn dưới nước xanh, bong bóng'
+  layers:
+  - horse
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: horse
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+  - layer: bubbles
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.0
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers: []
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao tim lại dừng?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — bò thì máu chảy gấp đôi
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — bò để tim đập
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless
