@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Ghép đủ 19 khung bằng hình thật (/tmp/cn_c1.png, /tmp/cn_c2.png, rồi ghép lại 2 khung đã sửa). Mỗi khung có một vật chính lớn nhất: bố đẻ con (S01-01/02), bố mẹ và dấu hỏi (S01-03), vòng đứt quanh túi (S01-04), dòng trứng (S02-01), mặt cắt túi (S03), chấm hormone + bình sữa (S04-01), hai chuỗi gene (S04-02), lịch hai ngày (S05-02), vòng thay phiên (S05-03), cá lớn (S06-01), sao biển (S06-04).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Đối chiếu từng khung với lời và giải phẫu: cá ngựa nhìn nghiêng thấy một mắt, mõm chúi xuống, mũ gai, đuôi cuộn; bố có túi, mẹ bụng thon. Đã sửa: cá con lúc đầu tuôn ra quanh mõm (sai: như nhả từ miệng), nay tuôn từ miệng túi toả sang phải; dòng trứng lúc đầu quá nhỏ và khuất sau thân mẹ, nay đi theo vòng cung từ ống của mẹ vào miệng túi bố; chữ S01-04 đè đầu cá và Khỉ S04-01 che bình sữa đã dời. Mặt cắt túi: mạch đỏ, xanh quanh trứng; phôi lớn dần ở cảnh dinh dưỡng.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: 'SFX: whoosh khung 0 (đàn cá con tuôn), pop Khỉ S01-03, pop dòng trứng S02-01, pop dinh dưỡng S03-03, pop Khỉ S04-01 và S06-02, click nút theo dõi; mỗi âm gắn với lúc hình mới vào.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Phẳng có khối như các tập trước: thân cá ngựa gradient tâm sáng, túi gradient cát–cam có vệt sáng, đốt thân và vây vẽ nét mảnh; thành túi mặt cắt chuyển màu nhiều lớp.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: Chữ là từ khoá 2–5 từ; chữ khung 0 'bố đang đẻ con' nói trọn ý câu móc khi tắt tiếng (bài học số liệu Facebook 17/12).
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: SVG từ canh.py/cn.py; chuyển động lớp bob/pulse/twinkle, camera zoom_in và zoom_through từ túi vào mặt cắt đều có trong bộ dựng.
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Mọi hình vẽ gốc; không nhân vật có bản quyền; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung 0 chuyển động ngay (đàn cá con tuôn, máy quay phóng). Đoạn dài nhất S06-01 và S06-02 ~4,2 s có cá lớn lướt, tim đập; các khung khác ≤ 4,0 s.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: Cùng hai con cá ngựa (cn.py) xuyên suốt; vòng đứt quanh túi ở S01-04 dẫn sang zoom_through vào mặt cắt túi S03-01; mặt cắt giữ cùng vị trí 6 quả trứng ở 4 khung liền.
+  fix: ''
