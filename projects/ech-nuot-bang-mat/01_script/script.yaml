@@ -1,0 +1,288 @@
+meta:
+  title: Ếch nuốt mồi bằng chính đôi mắt
+  language: vi
+  target_duration_s: 70
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 70 giây, người xem giải thích lại được vì sao ếch dùng mắt để nuốt (không nhai được nên nuốt chửng; giữa mắt và miệng gần như không có xương, đáy hốc mắt là màng mềm; cơ sau mắt kéo nhãn cầu xuống ép con mồi về phía họng; không kéo mắt được thì phải nuốt gần gấp đôi số lần), và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: 'Levine, Monroy và Brainerd, J. Exp. Biol. 2004: Contribution of eye retraction to swallowing performance in the northern leopard frog'
+  url: https://journals.biologists.com/jeb/article/207/8/1361/14889
+  accessed: '2026-12-18'
+  note: hầu hết ếch nhái kéo mắt vào và nhắm mắt nhiều lần khi nuốt; phim X quang cho thấy mắt đi xuống và ra sau, chạm vào con mồi và đẩy nó về phía họng; cắt dây thần kinh để mắt không kéo vào được
+- id: SRC2
+  title: 'Discover Magazine: Frogs use their eyes to push food down while swallowing'
+  url: https://www.discovermagazine.com/frogs-use-their-eyes-to-push-food-down-while-swallowing-1818
+  accessed: '2026-12-18'
+  note: khi nuốt, mắt ếch tụt xuống về phía thực quản; khi không kéo mắt được, ếch cần gần gấp đôi số lần nuốt cho một con dế
+- id: SRC3
+  title: 'SICB: tóm tắt nghiên cứu Levine, Monroy, Brainerd'
+  url: https://sicb.org/?p=34751
+  accessed: '2026-12-18'
+  note: mắt di chuyển xuống dưới và ra sau, chạm con mồi và có vẻ ép nó về phía hầu
+- id: SRC4
+  title: 'Witzmann và cs., Integrative Organismal Biology 2019 (PMC7671152): eyeball movements in frogs and salamanders'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7671152
+  accessed: '2026-12-18'
+  note: vòm miệng ếch có những khoảng hở lớn; đáy hốc mắt là lớp màng đàn hồi, cho nhãn cầu lồi vào khoang miệng (kéo mắt vào)
+- id: SRC5
+  title: 'A-Z Animals (qua AOL): Eye-Powered Eating, Why Frogs Use Their Sight to Swallow'
+  url: https://www.aol.com/articles/eye-powered-eating-why-frogs-163200933.html
+  accessed: '2026-12-18'
+  note: cơ kéo nhãn cầu sau mắt; không có xương giữa mắt và thực quản nên cơ kéo mắt vào hốc; có thể kéo một hoặc cả hai mắt
+- id: SRC6
+  title: 'Gizmodo: frogs use their eyeballs to push crickets down'
+  url: https://gizmodo.com/this-scientific-paper-proves-that-nature-never-stops-we-1682673599
+  accessed: '2026-12-18'
+  note: ếch chỉ có răng ở hàm trên; mắt giúp đẩy và giữ con mồi cho lưỡi đưa vào
+- id: SRC7
+  title: 'Mental Floss: Frogs Eat with Their Eyes, Literally'
+  url: https://www.mentalfloss.com/article/61893/frogs-eat-their-eyes-literally
+  accessed: '2026-12-18'
+  note: từ năm 1906 đã có người tả mắt cóc ấn xuống trong miệng giúp nuốt; mắt giúp lưỡi đẩy thức ăn, nhất là con mồi lớn; tới năm 2004 mới được thử nghiệm
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: ếch nhắm mắt không phải để thưởng thức mà dùng mắt để nuốt; trả lời sớm'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Con ếch này đang nuốt con dế, bằng chính đôi mắt của nó.
+    visual: 'Khung 0 đang chuyển động: ếch xanh ngậm con dế bên bờ ao, hai mắt tụt xuống rồi trồi lên'
+    on_screen_text: 'nuốt mồi
+
+      bằng mắt'
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 2.9
+  - id: S01-02
+    kind: voice
+    text: Mỗi lần nuốt, hai con mắt tụt hẳn vào trong đầu.
+    visual: 'Cận mặt ếch: hai mắt lồi chìm xuống thành hai vệt, mũi tên chỉ xuống'
+    on_screen_text: 'mắt tụt
+
+      vào đầu'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.5
+  - id: S01-03
+    kind: voice
+    text: Nhắm mắt cho ngon miệng à? Không phải.
+    visual: Ếch nhắm mắt, dấu hỏi; Khỉ thắc mắc
+    on_screen_text: 'nhắm mắt
+
+      cho ngon?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 1.8
+  - id: S01-04
+    kind: voice
+    text: Hai nhãn cầu đang ấn xuống, đẩy con mồi vào cổ họng.
+    visual: 'Mặt cắt đầu ếch: hai nhãn cầu ép xuống lên con dế trong miệng, mũi tên về phía họng'
+    on_screen_text: 'mắt đẩy
+
+      con mồi'
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 2.7
+- id: S02
+  title: Vì sao cần
+  purpose: Ếch không nhai được, phải nuốt chửng; lưỡi cần thêm lực
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Ếch chỉ có răng nhỏ ở hàm trên, nên không nhai được.
+    visual: 'Miệng ếch há: hàng răng nhỏ li ti ở hàm trên, hàm dưới trơn'
+    on_screen_text: 'không nhai
+
+      được'
+    source_ids:
+    - SRC6
+    est_duration_s: 2.7
+  - id: S02-02
+    kind: voice
+    text: Nó phải nuốt chửng cả con mồi.
+    visual: Con dế nguyên con trôi vào miệng ếch
+    on_screen_text: nuốt chửng
+    source_ids:
+    - SRC6
+    - SRC7
+    est_duration_s: 1.6
+  - id: S02-03
+    kind: voice
+    text: Lưỡi giúp đẩy, nhưng với con mồi to, lưỡi cần thêm một trợ thủ.
+    visual: Lưỡi ếch đẩy con dế to, kẹt lại; dấu chấm than
+    on_screen_text: 'lưỡi cần
+
+      trợ thủ'
+    source_ids:
+    - SRC7
+    est_duration_s: 3.1
+- id: S03
+  title: Mắt chui vào miệng
+  purpose: 'Cơ chế: không có xương ngăn, đáy hốc mắt là màng mềm trên vòm miệng; cơ kéo mắt xuống; X quang thấy mắt ép mồi'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Bí mật nằm dưới mắt: giữa mắt và miệng ếch gần như không có xương ngăn.'
+    visual: 'Sọ ếch nhìn từ trên: hai hốc mắt to rỗng, vòm miệng có khoảng hở lớn'
+    on_screen_text: 'không có
+
+      xương ngăn'
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 3.5
+  - id: S03-02
+    kind: voice
+    text: Đáy hốc mắt chỉ là một lớp màng mềm, nằm ngay trên vòm miệng.
+    visual: 'Mặt cắt: nhãn cầu nằm trên lớp màng mỏng, ngay dưới là khoang miệng'
+    on_screen_text: 'màng mềm
+
+      trên vòm miệng'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S03-03
+    kind: voice
+    text: Một bó cơ sau mắt co lại, kéo nhãn cầu xuống, lồi vào trong miệng.
+    visual: Bó cơ đỏ sau mắt co ngắn, nhãn cầu lún xuống, màng võng vào khoang miệng
+    on_screen_text: 'cơ kéo
+
+      mắt xuống'
+    source_ids:
+    - SRC5
+    est_duration_s: 3.3
+  - id: S03-04
+    kind: voice
+    text: Phim X quang cho thấy mắt chạm vào con mồi và ép nó về phía họng.
+    visual: 'Khung phim X quang xám: bóng sọ ếch, hai mắt tròn ép lên bóng con dế, mũi tên về họng'
+    on_screen_text: 'X quang:
+
+      mắt ép mồi'
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 3.5
+  - id: S03-05
+    kind: voice
+    text: Mắt còn giữ chặt con mồi lại, để lưỡi đẩy tiếp vào trong.
+    visual: Mắt ép giữ con dế, lưỡi đẩy từ dưới
+    on_screen_text: 'mắt giữ,
+
+      lưỡi đẩy'
+    source_ids:
+    - SRC6
+    est_duration_s: 2.9
+  - id: S03-06
+    kind: voice
+    text: Ếch có thể kéo một mắt, hoặc cả hai mắt cùng lúc.
+    visual: 'Ếch nhìn thẳng: lần lượt một mắt tụt, rồi cả hai'
+    on_screen_text: 'một mắt
+
+      hay hai mắt'
+    source_ids:
+    - SRC5
+    est_duration_s: 2.7
+- id: S04
+  title: Thí nghiệm
+  purpose: 'Câu móc giữa video: mắt có giúp thật không; thí nghiệm 2004: không kéo mắt được thì nuốt gần gấp đôi số lần'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Nhưng mắt có giúp thật, hay chỉ tình cờ?
+    visual: Ếch và cái cân hỏi, Khỉ ngạc nhiên
+    on_screen_text: 'giúp thật
+
+      hay tình cờ?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.0
+  - id: S04-02
+    kind: voice
+    text: Từ năm một nghìn chín trăm lẻ sáu, người ta đã tả mắt cóc ấn sâu vào miệng khi nuốt, nhưng chưa ai kiểm chứng.
+    visual: Trang sách cũ ố vàng có hình con cóc vẽ tay, dấu hỏi
+    on_screen_text: 'tả từ
+
+      năm 1906'
+    source_ids:
+    - SRC7
+    est_duration_s: 5.5
+  - id: S04-03
+    kind: voice
+    text: Năm hai nghìn không trăm lẻ bốn, các nhà khoa học làm cho ếch không kéo mắt xuống được nữa.
+    visual: 'Phòng thí nghiệm: ếch trên đĩa, nhãn mắt có dấu khoá'
+    on_screen_text: 'thí nghiệm
+
+      năm 2004'
+    source_ids:
+    - SRC1
+    - SRC7
+    est_duration_s: 4.4
+  - id: S04-04
+    kind: voice
+    text: 'Kết quả: ếch phải nuốt gần gấp đôi số lần mới xong một con dế.'
+    visual: 'Hai hàng vạch đếm: ếch thường ít vạch, ếch không kéo mắt gần gấp đôi'
+    on_screen_text: 'nuốt gần
+
+      gấp đôi'
+    source_ids:
+    - SRC2
+    est_duration_s: 3.3
+- id: S05
+  title: Khép và tập sau
+  purpose: 'Chi tiết đáng chia sẻ: ăn bằng mắt là nghĩa đen; mẹo quan sát kèm lý do; tập sau cú'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Với ếch, ăn bằng mắt là nghĩa đen.
+    visual: Ếch nháy mắt, con dế đã biến mất; Khỉ vui
+    on_screen_text: 'ăn bằng mắt
+
+      nghĩa đen'
+    source_ids:
+    - SRC7
+    sfx:
+    - pop
+    est_duration_s: 1.8
+  - id: S05-02
+    kind: voice
+    text: 'Lần tới thấy ếch nuốt mồi, hãy nhìn đôi mắt: mỗi lần mắt tụt xuống là một lần nó đang đẩy mồi.'
+    visual: Ếch bên bờ ao, vòng tròn đánh dấu quanh mắt, mắt tụt xuống
+    on_screen_text: 'nhìn mắt
+
+      khi ếch nuốt'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.9
+  - id: S05-03
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: mặt ao gợn sóng'
+  - id: S05-04
+    kind: voice
+    text: 'Tập sau: có con vật không đảo mắt được, nên phải quay cả cổ.'
+    visual: Con cú trên cành quay đầu ra sau, dấu hỏi
+    on_screen_text: 'không đảo
+
+      mắt được?'
+    source_ids: []
+    est_duration_s: 3.1
+  - id: S05-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ vẫy tay, nút đăng ký'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
