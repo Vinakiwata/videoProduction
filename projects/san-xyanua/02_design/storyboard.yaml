@@ -1,0 +1,1094 @@
+meta:
+  title: Củ sắn bạn luộc có chứa chất sinh ra xyanua
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Củ sắn vỏ nâu có vằn, mặt cắt ruột trắng có lõi xơ; khúc sắn luộc vàng ngà. Cách dẫn hình tập này là tế bào sắn vẽ như chiếc két hai ngăn (thành xanh có hạt men xanh lam, túi giữa vàng chứa hạt linamarin), nối với mìn hai ngăn của tập tỏi. Một mạch hình liền, bếp quê, rổ sắn luộc, két hai ngăn, vỡ ra sinh khí, ba bước sơ chế, lá sắn, đắng thì bỏ, trạm y tế. Khung đầu đang chuyển động và chữ đọc được khi tắt tiếng. Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #6'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-MO
+  kind: scene
+  description: 'Bếp quê: rổ khúc sắn luộc bốc hơi, cạnh đó củ sắn sống bẻ đôi có làn khí xám bay lên'
+  colors:
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-SAY
+  kind: scene
+  description: Bát sắn luộc, vòng xoáy chóng mặt, biểu tượng chữ thập đỏ cấp cứu
+  colors:
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-MAM
+  kind: scene
+  description: Mâm cơm quê có đĩa sắn luộc, dấu hỏi cam
+  colors:
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHOA
+  kind: scene
+  description: Ổ khoá cam trên củ sắn, ba vòng tròn đánh số bằng chấm 1, 2, 3
+  colors:
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CELL-NGAN
+  kind: scene
+  description: 'Tế bào sắn như chiếc két hai ngăn: thành xanh dày có hạt men xanh lam, túi giữa vàng chứa hạt linamarin'
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CELL-TACH
+  kind: scene
+  description: 'Két hai ngăn có hai vòng đứt: vòng cam quanh túi vàng, vòng xanh quanh thành'
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CELL-YEN
+  kind: scene
+  description: Két hai ngăn nguyên vẹn, dấu tích xanh
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CELL-VO
+  kind: scene
+  description: Két vỡ thành bốn mảnh, vết nứt nâu, hạt men chưa chạm hạt vàng
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CELL-NO
+  kind: scene
+  description: Két vỡ, hạt men xanh bám vào hạt vàng, làn khí xám bốc lên
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CHUOT
+  kind: scene
+  description: Con chuột cắn củ sắn sống, làn khí xám quanh đầu
+  colors:
+  - '#0A2A66'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8C8C94'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BOC
+  kind: scene
+  description: Củ sắn đã bóc trắng, vỏ nâu cuộn rơi xuống, hai đầu củ bị cắt rời, con dao
+  colors:
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NGAM
+  kind: scene
+  description: Chậu nước ngâm khúc sắn, nước đục, ca nước đổ thêm nước sạch
+  colors:
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LUOC
+  kind: scene
+  description: Nồi luộc sắn mở vung trên bếp lửa, làn khí xám bay khỏi nồi
+  colors:
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LA
+  kind: scene
+  description: 'Cành lá sắn xẻ bảy thuỳ, củ sắn bên dưới, hai cột so sánh: cột lá cao, cột củ thấp'
+  colors:
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-GIA
+  kind: scene
+  description: Cối giã lá sắn, nồi luộc lá mở vung bên cạnh
+  colors:
+  - '#2F7A3A'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DANG
+  kind: scene
+  description: Khúc sắn luộc, gương mặt nhăn vì đắng, dấu X đỏ, thùng rác
+  colors:
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-Y-TE
+  kind: scene
+  description: Biển trạm y tế chữ thập xanh lá, mũi tên chỉ đường
+  colors:
+  - '#0A2A66'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CA-NHA
+  kind: scene
+  description: Nồi sắn mở vung bốc hơi, hai người nhà đứng hai bên
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NGAT
+  kind: scene
+  description: 'Ngắt nghỉ: hơi nước bay lên trong bếp'
+  colors:
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-RAU-MUI
+  kind: scene
+  description: 'Teaser: bó rau mùi xanh, bánh xà phòng trắng có bong bóng'
+  colors:
+  - '#2F7A3A'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — sao vẫn ăn được?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — lá gấp 10 lần
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — luộc mở vung
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Đảo ngược ngay khung 0, đọc được khi tắt tiếng, gọi cả hai tên Bắc, Nam: sắn, củ mì sinh ra xyanua'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sắn, củ mì
+
+      sinh ra xyanua'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Vị giác kỳ lạ #6'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (khí xám và hơi nước bay, máy quay phóng); chữ 80 px nói trọn ý khi tắt tiếng; nhãn loạt.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bằng chứng: say sắn, nặng phải cấp cứu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: say sắn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi mâu thuẫn: bao đời vẫn ăn mà không sao; Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sao vẫn
+
+      ăn được?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 8
+      y: 62
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: 'Lời hứa: chất độc bị khoá, ba bước tháo ngòi'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-KHOA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '3 bước
+
+      tháo ngòi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Tế bào sắn như mìn hai ngăn của tép tỏi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.06
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-CELL-NGAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mìn hai ngăn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Một ngăn chứa linamarin, men nằm ở thành
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CELL-TACH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tách riêng
+
+      hai ngăn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Nguyên vẹn thì vô hại
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CELL-YEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nguyên vẹn
+
+      là vô hại'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Gọt, cắn, giã làm tế bào vỡ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CELL-VO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tế bào vỡ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Men gặp linamarin, sinh khí xyanua
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CELL-NO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'sinh khí
+
+      xyanua'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Cắn sống là nuốt quả mìn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CHUOT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cắn sống
+
+      là trúng mìn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Bước 1: bóc vỏ, bỏ hai đầu và xơ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: '1. bóc vỏ,
+
+      bỏ hai đầu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Bước 2: ngâm nước, thay nước'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NGAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 2. ngâm nước
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Bước 3: luộc chín, mở vung; Khỉ vui'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 3. luộc mở vung
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 8
+      y: 20
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu móc giữa video: lá sắn gấp khoảng 10 lần củ; Khỉ ngạc nhiên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'lá: gấp 10 lần'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 20
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Lá phải giã và luộc kỹ hơn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giã, luộc kỹ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Nếm thấy đắng thì bỏ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đắng thì bỏ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 1
+  purpose: Chóng mặt, buồn nôn thì đến cơ sở y tế
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-Y-TE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đến cơ sở y tế
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: 'Chi tiết đáng chia sẻ: luộc mở vung, nói cả nhà vì sao'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CA-NHA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'luộc sắn
+
+      nhớ mở vung'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-03-a
+  segment: S06-03
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S06-04-a
+  segment: S06-04
+  span:
+  - 0
+  - 1
+  purpose: 'Nối tập sau: rau mùi vị xà phòng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-RAU-MUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tập sau:
+
+      rau có vị xà phòng?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S06-05-a
+  segment: S06-05
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

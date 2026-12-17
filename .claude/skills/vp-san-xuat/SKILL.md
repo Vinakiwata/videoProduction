@@ -237,3 +237,4 @@ Cá mập Greenland: 45,9% ở lại, xem trung bình 22 s/79 s, còn 25% ở gi
 - **Sau `final build` đọc `activity.json` dead_segments**: đoạn ≥ 4 s là sửa motion của cảnh đó (biên độ ≥ 40 px hoặc vật chính lắc), không để vàng.
 - **Giải phẫu đúng:** con vật nhìn chính diện phải đủ hai mắt; vật bơi phản lực thì tia nước ở phía sau. Soát giải phẫu trước khi gửi khung.
 - **Đoạn tài liệu số liệu thật của kênh:** `claude/thuat-toan-youtube-facebook.md` trong Project.
+- **Công thức `bob` trong `vp/web/player.js`: `amp` = biên độ DỌC (px), `ax` = biên độ NGANG (px), KHÔNG phải góc.** `ax: 90` làm hình lắc ngang 90 px (lỗi trứng trôi ở cá ngựa, két lệch ở sắn). Khí, hơi bay lên: `amp` 30–50, `ax` 0. Lắc ngang nhẹ: `ax` ≤ 12. Sau khi render, trích khung giữa mỗi khung hình để soát vật bị trôi lệch.

@@ -1,0 +1,494 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: 'Bếp quê: rổ khúc sắn luộc bốc hơi, cạnh đó củ sắn sống bẻ đôi có làn khí xám bay lên'
+  layers:
+  - basket
+  - steam
+  - raw
+  - gas
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gas
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.4
+  - layer: gas
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+  - layer: steam
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 1.6
+- id: A-SAY
+  file: assets/A-SAY.svg
+  kind: scene
+  description: Bát sắn luộc, vòng xoáy chóng mặt, biểu tượng chữ thập đỏ cấp cứu
+  layers:
+  - bowl
+  - spiral
+  - cross
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: spiral
+    recipe: rotate
+    period_s: 2.0
+  - layer: cross
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+- id: A-MAM
+  file: assets/A-MAM.svg
+  kind: scene
+  description: Mâm cơm quê có đĩa sắn luộc, dấu hỏi cam
+  layers:
+  - tray
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.9
+  - layer: tray
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-KHOA
+  file: assets/A-KHOA.svg
+  kind: scene
+  description: Ổ khoá cam trên củ sắn, ba vòng tròn đánh số bằng chấm 1, 2, 3
+  layers:
+  - lock
+  - nums
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lock
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: nums
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 0.9
+- id: A-CELL-NGAN
+  file: assets/A-CELL-NGAN.svg
+  kind: scene
+  description: 'Tế bào sắn như chiếc két hai ngăn: thành xanh dày có hạt men xanh lam, túi giữa vàng chứa hạt linamarin'
+  layers:
+  - cell
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cell
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-CELL-TACH
+  file: assets/A-CELL-TACH.svg
+  kind: scene
+  description: 'Két hai ngăn có hai vòng đứt: vòng cam quanh túi vàng, vòng xanh quanh thành'
+  layers:
+  - cell
+  - labels
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: labels
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: cell
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-CELL-YEN
+  file: assets/A-CELL-YEN.svg
+  kind: scene
+  description: Két hai ngăn nguyên vẹn, dấu tích xanh
+  layers:
+  - cell
+  - tick
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tick
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: cell
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 2.0
+- id: A-CELL-VO
+  file: assets/A-CELL-VO.svg
+  kind: scene
+  description: Két vỡ thành bốn mảnh, vết nứt nâu, hạt men chưa chạm hạt vàng
+  layers:
+  - cell
+  - crack
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cell
+    recipe: bob
+    amp: 4
+    ax: 8
+    period_s: 0.5
+  - layer: crack
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.6
+- id: A-CELL-NO
+  file: assets/A-CELL-NO.svg
+  kind: scene
+  description: Két vỡ, hạt men xanh bám vào hạt vàng, làn khí xám bốc lên
+  layers:
+  - cell
+  - gas
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gas
+    recipe: bob
+    amp: 50
+    ax: 0
+    period_s: 1.2
+  - layer: gas
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+- id: A-CHUOT
+  file: assets/A-CHUOT.svg
+  kind: scene
+  description: Con chuột cắn củ sắn sống, làn khí xám quanh đầu
+  layers:
+  - root
+  - mouse
+  - gas
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mouse
+    recipe: bob
+    amp: 4
+    ax: 8
+    period_s: 0.6
+  - layer: gas
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.4
+- id: A-BOC
+  file: assets/A-BOC.svg
+  kind: scene
+  description: Củ sắn đã bóc trắng, vỏ nâu cuộn rơi xuống, hai đầu củ bị cắt rời, con dao
+  layers:
+  - root
+  - peel
+  - ends
+  - knife
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: knife
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 0.8
+  - layer: peel
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.0
+  - layer: ends
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+- id: A-NGAM
+  file: assets/A-NGAM.svg
+  kind: scene
+  description: Chậu nước ngâm khúc sắn, nước đục, ca nước đổ thêm nước sạch
+  layers:
+  - basin
+  - cloudy
+  - jug
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cloudy
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+  - layer: jug
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-LUOC
+  file: assets/A-LUOC.svg
+  kind: scene
+  description: Nồi luộc sắn mở vung trên bếp lửa, làn khí xám bay khỏi nồi
+  layers:
+  - stove
+  - pot
+  - gas
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gas
+    recipe: bob
+    amp: 50
+    ax: 0
+    period_s: 1.2
+  - layer: gas
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: stove
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 0.4
+- id: A-LA
+  file: assets/A-LA.svg
+  kind: scene
+  description: 'Cành lá sắn xẻ bảy thuỳ, củ sắn bên dưới, hai cột so sánh: cột lá cao, cột củ thấp'
+  layers:
+  - leaf
+  - bars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaf
+    recipe: bob
+    amp: 4
+    ax: 8
+    period_s: 1.6
+  - layer: bars
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
+- id: A-GIA
+  file: assets/A-GIA.svg
+  kind: scene
+  description: Cối giã lá sắn, nồi luộc lá mở vung bên cạnh
+  layers:
+  - mortar
+  - pot
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mortar
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 0.5
+  - layer: pot
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-DANG
+  file: assets/A-DANG.svg
+  kind: scene
+  description: Khúc sắn luộc, gương mặt nhăn vì đắng, dấu X đỏ, thùng rác
+  layers:
+  - piece
+  - tongue
+  - x
+  - bin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: tongue
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 0.6
+- id: A-Y-TE
+  file: assets/A-Y-TE.svg
+  kind: scene
+  description: Biển trạm y tế chữ thập xanh lá, mũi tên chỉ đường
+  layers:
+  - sign
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sign
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: arrow
+    recipe: bob
+    amp: 0
+    ax: 20
+    period_s: 0.8
+- id: A-CA-NHA
+  file: assets/A-CA-NHA.svg
+  kind: scene
+  description: Nồi sắn mở vung bốc hơi, hai người nhà đứng hai bên
+  layers:
+  - pot
+  - people
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pot
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: people
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: hơi nước bay lên trong bếp'
+  layers:
+  - steam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: steam
+    recipe: bob
+    amp: 30
+    ax: 0
+    period_s: 1.6
+- id: A-RAU-MUI
+  file: assets/A-RAU-MUI.svg
+  kind: scene
+  description: 'Teaser: bó rau mùi xanh, bánh xà phòng trắng có bong bóng'
+  layers:
+  - herb
+  - soap
+  - bubbles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bubbles
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.2
+  - layer: herb
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 1.6
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers: []
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao vẫn ăn được?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — lá gấp 10 lần
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — luộc mở vung
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

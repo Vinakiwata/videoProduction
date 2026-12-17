@@ -1,0 +1,24 @@
+ATC-C01:
+  verdict: pass
+  evidence: 'Xem tờ khung mỗi 3 s (~62 s, 21 ô): khung đổi đều 2,2–3,8 s; năm khung két hai ngăn S02-01→S03-02 mỗi khung 2,2–3,8 s, không dồn. Không khung nào quá 4 s.'
+  fix: ''
+ATC-C02:
+  verdict: pass
+  evidence: 'Che lời, chỉ đọc chuỗi hình và chữ: sắn, củ mì sinh ra xyanua → say sắn → sao vẫn ăn được? → 3 bước tháo ngòi → mìn hai ngăn → tách riêng hai ngăn → nguyên vẹn là vô hại → tế bào vỡ → sinh khí xyanua → cắn sống là trúng mìn → 1. bóc vỏ → 2. ngâm nước → 3. luộc mở vung → lá: gấp 10 lần → đắng thì bỏ → đến cơ sở y tế → luộc sắn nhớ mở vung. Mạch hiểu được không cần lời.'
+  fix: ''
+ATC-C03:
+  verdict: na
+  fix: ''
+  evidence: manifest.voice_source = estimate, chưa có giọng; kiểm ở cổng voice và mix.
+ATC-C04:
+  verdict: pass
+  evidence: '0 s: rổ sắn luộc bốc hơi, khí xám bay từ củ sống bẻ đôi, zoom_in, chữ ''sắn, củ mì sinh ra xyanua'' + whoosh; ~3,3 s đổi sang say sắn; ~7 s câu hỏi + Khỉ thắc mắc + pop; trả lời từ ~13 s.'
+  fix: ''
+ATC-C05:
+  verdict: pass
+  evidence: 6 phần một mạch nhân quả; ước tính ~62 s, giọng thật dự kiến ~68 s, như bản thử độ dài tập cá ngựa.
+  fix: ''
+ATC-C06:
+  verdict: fail
+  fix: Kiểm lại nhịp ở cổng voice và timeline khi có giọng VieNeu từ máy chủ dự án.
+  evidence: Nhịp đang theo ước tính âm tiết (voice_source = estimate).

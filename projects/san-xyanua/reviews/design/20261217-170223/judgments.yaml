@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Ghép đủ 20 khung bằng hình thật (/tmp/sx_c1.png, /tmp/sx_c2.png, rồi ghép lại 3 khung đã sửa). Mỗi khung có một vật chính lớn nhất: rổ sắn luộc và củ sống bẻ đôi (S01-01), chữ thập cấp cứu (S01-02), mâm cơm (S01-03), ổ khoá (S01-04), két hai ngăn (S02, S03-01/02), chuột cắn (S03-03), củ đang bóc (S04-01), chậu ngâm (S04-02), nồi mở vung (S04-03), cột lá cao (S05-01), mặt nhăn đắng (S05-03), biển y tế (S06-01), rau mùi (S06-04).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Đối chiếu từng khung với lời: két hai ngăn có túi vàng (linamarin) ở giữa và men xanh lam ở thành, đúng SRC3 (men ở thành tế bào); vỡ ra thì men bám hạt vàng và sinh khí; nồi mở vung có khí bay khỏi nồi. Đã sửa: khúc sắn luộc trông như bánh phồng, nay là khúc tròn có lõi xơ; củ sống mảnh như xì gà, nay mập hơn; lưỡi như cái bát, nay là mặt nhăn vì đắng; củ đang bóc trông như đĩa bay, nay nửa bóc nửa còn vỏ với dải vỏ cuộn; hai cột lá/củ không có ký hiệu, nay có lá trên cột cao và khúc củ trên cột thấp màu cam, dời vào vùng an toàn; củ sống khung 0 dời khỏi cột nút bên phải.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: 'SFX: whoosh khung 0 (khí bay), pop Khỉ S01-03, pop ''mìn hai ngăn'' S02-01, pop ''sinh khí'' S03-02, pop Khỉ S04-03 và S05-01, click nút theo dõi; mỗi âm gắn với lúc hình mới vào.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Phẳng có khối như các tập trước: vỏ sắn gradient nâu có vằn, ruột gradient trắng–cát, thành tế bào gradient xanh, nồi gradient xám; bếp quê có cửa sổ và mặt bàn gỗ.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: Chữ là từ khoá 2–5 từ; chữ khung 0 'sắn, củ mì sinh ra xyanua' gọi cả tên Bắc và Nam, nói trọn ý khi tắt tiếng (2 dòng 80 px, DSN-A07 SẠCH); ba bước đánh số '1.', '2.', '3.' dễ nhớ để chia sẻ.
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: SVG từ canh.py; chuyển động lớp bob/pulse/twinkle/rotate, camera zoom_in và zoom_through vào két hai ngăn đều có trong bộ dựng.
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Mọi hình vẽ gốc; chữ thập đỏ chỉ là biểu tượng cấp cứu chung, chữ thập trạm y tế màu xanh lá; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung 0 chuyển động ngay (khí xám và hơi nước bay, máy quay phóng). Đoạn dài nhất S01-02, S02-01 ~3,8 s có chuyển động (vòng xoáy quay, két nhún); không khung nào quá 4 s.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: Cùng một kiểu củ và khúc sắn (canh.py) xuyên suốt, cùng gian bếp; két hai ngăn giữ nguyên vị trí qua 5 khung liền S02-01→S03-02; nồi mở vung lặp lại ở S04-03 và S06-02 để khép ý.
+  fix: ''
