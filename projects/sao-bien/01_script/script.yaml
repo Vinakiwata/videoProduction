@@ -1,0 +1,289 @@
+meta:
+  title: Sao biển nôn dạ dày ra ngoài để ăn
+  language: vi
+  target_duration_s: 70
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 70 giây, người xem giải thích lại được vì sao sao biển ăn được con vẹm to hơn miệng nó (hàng trăm chân ống hút kéo vỏ tới khi cơ khép vỏ mỏi, hé một khe nhỏ; sao biển lộn dạ dày qua miệng, luồn vào khe, tiết dịch tiêu hoá biến thịt vẹm thành nước rồi hút vào, cuối cùng thu dạ dày về), và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: 'NOAA Ocean Exploration: Circeaster sea star everting its stomach'
+  url: https://oceanexplorer.noaa.gov/okeanos/explorations/ex1504/logs/sept23/media/seastar.html
+  accessed: '2026-12-17'
+  note: sao biển đẩy dạ dày ra khỏi miệng (eversion), tiêu hoá con mồi bên ngoài cơ thể, chỉ thu dạ dày về khi đã hấp thụ thức ăn đã hoá lỏng
+- id: SRC2
+  title: 'Smithsonian Ocean: Echinoderms'
+  url: https://ocean.si.edu/ocean-life/invertebrates/echinoderms
+  accessed: '2026-12-17'
+  note: 'sao biển có hai phần dạ dày: dạ dày tim lộn ra qua miệng, dạ dày môn vị bên trong tiêu hoá tiếp'
+- id: SRC3
+  title: 'UT Marine Science Institute, Science and the Sea: Liquid Lunch'
+  url: https://utmsi.utexas.edu/science-and-the-sea/radio-program/liquid-lunch/
+  accessed: '2026-12-17'
+  note: chân ống như giác hút kéo vỏ; khe hé quá nhỏ để thò tay vào nên sao biển luồn dạ dày vào, hoá lỏng con mồi rồi thu dạ dày về
+- id: SRC4
+  title: 'Espace pour la vie, Biodôme Montréal: Common sea star'
+  url: https://espacepourlavie.ca/en/biodome-fauna/common-sea-star
+  accessed: '2026-12-17'
+  note: kéo co dài với hàng trăm chân ống; cơ của con mồi mỏi, vỏ hé, sao biển đưa dạ dày vào tiêu hoá tại chỗ
+- id: SRC5
+  title: 'Encyclopedia.com (Grzimek): Sea Stars, Asteroidea'
+  url: https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/sea-stars-asteroidea
+  accessed: '2026-12-17'
+  note: có mạng thần kinh nhưng không có não; lộn dạ dày ra qua miệng; chân ống có giác bám
+- id: SRC6
+  title: 'Espace pour la vie, Biodôme Montréal: Common sea star (khẩu phần)'
+  url: https://espacepourlavie.ca/en/biodome-fauna/common-sea-star
+  accessed: '2026-12-17'
+  note: sao biển thường ăn được tới 10 con nhuyễn thể trong 24 giờ; có hàng trăm chân hút
+- id: SRC7
+  title: 'Lumen Learning, Biology labs: Echinoderms'
+  url: https://courses.lumenlearning.com/bio2labs/chapter/reading-echinoderms/
+  accessed: '2026-12-17'
+  note: tiêu hoá hoàn tất ở dạ dày môn vị và các tuyến tiêu hoá trong các cánh
+- id: SRC8
+  title: 'NOAA Ocean Service: Is a starfish a fish?'
+  url: https://oceanservice.noaa.gov/facts/starfish.html
+  accessed: '2026-12-17'
+  note: nước biển thay cho máu, bơm chất dinh dưỡng qua hệ mạch nước; chân ống giúp di chuyển và giữ mồi
+- id: SRC9
+  title: 'Discover Wildlife (BBC Wildlife): Common starfish predation facts'
+  url: https://www.discoverwildlife.com/animal-facts/marine-animals/common-starfish-predation-facts
+  accessed: '2026-12-17'
+  note: sao biển thường không có não và máu, hút nước biển để vận chuyển thức ăn và ô xi; bám mồi bằng hàng nghìn chân ống
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược ngay khung 0: sao biển ăn bằng dạ dày lộn ra ngoài; bằng chứng không răng, miệng nhỏ; câu hỏi mâu thuẫn vỏ khép chặt; lời hứa kéo co'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Con sao biển này đang ăn, bằng cái dạ dày lộn ra ngoài cơ thể.
+    visual: 'Khung 0 đang chuyển động: sao biển cam ôm con vẹm trên đá, một túi dạ dày mỏng màu kem phồng ra từ giữa thân, phập phồng'
+    on_screen_text: 'ăn bằng dạ dày
+
+      lộn ra ngoài'
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.3
+  - id: S01-02
+    kind: voice
+    text: Nó không có răng, không có hàm, miệng lại nhỏ hơn con mồi nhiều.
+    visual: 'Lật sao biển xem mặt dưới: miệng tròn nhỏ ở giữa, không răng; năm cánh có hàng chân ống'
+    on_screen_text: 'không răng,
+
+      không hàm'
+    source_ids:
+    - SRC3
+    - SRC5
+    est_duration_s: 3.1
+  - id: S01-03
+    kind: voice
+    text: Con vẹm thì khép vỏ thật chặt. Vậy làm sao sao biển ăn được nó?
+    visual: Con vẹm đen khép chặt hai mảnh vỏ; dấu hỏi cam; Khỉ thắc mắc
+    on_screen_text: 'vỏ khép chặt
+
+      ăn bằng cách nào?'
+    source_ids:
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S01-04
+    kind: voice
+    text: Câu trả lời là một trận kéo co, và sao biển thắng nhờ kiên nhẫn.
+    visual: Sợi dây kéo co biểu tượng giữa sao biển và vẹm
+    on_screen_text: 'một trận
+
+      kéo co'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.3
+- id: S02
+  title: Kéo co
+  purpose: Chân ống hút kéo hai mảnh vỏ liên tục tới khi cơ khép vỏ của vẹm mỏi và hé một khe nhỏ
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Sao biển trèo lên con vẹm, bám hai mảnh vỏ bằng hàng trăm chân ống như giác hút.
+    visual: 'Mặt cắt nghiêng: sao biển trùm lên vẹm, hàng chân ống trong suốt đầu tròn dính vào hai mảnh vỏ'
+    on_screen_text: 'hàng trăm
+
+      chân ống'
+    source_ids:
+    - SRC4
+    - SRC6
+    est_duration_s: 4.0
+  - id: S02-02
+    kind: voice
+    text: Các chân ống thay phiên nhau kéo, còn cơ khép vỏ của vẹm phải gồng không nghỉ.
+    visual: Chân ống co giãn lần lượt từng nhóm; bên trong vẹm, sợi cơ khép vỏ đỏ căng ra, nhấp nháy
+    on_screen_text: 'cơ vẹm
+
+      gồng không nghỉ'
+    source_ids:
+    - SRC4
+    est_duration_s: 3.8
+  - id: S02-03
+    kind: voice
+    text: Tới khi cơ mỏi, vỏ hé ra một khe nhỏ. Chừng đó là đủ.
+    visual: Cơ khép vỏ nhạt màu dần; hai mảnh vỏ hé ra một khe hẹp, vạch sáng ở khe
+    on_screen_text: 'hé một khe
+
+      là đủ'
+    source_ids:
+    - SRC4
+    - SRC3
+    sfx:
+    - pop
+    est_duration_s: 3.1
+- id: S03
+  title: Lộn dạ dày
+  purpose: 'Góc nhìn từ trong vỏ vẹm: dạ dày lộn ra qua miệng như lộn chiếc tất, luồn qua khe, phủ lên thịt vẹm; câu móc giữa video'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Sao biển đẩy dạ dày ra khỏi miệng, lộn ngược ra ngoài như bạn lộn chiếc tất.
+    visual: 'Bên trái: chiếc tất lộn trái minh hoạ; bên phải: dạ dày màu kem lộn ra từ miệng sao biển cùng nhịp'
+    on_screen_text: 'lộn dạ dày
+
+      như lộn tất'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.8
+  - id: S03-02
+    kind: voice
+    text: Dạ dày mềm và mỏng, lách qua khe hẹp, phủ kín lên thịt vẹm.
+    visual: 'Góc máy đặt trong vỏ vẹm nhìn ra khe: màng dạ dày mỏng tràn qua khe như tấm vải, phủ dần lên thịt vẹm cam'
+    on_screen_text: 'lách qua
+
+      khe hẹp'
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 3.1
+  - id: S03-03
+    kind: voice
+    text: Và bữa ăn bắt đầu ngay bên ngoài cơ thể nó.
+    visual: Phóng to màng dạ dày bao lấy thịt vẹm, giọt dịch vàng nhỏ ra
+    on_screen_text: 'tiêu hoá
+
+      bên ngoài'
+    source_ids:
+    - SRC1
+    sfx:
+    - bubble
+    est_duration_s: 2.5
+- id: S04
+  title: Ăn món súp
+  purpose: Dịch tiêu hoá biến thịt thành nước sệt, hút vào, thu dạ dày về; dạ dày thứ hai trong thân; một ngày ăn tới mười con
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Dịch tiêu hoá làm thịt vẹm tan dần, thành một thứ nước sệt như cháo.
+    visual: Thịt vẹm co nhỏ dần, chuyển thành dòng nước sệt màu kem chảy về phía dạ dày
+    on_screen_text: 'tan thành
+
+      nước sệt'
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: Sao biển hút nước đó vào, rồi thu dạ dày về trong thân.
+    visual: Dòng chấm chạy dọc màng dạ dày về miệng; dạ dày thu dần vào giữa thân; vỏ vẹm rỗng còn lại
+    on_screen_text: 'hút vào,
+
+      thu dạ dày về'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 2.9
+  - id: S04-03
+    kind: voice
+    text: Bên trong còn dạ dày thứ hai, cùng các tuyến dọc năm cánh, tiêu hoá nốt bữa ăn.
+    visual: 'Mặt cắt thân sao biển: dạ dày thứ hai ở giữa, năm nhánh tuyến tiêu hoá chạy dọc năm cánh, sáng lần lượt'
+    on_screen_text: 'dạ dày thứ hai
+
+      trong thân'
+    source_ids:
+    - SRC2
+    - SRC7
+    est_duration_s: 4.0
+  - id: S04-04
+    kind: voice
+    text: Cứ thế, một con sao biển có thể ăn tới mười con sò, vẹm mỗi ngày.
+    visual: Mười vỏ sò, vẹm rỗng lần lượt bật ra thành hàng; bộ đếm 1 tới 10
+    on_screen_text: 'tới 10 con
+
+      mỗi ngày'
+    source_ids:
+    - SRC6
+    sfx:
+    - pop
+    est_duration_s: 3.5
+- id: S05
+  title: Khép và tập sau
+  purpose: 'Chi tiết đáng chia sẻ: không não, không máu; mẹo kèm lý do; tập sau ếch đông cứng'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Điều lạ nhất: làm được tất cả những việc đó, sao biển không hề có não.'
+    visual: Sao biển với mạng thần kinh hình vòng quanh miệng và năm dây chạy dọc cánh sáng lên; dấu gạch qua hình bộ não
+    on_screen_text: không có não
+    source_ids:
+    - SRC5
+    - SRC8
+    sfx:
+    - pop
+    est_duration_s: 3.5
+  - id: S05-02
+    kind: voice
+    text: Nó cũng không có máu. Nước biển chạy trong thân nó thay cho máu.
+    visual: Dòng chấm xanh nước biển chạy qua các ống trong năm cánh
+    on_screen_text: 'nước biển
+
+      thay máu'
+    source_ids:
+    - SRC8
+    est_duration_s: 3.1
+  - id: S05-03
+    kind: voice
+    text: 'Vì vậy, gặp sao biển ở bãi đá, đừng nhấc nó lên khỏi nước lâu: nó thở bằng da và chân ống.'
+    visual: Bàn tay hoạt hình đặt sao biển nhẹ lại xuống vũng nước đá; chấm khí nhỏ quanh da
+    on_screen_text: 'đừng nhấc
+
+      khỏi nước lâu'
+    source_ids:
+    - SRC9
+    - SRC8
+    est_duration_s: 4.9
+  - id: S05-04
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: sóng nhẹ trên vũng đá'
+  - id: S05-05
+    kind: voice
+    text: 'Tập sau: có loài ếch đông cứng cả mùa đông, rồi sống lại.'
+    visual: Bóng con ếch phủ sương trắng, dấu hỏi
+    on_screen_text: 'tập sau:
+
+      ếch đông cứng
+
+      rồi sống lại?'
+    source_ids: []
+    est_duration_s: 2.9
+  - id: S05-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ vẫy tay, nút đăng ký'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
