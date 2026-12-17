@@ -1,0 +1,551 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: Bờ ao; ếch đồng xanh nhìn nghiêng (đốm sẫm, bụng kem, mắt lồi vàng cam, màng nhĩ tròn) ngậm con dế nâu, hai mắt tụt xuống rồi trồi lên
+  layers:
+  - frog
+  - eyes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eyes
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.7
+  - layer: frog
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-MAT-TUT
+  file: assets/A-MAT-TUT.svg
+  kind: scene
+  description: Cận đầu ếch rất to bên bờ ao, mắt lồi đang tụt xuống, mũi tên trắng chỉ xuống
+  layers:
+  - frog
+  - eyes
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eyes
+    recipe: bob
+    amp: 26
+    ax: 0
+    period_s: 0.8
+  - layer: arrow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: frog
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-NHAM
+  file: assets/A-NHAM.svg
+  kind: scene
+  description: Bờ ao; ếch nhắm mắt, dấu hỏi cam
+  layers:
+  - frog
+  - eyes
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+  - layer: frog
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+  - layer: eyes
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-MAT-CAT
+  file: assets/A-MAT-CAT.svg
+  kind: scene
+  description: Nền tối; mặt cắt dọc đầu ếch quay phải, khoang miệng đỏ có con dế, nhãn cầu ép xuống lên con dế, mũi tên cam về phía họng
+  layers:
+  - head
+  - eye
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eye
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 0.8
+  - layer: arrow
+    recipe: bob
+    amp: 4
+    ax: 14
+    period_s: 0.7
+- id: A-RANG
+  file: assets/A-RANG.svg
+  kind: scene
+  description: Bờ ao; miệng ếch há to nhìn nghiêng, hàng răng nhỏ trắng ở hàm trên, hàm dưới trơn, lưỡi đỏ
+  layers:
+  - jaw
+  - teeth
+  - tongue
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: teeth
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: tongue
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 1.0
+  - layer: jaw
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-NUOT
+  file: assets/A-NUOT.svg
+  kind: scene
+  description: Bờ ao; ếch há miệng, con dế nguyên con trôi vào
+  layers:
+  - frog
+  - eyes
+  - prey
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: prey
+    recipe: bob
+    amp: 14
+    ax: 30
+    period_s: 0.8
+  - layer: eyes
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: frog
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.4
+- id: A-LUOI
+  file: assets/A-LUOI.svg
+  kind: scene
+  description: Nền tối; mặt cắt đầu, lưỡi đỏ đẩy con dế to bị kẹt, dấu chấm than cam
+  layers:
+  - head
+  - tongue
+  - excl
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tongue
+    recipe: bob
+    amp: 6
+    ax: 14
+    period_s: 0.5
+  - layer: excl
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.6
+  - layer: head
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-SO
+  file: assets/A-SO.svg
+  kind: scene
+  description: Nền tối; sọ ếch nhìn từ trên màu kem, hai hốc mắt to rỗng có viền cam nét đứt
+  layers:
+  - skull
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: skull
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-MANG
+  file: assets/A-MANG.svg
+  kind: scene
+  description: Nền tối; mặt cắt đầu, nhãn cầu nằm trên lớp màng mỏng (nét đứt trắng) ngay trên khoang miệng
+  layers:
+  - head
+  - mem
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mem
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+  - layer: head
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-CO
+  file: assets/A-CO.svg
+  kind: scene
+  description: Nền tối; mặt cắt đầu, bó cơ đỏ sau mắt co lại kéo nhãn cầu xuống, mũi tên trắng
+  layers:
+  - head
+  - eyedown
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eyedown
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.8
+  - layer: arrow
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: head
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-XQUANG
+  file: assets/A-XQUANG.svg
+  kind: scene
+  description: Nền tối; khung phim X quang xám, bóng đầu ếch, nhãn cầu trắng ép lên bóng con dế, mũi tên cam về họng
+  layers:
+  - head
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: head
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 0.9
+  - layer: arrow
+    recipe: bob
+    amp: 4
+    ax: 16
+    period_s: 0.7
+- id: A-GIU
+  file: assets/A-GIU.svg
+  kind: scene
+  description: Nền tối; mặt cắt đầu, mắt ép giữ con dế, lưỡi đỏ đẩy từ dưới
+  layers:
+  - head
+  - tongue
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tongue
+    recipe: bob
+    amp: 6
+    ax: 12
+    period_s: 0.6
+  - layer: head
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-MOT-HAI
+  file: assets/A-MOT-HAI.svg
+  kind: scene
+  description: Bờ ao; ếch nhìn thẳng, mắt trái và mắt phải tụt xuống so le
+  layers:
+  - frog
+  - eyeL
+  - eyeR
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eyeL
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 0.9
+  - layer: eyeR
+    recipe: bob
+    amp: 20
+    ax: 0
+    period_s: 1.8
+  - layer: frog
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-HOI
+  file: assets/A-HOI.svg
+  kind: scene
+  description: Bờ ao; ếch nuốt dế, mắt tụt, dấu hỏi cam
+  layers:
+  - frog
+  - eyes
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+  - layer: eyes
+    recipe: bob
+    amp: 12
+    ax: 0
+    period_s: 0.8
+  - layer: frog
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.4
+- id: A-SACH
+  file: assets/A-SACH.svg
+  kind: scene
+  description: Nền tối; trang sách cũ màu kem có hình con cóc vẽ nét nâu, dấu hỏi cam nhỏ
+  layers:
+  - page
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: page
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+  - layer: q
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 0.9
+- id: A-THI-NGHIEM
+  file: assets/A-THI-NGHIEM.svg
+  kind: scene
+  description: Nền tối; ếch trên đĩa thí nghiệm, ổ khoá cam bên cạnh mắt
+  layers:
+  - frog
+  - eyes
+  - lock
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lock
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: frog
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.2
+  - layer: eyes
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.2
+- id: A-DEM
+  file: assets/A-DEM.svg
+  kind: scene
+  description: Nền tối; hai hàng vạch đếm, hàng trên năm vạch xanh, hàng dưới chín vạch cam
+  layers:
+  - row1
+  - row2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: row2
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.7
+  - layer: row1
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.2
+- id: A-NGHIA-DEN
+  file: assets/A-NGHIA-DEN.svg
+  kind: scene
+  description: Bờ ao; ếch mắt mở, dế đã biến mất, vài ánh lấp lánh trắng
+  layers:
+  - frog
+  - eyes
+  - sparkle
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sparkle
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: frog
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 1.2
+  - layer: eyes
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 1.2
+- id: A-QUAN-SAT
+  file: assets/A-QUAN-SAT.svg
+  kind: scene
+  description: Bờ ao; ếch ngậm dế, vòng nét đứt trắng quanh mắt đang tụt
+  layers:
+  - frog
+  - eyes
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: eyes
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.7
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: frog
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.4
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: mặt ao gợn sóng tròn'
+  layers:
+  - ripple
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ripple
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+- id: A-CU
+  file: assets/A-CU.svg
+  kind: scene
+  description: 'Teaser: đêm trăng, con cú nâu đậu cành, mặt tròn quay ra sau qua vai, mũi tên vòng nét đứt, dấu hỏi trắng'
+  layers:
+  - owl
+  - turn
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: turn
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: owl
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+  - layer: q
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.9
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — nhắm mắt cho ngon?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — giúp thật hay tình cờ?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — ăn bằng mắt là nghĩa đen
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
