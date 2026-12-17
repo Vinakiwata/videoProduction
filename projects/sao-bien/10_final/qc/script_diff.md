@@ -21,5 +21,5 @@ Kết quả: **KHỚP** (19/19 mục khớp)
 | S05-01 | khớp | Điều lạ nhất: làm được tất cả những việc đó, sao biển không hề có não. | Điều lạ nhất: làm được tất cả những việc đó, sao biển không hề có não. |
 | S05-02 | khớp | Nó cũng không có máu. Nước biển chạy trong thân nó thay cho máu. | Nó cũng không có máu. Nước biển chạy trong thân nó thay cho máu. |
 | S05-03 | khớp | Vì vậy, gặp sao biển ở bãi đá, đừng nhấc nó lên khỏi nước lâu: nó thở bằng da và chân ống. | Vì vậy, gặp sao biển ở bãi đá, đừng nhấc nó lên khỏi nước lâu: nó thở bằng da và chân ống. |
-| S05-05 | khớp | Tập sau: có loài ếch đông cứng cả mùa đông, rồi sống lại. | Tập sau: có loài ếch đông cứng cả mùa đông, rồi sống lại. |
+| S05-05 | khớp | Tập sau: họ hàng của sao biển phun cả ruột ra ngoài để thoát thân. | Tập sau: họ hàng của sao biển phun cả ruột ra ngoài để thoát thân. |
 | S05-06 | khớp | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! |

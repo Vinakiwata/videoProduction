@@ -465,34 +465,39 @@ assets:
     amp: 6
     ax: 0
     period_s: 1.6
-- id: A-ECH
-  file: assets/A-ECH.svg
+- id: A-HAI-SAM
+  file: assets/A-HAI-SAM.svg
   kind: scene
-  description: 'Teaser: con ếch xanh phủ sương trắng trong khối băng mờ, nền tuyết, dấu hỏi trắng'
+  description: 'Teaser: hải sâm nâu sần nằm trên cát, cụm sợi trắng bung ra phía sau, con cua đỏ lùi lại, dấu hỏi trắng'
   layers:
-  - frog
-  - ice
-  - frost
+  - body
+  - guts
+  - crab
   - q
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
-  - layer: frost
-    recipe: twinkle
-    lo: 0.3
-    hi: 1
-    period_s: 0.7
+  - layer: guts
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.8
+  - layer: crab
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.0
   - layer: q
     recipe: bob
     amp: 20
     ax: 0
     period_s: 0.9
-  - layer: ice
-    recipe: pulse_opacity
-    lo: 0.5
-    hi: 1.0
-    period_s: 1.2
+  - layer: body
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
 - id: A-NUT-THEO-DOI
   file: assets/A-NUT-THEO-DOI.svg
   kind: ui

@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Render lại một phần: giữ nguyên 1943 khung đầu (tới keyframe 64,77 s, trước câu nối đổi lời ở ~65,8 s), chụp lại 230 khung cuối, ghép chép luồng. Trích khung mỗi giây từ 64 s (/tmp/tail.png): chỗ nối không giật, cảnh hải sâm và chữ ''phun cả ruột để thoát thân?'' đúng, crossfade sang màn kết mượt. RND-A06 so PSNR khung mốc rải cả phần giữ lại và phần mới với trang 07 hiện tại: đạt. Không đoạn đứng hình > 4 s.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: Bitrate trung bình 1,43 Mbit/s (CRF 18; phần cuối mã hoá keyframe mỗi 1 giây). Phần đầu giữ nguyên byte của bản đã soi cỡ thật trước đó (gai sần, chân ống, màng dạ dày mịn, không vỡ khối).
+  fix: ''

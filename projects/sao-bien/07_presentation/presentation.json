@@ -5,7 +5,7 @@
   "height": 1920,
   "fps": 30
  },
- "total_frames": 2158,
+ "total_frames": 2173,
  "fonts": {
   "title": "Be Vietnam Pro",
   "body": "Be Vietnam Pro"
@@ -1067,7 +1067,7 @@
    "id": "S05-05-a",
    "segment": "S05-05",
    "start": 1973,
-   "end": 2065,
+   "end": 2080,
    "background": "#0B3D91",
    "camera": {
     "move": "static"
@@ -1086,8 +1086,8 @@
       "w": 100.0,
       "h": 100.0
      },
-     "asset": "A-ECH",
-     "file": "assets/A-ECH.svg",
+     "asset": "A-HAI-SAM",
+     "file": "assets/A-HAI-SAM.svg",
      "kind": "scene",
      "layer_motion": true
     },
@@ -1100,7 +1100,7 @@
       "w": 76.0,
       "h": 10.5
      },
-     "text": "ếch đông cứng\nrồi sống lại?",
+     "text": "phun cả ruột\nđể thoát thân?",
      "style": "label",
      "font_px": 72,
      "color": "#FFC907",
@@ -1116,8 +1116,8 @@
   {
    "id": "S05-06-a",
    "segment": "S05-06",
-   "start": 2065,
-   "end": 2158,
+   "start": 2080,
+   "end": 2173,
    "background": "#0078E0",
    "camera": {
     "move": "static"
@@ -1142,7 +1142,7 @@
      "layer_motion": false,
      "enter": {
       "anim": "scale_in",
-      "start": 2065,
+      "start": 2080,
       "dur": 12,
       "ease": "back_out"
      }
@@ -1162,7 +1162,7 @@
      "color": "#FFC907",
      "enter": {
       "anim": "fade",
-      "start": 2065,
+      "start": 2080,
       "dur": 9,
       "ease": "ease_out"
      }
@@ -1182,13 +1182,13 @@
      "layer_motion": false,
      "enter": {
       "anim": "pop",
-      "start": 2081,
+      "start": 2096,
       "dur": 12,
       "ease": "back_out"
      },
      "loop": {
       "anim": "pulse",
-      "start": 2081,
+      "start": 2096,
       "period": 36
      }
     }
@@ -1647,16 +1647,23 @@
     }
    ]
   },
-  "A-ECH": {
-   "file": "assets/A-ECH.svg",
+  "A-HAI-SAM": {
+   "file": "assets/A-HAI-SAM.svg",
    "kind": "scene",
    "motion": [
     {
-     "layer": "frost",
-     "recipe": "twinkle",
-     "lo": 0.3,
-     "hi": 1,
-     "period_s": 0.7
+     "layer": "guts",
+     "recipe": "bob",
+     "amp": 16,
+     "ax": 0,
+     "period_s": 0.8
+    },
+    {
+     "layer": "crab",
+     "recipe": "bob",
+     "amp": 14,
+     "ax": 10,
+     "period_s": 1.0
     },
     {
      "layer": "q",
@@ -1666,11 +1673,11 @@
      "period_s": 0.9
     },
     {
-     "layer": "ice",
-     "recipe": "pulse_opacity",
-     "lo": 0.5,
-     "hi": 1.0,
-     "period_s": 1.2
+     "layer": "body",
+     "recipe": "bob",
+     "amp": 4,
+     "ax": 0,
+     "period_s": 1.6
     }
    ]
   },
@@ -1700,7 +1707,7 @@
    "motion": []
   }
  },
- "input_hash": "2e986d0e48000835bd95c9867c9dc204e0a6ba499a9dcb97b8518f3331d1a2b3",
+ "input_hash": "2c6c33e23194f65bc3a2c15d860ebb50ee2cfc534e9d66cf575ce97aaff4f248",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",

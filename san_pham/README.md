@@ -7,7 +7,7 @@ Tổng cộng: **46** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
-| <img src="sao-bien/thumbnail.jpg" width="60"> | **Sao biển nôn dạ dày ra ngoài để ăn** (`sao-bien`) | 71,9 giây | 88/100 | 12/12 | 2026-12-17 | [sao-bien_goi_dang.zip](sao-bien/sao-bien_goi_dang.zip) (13,9 MB) |
+| <img src="sao-bien/thumbnail.jpg" width="60"> | **Sao biển nôn dạ dày ra ngoài để ăn** (`sao-bien`) | 72,4 giây | 88/100 | 12/12 | 2026-12-17 | [sao-bien_goi_dang.zip](sao-bien/sao-bien_goi_dang.zip) (14,7 MB) |
 | <img src="san-xyanua/thumbnail.jpg" width="60"> | **Củ sắn bạn luộc có chứa chất sinh ra xyanua** (`san-xyanua`) | 71,3 giây | — | 12/12 | 2026-12-17 | [san-xyanua_goi_dang.zip](san-xyanua/san-xyanua_goi_dang.zip) (8,7 MB) |
 | <img src="ca-ngua/thumbnail.jpg" width="60"> | **Cá ngựa bố đang đẻ con** (`ca-ngua`) | 69,8 giây | — | 12/12 | 2026-12-17 | [ca-ngua_goi_dang.zip](ca-ngua/ca-ngua_goi_dang.zip) (13,9 MB) |
 | <img src="sau-rieng-loi-moi/thumbnail.jpg" width="60"> | **Mùi sầu riêng không dành cho bạn** (`sau-rieng-loi-moi`) | 88,1 giây | — | 12/12 | 2026-12-17 | [sau-rieng-loi-moi_goi_dang.zip](sau-rieng-loi-moi/sau-rieng-loi-moi_goi_dang.zip) (14,3 MB) |

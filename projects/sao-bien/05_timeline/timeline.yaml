@@ -1,6 +1,6 @@
 fps: 30.0
-total_frames: 2158
-total_s: 71.933
+total_frames: 2173
+total_s: 72.433
 params:
   breath_s: 0.35
   breath_scene_s: 1.1
@@ -135,17 +135,17 @@ segments:
   breath_s: 0.0
 - id: S05-05
   kind: voice
-  text: 'Tập sau: có loài ếch đông cứng cả mùa đông, rồi sống lại.'
+  text: 'Tập sau: họ hàng của sao biển phun cả ruột ra ngoài để thoát thân.'
   start_frame: 1973
-  speech_end_frame: 2055
-  end_frame: 2065
+  speech_end_frame: 2070
+  end_frame: 2080
   breath_s: 0.35
 - id: S05-06
   kind: voice
   text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
-  start_frame: 2065
-  speech_end_frame: 2128
-  end_frame: 2158
+  start_frame: 2080
+  speech_end_frame: 2143
+  end_frame: 2173
   breath_s: 1.0
 voice:
 - segment: S01-01
@@ -219,11 +219,11 @@ voice:
 - segment: S05-05
   file: 04_voice/segments/S05-05.wav
   start_frame: 1973
-  end_frame: 2055
+  end_frame: 2070
 - segment: S05-06
   file: 04_voice/segments/S05-06.wav
-  start_frame: 2065
-  end_frame: 2128
+  start_frame: 2080
+  end_frame: 2143
 shots:
 - id: S01-01-a
   segment: S01-01
@@ -376,16 +376,16 @@ shots:
 - id: S05-05-a
   segment: S05-05
   start_frame: 1973
-  end_frame: 2065
-  content_end_frame: 2055
+  end_frame: 2080
+  content_end_frame: 2070
   transition_in: crossfade
   camera:
     move: static
 - id: S05-06-a
   segment: S05-06
-  start_frame: 2065
-  end_frame: 2158
-  content_end_frame: 2128
+  start_frame: 2080
+  end_frame: 2173
+  content_end_frame: 2143
   transition_in: crossfade
   camera:
     move: static
@@ -533,28 +533,28 @@ cues:
 - shot: S05-06-a
   element: e3
   event: enter
-  frame: 2065
+  frame: 2080
   anim: fade
   dur_frames: 9
   ease: ease_out
 - shot: S05-06-a
   element: e4
   event: enter
-  frame: 2065
+  frame: 2080
   anim: scale_in
   dur_frames: 12
   ease: back_out
 - shot: S05-06-a
   element: e1
   event: enter
-  frame: 2081
+  frame: 2096
   anim: pop
   dur_frames: 12
   ease: back_out
 - shot: S05-06-a
   element: e1
   event: loop
-  frame: 2081
+  frame: 2096
   anim: pulse
   period_frames: 36
 sfx:
@@ -597,5 +597,5 @@ sfx:
   shot: S05-06-a
   target: e1
   event: enter
-  frame: 2081
+  frame: 2096
 music: []
