@@ -1,0 +1,33 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Đếm đỉnh âm tiết từng đoạn (syl.py) so với số âm tiết kịch bản: 10/13
+    đoạn trong 0,88–1,17. Ba đoạn cao hơn (S04-01 1,39; S04-02 1,37; S06-01 1,40)
+    đều chứa năm 1539, 1554, 1848 đọc đủ thành chữ (mỗi năm khoảng 9 âm tiết), nên
+    tỉ lệ cao là do cách đọc số chứ không phải thiếu chữ. Chưa nghe từng chữ bằng
+    tai.'
+  fix: ''
+VOI-C02:
+  verdict: ''
+  evidence: ''
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo bản giọng voice_full.wav: đỉnh -1,50 dBFS, không cắt; khoảng lặng
+    giữa các đoạn ở mức số không (không có tiếng rè nền); LRA 1,9 LU; độ dài 62,9
+    giây khớp manifest. Không có bằng chứng méo hay bị cắt đầu/cuối câu.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: 'Âm lượng đồng đều: tích hợp -16,1 LUFS. Cao độ trung vị 127 Hz, độ lệch
+    giữa các đoạn 0,83 nửa cung (manifest pitch_spread_semitones). Tốc độ trung vị
+    4,55 âm tiết mỗi giây, cùng một giọng Xuân Vĩnh cho cả bài.'
+  fix: ''
+VOI-C05:
+  verdict: ''
+  evidence: ''
+  fix: ''
+VOI-C07:
+  verdict: na
+  evidence: Giọng là preset VieNeu Xuân Vĩnh do chủ dự án đọc trên máy Mac, không
+    phải giọng nhân bản.
+  fix: ''
