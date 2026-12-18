@@ -1,0 +1,120 @@
+{
+ "video_sha256": "2a8a8b0648b80b82dc758f003398f72847ff98bc616aca69046f9d0bf373a130",
+ "timeline_sha256": "abd0dacc225e77d08a3e070e0d8c606a2db99a6cfb540e4ec5500c0ad3f69837",
+ "inputs": {
+  "04_voice/segments/S01-01.wav": "e6f3a7b7a89062ca68600c741ef11225b362b389cbbf19aeec5490cf8316028d",
+  "04_voice/segments/S01-02.wav": "3c7a62d2e693fd5ce37e6ef7ee19ce8ec710feae19670d6751d08c8df6632345",
+  "04_voice/segments/S01-03.wav": "716e27a84eb3d9844531c88836168b5a372f89553fd18b806ccded8ed56c7e8e",
+  "04_voice/segments/S01-04.wav": "d5a1263a656133943564d70e1bf5db440fe135b3f7653b058cba88a7ebb4c9cc",
+  "04_voice/segments/S02-01.wav": "7638f647d9953c192fc88bd050c18e49fc41364f7af0f7baeef48efc88066ab6",
+  "04_voice/segments/S02-02.wav": "8b620547c59caa2b984280de8d8a591af45b60e652bccd273732875e06730ecf",
+  "04_voice/segments/S02-03.wav": "b53363f26b4bb53def4938c89efd8b429aa14ca6cb633063e87d9318b2103260",
+  "04_voice/segments/S03-01.wav": "479b74b31f5c8da66b5cc8b0222b3739e64e686599b678787d08c4d2aa63060f",
+  "04_voice/segments/S03-02.wav": "a498232821d423e6e38bbd029d0821b39d542fe3461d17396248b259c5e7122c",
+  "04_voice/segments/S03-03.wav": "9d78580c663fb00bc4374827299145fff14e426eeab50173f17535d359895900",
+  "04_voice/segments/S03-04.wav": "1649d95a96fac76adacae5a8324ea2d85a2b9f4d4a3e75c982449c531fc1cbea",
+  "04_voice/segments/S03-05.wav": "d789545c3c826a10b4a3feab96ed8ef62e1514f667330ab12004e036b69ffb6d",
+  "04_voice/segments/S03-06.wav": "8fdb4499b41423ff71d41a4bbcef345bc47694e2bb48769e017dd70e7ad0d1ef",
+  "04_voice/segments/S04-01.wav": "17c5e22c70c7120e98e4e4189e314de8d8ce54cfee26eaff3bc27bdc168a701f",
+  "04_voice/segments/S04-02.wav": "3e8ff7b3a5f50026d341df57d3680ed7e200a81bef3aa760170cccb9090d21b0",
+  "04_voice/segments/S04-03.wav": "3ea6005386e31ad878df57a0719277eb5e435ec63df2cb2a36e1b48c59f97529",
+  "04_voice/segments/S04-04.wav": "f098f4ace86c4eac47be7b2ba0baa48c62f92f5dee90b59d45c4b7be9bf6d06f",
+  "04_voice/segments/S05-01.wav": "5816b43e235e8670a4555f08139703d0d0237ce54e979556de5f61c897531af9",
+  "04_voice/segments/S05-02.wav": "d99f32940d796ed71d874c291e5e054fd2dee6f276095db2de1bf84d0e12c818",
+  "04_voice/segments/S05-04.wav": "45e3b4cbd1843889afebe796e633b8e209808b992c798382f2bd9e2cf6b04218",
+  "04_voice/segments/S05-05.wav": "625d957f77beb6512690095b6d6ce05f080f2e96b71ec0ab596639f8497bbf29",
+  "@channels/khi-kham-pha/sfx.yaml": "b5e01e1c83167f7a624283afadee3945dd1e234ad64c335c86709d982aee20c7"
+ },
+ "channel": "khi-kham-pha",
+ "voice_lufs": -16.5,
+ "sfx": [
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-01-a",
+   "event": "enter",
+   "frame": 0,
+   "sample": 0,
+   "target_lufs": -24.5,
+   "gain_db": -6.882,
+   "ducked": false,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-03-a",
+   "event": "enter",
+   "frame": 175,
+   "sample": 280000,
+   "target_lufs": -28.5,
+   "gain_db": -10.882,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S04-01-a",
+   "event": "enter",
+   "frame": 1225,
+   "sample": 1960000,
+   "target_lufs": -28.5,
+   "gain_db": -10.882,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S04-04-a",
+   "event": "enter",
+   "frame": 1582,
+   "sample": 2531200,
+   "target_lufs": -28.5,
+   "gain_db": -10.882,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S05-01-a",
+   "event": "enter",
+   "frame": 1722,
+   "sample": 2755200,
+   "target_lufs": -28.5,
+   "gain_db": -10.882,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "click",
+   "recipe": "click",
+   "shot": "S05-05-a",
+   "event": "enter",
+   "frame": 2074,
+   "sample": 3318400,
+   "target_lufs": -30.5,
+   "gain_db": -11.61,
+   "ducked": true,
+   "truncated": false
+  }
+ ],
+ "loudnorm": {
+  "target_i": -14.0,
+  "target_tp": -1.5,
+  "input_i": -13.53,
+  "input_tp": -1.7,
+  "output_i": -13.94,
+  "output_tp": -2.17,
+  "normalization_type": "linear"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "channels": 2
+ },
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+}

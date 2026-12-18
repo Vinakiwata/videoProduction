@@ -1,0 +1,36 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Ghép thử 22 khung bằng SVG thật: mỗi khung một vật chính lớn trong vùng an toàn (ếch ngậm dế ở khung 0, đầu ếch phóng to ở S01-02, mặt cắt đầu ở S01-04 và S03, sọ nhìn từ trên ở S03-01, phim X quang ở S03-04, ếch nhìn thẳng ở S03-06, vạch đếm ở S04-04); trăng ở cảnh cú hạ xuống để không nằm sau chữ.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời: S01-02 mắt tụt có mũi tên xuống; S01-04 nhãn cầu ép lên con dế, mũi tên về họng; S02-01 răng chỉ ở hàm trên; S02-03 lưỡi đẩy dế kẹt; S03-01 hốc mắt rỗng không xương; S03-02 màng mỏng dưới nhãn cầu; S03-03 cơ đỏ kéo mắt; S03-06 hai mắt tụt so le; S04-02 sách cũ hình con cóc; S04-03 ếch và ổ khoá; S04-04 năm vạch so với chín vạch.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: pop khung 0, pop ở 3 lần Khỉ, pop ở kết quả thí nghiệm; click nút theo dõi. DSN-A09 đạt.
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Phẳng có khối bằng gradient trong scene_palette, nét tròn, chữ thật trên tấm nền xanh đậm, nhãn loạt ''Động vật kỳ lạ #20'', Khỉ 3 lần (thắc mắc, ngạc nhiên, vui) + logo kết.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: Chữ là từ khoá 1–5 từ ('mắt tụt vào đầu', 'không có xương ngăn', 'nuốt gần gấp đôi'); khung 0 'nuốt mồi bằng mắt' nói trọn ý khi tắt tiếng.
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: Mọi cảnh là SVG sinh bằng canh.py; mắt là lớp riêng chuyển động bob dọc (tụt xuống, trồi lên), mũi tên, lưỡi, vạch đếm chuyển động theo lớp.
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Hình tự vẽ; ếch đồng thật, không dùng nhân vật ếch hoạt hình có bản quyền; không logo.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Mỗi đoạn là một khung mới (22 khung trong ~65 s), mỗi khung có lớp chuyển động; không khung tĩnh > 5 s.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Cùng hàm ech()/ech_mat() cho mọi ếch ở bờ ao, cùng dau_cat() cho mọi mặt cắt (quay phải, họng bên trái); hai không gian cố định: bờ ao cho ếch thật, nền tối cho mặt cắt và sơ đồ.'
+  fix: ''

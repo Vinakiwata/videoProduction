@@ -1,0 +1,515 @@
+assets:
+- id: A-MO
+  file: assets/A-MO.svg
+  kind: scene
+  description: Bồn rửa mặt buổi sáng; cốc nước cam có lát cam nhăn mặt, bàn chải còn bọt kem trắng, bọt bay lên
+  layers:
+  - brush
+  - glass
+  - foam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: foam
+    recipe: bob
+    amp: 24
+    ax: 6
+    period_s: 1.0
+  - layer: glass
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+  - layer: brush
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-BOT
+  file: assets/A-BOT.svg
+  kind: scene
+  description: Bồn rửa mặt; chùm bọt kem đánh răng phóng to, nhiều hạt bọt nhỏ bay
+  layers:
+  - foam
+  - small
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: foam
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 1.4
+  - layer: small
+    recipe: bob
+    amp: 26
+    ax: 10
+    period_s: 1.0
+- id: A-HOI
+  file: assets/A-HOI.svg
+  kind: scene
+  description: Nền tối; cái lưỡi đỏ cam nhìn từ trên có bọt kem, dấu hỏi cam
+  layers:
+  - tongue
+  - foam
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+  - layer: foam
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 1.0
+  - layer: tongue
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-NUM
+  file: assets/A-NUM.svg
+  kind: scene
+  description: Nền tối; cái lưỡi và hai núm vặn, núm ngọt màu cam vặn nhỏ, núm đắng màu xanh vặn to
+  layers:
+  - tongue
+  - sweet
+  - bitter
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sweet
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+  - layer: bitter
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+  - layer: tongue
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-NU
+  file: assets/A-NU.svg
+  kind: scene
+  description: Nền tối; bề mặt lưỡi phóng to, ba nụ vị giác như củ hành, bên trong nhiều tế bào màu khác nhau
+  layers:
+  - buds
+  - dots
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: buds
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+  - layer: dots
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.7
+- id: A-TB-NGOT
+  file: assets/A-TB-NGOT.svg
+  kind: scene
+  description: Nền tối; tế bào vị ngọt màu cam bị hạt bọt bám, mờ đi
+  layers:
+  - cell
+  - foam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: foam
+    recipe: bob
+    amp: 20
+    ax: 10
+    period_s: 0.9
+  - layer: cell
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+- id: A-LOP-DEM
+  file: assets/A-LOP-DEM.svg
+  kind: scene
+  description: Nền tối; tế bào vị đắng xanh lá, lớp màng kem mỏng phía trên bị bọt cuốn đi
+  layers:
+  - cell
+  - film
+  - foam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: film
+    recipe: bob
+    amp: 30
+    ax: 20
+    period_s: 1.0
+  - layer: foam
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 0.9
+  - layer: cell
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-DANG
+  file: assets/A-DANG.svg
+  kind: scene
+  description: Nền tối; tế bào vị đắng xanh lá sáng rực, giọt nước cam rơi xuống
+  layers:
+  - glow
+  - cell
+  - drop
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.6
+  - layer: drop
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 0.9
+  - layer: cell
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 0.6
+- id: A-NHAN
+  file: assets/A-NHAN.svg
+  kind: scene
+  description: Bồn rửa mặt; mặt người hoạt hình to nhăn nhó lè lưỡi, dấu hỏi cam
+  layers:
+  - face
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: face
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 0.5
+  - layer: q
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 0.9
+- id: A-NAO
+  file: assets/A-NAO.svg
+  kind: scene
+  description: Nền tối; bộ não màu kem, bên trái cục đường trắng có tia năng lượng cam, bên phải chai thuốc độc xanh có đầu lâu trắng
+  layers:
+  - brain
+  - sugar
+  - poison
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: brain
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+  - layer: sugar
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+  - layer: poison
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 0.8
+- id: A-CAN-DE
+  file: assets/A-CAN-DE.svg
+  kind: scene
+  description: Nền tối; cân hai đĩa, khối ngọt cam to nặng hạ xuống, khối đắng xanh nhỏ nâng lên
+  layers:
+  - scale
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scale
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+- id: A-CAN-LAT
+  file: assets/A-CAN-LAT.svg
+  kind: scene
+  description: Nền tối; cân lật ngược, khối đắng xanh to hạ xuống, khối ngọt cam nhỏ nâng lên
+  layers:
+  - scale
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: scale
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+- id: A-COC-TN
+  file: assets/A-COC-TN.svg
+  kind: scene
+  description: Nền tối; cốc thí nghiệm có nước và bọt, đồng hồ kim quay một phút
+  layers:
+  - foam
+  - clock
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: foam
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: hand
+    recipe: rotate
+    center:
+    - 420
+    - 330
+    period_s: 2.0
+  - layer: clock
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-HAI-COC
+  file: assets/A-HAI-COC.svg
+  kind: scene
+  description: Nền tối; cốc nước đường mũi tên trắng chỉ xuống, cốc nước cam có chấm xanh mũi tên xanh chỉ lên
+  layers:
+  - cups
+  - arrows
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrows
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: cups
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-BUOI
+  file: assets/A-BUOI.svg
+  kind: scene
+  description: Bồn rửa mặt; nửa quả bưởi hồng, cốc nước cam nhỏ, đồng hồ cát
+  layers:
+  - grapefruit
+  - glass
+  - timer
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: grapefruit
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: timer
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: glass
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-DONG-HO
+  file: assets/A-DONG-HO.svg
+  kind: scene
+  description: Bồn rửa mặt; đồng hồ treo tường kim quay, cốc nước cam, bàn chải chưa có kem
+  layers:
+  - clock
+  - hand
+  - glass
+  - brush
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: rotate
+    center:
+    - 160
+    - 360
+    period_s: 2.0
+  - layer: glass
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+  - layer: brush
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.2
+- id: A-RANG
+  file: assets/A-RANG.svg
+  kind: scene
+  description: Nền tối; chiếc răng trắng có lớp men sáng, khiên xanh có dấu tích
+  layers:
+  - tooth
+  - shield
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: shield
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: tooth
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.6
+- id: A-TUYP
+  file: assets/A-TUYP.svg
+  kind: scene
+  description: Bồn rửa mặt; tuýp kem đánh răng trắng không nhãn hiệu, ba hạt bọt bị gạch chéo đỏ
+  layers:
+  - tube
+  - nofoam
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nofoam
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.8
+  - layer: tube
+    recipe: bob
+    amp: 4
+    ax: 0
+    period_s: 1.4
+- id: A-NGAT
+  file: assets/A-NGAT.svg
+  kind: scene
+  description: 'Ngắt nghỉ: cốc nước cam lấp lánh trên kệ'
+  layers:
+  - glass
+  - spark
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: spark
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.6
+  - layer: glass
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 1.6
+- id: A-BAC-HA
+  file: assets/A-BAC-HA.svg
+  kind: scene
+  description: 'Teaser: hai viên kẹo bạc hà trắng sọc xanh, bông tuyết trắng xoay, dấu hỏi trắng'
+  layers:
+  - candy
+  - flake
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: flake
+    recipe: rotate
+    center:
+    - 400
+    - 420
+    period_s: 6.0
+  - layer: candy
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: q
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.9
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — sao đổi được vị?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — sao khó chịu đến vậy?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-DOC-SACH
+  file: assets/A-KHI-DOC-SACH.png
+  kind: mascot
+  description: Khỉ đọc sách — kết quả thí nghiệm
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'doc-sach' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''

@@ -1,0 +1,24 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'Thu thumbnail.jpg về 108×192: vẫn đọc được ''nước cam hoá đắng?'', nhận ra cốc nước cam nhăn mặt và bàn chải có bọt; khớp khung móc 0 s.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề YouTube 46 ký tự, có từ khoá 'đánh răng', 'nước cam', 'đắng', trùng câu móc ảnh bìa; video trả lời đúng. Chú thích TikTok/Reels ngắn, móc tò mò (thủ phạm là bọt kem; mẹo chờ một giờ), không hứa điều video không có.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: Mô tả tóm 5 ý theo đúng thứ tự video (nụ vị giác + SLS làm ngọt kém nhạy, rửa trôi lớp đệm, tiến hoá + thế cân, thí nghiệm + bưởi + tạm thời, mẹo) rồi câu nối tập sau (lạnh mà không lạnh, khớp lời trong video) và lời kêu gọi giống video. 9 nguồn nối tự động, tên không trùng. Phụ đề Việt 28 cue và bản dịch tiếng Anh 28 cue cùng mốc thời gian.
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video; chủ dự án tự bật khai báo AI trên từng nền tảng khi tải lên (nhắc bỏ qua dòng ''tắt nhãn AI'' trong UPLOAD.md).'
+  fix: ''
+PKG-C05:
+  verdict: pass
+  evidence: brief.is_advertising = false; không nêu tên hãng kem đánh răng, tuýp kem trong hình không nhãn hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người lớn), có ghi lý do.
+  fix: ''

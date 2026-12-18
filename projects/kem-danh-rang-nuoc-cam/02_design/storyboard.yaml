@@ -1,0 +1,1017 @@
+meta:
+  title: Đánh răng xong uống nước cam thấy đắng
+  canvas: {width: 1080, height: 1920, fps: 30}
+palette: ['#0078E0', '#FFC907', '#FFFFFF', '#5E270E', '#FD8305', '#669F2D', '#0B3D91']
+fonts: {title: Be Vietnam Pro, body: Be Vietnam Pro}
+scene_palette: ['#4A98D6', '#6F879E', '#8AA6CF', '#5B7DB1', '#7CC36A', '#5AA84C', '#3E9B4F', '#2F7A3A', '#8A5A2B', '#6B4A2E', '#3FA7E0', '#1F7FC4', '#145A9E', '#0A2A66', '#F2D49B', '#E3BC78', '#B4B4BC', '#8C8C94', '#5E5E66', '#FF7A2F', '#E0362B', '#A8231B']
+text_plate: {color: '#0B3D91', opacity: 0.9, always: true}
+style: Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Đồ thật vẽ giống thật, cốc thuỷ tinh nước cam có lát cam, bàn chải có bọt kem trắng, tuýp kem không nhãn hiệu, nửa quả bưởi hồng. Cách dẫn hình tập này là bồn rửa mặt buổi sáng (gạch men xanh nhạt, gương, kệ đá) cho đồ thật, và nền xanh đậm cho bề mặt lưỡi phóng to (nụ vị giác như củ hành, tế bào ngọt màu cam, tế bào đắng màu xanh lá) cùng cân hai đĩa ngọt và đắng. Khung đầu đang chuyển động (bọt bay, cốc nước cam nhăn mặt) và chữ đọc được khi tắt tiếng. Chỉ màu scene_palette; chữ là phần tử chữ thật trên tấm nền; nhãn loạt 'Vị giác kỳ lạ #8'; Khỉ phản ứng 3 lần và ở cảnh kết; ngắt 1 giây trước giới thiệu tập sau; không nhãn AI
+# Khung dọc 9:16: vùng an toàn chung Shorts/TikTok/Reels x 6,1–83,9 %, y 11,5–75,9 % — chữ, Khỉ, nút luôn nằm trong; cảnh phủ kín khung.
+assets:
+- id: A-MO
+  kind: scene
+  description: Bồn rửa mặt buổi sáng; cốc nước cam có lát cam nhăn mặt, bàn chải còn bọt kem trắng, bọt bay lên
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BOT
+  kind: scene
+  description: Bồn rửa mặt; chùm bọt kem đánh răng phóng to, nhiều hạt bọt nhỏ bay
+  colors:
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-HOI
+  kind: scene
+  description: Nền tối; cái lưỡi đỏ cam nhìn từ trên có bọt kem, dấu hỏi cam
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NUM
+  kind: scene
+  description: Nền tối; cái lưỡi và hai núm vặn, núm ngọt màu cam vặn nhỏ, núm đắng màu xanh vặn to
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NU
+  kind: scene
+  description: Nền tối; bề mặt lưỡi phóng to, ba nụ vị giác như củ hành, bên trong nhiều tế bào màu khác nhau
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-TB-NGOT
+  kind: scene
+  description: Nền tối; tế bào vị ngọt màu cam bị hạt bọt bám, mờ đi
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#8AA6CF'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-LOP-DEM
+  kind: scene
+  description: Nền tối; tế bào vị đắng xanh lá, lớp màng kem mỏng phía trên bị bọt cuốn đi
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-DANG
+  kind: scene
+  description: Nền tối; tế bào vị đắng xanh lá sáng rực, giọt nước cam rơi xuống
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#8AA6CF'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NHAN
+  kind: scene
+  description: Bồn rửa mặt; mặt người hoạt hình to nhăn nhó lè lưỡi, dấu hỏi cam
+  colors:
+  - '#0A2A66'
+  - '#3FA7E0'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NAO
+  kind: scene
+  description: Nền tối; bộ não màu kem, bên trái cục đường trắng có tia năng lượng cam, bên phải chai thuốc độc xanh có đầu lâu trắng
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#3E9B4F'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-CAN-DE
+  kind: scene
+  description: Nền tối; cân hai đĩa, khối ngọt cam to nặng hạ xuống, khối đắng xanh nhỏ nâng lên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FF7A2F'
+- id: A-CAN-LAT
+  kind: scene
+  description: Nền tối; cân lật ngược, khối đắng xanh to hạ xuống, khối ngọt cam nhỏ nâng lên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FF7A2F'
+- id: A-COC-TN
+  kind: scene
+  description: Nền tối; cốc thí nghiệm có nước và bọt, đồng hồ kim quay một phút
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-HAI-COC
+  kind: scene
+  description: Nền tối; cốc nước đường mũi tên trắng chỉ xuống, cốc nước cam có chấm xanh mũi tên xanh chỉ lên
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BUOI
+  kind: scene
+  description: Bồn rửa mặt; nửa quả bưởi hồng, cốc nước cam nhỏ, đồng hồ cát
+  colors:
+  - '#3FA7E0'
+  - '#8A5A2B'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-DONG-HO
+  kind: scene
+  description: Bồn rửa mặt; đồng hồ treo tường kim quay, cốc nước cam, bàn chải chưa có kem
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#5E5E66'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-RANG
+  kind: scene
+  description: Nền tối; chiếc răng trắng có lớp men sáng, khiên xanh có dấu tích
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#8AA6CF'
+  - '#FFFFFF'
+- id: A-TUYP
+  kind: scene
+  description: Bồn rửa mặt; tuýp kem đánh răng trắng không nhãn hiệu, ba hạt bọt bị gạch chéo đỏ
+  colors:
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#FFFFFF'
+- id: A-NGAT
+  kind: scene
+  description: 'Ngắt nghỉ: cốc nước cam lấp lánh trên kệ'
+  colors:
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-BAC-HA
+  kind: scene
+  description: 'Teaser: hai viên kẹo bạc hà trắng sọc xanh, bông tuyết trắng xoay, dấu hỏi trắng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#8AA6CF'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — sao đổi được vị?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — sao khó chịu đến vậy?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-DOC-SACH
+  kind: mascot
+  description: Khỉ đọc sách — kết quả thí nghiệm
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: doc-sach
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  thumbnail: true
+  span:
+  - 0
+  - 1
+  purpose: 'Đảo ngược ngay khung 0, đọc được khi tắt tiếng: nước cam hoá đắng sau khi đánh răng, không phải hỏng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'nước cam
+
+      hoá đắng?'
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 12
+  - id: e9
+    text: 'Vị giác kỳ lạ #8'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 25.5
+      w: 60
+      h: 4.2
+  sfx:
+  - name: pop
+    target: e0
+    event: enter
+  notes: Khung móc kiêm ảnh đại diện, ĐANG CHUYỂN ĐỘNG từ khung đầu (bọt bay, cốc rung, máy quay phóng); chữ 80 px nói trọn ý khi tắt tiếng; nhãn loạt.
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Thủ phạm là chất tạo bọt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BOT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chất
+
+      tạo bọt'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id001
+      x: 7
+      y: 12
+      w: 76
+      h: 10.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi: chất làm sạch sao đổi được vị; Khỉ thắc mắc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sao đổi vị?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: &id002
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 26
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: 'Trả lời sớm: ngọt giảm, đắng tăng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NUM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ngọt giảm,
+
+      đắng tăng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Mười nghìn nụ vị giác
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: zoom_in
+    amount: 0.05
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-NU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mười nghìn
+
+      nụ vị giác'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: SLS làm tế bào ngọt kém nhạy
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TB-NGOT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'tế bào ngọt
+
+      kém nhạy'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Rửa trôi lớp đệm làm dịu vị đắng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LOP-DEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'rửa trôi
+
+      lớp đệm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Vị đắng gắt lên
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đắng
+
+      gắt lên'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu móc giữa video: sao khó chịu đến vậy; Khỉ ngạc nhiên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NHAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: khó chịu thế?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 58
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e7
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Tiến hoá: thích ngọt, ghét đắng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'thích ngọt,
+
+      ghét đắng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Ngày thường ngọt đè đắng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CAN-DE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ngọt đè
+
+      đắng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: Kem đánh răng lật thế cân
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CAN-LAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cân bị
+
+      lật ngược'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Thí nghiệm ngậm một phút
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-COC-TN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'ngậm
+
+      một phút'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Kết quả: đường kém ngọt, axit đắng hơn; Khỉ đọc sách'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HAI-COC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đường kém ngọt,
+
+      axit đắng hơn'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e7
+    asset: A-KHI-DOC-SACH
+    box:
+      x: 60
+      y: 40
+      w: 22
+      h: 12.38
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Bưởi cũng vậy, chỉ tạm thời
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bưởi cũng vậy,
+
+      chỉ tạm thời'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo: uống trước, chờ một giờ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DONG-HO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'uống trước,
+
+      chờ một giờ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Lý do: bảo vệ men răng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-RANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'bảo vệ
+
+      men răng'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Hoặc kem không SLS
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TUYP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: không SLS
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id002
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Khoảng ngắt 1 giây trước giới thiệu tập sau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Nối tập sau: lạnh mà không lạnh'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-BAC-HA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'lạnh mà
+
+      không lạnh?'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box: *id001
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0
+  - 1
+  purpose: Theo dõi để không lỡ tập sau
+  background: '#0078E0'
+  focal: e1
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e4
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 13
+      w: 50
+      h: 28.1
+    enter:
+      anim: scale_in
+      at: 0
+      dur_s: 0.4
+      ease: back_out
+  - id: e3
+    text: 'Cảm ơn bạn
+
+      đã xem!'
+    style: title
+    font_px: 96
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 44
+      w: 76
+      h: 14.5
+    enter:
+      anim: fade
+      at: 0.0
+      dur_s: 0.3
+  - id: e1
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 19
+      y: 62
+      w: 46
+      h: 9
+    enter:
+      anim: pop
+      at: 0.25
+      dur_s: 0.4
+      ease: back_out
+    loop:
+      anim: pulse
+      period_s: 1.2
+  sfx:
+  - name: click
+    target: e1
+    event: enter

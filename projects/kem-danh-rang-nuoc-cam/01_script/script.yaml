@@ -1,0 +1,290 @@
+meta:
+  title: Đánh răng xong uống nước cam thấy đắng
+  language: vi
+  target_duration_s: 75
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 75 giây, người xem giải thích lại được vì sao nước cam hoá đắng sau khi đánh răng (chất tạo bọt SLS làm tế bào nhận vị ngọt kém nhạy và rửa trôi lớp chất béo vốn làm dịu vị đắng; não tiến hoá để ghét vị đắng, ngày thường vị ngọt che đi), biết mẹo uống trước rồi chờ khoảng một giờ mới đánh răng hoặc dùng kem không SLS, và theo dõi kênh xem tập sau của loạt Vị giác kỳ lạ.
+  pronunciation:
+    SLS: ét lờ ét
+sources:
+- id: SRC1
+  title: 'ACS ChemMatters (4/1995): The Taste Effect of Sodium Lauryl Sulfate'
+  url: https://teachchemistry.org/pdf/2021/11/12/16/22/01/fd12df7f-7d0a-40b2-b3e6-26c694c1f2ee/the-taste-effect-of-sodium-lauryl-sulfate.pdf
+  accessed: '2026-12-18'
+  note: 'SLS là chất tẩy trong kem đánh răng; ngậm dung dịch SLS 60 giây: đường kém ngọt, axit xitric đắng hơn, giải thích vì sao nước cam dở sau khi đánh răng'
+- id: SRC2
+  title: 'Colgate: Orange Juice and Toothpaste, Understanding the Taste Combo'
+  url: https://www.colgate.com/en-us/oral-health/life-stages/adult-oral-care/orange-juice-and-toothpaste--why-they-don-t-mix
+  accessed: '2026-12-18'
+  note: SLS là chất hoạt động bề mặt, một dạng xà phòng, tạo bọt; làm thụ thể vị ngọt kém nhạy một lúc; nước cam vốn là hỗn hợp vị ngọt và đắng; có thể dùng kem đánh răng không có SLS
+- id: SRC3
+  title: 'University of Wisconsin–Madison News: Why does orange juice taste so nasty after I brush my teeth?'
+  url: https://news.wisc.edu/why-does-orange-or-grapefruit-juice-taste-so-nasty-after-i-brush-my-teeth/
+  accessed: '2026-12-18'
+  note: chất tẩy như SLS phá lớp phospholipid trên lưỡi; một số phospholipid có vẻ ức chế thụ thể vị đắng; mất chúng thì thứ hơi đắng thành rất đắng
+- id: SRC4
+  title: 'Live Science: Why does OJ taste bad after you brush your teeth?'
+  url: https://livescience.com/63601-why-oj-tastes-bad-after-toothpaste.html
+  accessed: '2026-12-18'
+  note: SLS làm thụ thể dễ cảm vị đắng hơn và giảm vị ngọt, tạm thời
+- id: SRC5
+  title: 'Scientific American: Why does orange juice taste bad after you brush your teeth?'
+  url: https://www.scientificamerican.com/article/why-does-orange-juice-taste-bad-after-you-brush-your-teeth/
+  accessed: '2026-12-18'
+  note: nhờ tiến hoá, não thích vị ngọt của đường cần cho năng lượng và ghét vị đắng của chất độc; thụ thể hai vị này rất quan trọng để sống còn
+- id: SRC6
+  title: 'Green và cs., PMC2975745: Taste mixture interactions, suppression, additivity and the predominance of sweetness'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2975745
+  accessed: '2026-12-18'
+  note: vị ngọt át được vị đắng trong hỗn hợp
+- id: SRC7
+  title: 'American Chemical Society qua Medical News Today: Bytesize Science, toothpaste and orange juice'
+  url: https://www.medicalnewstoday.com/releases/260802.php
+  accessed: '2026-12-18'
+  note: miệng có khoảng 10.000 nụ vị giác, mỗi nụ có nhiều tế bào nhận các vị cơ bản; SLS tạo bọt và ảnh hưởng cách ta nếm
+- id: SRC8
+  title: 'ADA MouthHealthy: Dietary Acids and Your Teeth'
+  url: https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth
+  accessed: '2026-12-18'
+  note: chờ một giờ sau khi ăn uống đồ chua mới đánh răng để nước bọt rửa axit và men răng cứng lại; nước cam chua hơn nước lọc
+- id: SRC9
+  title: 'Columbia University Irving Medical Center: Brushing immediately after meals? You may want to wait'
+  url: https://www.cuimc.columbia.edu/news/brushing-immediately-after-meals-you-may-want-wait
+  accessed: '2026-12-18'
+  note: axit làm yếu men răng; đánh răng ngay sau đồ chua có thể hại men; súc miệng hoặc uống nước giúp men răng phục hồi
+scenes:
+- id: S01
+  title: Mở đầu
+  purpose: 'Đảo ngược: nước cam không hỏng; thủ phạm là chất tạo bọt; câu hỏi; trả lời sớm: khoá ngọt, mở đắng'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Đánh răng xong uống nước cam, bạn thấy đắng ngắt? Nước cam không hề hỏng.
+    visual: 'Khung 0 đang chuyển động: cốc nước cam cạnh bàn chải còn bọt kem, mặt cười trên cốc đổi thành nhăn'
+    on_screen_text: 'nước cam
+
+      hoá đắng?'
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S01-02
+    kind: voice
+    text: Thủ phạm là chất tạo bọt trong kem đánh răng.
+    visual: Bọt kem đánh răng phồng to, phóng đại hạt bọt
+    on_screen_text: 'chất
+
+      tạo bọt'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.2
+  - id: S01-03
+    kind: voice
+    text: Nhưng một chất làm sạch thì sao lại đổi được vị?
+    visual: Ổ bọt và chiếc lưỡi, dấu hỏi; Khỉ thắc mắc
+    on_screen_text: 'sao đổi
+
+      được vị?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.5
+  - id: S01-04
+    kind: voice
+    text: Vì nó vừa làm lưỡi kém ngọt đi, vừa làm vị đắng gắt lên.
+    visual: 'Lưỡi với hai núm vặn: núm ngọt vặn nhỏ, núm đắng vặn to'
+    on_screen_text: 'ngọt giảm,
+
+      đắng tăng'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 3.1
+- id: S02
+  title: Trên lưỡi
+  purpose: 'Cơ chế: nụ vị giác; SLS làm thụ thể ngọt kém nhạy; rửa trôi lớp chất béo vốn làm dịu vị đắng'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Lưỡi bạn có khoảng mười nghìn nụ vị giác, mỗi nụ có những tế bào nhận từng vị.
+    visual: 'Phóng to bề mặt lưỡi: nụ vị giác như củ hành nhỏ, bên trong nhiều tế bào màu khác nhau'
+    on_screen_text: 'mười nghìn
+
+      nụ vị giác'
+    source_ids:
+    - SRC7
+    est_duration_s: 4.0
+  - id: S02-02
+    kind: voice
+    text: Chất tạo bọt tên là SLS, một loại xà phòng. Nó làm tế bào nhận vị ngọt kém nhạy đi một lúc.
+    visual: Hạt bọt bám lên tế bào vị ngọt màu hồng cam, tế bào mờ đi
+    on_screen_text: 'tế bào ngọt
+
+      kém nhạy'
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 4.9
+  - id: S02-03
+    kind: voice
+    text: Nó còn rửa trôi một lớp chất béo mỏng trên lưỡi, lớp vốn giúp làm dịu vị đắng.
+    visual: Lớp màng vàng mỏng phủ trên tế bào vị đắng bị bọt cuốn đi
+    on_screen_text: 'rửa trôi
+
+      lớp đệm'
+    source_ids:
+    - SRC3
+    est_duration_s: 4.0
+  - id: S02-04
+    kind: voice
+    text: Mất lớp đệm ấy, chút đắng có sẵn trong nước cam bỗng gắt lên.
+    visual: Tế bào vị đắng xanh lá sáng rực, giọt nước cam rơi xuống
+    on_screen_text: 'đắng
+
+      gắt lên'
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 3.1
+- id: S03
+  title: Vì sao đắng khó chịu
+  purpose: 'Câu móc giữa: vì sao chút đắng lại khó chịu; tiến hoá: thích ngọt, ghét đắng; ngọt vốn che đắng; kem đánh răng lật thế cân bằng'
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng vì sao chỉ một chút đắng lại khó chịu đến vậy?
+    visual: Mặt nhăn nhó lớn, dấu hỏi; Khỉ ngạc nhiên
+    on_screen_text: 'sao khó chịu
+
+      đến vậy?'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.7
+  - id: S03-02
+    kind: voice
+    text: Vì não ta tiến hoá để thích vị ngọt, nguồn năng lượng, và ghét vị đắng, dấu hiệu của chất độc.
+    visual: 'Bộ não giữa: bên trái cục đường và tia năng lượng, bên phải chai độc có đầu lâu'
+    on_screen_text: 'thích ngọt,
+
+      ghét đắng'
+    source_ids:
+    - SRC5
+    est_duration_s: 4.6
+  - id: S03-03
+    kind: voice
+    text: Ngày thường, vị ngọt trong nước cam đè vị đắng xuống, nên bạn không nhận ra.
+    visual: 'Cân hai đĩa: khối ngọt cam nặng đè khối đắng xanh lên cao'
+    on_screen_text: 'ngọt đè
+
+      đắng'
+    source_ids:
+    - SRC2
+    - SRC6
+    est_duration_s: 3.5
+  - id: S03-04
+    kind: voice
+    text: 'Kem đánh răng lật ngược thế cân: ngọt yếu đi, đắng mạnh lên.'
+    visual: 'Cân lật: khối đắng chìm xuống, khối ngọt bay lên'
+    on_screen_text: 'cân bị
+
+      lật ngược'
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 2.9
+- id: S04
+  title: Thí nghiệm
+  purpose: 'Bằng chứng: ngậm dung dịch SLS một phút, đường kém ngọt, axit trong cam đắng hơn'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Trong một thí nghiệm, người ta ngậm nước pha chất tạo bọt chừng một phút.
+    visual: Cốc thí nghiệm có bọt, đồng hồ một phút
+    on_screen_text: 'ngậm
+
+      một phút'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: Sau đó, nước đường kém ngọt hẳn, còn axit có trong cam lại đắng hơn.
+    visual: 'Hai cốc: cốc đường mũi tên xuống, cốc axit chanh cam có biểu tượng đắng mũi tên lên; Khỉ đọc sách'
+    on_screen_text: 'đường kém ngọt,
+
+      axit đắng hơn'
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+  - id: S04-03
+    kind: voice
+    text: Nước bưởi cũng bị y như vậy. May là hiệu ứng chỉ tạm thời, một lúc sau lưỡi lại bình thường.
+    visual: Nửa quả bưởi hồng cạnh cốc nước cam; đồng hồ cát chảy hết, lưỡi cười
+    on_screen_text: 'bưởi cũng vậy,
+
+      chỉ tạm thời'
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 4.6
+- id: S05
+  title: Mẹo và tập sau
+  purpose: 'Mẹo kèm lý do: uống trước, chờ khoảng một giờ mới đánh răng; hoặc kem không SLS; tập sau bạc hà'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Mẹo: uống nước cam trước, chờ khoảng một giờ rồi mới đánh răng.'
+    visual: Đồng hồ treo tường quay một vòng, cốc nước cam rỗng, rồi bàn chải
+    on_screen_text: 'uống trước,
+
+      chờ một giờ'
+    source_ids:
+    - SRC8
+    est_duration_s: 2.9
+  - id: S05-02
+    kind: voice
+    text: Vừa không bị đắng, vừa không chải axit vào men răng đang mềm.
+    visual: Chiếc răng có lớp men sáng, khiên bảo vệ
+    on_screen_text: 'bảo vệ
+
+      men răng'
+    source_ids:
+    - SRC8
+    - SRC9
+    est_duration_s: 2.9
+  - id: S05-03
+    kind: voice
+    text: Hoặc chọn kem đánh răng không có SLS.
+    visual: Tuýp kem đánh răng trơn không nhãn hiệu, dấu gạch bọt
+    on_screen_text: 'kem không
+
+      SLS'
+    source_ids:
+    - SRC2
+    est_duration_s: 1.8
+  - id: S05-04
+    kind: silent
+    est_duration_s: 1.0
+    visual: 'Ngắt 1 giây: cốc nước cam lấp lánh'
+  - id: S05-05
+    kind: voice
+    text: 'Tập sau: có thứ làm não tin là lạnh mà không hề lạnh.'
+    visual: Kẹo bạc hà xanh và bông tuyết, dấu hỏi
+    on_screen_text: 'lạnh mà
+
+      không lạnh?'
+    source_ids: []
+    est_duration_s: 2.9
+  - id: S05-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Khỉ vẫy tay, nút đăng ký'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - click
+    est_duration_s: 2.5
