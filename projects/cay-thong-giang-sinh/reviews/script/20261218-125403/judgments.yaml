@@ -1,0 +1,138 @@
+SCR-F01:
+  verdict: pass
+  evidence: 'Đối chiếu 8 khẳng định: (1) S04-01 ghi chép 1539 Nhà thờ Strasbourg,
+    SRC1 NatGeo ''raised in the Strasbourg Cathedral in 1539'' và SRC2 Wikipedia;
+    (2) S04-02 Freiburg cấm chặt thông 1554, SRC1 NatGeo; (3) S06-01 Victoria và Albert
+    dựng cây ở Windsor 1848, SRC5 HISTORY.com; (4) S06-02 London Illustrated News
+    đăng hình cây, SRC7 Live Science; (5) S05-02 Luther ít cơ sở lịch sử, SRC3 Christianity
+    Today và SRC4 Scroll.in; (6) S02-02 biểu tượng sự sống của Ai Cập, Trung Quốc,
+    Do Thái, SRC2 trích Britannica; (7) S03-01 kịch thời trung đại có cây gắn táo,
+    SRC6 Britannica và SRC3; (8) S03-02 hội nghề Bắc Đức và Livonia, SRC2. Khẳng định
+    tự nhiên (rụng lá mùa đông, thông xanh quanh năm) là kiến thức phổ thông.'
+  fix: ''
+SCR-F02:
+  verdict: pass
+  evidence: Mọi khẳng định lịch sử (S02-02, S03-01, S03-02, S04-01, S04-02, S05-01,
+    S05-02, S06-01, S06-02) có source_ids; nguồn đều được tra và nội dung khớp ghi
+    chú nguồn trong script.yaml. S01-01, S02-01, S07-01 là kiến thức phổ thông hoặc
+    kết luận từ S05-02.
+  fix: ''
+SCR-F03:
+  verdict: pass
+  evidence: 'Đơn giản hoá không tạo hiểu lầm: truyền thuyết Luther được gọi rõ là
+    truyền thuyết (S05-02); nguồn gốc cây thông được nói là ''nhiều sử gia cho rằng''
+    (S03-01), không khẳng định chắc chắn; ghi chép 1539 là ''một ghi chép lịch sử
+    cho biết'', không nói là cây đầu tiên.'
+  fix: ''
+SCR-L01:
+  verdict: pass
+  evidence: 'Không có nội dung cấm: chủ đề tôn giáo được trình bày như lịch sử và
+    phong tục, không có nội dung kích động hay xúc phạm; đối chiếu nội dung kịch bản
+    13 đoạn.'
+  fix: ''
+SCR-L02:
+  verdict: pass
+  evidence: 'Không bịa đặt về người hay tổ chức có thật: Martin Luther và Nữ hoàng
+    Victoria được nêu đúng theo nguồn; truyền thuyết Luther được đánh dấu là truyền
+    thuyết (S05-01, S05-02); cảnh minh hoạ Luther được đổi thành rừng đêm không có
+    người (S05-01).'
+  fix: ''
+SCR-L03:
+  verdict: pass
+  evidence: 'Không có quảng cáo hay tài trợ: brief.is_advertising là false, kịch bản
+    không nhắc sản phẩm hay thương hiệu nào (đã kiểm từng đoạn lời đọc).'
+  fix: ''
+SCR-L04:
+  verdict: pass
+  evidence: 'Không có dữ liệu cá nhân hay hình ảnh người thật: mọi hình minh hoạ là
+    phong cảnh, đồ vật và Khỉ; không vẽ người thật (S05-01 đã bỏ hình Luther).'
+  fix: ''
+SCR-L05:
+  verdict: na
+  evidence: Nội dung không thuộc lĩnh vực y tế, pháp lý hay tài chính; là lịch sử
+    phong tục.
+  fix: ''
+SCR-P01:
+  verdict: pass
+  evidence: 'Không vi phạm Nguyên tắc cộng đồng: không bạo lực, không nội dung gây
+    hại, chủ đề lễ hội và lịch sử.'
+  fix: ''
+SCR-P02:
+  verdict: pass
+  evidence: 'Không dùng tác phẩm có bản quyền: hình minh hoạ là thiết kế gốc theo
+    storyboard; lời đọc diễn đạt lại từ nguồn, không chép dài; không dùng tranh lịch
+    sử hay ảnh bản quyền.'
+  fix: ''
+SCR-P03:
+  verdict: pass
+  evidence: Tiêu đề 'Vì sao cây thông lại là cây của Giáng Sinh?' là câu hỏi mà video
+    trả lời đầy đủ ở S07-01; không hứa điều video không có.
+  fix: ''
+SCR-Q01:
+  verdict: pass
+  evidence: 'Khớp brief: mục tiêu gồm biểu tượng sự sống (S02-02), kịch và hội nghề
+    (S03), Strasbourg 1539 và Freiburg (S04), phân biệt Luther (S05), Victoria 1848
+    (S06); khán giả và giọng ''bạn'' khớp; CTA theo dõi kênh ở S07-03.'
+  fix: ''
+SCR-Q02:
+  verdict: pass
+  evidence: 'Mở đầu: S01-01 đặt câu hỏi chính ngay giây 0 (''Vì sao cây thông lại
+    là cây của Giáng Sinh?'') với hình cây thông đèn nến; câu hỏi được trả lời ở S07-01
+    (kết quả đạt lời hứa).'
+  fix: ''
+SCR-Q03:
+  verdict: pass
+  evidence: 'Mạch: móc → biểu tượng sự sống → kịch và hội nghề → ghi chép cổ → truyền
+    thuyết Luther → Victoria → chốt. Cầu nối rõ: ''Phong tục này'' (S03-01), ''Nhưng
+    câu chuyện này'' (S05-02), ''Vậy'' (S07-01). Mỗi cảnh một ý.'
+  fix: ''
+SCR-Q04:
+  verdict: pass
+  evidence: 'Thuật ngữ được giải thích: ''hội nghề'' có chú thích ''hiệp hội thợ thủ
+    công'' (S03-02); Livonia có chú thích ''nay thuộc Estonia và Latvia'' (S03-02);
+    ''Phục Hưng'' và ''Thiên Chúa giáo thời trung đại'' đủ hiểu với khán giả trung
+    học.'
+  fix: ''
+SCR-Q05:
+  verdict: pass
+  evidence: Kết có chốt ý ở S07-01 ('nhờ nhiều thế kỷ phong tục') và CTA tự nhiên
+    ở S07-03 với Khỉ đúng theo brief.
+  fix: ''
+SCR-Q06:
+  verdict: pass
+  evidence: 'Có điểm nghỉ: im lặng 0,8 s sau truyền thuyết (S05-02 sau đó) và im lặng
+    sau chốt (S07-02, khoảng 1 s); đoạn lời dài nhất 7,3 s (S03-02) được chia nhịp
+    bằng hình.'
+  fix: ''
+SCR-V01:
+  verdict: pass
+  evidence: Đã đọc toàn bộ lời đọc 14 đoạn, chính tả và dấu tiếng Việt đúng; tên riêng
+    có viết đúng (Strasbourg, Freiburg, Livonia, Windsor, Victoria, Luther).
+  fix: ''
+SCR-V02:
+  verdict: pass
+  evidence: 'Văn nói: câu ngắn, chủ ngữ đầu câu, mỗi câu một ý (ví dụ ''Mùa đông,
+    nhiều loài cây rụng hết lá. Riêng cây thông vẫn xanh quanh năm.''); đã tránh văn
+    viết dài như ''thời trung đại, nơi cây thông được gắn táo''.'
+  fix: ''
+SCR-V03:
+  verdict: pass
+  evidence: Tên nước ngoài có cách đọc trong meta.pronunciation (Strasbourg, Freiburg,
+    Livonia, Windsor, Victoria, Luther, Boniface); năm đọc thành chữ hoặc đủ (1539,
+    1554, 1848); không có ký hiệu.
+  fix: ''
+SCR-V04:
+  verdict: na
+  evidence: Kịch bản không có thẻ cảm xúc, không cần; được phép na.
+  fix: ''
+SCR-D01:
+  verdict: pass
+  evidence: 'Mô tả hình đủ cụ thể để vẽ: ví dụ S04-01 ''Nhà thờ Strasbourg, cây thông
+    đứng trước cửa'', S06-01 ''Lâu đài Windsor, cây thông trong phòng khách; bản đồ
+    Anh, Mỹ, Canada sáng dần'', S05-01 ''rừng đêm tuyết nhẹ, cây thông vài ngọn nến''.'
+  fix: ''
+SCR-D02:
+  verdict: pass
+  evidence: 'Mọi cảnh làm được bằng 2D vector phẳng: cây, nến, lâu đài, nhà thờ, bản
+    đồ, cuộn sách; không cần quay thật và không vẽ người thật.'
+  fix: ''

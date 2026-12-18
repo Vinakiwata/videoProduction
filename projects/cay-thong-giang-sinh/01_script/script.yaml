@@ -1,0 +1,175 @@
+meta:
+  title: Vì sao cây thông là cây của Giáng Sinh?
+  language: vi
+  target_duration_s: 60.0
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại
+  goal: Sau khoảng 60 giây, người xem kể lại được vì sao cây thông gắn với Giáng Sinh, thông xanh quanh năm là biểu tượng sự sống giữa mùa đông, cây được đưa vào nhà từ các hội nghề và kịch thời trung đại, ghi chép sớm nhất ở Strasbourg năm 1539, Nữ hoàng Victoria đưa nó vào lễ Giáng Sinh năm 1848; phân biệt được truyền thuyết Martin Luther (ít cơ sở lịch sử) với sử liệu; và bấm theo dõi kênh.
+  pronunciation:
+    Strasbourg: xtrat bua
+    Freiburg: phrai bua
+    Livonia: li vo ni a
+    Windsor: win do
+    Victoria: vich to ri a
+    Luther: lu tho
+    Boniface: bo ni pha
+sources:
+- id: SRC1
+  title: National Geographic - Why do we have Christmas trees? (Christmas tree customs)
+  url: https://www.nationalgeographic.com/travel/article/christmas-tree-customs
+  accessed: '2026-12-18'
+  note: Strasbourg 1539 (ghi chép lịch sử); Freiburg cấm chặt thông làm lễ năm 1554; Luther được gán cho việc thắp nến sau một đêm đi rừng
+- id: SRC2
+  title: Wikipedia - Christmas tree (trích Britannica về biểu tượng cây xanh và hội nghề thời Phục Hưng)
+  url: https://en.wikipedia.org/wiki/Christmas_tree
+  accessed: '2026-12-18'
+  note: Evergreen làm biểu tượng sự sống vĩnh cửu ở người Ai Cập, Trung Quốc, Do Thái; phong tục xuất phát từ lễ Giáng Sinh của các hội nghề thời Phục Hưng ở Bắc Đức và Livonia
+- id: SRC3
+  title: Christianity Today (2006) - O Tannenbaum, O Tannenbaum! A brief history of the Christmas tree
+  url: https://www.christianitytoday.com/2006/10/o-tannenbaum-o-tannenbaum
+  accessed: '2026-12-18'
+  note: Truyền thuyết Luther có ít cơ sở lịch sử; khả năng cao nhất là cây Giáng Sinh bắt nguồn từ các vở kịch thời trung đại
+- id: SRC4
+  title: Scroll.in - The Christmas tree is a myth about Martin Luther (bài lịch sử về cây thông)
+  url: https://scroll.in/article/1040192/scroll_in
+  accessed: '2026-12-18'
+  note: Câu chuyện Martin Luther không được học thuật ủng hộ; cây thông phổ biến ở Đức từ thập niên 1830 sau khi thịnh hành ở Mỹ
+- id: SRC5
+  title: HISTORY.com - History of Christmas Trees
+  url: https://www.history.com/topics/history-of-christmas-trees
+  accessed: '2026-12-18'
+  note: Năm 1848 Nữ hoàng Victoria và Hoàng tử Albert dựng cây thông ở Lâu đài Windsor; cây thông phổ biến ở Anh, Mỹ, Canada
+- id: SRC6
+  title: 'Encyclopaedia Britannica - O Christmas Tree, O Christmas Tree: Why do we deck thy branches?'
+  url: https://eb.com/video/252609/christmas-tree-decoration-holiday
+  accessed: '2026-12-18'
+  note: Tập tục trang trí cây thông bắt nguồn từ các vở kịch Thiên Chúa giáo thời trung đại có cây thông gắn táo
+- id: SRC7
+  title: Live Science - How the Christmas tree tradition came to be
+  url: https://www.livescience.com/tree-tradition-older-than-christmas
+  accessed: '2026-12-18'
+  note: Sau khi báo London Illustrated News đăng hình cây của Nữ hoàng Victoria, công chúng nhanh chóng bắt chước
+scenes:
+- id: S01
+  title: Móc
+  purpose: Câu hỏi về cây thông trong nhà người xem, dẫn tới câu hỏi chính
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Vì sao cây thông lại là cây của Giáng Sinh? Câu trả lời có nhiều tầng hơn bạn nghĩ.
+    est_duration_s: 4.2
+    visual: 'Cây thông lấp lánh đèn nến trong phòng khách ấm; Khỉ thắc mắc. Chữ: vì sao cây thông?'
+- id: S02
+  title: Xanh giữa mùa đông
+  purpose: Thông xanh quanh năm là biểu tượng sự sống giữa mùa đông
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Mùa đông, nhiều loài cây rụng hết lá. Riêng cây thông vẫn xanh quanh năm.
+    est_duration_s: 3.3
+    visual: 'Cây rụng lá trơ cành cạnh cây thông xanh, có tuyết nhẹ. Chữ: xanh quanh năm'
+    source_ids:
+    - SRC2
+  - id: S02-02
+    kind: voice
+    text: Từ Ai Cập, Trung Quốc đến người Do Thái, cây xanh quanh năm được coi là biểu tượng của sự sống vĩnh cửu.
+    est_duration_s: 5.1
+    visual: 'Ba dải biểu tượng nhỏ: lá xanh, mặt trời, vòng đời. Chữ: biểu tượng sự sống'
+    source_ids:
+    - SRC2
+- id: S03
+  title: Từ vở kịch đến nhà
+  purpose: Cây thông vào nhà qua vở kịch và các hội nghề
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhiều sử gia cho rằng phong tục này bắt nguồn từ các vở kịch Thiên Chúa giáo thời trung đại, nơi cây thông được gắn táo.
+    est_duration_s: 5.7
+    visual: 'Sân khấu kịch cổ: cây thông gắn táo đỏ, người diễn cạnh. Chữ: vở kịch Giáng Sinh'
+    source_ids:
+    - SRC3
+    - SRC6
+  - id: S03-02
+    kind: voice
+    text: Từ thời Phục Hưng, các hội nghề, tức hiệp hội thợ thủ công, ở miền Bắc nước Đức và vùng Livonia, nay thuộc Estonia và Latvia, dựng cây xanh trang trí mùa lễ.
+    est_duration_s: 7.3
+    visual: 'Bản đồ nhỏ hai thành phố, hội nghề dựng cây xanh ở quảng trường. Chữ: các hội nghề'
+    source_ids:
+    - SRC2
+- id: S04
+  title: Ghi chép cổ
+  purpose: 'Hai mốc ghi chép cổ: Strasbourg 1539 và Freiburg 1554'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Một ghi chép lịch sử cho biết năm 1539, ở Nhà thờ Strasbourg, đã dựng một cây thông.
+    est_duration_s: 4.0
+    visual: 'Mặt tiền nhà thờ Strasbourg, cây thông đứng trước cửa. Chữ: Strasbourg, 1539'
+    source_ids:
+    - SRC1
+  - id: S04-02
+    kind: voice
+    text: Đến năm 1554, thành phố Freiburg cấm chặt thông để làm lễ, vì phong tục đã lan quá rộng.
+    est_duration_s: 4.2
+    visual: 'Rừng thông, biển cấm chặt đặt ở rìa rừng. Chữ: Freiburg, 1554'
+    source_ids:
+    - SRC1
+- id: S05
+  title: Truyền thuyết Luther
+  purpose: Phân biệt truyền thuyết Martin Luther với sử liệu
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Nhiều người kể rằng Martin Luther thắp nến lên cây thông, sau một buổi tối đi dạo trong rừng.
+    est_duration_s: 4.2
+    visual: 'Rừng đêm tuyết nhẹ, một cây thông có vài ngọn nến sáng; không vẽ người. Chữ: truyền thuyết'
+    source_ids:
+    - SRC1
+    - SRC3
+  - id: S05-02
+    kind: voice
+    text: Nhưng câu chuyện này ít cơ sở lịch sử. Đó là truyền thuyết, không phải sử liệu.
+    est_duration_s: 3.8
+    visual: Cuộn sách sử cổ có dấu hỏi lớn; cây thông mờ dần khi chữ 'ít cơ sở lịch sử' hiện lên
+    source_ids:
+    - SRC3
+    - SRC4
+  - id: S05-03
+    kind: silent
+    est_duration_s: 0.8
+    visual: 'Dấu tích: cuộn sách sử, dấu hỏi. Chữ: ít cơ sở lịch sử'
+- id: S06
+  title: Nữ hoàng Victoria
+  purpose: Mốc 1848 đưa cây thông vào nhà người Anh, Mỹ, Canada
+  segments:
+  - id: S06-01
+    kind: voice
+    text: Năm 1848, Nữ hoàng Victoria và chồng dựng cây thông ở Lâu đài Windsor. Từ đó cây thông lan khắp nước Anh, Mỹ và Canada.
+    est_duration_s: 5.5
+    visual: 'Lâu đài Windsor, cây thông trong phòng khách hoàng gia; bản đồ Anh, Mỹ, Canada sáng dần. Chữ: Windsor, 1848'
+    source_ids:
+    - SRC5
+  - id: S06-02
+    kind: voice
+    text: Hình ảnh ấy được đăng trên báo London Illustrated News, và người dân Anh nhanh chóng làm theo.
+    visual: Trang báo cũ in hình cây thông; người dân trong phòng khách bắt chước đặt cây
+    source_ids:
+    - SRC7
+    est_duration_s: 4.0
+- id: S07
+  title: Chốt
+  purpose: Cây thông thành biểu tượng nhờ nhiều thế kỷ phong tục
+  segments:
+  - id: S07-01
+    kind: voice
+    text: Vậy cây thông thành cây Giáng Sinh nhờ nhiều thế kỷ phong tục, không phải nhờ một người phát minh.
+    est_duration_s: 4.4
+    visual: Khỉ đứng cạnh cây thông lấp lánh; các vòng năm hiện dần quanh thân cây
+  - id: S07-02
+    kind: silent
+    est_duration_s: 0.8
+    visual: 'Khỉ đứng cạnh cây thông lấp lánh. Chữ: nhiều thế kỷ phong tục'
+  - id: S07-03
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhé, chúc bạn một Giáng Sinh ấm áp!
+    est_duration_s: 4.0
+    visual: 'Màn kết: logo, Khỉ, nút đăng ký. Chữ: Cảm ơn bạn đã xem!'

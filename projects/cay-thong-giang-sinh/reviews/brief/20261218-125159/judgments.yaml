@@ -1,0 +1,41 @@
+BRF-C01:
+  verdict: pass
+  evidence: 'Mục tiêu nêu kết quả cụ thể: người xem kể lại được vì sao cây thông gắn
+    với Giáng Sinh, nêu được ba mốc (Strasbourg 1539, Victoria 1848, thông xanh là
+    biểu tượng sự sống) và phân biệt truyền thuyết Martin Luther với sử liệu.'
+  fix: ''
+BRF-C02:
+  verdict: pass
+  evidence: 'Khán giả ghi rõ: học sinh trung học và người lớn tò mò, xem trên điện
+    thoại. Đủ để chọn từ vựng (giải thích ''kịch thời trung đại'', ''hội nghề'') và
+    nhịp độ Shorts 60 giây.'
+  fix: ''
+BRF-C03:
+  verdict: pass
+  evidence: channel youtube_shorts; format 1080x1920 fps 30 khớp channel.yaml và platforms/youtube_shorts.yaml
+    (max 180 s); target_duration_s 60.0 ≤ 60 giây mặc định kênh (chủ dự án 10/12/2026).
+  fix: ''
+BRF-C04:
+  verdict: pass
+  evidence: Font Be Vietnam Pro (có dấu tiếng Việt, theo bộ nhận diện kênh); giọng
+    VieNeu-TTS v3 Turbo Xuân Vĩnh là giọng có thật (BRF-A03 pass); màu đồng bộ với
+    channel.yaml.
+  fix: ''
+BRF-C05:
+  verdict: pass
+  evidence: 'is_advertising: false có trong brief; không nhắc sản phẩm hay thương
+    hiệu; assumptions ghi ''Không có quảng cáo hay tài trợ''.'
+  fix: ''
+BRF-C06:
+  verdict: pass
+  evidence: Một ý chính (cây thông vì sao gắn Giáng Sinh, kèm ba mốc lịch sử và phần
+    truyền thuyết) trong 60 giây khớp khối lượng 20–40 giây cho mỗi ý. Mục tiêu không
+    quá tham.
+  fix: ''
+BRF-C07:
+  verdict: pass
+  evidence: 'Năm giả định đều ghi rõ và truy về yêu cầu chủ dự án hoặc hồ sơ kênh:
+    chủ đề độc lập (18/12/2026), 60 giây (10/12/2026), không quảng cáo, không nêu
+    hãng và không nhạc nền, truyền thuyết Boniface và Luther được nêu là truyền thuyết.
+    Ràng buộc nhãn AI đã đổi theo quyết định 08/12/2026 và ghi trong constraints.'
+  fix: ''
