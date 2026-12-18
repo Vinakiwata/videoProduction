@@ -1,0 +1,8 @@
+RND-C02:
+  verdict: pass
+  evidence: Render đầy đủ 2203 khung (311,5 s); RND-A05/A06/A07 đạt (đủ khung, PSNR độ sáng ≥ 40 dB so với trang 07, đúng bản 07 hiện tại).
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'Bitrate trung bình {int(''1318456'')/1e6:.2f} Mbit/s (CRF 18, keyframe mỗi 1 s). Soi vùng cắt cỡ thật ở 2 s (lông bàn chải, hạt bọt trong suốt, múi lát cam, mặt nhăn trên cốc): cạnh sắc, không vỡ khối, không răng cưa.'
+  fix: ''
