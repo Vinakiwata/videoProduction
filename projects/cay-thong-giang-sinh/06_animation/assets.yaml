@@ -1,0 +1,396 @@
+assets:
+- id: A-CAY-DEN
+  file: assets/A-CAY-DEN.svg
+  kind: diagram
+  description: 'Cây thông trang trí: thân nâu, tán xanh nhiều tầng, đèn vàng và quả cam chấm đều, ngôi sao vàng trên đỉnh'
+  layers:
+  - sway
+  - tree
+  - balls
+  - lightsA
+  - lightsB
+  - star
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sway
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.6
+  - layer: lightsA
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.9
+  - layer: lightsB
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 1.3
+  - layer: star
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: 'Khỉ thắc mắc: nghiêng đầu, tay chạm cằm'
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-RUNG-DONG
+  file: assets/A-RUNG-DONG.svg
+  kind: scene
+  description: 'Rừng mùa đông: bên trái cây rụng lá trơ cành, bên phải cây thông xanh; nền đồi xa, tuyết nhẹ trên mặt đất'
+  layers:
+  - bare
+  - pine
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 960
+    period_s: 9.0
+  - layer: pine
+    recipe: bob
+    amp: 2
+    ax: 5
+    period_s: 3.0
+  - layer: bare
+    recipe: bob
+    amp: 1
+    ax: 3
+    period_s: 2.6
+- id: A-BIEU-TUONG
+  file: assets/A-BIEU-TUONG.svg
+  kind: diagram
+  description: 'Vòng tròn xanh dương chứa cây thông xanh; xung quanh ba biểu tượng nhỏ: mặt trời, vòng tròn đời sống, lá xanh'
+  layers:
+  - ring
+  - tree
+  - icons
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: rotate
+    center:
+    - 306
+    - 350
+    period_s: 24.0
+  - layer: icons
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+  - layer: tree
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.2
+- id: A-KICH-SAN
+  file: assets/A-KICH-SAN.svg
+  kind: diagram
+  description: 'Sân khấu kịch cổ: màn cam hai bên, sàn nâu, cây thông xanh có táo vàng gắn trên cành ở giữa sân khấu'
+  layers:
+  - spot
+  - tree
+  - apples
+  - curtains
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: spot
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.6
+  - layer: apples
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.0
+  - layer: curtains
+    recipe: bob
+    amp: 2
+    ax: 4
+    period_s: 2.4
+- id: A-HOI-NGHE
+  file: assets/A-HOI-NGHE.svg
+  kind: scene
+  description: 'Quảng trường thị trấn miền Bắc nước Đức: nhà gỗ hai tầng, giữa quảng trường một cây thông xanh dựng lên, người đi lại'
+  layers:
+  - smoke
+  - flags
+  - tree
+  - deco
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 960
+    period_s: 10.0
+  - layer: flags
+    recipe: bob
+    amp: 3
+    ax: 4
+    period_s: 1.4
+  - layer: tree
+    recipe: bob
+    amp: 2
+    ax: 3
+    period_s: 3.2
+  - layer: deco
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.2
+  - layer: smoke
+    recipe: bob
+    amp: 10
+    ax: 6
+    period_s: 2.4
+- id: A-BAN-DO
+  file: assets/A-BAN-DO.svg
+  kind: diagram
+  description: 'Bản đồ đơn giản ba khu vực bo tròn: Anh, Mỹ, Canada; mỗi khu một màu nhấn'
+  layers:
+  - arrow
+  - pins
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arrow
+    recipe: dashflow
+    speed: 40
+  - layer: pins
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.0
+- id: A-STRASBOURG
+  file: assets/A-STRASBOURG.svg
+  kind: scene
+  description: Mặt tiền nhà thờ Strasbourg kiểu Gothic, tháp nhọn; trước cửa có cây thông xanh; trời trong
+  layers:
+  - clouds
+  - tree
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 4
+    ax: 24
+    period_s: 6.0
+  - layer: tree
+    recipe: bob
+    amp: 2
+    ax: 4
+    period_s: 3.0
+- id: A-FREIBURG
+  file: assets/A-FREIBURG.svg
+  kind: scene
+  description: Rừng thông xanh dày, đường mòn ở giữa; nền núi xa
+  layers:
+  - clouds
+  - birds
+  - front
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 4
+    ax: 22
+    period_s: 6.0
+  - layer: birds
+    recipe: bob
+    amp: 14
+    ax: 30
+    period_s: 3.0
+  - layer: front
+    recipe: bob
+    amp: 2
+    ax: 5
+    period_s: 3.2
+- id: A-BIEN-CAM
+  file: assets/A-BIEN-CAM.svg
+  kind: diagram
+  description: 'Biển cấm: vòng tròn trắng viền cam, gạch chéo cam, hình cây thông nhỏ bên trong'
+  layers:
+  - sign
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sign
+    recipe: bob
+    amp: 4
+    ax: 3
+    period_s: 1.4
+- id: A-DEM-TUYET
+  file: assets/A-DEM-TUYET.svg
+  kind: scene
+  description: 'Rừng đêm tuyết nhẹ: nền xanh đêm, một cây thông có vài ngọn nến vàng sáng; không có người'
+  layers:
+  - stars
+  - glow
+  - tree
+  - candles
+  - snow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: snow
+    recipe: fall
+    dx: 0
+    dy: 960
+    period_s: 11.0
+  - layer: stars
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.6
+  - layer: candles
+    recipe: twinkle
+    lo: 0.55
+    hi: 1
+    period_s: 0.5
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.4
+  - layer: tree
+    recipe: bob
+    amp: 1
+    ax: 3
+    period_s: 3.4
+- id: A-SU-SACH
+  file: assets/A-SU-SACH.svg
+  kind: diagram
+  description: Cuộn sách cổ mở, dấu hỏi lớn màu vàng nằm trên trang
+  layers:
+  - book
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.2
+  - layer: book
+    recipe: bob
+    amp: 2
+    ax: 0
+    period_s: 2.4
+- id: A-WINDSOR
+  file: assets/A-WINDSOR.svg
+  kind: scene
+  description: 'Lâu đài Windsor: tường đá xám, tháp, cờ đỏ trên mái, trời trong, cây xanh dưới chân lâu đài'
+  layers:
+  - clouds
+  - flag
+  - window
+  - trees
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: clouds
+    recipe: bob
+    amp: 4
+    ax: 22
+    period_s: 6.0
+  - layer: flag
+    recipe: bob
+    amp: 6
+    ax: 3
+    period_s: 1.2
+  - layer: window
+    recipe: pulse_opacity
+    lo: 0.75
+    hi: 1.0
+    period_s: 1.6
+  - layer: trees
+    recipe: bob
+    amp: 2
+    ax: 4
+    period_s: 3.0
+- id: A-BAO
+  file: assets/A-BAO.svg
+  kind: diagram
+  description: 'Trang báo cũ: giấy trắng, tiêu đề đậm, hình khắc cây thông ở giữa trang'
+  layers:
+  - paper
+  - candles
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: paper
+    recipe: bob
+    amp: 4
+    ax: 2
+    period_s: 2.2
+  - layer: candles
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.8
+- id: A-KHI-NGAU
+  file: assets/A-KHI-NGAU.png
+  kind: mascot
+  description: Khỉ tự tin, khoanh tay, mỉm cười
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngau' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá, cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ THEO DÕI màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên, mắt mở to, tay đưa lên má
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''

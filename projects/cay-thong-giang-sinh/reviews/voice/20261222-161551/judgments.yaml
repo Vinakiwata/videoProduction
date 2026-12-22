@@ -1,0 +1,48 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Đếm đỉnh âm tiết từng đoạn (syl.py) so với số âm tiết kịch bản: 10/13
+    đoạn trong 0,88–1,17 (S05-01 lượt mới 21/19 = 1,11, phần dôi do tên Martin Luther).
+    Ba đoạn cao hơn (S04-01 1,39; S04-02 1,37; S06-01 1,40) đều chứa năm 1539, 1554,
+    1848 đọc đủ thành chữ (mỗi năm khoảng 9 âm tiết), nên tỉ lệ cao là do cách đọc
+    số chứ không phải thiếu chữ. Chưa nghe từng chữ bằng tai.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'Kiểm bằng máy, chưa nghe bằng tai: doan_giong.json cho thấy cách đọc
+    đã áp vào chữ gửi TTS: ''xtrat bua'' (Strasbourg), ''phrai bua'' (Freiburg), ''lu
+    tho'' (Luther), ''vich to ri a'' (Victoria), ''win do'' (Windsor), ''li vo ni
+    a'' (Livonia). Năm 1539, 1554, 1848 được đọc thành chữ: ba đoạn S04-01, S04-02,
+    S06-01 có tỉ lệ âm tiết 1,37–1,40, đúng phần dôi khoảng 7–8 âm tiết của một năm
+    đọc đủ. Chữ chưa có cách đọc riêng, chủ dự án nghe lại ở bản cuối: ''London Illustrated
+    News'' (S06-02, tỉ lệ 1,17), Estonia, Latvia (S03-02), Canada (S06-01), Martin
+    (S05-01).'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: 'Đo bản giọng voice_full.wav: đỉnh -1,50 dBFS, không cắt; khoảng lặng
+    giữa các đoạn ở mức số không (không có tiếng rè nền); LRA 1,9 LU; độ dài 63,1
+    giây khớp manifest. Đoạn S05-01 đã đổi sang lượt 1 vì lượt 2 có 0,5 giây nhiễu
+    -41 dB trước lời (làm phụ đề hiện sớm 0,44 giây); bản mới vào lời sau khoảng 0,1
+    giây, nhiễu đầu -50 dB. Không có bằng chứng méo hay bị cắt đầu/cuối câu. Mép đầu
+    và cuối 13 đoạn thấp hơn mức đoạn 29–54 dB; riêng đầu S02-02 chỉ thấp hơn 20,7
+    dB nhưng là đoạn tăng dần 40 ms từ -90 dB (làm mờ vào, không cắt cứng), tiếng
+    bật chữ ''T'' vẫn còn.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: 'Âm lượng đồng đều: tích hợp -16,1 LUFS. Cao độ trung vị 127 Hz, độ lệch
+    giữa các đoạn 0,83 nửa cung (manifest pitch_spread_semitones). Tốc độ trung vị
+    4,55 âm tiết mỗi giây, cùng một giọng Xuân Vĩnh cho cả bài.'
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Đo cao độ S01-01: câu hỏi ''Vì sao cây thông lại là cây của Giáng Sinh?''
+    kết thúc ở 1,66 s; 0,35 s cuối có f0 trung vị 132 Hz so với 123 Hz trước đó (lên
+    khoảng 1,2 nửa cung), tức là có lên giọng ở cuối câu hỏi. Câu khẳng định sau đó
+    trở về 117–128 Hz. Nhấn từ khoá chưa nghe bằng tai; chủ dự án nghe lại ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  evidence: Giọng là preset VieNeu Xuân Vĩnh do chủ dự án đọc trên máy Mac, không
+    phải giọng nhân bản.
+  fix: ''

@@ -1,0 +1,812 @@
+meta:
+  title: Vì sao cây thông là cây của Giáng Sinh?
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng (flat), nét tròn, bóng đổ nhẹ. Cảnh minh hoạ vẽ như phong cảnh thật bằng màu tự nhiên trong scene_colors; icon, chữ, nút dùng bảng màu Khỉ Khám Phá (xanh dương, vàng, trắng, nâu gỗ,
+  cam, xanh lá). Khung giải thích nền xanh đậm #0B3D91 (chủ dự án chọn 28/11/2026, giữ cảm giác của kênh trước); mọi chữ đặt trên tấm nền xanh đậm. Linh vật Khỉ (PNG gốc của bộ nhận diện) phản ứng 2–3 lần
+  ở điểm nhấn và có mặt ở cảnh kết'
+assets:
+- id: A-CAY-DEN
+  kind: diagram
+  description: 'Cây thông trang trí: thân nâu, tán xanh nhiều tầng, đèn vàng và quả cam chấm đều, ngôi sao vàng trên đỉnh'
+  colors:
+  - '#669F2D'
+  - '#5E270E'
+  - '#FFC907'
+  - '#FD8305'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: 'Khỉ thắc mắc: nghiêng đầu, tay chạm cằm'
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-RUNG-DONG
+  kind: scene
+  description: 'Rừng mùa đông: bên trái cây rụng lá trơ cành, bên phải cây thông xanh; nền đồi xa, tuyết nhẹ trên mặt đất'
+  colors:
+  - '#B4B4BC'
+  - '#2F7A3A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#5E5E66'
+  - '#8C8C94'
+- id: A-BIEU-TUONG
+  kind: diagram
+  description: 'Vòng tròn xanh dương chứa cây thông xanh; xung quanh ba biểu tượng nhỏ: mặt trời, vòng tròn đời sống, lá xanh'
+  colors:
+  - '#669F2D'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#0078E0'
+- id: A-KICH-SAN
+  kind: diagram
+  description: 'Sân khấu kịch cổ: màn cam hai bên, sàn nâu, cây thông xanh có táo vàng gắn trên cành ở giữa sân khấu'
+  colors:
+  - '#5E270E'
+  - '#FD8305'
+  - '#669F2D'
+  - '#FFC907'
+- id: A-HOI-NGHE
+  kind: scene
+  description: 'Quảng trường thị trấn miền Bắc nước Đức: nhà gỗ hai tầng, giữa quảng trường một cây thông xanh dựng lên, người đi lại'
+  colors:
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#5AA84C'
+  - '#3E9B4F'
+  - '#B4B4BC'
+  - '#8AA6CF'
+  - '#4A98D6'
+- id: A-BAN-DO
+  kind: diagram
+  description: 'Bản đồ đơn giản ba khu vực bo tròn: Anh, Mỹ, Canada; mỗi khu một màu nhấn'
+  colors:
+  - '#0078E0'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#5E270E'
+- id: A-STRASBOURG
+  kind: scene
+  description: Mặt tiền nhà thờ Strasbourg kiểu Gothic, tháp nhọn; trước cửa có cây thông xanh; trời trong
+  colors:
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#8A5A2B'
+  - '#2F7A3A'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+- id: A-FREIBURG
+  kind: scene
+  description: Rừng thông xanh dày, đường mòn ở giữa; nền núi xa
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#5AA84C'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#4A98D6'
+  - '#8AA6CF'
+- id: A-BIEN-CAM
+  kind: diagram
+  description: 'Biển cấm: vòng tròn trắng viền cam, gạch chéo cam, hình cây thông nhỏ bên trong'
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+  - '#669F2D'
+- id: A-DEM-TUYET
+  kind: scene
+  description: 'Rừng đêm tuyết nhẹ: nền xanh đêm, một cây thông có vài ngọn nến vàng sáng; không có người'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#5E5E66'
+- id: A-SU-SACH
+  kind: diagram
+  description: Cuộn sách cổ mở, dấu hỏi lớn màu vàng nằm trên trang
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-WINDSOR
+  kind: scene
+  description: 'Lâu đài Windsor: tường đá xám, tháp, cờ đỏ trên mái, trời trong, cây xanh dưới chân lâu đài'
+  colors:
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#8AA6CF'
+  - '#2F7A3A'
+  - '#4A98D6'
+  - '#5E5E66'
+  - '#5AA84C'
+- id: A-BAO
+  kind: diagram
+  description: 'Trang báo cũ: giấy trắng, tiêu đề đậm, hình khắc cây thông ở giữa trang'
+  colors:
+  - '#FFFFFF'
+  - '#5E270E'
+  - '#669F2D'
+  - '#FFC907'
+- id: A-KHI-NGAU
+  kind: mascot
+  description: Khỉ tự tin, khoanh tay, mỉm cười
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngau
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá, cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ THEO DÕI màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên, mắt mở to, tay đưa lên má
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Câu hỏi mở đầu: cây thông trong nhà, người xem thấy ngay thứ lạ cần giải thích'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-CAY-DEN
+    box:
+      x: 24
+      y: 30
+      w: 52
+      h: 40
+  - id: e2
+    text: vì sao cây thông?
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  thumbnail: true
+  sfx:
+  - name: whoosh nhẹ
+    target: e1
+    event: enter
+  notes: 'Khung 0 là ảnh bìa: cây thông, câu hỏi lớn và Khỉ thắc mắc hiện sẵn từ khung 0 (không hiệu ứng vào) để ảnh bìa và giây đầu không trống. Tiếng whoosh nhẹ ở khung 0.'
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Mùa đông: cây rụng lá và thông vẫn xanh'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-RUNG-DONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: xanh quanh năm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: &id001
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Thông xanh là biểu tượng của sự sống, theo các nền văn hoá cổ
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-BIEU-TUONG
+    box:
+      x: 22
+      y: 28
+      w: 56
+      h: 36
+    enter: *id001
+  - id: e2
+    text: biểu tượng sự sống
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7
+    enter: *id001
+  - id: e3
+    text: Ai Cập, Trung Quốc, Do Thái
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 6
+    enter:
+      anim: fade
+      at: 0.2
+      dur_s: 0.4
+      ease: ease_out
+  notes: 'Ba nền văn hoá hiện vào giây 2,5 khi lời nói tới họ: khung có thay đổi giữa chừng.'
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Cây thông vào tập tục qua vở kịch thời trung đại, có táo
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-KICH-SAN
+    box:
+      x: 22
+      y: 28
+      w: 56
+      h: 36
+    enter: *id001
+  - id: e2
+    text: vở kịch thời trung đại
+    style: label
+    font_px: 56
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e3
+    text: cây thông gắn táo
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 68
+      w: 76
+      h: 7
+    enter:
+      anim: fade
+      at: 0.45
+      dur_s: 0.4
+      ease: ease_out
+  notes: 'Chữ thứ hai vào giây 2,6 khi lời nói tới cây gắn táo: khung không đứng yên quá 5 giây.'
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 0.5
+  purpose: Hội nghề ở miền Bắc nước Đức dựng cây xanh trong mùa lễ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HOI-NGHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: các hội nghề
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-02-b
+  segment: S03-02
+  span:
+  - 0.5
+  - 1
+  purpose: Vùng Livonia nay thuộc Estonia và Latvia
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HOI-NGHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Livonia: nay là Estonia, Latvia'
+    style: label
+    font_px: 52
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 11
+    enter: *id001
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Ghi chép năm 1539 ở Nhà thờ Strasbourg
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-STRASBOURG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: Strasbourg, 1539
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+  notes: 'Khỉ ngạc nhiên khi đọc năm 1539: phản ứng thứ hai ở điểm nhấn lịch sử.'
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Năm 1554, Freiburg cấm chặt thông làm lễ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-FREIBURG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-BIEN-CAM
+    box:
+      x: 58
+      y: 52
+      w: 24
+      h: 18
+    enter: &id002
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Freiburg, 1554
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Truyền thuyết về Martin Luther, không vẽ người
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DEM-TUYET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: truyền thuyết
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Câu chuyện ít cơ sở lịch sử
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-SU-SACH
+    box:
+      x: 24
+      y: 30
+      w: 52
+      h: 40
+    enter: *id001
+  - id: e2
+    text: ít cơ sở lịch sử
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7
+    enter: *id001
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng sau truyền thuyết
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-SU-SACH
+    box:
+      x: 24
+      y: 30
+      w: 52
+      h: 40
+- id: S06-01-a
+  segment: S06-01
+  span:
+  - 0
+  - 0.6
+  purpose: Nữ hoàng Victoria và cây thông ở Windsor, năm 1848
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-WINDSOR
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: Windsor, 1848
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S06-01-b
+  segment: S06-01
+  span:
+  - 0.6
+  - 1
+  purpose: Cây thông lan sang Anh, Mỹ, Canada
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-BAN-DO
+    box:
+      x: 20
+      y: 28
+      w: 60
+      h: 40
+    enter: *id001
+  - id: e2
+    text: Anh, Mỹ, Canada
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S06-02-a
+  segment: S06-02
+  span:
+  - 0
+  - 1
+  purpose: Hình ảnh cây thông được đăng báo, người đọc bắt chước
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-BAO
+    box:
+      x: 24
+      y: 28
+      w: 52
+      h: 42
+    enter: *id001
+  - id: e2
+    text: London Illustrated News
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 6
+    enter: *id001
+  sfx:
+  - name: pop
+    target: e1
+    event: enter
+- id: S07-01-a
+  segment: S07-01
+  span:
+  - 0
+  - 1
+  purpose: Cây thông thành biểu tượng nhờ nhiều thế kỷ phong tục
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-CAY-DEN
+    box:
+      x: 24
+      y: 30
+      w: 52
+      h: 40
+    enter: *id001
+  - id: e7
+    asset: A-KHI-NGAU
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter: *id002
+  - id: e2
+    text: nhiều thế kỷ phong tục
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S07-02-a
+  segment: S07-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng trước màn kết
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-CAY-DEN
+    box:
+      x: 24
+      y: 30
+      w: 52
+      h: 40
+  - id: e7
+    asset: A-KHI-NGAU
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+- id: S07-03-a
+  segment: S07-03
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời mời theo dõi kênh, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter: *id002
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter: *id002
+  sfx:
+  - name: pop
+    target: e3
+    event: enter

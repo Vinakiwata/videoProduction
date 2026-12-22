@@ -1,0 +1,41 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'Thu thumbnail.jpg (khung 0, 1080×1920, 98 KB) về 108×192: cây thông trang
+    trí nhận ra ngay, câu ''vì sao cây thông?'' còn đọc được nhưng nhỏ; Khỉ thắc mắc
+    ở góc. Ảnh đúng nội dung video, không câu view.'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề YouTube ''Vì sao cây thông là cây của Giáng Sinh?'' 39 ký tự,
+    có từ khoá ''cây thông'', ''Giáng Sinh'', trùng câu hỏi ảnh bìa; video trả lời
+    đúng ở 59 s. Chú thích TikTok móc bằng ''Không phải nhờ Martin Luther đâu!'' đúng
+    nội dung truyền thuyết ở 38–47 s; Reels nêu hành trình vở kịch → Windsor có trong
+    video. Hashtag 5 mỗi nền tảng (#giangsinh, #caythong, #noel, #khoahoc, #khikhampha;
+    YouTube có #shorts). Không gợi ý tập sau theo yêu cầu chủ dự án.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'Đọc youtube.txt: câu móc rồi 5 ý đúng thứ tự video (xanh quanh năm và
+    biểu tượng sự sống; vở kịch, hội nghề, Livonia; Strasbourg 1539 và Freiburg 1554;
+    truyền thuyết Luther; Victoria 1848, báo London Illustrated News, lan sang Anh-Mỹ-Canada),
+    câu chốt, lời chúc và mời theo dõi giống video. Tool nối 7 nguồn kèm link (PKG-A06
+    đạt) và ghi công font Be Vietnam Pro, tiếng động và hình tự tạo. Đã kiểm link
+    Scroll.in: tồn tại trong chỉ mục tìm kiếm với nội dung đúng (chuyện Luther là
+    chuyện bịa), trang chặn trình đọc tự động.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng khi tải lên (nhắc bỏ qua dòng
+    ''tắt nhãn AI'' trong UPLOAD.md).'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu sản phẩm hay thương hiệu nào trong
+    video và mô tả.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn tò mò), có ghi lý do trong metadata.yaml.
+  fix: ''

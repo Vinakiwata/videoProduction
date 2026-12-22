@@ -1,0 +1,56 @@
+# Phần chấm cho các mục phán đoán (method: ai).
+# verdict: pass | fail | na   — evidence bắt buộc (≥20 ký tự, trích dẫn/vị trí/số liệu)
+# fail bắt buộc có fix. na chỉ dùng khi mục cho phép (allow_na) và phải nêu lý do.
+# Không được chấm các mục auto.
+
+# [Chặn] Mục tiêu đo được — sau khi xem, người xem biết/làm được gì
+#   ĐẠT khi mục tiêu nêu kết quả cụ thể ở người xem ("hiểu vì sao trời xanh và giải thích lại được").
+#   TRƯỢT nếu chung chung ("làm video hay về khoa học").
+BRF-C01:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Khán giả cụ thể (độ tuổi/trình độ/bối cảnh xem)
+#   Phải đủ để quyết định từ vựng và nhịp độ. "Mọi người" là TRƯỢT.
+BRF-C02:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Chặn] Định dạng khớp kênh (YouTube 16:9 → 1920×1080; Shorts → 1080×1920, ≤ 60 giây)
+#   Đối chiếu channel, format và target_duration_s. Mọi mâu thuẫn là TRƯỢT.
+BRF-C03:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Bộ nhận diện đủ để giữ đồng bộ (màu, font có hỗ trợ tiếng Việt, giọng)
+#   Font phải hiển thị đủ dấu tiếng Việt (ví dụ Be Vietnam Pro, Inter, Nunito). Font có giấy phép dùng thương mại.
+#   Giọng là một giọng có trong VieNeu-TTS, hoặc có file mẫu nhân bản kèm sự đồng ý của chủ giọng.
+BRF-C04:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Đã khai báo có quảng cáo/tài trợ hay không
+#   Trường is_advertising phải có. Nếu video nhắc tới sản phẩm hay thương hiệu mà không khai báo thì TRƯỢT.
+BRF-C05:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nhẹ] Thời lượng phù hợp khối lượng nội dung
+#   Ước lượng: khoảng 150–200 âm tiết lời đọc mỗi phút. Một ý chính cần khoảng 20–40 giây. Báo nếu mục tiêu quá tham hoặc quá ít.
+BRF-C06:
+  verdict: ""
+  evidence: ""
+  fix: ""
+
+# [Nghiêm trọng] Mọi giả định tự đưa ra đều được ghi rõ và hợp lý
+#   Đọc danh sách assumptions. Mỗi giả định phải hợp lý với yêu cầu gốc và hồ sơ kênh.
+#   Trường nào lệch khỏi hồ sơ kênh hoặc yêu cầu của chủ dự án mà không có giả định ghi lại thì TRƯỢT. Ghi trường đó.
+BRF-C07:
+  verdict: ""
+  evidence: ""
+  fix: ""

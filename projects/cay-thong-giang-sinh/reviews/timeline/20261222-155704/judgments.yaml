@@ -1,0 +1,23 @@
+TML-C03:
+  verdict: pass
+  evidence: 'Đối chiếu sfx và phụ đề: whoosh khung 0 (0,00 s) cùng lúc cây thông và
+    câu hỏi mở đầu; click khung 827 (27,57 s) khi nhãn ''Strasbourg, 1539'' vào, ngay
+    trước cue 11 ''năm 1539'' (27,57–29,90 s); pop khung 1613 (53,77 s) khi trang
+    báo hiện, trùng đầu cue 21 ''đăng trên báo London Illustrated News''; pop khung
+    1938 (64,60 s) khi nút THEO DÕI hiện, trong cue 25 ''Theo dõi Khỉ Khám Phá''.
+    Nhãn ''Ai Cập, Trung Quốc, Do Thái'' vào ở 0,2 khung S02-02, trong cue 4 nói đúng
+    ba tên đó.'
+  fix: ''
+TML-C05:
+  verdict: na
+  evidence: 'music rỗng trong timeline.yaml: video không dùng nhạc nền theo quyết
+    định của chủ dự án.'
+  fix: ''
+TML-C07:
+  verdict: pass
+  evidence: 'params: breath 0,3 s giữa câu liền mạch, 0,6 s khi đổi cảnh, đuôi 1,0
+    s. breath_s từng đoạn: S01-01 0,6 (sau câu hỏi mở đầu), S02-01 0,3, S03-02 0,6,
+    S04-02 0,6, S05-02 0 vì có khoảng lặng S05-03 0,8 s ngay sau, S07-01 0 vì có S07-02
+    0,8 s. Không có khoảng nghỉ dưới 0,25 s giữa hai câu hay trên 1,1 s. Tổng 68,4
+    s.'
+  fix: ''
