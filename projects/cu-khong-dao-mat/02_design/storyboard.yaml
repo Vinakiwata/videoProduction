@@ -71,6 +71,13 @@ assets:
   - '#F2D49B'
   - '#E3BC78'
   - '#FFFFFF'
+- id: A-SO-NHO
+  kind: diagram
+  description: 'Ô X quang nhỏ bo góc: hộp sọ cú nhìn từ trên, hai ống mắt trắng, vòng xương vàng quanh mỗi ống'
+  colors:
+  - '#0078E0'
+  - '#FFFFFF'
+  - '#FFC907'
 - id: A-CO-NGUOI
   kind: scene
   description: 'Đầu và cổ người nhìn nghiêng dạng sơ đồ: cột sống cổ 7 đốt, động mạch đỏ bị kéo căng xoắn khi đầu quay, dấu chớp cảnh báo'
@@ -97,7 +104,7 @@ assets:
   - '#F2D49B'
 - id: A-CAN
   kind: scene
-  description: 'Cân đòn: đĩa trái hai con mắt cú to, đĩa phải thân cú; nền xanh đậm'
+  description: 'Lưới 100 ô: 95 ô nâu là thân cú, 5 ô cam là hai mắt, khung sáng quanh 5 ô; hai con mắt cú bên dưới'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -293,7 +300,7 @@ shots:
       w: 100
       h: 100
   - id: e1
-    asset: A-SO-CU
+    asset: A-SO-NHO
     box:
       x: 18
       y: 44
