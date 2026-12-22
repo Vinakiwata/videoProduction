@@ -1,0 +1,21 @@
+TML-C03:
+  verdict: pass
+  evidence: 'Đối chiếu SFX với phụ đề: whoosh khung 0 (0,00 s) cùng hình con dấu và
+    câu móc; click khung 823 (27,43 s) khi nhãn ''Strasbourg, 1539'' vào, đúng đầu
+    cue 11 ''Năm 1539''; pop khung 1326 (44,20 s) khi con dấu đóng lên sách, trong
+    khoảng lặng S04-03 (cue 17 kết thúc 44,17 s, cue 18 bắt đầu 44,77 s) nên không
+    đè lời; pop khung 1856 (61,87 s) khi nút THEO DÕI hiện trong cue 24 ''Theo dõi
+    Khỉ Khám Phá''. Khung S05-01-b (Windsor) vào 49,27 s, ngay trước cue 20 ''Nữ hoàng
+    Victoria quanh cây thông ở lâu đài Windsor''.'
+  fix: ''
+TML-C05:
+  verdict: na
+  evidence: Không dùng nhạc nền (music rỗng) theo quyết định của chủ dự án.
+  fix: ''
+TML-C07:
+  verdict: pass
+  evidence: 'params breath 0,3 s, 0,6 s khi đổi cảnh, đuôi 1,0 s. breath_s: S01-03
+    0,6 (sau lời hứa sân khấu), S02-02 0,6, S03-03 0,6, S05-02 0,6; S04-02 và S06-01
+    bằng 0 vì có khoảng lặng 0,6 s ngay sau. Không khoảng nghỉ nào < 0,25 s giữa hai
+    câu hay > 1,1 s. Tổng 66,0 s, trong ±15% của 60 s.'
+  fix: ''

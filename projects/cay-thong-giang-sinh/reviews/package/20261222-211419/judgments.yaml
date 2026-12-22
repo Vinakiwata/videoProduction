@@ -1,0 +1,36 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0) thu về 108×192: cây thông thắp nến, con dấu ''CHUYỆN
+    BỊA'' và câu ''Luther phát minh?'' vẫn đọc được; Khỉ thắc mắc. Ảnh đúng nội dung
+    video (truyền thuyết Luther được nói ở 0 s và 36,9–43,5 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: Tiêu đề 'Ai phát minh ra cây thông Noel? Không phải Martin Luther' 56
+    ký tự, có từ khoá 'cây thông Noel', 'Martin Luther', khớp câu móc và ảnh bìa;
+    video trả lời ở 55,8 s ('không do ai phát minh'). TikTok dùng câu móc Luther,
+    Reels dùng điều lạ thứ hai (thành phố cấm chặt thông), cả hai có trong video.
+    5 hashtag mỗi nền tảng; không gợi ý tập sau.
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc rồi 5 ý đúng thứ tự video (kịch treo táo; xanh giữa
+    mùa đông; hội thợ, Strasbourg 1539, Freiburg sau 15 năm; Luther ít cơ sở; 1848
+    Illustrated London News và lan sang Anh-Mỹ-Canada), câu chốt, lời chúc và mời
+    theo dõi. Tên báo viết đúng ''Illustrated London News''. Tool nối 8 nguồn (PKG-A06
+    đạt) và ghi công font, tiếng động, hình tự tạo.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng (nhắc bỏ qua dòng ''tắt nhãn AI''
+    trong UPLOAD.md).'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu sản phẩm hay thương hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief, có lý do trong metadata.yaml.
+  fix: ''

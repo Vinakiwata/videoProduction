@@ -1,0 +1,41 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Đếm đỉnh âm tiết (syl.py) so với kịch bản: 12/14 đoạn trong 0,91–1,11.
+    S03-02 (21/14) và S05-01 (36/31) cao vì kịch bản đếm ''1539'', ''1848'' là 1 âm
+    tiết còn giọng đọc đủ ''một nghìn năm trăm ba mươi chín'' (8 âm tiết) theo meta.pronunciation:
+    14 + 7 = 21 và 31 + 7 = 38, khớp số đếm. Không câu nào thiếu chữ.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'Kiểm bằng máy: doan_giong.json gửi TTS đã áp cách đọc ''mác tin lu tho'',
+    ''nô en'', ''xtrat bua'', ''phrai bua'', ''vich to ri a'', ''win do'', ''ca na
+    đa'' và năm viết thành chữ; không còn tên tiếng Anh nào để máy tự đọc (đã bỏ tên
+    báo, Estonia, Latvia). Chủ dự án nghe lại ở bản cuối.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: Mép đầu/cuối 14 đoạn thấp hơn mức đoạn 22–59 dB (đầu đoạn vào lời sau
+    0,02–0,08 s; thấp nhất là cuối S06-01 -37,3 dB so với -15,3 dB); khoảng lặng trong
+    câu dài nhất 0,46 s; đỉnh toàn bài không cắt. S03-03 đổi từ lượt 1 (0,46 s hít
+    thở -38 dB trước lời, làm phụ đề hiện sớm 0,44 s) sang lượt vào lời sau 0,11 s,
+    19/19 âm tiết. Toàn bài -16,2 LUFS, LRA 1,9 LU.
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Mọi đoạn cùng tốc độ 1,04 (tắt cân tốc độ; bản trước bị kéo 1,10–1,21
+    gây méo và nuốt chữ); tốc độ trung vị 4,5 âm tiết/giây; cao độ trung vị 126 Hz,
+    lệch 1,67 nửa cung, trong khoảng các tập đã đăng (cá ngựa 1,4; sầu riêng 2,62);
+    mỗi đoạn chọn 1 trong 4 lượt.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: 'Đo cao độ: câu mở ''Martin Luther phát minh ra cây thông Noel?'' kết
+    thúc bằng lên giọng trước khoảng nghỉ 0,46 s rồi câu khẳng định ''Hoá ra đó chỉ
+    là truyền thuyết''; các câu hỏi ngắn ''Vì sao là thông?'', ''Còn chuyện Luther?''
+    tách thành câu riêng có nghỉ 0,5 s. Nhấn từ khoá chưa nghe bằng tai; chủ dự án
+    nghe lại ở bản cuối.'
+  fix: ''
+VOI-C07:
+  verdict: na
+  evidence: Giọng preset VieNeu Xuân Vĩnh, không phải giọng nhân bản.
+  fix: ''

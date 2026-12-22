@@ -226,7 +226,7 @@ _R = lambda l, cx, cy, per: {"layer": l, "recipe": "rotate", "center": [cx, cy],
 MOTION = {
     "A-CAY-DEN": [_B("sway", 3, 5, 2.6), _T("lightsA", 0.1, 0.9), _T("lightsB", 0.1, 1.3), _P("star", 0.3, 1.0)],
     "A-BIEU-TUONG": [_R("ring", 306, 350, 24.0), _B("icons", 8, 0, 1.6), _B("tree", 3, 0, 2.2)],
-    "A-KICH-SAN": [_P("spot", 0.5, 1.6), _T("apples", 0.6, 1.0), _B("curtains", 2, 4, 2.4)],
+    "A-KICH-SAN": [_P("spot", 0.15, 1.4), _T("apples", 0.2, 0.8), _B("curtains", 4, 12, 2.2), _B("tree", 3, 4, 2.8)],
     "A-BAN-DO": [{"layer": "arrow", "recipe": "dashflow", "speed": 40}, _P("pins", 0.5, 1.0)],
     "A-BIEN-CAM": [_B("sign", 4, 3, 1.4)],
     "A-SU-SACH": [_B("q", 14, 0, 1.2), _B("book", 2, 0, 2.4)],
