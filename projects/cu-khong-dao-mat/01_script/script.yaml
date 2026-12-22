@@ -1,0 +1,224 @@
+meta:
+  title: Mắt cú là hai cái ống, nên cú phải quay cả đầu
+  language: vi
+  target_duration_s: 70
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 70 giây, người xem giải thích lại được vì sao cú không đảo mắt được (mắt hình ống bị vòng xương giữ chặt; đổi lại mắt to, gom nhiều ánh sáng ban đêm, nhìn hai mắt ước lượng khoảng cách) và vì sao cú quay đầu tới 270 độ mà không rách mạch máu (14 đốt cổ; lỗ xương rộng gấp khoảng 10 lần động mạch; động mạch vào cổ cao hơn; túi chứa máu dưới hàm; các mạch nối tắt), rồi theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation:
+    Johns Hopkins: giôn hốp kin
+    '2013': hai nghìn không trăm mười ba
+sources:
+- id: SRC1
+  title: 'Johns Hopkins Medicine (ScienceDaily 31/01/2013) - Owl mystery unravelled: how owls rotate their heads without cutting off blood supply'
+  url: https://www.sciencedaily.com/releases/2013/01/130131144102.htm
+  accessed: '2026-12-22'
+  note: Cú quay đầu tới 270 độ mỗi chiều; 12/14 đốt cổ có lỗ xương rộng khoảng 10 lần đường kính động mạch đốt sống; động mạch vào cổ ở đốt 12 thay vì 14; túi chứa máu dưới xương hàm; mạch nối giữa động mạch cảnh và đốt sống; người thiếu các đặc điểm này
+- id: SRC2
+  title: NPR (31/01/2013) - How owls spin their heads without tearing arteries
+  url: https://www.npr.org/sections/health-shots/2013/01/31/170758750/how-owls-spin-their-heads-without-tearing-arteries
+  accessed: '2026-12-22'
+  note: Người quay đầu như cú sẽ rách động mạch; nghiên cứu dùng 12 con cú
+- id: SRC3
+  title: National Geographic (2013) - How owls twist their heads almost 360 degrees
+  url: https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees
+  accessed: '2026-12-22'
+  note: Nhóm Johns Hopkins dựng ảnh 3D mạch máu và xương của 12 con cú
+- id: SRC4
+  title: 'The Raptor Center, University of Minnesota - What makes a raptor, part 3: keen eyesight'
+  url: https://raptor.umn.edu/about-us/news/what-makes-raptor-part-3-keen-eyesight
+  accessed: '2026-12-22'
+  note: Mắt cú hình ống; giác mạc và con ngươi to so với võng mạc nên gom nhiều ánh sáng khi tối; mắt hướng về trước cho nhìn hai mắt
+- id: SRC5
+  title: 'American Bird Conservancy - Owl be seeing you: amazing facts about owl eyes'
+  url: https://abcbirds.org/news/owl-be-seeing-you-amazing-facts-about-owl-eyes/
+  accessed: '2026-12-22'
+  note: Mắt cú có thể chiếm tới 5 phần trăm khối lượng cơ thể; nhìn hai mắt giúp ước lượng khoảng cách
+- id: SRC6
+  title: McGill Office for Science and Society - Owls
+  url: https://mcgill.ca/oss/category/tags/owl
+  accessed: '2026-12-22'
+  note: Cú không có nhãn cầu tròn mà có ống mắt, không chuyển động trong hốc mắt
+- id: SRC7
+  title: A-Z Animals - Why owl eyes are tubes and not balls like ours
+  url: https://a-z-animals.com/articles/why-owl-eyes-are-tubes-and-not-balls-like-ours/
+  accessed: '2026-12-22'
+  note: Mắt cú được vòng xương (sclerotic ring) giữ chặt, không đảo trái phải được
+scenes:
+- id: S01
+  title: Móc
+  purpose: 'Điều ít người biết: mắt cú là ống, bị khoá nên phải quay đầu; nghịch lý mạch máu và lời hứa'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Mắt con cú không phải hai quả cầu, mà là hai cái ống.
+    visual: 'Khung 0: mặt cú lớn nhìn thẳng; hộp sọ mở ra cho thấy hai ống mắt dài cắm vào trong; Khỉ thắc mắc'
+    on_screen_text: mắt hình ống?
+    source_ids:
+    - SRC6
+    - SRC4
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.9
+  - id: S01-02
+    kind: voice
+    text: Ống mắt bị một vòng xương giữ chặt, nên cú không đảo mắt được.
+    visual: 'Mặt cắt hộp sọ: vòng xương quanh ống mắt sáng lên, mũi tên trái phải bị gạch'
+    on_screen_text: không đảo mắt
+    source_ids:
+    - SRC7
+    - SRC6
+    est_duration_s: 3.1
+  - id: S01-03
+    kind: voice
+    text: Muốn nhìn sang bên, nó phải quay cả cái đầu, tới hai trăm bảy mươi độ.
+    visual: Cú quay đầu, cung tròn 270 độ vẽ quanh đầu
+    on_screen_text: 270°
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+  - id: S01-04
+    kind: voice
+    text: Người mà quay đầu cỡ đó sẽ rách mạch máu cổ. Bí mật của cú nằm trong xương cổ.
+    visual: Hình người mờ bên cạnh, cổ có mạch máu đỏ bị căng; rồi chuyển sang cột xương cổ cú
+    on_screen_text: bí mật trong cổ
+    source_ids:
+    - SRC2
+    est_duration_s: 4.2
+- id: S02
+  title: Vì sao mắt hình ống
+  purpose: 'Mắt ống là đổi chác: to, gom nhiều ánh sáng, nhìn hai mắt'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Đổi lại, mắt cú to đến mức có thể nặng tới năm phần trăm cơ thể.
+    visual: 'Cân thăng bằng: một bên hai mắt cú, bên kia thân cú, nhãn 5%'
+    on_screen_text: nặng 5% cơ thể
+    source_ids:
+    - SRC5
+    est_duration_s: 3.5
+  - id: S02-02
+    kind: voice
+    text: Hình ống cho con ngươi rất to, gom được nhiều ánh sáng trong đêm.
+    visual: Rừng đêm, tia sáng trăng đi vào ống mắt, đáy ống sáng lên
+    on_screen_text: gom ánh sáng
+    source_ids:
+    - SRC4
+    est_duration_s: 3.1
+  - id: S02-03
+    kind: voice
+    text: Hai mắt cùng nhìn về phía trước, nên cú ước lượng khoảng cách rất chuẩn khi vồ mồi.
+    visual: Cú nhìn con chuột trên cỏ, hai tia nhìn hội tụ vào chuột
+    on_screen_text: nhìn hai mắt
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 4.0
+- id: S03
+  title: Cổ cú
+  purpose: Cổ cú có 14 đốt; cái khó là mạch máu; nghiên cứu Johns Hopkins
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Cổ người có bảy đốt sống. Cổ cú có tới mười bốn.
+    visual: 'Hai cột đốt sống cạnh nhau: người 7 đốt, cú 14 đốt'
+    on_screen_text: 7 đốt và 14 đốt
+    source_ids:
+    - SRC1
+    est_duration_s: 2.7
+  - id: S03-02
+    kind: voice
+    text: Nhưng phần khó không phải xương, mà là mạch máu nuôi não chạy xuyên qua cổ.
+    visual: Động mạch đỏ chạy dọc cột đốt sống lên não
+    on_screen_text: mạch máu lên não
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+  - id: S03-03
+    kind: voice
+    text: Năm 2013, các nhà khoa học ở Johns Hopkins chụp mạch máu của mười hai con cú, và tìm ra bốn mẹo.
+    visual: Ảnh chụp mạch máu kiểu X quang của cổ cú, bốn ô trống đánh số 1-4
+    on_screen_text: 4 mẹo
+    source_ids:
+    - SRC1
+    - SRC3
+    sfx:
+    - click
+    est_duration_s: 4.9
+- id: S04
+  title: Bốn mẹo
+  purpose: Bốn đặc điểm giữ máu lên não khi cổ xoay
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Một: lỗ xương cho động mạch đi qua rộng gấp khoảng mười lần động mạch, nên mạch có chỗ xoay.'
+    visual: 'Phóng to một đốt sống: lỗ to, động mạch nhỏ lắc lư bên trong'
+    on_screen_text: lỗ rộng gấp 10
+    source_ids:
+    - SRC1
+    est_duration_s: 4.4
+  - id: S04-02
+    kind: voice
+    text: 'Hai: động mạch chui vào cổ cao hơn các loài chim khác, nên dư ra một đoạn để vặn.'
+    visual: Cột đốt sống, động mạch vào ở đốt 12 có đoạn chùng
+    on_screen_text: dư một đoạn
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+  - id: S04-03
+    kind: voice
+    text: 'Ba: dưới hàm có những túi phồng chứa máu, giữ máu cho não khi cổ đang vặn.'
+    visual: Túi mạch dưới hàm phồng lên đầy máu khi đầu quay
+    on_screen_text: túi chứa máu
+    source_ids:
+    - SRC1
+    est_duration_s: 3.8
+  - id: S04-04
+    kind: voice
+    text: 'Bốn: các mạch nối tắt với nhau, nhánh này bị ép thì máu đi đường khác.'
+    visual: Hai mạch có cầu nối; một nhánh bị ép, chấm máu chạy sang nhánh kia
+    on_screen_text: đường vòng
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+- id: S05
+  title: Chốt và tập sau
+  purpose: Cú đổi mắt linh hoạt lấy mắt nhìn đêm, bù bằng cổ; lời nhắc an toàn; giới thiệu tập sau
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Cú đổi đôi mắt đảo được lấy đôi mắt ống nhìn đêm, rồi bù lại bằng một cái cổ đặc biệt.
+    visual: Cú quay đầu nhìn thẳng người xem; Khỉ ngạc nhiên
+    on_screen_text: mắt ống + cổ xoay
+    source_ids:
+    - SRC1
+    - SRC4
+    est_duration_s: 4.6
+  - id: S05-02
+    kind: voice
+    text: Còn cổ người thì không có mấy mẹo đó, nên đừng bao giờ vặn cổ thật mạnh nhé.
+    visual: Cột cổ người, dấu cảnh báo vàng
+    on_screen_text: đừng vặn cổ mạnh
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.0
+  - id: S05-03
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ hình
+  - id: S05-04
+    kind: voice
+    text: 'Tập sau: vì sao khỉ đít đỏ lại có cái mông đỏ rực?'
+    visual: Bóng khỉ quay lưng, dấu hỏi lớn, nhãn tập sau
+    on_screen_text: 'Tập sau: khỉ đít đỏ'
+    source_ids: []
+    est_duration_s: 2.9
+  - id: S05-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, nút theo dõi'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.5

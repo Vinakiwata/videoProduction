@@ -1,0 +1,1015 @@
+meta:
+  title: Mắt cú là hai cái ống, nên cú phải quay cả đầu
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn. Cú vẽ giống cú thật: cú lợn rừng nâu, mặt tròn hai đĩa lông quanh mắt, mắt to vàng cam nhìn thẳng, mỏ quặp nhỏ, lông
+  ngực vằn. Cách dẫn hình tập này là ảnh X quang hộp sọ, cột sống cổ và mạch máu, trên nền xanh đậm; rừng đêm cho con cú thật. Khung đầu đã có đủ điều lạ (hai ống mắt) và chữ đọc được khi tắt tiếng. Chỉ
+  màu scene_palette cho cảnh; mũi tên, cung 270 độ dùng màu nhận diện; chữ là phần tử chữ thật trên tấm nền; nhãn loạt Động vật kỳ lạ #21 ở khung đầu.'
+assets:
+- id: A-CU-DEM
+  kind: scene
+  description: 'Rừng đêm trăng: cành cây ngang, con cú lợn rừng nâu đậu giữa khung nhìn thẳng; đầu là lớp riêng để quay; mắt vàng cam; sao, lá'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-SO-CU
+  kind: scene
+  description: 'Ảnh X quang hộp sọ cú nhìn từ trên: nền xanh đậm, hộp sọ trắng mờ, hai ống mắt dài cắm vào sọ, vòng xương vàng quanh mỗi ống, đường viền mặt cú mờ'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#FFFFFF'
+- id: A-CO-NGUOI
+  kind: scene
+  description: 'Đầu và cổ người nhìn nghiêng dạng sơ đồ: cột sống cổ 7 đốt, động mạch đỏ bị kéo căng xoắn khi đầu quay, dấu chớp cảnh báo'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FFFFFF'
+- id: A-COT-SONG
+  kind: scene
+  description: Cột sống cổ cú 14 đốt dạng X quang, đầu cú ở trên; động mạch đỏ chạy dọc, chui vào ở đốt thứ 12 có một đoạn chùng; chấm máu chạy lên não
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#FFFFFF'
+  - '#E0362B'
+  - '#A8231B'
+  - '#F2D49B'
+- id: A-CAN
+  kind: scene
+  description: 'Cân đòn: đĩa trái hai con mắt cú to, đĩa phải thân cú; nền xanh đậm'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-ONG-MAT
+  kind: scene
+  description: 'Mặt cắt một ống mắt cú: giác mạc và con ngươi to phía trước, ống dài, võng mạc phía sau; tia trăng đi vào làm đáy ống sáng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-VO-MOI
+  kind: scene
+  description: 'Đồng cỏ đêm trăng: cú đậu cành bên trái nhìn xuống, con chuột xám trong cỏ bên phải, hai tia nhìn hội tụ vào chuột'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-HAI-COT
+  kind: scene
+  description: 'Hai cột sống cổ cạnh nhau trên nền xanh đậm: người 7 đốt bên trái, cú 14 đốt bên phải, đầu mỗi bên vẽ giản lược'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#FFFFFF'
+- id: A-XQUANG
+  kind: scene
+  description: 'Ảnh chụp mạch máu cổ cú: nền xanh đen, mạch máu trắng phân nhánh; bốn vòng tròn đánh dấu 1 2 3 4'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#FFFFFF'
+  - '#F2D49B'
+- id: A-DOT-SONG
+  kind: scene
+  description: 'Một đốt sống cổ cú phóng to: lỗ xương rất rộng, động mạch đỏ nhỏ bên trong có chỗ lắc qua lại'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FFFFFF'
+- id: A-TUI-MAU
+  kind: scene
+  description: Đầu cú nhìn nghiêng dạng sơ đồ, dưới xương hàm có túi mạch đỏ phồng lên xẹp xuống
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-MACH-NOI
+  kind: scene
+  description: Hai mạch máu song song có cầu nối; một nhánh bị kẹp, chấm máu chạy vòng qua cầu sang nhánh kia
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#E0362B'
+  - '#A8231B'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-CANH-BAO
+  kind: scene
+  description: Cổ người nhìn nghiêng, mũi tên xoay mạnh bị gạch, biển cảnh báo tam giác
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#E0362B'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-KHI-DIT-DO
+  kind: scene
+  description: 'Teaser: rừng chiều, một con khỉ lông nâu xám ngồi quay lưng trên tảng đá, mông đỏ rực, dấu hỏi trắng lớn'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#6B4A2E'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FFFFFF'
+- id: A-MUI-TEN-CAM
+  kind: diagram
+  description: Mũi tên hai đầu trái phải màu trắng bị gạch chéo cam
+  colors:
+  - '#FFFFFF'
+  - '#FD8305'
+- id: A-CUNG-270
+  kind: diagram
+  description: Cung tròn ba phần tư vòng màu vàng có đầu mũi tên, quanh đầu cú
+  colors:
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — mắt hình ống?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — bốn mẹo
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — mắt ống cộng cổ xoay
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0 đã có điều lạ: con cú và ảnh X quang hai ống mắt'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CU-DEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-SO-CU
+    box:
+      x: 18
+      y: 44
+      w: 56
+      h: 26
+  - id: e2
+    text: mắt hình ống?
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e9
+    text: 'Động vật kỳ lạ #21'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 21.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  thumbnail: true
+  sfx:
+  - name: whoosh nhẹ
+    target: e1
+    event: enter
+  notes: 'Ảnh bìa: cú thật trong rừng đêm, khung X quang hộp sọ đặt dưới mặt cú cho thấy hai ống mắt; mọi thứ hiện sẵn từ khung 0; mắt cú và vòng xương nhấp nháy.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Vòng xương khoá ống mắt, không đảo được
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SO-CU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-MUI-TEN-CAM
+    box:
+      x: 24
+      y: 64
+      w: 44
+      h: 8
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: không đảo mắt
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: &id001
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Phải quay cả đầu tới 270 độ
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CU-DEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e3
+    asset: A-CUNG-270
+    box:
+      x: 25
+      y: 26
+      w: 50
+      h: 28
+    enter:
+      anim: draw
+      at: 0.25
+      dur_s: 0.8
+      ease: ease_out
+  - id: e2
+    text: 270°
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  notes: Đầu cú quay qua lại (lớp head xoay quanh cổ), cung vẽ ra quanh đầu.
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 0.5
+  purpose: Người quay như vậy sẽ rách mạch máu cổ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CO-NGUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'người: rách mạch'
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S01-04-b
+  segment: S01-04
+  span:
+  - 0.5
+  - 1
+  purpose: 'Lời hứa: bí mật nằm trong xương cổ cú'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-COT-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: xương cổ?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Mắt cú nặng tới 5% cơ thể
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nặng 5% cơ thể
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Ống mắt gom nhiều ánh sáng ban đêm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ONG-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: gom ánh sáng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Nhìn hai mắt, ước lượng khoảng cách khi vồ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VO-MOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nhìn hai mắt
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Người 7 đốt cổ, cú 14 đốt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-COT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 7 đốt và 14 đốt
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Cái khó là mạch máu lên não
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-COT-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mạch máu lên não
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 0.55
+  purpose: Nghiên cứu Johns Hopkins 2013, 12 con cú
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XQUANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: Johns Hopkins, 2013
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S03-03-b
+  segment: S03-03
+  span:
+  - 0.55
+  - 1
+  purpose: Tìm ra bốn mẹo
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XQUANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 4 mẹo
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo 1: lỗ xương rộng gấp khoảng 10 lần'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DOT-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 1. lỗ rộng gấp 10
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo 2: động mạch vào cao, dư một đoạn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-COT-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 2. dư một đoạn
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo 3: túi chứa máu dưới hàm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TUI-MAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 3. túi chứa máu
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-04-a
+  segment: S04-04
+  span:
+  - 0
+  - 1
+  purpose: 'Mẹo 4: mạch nối tắt, máu đi đường vòng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MACH-NOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 4. đường vòng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chốt: đổi mắt đảo lấy mắt ống, bù bằng cổ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CU-DEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mắt ống + cổ xoay
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Người đừng vặn cổ mạnh
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CANH-BAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đừng vặn cổ mạnh
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CANH-BAO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đừng vặn cổ mạnh
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: khỉ đít đỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHI-DIT-DO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: khỉ đít đỏ'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
