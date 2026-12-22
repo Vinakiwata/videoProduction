@@ -1,6 +1,6 @@
 fps: 30.0
-total_frames: 2053
-total_s: 68.433
+total_frames: 2060
+total_s: 68.667
 params:
   breath_s: 0.3
   breath_scene_s: 0.6
@@ -60,57 +60,57 @@ segments:
   kind: voice
   text: Nhiều người kể rằng Martin Luther thắp nến lên cây thông, sau một buổi tối đi dạo trong rừng.
   start_frame: 1142
-  speech_end_frame: 1268
-  end_frame: 1277
+  speech_end_frame: 1275
+  end_frame: 1284
   breath_s: 0.3
 - id: S05-02
   kind: voice
   text: Nhưng câu chuyện này ít cơ sở lịch sử. Đó là truyền thuyết, không phải sử liệu.
-  start_frame: 1277
-  speech_end_frame: 1384
-  end_frame: 1384
+  start_frame: 1284
+  speech_end_frame: 1391
+  end_frame: 1391
   breath_s: 0.0
 - id: S05-03
   kind: silent
   text: null
-  start_frame: 1384
-  speech_end_frame: 1408
-  end_frame: 1408
+  start_frame: 1391
+  speech_end_frame: 1415
+  end_frame: 1415
   breath_s: 0.0
 - id: S06-01
   kind: voice
   text: Năm 1848, Nữ hoàng Victoria và chồng dựng cây thông ở Lâu đài Windsor. Từ đó cây thông lan khắp nước Anh, Mỹ và Canada.
-  start_frame: 1408
-  speech_end_frame: 1604
-  end_frame: 1613
+  start_frame: 1415
+  speech_end_frame: 1611
+  end_frame: 1620
   breath_s: 0.3
 - id: S06-02
   kind: voice
   text: Hình ảnh ấy được đăng trên báo London Illustrated News, và người dân Anh nhanh chóng làm theo.
-  start_frame: 1613
-  speech_end_frame: 1746
-  end_frame: 1764
+  start_frame: 1620
+  speech_end_frame: 1753
+  end_frame: 1771
   breath_s: 0.6
 - id: S07-01
   kind: voice
   text: Vậy cây thông thành cây Giáng Sinh nhờ nhiều thế kỷ phong tục, không phải nhờ một người phát minh.
-  start_frame: 1764
-  speech_end_frame: 1893
-  end_frame: 1893
+  start_frame: 1771
+  speech_end_frame: 1900
+  end_frame: 1900
   breath_s: 0.0
 - id: S07-02
   kind: silent
   text: null
-  start_frame: 1893
-  speech_end_frame: 1917
-  end_frame: 1917
+  start_frame: 1900
+  speech_end_frame: 1924
+  end_frame: 1924
   breath_s: 0.0
 - id: S07-03
   kind: voice
   text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhé, chúc bạn một Giáng Sinh ấm áp!
-  start_frame: 1917
-  speech_end_frame: 2023
-  end_frame: 2053
+  start_frame: 1924
+  speech_end_frame: 2030
+  end_frame: 2060
   breath_s: 1.0
 voice:
 - segment: S01-01
@@ -144,27 +144,27 @@ voice:
 - segment: S05-01
   file: 04_voice/segments/S05-01.wav
   start_frame: 1142
-  end_frame: 1268
+  end_frame: 1275
 - segment: S05-02
   file: 04_voice/segments/S05-02.wav
-  start_frame: 1277
-  end_frame: 1384
+  start_frame: 1284
+  end_frame: 1391
 - segment: S06-01
   file: 04_voice/segments/S06-01.wav
-  start_frame: 1408
-  end_frame: 1604
+  start_frame: 1415
+  end_frame: 1611
 - segment: S06-02
   file: 04_voice/segments/S06-02.wav
-  start_frame: 1613
-  end_frame: 1746
+  start_frame: 1620
+  end_frame: 1753
 - segment: S07-01
   file: 04_voice/segments/S07-01.wav
-  start_frame: 1764
-  end_frame: 1893
+  start_frame: 1771
+  end_frame: 1900
 - segment: S07-03
   file: 04_voice/segments/S07-03.wav
-  start_frame: 1917
-  end_frame: 2023
+  start_frame: 1924
+  end_frame: 2030
 shots:
 - id: S01-01-a
   segment: S01-01
@@ -233,97 +233,76 @@ shots:
 - id: S05-01-a
   segment: S05-01
   start_frame: 1142
-  end_frame: 1277
-  content_end_frame: 1268
+  end_frame: 1284
+  content_end_frame: 1275
   transition_in: cut
   camera:
     move: static
 - id: S05-02-a
   segment: S05-02
-  start_frame: 1277
-  end_frame: 1384
-  content_end_frame: 1384
+  start_frame: 1284
+  end_frame: 1391
+  content_end_frame: 1391
   transition_in: cut
   camera:
     move: static
 - id: S05-03-a
   segment: S05-03
-  start_frame: 1384
-  end_frame: 1408
-  content_end_frame: 1408
+  start_frame: 1391
+  end_frame: 1415
+  content_end_frame: 1415
   transition_in: cut
   camera:
     move: static
 - id: S06-01-a
   segment: S06-01
-  start_frame: 1408
-  end_frame: 1526
-  content_end_frame: 1526
+  start_frame: 1415
+  end_frame: 1533
+  content_end_frame: 1533
   transition_in: cut
   camera:
     move: static
 - id: S06-01-b
   segment: S06-01
-  start_frame: 1526
-  end_frame: 1613
-  content_end_frame: 1604
+  start_frame: 1533
+  end_frame: 1620
+  content_end_frame: 1611
   transition_in: cut
   camera:
     move: static
 - id: S06-02-a
   segment: S06-02
-  start_frame: 1613
-  end_frame: 1764
-  content_end_frame: 1746
+  start_frame: 1620
+  end_frame: 1771
+  content_end_frame: 1753
   transition_in: cut
   camera:
     move: static
 - id: S07-01-a
   segment: S07-01
-  start_frame: 1764
-  end_frame: 1893
-  content_end_frame: 1893
+  start_frame: 1771
+  end_frame: 1900
+  content_end_frame: 1900
   transition_in: cut
   camera:
     move: static
 - id: S07-02-a
   segment: S07-02
-  start_frame: 1893
-  end_frame: 1917
-  content_end_frame: 1917
+  start_frame: 1900
+  end_frame: 1924
+  content_end_frame: 1924
   transition_in: cut
   camera:
     move: static
 - id: S07-03-a
   segment: S07-03
-  start_frame: 1917
-  end_frame: 2053
-  content_end_frame: 2023
+  start_frame: 1924
+  end_frame: 2060
+  content_end_frame: 2030
   transition_in: cut
   camera:
     move: static
 cues:
-- shot: S01-01-a
-  element: e1
-  event: enter
-  frame: 0
-  anim: fade
-  dur_frames: 12
-  ease: ease_out
-- shot: S01-01-a
-  element: e2
-  event: enter
-  frame: 0
-  anim: fade
-  dur_frames: 12
-  ease: ease_out
-- shot: S01-01-a
-  element: e7
-  event: enter
-  frame: 22
-  anim: pop
-  dur_frames: 12
-  ease: back_out
 - shot: S02-01-a
   element: e2
   event: enter
@@ -425,91 +404,91 @@ cues:
 - shot: S05-02-a
   element: e1
   event: enter
-  frame: 1277
+  frame: 1284
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S05-02-a
   element: e2
   event: enter
-  frame: 1277
+  frame: 1284
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S06-01-a
   element: e2
   event: enter
-  frame: 1408
+  frame: 1415
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S06-01-b
   element: e1
   event: enter
-  frame: 1526
+  frame: 1533
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S06-01-b
   element: e2
   event: enter
-  frame: 1526
+  frame: 1533
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S06-02-a
   element: e1
   event: enter
-  frame: 1613
+  frame: 1620
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S06-02-a
   element: e2
   event: enter
-  frame: 1613
+  frame: 1620
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S07-01-a
   element: e1
   event: enter
-  frame: 1764
+  frame: 1771
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S07-01-a
   element: e2
   event: enter
-  frame: 1764
+  frame: 1771
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S07-01-a
   element: e7
   event: enter
-  frame: 1790
+  frame: 1797
   anim: pop
   dur_frames: 12
   ease: back_out
 - shot: S07-03-a
   element: e2
   event: enter
-  frame: 1917
+  frame: 1924
   anim: fade
   dur_frames: 12
   ease: ease_out
 - shot: S07-03-a
   element: e1
   event: enter
-  frame: 1938
+  frame: 1945
   anim: pop
   dur_frames: 12
   ease: back_out
 - shot: S07-03-a
   element: e3
   event: enter
-  frame: 1938
+  frame: 1945
   anim: pop
   dur_frames: 12
   ease: back_out
@@ -528,10 +507,10 @@ sfx:
   shot: S06-02-a
   target: e1
   event: enter
-  frame: 1613
+  frame: 1620
 - name: pop
   shot: S07-03-a
   target: e3
   event: enter
-  frame: 1938
+  frame: 1945
 music: []

@@ -1,0 +1,43 @@
+PRS-C01:
+  verdict: pass
+  evidence: 'Đối chiếu check/contact.png (57 khung mốc) với 02_design/frames: 17 khung
+    đúng vị trí và thứ tự lớp; cảnh phủ kín khung ở lớp dưới cùng (S02-01, S03-02-a/b,
+    S04-01, S04-02, S05-01, S06-01-a); chữ trên tấm nền xanh đậm ở trên cùng. contact_ui.png
+    (lớp phủ nền tảng che nhiều nhất): chữ, Khỉ (x 62–82%, y 62–74%) và nút THEO DÕI
+    (y 64–72%) đều nằm trong vùng an toàn, không dưới cột nút bên phải hay chú thích
+    dưới đáy.'
+  fix: ''
+PRS-C02:
+  verdict: pass
+  evidence: Mọi khung khai transition_in cut; contact.png cho thấy đổi khung gọn ở
+    các mốc 4,33 s, 7,93 s, 13,17 s, 18,70 s, 27,57 s, 32,53 s, 38,07 s, 42,57 s,
+    46,93 s, 50,87 s, 53,77 s, 58,80 s, 63,90 s; S03-02-a sang -b giữ cùng cảnh, chỉ
+    đổi nhãn. Không có khung giữa chuyển cảnh bị trùng hình hay giật.
+  fix: ''
+PRS-C03:
+  verdict: pass
+  evidence: 'Đối chiếu khung với phụ đề theo giây: cây thông và câu hỏi hiện từ 0,00
+    s đúng lời mở; cây rụng lá cạnh thông 4,33 s đúng ''nhiều loài cây rụng hết lá'';
+    nhãn ba nền văn hoá trong cue ''Từ Ai Cập, Trung Quốc''; sân khấu kịch 13,17 s
+    đúng ''vở kịch Thiên Chúa giáo''; quảng trường 18,70 s đúng ''các hội nghề'';
+    Strasbourg 27,57 s và nhãn 1539 trước lời ''năm 1539''; biển cấm Freiburg 32,53
+    s; rừng đêm 38,07 s đúng ''Martin Luther thắp nến''; Windsor 46,93 s đúng ''Năm
+    1848''; bản đồ 50,87 s đúng ''lan khắp nước Anh, Mỹ và Canada''; báo 53,77 s;
+    màn kết 63,90 s. Chuyển động lặp mềm (bob, twinkle, fall); cây mở đầu đung đưa
+    và đèn nhấp nháy lệch nhịp nên 4,3 s đầu không đứng hình (freezedetect -60 dB
+    trên 140 khung đầu: không có đoạn ≥ 4 s). Chủ dự án xem bản có tiếng ở bản cuối.'
+  fix: ''
+PRS-C04:
+  verdict: pass
+  evidence: 'Xem các khung có chữ ở cỡ thật trong contact.png: Be Vietnam Pro ExtraBold
+    nhúng base64 (PRS-A03 đạt); dấu chồng ''thuyết'', ''nghề'', ''sử'', ''Mỹ'', ''Cảm
+    ơn bạn đã xem!'' hiển thị đúng, không rơi về font dự phòng; nhãn dài nhất ''Livonia:
+    nay là Estonia, Latvia'' xuống hai dòng trong tấm nền.'
+  fix: ''
+PRS-C05:
+  verdict: pass
+  evidence: 'Khỉ phản ứng 3 lần ở điểm nhấn: thắc mắc ở câu hỏi mở đầu (0 s), ngạc
+    nhiên ở Strasbourg 1539 (28 s), tự tin ở câu chốt (58,8–63,9 s), và logo Khỉ ở
+    màn kết. Khỉ đặt góc dưới phải, không che cây hay chữ; PNG gốc không méo (ANI-A07
+    đạt); nền xanh đậm và chữ vàng/trắng theo bộ nhận diện.'
+  fix: ''

@@ -226,11 +226,6 @@ shots:
       y: 30
       w: 52
       h: 40
-    enter: &id001
-      anim: fade
-      at: 0
-      dur_s: 0.4
-      ease: ease_out
   - id: e2
     text: vì sao cây thông?
     style: label
@@ -241,7 +236,6 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
   - id: e7
     asset: A-KHI-THAM-HOI
     box:
@@ -249,17 +243,12 @@ shots:
       y: 62
       w: 20
       h: 12
-    enter: &id002
-      anim: pop
-      at: 0.2
-      dur_s: 0.4
-      ease: back_out
   thumbnail: true
   sfx:
   - name: whoosh nhẹ
     target: e1
     event: enter
-  notes: 'Khung 0 là ảnh bìa: cây thông và câu hỏi lớn, Khỉ thắc mắc. Cây đứng giữa, chữ ở trên cùng trong vùng an toàn.'
+  notes: 'Khung 0 là ảnh bìa: cây thông, câu hỏi lớn và Khỉ thắc mắc hiện sẵn từ khung 0 (không hiệu ứng vào) để ảnh bìa và giây đầu không trống. Tiếng whoosh nhẹ ở khung 0.'
 - id: S02-01-a
   segment: S02-01
   span:
@@ -289,7 +278,11 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
+    enter: &id001
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
 - id: S02-02-a
   segment: S02-02
   span:
@@ -517,7 +510,11 @@ shots:
       y: 52
       w: 24
       h: 18
-    enter: *id002
+    enter: &id002
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
   - id: e2
     text: Freiburg, 1554
     style: label

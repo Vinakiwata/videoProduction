@@ -56,11 +56,17 @@ A = {}
 # --- Cây thông Giáng Sinh trang trí (ảnh bìa, chốt): G tán, D thân, Y đèn & sao, O quả châu ---
 _vb = "0 0 548 750"
 _tree = tree_tiers(274, 640, 540, 420, light=Y)
-_lights = ""
+_wire = ""
+_la, _lb = "", ""
 for row, (y, x0, x1) in enumerate(((210, 230, 318), (300, 200, 350), (390, 160, 390), (480, 120, 430), (570, 90, 460))):
     n = 3 + row
-    _lights += f'<path d="M{x0} {y - 10} Q{(x0 + x1) / 2} {y + 26} {x1} {y - 6}" stroke="{Y}" stroke-opacity="0.55" stroke-width="4" fill="none"{RC}/>'
-    _lights += "".join(f'<circle cx="{x0 + (x1 - x0) * (k + 0.5) / n:.0f}" cy="{y + 10 * math.sin((k + 0.5) / n * math.pi):.0f}" r="9" fill="{Y}"/>' for k in range(n))
+    _wire += f'<path d="M{x0} {y - 10} Q{(x0 + x1) / 2} {y + 26} {x1} {y - 6}" stroke="{Y}" stroke-opacity="0.55" stroke-width="4" fill="none"{RC}/>'
+    for k in range(n):
+        c = f'<circle cx="{x0 + (x1 - x0) * (k + 0.5) / n:.0f}" cy="{y + 10 * math.sin((k + 0.5) / n * math.pi):.0f}" r="11" fill="{Y}"/>'
+        if (k + row) % 2:
+            _la += c
+        else:
+            _lb += c
 _balls = "".join(f'<circle cx="{x}" cy="{y}" r="15" fill="{O}"/><circle cx="{x - 5}" cy="{y - 5}" r="5" fill="{Y}" fill-opacity="0.8"/>' for x, y in
                  ((250, 260), (320, 340), (215, 350), (290, 440), (190, 450), (360, 520), (240, 540), (150, 600), (400, 610)))
 A["A-CAY-DEN"] = svg(_vb,
@@ -68,7 +74,7 @@ A["A-CAY-DEN"] = svg(_vb,
     f'<rect x="248" y="630" width="52" height="70" rx="6" fill="{D}"/>',
     f'<rect x="120" y="652" width="90" height="62" rx="8" fill="{O}"/><path d="M165 652 L165 714 M120 682 L210 682" stroke="{Y}" stroke-width="8"/>'
     f'<rect x="340" y="664" width="80" height="50" rx="8" fill="{Y}"/><path d="M380 664 L380 714" stroke="{O}" stroke-width="8"/>',
-    g("tree", _tree), g("balls", _balls), g("lights", _lights), g("star", star(274, 92, 46)))
+    g("sway", g("tree", _tree, _wire), g("balls", _balls), g("lightsA", _la), g("lightsB", _lb), g("star", star(274, 92, 50))))
 
 # --- Biểu tượng sự sống: vòng xanh dương, cây thông giữa, mặt trời / vòng đời / lá quanh ---
 _vb = "0 0 612 700"
@@ -192,7 +198,7 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 185",
     g("label", f'<text x="255" y="106" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">THEO DÕI</text>'))
 
 LAYERS = {
-    "A-CAY-DEN": ["tree", "balls", "lights", "star"],
+    "A-CAY-DEN": ["sway", "tree", "balls", "lightsA", "lightsB", "star"],
     "A-BIEU-TUONG": ["ring", "tree", "icons"],
     "A-KICH-SAN": ["spot", "tree", "apples", "curtains"],
     "A-BAN-DO": ["arrow", "pins"],
@@ -206,7 +212,7 @@ _T = canh._T
 _P = canh._P
 _R = lambda l, cx, cy, per: {"layer": l, "recipe": "rotate", "center": [cx, cy], "period_s": per}
 MOTION = {
-    "A-CAY-DEN": [_T("lights", 0.45, 0.9), _P("star", 0.7, 1.2), _B("balls", 2, 0, 2.0)],
+    "A-CAY-DEN": [_B("sway", 3, 5, 2.6), _T("lightsA", 0.1, 0.9), _T("lightsB", 0.1, 1.3), _P("star", 0.3, 1.0)],
     "A-BIEU-TUONG": [_R("ring", 306, 350, 24.0), _B("icons", 8, 0, 1.6), _B("tree", 3, 0, 2.2)],
     "A-KICH-SAN": [_P("spot", 0.5, 1.6), _T("apples", 0.6, 1.0), _B("curtains", 2, 4, 2.4)],
     "A-BAN-DO": [{"layer": "arrow", "recipe": "dashflow", "speed": 40}, _P("pins", 0.5, 1.0)],

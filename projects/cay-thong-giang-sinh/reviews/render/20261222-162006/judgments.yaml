@@ -1,0 +1,18 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích 10 khung từ video_silent.mp4 (0; 9; 21; 28,5; 34; 40; 48; 52; 55;
+    66 s ở bản trước, và 38,5; 48; 52; 56; 66 s ở bản dựng lại từ khung 1126) và so
+    với contact.png của 07: cùng bố cục, màu xanh đậm #0B3D91, vàng nhận diện, cảnh
+    tự nhiên đúng; chữ ''Strasbourg, 1539'', ''Freiburg, 1554'', ''Windsor, 1848'',
+    ''Cảm ơn bạn đã xem!'' nét. Nền chuyển sắc trời đêm S05-01 và trời đông S02-01
+    không thấy dải màu. RND-A06 đã đo PSNR độ sáng ≥ 40 dB. Ảnh bìa thumbnail.png
+    (khung 0) có câu hỏi, cây thông và Khỉ.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: 'manifest: CRF 18, yuv420p, 1080×1920, 30 fps, 2060 khung; dựng lại từ
+    khung 1126 (37,5 s), giữ nguyên 1126 khung đầu của bản đã xem. Vùng cắt cỡ thật
+    540×540 ở 9,5 s (vòng biểu tượng quay, chữ ''biểu tượng sự sống'') không có vỡ
+    khối quanh nét chữ hay viền mặt trời. Cảnh nhiều hạt (tuyết rơi S02-01, S03-02,
+    S05-01) xem ở khung trích không thấy nhoè khối.'
+  fix: ''
