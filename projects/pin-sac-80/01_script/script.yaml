@@ -1,0 +1,196 @@
+meta:
+  title: Vì sao sạc tới 80% thì pin chậm lại?
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 60 giây, người xem giải thích lại được vì sao pin điện thoại sạc chậm lại từ khoảng 80 phần trăm (pin lithium-ion sạc hai chặng: dòng lớn đều tới khoảng 70 đến 80 phần trăm, rồi giữ điện áp và giảm dòng dần; sạc ép khi gần đầy làm pin chịu áp lực và nhanh chai; nhiều máy còn giữ ở 80 phần trăm qua đêm), và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.'
+  pronunciation:
+    lithium: li thi um
+    ion: i on
+sources:
+- id: SRC1
+  title: 'Battery University - BU-409: Charging Lithium-ion'
+  url: https://batteryuniversity.com/article/bu-409-charging-lithium-ion
+  accessed: '2026-12-22'
+  note: Sạc lithium-ion qua chặng dòng không đổi rồi chặng bão hoà điện áp không đổi, dòng giảm dần; đầy khi dòng còn khoảng 3–5% dung lượng; bão hoà hoàn toàn thêm khoảng 10% dung lượng nhưng gây áp lực điện áp cao; sạc nhỏ giọt liên tục khi đã đầy làm đóng lớp lithium kim loại, kém an toàn
+- id: SRC2
+  title: Battery University - How to charge Li-ion with a parasitic load
+  url: https://batteryuniversity.com/article/how-to-charge-li-ion-with-a-parasitic-load
+  accessed: '2026-12-22'
+  note: Chặng 1 dòng không đổi đưa pin tới khoảng 70% dung lượng, sau đó chặng 2 giữ điện áp không đổi, dòng bắt đầu giảm khi pin bão hoà
+- id: SRC3
+  title: Apple - Why Lithium-ion? (batteries)
+  url: https://www.apple.com/batteries/why-lithium-ion/
+  accessed: '2026-12-22'
+  note: Pin sạc nhanh để đạt 80% dung lượng rồi chuyển sang sạc chậm; cách này kéo dài tuổi thọ pin
+- id: SRC4
+  title: Apple Support - About Charge Limit and Optimized Battery Charging on iPhone
+  url: https://support.apple.com/108055
+  accessed: '2026-12-22'
+  note: Máy học thói quen sạc hằng ngày, có thể hoãn sạc quá 80% trong một số tình huống, nhằm giảm thời gian pin ở trạng thái đầy để giảm hao mòn
+- id: SRC5
+  title: 'Argonne National Laboratory - Science 101: Batteries'
+  url: https://www.anl.gov/science-101/batteries
+  accessed: '2026-12-22'
+  note: Khi sạc pin lithium-ion, ion lithium chạy ngược từ cực dương về cực âm
+- id: SRC6
+  title: 'Battery University - BU-204: How do Lithium Batteries Work?'
+  url: https://batteryuniversity.com/article/lithium-based-batteries
+  accessed: '2026-12-22'
+  note: Cực âm của pin Li-ion là than chì xốp; ion lithium đi lại giữa hai cực khi sạc và xả
+scenes:
+- id: S01
+  title: Móc
+  purpose: Pin cố tình chậm lại ở 80%; đây là cách bảo vệ pin, bí mật nằm bên trong pin
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Pin điện thoại của bạn cố tình sạc chậm lại khi tới tám mươi phần trăm.
+    visual: 'Khung 0: điện thoại cắm sạc, vạch pin xanh chạy vùn vụt tới 80% rồi bò chậm; chữ 80% sáng; Khỉ thắc mắc'
+    on_screen_text: chậm lại ở 80%?
+    source_ids:
+    - SRC3
+    - SRC1
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.5
+  - id: S01-02
+    kind: voice
+    text: Tám mươi phần trăm đầu sạc rất nhanh, còn hai mươi phần trăm cuối lại kéo dài lê thê.
+    visual: 'Đồng hồ: đoạn 0–80% chạy nhanh, đoạn 80–100% kim chạy chậm'
+    on_screen_text: 20% cuối lê thê
+    source_ids:
+    - SRC3
+    - SRC1
+    est_duration_s: 4.2
+  - id: S01-03
+    kind: voice
+    text: Không phải sạc hỏng đâu. Bí mật nằm ở những chỗ trống bên trong viên pin.
+    visual: Viên pin trong suốt mở ra, thấy các lớp xếp chồng có chỗ trống
+    on_screen_text: bí mật bên trong pin
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+- id: S02
+  title: Bên trong pin
+  purpose: Ion lithium chui vào các lớp than chì; gần đầy chỗ trống ít
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Khi sạc, những hạt lithium tí hon chạy từ đầu này sang đầu kia, chui vào giữa các lớp than chì.
+    visual: 'Mặt cắt pin: hai cực, các hạt chạy từ phải sang trái, chui vào các lớp than chì như kệ sách'
+    on_screen_text: hạt lithium chui vào
+    source_ids:
+    - SRC5
+    - SRC6
+    est_duration_s: 4.6
+  - id: S02-02
+    kind: voice
+    text: Lúc pin còn trống, chỗ nào cũng còn, nên đẩy thật nhiều hạt cùng lúc vẫn ổn.
+    visual: Lớp than chì nhiều chỗ trống, hạt ùa vào nhanh
+    on_screen_text: còn nhiều chỗ
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.8
+  - id: S02-03
+    kind: voice
+    text: Nhưng gần đầy, chỗ trống còn ít, giống xe buýt giờ cao điểm.
+    visual: Xe buýt chật kín, vài ghế trống cuối cùng
+    on_screen_text: gần đầy = chật
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+- id: S03
+  title: Hai chặng sạc
+  purpose: Chặng 1 dòng lớn tới khoảng 70–80%, chặng 2 giữ điện áp, dòng nhỏ dần
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Vì thế bộ sạc chia làm hai chặng. Chặng một: dòng điện lớn và đều, đưa pin lên khoảng bảy mươi, tám mươi phần trăm.'
+    visual: 'Biểu đồ: đường dòng điện nằm ngang cao, đường pin đi lên nhanh'
+    on_screen_text: 'chặng 1: dòng lớn'
+    source_ids:
+    - SRC2
+    - SRC3
+    sfx:
+    - click
+    est_duration_s: 5.5
+  - id: S03-02
+    kind: voice
+    text: 'Chặng hai: giữ điện áp không đổi, dòng điện nhỏ dần, như rót nước chậm lại khi ly sắp đầy.'
+    visual: 'Biểu đồ: dòng điện cong xuống; bên cạnh ly nước rót chậm lại'
+    on_screen_text: 'chặng 2: rót chậm'
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.4
+  - id: S03-03
+    kind: voice
+    text: Pin được tính là đầy khi dòng sạc chỉ còn vài phần trăm.
+    visual: Đường dòng điện gần sát đáy, vạch pin 100%
+    on_screen_text: đầy khi dòng gần 0
+    source_ids:
+    - SRC1
+    est_duration_s: 2.9
+- id: S04
+  title: Vì sao không ép
+  purpose: Ép gần đầy hại pin; nhiều máy giữ 80% qua đêm
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Ép thêm khi pin gần đầy làm pin chịu điện áp cao, nhanh chai hơn.
+    visual: Viên pin phồng nhẹ, nhiệt độ đỏ lên, dấu cảnh báo
+    on_screen_text: ép = nhanh chai
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+  - id: S04-02
+    kind: voice
+    text: 'Lạ hơn nữa: nhiều điện thoại còn học giờ bạn hay rút sạc, giữ pin ở tám mươi phần trăm suốt đêm, gần sáng mới sạc nốt.'
+    visual: Phòng ngủ ban đêm, điện thoại trên tủ đầu giường, pin đứng ở 80%, đồng hồ nhảy tới sáng thì lên 100%
+    on_screen_text: giữ 80% qua đêm
+    source_ids:
+    - SRC4
+    est_duration_s: 5.9
+  - id: S04-03
+    kind: voice
+    text: Vì pin nằm ở mức đầy càng lâu, càng nhanh hao mòn.
+    visual: Lịch đếm đêm, vạch tuổi thọ pin giảm nếu luôn 100%
+    on_screen_text: đầy lâu = hao mòn
+    source_ids:
+    - SRC4
+    est_duration_s: 2.7
+- id: S05
+  title: Chốt và tập sau
+  purpose: Chậm ở 80% là bảo vệ pin; giới thiệu tập sau
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy chậm lại ở tám mươi phần trăm không phải lỗi, mà là cách giữ pin bền lâu.
+    visual: Điện thoại cắm sạc, vạch pin xanh; Khỉ vui
+    on_screen_text: không phải lỗi
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.0
+  - id: S05-02
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ hình
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: ảnh chụp đêm sáng như ngày, thật ra là nhiều tấm ảnh gộp lại.'
+    visual: Thành phố đêm, nhiều khung ảnh mờ chồng lên nhau thành một ảnh sáng
+    on_screen_text: 'Tập sau: ảnh đêm'
+    source_ids: []
+    est_duration_s: 3.5
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, nút theo dõi'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.5
