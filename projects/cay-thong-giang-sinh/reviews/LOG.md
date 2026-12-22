@@ -7,3 +7,6 @@
 | 2026-12-18T12:56:45+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261218-125626/report.md](design/20261218-125626/report.md) |
 | 2026-12-18T12:57:19+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261218-125654/report.md](animatic/20261218-125654/report.md) |
 | 2026-12-18T13:03:05+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261218-130250/report.md](animatic/20261218-130250/report.md) |
+| 2026-12-22T15:47:54+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261218-130307/report.md](voice/20261218-130307/report.md) |
+| 2026-12-22T15:48:23+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261222-154808/report.md](timeline/20261222-154808/report.md) |
+| 2026-12-22T15:55:09+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261222-155453/report.md](animation/20261222-155453/report.md) |

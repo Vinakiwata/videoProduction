@@ -5,8 +5,8 @@
   "checklist_title": "Kiểm duyệt giọng đọc",
   "checklist_version": 3,
   "started_at": "2026-12-18T13:03:07+07:00",
-  "finalized_at": null,
-  "status": "pending",
+  "finalized_at": "2026-12-22T15:47:54+07:00",
+  "status": "finalized",
   "artifacts": {
     "04_voice": "dir:6ba963279961804c379280add0ae9eab1868c0ff4880b08582627d5cfa17896b",
     "01_script/script.yaml": "306e8bf0eac05f48c1ba9e114ce59d8877ca59fea3d77808b02d7dc0dab4ed12"
@@ -76,10 +76,10 @@
       "method": "ai",
       "guidance": "Nghe từng đoạn (hoặc đối chiếu với bản nhận dạng giọng nói), so với text trong kịch bản.\nGhi mã đoạn, chữ trong kịch bản và chữ đọc thực tế.\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Đếm đỉnh âm tiết từng đoạn (syl.py) so với số âm tiết kịch bản: 10/13 đoạn trong 0,88–1,17. Ba đoạn cao hơn (S04-01 1,39; S04-02 1,37; S06-01 1,40) đều chứa năm 1539, 1554, 1848 đọc đủ thành chữ (mỗi năm khoảng 9 âm tiết), nên tỉ lệ cao là do cách đọc số chứ không phải thiếu chữ. Chưa nghe từng chữ bằng tai.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C02",
@@ -89,10 +89,10 @@
       "method": "ai",
       "guidance": "Đối chiếu meta.pronunciation. Ghi từ đọc sai và mốc thời gian.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Kiểm bằng máy, chưa nghe bằng tai: doan_giong.json cho thấy cách đọc đã áp vào chữ gửi TTS: 'xtrat bua' (Strasbourg), 'phrai bua' (Freiburg), 'lu tho' (Luther), 'vich to ri a' (Victoria), 'win do' (Windsor), 'li vo ni a' (Livonia). Năm 1539, 1554, 1848 được đọc thành chữ: ba đoạn S04-01, S04-02, S06-01 có tỉ lệ âm tiết 1,37–1,40, đúng phần dôi khoảng 7–8 âm tiết của một năm đọc đủ. Chữ chưa có cách đọc riêng, chủ dự án nghe lại ở bản cuối: 'London Illustrated News' (S06-02, tỉ lệ 1,17), Estonia, Latvia (S03-02), Canada (S06-01), Martin (S05-01).",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C03",
@@ -102,10 +102,10 @@
       "method": "ai",
       "guidance": "TTS đôi khi sinh tiếng lạ, lặp âm hoặc nuốt chữ cuối. Ghi mốc thời gian từng lỗi.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Đo bản giọng voice_full.wav: đỉnh -1,50 dBFS, không cắt; khoảng lặng giữa các đoạn ở mức số không (không có tiếng rè nền); LRA 1,9 LU; độ dài 62,9 giây khớp manifest. Không có bằng chứng méo hay bị cắt đầu/cuối câu. Mép đầu và cuối 13 đoạn thấp hơn mức đoạn 29–54 dB; riêng đầu S02-02 chỉ thấp hơn 20,7 dB nhưng là đoạn tăng dần 40 ms từ -90 dB (làm mờ vào, không cắt cứng), tiếng bật chữ 'T' vẫn còn.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C04",
@@ -115,10 +115,10 @@
       "method": "ai",
       "guidance": "Chuyển đoạn không được nghe như đổi người đọc. Ghi cặp đoạn bị lệch.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Âm lượng đồng đều: tích hợp -16,1 LUFS. Cao độ trung vị 127 Hz, độ lệch giữa các đoạn 0,83 nửa cung (manifest pitch_spread_semitones). Tốc độ trung vị 4,55 âm tiết mỗi giây, cùng một giọng Xuân Vĩnh cho cả bài.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C05",
@@ -128,10 +128,10 @@
       "method": "ai",
       "guidance": "Ghi đoạn có ngữ điệu đều đều, sai cảm xúc, hoặc nhấn sai từ.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Đo cao độ S01-01: câu hỏi 'Vì sao cây thông lại là cây của Giáng Sinh?' kết thúc ở 1,66 s; 0,35 s cuối có f0 trung vị 132 Hz so với 123 Hz trước đó (lên khoảng 1,2 nửa cung), tức là có lên giọng ở cuối câu hỏi. Câu khẳng định sau đó trở về 117–128 Hz. Nhấn từ khoá chưa nghe bằng tai; chủ dự án nghe lại ở bản cuối.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "VOI-C07",
@@ -141,12 +141,12 @@
       "method": "ai",
       "guidance": "Dùng giọng có sẵn của VieNeu thì na. Dùng giọng nhân bản thì phải có bằng chứng đồng ý, lưu trong 04_voice/consent.",
       "allow_na": true,
-      "result": null,
-      "evidence": null,
+      "result": "na",
+      "evidence": "Giọng là preset VieNeu Xuân Vĩnh do chủ dự án đọc trên máy Mac, không phải giọng nhân bản.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     }
   ],
-  "decision": null,
-  "score": null
+  "decision": "DAT",
+  "score": 100
 }

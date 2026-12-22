@@ -1,0 +1,45 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Đối chiếu storyboard.yaml (18 asset) với assets.yaml (18 mục): đủ 12
+    SVG (A-CAY-DEN, A-RUNG-DONG, A-BIEU-TUONG, A-KICH-SAN, A-HOI-NGHE, A-BAN-DO, A-STRASBOURG,
+    A-FREIBURG, A-BIEN-CAM, A-DEM-TUYET, A-SU-SACH, A-WINDSOR, A-BAO, A-NUT-THEO-DOI)
+    và 4 PNG linh vật (tham-hoi, ngac-nhien, ngau, logo) chép từ kho kênh. Không thiếu
+    asset nào; 17 khung đều ghép được bằng hình thật.'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem assets_preview.png và tờ ghép 17 khung. Sửa trước khi duyệt: bản
+    đồ A-BAN-DO lần đầu chỉ là khối tròn, đã vẽ lại theo toạ độ bờ biển thật (Bắc
+    Mỹ, vịnh Hudson, Anh, Ireland); tuyết trên đỉnh từng tầng cây thông tạo chuỗi
+    dấu ^ trắng, đã bỏ, chỉ giữ tuyết mép tầng và đỉnh; thân cây trắng ở A-BIEU-TUONG
+    đổi sang xanh. Hiện không thấy vỡ nét, vật xuyên nhau hay méo (ảnh cảnh dùng preserveAspectRatio
+    none trên khung đúng tỉ lệ 540×960).'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Lượt vào dùng ease theo storyboard (fade ease_out, pop back_out). Chuyển
+    động lặp đều có chu kỳ và biên độ khác nhau: tuyết rơi 9–11 s mỗi vòng, cây đung
+    đưa 2–5 px trong 3 s, cờ bob 1,2–1,4 s, nến twinkle 0,5 s, khói bốc bob 2,4 s,
+    vòng biểu tượng quay 24 s, dấu hỏi nhún 14 px trong 1,2 s. Không có lớp nào trôi
+    tuyến tính cả khối.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính: S02-01 tuyết rơi quanh cây thông xanh
+    cạnh cây trơ cành; S04-02 biển cấm bật lên trên rừng có gốc cây bị chặt; S05-01
+    nến chớp trên cây trong rừng đêm; S06-01-b mũi tên nét đứt chạy từ Anh sang Bắc
+    Mỹ. Chuyển động nền (mây, cây đung đưa) biên độ nhỏ, không tranh với điểm nhìn.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Phong cách phẳng, nét tròn (stroke-linecap/linejoin round), bóng đổ nhẹ
+    nâu 25% dưới cây, sách, báo. Cây thông dùng chung hàm pine()/tree_tiers() cho
+    mọi cảnh nên đồng bộ. Màu đã đo tự động (ANI-A03 đạt: icon ≤ 4 màu, cảnh ≤ 16
+    màu).'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình minh hoạ và cảnh là SVG vector; viewBox theo đúng tỉ lệ ô storyboard
+    (vd. A-CAY-DEN 548×750 cho ô 0,731; A-BAO 522×750 cho ô 0,696). Linh vật là PNG
+    gốc 512 px hiển thị ở 216 px (ô 20% × 1080), đạt ≥ 2 lần; nền trong suốt.
+  fix: ''
