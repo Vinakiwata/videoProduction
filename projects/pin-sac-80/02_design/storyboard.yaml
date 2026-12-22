@@ -44,7 +44,8 @@ text_plate:
   always: true
 style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn. Điện thoại vẽ chung chung không logo; hạt lithium là những quả cầu cam sáng có mặt cười nhỏ; than chì là các lớp xám xếp như
   kệ. Hai không gian: căn phòng (bàn, đầu giường) cho điện thoại thật, nền xanh đậm cho mặt cắt pin và biểu đồ. Khung đầu đã có vạch pin dừng ở 80% và đoạn cuối bò chậm; chữ đọc được khi tắt tiếng. Chỉ
-  màu scene_palette cho cảnh; vạch pin dùng màu nhận diện; nhãn loạt Đời thường kỳ lạ #1 ở khung đầu.'
+  màu scene_palette cho cảnh; vạch pin dùng màu nhận diện; nhãn loạt Đời thường kỳ lạ #1 ở khung đầu. Luật kín khung (22/12/2026, sau cảnh báo ''viền video'' của Facebook): mọi khung là cảnh vẽ tràn bốn
+  mép, có chi tiết ở dải trên, dải dưới và hai mép; sơ đồ đặt trên bảng đen hoặc trong phòng, không đặt trên nền một màu.'
 assets:
 - id: A-SAC-PIN
   kind: scene
@@ -83,7 +84,8 @@ assets:
   - '#FFC907'
 - id: A-THO-OC
   kind: scene
-  description: 'Nền xanh đậm: viên pin dựng đứng có vạch 80%; con thỏ chạy cạnh phần 0–80%, con ốc sên bò cạnh phần 80–100%'
+  description: 'Đường chạy ngoài trời kín khung: bãi cỏ, hàng cây hai mép, trời xanh trên cùng, vạch đường chạy dưới cùng. Viên pin dựng đứng có vạch 80%; con thỏ chạy cạnh phần 0–80%, con ốc sên bò cạnh
+    phần 80–100%'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -95,9 +97,12 @@ assets:
   - '#8A5A2B'
   - '#B4B4BC'
   - '#FFFFFF'
+  - '#4A98D6'
+  - '#8AA6CF'
 - id: A-PIN-MO
   kind: scene
-  description: 'Mặt cắt viên pin trong suốt: bên trái các lớp than chì xám xếp như kệ, bên phải cực dương, ở giữa dung dịch xanh; hạt lithium cam chạy từ phải sang trái chui vào các lớp'
+  description: 'Phòng thí nghiệm nhỏ kín khung từ mép tới mép: tường xanh có kệ chai lọ và dây điện ở hai mép trái phải, đèn trần; dải dưới là mặt bàn gỗ có tua vít, cuộn dây, cốc nước. Mặt cắt viên pin
+    trong suốt: bên trái các lớp than chì xám xếp như kệ, bên phải cực dương, ở giữa dung dịch xanh; hạt lithium cam chạy từ phải sang trái chui vào các lớp'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -109,9 +114,12 @@ assets:
   - '#F2D49B'
   - '#3FA7E0'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-LOP-TRONG
   kind: scene
-  description: Cận cảnh các lớp than chì có nhiều khe trống, hạt lithium ùa vào nhanh
+  description: Cận cảnh qua kính lúp trên bàn thí nghiệm, phần ngoài kính lúp vẫn thấy mặt bàn gỗ và kệ mờ ở các mép. Cận cảnh các lớp than chì có nhiều khe trống, hạt lithium ùa vào nhanh
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -122,6 +130,9 @@ assets:
   - '#FF7A2F'
   - '#F2D49B'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-XE-BUYT
   kind: scene
   description: 'Xe buýt cắt ngang nhìn bên trong: ghế kín các hạt lithium cam có mặt cười, còn hai ghế trống cuối xe; đường phố'
@@ -138,7 +149,8 @@ assets:
   - '#FFFFFF'
 - id: A-BIEU-DO-1
   kind: scene
-  description: 'Biểu đồ trên nền xanh đậm: đường dòng điện cam nằm ngang cao, đường phần trăm pin xanh đi lên nhanh; vùng chặng 1 được tô sáng'
+  description: Bảng đen lớn phủ kín khung (vệt phấn mờ, khung gỗ tràn ra ngoài mép); dải dưới là khay phấn và mặt bàn gỗ có điện thoại cắm sạc, cốc nước. Đường dòng điện cam nằm ngang cao, đường phần trăm
+    pin xanh đi lên nhanh; vùng chặng 1 được tô sáng
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -148,9 +160,13 @@ assets:
   - '#B4B4BC'
   - '#F2D49B'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-BIEU-DO-2
   kind: scene
-  description: 'Biểu đồ như trên, vùng chặng 2 tô sáng: dòng điện cong xuống; bên cạnh ly nước đang rót chậm'
+  description: 'Bảng đen lớn phủ kín khung (vệt phấn mờ, khung gỗ tràn ra ngoài mép); dải dưới là khay phấn và mặt bàn gỗ có điện thoại cắm sạc, cốc nước. Vùng chặng 2 tô sáng: dòng điện cong xuống; trên
+    bàn ly nước đang rót chậm'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -161,9 +177,13 @@ assets:
   - '#F2D49B'
   - '#3FA7E0'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-BIEU-DO-3
   kind: scene
-  description: 'Biểu đồ như trên, điểm cuối: dòng điện sát đáy, pin chạm 100%, dấu tích'
+  description: 'Bảng đen lớn phủ kín khung (vệt phấn mờ, khung gỗ tràn ra ngoài mép); dải dưới là khay phấn và mặt bàn gỗ có điện thoại cắm sạc, cốc nước. Điểm cuối: dòng điện sát đáy, pin chạm 100%, dấu
+    tích'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -173,9 +193,13 @@ assets:
   - '#B4B4BC'
   - '#F2D49B'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-PIN-NONG
   kind: scene
-  description: Viên pin phồng nhẹ, quầng nóng đỏ cam, mũi tên điện áp ép vào, dấu cảnh báo
+  description: 'Phòng thí nghiệm nhỏ kín khung từ mép tới mép: tường xanh có kệ chai lọ và dây điện ở hai mép trái phải, đèn trần; dải dưới là mặt bàn gỗ có tua vít, cuộn dây, cốc nước. Viên pin phồng nhẹ,
+    quầng nóng đỏ cam, mũi tên điện áp ép vào, dấu cảnh báo'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -187,6 +211,9 @@ assets:
   - '#A8231B'
   - '#F2D49B'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-DEM-SAC
   kind: scene
   description: 'Phòng ngủ ban đêm: cửa sổ có trăng, tủ đầu giường, điện thoại cắm sạc, vạch pin dừng ở 80%, đồng hồ để bàn'
@@ -218,7 +245,7 @@ assets:
   - '#FFFFFF'
 - id: A-HAO-MON
   kind: scene
-  description: 'Nền xanh đậm: dãy viên pin theo năm, viên luôn sạc đầy 100% co dần lại; lịch lật trang'
+  description: 'Căn phòng kín khung: tường có lịch lật trang, kệ gỗ chạy ngang dải dưới bày dãy viên pin theo năm. Dãy viên pin theo năm, viên luôn sạc đầy 100% co dần lại'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -229,6 +256,9 @@ assets:
   - '#B4B4BC'
   - '#F2D49B'
   - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
 - id: A-ANH-DEM
   kind: scene
   description: 'Teaser: phố đêm, nhiều khung ảnh mờ tối chồng lệch nhau, gộp lại thành một ảnh sáng rõ ở giữa'
@@ -282,6 +312,20 @@ assets:
   - '#0078E0'
   - '#669F2D'
   expression: logo
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại sạc đầy; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
 shots:
 - id: S01-01-a
   segment: S01-01
@@ -903,6 +947,13 @@ shots:
     move: static
   transition_in: cut
   elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
   - id: e1
     asset: A-KHI-LOGO
     box:
@@ -942,3 +993,4 @@ shots:
   - name: pop
     target: e3
     event: enter
+  notes: Màn kết đặt trên cảnh kín khung, không để nền một màu (Facebook coi khung có mảng phẳng quanh nội dung là video có viền).
