@@ -1,0 +1,396 @@
+assets:
+- id: A-CU-DEM
+  file: assets/A-CU-DEM.svg
+  kind: scene
+  description: 'Rừng đêm trăng: cành cây ngang, con cú lợn rừng nâu đậu giữa khung nhìn thẳng; đầu là lớp riêng để quay; mắt vàng cam; sao, lá'
+  layers:
+  - stars
+  - leaves
+  - head
+  - face
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: face
+    recipe: bob
+    amp: 2
+    ax: 26
+    period_s: 3.2
+  - layer: head
+    recipe: bob
+    amp: 0
+    ax: 8
+    period_s: 3.2
+  - layer: stars
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.6
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 4
+    period_s: 2.4
+- id: A-SO-CU
+  file: assets/A-SO-CU.svg
+  kind: scene
+  description: 'Ảnh X quang hộp sọ cú nhìn từ trên: nền xanh đậm, hộp sọ trắng mờ, hai ống mắt dài cắm vào sọ, vòng xương vàng quanh mỗi ống, đường viền mặt cú mờ'
+  layers:
+  - ringL
+  - ringR
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ringL
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 1.0
+  - layer: ringR
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 1.0
+- id: A-SO-NHO
+  file: assets/A-SO-NHO.svg
+  kind: diagram
+  description: 'Ô X quang nhỏ bo góc: hộp sọ cú nhìn từ trên, hai ống mắt trắng, vòng xương vàng quanh mỗi ống'
+  layers:
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+- id: A-CO-NGUOI
+  file: assets/A-CO-NGUOI.svg
+  kind: scene
+  description: 'Đầu và cổ người nhìn nghiêng dạng sơ đồ: cột sống cổ 7 đốt, động mạch đỏ bị kéo căng xoắn khi đầu quay, dấu chớp cảnh báo'
+  layers:
+  - zap
+  - arrow
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: zap
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.5
+  - layer: arrow
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 1.4
+- id: A-COT-SONG
+  file: assets/A-COT-SONG.svg
+  kind: scene
+  description: Cột sống cổ cú 14 đốt dạng X quang, đầu cú ở trên; động mạch đỏ chạy dọc, chui vào ở đốt thứ 12 có một đoạn chùng; chấm máu chạy lên não
+  layers:
+  - mark
+  - blood
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blood
+    recipe: along
+    path: flow
+    spacing: 50
+    period_s: 0.7
+    shape: dot
+    r: 9
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: mark
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+- id: A-CAN
+  file: assets/A-CAN.svg
+  kind: scene
+  description: 'Lưới 100 ô: 95 ô nâu là thân cú, 5 ô cam là hai mắt, khung sáng quanh 5 ô; hai con mắt cú bên dưới'
+  layers:
+  - hl
+  - eyes
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hl
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+  - layer: eyes
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+- id: A-ONG-MAT
+  file: assets/A-ONG-MAT.svg
+  kind: scene
+  description: 'Mặt cắt một ống mắt cú: giác mạc và con ngươi to phía trước, ống dài, võng mạc phía sau; tia trăng đi vào làm đáy ống sáng'
+  layers:
+  - rays
+  - retina
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.0
+  - layer: retina
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.7
+- id: A-VO-MOI
+  file: assets/A-VO-MOI.svg
+  kind: scene
+  description: 'Đồng cỏ đêm trăng: cú đậu cành bên trái nhìn xuống, con chuột xám trong cỏ bên phải, hai tia nhìn hội tụ vào chuột'
+  layers:
+  - stars
+  - lines
+  - mouse
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lines
+    recipe: dashflow
+    speed: 60
+  - layer: mouse
+    recipe: bob
+    amp: 3
+    ax: 6
+    period_s: 0.9
+  - layer: stars
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.6
+- id: A-HAI-COT
+  file: assets/A-HAI-COT.svg
+  kind: scene
+  description: 'Hai cột sống cổ cạnh nhau trên nền xanh đậm: người 7 đốt bên trái, cú 14 đốt bên phải, đầu mỗi bên vẽ giản lược'
+  layers:
+  - col
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: col
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.0
+- id: A-XQUANG
+  file: assets/A-XQUANG.svg
+  kind: scene
+  description: 'Ảnh chụp mạch máu cổ cú: nền xanh đen, mạch máu trắng phân nhánh; bốn vòng tròn đánh dấu 1 2 3 4'
+  layers:
+  - vessels
+  - marks
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: marks
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.8
+  - layer: vessels
+    recipe: twinkle
+    lo: 0.6
+    hi: 1
+    period_s: 1.4
+- id: A-DOT-SONG
+  file: assets/A-DOT-SONG.svg
+  kind: scene
+  description: 'Một đốt sống cổ cú phóng to: lỗ xương rất rộng, động mạch đỏ nhỏ bên trong có chỗ lắc qua lại'
+  layers:
+  - gap
+  - art
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: art
+    recipe: bob
+    amp: 18
+    ax: 34
+    period_s: 0.9
+  - layer: gap
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.8
+- id: A-TUI-MAU
+  file: assets/A-TUI-MAU.svg
+  kind: scene
+  description: Đầu cú nhìn nghiêng dạng sơ đồ, dưới xương hàm có túi mạch đỏ phồng lên xẹp xuống
+  layers:
+  - pouch
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: pouch
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.8
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.8
+- id: A-MACH-NOI
+  file: assets/A-MACH-NOI.svg
+  kind: scene
+  description: Hai mạch máu song song có cầu nối; một nhánh bị kẹp, chấm máu chạy vòng qua cầu sang nhánh kia
+  layers:
+  - clamp
+  - blood
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: blood
+    recipe: along
+    path: flow
+    spacing: 46
+    period_s: 0.55
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: clamp
+    recipe: bob
+    amp: 0
+    ax: 4
+    period_s: 0.6
+- id: A-CANH-BAO
+  file: assets/A-CANH-BAO.svg
+  kind: scene
+  description: Cổ người nhìn nghiêng, mũi tên xoay mạnh bị gạch, biển cảnh báo tam giác
+  layers:
+  - tri
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tri
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+- id: A-KHI-DIT-DO
+  file: assets/A-KHI-DIT-DO.svg
+  kind: scene
+  description: 'Teaser: rừng chiều, một con khỉ lông nâu xám ngồi quay lưng trên tảng đá, mông đỏ rực, dấu hỏi trắng lớn'
+  layers:
+  - monkey
+  - q
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: q
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.0
+  - layer: monkey
+    recipe: bob
+    amp: 3
+    ax: 2
+    period_s: 2.0
+- id: A-MUI-TEN-CAM
+  file: assets/A-MUI-TEN-CAM.svg
+  kind: diagram
+  description: Mũi tên hai đầu trái phải màu trắng bị gạch chéo cam
+  layers:
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: x
+    recipe: bob
+    amp: 0
+    ax: 8
+    period_s: 0.6
+- id: A-CUNG-270
+  file: assets/A-CUNG-270.svg
+  kind: diagram
+  description: Cung tròn ba phần tư vòng màu vàng có đầu mũi tên, quanh đầu cú
+  layers:
+  - arc
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: arc
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — mắt hình ống?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — bốn mẹo
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — mắt ống cộng cổ xoay
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
