@@ -27,3 +27,11 @@
 | 2026-12-22T16:21:45+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261222-162141/report.md](mix/20261222-162141/report.md) |
 | 2026-12-22T16:23:10+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261222-162236/report.md](final/20261222-162236/report.md) |
 | 2026-12-22T16:30:38+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261222-163025/report.md](package/20261222-163025/report.md) |
+| 2026-12-22T20:37:02+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261222-203701/report.md](script/20261222-203701/report.md) |
+| 2026-12-22T20:38:08+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-203806/report.md](design/20261222-203806/report.md) |
+| 2026-12-22T20:38:51+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-203850/report.md](animatic/20261222-203850/report.md) |
+| 2026-12-22T20:39:04+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261222-203903/report.md](script/20261222-203903/report.md) |
+| 2026-12-22T20:39:11+07:00 | design | ✅ ĐẠT | 99 | DSN-A10 | [design/20261222-203910/report.md](design/20261222-203910/report.md) |
+| 2026-12-22T20:39:17+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-203916/report.md](animatic/20261222-203916/report.md) |
+| 2026-12-22T20:39:29+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-203928/report.md](design/20261222-203928/report.md) |
+| 2026-12-22T20:39:35+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-203934/report.md](animatic/20261222-203934/report.md) |

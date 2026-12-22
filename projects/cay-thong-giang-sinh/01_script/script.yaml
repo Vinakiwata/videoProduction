@@ -7,11 +7,15 @@ meta:
   pronunciation:
     Strasbourg: xtrat bua
     Freiburg: phrai bua
-    Livonia: li vo ni a
     Windsor: win do
     Victoria: vich to ri a
     Luther: lu tho
     Boniface: bo ni pha
+    Martin: mác tin
+    Noel: nô en
+    '1539': một nghìn năm trăm ba mươi chín
+    '1848': một nghìn tám trăm bốn mươi tám
+    Canada: ca na đa
 sources:
 - id: SRC1
   title: National Geographic - Why do we have Christmas trees? (Christmas tree customs)
@@ -34,10 +38,10 @@ sources:
   accessed: '2026-12-18'
   note: Câu chuyện Martin Luther không được học thuật ủng hộ; cây thông phổ biến ở Đức từ thập niên 1830 sau khi thịnh hành ở Mỹ
 - id: SRC5
-  title: HISTORY.com - History of Christmas Trees
-  url: https://www.history.com/topics/history-of-christmas-trees
-  accessed: '2026-12-18'
-  note: Năm 1848 Nữ hoàng Victoria và Hoàng tử Albert dựng cây thông ở Lâu đài Windsor; cây thông phổ biến ở Anh, Mỹ, Canada
+  title: Royal Collection Trust - A Royal Christmas
+  url: https://www.rct.uk/collection/stories/a-royal-christmas
+  accessed: '2026-12-22'
+  note: Năm 1848 tờ Illustrated London News đăng hình gia đình Nữ hoàng Victoria và Hoàng tử Albert quanh cây thông trang trí, khơi cảm hứng cho các gia đình khắp nước Anh
 - id: SRC6
   title: 'Encyclopaedia Britannica - O Christmas Tree, O Christmas Tree: Why do we deck thy branches?'
   url: https://eb.com/video/252609/christmas-tree-decoration-holiday
@@ -48,128 +52,167 @@ sources:
   url: https://www.livescience.com/tree-tradition-older-than-christmas
   accessed: '2026-12-18'
   note: Sau khi báo London Illustrated News đăng hình cây của Nữ hoàng Victoria, công chúng nhanh chóng bắt chước
+- id: SRC8
+  title: V&A Museum - The magic of the tree
+  url: https://www.vam.ac.uk/blog/design-and-society/the-magic-of-the-tree
+  accessed: '2026-12-22'
+  note: Bản khắc gỗ cây thông của hoàng gia ở Windsor in trên Illustrated London News năm 1848, tờ báo phát hành rộng nên giúp phổ biến phong tục Đức ở Anh
 scenes:
 - id: S01
   title: Móc
-  purpose: Câu hỏi về cây thông trong nhà người xem, dẫn tới câu hỏi chính
+  purpose: Phá một điều nhiều người tin (Luther phát minh cây thông), nêu điều lạ thứ hai và hứa nơi có đáp án
   segments:
   - id: S01-01
     kind: voice
-    text: Vì sao cây thông lại là cây của Giáng Sinh? Câu trả lời có nhiều tầng hơn bạn nghĩ.
-    est_duration_s: 4.2
-    visual: 'Cây thông lấp lánh đèn nến trong phòng khách ấm; Khỉ thắc mắc. Chữ: vì sao cây thông?'
-- id: S02
-  title: Xanh giữa mùa đông
-  purpose: Thông xanh quanh năm là biểu tượng sự sống giữa mùa đông
-  segments:
-  - id: S02-01
-    kind: voice
-    text: Mùa đông, nhiều loài cây rụng hết lá. Riêng cây thông vẫn xanh quanh năm.
-    est_duration_s: 3.3
-    visual: 'Cây rụng lá trơ cành cạnh cây thông xanh, có tuyết nhẹ. Chữ: xanh quanh năm'
-    source_ids:
-    - SRC2
-  - id: S02-02
-    kind: voice
-    text: Từ Ai Cập, Trung Quốc đến người Do Thái, cây xanh quanh năm được coi là biểu tượng của sự sống vĩnh cửu.
-    est_duration_s: 5.1
-    visual: 'Ba dải biểu tượng nhỏ: lá xanh, mặt trời, vòng đời. Chữ: biểu tượng sự sống'
-    source_ids:
-    - SRC2
-- id: S03
-  title: Từ vở kịch đến nhà
-  purpose: Cây thông vào nhà qua vở kịch và các hội nghề
-  segments:
-  - id: S03-01
-    kind: voice
-    text: Nhiều sử gia cho rằng phong tục này bắt nguồn từ các vở kịch Thiên Chúa giáo thời trung đại, nơi cây thông được gắn táo.
-    est_duration_s: 5.7
-    visual: 'Sân khấu kịch cổ: cây thông gắn táo đỏ, người diễn cạnh. Chữ: vở kịch Giáng Sinh'
-    source_ids:
-    - SRC3
-    - SRC6
-  - id: S03-02
-    kind: voice
-    text: Từ thời Phục Hưng, các hội nghề, tức hiệp hội thợ thủ công, ở miền Bắc nước Đức và vùng Livonia, nay thuộc Estonia và Latvia, dựng cây xanh trang trí mùa lễ.
-    est_duration_s: 7.3
-    visual: 'Bản đồ nhỏ hai thành phố, hội nghề dựng cây xanh ở quảng trường. Chữ: các hội nghề'
-    source_ids:
-    - SRC2
-- id: S04
-  title: Ghi chép cổ
-  purpose: 'Hai mốc ghi chép cổ: Strasbourg 1539 và Freiburg 1554'
-  segments:
-  - id: S04-01
-    kind: voice
-    text: Một ghi chép lịch sử cho biết năm 1539, ở Nhà thờ Strasbourg, đã dựng một cây thông.
-    est_duration_s: 4.0
-    visual: 'Mặt tiền nhà thờ Strasbourg, cây thông đứng trước cửa. Chữ: Strasbourg, 1539'
-    source_ids:
-    - SRC1
-  - id: S04-02
-    kind: voice
-    text: Đến năm 1554, thành phố Freiburg cấm chặt thông để làm lễ, vì phong tục đã lan quá rộng.
-    est_duration_s: 4.2
-    visual: 'Rừng thông, biển cấm chặt đặt ở rìa rừng. Chữ: Freiburg, 1554'
-    source_ids:
-    - SRC1
-- id: S05
-  title: Truyền thuyết Luther
-  purpose: Phân biệt truyền thuyết Martin Luther với sử liệu
-  segments:
-  - id: S05-01
-    kind: voice
-    text: Nhiều người kể rằng Martin Luther thắp nến lên cây thông, sau một buổi tối đi dạo trong rừng.
-    est_duration_s: 4.2
-    visual: 'Rừng đêm tuyết nhẹ, một cây thông có vài ngọn nến sáng; không vẽ người. Chữ: truyền thuyết'
-    source_ids:
-    - SRC1
-    - SRC3
-  - id: S05-02
-    kind: voice
-    text: Nhưng câu chuyện này ít cơ sở lịch sử. Đó là truyền thuyết, không phải sử liệu.
-    est_duration_s: 3.8
-    visual: Cuộn sách sử cổ có dấu hỏi lớn; cây thông mờ dần khi chữ 'ít cơ sở lịch sử' hiện lên
+    text: Martin Luther phát minh ra cây thông Noel? Hoá ra đó chỉ là truyền thuyết.
+    visual: 'Khung 0: rừng đêm tuyết, cây thông thắp nến; con dấu đỏ ''CHUYỆN BỊA'' đóng chéo lên cây; Khỉ thắc mắc'
+    on_screen_text: Luther phát minh?
     source_ids:
     - SRC3
     - SRC4
-  - id: S05-03
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 3.3
+  - id: S01-02
+    kind: voice
+    text: Có thành phố còn phải cấm dân chặt thông, vì nhà nào cũng muốn dựng cây.
+    visual: Rừng thông, biển cấm chặt cây bật lên, gốc cây bị chặt
+    on_screen_text: cấm chặt thông!
+    source_ids:
+    - SRC1
+    est_duration_s: 3.5
+  - id: S01-03
+    kind: voice
+    text: Vậy cây thông thành cây Giáng Sinh từ đâu? Dấu vết đầu tiên nằm trên một sân khấu kịch.
+    visual: Sân khấu kịch cổ, màn cam mở ra, cây thông ở giữa
+    on_screen_text: trên sân khấu?
+    source_ids:
+    - SRC3
+    - SRC6
+    est_duration_s: 4.2
+- id: S02
+  title: Vở kịch và sự sống
+  purpose: 'Cây thông gắn táo trong kịch trung đại; vì sao chọn thông: xanh giữa mùa đông'
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Nhiều sử gia cho rằng phong tục bắt đầu từ các vở kịch thời trung đại, với một cây thông treo táo.
+    visual: Cây thông trên sân khấu được gắn những quả táo vàng
+    on_screen_text: cây thông treo táo
+    source_ids:
+    - SRC3
+    - SRC6
+    est_duration_s: 4.9
+  - id: S02-02
+    kind: voice
+    text: Vì sao là thông? Giữa mùa đông, cây khác trơ cành, riêng thông vẫn xanh, biểu tượng của sự sống.
+    visual: 'Rừng mùa đông: cây trơ cành cạnh cây thông xanh, tuyết rơi'
+    on_screen_text: xanh giữa mùa đông
+    source_ids:
+    - SRC2
+    est_duration_s: 4.4
+- id: S03
+  title: Ghi chép cổ
+  purpose: Từ hội nghề đến hai mốc 1539 và 1554
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Từ thời Phục Hưng, các hội thợ thủ công ở miền Bắc nước Đức dựng cây xanh trang trí mùa lễ.
+    visual: Quảng trường nhà khung gỗ, cây thông giữa quảng trường
+    on_screen_text: hội thợ thủ công
+    source_ids:
+    - SRC2
+    est_duration_s: 4.6
+  - id: S03-02
+    kind: voice
+    text: Năm 1539, một ghi chép cho biết Nhà thờ Strasbourg đã dựng cây thông.
+    visual: Mặt tiền nhà thờ Strasbourg, cây thông trước cửa; Khỉ ngạc nhiên
+    on_screen_text: Strasbourg, 1539
+    source_ids:
+    - SRC1
+    sfx:
+    - click
+    est_duration_s: 3.1
+  - id: S03-03
+    kind: voice
+    text: Mười lăm năm sau, thành phố Freiburg phải cấm chặt thông làm lễ, vì phong tục lan quá rộng.
+    visual: Rừng Freiburg, biển cấm chặt thông
+    on_screen_text: Freiburg, 1554
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+- id: S04
+  title: Truyền thuyết Luther
+  purpose: 'Móc lại giữa video: kể truyền thuyết rồi nói rõ nó ít cơ sở'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: Còn chuyện Luther? Người ta kể ông thắp nến lên cây thông sau một buổi tối đi dạo trong rừng.
+    visual: Rừng đêm, cây thông có nến sáng; không vẽ người
+    on_screen_text: truyền thuyết
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.4
+  - id: S04-02
+    kind: voice
+    text: Nhưng chuyện này có rất ít cơ sở lịch sử.
+    visual: Sách sử mở, dấu hỏi lớn
+    on_screen_text: ít cơ sở lịch sử
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 2.2
+  - id: S04-03
     kind: silent
-    est_duration_s: 0.8
-    visual: 'Dấu tích: cuộn sách sử, dấu hỏi. Chữ: ít cơ sở lịch sử'
+    visual: Giữ hình, để người xem kịp đọc chữ
+    est_duration_s: 0.6
+- id: S05
+  title: Ra thế giới
+  purpose: Năm 1848 một tờ báo ở Luân Đôn đăng hình cây thông của hoàng gia, phong tục lan rộng
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy ai đưa cây thông đi khắp thế giới? Năm 1848, một tờ báo ở Luân Đôn đăng hình gia đình Nữ hoàng Victoria quanh cây thông ở lâu đài Windsor.
+    visual: Lâu đài Windsor, cửa sổ sáng có cây thông; rồi trang báo cũ in hình cây thông
+    on_screen_text: Windsor, 1848
+    source_ids:
+    - SRC5
+    - SRC8
+    sfx:
+    - pop
+    est_duration_s: 6.8
+  - id: S05-02
+    kind: voice
+    text: Người Anh, rồi người Mỹ và Canada, đua nhau làm theo.
+    visual: Bản đồ Anh, Mỹ, Canada, mũi tên nét đứt từ Anh sang Bắc Mỹ
+    on_screen_text: Anh, Mỹ, Canada
+    source_ids:
+    - SRC5
+    - SRC7
+    est_duration_s: 2.5
 - id: S06
-  title: Nữ hoàng Victoria
-  purpose: Mốc 1848 đưa cây thông vào nhà người Anh, Mỹ, Canada
+  title: Chốt
+  purpose: Không ai phát minh cây thông; nó là kết quả của nhiều thế kỷ phong tục
   segments:
   - id: S06-01
     kind: voice
-    text: Năm 1848, Nữ hoàng Victoria và chồng dựng cây thông ở Lâu đài Windsor. Từ đó cây thông lan khắp nước Anh, Mỹ và Canada.
-    est_duration_s: 5.5
-    visual: 'Lâu đài Windsor, cây thông trong phòng khách hoàng gia; bản đồ Anh, Mỹ, Canada sáng dần. Chữ: Windsor, 1848'
+    text: Vậy cây thông không do ai phát minh. Nó thành cây Giáng Sinh nhờ nhiều thế kỷ phong tục.
+    visual: Khỉ đứng cạnh cây thông lấp lánh
+    on_screen_text: nhiều thế kỷ phong tục
     source_ids:
-    - SRC5
+    - SRC3
+    est_duration_s: 4.2
   - id: S06-02
-    kind: voice
-    text: Hình ảnh ấy được đăng trên báo London Illustrated News, và người dân Anh nhanh chóng làm theo.
-    visual: Trang báo cũ in hình cây thông; người dân trong phòng khách bắt chước đặt cây
-    source_ids:
-    - SRC7
-    est_duration_s: 4.0
-- id: S07
-  title: Chốt
-  purpose: Cây thông thành biểu tượng nhờ nhiều thế kỷ phong tục
-  segments:
-  - id: S07-01
-    kind: voice
-    text: Vậy cây thông thành cây Giáng Sinh nhờ nhiều thế kỷ phong tục, không phải nhờ một người phát minh.
-    est_duration_s: 4.4
-    visual: Khỉ đứng cạnh cây thông lấp lánh; các vòng năm hiện dần quanh thân cây
-  - id: S07-02
     kind: silent
-    est_duration_s: 0.8
-    visual: 'Khỉ đứng cạnh cây thông lấp lánh. Chữ: nhiều thế kỷ phong tục'
-  - id: S07-03
+    visual: Giữ hình, để người xem kịp đọc chữ
+    est_duration_s: 0.6
+  - id: S06-03
     kind: voice
     text: Theo dõi Khỉ Khám Phá để cùng khám phá thêm nhé, chúc bạn một Giáng Sinh ấm áp!
+    visual: 'Màn kết: logo, Khỉ, nút theo dõi'
+    on_screen_text: Cảm ơn bạn đã xem!
+    source_ids: []
+    sfx:
+    - pop
     est_duration_s: 4.0
-    visual: 'Màn kết: logo, Khỉ, nút đăng ký. Chữ: Cảm ơn bạn đã xem!'

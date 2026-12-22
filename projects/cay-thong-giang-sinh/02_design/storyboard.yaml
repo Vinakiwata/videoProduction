@@ -60,64 +60,24 @@ assets:
   - '#5E270E'
   - '#FD8305'
   expression: tham-hoi
-- id: A-RUNG-DONG
+- id: A-DEM-TUYET
   kind: scene
-  description: 'Rừng mùa đông: bên trái cây rụng lá trơ cành, bên phải cây thông xanh; nền đồi xa, tuyết nhẹ trên mặt đất'
+  description: 'Rừng đêm tuyết nhẹ: nền xanh đêm, một cây thông có vài ngọn nến vàng sáng; không có người'
   colors:
-  - '#B4B4BC'
+  - '#0A2A66'
+  - '#145A9E'
   - '#2F7A3A'
-  - '#5AA84C'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#8AA6CF'
-  - '#5E5E66'
-  - '#8C8C94'
-- id: A-BIEU-TUONG
-  kind: diagram
-  description: 'Vòng tròn xanh dương chứa cây thông xanh; xung quanh ba biểu tượng nhỏ: mặt trời, vòng tròn đời sống, lá xanh'
-  colors:
-  - '#669F2D'
-  - '#FFC907'
-  - '#FFFFFF'
-  - '#0078E0'
-- id: A-KICH-SAN
-  kind: diagram
-  description: 'Sân khấu kịch cổ: màn cam hai bên, sàn nâu, cây thông xanh có táo vàng gắn trên cành ở giữa sân khấu'
-  colors:
-  - '#5E270E'
-  - '#FD8305'
-  - '#669F2D'
-  - '#FFC907'
-- id: A-HOI-NGHE
-  kind: scene
-  description: 'Quảng trường thị trấn miền Bắc nước Đức: nhà gỗ hai tầng, giữa quảng trường một cây thông xanh dựng lên, người đi lại'
-  colors:
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#5AA84C'
   - '#3E9B4F'
   - '#B4B4BC'
-  - '#8AA6CF'
-  - '#4A98D6'
-- id: A-BAN-DO
-  kind: diagram
-  description: 'Bản đồ đơn giản ba khu vực bo tròn: Anh, Mỹ, Canada; mỗi khu một màu nhấn'
-  colors:
-  - '#0078E0'
-  - '#FFC907'
-  - '#FFFFFF'
-  - '#5E270E'
-- id: A-STRASBOURG
-  kind: scene
-  description: Mặt tiền nhà thờ Strasbourg kiểu Gothic, tháp nhọn; trước cửa có cây thông xanh; trời trong
-  colors:
-  - '#B4B4BC'
-  - '#8C8C94'
-  - '#8A5A2B'
-  - '#2F7A3A'
-  - '#4A98D6'
-  - '#8AA6CF'
   - '#F2D49B'
+  - '#E3BC78'
+  - '#5E5E66'
+- id: A-DAU-BIA
+  kind: diagram
+  description: Con dấu chữ nhật bo góc, viền kép cam, nghiêng 12 độ, chữ lớn 'CHUYỆN BỊA' màu cam trên nền trắng mờ, mép mực loang nhẹ
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
 - id: A-FREIBURG
   kind: scene
   description: Rừng thông xanh dày, đường mòn ở giữa; nền núi xa
@@ -136,18 +96,56 @@ assets:
   - '#FFFFFF'
   - '#FD8305'
   - '#669F2D'
-- id: A-DEM-TUYET
-  kind: scene
-  description: 'Rừng đêm tuyết nhẹ: nền xanh đêm, một cây thông có vài ngọn nến vàng sáng; không có người'
+- id: A-KICH-SAN
+  kind: diagram
+  description: 'Sân khấu kịch cổ: màn cam hai bên, sàn nâu, cây thông xanh có táo vàng gắn trên cành ở giữa sân khấu'
   colors:
-  - '#0A2A66'
-  - '#145A9E'
+  - '#5E270E'
+  - '#FD8305'
+  - '#669F2D'
+  - '#FFC907'
+- id: A-RUNG-DONG
+  kind: scene
+  description: 'Rừng mùa đông: bên trái cây rụng lá trơ cành, bên phải cây thông xanh; nền đồi xa, tuyết nhẹ trên mặt đất'
+  colors:
+  - '#B4B4BC'
   - '#2F7A3A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#8AA6CF'
+  - '#5E5E66'
+  - '#8C8C94'
+- id: A-HOI-NGHE
+  kind: scene
+  description: 'Quảng trường thị trấn miền Bắc nước Đức: nhà gỗ hai tầng, giữa quảng trường một cây thông xanh dựng lên, người đi lại'
+  colors:
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#5AA84C'
   - '#3E9B4F'
   - '#B4B4BC'
+  - '#8AA6CF'
+  - '#4A98D6'
+- id: A-STRASBOURG
+  kind: scene
+  description: Mặt tiền nhà thờ Strasbourg kiểu Gothic, tháp nhọn; trước cửa có cây thông xanh; trời trong
+  colors:
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#8A5A2B'
+  - '#2F7A3A'
+  - '#4A98D6'
+  - '#8AA6CF'
   - '#F2D49B'
-  - '#E3BC78'
-  - '#5E5E66'
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên, mắt mở to, tay đưa lên má
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
 - id: A-SU-SACH
   kind: diagram
   description: Cuộn sách cổ mở, dấu hỏi lớn màu vàng nằm trên trang
@@ -156,6 +154,14 @@ assets:
   - '#FFC907'
   - '#FFFFFF'
   - '#FD8305'
+- id: A-BAO
+  kind: diagram
+  description: 'Trang báo cũ: giấy trắng, tiêu đề đậm, hình khắc cây thông ở giữa trang'
+  colors:
+  - '#FFFFFF'
+  - '#5E270E'
+  - '#669F2D'
+  - '#FFC907'
 - id: A-WINDSOR
   kind: scene
   description: 'Lâu đài Windsor: tường đá xám, tháp, cờ đỏ trên mái, trời trong, cây xanh dưới chân lâu đài'
@@ -167,14 +173,14 @@ assets:
   - '#4A98D6'
   - '#5E5E66'
   - '#5AA84C'
-- id: A-BAO
+- id: A-BAN-DO
   kind: diagram
-  description: 'Trang báo cũ: giấy trắng, tiêu đề đậm, hình khắc cây thông ở giữa trang'
+  description: 'Bản đồ đơn giản ba khu vực bo tròn: Anh, Mỹ, Canada; mỗi khu một màu nhấn'
   colors:
+  - '#0078E0'
+  - '#FFC907'
   - '#FFFFFF'
   - '#5E270E'
-  - '#669F2D'
-  - '#FFC907'
 - id: A-KHI-NGAU
   kind: mascot
   description: Khỉ tự tin, khoanh tay, mỉm cười
@@ -198,36 +204,35 @@ assets:
   colors:
   - '#5E270E'
   - '#FFC907'
-- id: A-KHI-NGAC-NHIEN
-  kind: mascot
-  description: Khỉ ngạc nhiên, mắt mở to, tay đưa lên má
-  colors:
-  - '#FFC907'
-  - '#5E270E'
-  - '#FD8305'
-  expression: ngac-nhien
 shots:
 - id: S01-01-a
   segment: S01-01
   span:
   - 0
   - 1
-  purpose: 'Câu hỏi mở đầu: cây thông trong nhà, người xem thấy ngay thứ lạ cần giải thích'
+  purpose: 'Phá điều nhiều người tin: Luther phát minh cây thông là chuyện bịa'
   background: '#0B3D91'
   focal: e1
   camera:
     move: static
   transition_in: cut
   elements:
-  - id: e1
-    asset: A-CAY-DEN
+  - id: e0
+    asset: A-DEM-TUYET
     box:
-      x: 24
-      y: 30
-      w: 52
-      h: 40
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-DAU-BIA
+    box:
+      x: 14
+      y: 36
+      w: 58
+      h: 20
   - id: e2
-    text: vì sao cây thông?
+    text: Luther phát minh?
     style: label
     font_px: 80
     color: '#FFC907'
@@ -248,28 +253,40 @@ shots:
   - name: whoosh nhẹ
     target: e1
     event: enter
-  notes: 'Khung 0 là ảnh bìa: cây thông, câu hỏi lớn và Khỉ thắc mắc hiện sẵn từ khung 0 (không hiệu ứng vào) để ảnh bìa và giây đầu không trống. Tiếng whoosh nhẹ ở khung 0.'
-- id: S02-01-a
-  segment: S02-01
+  notes: 'Khung 0 là ảnh bìa: cây thắp nến trong rừng đêm, con dấu CHUYỆN BỊA đóng chéo, câu hỏi lớn, Khỉ thắc mắc; mọi thứ hiện sẵn từ khung 0.'
+- id: S01-02-a
+  segment: S01-02
   span:
   - 0
   - 1
-  purpose: 'Mùa đông: cây rụng lá và thông vẫn xanh'
+  purpose: 'Điều lạ thứ hai: thành phố phải cấm chặt thông'
   background: '#0B3D91'
-  focal: e0
+  focal: e3
   camera:
     move: static
   transition_in: cut
   elements:
   - id: e0
-    asset: A-RUNG-DONG
+    asset: A-FREIBURG
     box:
       x: 0
       y: 0
       w: 100
       h: 100
+  - id: e3
+    asset: A-BIEN-CAM
+    box:
+      x: 58
+      y: 52
+      w: 24
+      h: 18
+    enter:
+      anim: pop
+      at: 0.15
+      dur_s: 0.4
+      ease: back_out
   - id: e2
-    text: xanh quanh năm
+    text: cấm chặt thông!
     style: label
     font_px: 72
     color: '#FFC907'
@@ -283,59 +300,12 @@ shots:
       at: 0
       dur_s: 0.4
       ease: ease_out
-- id: S02-02-a
-  segment: S02-02
+- id: S01-03-a
+  segment: S01-03
   span:
   - 0
   - 1
-  purpose: Thông xanh là biểu tượng của sự sống, theo các nền văn hoá cổ
-  background: '#0B3D91'
-  focal: e1
-  camera:
-    move: static
-  transition_in: cut
-  elements:
-  - id: e1
-    asset: A-BIEU-TUONG
-    box:
-      x: 22
-      y: 28
-      w: 56
-      h: 36
-    enter: *id001
-  - id: e2
-    text: biểu tượng sự sống
-    style: label
-    font_px: 64
-    color: '#FFFFFF'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 7
-    enter: *id001
-  - id: e3
-    text: Ai Cập, Trung Quốc, Do Thái
-    style: label
-    font_px: 48
-    color: '#FFFFFF'
-    box:
-      x: 7
-      y: 68
-      w: 76
-      h: 6
-    enter:
-      anim: fade
-      at: 0.2
-      dur_s: 0.4
-      ease: ease_out
-  notes: 'Ba nền văn hoá hiện vào giây 2,5 khi lời nói tới họ: khung có thay đổi giữa chừng.'
-- id: S03-01-a
-  segment: S03-01
-  span:
-  - 0
-  - 1
-  purpose: Cây thông vào tập tục qua vở kịch thời trung đại, có táo
+  purpose: 'Câu hỏi và lời hứa: dấu vết đầu tiên trên sân khấu kịch'
   background: '#0B3D91'
   focal: e1
   camera:
@@ -351,9 +321,9 @@ shots:
       h: 36
     enter: *id001
   - id: e2
-    text: vở kịch thời trung đại
+    text: trên sân khấu?
     style: label
-    font_px: 56
+    font_px: 72
     color: '#FFC907'
     box:
       x: 7
@@ -361,11 +331,41 @@ shots:
       w: 76
       h: 8
     enter: *id001
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Cây thông treo táo trong vở kịch thời trung đại
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-KICH-SAN
+    box:
+      x: 22
+      y: 28
+      w: 56
+      h: 36
+  - id: e2
+    text: cây thông treo táo
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7
+    enter: *id001
   - id: e3
-    text: cây thông gắn táo
+    text: thời trung đại
     style: label
     font_px: 56
-    color: '#FFFFFF'
+    color: '#FFC907'
     box:
       x: 7
       y: 68
@@ -373,16 +373,16 @@ shots:
       h: 7
     enter:
       anim: fade
-      at: 0.45
+      at: 0.4
       dur_s: 0.4
       ease: ease_out
-  notes: 'Chữ thứ hai vào giây 2,6 khi lời nói tới cây gắn táo: khung không đứng yên quá 5 giây.'
-- id: S03-02-a
-  segment: S03-02
+  notes: Cùng sân khấu với khung trước (match cut), nhãn thứ hai vào khi lời nói 'thời trung đại'.
+- id: S02-02-a
+  segment: S02-02
   span:
   - 0
-  - 0.5
-  purpose: Hội nghề ở miền Bắc nước Đức dựng cây xanh trong mùa lễ
+  - 1
+  purpose: 'Vì sao là thông: xanh giữa mùa đông'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -390,14 +390,14 @@ shots:
   transition_in: cut
   elements:
   - id: e0
-    asset: A-HOI-NGHE
+    asset: A-RUNG-DONG
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: các hội nghề
+    text: xanh giữa mùa đông
     style: label
     font_px: 64
     color: '#FFC907'
@@ -407,12 +407,12 @@ shots:
       w: 76
       h: 8
     enter: *id001
-- id: S03-02-b
-  segment: S03-02
+- id: S03-01-a
+  segment: S03-01
   span:
-  - 0.5
+  - 0
   - 1
-  purpose: Vùng Livonia nay thuộc Estonia và Latvia
+  purpose: Hội thợ thủ công Bắc Đức dựng cây xanh
   background: '#0B3D91'
   focal: e0
   camera:
@@ -427,22 +427,22 @@ shots:
       w: 100
       h: 100
   - id: e2
-    text: 'Livonia: nay là Estonia, Latvia'
+    text: hội thợ thủ công
     style: label
-    font_px: 52
-    color: '#FFFFFF'
+    font_px: 64
+    color: '#FFC907'
     box:
       x: 7
       y: 12
       w: 76
-      h: 11
+      h: 8
     enter: *id001
-- id: S04-01-a
-  segment: S04-01
+- id: S03-02-a
+  segment: S03-02
   span:
   - 0
   - 1
-  purpose: Ghi chép năm 1539 ở Nhà thờ Strasbourg
+  purpose: Ghi chép năm 1539 ở Strasbourg
   background: '#0B3D91'
   focal: e0
   camera:
@@ -483,15 +483,15 @@ shots:
   - name: click
     target: e2
     event: enter
-  notes: 'Khỉ ngạc nhiên khi đọc năm 1539: phản ứng thứ hai ở điểm nhấn lịch sử.'
-- id: S04-02-a
-  segment: S04-02
+  notes: Khỉ ngạc nhiên ở mốc 1539.
+- id: S03-03-a
+  segment: S03-03
   span:
   - 0
   - 1
-  purpose: Năm 1554, Freiburg cấm chặt thông làm lễ
+  purpose: Năm 1554 Freiburg cấm chặt thông
   background: '#0B3D91'
-  focal: e0
+  focal: e3
   camera:
     move: static
   transition_in: cut
@@ -510,7 +510,7 @@ shots:
       y: 52
       w: 24
       h: 18
-    enter: &id002
+    enter:
       anim: pop
       at: 0.2
       dur_s: 0.4
@@ -526,12 +526,12 @@ shots:
       w: 76
       h: 8
     enter: *id001
-- id: S05-01-a
-  segment: S05-01
+- id: S04-01-a
+  segment: S04-01
   span:
   - 0
   - 1
-  purpose: Truyền thuyết về Martin Luther, không vẽ người
+  purpose: 'Móc lại: truyền thuyết Luther'
   background: '#0B3D91'
   focal: e0
   camera:
@@ -556,12 +556,12 @@ shots:
       w: 76
       h: 8
     enter: *id001
-- id: S05-02-a
-  segment: S05-02
+- id: S04-02-a
+  segment: S04-02
   span:
   - 0
   - 1
-  purpose: Câu chuyện ít cơ sở lịch sử
+  purpose: Chuyện Luther ít cơ sở lịch sử
   background: '#0B3D91'
   focal: e1
   camera:
@@ -587,14 +587,14 @@ shots:
       w: 76
       h: 7
     enter: *id001
-- id: S05-03-a
-  segment: S05-03
+- id: S04-03-a
+  segment: S04-03
   span:
   - 0
   - 1
-  purpose: Khoảng lặng sau truyền thuyết
+  purpose: Con dấu đóng lên sách sử
   background: '#0B3D91'
-  focal: e1
+  focal: e3
   camera:
     move: static
   transition_in: cut
@@ -606,12 +606,69 @@ shots:
       y: 30
       w: 52
       h: 40
-- id: S06-01-a
-  segment: S06-01
+  - id: e3
+    asset: A-DAU-BIA
+    box:
+      x: 14
+      y: 52
+      w: 58
+      h: 20
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: ít cơ sở lịch sử
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+- id: S05-01-a
+  segment: S05-01
   span:
   - 0
-  - 0.6
-  purpose: Nữ hoàng Victoria và cây thông ở Windsor, năm 1848
+  - 0.55
+  purpose: Tờ báo ở Luân Đôn năm 1848
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e1
+    asset: A-BAO
+    box:
+      x: 24
+      y: 28
+      w: 52
+      h: 42
+    enter: *id001
+  - id: e2
+    text: báo Luân Đôn, 1848
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-b
+  segment: S05-01
+  span:
+  - 0.55
+  - 1
+  purpose: Cây thông của hoàng gia ở Windsor
   background: '#0B3D91'
   focal: e0
   camera:
@@ -626,7 +683,7 @@ shots:
       w: 100
       h: 100
   - id: e2
-    text: Windsor, 1848
+    text: lâu đài Windsor
     style: label
     font_px: 72
     color: '#FFC907'
@@ -636,12 +693,12 @@ shots:
       w: 76
       h: 8
     enter: *id001
-- id: S06-01-b
-  segment: S06-01
+- id: S05-02-a
+  segment: S05-02
   span:
-  - 0.6
+  - 0
   - 1
-  purpose: Cây thông lan sang Anh, Mỹ, Canada
+  purpose: Phong tục lan sang Anh, Mỹ, Canada
   background: '#0B3D91'
   focal: e1
   camera:
@@ -667,47 +724,12 @@ shots:
       w: 76
       h: 8
     enter: *id001
-- id: S06-02-a
-  segment: S06-02
+- id: S06-01-a
+  segment: S06-01
   span:
   - 0
   - 1
-  purpose: Hình ảnh cây thông được đăng báo, người đọc bắt chước
-  background: '#0B3D91'
-  focal: e1
-  camera:
-    move: static
-  transition_in: cut
-  elements:
-  - id: e1
-    asset: A-BAO
-    box:
-      x: 24
-      y: 28
-      w: 52
-      h: 42
-    enter: *id001
-  - id: e2
-    text: London Illustrated News
-    style: label
-    font_px: 48
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 6
-    enter: *id001
-  sfx:
-  - name: pop
-    target: e1
-    event: enter
-- id: S07-01-a
-  segment: S07-01
-  span:
-  - 0
-  - 1
-  purpose: Cây thông thành biểu tượng nhờ nhiều thế kỷ phong tục
+  purpose: 'Không ai phát minh: nhiều thế kỷ phong tục'
   background: '#0B3D91'
   focal: e1
   camera:
@@ -729,7 +751,11 @@ shots:
       y: 62
       w: 20
       h: 12
-    enter: *id002
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
   - id: e2
     text: nhiều thế kỷ phong tục
     style: label
@@ -741,8 +767,8 @@ shots:
       w: 76
       h: 8
     enter: *id001
-- id: S07-02-a
-  segment: S07-02
+- id: S06-02-a
+  segment: S06-02
   span:
   - 0
   - 1
@@ -767,12 +793,22 @@ shots:
       y: 62
       w: 20
       h: 12
-- id: S07-03-a
-  segment: S07-03
+  - id: e2
+    text: nhiều thế kỷ phong tục
+    style: label
+    font_px: 56
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+- id: S06-03-a
+  segment: S06-03
   span:
   - 0
   - 1
-  purpose: 'Màn kết: logo, lời mời theo dõi kênh, nút theo dõi'
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
   background: '#0B3D91'
   focal: e1
   camera:
@@ -786,7 +822,11 @@ shots:
       y: 20
       w: 50
       h: 28
-    enter: *id002
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
   - id: e2
     text: Cảm ơn bạn đã xem!
     style: label
@@ -805,7 +845,11 @@ shots:
       y: 64
       w: 40
       h: 8
-    enter: *id002
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
   sfx:
   - name: pop
     target: e3

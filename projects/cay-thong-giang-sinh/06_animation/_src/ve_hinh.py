@@ -191,6 +191,17 @@ _cand = "".join(f'<rect x="{x - 3}" y="{y - 12}" width="6" height="12" fill="{W}
                 ((254, 230), (230, 290), (282, 300), (208, 360), (300, 370), (190, 430), (320, 430)))
 A["A-BAO"] = svg(_vb, g("paper", _paper, _engr), g("candles", _cand))
 
+# --- Con dấu CHUYỆN BỊA: chữ nhật bo góc, viền kép cam, nghiêng, mép mực loang ---
+_vb = "0 0 650 400"
+_ink = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{O}" fill-opacity="0.55"/>' for x, y, r in ((92, 120, 5), (560, 300, 6), (540, 96, 4), (120, 290, 4), (600, 210, 3)))
+A["A-DAU-BIA"] = svg(_vb, g("stamp",
+    '<g transform="rotate(-12 325 200)">',
+    f'<rect x="60" y="100" width="530" height="200" rx="22" fill="{W}" fill-opacity="0.85"/>',
+    f'<rect x="60" y="100" width="530" height="200" rx="22" fill="none" stroke="{O}" stroke-width="14"/>',
+    f'<rect x="80" y="120" width="490" height="160" rx="12" fill="none" stroke="{O}" stroke-width="5"/>',
+    f'<text x="325" y="232" font-family="{FONT}" font-size="88" font-weight="800" text-anchor="middle" fill="{O}" textLength="430" lengthAdjust="spacingAndGlyphs">CHUYỆN BỊA</text>',
+    _ink, '</g>'))
+
 # --- Nút THEO DÕI ---
 A["A-NUT-THEO-DOI"] = svg("0 0 520 185",
     f'<rect x="18" y="28" width="490" height="140" rx="70" fill="{D}" fill-opacity="0.25"/>',
@@ -206,6 +217,7 @@ LAYERS = {
     "A-SU-SACH": ["book", "q"],
     "A-BAO": ["paper", "candles"],
     "A-NUT-THEO-DOI": ["button", "label"],
+    "A-DAU-BIA": ["stamp"],
 }
 _B = canh._B
 _T = canh._T
@@ -219,6 +231,7 @@ MOTION = {
     "A-BIEN-CAM": [_B("sign", 4, 3, 1.4)],
     "A-SU-SACH": [_B("q", 14, 0, 1.2), _B("book", 2, 0, 2.4)],
     "A-BAO": [_B("paper", 4, 2, 2.2), _T("candles", 0.5, 0.8)],
+    "A-DAU-BIA": [_B("stamp", 3, 0, 1.6)],
 }
 
 A.update(canh.S)
