@@ -5,8 +5,8 @@
   "checklist_title": "Kiểm duyệt thiết kế nội dung & storyboard",
   "checklist_version": 7,
   "started_at": "2026-12-22T22:52:38+07:00",
-  "finalized_at": null,
-  "status": "pending",
+  "finalized_at": "2026-12-22T22:52:46+07:00",
+  "status": "finalized",
   "artifacts": {
     "02_design": "dir:2c4db676fdea5aaec60f1b27d70e29f9f7bc8afc0bf2e0b4ca497a0851517e16",
     "01_script/script.yaml": "12d9d53991d0883c7a18fa85d2f76f35b23658212796ead108c61954b0ae784e",
@@ -162,10 +162,10 @@
       "method": "ai",
       "guidance": "Xem ảnh phác thảo từng khung (02_design/frames/*.png, điểm nhìn chính có viền vàng và dấu ★).\nNgười xem phải biết nhìn vào đâu trong 0,5 giây: focal lớn nhất, hoặc tương phản nhất, hoặc chuyển động.\nKhung có hơn 2 thứ cùng tranh sự chú ý là TRƯỢT. Ghi mã khung.\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Đã xem storyboard.png (18 khung): mỗi khung một focal; S01-01 là đoạn vạch pin cam 80–100% đang hiện ra chậm; S05-01 là vạch pin đầy; khung cảnh toàn khung lấy cảnh làm focal.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C03",
@@ -175,10 +175,10 @@
       "method": "ai",
       "guidance": "Đặt lời đọc của từng đoạn (ghi dưới mỗi ô trong storyboard.png) cạnh hình. Hình phải đúng về khoa học/sự thật\n(tỉ lệ, hướng, thứ tự nhân quả), và xuất hiện đúng lúc lời nói tới nó (enter.at). Hình nói khác lời là TRƯỢT.\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Hình khớp lời: S01-01 vạch dừng ở 80% đúng 'cố tình sạc chậm lại khi tới tám mươi phần trăm'; S01-02 thỏ và ốc đúng 'nhanh… lê thê'; S02-01 hạt lithium chạy vào lớp than chì; S02-03 xe buýt chật; S03-01 tách ở 'Chặng một'; S03-02 ly nước rót chậm đúng phép so sánh; S04-02 tách ở 'gần sáng mới sạc nốt' (đêm → rạng sáng); S05-03 teaser ảnh đêm gộp nhiều tấm.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C04",
@@ -188,10 +188,10 @@
       "method": "ai",
       "guidance": "Mỗi SFX gắn với một hành động trên hình và một ý trong lời. Không dùng SFX trang trí vô nghĩa, không SFX đè lên từ khoá đang được nói.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "4 SFX có lý do: whoosh khung 0 (không im lặng mở đầu); click khi nhãn '2 chặng sạc' hiện; pop khi nhãn tập sau hiện; pop khi nút THEO DÕI hiện.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C05",
@@ -201,10 +201,10 @@
       "method": "ai",
       "guidance": "Màu đã đo tự động. Ở đây xét mô tả asset và bố cục có theo đúng style trong brief không (ví dụ flat, nét tròn, ≤ 4 màu mỗi khung).",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Theo style của kênh: cảnh có khối dùng scene_palette (≤ 16 màu), vạch pin dùng màu nhận diện (trắng, xanh lá, vàng, cam), chữ trên tấm nền xanh đậm.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C06",
@@ -214,10 +214,10 @@
       "method": "ai",
       "guidance": "Chữ chỉ là từ khoá hoặc nhãn. Chữ chép lại cả câu lời đọc là TRƯỢT, vì người xem phải vừa đọc vừa nghe cùng một thứ.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Chữ là nhãn ngắn ≤ 5 từ: 'chậm lại ở 80%?', '20% cuối lê thê', 'gần đầy = chật', 'chặng 2: rót chậm', 'giữ 80% qua đêm'; không chép câu lời.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C07",
@@ -227,10 +227,10 @@
       "method": "ai",
       "guidance": "Đọc mô tả từng asset. Không yêu cầu 3D, ảnh chụp, video quay thật. Hiệu ứng phức tạp (morph, draw) phải có mô tả đủ để dựng.\nGhi asset nào khó hoặc mơ hồ.\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Asset vẽ được bằng SVG: điện thoại không logo, mặt cắt pin, các lớp than chì như kệ, xe buýt chở hạt cam, biểu đồ hai đường, ly nước, phòng ngủ đêm/sáng, thỏ và ốc.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C08",
@@ -240,10 +240,10 @@
       "method": "ai",
       "guidance": "Mọi nhân vật, biểu tượng là thiết kế gốc. Nút đăng ký, chuông… phải tự thiết kế, không dùng logo YouTube.",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Không logo hay giao diện điện thoại thật; không nhân vật bản quyền; hạt lithium và Khỉ là thiết kế của kênh.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C09",
@@ -253,10 +253,10 @@
       "method": "ai",
       "guidance": "Dựa vào thời lượng ghi dưới mỗi ô và các mốc enter/loop/camera. Một khung dài hơn 5 giây thì phải có\nchuyển động mới, phần tử mới hoặc camera di chuyển bên trong. Ghi khung \"chết\".\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Khung dài nhất S02-01 4,6 s, S03-02 4,4 s, S01-02 4,2 s là cảnh có chuyển động riêng (hạt chạy, dòng điện chạy dọc đường cong, ốc bò) sẽ khai ở 06; S01-01 có vạch hiện dần 2,6 s; không khung > 5 s.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-C10",
@@ -266,10 +266,10 @@
       "method": "ai",
       "guidance": "Xem các khung liền nhau. Một đối tượng xuyên suốt (ví dụ dòng sông) không đổi asset hay nhảy vị trí vô lý.\nDòng chảy thời gian và nhân quả đi một hướng (ví dụ trái → phải). Cắt (cut) giữa hai khung giống hệt nhau mà không có lý do là TRƯỢT.\n",
       "allow_na": false,
-      "result": null,
-      "evidence": null,
+      "result": "pass",
+      "evidence": "Liên tục: A-SAC-PIN dùng ở móc và chốt (vạch 80% → vạch đầy) để khép vòng; A-PIN-MO giữ qua S01-03 và S02-01; ba biểu đồ cùng trục, chỉ đổi vùng tô sáng; phòng ngủ đêm → sáng giữ cùng bố cục.",
       "fix": null,
-      "reviewer": null
+      "reviewer": "Claude"
     },
     {
       "id": "DSN-A11",
@@ -300,6 +300,6 @@
       "check": "storyboard_ai_label"
     }
   ],
-  "decision": null,
-  "score": null
+  "decision": "DAT",
+  "score": 100
 }
