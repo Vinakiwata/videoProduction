@@ -295,10 +295,10 @@ def c_dot_song(p="ds"):
     for side in (-1, 1):
         cx = 243 + side * 140
         wings += f'<circle cx="{cx}" cy="500" r="80" fill="{GR1}" fill-opacity="0.85"/><circle cx="{cx}" cy="500" r="60" fill="{NAVY}"/>'
-    art = "".join(f'<circle cx="{243 + side * 140}" cy="500" r="9" fill="{RED}"/><circle cx="{243 + side * 140 - 3}" cy="497" r="3" fill="{W}" fill-opacity="0.6"/>' for side in (-1, 1))
+    art = "".join(f'<circle cx="{243 + side * 140}" cy="500" r="16" fill="{RED}"/><circle cx="{243 + side * 140 - 5}" cy="495" r="5" fill="{W}" fill-opacity="0.6"/>' for side in (-1, 1))
     cord = f'<circle cx="243" cy="500" r="26" fill="{SAND2}" fill-opacity="0.5"/>'
     gap = "".join(f'<path d="M{243 + side * 140 - 50} 610 L{243 + side * 140 + 50} 610" stroke="{SAND}" stroke-width="4"/><path d="M{243 + side * 140 - 50} 600 L{243 + side * 140 - 50} 620 M{243 + side * 140 + 50} 600 L{243 + side * 140 + 50} 620" stroke="{SAND}" stroke-width="4"/>' for side in (-1, 1))
-    return svg(defs(p), toi(p), wings, bone, cord, gap, g("art", art))
+    return svg(defs(p), toi(p), wings, bone, cord, g("gap", gap), g("art", art))
 
 
 # ---------- 11. Đầu cú nhìn nghiêng, túi chứa máu dưới hàm ----------
@@ -375,7 +375,7 @@ MOTION = {
     "A-VO-MOI": [{"layer": "lines", "recipe": "dashflow", "speed": 60}, _B("mouse", 3, 6, 0.9), _T("stars", 0.3, 1.6)],
     "A-HAI-COT": [_P("col", 0.4, 1.0)],
     "A-XQUANG": [_P("marks", 0.35, 0.8), _T("vessels", 0.6, 1.4)],
-    "A-DOT-SONG": [_B("art", 10, 40, 1.1)],
+    "A-DOT-SONG": [_B("art", 18, 34, 0.9), _P("gap", 0.15, 0.8)],
     "A-TUI-MAU": [_B("pouch", 6, 0, 0.8), _P("ring", 0.2, 0.8)],
     "A-MACH-NOI": [_A("blood", 46, 0.55, 10, W), _B("clamp", 0, 4, 0.6)],
     "A-CANH-BAO": [_P("tri", 0.3, 0.7)],

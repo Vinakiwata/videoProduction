@@ -1,0 +1,36 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0) thu về 108×192: chữ ''mắt hình ống?'' đọc được,
+    mặt cú và ô X quang hai ống mắt nhận ra; nhãn loạt nhỏ nhưng còn đọc được. Ảnh
+    đúng nội dung (ống mắt nói ở 0–6 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Mắt cú không phải hình cầu mà là hai cái ống'' 44 ký tự, có
+    từ khoá ''mắt cú'', khớp câu móc và ảnh bìa, video trả lời ở 0–9 s và 15–25 s.
+    TikTok móc bằng câu hỏi 270 độ không rách mạch (trả lời ở 33–57 s); Reels móc
+    bằng ''người quay đầu như cú sẽ rách mạch máu'' (có ở 9,9 s). 5 hashtag mỗi nền
+    tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc rồi các ý đúng thứ tự video (vòng xương, mắt 5%,
+    gom sáng, nhìn hai mắt; 7 và 14 đốt; Johns Hopkins 2013 với bốn mẹo), lời nhắc
+    an toàn, tập sau khỉ đít đỏ, mời theo dõi giống video. Tool nối 7 nguồn (PKG-A06
+    đạt) và ghi công font, tiếng động, hình tự tạo.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng (nhắc bỏ qua dòng ''tắt nhãn AI''
+    trong UPLOAD.md).'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu sản phẩm hay thương hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''
