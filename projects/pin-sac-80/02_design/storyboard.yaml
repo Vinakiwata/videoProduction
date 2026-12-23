@@ -710,7 +710,7 @@ shots:
   segment: S04-02
   span:
   - 0
-  - 0.55
+  - 0.78
   purpose: Máy học giờ rút sạc, giữ 80% qua đêm
   background: '#0B3D91'
   focal: e0
@@ -751,7 +751,7 @@ shots:
 - id: S04-02-b
   segment: S04-02
   span:
-  - 0.55
+  - 0.78
   - 1
   purpose: Gần sáng mới sạc nốt tới 100%
   background: '#0B3D91'
@@ -767,17 +767,7 @@ shots:
       y: 0
       w: 100
       h: 100
-  - id: e2
-    text: gần sáng mới đầy
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 8
-    enter: *id001
+  notes: 'Khung ngắn (≈1,7 s) nên không có chữ: trời rạng cam và vạch pin nhảy lên 100% tự nói ý ''gần sáng mới sạc nốt''.'
 - id: S04-03-a
   segment: S04-03
   span:

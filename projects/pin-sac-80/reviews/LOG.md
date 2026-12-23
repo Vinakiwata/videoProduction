@@ -12,3 +12,10 @@
 | 2026-12-22T22:58:57+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-225856/report.md](animatic/20261222-225856/report.md) |
 | 2026-12-22T23:06:42+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-230641/report.md](design/20261222-230641/report.md) |
 | 2026-12-22T23:06:49+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-230648/report.md](animatic/20261222-230648/report.md) |
+| 2026-12-23T11:46:13+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-114612/report.md](animatic/20261223-114612/report.md) |
+| 2026-12-23T11:46:30+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261223-114615/report.md](voice/20261223-114615/report.md) |
+| 2026-12-23T11:46:56+07:00 | design | ❌ KHÔNG ĐẠT | 96 | DSN-A07 | [design/20261223-114654/report.md](design/20261223-114654/report.md) |
+| 2026-12-23T11:47:31+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261223-114729/report.md](design/20261223-114729/report.md) |
+| 2026-12-23T11:47:38+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-114737/report.md](animatic/20261223-114737/report.md) |
+| 2026-12-23T11:47:41+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261223-114739/report.md](voice/20261223-114739/report.md) |
+| 2026-12-23T11:47:59+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261223-114747/report.md](timeline/20261223-114747/report.md) |
