@@ -1,0 +1,348 @@
+assets:
+- id: A-CHUP-DEM
+  file: assets/A-CHUP-DEM.svg
+  kind: scene
+  description: 'Phố đêm kín khung: nhà hai bên có cửa sổ sáng, đèn đường, mặt đường có xe; bàn tay cầm điện thoại giữa khung, màn hình là ảnh phố sáng rõ; phía sau điện thoại trồi ra chồng nhiều tấm ảnh
+    tối xếp lệch'
+  layers:
+  - stack
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stack
+    recipe: bob
+    amp: 8
+    ax: 6
+    period_s: 1.6
+- id: A-15-TAM
+  file: assets/A-15-TAM.svg
+  kind: scene
+  description: Phố đêm mờ phía sau; lưới 15 tấm ảnh tối nhỏ xếp 3 cột 5 hàng, mỗi tấm nhấp nháy lần lượt như vừa chụp, mũi tên dồn xuống một ảnh sáng ở dưới
+  layers:
+  - c0
+  - c1
+  - c2
+  - arrow
+  - final
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: c0
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.5
+  - layer: c1
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.6
+  - layer: c2
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 0.7
+  - layer: arrow
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.6
+  - layer: final
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.0
+- id: A-TAY-RUN
+  file: assets/A-TAY-RUN.svg
+  kind: scene
+  description: Cận cảnh bàn tay cầm điện thoại trên nền phố đêm, tay rung nhẹ, vệt rung hai bên
+  layers:
+  - marks
+  - hand
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 6
+    ax: 8
+    period_s: 0.25
+  - layer: marks
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+- id: A-CAM-BIEN
+  file: assets/A-CAM-BIEN.svg
+  kind: scene
+  description: 'Mặt cắt camera điện thoại đặt trên bàn gỗ trước cửa sổ phố đêm: tia sáng từ đèn đường đi qua ống kính rơi xuống lưới ô cảm biến, các ô sáng dần'
+  layers:
+  - cells
+  - rays
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: rays
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.8
+    shape: dot
+    r: 9
+    fade: 0.2
+    opacity: 1
+    color: '#F2D49B'
+  - layer: cells
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.2
+- id: A-ANH-NHOE
+  file: assets/A-ANH-NHOE.svg
+  kind: scene
+  description: 'Toàn khung là ảnh phố đêm sáng nhưng nhoè: mọi vật vẽ hai lần lệch nhau, đèn kéo vệt dài; bốn góc khung ngắm'
+  layers:
+  - ghost
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: ghost
+    recipe: bob
+    amp: 3
+    ax: 10
+    period_s: 0.8
+- id: A-ANH-TOI
+  file: assets/A-ANH-TOI.svg
+  kind: scene
+  description: Toàn khung là ảnh phố đêm nét nhưng rất tối, lấm tấm hạt nhiễu màu; bốn góc khung ngắm
+  layers:
+  - noise
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: noise
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.25
+- id: A-NHIEU-TAM
+  file: assets/A-NHIEU-TAM.svg
+  kind: scene
+  description: 'Bàn gỗ trước cửa sổ đêm kín khung: hàng ảnh tối nhưng nét xếp quạt, mỗi tấm lệch nhau chút'
+  layers:
+  - photos
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: photos
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 0.7
+- id: A-XEP-KHOP
+  file: assets/A-XEP-KHOP.svg
+  kind: scene
+  description: 'Cùng bàn gỗ: các tấm trượt về chồng khít; một mảnh có xe chạy ngang bị gạch chéo đỏ; ảnh chồng sáng dần'
+  layers:
+  - slideL
+  - slideR
+  - x
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: slideL
+    recipe: bob
+    amp: 0
+    ax: 30
+    period_s: 1.2
+  - layer: slideR
+    recipe: bob
+    amp: 0
+    ax: 30
+    period_s: 1.2
+  - layer: x
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+- id: A-NHIEU-MO
+  file: assets/A-NHIEU-MO.svg
+  kind: scene
+  description: Toàn khung là ảnh phố đêm đã sáng rõ; lớp hạt nhiễu màu phủ trên nhạt dần đi
+  layers:
+  - noise
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: noise
+    recipe: pulse_opacity
+    lo: 0.05
+    hi: 1.0
+    period_s: 2.0
+- id: A-DO-RUN
+  file: assets/A-DO-RUN.svg
+  kind: scene
+  description: Phố đêm phía sau; bàn tay cầm điện thoại, màn hình hiện đường đo rung lắc gợn sóng chạy liên tục
+  layers:
+  - wave
+  - bars
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 0.6
+    shape: dot
+    r: 9
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: bars
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.4
+- id: A-VUNG-LAU
+  file: assets/A-VUNG-LAU.svg
+  kind: scene
+  description: 'Chia đôi theo chiều dọc, kín khung: trên là bàn tay run cầm máy với thanh thời gian ngắn; dưới là điện thoại đặt trên tảng đá với thanh thời gian dài'
+  layers:
+  - hand
+  - stars
+  - bar2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hand
+    recipe: bob
+    amp: 4
+    ax: 6
+    period_s: 0.25
+  - layer: stars
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.4
+  - layer: bar2
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.2
+- id: A-SAO-TROI
+  file: assets/A-SAO-TROI.svg
+  kind: scene
+  description: 'Đồi đêm kín khung: trời đầy sao, dải ngân hà, cây hai mép; điện thoại đặt trên tảng đá giữa khung, vòng tiến trình quanh máy'
+  layers:
+  - stars
+  - ring
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: stars
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.6
+  - layer: ring
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.4
+- id: A-WIFI
+  file: assets/A-WIFI.svg
+  kind: scene
+  description: 'Teaser: căn phòng có bộ phát Wi-Fi trên kệ, các vòng sóng toả ra xuyên qua bức tường sang phòng bên'
+  layers:
+  - w0
+  - w1
+  - w2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: w0
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.9
+  - layer: w1
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.1
+  - layer: w2
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.3
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — ảnh đêm không phải một tấm?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — máy đo tay run
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — vài giây gộp lại
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
