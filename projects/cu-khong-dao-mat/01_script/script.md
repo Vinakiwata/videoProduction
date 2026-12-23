@@ -58,7 +58,7 @@
 | 00:55.9 | S05-02 | 🎙️ giọng | Còn cổ người thì không có mấy mẹo đó, nên đừng bao giờ vặn cổ thật mạnh nhé. <sub>[SRC1, SRC2]</sub> | Cột cổ người, dấu cảnh báo vàng |  | 4 |
 | 00:59.9 | S05-03 | 🔇 im lặng |  | Giữ hình |  | 0.6 |
 | 01:00.5 | S05-04 | 🎙️ giọng | Tập sau: vì sao khỉ đít đỏ lại có cái mông đỏ rực? | Bóng khỉ quay lưng, dấu hỏi lớn, nhãn tập sau |  | 2.9 |
-| 01:03.4 | S05-05 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, nút theo dõi | pop | 2.5 |
+| 01:03.4 | S05-05 | 🎙️ giọng | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Màn kết: logo, nút theo dõi | pop | 2.5 |
 
 **Tổng thời lượng: 65.9 giây**
 
