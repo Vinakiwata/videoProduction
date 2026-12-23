@@ -83,7 +83,9 @@ def test_build_outputs(pproj):
     assert (d / "subtitles.vi.srt").read_bytes() == (pproj / "10_final" / "subtitles.srt").read_bytes()
     yt = (d / "youtube.txt").read_text(encoding="utf-8")
     assert yt.startswith("TIÊU ĐỀ: Vì sao nước biển mặn mà sông thì ngọt?")
-    assert f"{LABEL} (VieNeu-TTS)." in yt and all(u in yt for u in URLS) and "Be Vietnam Pro" in yt
+    assert f"{LABEL} (VieNeu-TTS)." in yt and "http" not in yt and "Nguồn tham khảo: USGS, NOAA." in yt
+    full = (d / "nguon_tham_khao.txt").read_text(encoding="utf-8")
+    assert all(u in full for u in URLS) and "Be Vietnam Pro" in full
     assert yt.rstrip().endswith("#shorts #khoahoc #biển")
     for k in ("tiktok", "reels"):
         t = (d / f"{k}.txt").read_text(encoding="utf-8")
@@ -119,6 +121,35 @@ def test_short_sources_deduplicated(pproj):
     import yaml as _y
     t = pk.texts(pproj, _y.safe_load((pproj / "11_package" / "metadata.yaml").read_text(encoding="utf-8")))
     assert "Nguồn: NOAA, USGS." in t["tiktok"]
+
+
+def test_youtube_description_short_without_links(pproj):
+    """Góp ý 23/12/2026: mô tả Shorts không chèn link ra ngoài; chỉ nêu tên nguồn. Link đầy đủ ở nguon_tham_khao.txt."""
+    pk.init(pproj)
+    _fill(pproj)
+    m = yaml.safe_load((pproj / "11_package" / "metadata.yaml").read_text(encoding="utf-8"))
+    t = pk.texts(pproj, m)
+    assert "http" not in t["youtube"] and "Nguồn tham khảo: USGS, NOAA." in t["youtube"]
+    assert "Font Be Vietnam Pro" not in t["youtube"]
+    assert all(u in t["nguon_tham_khao"] for u in URLS) and "Font Be Vietnam Pro" in t["nguon_tham_khao"]
+
+
+def test_pinned_comment(pproj):
+    """Câu hỏi để ghim bình luận (tuỳ chọn) nằm cuối youtube.txt, tách khỏi phần mô tả."""
+    pk.init(pproj)
+    _fill(pproj)
+    m = yaml.safe_load((pproj / "11_package" / "metadata.yaml").read_text(encoding="utf-8"))
+    assert "BÌNH LUẬN GHIM" not in pk.texts(pproj, m)["youtube"]
+    m["youtube"]["pinned_comment"] = "Nhà bạn chỗ nào Wi-Fi yếu nhất?"
+    y = pk.texts(pproj, m)["youtube"]
+    assert y.index("BÌNH LUẬN GHIM") > y.index("#shorts") and "Nhà bạn chỗ nào Wi-Fi yếu nhất?" in y
+
+
+def test_init_default_hashtags(pproj):
+    """Bộ hashtag cố định của kênh; người viết thêm 1 hashtag ngách."""
+    m = yaml.safe_load(pk.init(pproj).read_text(encoding="utf-8"))
+    assert m["youtube"]["hashtags"] == ["#shorts", "#khoahoc", "#suthatthuvi"]
+    assert m["tiktok"]["hashtags"] == ["#khoahoc", "#suthatthuvi"] and m["reels"]["hashtags"] == ["#khoahoc", "#suthatthuvi"]
 
 
 SRT_EN = "1\n00:00:00,500 --> 00:00:02,000\nHello.\n"

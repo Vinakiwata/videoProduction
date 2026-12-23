@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -13,7 +14,7 @@ from vp.checks.files import load_yaml
 
 D = "11_package"
 HINT = "chạy `python -m vp package build`"
-FILES = ["metadata.yaml", "video.mp4", "subtitles.vi.srt", "thumbnail.jpg", "youtube.txt", "tiktok.txt", "reels.txt", "UPLOAD.md"]
+FILES = ["metadata.yaml", "video.mp4", "subtitles.vi.srt", "thumbnail.jpg", "youtube.txt", "tiktok.txt", "reels.txt", "nguon_tham_khao.txt", "UPLOAD.md"]
 NAMES = {"youtube": "YouTube", "tiktok": "TikTok", "reels": "Reels"}
 
 
@@ -125,15 +126,22 @@ def thumbnail(project: Path, params: dict) -> CheckResult:
 
 @register("package_sources")
 def sources(project: Path, params: dict) -> CheckResult:
-    f = project / D / "youtube.txt"
-    if not f.is_file():
-        return CheckResult("fail", f"Chưa có 11_package/youtube.txt — {HINT}.")
+    """Mô tả YouTube nêu tên nguồn, không chèn link (góp ý tối ưu 23/12/2026); nguon_tham_khao.txt đủ link."""
+    f, n = project / D / "youtube.txt", project / D / "nguon_tham_khao.txt"
+    if not f.is_file() or not n.is_file():
+        return CheckResult("fail", f"Chưa có 11_package/youtube.txt hoặc nguon_tham_khao.txt — {HINT}.")
     src = (load_yaml(project, "01_script/script.yaml") or {}).get("sources") or []
-    t = f.read_text(encoding="utf-8")
-    miss = [s["id"] for s in src if s.get("url") and s["url"] not in t]
+    t, full = f.read_text(encoding="utf-8"), n.read_text(encoding="utf-8")
+    if re.search(r"https?://|www\.", t):
+        return CheckResult("fail", "youtube.txt còn link ra ngoài; mô tả Shorts chỉ ghi tên nguồn (link để ở nguon_tham_khao.txt).")
+    miss = [s["id"] for s in src if s.get("url") and s["url"] not in full]
     if miss:
-        return CheckResult("fail", "youtube.txt thiếu link nguồn: " + ", ".join(miss) + ".")
-    return CheckResult("pass", f"youtube.txt có đủ {len(src)} nguồn tham khảo của kịch bản (kèm link).")
+        return CheckResult("fail", "nguon_tham_khao.txt thiếu link nguồn: " + ", ".join(miss) + ".")
+    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip() for s in src))
+    lack = [o for o in orgs if o not in t]
+    if lack:
+        return CheckResult("fail", "youtube.txt thiếu tên nguồn: " + ", ".join(lack) + ".")
+    return CheckResult("pass", f"youtube.txt nêu tên {len(orgs)} nguồn, không link; nguon_tham_khao.txt đủ {len(src)} link.")
 
 
 @register("package_current")

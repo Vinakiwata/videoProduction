@@ -14,14 +14,15 @@ Thiết kế: `docs/superpowers/specs/2026-11-29-tool-dong-goi-design.md`.
    - Lệnh này không ghi đè bản đã sửa.
 3. **Viết chữ đăng** (thay mọi `TODO`):
    - **Tiêu đề YouTube ≤ 70 ký tự:** câu khẳng định bất ngờ mà video chứng minh (sự thật lạ về "bạn", hoặc con số lớn + nghịch lý), có từ khoá người ta sẽ gõ tìm. Trùng chữ móc của ảnh bìa và câu đầu. Không mở đầu bằng "Vì sao" (số liệu kênh: 34,5% so với 46,7%, xem `channels/khi-kham-pha/analytics.yaml`). Không hứa điều video không có.
-   - **Mô tả YouTube:** 1 câu móc → tóm tắt đúng từng ý chính của video theo thứ tự → lời kêu gọi đăng ký giống trong video.
+   - **Mô tả YouTube (góp ý tối ưu 23/12/2026): 2–3 dòng**, chứa từ khoá người ta gõ tìm (cả câu hỏi gốc "vì sao…"), không chèn link. Tool tự thêm một dòng "Nguồn tham khảo: <tên tổ chức>" và ghi link đầy đủ vào `nguon_tham_khao.txt` (không đăng).
+   - **Bình luận ghim:** `youtube.pinned_comment` là một câu hỏi mở gắn với đời sống người xem (ví dụ "Nhà bạn chỗ nào Wi-Fi yếu nhất?"); chủ dự án tự bình luận và ghim sau khi đăng.
    - **Chú thích TikTok/Reels:** 1–2 câu ngắn, móc tò mò, có emoji vừa phải. Gợi ý "xem hết" chỉ khi câu trả lời thật sự ở cuối.
    - **Hashtag (luật 15/12/2026):** đúng 5 thẻ mỗi nền tảng, thứ tự từ cụ thể tới rộng, vì YouTube chỉ hiện 3 thẻ đầu trên tiêu đề:
      1. tên con vật/hiện tượng mà người xem gõ tìm (`#wombat`, `#caheo`, `#gaubaccuc`);
      2. chủ đề rộng tiếng Việt không dấu, có lượng tìm lớn: `#dongvat`, `#khoahoc`, `#kienthuc`;
      3. YouTube: `#shorts` để cuối. TikTok: thêm `#hoccungtiktok`, `#learnontiktok` (cộng đồng học tập của TikTok Việt Nam). Reels: thêm `#khikhampha`.
      Không dùng thẻ tự đặt không ai tìm (`#dongvatkyla`), không `#fyp`/`#xuhuong`/`#viral`. Từ khoá quan trọng hơn thẻ: chú thích TikTok/Reels phải chứa tên con vật cả tiếng Anh lẫn tiếng Việt và cụm người ta gõ tìm (vd. "phân hình khối vuông").
-   - Không tự viết nhãn AI, nguồn hay ghi công: tool tự nối.
+   - Không tự viết nhãn AI, nguồn hay ghi công: tool tự nối (ghi công nằm ở `nguon_tham_khao.txt`).
 3b. **Phụ đề dịch (khi chủ dự án cần, ví dụ tiếng Anh):** viết `11_package/subtitles.<mã>.srt` (vd. `en`). Dịch từng cue theo nghĩa lời đọc; chép nguyên số cue và mốc thời gian từ `10_final/subtitles.srt`; mỗi dòng ≤ 48 ký tự, tối đa 2 dòng. `package build` kiểm: lệch mốc, thiếu cue hay cue trống thì dừng. File đạt sẽ được đưa vào manifest, UPLOAD.md và zip của `vp xuat`.
 4. `python -m vp package build projects/<dự án>`:
    - chép video và phụ đề từ `10_final`;
