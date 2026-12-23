@@ -1,0 +1,14 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Đối chiếu khung trích với contact.png của 07 ở các mốc 0; 2,3; 7,4; 12,3;
+    18,5; 25,5; 35,4; 41,8; 48,6; 55,7 s: cùng bố cục và màu. Khung 0 đủ chữ ''không
+    phải 1 tấm?'', nhãn loạt, điện thoại hiện ảnh sáng, chồng ảnh tối phía sau, Khỉ
+    (là ảnh bìa). RND-A04 đạt (không đứng hình > 4 s), RND-A06 PSNR độ sáng ≥ 40 dB.
+    Đo mảng phẳng sát mép: 0% khung có hai cạnh đối diện phẳng.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '1762 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Vùng cắt cỡ thật 540×540
+    ở 18,5 s (hạt nhiễu màu nhấp nháy trên phố tối, cửa sổ, đèn đường): hạt tròn sắc,
+    không vỡ khối quanh các chấm nhỏ.'
+  fix: ''
