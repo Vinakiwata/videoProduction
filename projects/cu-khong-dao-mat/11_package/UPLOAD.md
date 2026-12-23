@@ -1,6 +1,7 @@
 # Hướng dẫn tải lên — Mắt cú không phải hình cầu mà là hai cái ống
 
 Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong youtube.txt, tiktok.txt, reels.txt.
+nguon_tham_khao.txt có link nguồn đầy đủ: không đăng, dùng để đối chiếu hoặc trả lời khi có người hỏi nguồn.
 
 ## YouTube Shorts (YouTube Studio trên máy tính)
 1. Tải video.mp4 lên (dọc 9:16, 72,8 giây → tự nhận là Shorts).
@@ -10,7 +11,8 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 5. Chi tiết khác → Thuộc tính → "AI use"/"Nội dung thay đổi hoặc tổng hợp": chọn Không.
 6. Quảng cáo trả phí: Không.
 7. Phụ đề: Phụ đề → Thêm ngôn ngữ Tiếng Việt → Tải tệp lên → subtitles.vi.srt (có thời gian).
-8. Danh mục: Giáo dục. Ngôn ngữ video: Tiếng Việt.
+8. Danh mục: Khoa học và công nghệ (Science & Technology). Ngôn ngữ video: Tiếng Việt.
+9. Đăng xong: nếu youtube.txt có mục BÌNH LUẬN GHIM, tự bình luận câu đó dưới video rồi bấm ⋮ → Ghim.
 
 ## TikTok
 1. Tải video.mp4 lên, dán chú thích từ tiktok.txt.

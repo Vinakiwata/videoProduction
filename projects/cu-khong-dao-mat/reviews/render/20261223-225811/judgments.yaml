@@ -1,0 +1,14 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Trích khung 0; 7; 13; 34; 42; 51; 55; 67 s và so với contact.png của
+    07: cùng bố cục và màu; khung 0 đủ chữ móc, nhãn loạt, ô X quang, Khỉ (là ảnh
+    bìa); trời đêm chuyển sắc không có dải màu. RND-A06 đo PSNR độ sáng ≥ 40 dB. Lần
+    đầu RND-A04 đo đứng hình 4,6 s ở 40,7 s (mẹo 1); đã tăng chuyển động động mạch
+    ở 06 và render lại từ khung 1186, nay đạt.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '2183 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Vùng cắt cỡ thật 560×520
+    ở 1 s (chữ ''mắt hình ống?'', nhãn loạt, mắt cú): viền chữ và mắt sắc, không vỡ
+    khối; hạt sao nhỏ giữ nguyên.'
+  fix: ''
