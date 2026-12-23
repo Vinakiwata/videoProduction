@@ -1,0 +1,128 @@
+SCR-F01:
+  verdict: pass
+  evidence: 'Đối chiếu nguồn tra 23/12/2026: S01-01, S01-02 ánh sáng đèn và sóng vô
+    tuyến đều là bức xạ điện từ, không khác nhau về bản chất (SRC1 NASA), mọi sóng
+    điện từ chạy với tốc độ ánh sáng (SRC2 NASA); S01-03, S02-03 sóng bị truyền qua,
+    phản xạ hay hấp thụ tuỳ thành phần vật (SRC3 NASA), sóng Wi-Fi đi qua tường khá
+    tốt (SRC4 Jisc); S02-01 ánh sáng nhìn thấy khoảng 400–700 nanomet, tức 0,0004–0,0007
+    mm (SRC3); S02-02 bước sóng = tốc độ ánh sáng / tần số (SRC2), 2,4 GHz (SRC4)
+    cho khoảng 12,5 cm; S03-01, S03-02 tường dày, bê tông, kim loại, gương làm yếu
+    sóng (SRC5 Cisco); S04-01 phần lớn lò vi sóng phát trong cùng dải 2,4 GHz với
+    Wi-Fi (SRC7), lò dùng sóng vi ba (SRC6 EPA); S04-02 lò được chế tạo để sóng không
+    thoát ra (SRC6); S04-03 bật lò vi sóng có thể làm mất kết nối ở dải 2,4 GHz (SRC4),
+    thử nghiệm giảm thông lượng hơn 85% khi đứng gần (SRC7).'
+  fix: ''
+SCR-F02:
+  verdict: pass
+  evidence: Mọi khẳng định kỹ thuật có source_ids; 7 nguồn có tiêu đề, URL, ngày tra
+    23/12/2026; nguồn chính là NASA, EPA, hướng dẫn kỹ thuật của Jisc (Đại học Loughborough)
+    và Cisco.
+  fix: ''
+SCR-F03:
+  verdict: pass
+  evidence: 'Đơn giản hoá không sai: S02-02 nói ''khoảng mười hai xăng ti mét'' cho
+    dải 2,4 GHz (dải 5 GHz khoảng 6 cm, không nói để giữ một con số); S02-03 nói ''gạch
+    và gỗ… cho Wi-Fi đi qua, chỉ yếu đi một chút'' đúng với ''đi qua tường khá tốt'',
+    không nói qua hoàn toàn; S04-03 nói ''có thể chập chờn'', không khẳng định luôn
+    luôn; ''khắc tinh'' là cách nói của việc kim loại chặn mạnh nhất.'
+  fix: ''
+SCR-L01:
+  verdict: pass
+  evidence: Không nội dung cấm; chủ đề công nghệ đời thường.
+  fix: ''
+SCR-L02:
+  verdict: pass
+  evidence: Không nêu tên người hay hãng; không bịa phát ngôn.
+  fix: ''
+SCR-L03:
+  verdict: pass
+  evidence: Không quảng cáo; không nêu tên hãng bộ phát hay lò vi sóng; is_advertising
+    false.
+  fix: ''
+SCR-L04:
+  verdict: pass
+  evidence: Không dữ liệu cá nhân, không người thật.
+  fix: ''
+SCR-L05:
+  verdict: na
+  evidence: Không thuộc y tế, pháp lý, tài chính; không nói về tác hại sức khoẻ của
+    sóng.
+  fix: ''
+SCR-P01:
+  verdict: pass
+  evidence: Không vi phạm nguyên tắc cộng đồng; không hướng dẫn tháo lò vi sóng hay
+    việc nguy hiểm.
+  fix: ''
+SCR-P02:
+  verdict: pass
+  evidence: Hình tự vẽ; bộ phát và lò vi sóng vẽ chung chung, không logo.
+  fix: ''
+SCR-P03:
+  verdict: pass
+  evidence: Tiêu đề 'Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy' được trả lời ở
+    S01-02 (cùng loại sóng điện từ), giải thích ở S02 và chốt ở S05-01.
+  fix: ''
+SCR-Q01:
+  verdict: pass
+  evidence: 'Khớp mục tiêu brief: cùng là sóng điện từ (S01-02), khác độ dài sóng
+    và vật liệu chặn hay cho qua tuỳ độ dài sóng (S02), kim loại và bê tông cốt thép
+    chặn (S03), lò vi sóng cùng dải (S04), CTA và tập sau (S05).'
+  fix: ''
+SCR-Q02:
+  verdict: pass
+  evidence: 'Mở đầu theo luật giữ chân: S01-01 nói với ''bạn'' một điều nghe như sai
+    (Wi-Fi là ánh sáng); S01-02 cụ thể hoá; S01-03 câu hỏi nghịch lý và hứa chỗ có
+    đáp án (''độ dài của mỗi con sóng'') trước giây 12.'
+  fix: ''
+SCR-Q03:
+  verdict: pass
+  evidence: 'Mạch: móc → so độ dài sóng (ánh sáng nhỏ hơn 0,001 mm, Wi-Fi cỡ bút chì)
+    → vật liệu cho sóng dài qua → khắc tinh kim loại → ''Lạ hơn nữa'' lò vi sóng (móc
+    lại giữa video) → chốt → tập sau. Mỗi cảnh một ý.'
+  fix: ''
+SCR-Q04:
+  verdict: pass
+  evidence: 'Thuật ngữ có hình so sánh: ''sóng điện từ'' đi kèm hai con sóng chạy
+    song song; ''độ dài sóng'' đi kèm thước mi li mét và cây bút chì; không dùng ''tần
+    số'', ''GHz'' hay ''bước sóng'' trong lời.'
+  fix: ''
+SCR-Q05:
+  verdict: pass
+  evidence: Chốt S05-01 trả lời câu móc ('ánh sáng có sóng thật dài, đủ dài để đi
+    qua bức tường'); tập sau theo danh sách loạt; CTA theo tên kênh mới "Theo dõi
+    Khỉ Hỏi Vì Sao để không lỡ tập sau nhé!".
+  fix: ''
+SCR-Q06:
+  verdict: pass
+  evidence: Khoảng lặng 0,6 s trước tập sau; đoạn dài nhất S02-03 và S01-03 khoảng
+    6 s, sẽ chia khung theo ý.
+  fix: ''
+SCR-V01:
+  verdict: pass
+  evidence: 'Đọc 14 đoạn lời: chính tả và dấu đúng; số viết bằng chữ (''một phần nghìn'',
+    ''mười hai xăng ti mét'').'
+  fix: ''
+SCR-V02:
+  verdict: pass
+  evidence: 'Câu ngắn, kiểu nói (''Nhưng Wi-Fi cũng có khắc tinh: kim loại.'', ''Lạ
+    hơn nữa:'').'
+  fix: ''
+SCR-V03:
+  verdict: pass
+  evidence: 'meta.pronunciation: Wi-Fi ''oai phai'', Shorts ''sót''; không ký hiệu
+    trong lời đọc.'
+  fix: ''
+SCR-V04:
+  verdict: na
+  evidence: Không dùng thẻ cảm xúc; được phép na.
+  fix: ''
+SCR-D01:
+  verdict: pass
+  evidence: 'Mô tả hình đủ để vẽ: nhà cắt đôi với đèn và bộ phát, hai con sóng chạy
+    song song, kính lúp và thước mi li mét, sóng cạnh bút chì, tường gạch và cửa gỗ,
+    tường bê tông lưới thép, lò vi sóng mặt cắt, điện thoại có vòng quay chờ.'
+  fix: ''
+SCR-D02:
+  verdict: pass
+  evidence: Mọi hình 2D vector phẳng; thiết bị vẽ chung chung, không logo.
+  fix: ''

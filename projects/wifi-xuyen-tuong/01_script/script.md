@@ -54,9 +54,9 @@
 | 00:41.3 | S05-01 | 🎙️ giọng | Vậy Wi-Fi là một thứ ánh sáng có sóng thật dài, đủ dài để đi qua bức tường nhà bạn. <sub>[SRC3]</sub> | Quay lại cảnh khung đầu: sóng Wi-Fi xuyên tường; Khỉ vui |  | 4.4 |
 | 00:45.7 | S05-02 | 🔇 im lặng |  | Giữ hình sóng xuyên tường |  | 0.6 |
 | 00:46.3 | S05-03 | 🎙️ giọng | Tập sau: lướt Shorts mãi không dừng, vì não bạn đang chơi một trò may rủi. | Teaser: ngón tay lướt màn hình điện thoại, các video trôi như vòng quay may rủi | pop | 3.5 |
-| 00:49.8 | S05-04 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | pop | 2.5 |
+| 00:49.8 | S05-04 | 🎙️ giọng | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | pop | 2.7 |
 
-**Tổng thời lượng: 52.3 giây**
+**Tổng thời lượng: 52.5 giây**
 
 ## Nguồn
 
