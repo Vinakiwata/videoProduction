@@ -1,0 +1,183 @@
+meta:
+  title: Ảnh đêm bạn vừa chụp không phải là một tấm ảnh
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao điện thoại chụp đêm sáng mà vẫn nét (chụp liền nhiều tấm ngắn, tối nhưng nét; xếp khớp các tấm, bỏ phần lệch, gộp ánh sáng nên hạt nhiễu mờ đi; máy đo độ run tay để chọn thời gian mỗi tấm, chụp sao trời có thể tới bốn phút), và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.
+  pronunciation:
+    Wi-Fi: oai phai
+sources:
+- id: SRC1
+  title: 'Google Research - Night Sight: Seeing in the Dark on Pixel Phones (2018)'
+  url: https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/
+  accessed: '2026-12-23'
+  note: Chụp một loạt khung, xếp khớp bằng phần mềm rồi gộp; bỏ những mảnh khung không khớp được để ảnh vẫn nét; đo chuyển động (motion metering) để chọn thời gian mỗi khung, tới 333 ms khi cầm tay; ví dụ cầm tay 333 ms × 15 khung, đặt chân máy 1 giây × 6 khung
+- id: SRC2
+  title: Google Blog - See the light with Night Sight
+  url: https://blog.google/products/pixel/see-light-night-sight/
+  accessed: '2026-12-23'
+  note: Trước khi bấm, máy đo độ run tay và chuyển động trong cảnh; máy càng vững thì càng dành nhiều thời gian hứng sáng; thay vì một ảnh sáng mà nhoè, máy chụp nhiều ảnh tối nhưng nét rồi gộp thành một ảnh sáng và nét
+- id: SRC3
+  title: Google Research - Astrophotography with Night Sight on Pixel Phones (2019)
+  url: https://research.google/blog/astrophotography-with-night-sight-on-pixel-phones/
+  accessed: '2026-12-23'
+  note: 'Chế độ chụp sao: tối đa 15 khung, mỗi khung tới 16 giây, tổng tới 4 phút; từng khung khá nhiễu nhưng ảnh gộp trung bình sạch hơn nhiều'
+- id: SRC4
+  title: Liba et al. - Handheld Mobile Photography in Very Low Light (ACM TOG 2019)
+  url: https://arxiv.org/abs/1910.11336
+  accessed: '2026-12-23'
+  note: Hệ thống chụp, xếp khớp và gộp nhiều khung để chụp cầm tay không đèn flash; đo độ lớn chuyển động (run tay hoặc vật chuyển động) để chọn số khung và thời gian mỗi khung, cân bằng giữa nhiễu và nhoè
+scenes:
+- id: S01
+  title: Móc
+  purpose: Ảnh đêm là nhiều tấm gộp lại; câu trả lời nằm ở bàn tay đang run
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Ảnh đêm bạn vừa chụp không phải là một tấm ảnh.
+    visual: 'Khung 0: điện thoại chụp phố đêm, màn hình là ảnh sáng rõ, phía sau trồi ra một chồng nhiều tấm ảnh tối xếp lệch; Khỉ thắc mắc'
+    on_screen_text: không phải 1 tấm?
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.5
+  - id: S01-02
+    kind: voice
+    text: Khi bạn bấm nút, điện thoại chụp liền nhiều tấm tối om, có khi tới mười lăm tấm, rồi gộp thành một.
+    visual: Các tấm ảnh tối bay ra từ điện thoại xếp thành hàng, đếm 1…15, rồi chập lại thành một ảnh sáng
+    on_screen_text: tới 15 tấm
+    source_ids:
+    - SRC1
+    est_duration_s: 4.9
+  - id: S01-03
+    kind: voice
+    text: Sao không chụp một tấm cho sáng? Câu trả lời nằm ở bàn tay đang run của bạn.
+    visual: Cận cảnh bàn tay cầm điện thoại rung nhẹ, vệt chuyển động
+    on_screen_text: tay đang run
+    source_ids:
+    - SRC2
+    est_duration_s: 4.0
+- id: S02
+  title: Vấn đề
+  purpose: Phơi lâu thì nhoè vì run tay, chụp nhanh thì tối và nhiễu
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Muốn ảnh sáng, cảm biến phải hứng ánh sáng thật lâu.
+    visual: 'Mặt cắt camera: tia sáng đèn đường đi vào ống kính rơi xuống cảm biến, các ô cảm biến đầy dần'
+    on_screen_text: hứng sáng lâu
+    source_ids:
+    - SRC2
+    est_duration_s: 2.5
+  - id: S02-02
+    kind: voice
+    text: Nhưng tay bạn run nhẹ, nên một tấm chụp lâu sẽ bị nhoè.
+    visual: Ảnh phố đêm sáng nhưng nhoè thành vệt đôi, đèn kéo vệt dài
+    on_screen_text: lâu = nhoè
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 2.9
+  - id: S02-03
+    kind: voice
+    text: Còn một tấm chụp nhanh thì nét, nhưng tối và lấm tấm hạt nhiễu.
+    visual: Cùng ảnh nhưng nét, rất tối, lấm tấm hạt màu
+    on_screen_text: nhanh = tối, nhiễu
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 3.1
+- id: S03
+  title: Cách gộp
+  purpose: Chụp nhiều tấm ngắn, xếp khớp, bỏ phần lệch, cộng ánh sáng; nhiễu ngẫu nhiên tự mờ đi
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Vì thế điện thoại chụp nhiều tấm nhanh, mỗi tấm tối nhưng nét.
+    visual: Hàng ảnh tối nhưng nét, mỗi tấm lệch nhau chút do tay run
+    on_screen_text: nhiều tấm nhanh
+    source_ids:
+    - SRC2
+    est_duration_s: 2.9
+  - id: S03-02
+    kind: voice
+    text: Nó xếp các tấm cho khớp nhau, bỏ những mảnh bị lệch, rồi cộng ánh sáng lại.
+    visual: Các tấm trượt về chồng khít; một mảnh lệch (xe chạy qua) bị gạch bỏ; ảnh sáng dần
+    on_screen_text: xếp khớp, cộng sáng
+    source_ids:
+    - SRC1
+    sfx:
+    - click
+    est_duration_s: 3.8
+  - id: S03-03
+    kind: voice
+    text: Hạt nhiễu mỗi tấm nằm một chỗ khác nhau, nên gộp lại thì chúng mờ đi, còn cảnh thật thì sáng lên.
+    visual: 'Hai tấm có hạt nhiễu ở chỗ khác nhau chồng lên: hạt nhạt dần, đèn và nhà rõ dần'
+    on_screen_text: nhiễu mờ đi
+    source_ids:
+    - SRC3
+    est_duration_s: 4.9
+- id: S04
+  title: Lạ hơn nữa
+  purpose: Máy đo run tay để chọn thời gian mỗi tấm; chụp sao trời tới bốn phút
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: trước khi bạn bấm, điện thoại đã đo xem tay bạn run cỡ nào.'
+    visual: Khỉ ngạc nhiên; điện thoại hiện vạch đo rung lắc theo bàn tay
+    on_screen_text: máy đo tay run
+    source_ids:
+    - SRC2
+    - SRC1
+    est_duration_s: 3.8
+  - id: S04-02
+    kind: voice
+    text: Tay càng vững, mỗi tấm được chụp càng lâu.
+    visual: 'So sánh: cầm tay thì tấm ngắn; đặt trên đá thì tấm dài hơn'
+    on_screen_text: vững = chụp lâu
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 2.0
+  - id: S04-03
+    kind: voice
+    text: Đặt máy lên tảng đá chụp sao trời, nó chụp mười lăm tấm, mỗi tấm mười sáu giây, tới bốn phút cho một tấm ảnh.
+    visual: Điện thoại đặt trên tảng đá giữa đồi đêm, trời sao; đồng hồ đếm 4 phút
+    on_screen_text: 4 phút / 1 ảnh
+    source_ids:
+    - SRC3
+    est_duration_s: 5.5
+- id: S05
+  title: Chốt
+  purpose: Ảnh đêm là vài giây gộp lại; tập sau Wi-Fi
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy ảnh đêm không phải một khoảnh khắc, mà là vài giây được gộp lại.
+    visual: 'Quay lại cảnh khung đầu: chồng ảnh chập thành ảnh sáng trên màn hình; Khỉ vui'
+    on_screen_text: vài giây gộp lại
+    source_ids:
+    - SRC1
+    est_duration_s: 3.3
+  - id: S05-02
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ hình ảnh sáng trên màn hình
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: Wi-Fi nhà bạn là một loại ánh sáng mà mắt không nhìn thấy.'
+    visual: 'Teaser: bộ phát Wi-Fi trong phòng toả các vòng sóng xuyên qua tường'
+    on_screen_text: 'Tập sau: Wi-Fi'
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - pop
+    est_duration_s: 2.5
