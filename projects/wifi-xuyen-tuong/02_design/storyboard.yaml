@@ -1,0 +1,768 @@
+meta:
+  title: Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn. Thiết bị vẽ chung chung không logo. Sóng Wi-Fi là các vòng cung cam dày; ánh sáng nhìn thấy là chùm tia vàng kem với gợn sóng
+  li ti. Không gian: căn nhà cắt đôi (hai phòng, tường gạch ở giữa), bàn gỗ, bếp. Khung đầu đã có sóng Wi-Fi xuyên tường và ánh sáng đèn dừng ở tường; chữ đọc được khi tắt tiếng. Chỉ màu brand + scene_palette
+  cho cảnh. Luật kín khung (22/12/2026): mọi khung là cảnh tràn bốn mép, có chi tiết ở hai mép và dải dưới; không đặt sơ đồ trên nền một màu.'
+assets:
+- id: A-NHA-CAT
+  kind: scene
+  description: 'Căn nhà cắt đôi kín khung: phòng trái có đèn bàn, chùm sáng vàng dừng lại ở bức tường gạch giữa nhà; bộ phát Wi-Fi trên kệ phòng trái toả các vòng sóng cam đi xuyên tường sang phòng phải
+    nơi có điện thoại trên ghế sofa; sàn gỗ dải dưới'
+  colors: &id001
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FFFFFF'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#A8231B'
+  - '#0A2A66'
+- id: A-HAI-SONG
+  kind: scene
+  description: 'Hành lang trong nhà kín khung: hai con sóng chạy song song từ trái sang phải, trên là sóng cam dài thưa từ bộ phát, dưới là sóng vàng ngắn dày từ bóng đèn, cùng chạm vạch đích ca rô bên
+    phải'
+  colors: *id001
+- id: A-TUONG
+  kind: scene
+  description: 'Cận cảnh bức tường gạch đứng giữa khung, kín khung: chùm sáng từ trái đập vào tường và dừng, vài tia dội ngược; các vòng sóng Wi-Fi đi xuyên qua sang bên phải; thước kẻ vàng hiện phía dưới'
+  colors: *id001
+- id: A-KINH-LUP
+  kind: scene
+  description: 'Bàn gỗ kín khung trước tường: thước kẻ mi li mét nằm ngang, kính lúp lớn soi một vạch mi li mét, trong kính là gợn sóng ánh sáng li ti dày đặc'
+  colors: *id001
+- id: A-BUT-CHI
+  kind: scene
+  description: 'Bàn gỗ kín khung: cây bút chì nằm ngang, phía trên là một con sóng Wi-Fi cam dài đúng bằng cây bút, thước kẻ bên dưới'
+  colors: *id001
+- id: A-VAT-LIEU
+  kind: scene
+  description: 'Hai phòng kín khung: bên trái tường gạch, bên phải cánh cửa gỗ; tia sáng ngắn dội lại ở cả hai, con sóng Wi-Fi dài đi qua, nhỏ đi một chút ở phía sau'
+  colors: *id001
+- id: A-KIM-LOAI
+  kind: scene
+  description: 'Phòng kín khung: tấm kim loại lớn dựng giữa phòng, sóng Wi-Fi cam đập vào và dội ngược lại, phía sau tấm kim loại không còn sóng'
+  colors: *id001
+- id: A-BE-TONG
+  kind: scene
+  description: 'Mặt cắt kín khung: tường bê tông có lưới cốt thép, tủ sắt, tấm gương lớn xếp từ trên xuống; con sóng Wi-Fi nhỏ dần qua từng vật'
+  colors: *id001
+- id: A-BEP
+  kind: scene
+  description: 'Bếp kín khung: tủ bếp, lò vi sóng trên mặt bếp, bộ phát Wi-Fi trên kệ gần đó; cả hai toả vòng sóng cùng màu cam'
+  colors: *id001
+- id: A-LO-CAT
+  kind: scene
+  description: 'Mặt cắt lò vi sóng kín khung trong bếp: vỏ kim loại, cửa có lưới chấm, sóng dội qua lại bên trong, bát canh bốc hơi trên đĩa xoay'
+  colors: *id001
+- id: A-CHAP-CHON
+  kind: scene
+  description: 'Bếp kín khung: lò vi sóng đang chạy sáng đèn; điện thoại trên mặt bếp, biểu tượng Wi-Fi nhấp nháy, video đứng với vòng quay chờ'
+  colors: *id001
+- id: A-LUOT
+  kind: scene
+  description: 'Teaser: phòng ngủ tối kín khung, điện thoại cầm tay sáng màn hình, các khung video trượt lên như vòng quay may rủi, ngón tay lướt'
+  colors: *id001
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — Wi-Fi là ánh sáng?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — lò vi sóng cùng dải
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — ánh sáng sóng dài
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0: ánh sáng dừng ở tường, sóng Wi-Fi xuyên qua'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: Wi-Fi là ánh sáng?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e9
+    text: 'Đời thường kỳ lạ #3'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 21.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+  thumbnail: true
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Ảnh bìa: mọi thứ hiện sẵn từ khung 0; vòng sóng Wi-Fi đập sáng tắt lần lượt để thấy chúng đi xuyên tường.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Wi-Fi và ánh sáng cùng một loại sóng, chạy nhanh như nhau
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: cùng một loại sóng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: &id002
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 0.58
+  purpose: Tường chặn ánh sáng mà không chặn Wi-Fi?
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tường chặn ánh sáng?
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S01-03-b
+  segment: S01-03
+  span:
+  - 0.58
+  - 1
+  purpose: Bí mật ở độ dài sóng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: độ dài sóng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Sóng ánh sáng nhỏ hơn 0,001 mm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KINH-LUP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nhỏ hơn 0,001 mm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Sóng Wi-Fi dài cỡ cây bút chì
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BUT-CHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: dài cỡ bút chì
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 0.32
+  purpose: Vật liệu chặn hay cho qua tuỳ độ dài sóng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VAT-LIEU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tuỳ độ dài
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S02-03-b
+  segment: S02-03
+  span:
+  - 0.32
+  - 1
+  purpose: Gạch, gỗ giữ ánh sáng nhưng cho Wi-Fi qua
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VAT-LIEU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'gạch, gỗ: Wi-Fi qua'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khắc tinh của Wi-Fi: kim loại'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KIM-LOAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: kim loại!
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Bê tông cốt thép, tủ sắt, gương làm sóng yếu
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BE-TONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: bê tông, sắt, gương
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lạ hơn nữa: lò vi sóng cùng dải với Wi-Fi'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BEP
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: cùng dải sóng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Vỏ kim loại giữ sóng trong lò
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LO-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vỏ kim loại giữ sóng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Lọt ra chút ít, Wi-Fi gần đó chập chờn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAP-CHON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: Wi-Fi chập chờn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chốt: Wi-Fi là ánh sáng sóng dài'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ánh sáng sóng dài
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NHA-CAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ánh sáng sóng dài
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: lướt Shorts mãi không dừng'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LUOT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: lướt mãi'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id002
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter: *id002
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
