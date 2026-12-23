@@ -1,0 +1,37 @@
+VOI-C01:
+  verdict: pass
+  evidence: 'Đếm đỉnh âm tiết so với kịch bản ở cả 15 đoạn: tỉ lệ 0,91–1,08 (S01-01
+    16/16, S01-02 19/19, S03-03 13/13, S04-03 12/12; thấp nhất S05-04 10/11 do ''Khỉ
+    Khám Phá'' đọc liền; cao nhất S02-03 14/13). Không đoạn nào lệch quá ±10% nên
+    không sót hay thừa câu. Chủ dự án nghe lại ở bản cuối.'
+  fix: ''
+VOI-C02:
+  verdict: pass
+  evidence: 'Kiểm bằng máy: chữ gửi TTS (doan_giong.json) đã áp ''li thi um'' cho
+    lithium; mọi số viết bằng chữ (''tám mươi phần trăm'', ''hai mươi phần trăm'',
+    ''bảy mươi, tám mươi''); không có tên hãng hay viết tắt. Chủ dự án nghe lại ở
+    bản cuối.'
+  fix: ''
+VOI-C03:
+  verdict: pass
+  evidence: '15 đoạn vào lời sau 0,05–0,22 s (S04-02 0,22 s, dưới ngưỡng 0,3 s coi
+    là hít thở); đuôi đã cắt lặng; tổng 56,8 s, chuẩn −16 LUFS theo dây chuyền. Không
+    có đoạn bị cắt đầu: đỉnh âm tiết đầu tiên nằm sau mép vào lời.'
+  fix: ''
+VOI-C04:
+  verdict: pass
+  evidence: Mọi đoạn cùng tempo 1,04, tắt cân tốc độ (--even-speed 0) nên không kéo
+    giọng; trung vị 4,71 âm tiết/giây (S05-04 5,5 là câu CTA ngắn, S03-03 thấp nhất);
+    mỗi câu chọn 1 trong 4 lượt theo tốc độ và cao độ gần trung vị.
+  fix: ''
+VOI-C05:
+  verdict: pass
+  evidence: Câu móc S01-01 là câu khẳng định, không phải câu hỏi; S01-03 'Không phải
+    sạc hỏng đâu.' tách khỏi câu hứa bằng nghỉ câu 0,45 s; S04-02 mở bằng 'Lạ hơn
+    nữa:' có nghỉ sau dấu hai chấm. Nhấn từ khoá chưa nghe bằng tai; chủ dự án nghe
+    ở bản cuối.
+  fix: ''
+VOI-C07:
+  verdict: na
+  evidence: Giọng preset VieNeu Xuân Vĩnh, không phải giọng nhân bản.
+  fix: ''

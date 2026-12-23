@@ -1,0 +1,31 @@
+# Nhật ký kiểm duyệt — pin-sac-80
+
+| Thời gian | Công đoạn | Kết quả | Điểm | Mục trượt | Báo cáo |
+|---|---|---|---|---|---|
+| 2026-12-22T22:49:04+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261222-224903/report.md](brief/20261222-224903/report.md) |
+| 2026-12-22T22:50:00+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261222-224959/report.md](script/20261222-224959/report.md) |
+| 2026-12-22T22:51:43+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-225141/report.md](design/20261222-225141/report.md) |
+| 2026-12-22T22:51:49+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-225148/report.md](animatic/20261222-225148/report.md) |
+| 2026-12-22T22:52:46+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-225238/report.md](design/20261222-225238/report.md) |
+| 2026-12-22T22:52:54+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-225253/report.md](animatic/20261222-225253/report.md) |
+| 2026-12-22T22:58:50+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-225848/report.md](design/20261222-225848/report.md) |
+| 2026-12-22T22:58:57+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-225856/report.md](animatic/20261222-225856/report.md) |
+| 2026-12-22T23:06:42+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261222-230641/report.md](design/20261222-230641/report.md) |
+| 2026-12-22T23:06:49+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261222-230648/report.md](animatic/20261222-230648/report.md) |
+| 2026-12-23T11:46:13+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-114612/report.md](animatic/20261223-114612/report.md) |
+| 2026-12-23T11:46:30+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261223-114615/report.md](voice/20261223-114615/report.md) |
+| 2026-12-23T11:46:56+07:00 | design | ❌ KHÔNG ĐẠT | 96 | DSN-A07 | [design/20261223-114654/report.md](design/20261223-114654/report.md) |
+| 2026-12-23T11:47:31+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261223-114729/report.md](design/20261223-114729/report.md) |
+| 2026-12-23T11:47:38+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-114737/report.md](animatic/20261223-114737/report.md) |
+| 2026-12-23T11:47:41+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261223-114739/report.md](voice/20261223-114739/report.md) |
+| 2026-12-23T11:47:59+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261223-114747/report.md](timeline/20261223-114747/report.md) |
+| 2026-12-23T11:53:22+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261223-115321/report.md](design/20261223-115321/report.md) |
+| 2026-12-23T11:53:30+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-115328/report.md](animatic/20261223-115328/report.md) |
+| 2026-12-23T11:53:32+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261223-115331/report.md](voice/20261223-115331/report.md) |
+| 2026-12-23T11:53:35+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261223-115334/report.md](timeline/20261223-115334/report.md) |
+| 2026-12-23T11:54:00+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261223-115344/report.md](animation/20261223-115344/report.md) |
+| 2026-12-23T11:54:48+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261223-115434/report.md](presentation/20261223-115434/report.md) |
+| 2026-12-23T12:01:50+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261223-120048/report.md](render/20261223-120048/report.md) |
+| 2026-12-23T12:02:29+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261223-120207/report.md](mix/20261223-120207/report.md) |
+| 2026-12-23T12:03:41+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261223-120313/report.md](final/20261223-120313/report.md) |
+| 2026-12-23T12:04:14+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261223-120401/report.md](package/20261223-120401/report.md) |

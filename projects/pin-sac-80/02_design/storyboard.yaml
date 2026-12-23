@@ -1,0 +1,986 @@
+meta:
+  title: Vì sao sạc tới 80% thì pin chậm lại?
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn. Điện thoại vẽ chung chung không logo; hạt lithium là những quả cầu cam sáng có mặt cười nhỏ; than chì là các lớp xám xếp như
+  kệ. Hai không gian: căn phòng (bàn, đầu giường) cho điện thoại thật, nền xanh đậm cho mặt cắt pin và biểu đồ. Khung đầu đã có vạch pin dừng ở 80% và đoạn cuối bò chậm; chữ đọc được khi tắt tiếng. Chỉ
+  màu scene_palette cho cảnh; vạch pin dùng màu nhận diện; nhãn loạt Đời thường kỳ lạ #1 ở khung đầu. Luật kín khung (22/12/2026, sau cảnh báo ''viền video'' của Facebook): mọi khung là cảnh vẽ tràn bốn
+  mép, có chi tiết ở dải trên, dải dưới và hai mép; sơ đồ đặt trên bảng đen hoặc trong phòng, không đặt trên nền một màu.'
+assets:
+- id: A-SAC-PIN
+  kind: scene
+  description: 'Bàn gỗ trong phòng tối ấm: điện thoại đứng giữa khung, màn hình sáng xanh đậm, dây sạc cắm vào ổ; tia chớp sạc nhấp nháy'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-VACH-80
+  kind: diagram
+  description: Vạch pin nằm ngang viền trắng, phần lấp đầy xanh lá tới 80%, vạch mốc 80 vàng
+  colors:
+  - '#FFFFFF'
+  - '#669F2D'
+  - '#FFC907'
+- id: A-VACH-CUOI
+  kind: diagram
+  description: Chỉ đoạn 80–100% của vạch pin, màu cam, để hiện dần thật chậm
+  colors:
+  - '#FD8305'
+  - '#FFFFFF'
+- id: A-VACH-DAY
+  kind: diagram
+  description: Vạch pin đầy 100% xanh lá, tia chớp vàng
+  colors:
+  - '#FFFFFF'
+  - '#669F2D'
+  - '#FFC907'
+- id: A-THO-OC
+  kind: scene
+  description: 'Đường chạy ngoài trời kín khung: bãi cỏ, hàng cây hai mép, trời xanh trên cùng, vạch đường chạy dưới cùng. Viên pin dựng đứng có vạch 80%; con thỏ chạy cạnh phần 0–80%, con ốc sên bò cạnh
+    phần 80–100%'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#FF7A2F'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#B4B4BC'
+  - '#FFFFFF'
+  - '#4A98D6'
+  - '#8AA6CF'
+- id: A-PIN-MO
+  kind: scene
+  description: 'Phòng thí nghiệm nhỏ kín khung từ mép tới mép: tường xanh có kệ chai lọ và dây điện ở hai mép trái phải, đèn trần; dải dưới là mặt bàn gỗ có tua vít, cuộn dây, cốc nước. Mặt cắt viên pin
+    trong suốt: bên trái các lớp than chì xám xếp như kệ, bên phải cực dương, ở giữa dung dịch xanh; hạt lithium cam chạy từ phải sang trái chui vào các lớp'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#F2D49B'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-LOP-TRONG
+  kind: scene
+  description: Cận cảnh qua kính lúp trên bàn thí nghiệm, phần ngoài kính lúp vẫn thấy mặt bàn gỗ và kệ mờ ở các mép. Cận cảnh các lớp than chì có nhiều khe trống, hạt lithium ùa vào nhanh
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5E5E66'
+  - '#8C8C94'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-XE-BUYT
+  kind: scene
+  description: 'Xe buýt cắt ngang nhìn bên trong: ghế kín các hạt lithium cam có mặt cười, còn hai ghế trống cuối xe; đường phố'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#5E5E66'
+  - '#FFC907'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#F2D49B'
+  - '#FFFFFF'
+- id: A-BIEU-DO-1
+  kind: scene
+  description: Bảng đen lớn phủ kín khung (vệt phấn mờ, khung gỗ tràn ra ngoài mép); dải dưới là khay phấn và mặt bàn gỗ có điện thoại cắm sạc, cốc nước. Đường dòng điện cam nằm ngang cao, đường phần trăm
+    pin xanh đi lên nhanh; vùng chặng 1 được tô sáng
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-BIEU-DO-2
+  kind: scene
+  description: 'Bảng đen lớn phủ kín khung (vệt phấn mờ, khung gỗ tràn ra ngoài mép); dải dưới là khay phấn và mặt bàn gỗ có điện thoại cắm sạc, cốc nước. Vùng chặng 2 tô sáng: dòng điện cong xuống; trên
+    bàn ly nước đang rót chậm'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#3FA7E0'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-BIEU-DO-3
+  kind: scene
+  description: 'Bảng đen lớn phủ kín khung (vệt phấn mờ, khung gỗ tràn ra ngoài mép); dải dưới là khay phấn và mặt bàn gỗ có điện thoại cắm sạc, cốc nước. Điểm cuối: dòng điện sát đáy, pin chạm 100%, dấu
+    tích'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#FF7A2F'
+  - '#7CC36A'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-PIN-NONG
+  kind: scene
+  description: 'Phòng thí nghiệm nhỏ kín khung từ mép tới mép: tường xanh có kệ chai lọ và dây điện ở hai mép trái phải, đèn trần; dải dưới là mặt bàn gỗ có tua vít, cuộn dây, cốc nước. Viên pin phồng nhẹ,
+    quầng nóng đỏ cam, mũi tên điện áp ép vào, dấu cảnh báo'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#8C8C94'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#A8231B'
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-DEM-SAC
+  kind: scene
+  description: 'Phòng ngủ ban đêm: cửa sổ có trăng, tủ đầu giường, điện thoại cắm sạc, vạch pin dừng ở 80%, đồng hồ để bàn'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-SANG-SAC
+  kind: scene
+  description: 'Cùng phòng lúc rạng sáng: cửa sổ ửng cam, vạch pin lên 100%'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#FF7A2F'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#5E5E66'
+  - '#7CC36A'
+  - '#FFFFFF'
+- id: A-HAO-MON
+  kind: scene
+  description: 'Căn phòng kín khung: tường có lịch lật trang, kệ gỗ chạy ngang dải dưới bày dãy viên pin theo năm. Dãy viên pin theo năm, viên luôn sạc đầy 100% co dần lại'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+- id: A-ANH-DEM
+  kind: scene
+  description: 'Teaser: phố đêm, nhiều khung ảnh mờ tối chồng lệch nhau, gộp lại thành một ảnh sáng rõ ở giữa'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#5B7DB1'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — pin chậm lại?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — điện thoại học giờ rút sạc
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — không phải lỗi
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại sạc đầy; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0: vạch pin đứng ở 80%, đoạn cuối bò ra thật chậm'
+  background: '#0B3D91'
+  focal: e3
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAC-PIN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-VACH-80
+    box:
+      x: 27
+      y: 44.6
+      w: 46
+      h: 10.8
+  - id: e3
+    asset: A-VACH-CUOI
+    box:
+      x: 61.15
+      y: 44.6
+      w: 7.85
+      h: 10.8
+    enter:
+      anim: wipe
+      at: 0.15
+      dur_s: 2.6
+      ease: linear
+  - id: e2
+    text: cố tình chậm?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e9
+    text: 'Đời thường kỳ lạ #1'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 21.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+  thumbnail: true
+  sfx:
+  - name: whoosh nhẹ
+    target: e1
+    event: enter
+  notes: 'Ảnh bìa: điện thoại đang sạc, vạch pin xanh đã ở 80%, đoạn cam 80–100% hiện ra rất chậm (wipe tuyến tính 2,6 s là chủ đích); mọi thứ khác hiện sẵn từ khung 0.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 80% đầu nhanh như thỏ, 20% cuối chậm như ốc
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-THO-OC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 20% cuối lê thê
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: &id001
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Không phải sạc hỏng; bí mật bên trong viên pin
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PIN-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: bí mật trong pin
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Hạt lithium chạy sang, chui vào các lớp than chì
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PIN-MO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: hạt lithium chui vào
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: 'Pin trống: còn nhiều chỗ, nạp nhanh vẫn ổn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LOP-TRONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: còn nhiều chỗ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: 'Gần đầy: chật như xe buýt giờ cao điểm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-XE-BUYT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: gần đầy = chật
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 0.4
+  purpose: Bộ sạc chia hai chặng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEU-DO-1
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 2 chặng sạc
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S03-01-b
+  segment: S03-01
+  span:
+  - 0.4
+  - 1
+  purpose: 'Chặng 1: dòng lớn, đều, lên 70–80%'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEU-DO-1
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chặng 1: dòng lớn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: 'Chặng 2: giữ điện áp, dòng nhỏ dần như rót chậm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEU-DO-2
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'chặng 2: rót chậm'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Đầy khi dòng chỉ còn vài phần trăm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BIEU-DO-3
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đầy khi dòng gần 0
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: Ép khi gần đầy làm pin nhanh chai
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-PIN-NONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ép = nhanh chai
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 0.78
+  purpose: Máy học giờ rút sạc, giữ 80% qua đêm
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DEM-SAC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giữ 80% qua đêm
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.78
+  - 1
+  purpose: Gần sáng mới sạc nốt tới 100%
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SANG-SAC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  notes: 'Khung ngắn (≈1,7 s) nên không có chữ: trời rạng cam và vạch pin nhảy lên 100% tự nói ý ''gần sáng mới sạc nốt''.'
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Pin đầy càng lâu càng hao mòn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAO-MON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đầy lâu = hao mòn
+    style: label
+    font_px: 64
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chốt: chậm ở 80% không phải lỗi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAC-PIN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-VACH-DAY
+    box:
+      x: 27
+      y: 44.6
+      w: 46
+      h: 10.8
+    enter: *id001
+  - id: e2
+    text: không phải lỗi
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAC-PIN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-VACH-DAY
+    box:
+      x: 27
+      y: 44.6
+      w: 46
+      h: 10.8
+  - id: e2
+    text: không phải lỗi
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 7
+      y: 62
+      w: 20
+      h: 12
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: ảnh đêm gộp nhiều tấm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ANH-DEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: ảnh đêm'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
+  notes: Màn kết đặt trên cảnh kín khung, không để nền một màu (Facebook coi khung có mảng phẳng quanh nội dung là video có viền).
