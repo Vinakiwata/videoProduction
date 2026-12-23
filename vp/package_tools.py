@@ -56,7 +56,7 @@ def init(project: Path) -> Path:
         "made_for_kids_reason": f"Khán giả theo brief: {aud} — không nhắm trẻ dưới 13 tuổi.",
         "ai_disclosure": bool((b.get("brand") or {}).get("ai_disclosure")),
         "paid_promotion": bool(b.get("is_advertising", False)),
-        "youtube": {"title": "TODO", "description": "TODO", "hashtags": list(TAGS_YT), "category": "Education"},
+        "youtube": {"title": "TODO", "description": "TODO", "hashtags": list(TAGS_YT), "category": "Science & Technology"},
         "tiktok": {"caption": "TODO", "hashtags": list(TAGS)},
         "reels": {"caption": "TODO", "hashtags": list(TAGS)},
     }
@@ -293,7 +293,7 @@ def build(project: Path, check_gate: bool = True) -> Path:
         ai_toggle=("**bật**" + law) if on else "để tắt",
         ai_final=(f'- Kiểm tra nhãn AI đã bật trên cả 3 nền tảng và dòng "{ai}" có trong phần chữ.' if on and ai
                   else "- Kiểm tra lựa chọn nhãn AI đúng như trên."),
-        cat={"Education": "Giáo dục"}.get(meta["youtube"].get("category"), meta["youtube"].get("category") or "Giáo dục"),
+        cat={"Education": "Giáo dục", "Science & Technology": "Khoa học và công nghệ (Science & Technology)"}.get(meta["youtube"].get("category"), meta["youtube"].get("category") or "Giáo dục"),
         lang=LANG_NAMES.get(meta.get("language") or "vi", meta.get("language")),
         extra_subs="".join(f"\n   Thêm ngôn ngữ {LANG_NAMES.get(x, x)} → Tải tệp lên → subtitles.{x}.srt." for x in langs)),
         encoding="utf-8")

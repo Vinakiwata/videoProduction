@@ -57,7 +57,7 @@ def test_init_draft_has_todo_and_defaults(pproj):
     m = yaml.safe_load(f.read_text(encoding="utf-8"))
     assert m["made_for_kids"] is False and "Học sinh trung học" in m["made_for_kids_reason"]
     assert m["ai_disclosure"] is True and m["paid_promotion"] is False and m["language"] == "vi"
-    assert m["youtube"]["title"] == "TODO" and m["youtube"]["category"] == "Education"
+    assert m["youtube"]["title"] == "TODO" and m["youtube"]["category"] == "Science & Technology"
     f.write_text(f.read_text(encoding="utf-8").replace("TODO", "đã viết", 1), encoding="utf-8")
     pk.init(pproj)                                                      # không ghi đè bản đã sửa
     assert "đã viết" in f.read_text(encoding="utf-8")
