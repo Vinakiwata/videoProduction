@@ -1247,7 +1247,14 @@
      "recipe": "pulse_opacity",
      "lo": 0.05,
      "hi": 1.0,
-     "period_s": 2.0
+     "period_s": 1.2
+    },
+    {
+     "layer": "car",
+     "recipe": "bob",
+     "amp": 0,
+     "ax": 60,
+     "period_s": 2.4
     }
    ]
   },
@@ -1310,16 +1317,23 @@
     {
      "layer": "stars",
      "recipe": "twinkle",
-     "lo": 0.3,
+     "lo": 0.2,
      "hi": 1,
-     "period_s": 1.6
+     "period_s": 0.9
     },
     {
      "layer": "ring",
      "recipe": "pulse_opacity",
-     "lo": 0.4,
+     "lo": 0.2,
      "hi": 1.0,
-     "period_s": 1.4
+     "period_s": 1.0
+    },
+    {
+     "layer": "meteor",
+     "recipe": "bob",
+     "amp": 40,
+     "ax": 90,
+     "period_s": 1.8
     }
    ]
   },
@@ -1389,7 +1403,7 @@
    "motion": []
   }
  },
- "input_hash": "2c3ead2db866cffeeda7084238e26bb64adc21b225131c796d5cc4762a40c46a",
+ "input_hash": "363a94d5f5c6c793f4a81bdaeb7d87ee8dabca4787be1d18ca31828febc981f2",
  "font_files": [
   "BeVietnamPro-Bold.ttf",
   "BeVietnamPro-ExtraBold.ttf",

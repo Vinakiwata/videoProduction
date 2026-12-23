@@ -178,6 +178,7 @@ assets:
   kind: scene
   description: Toàn khung là ảnh phố đêm đã sáng rõ; lớp hạt nhiễu màu phủ trên nhạt dần đi
   layers:
+  - car
   - noise
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
@@ -187,7 +188,12 @@ assets:
     recipe: pulse_opacity
     lo: 0.05
     hi: 1.0
-    period_s: 2.0
+    period_s: 1.2
+  - layer: car
+    recipe: bob
+    amp: 0
+    ax: 60
+    period_s: 2.4
 - id: A-DO-RUN
   file: assets/A-DO-RUN.svg
   kind: scene
@@ -247,6 +253,7 @@ assets:
   description: 'Đồi đêm kín khung: trời đầy sao, dải ngân hà, cây hai mép; điện thoại đặt trên tảng đá giữa khung, vòng tiến trình quanh máy'
   layers:
   - stars
+  - meteor
   - ring
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
@@ -254,14 +261,19 @@ assets:
   motion:
   - layer: stars
     recipe: twinkle
-    lo: 0.3
+    lo: 0.2
     hi: 1
-    period_s: 1.6
+    period_s: 0.9
   - layer: ring
     recipe: pulse_opacity
-    lo: 0.4
+    lo: 0.2
     hi: 1.0
-    period_s: 1.4
+    period_s: 1.0
+  - layer: meteor
+    recipe: bob
+    amp: 40
+    ax: 90
+    period_s: 1.8
 - id: A-WIFI
   file: assets/A-WIFI.svg
   kind: scene

@@ -308,7 +308,8 @@ def c_xep_khop(p="xk"):
 # ---------- 9. Nhiễu mờ đi trên ảnh đã sáng ----------
 def c_nhieu_mo(p="nm"):
     base = pho_dem(p, 6, lit=0.7) + f'<rect width="540" height="960" fill="{SAND}" fill-opacity="0.08"/>'
-    return svg(defs(p), base, g("noise", nhieu_hat(7, 320)), goc_ngam())
+    car = xe(150, 836, ORG)
+    return svg(defs(p), base, g("car", car), g("noise", nhieu_hat(7, 320)), goc_ngam())
 
 
 # ---------- 10. Máy đo tay run: màn hình hiện đường rung ----------
@@ -357,7 +358,8 @@ def c_sao_troi(p="st"):
     phone = f'<g transform="rotate(-16 280 660)"><rect x="210" y="630" width="150" height="64" rx="14" fill="{GR3}"/><rect x="217" y="637" width="136" height="50" rx="9" fill="url(#{p}screen)"/><circle cx="345" cy="662" r="8" fill="{NAVY}"/></g>'
     ring = (f'<circle cx="280" cy="520" r="70" fill="none" stroke="{W}" stroke-opacity="0.35" stroke-width="12"/>'
             f'<path d="M280 450 A70 70 0 1 1 210 520" stroke="{ORG}" stroke-width="12" fill="none"{RC}/><circle cx="280" cy="520" r="10" fill="{ORG}"/><path d="M280 520 L280 474 M280 520 L312 520" stroke="{W}" stroke-width="7"{RC}/>')
-    return svg(defs(p), o, milky, g("stars", stars), land, rock, phone, g("ring", ring))
+    meteor = f'<path d="M120 200 L230 250" stroke="{W}" stroke-width="5"{RC}/><circle cx="230" cy="250" r="6" fill="{W}"/>'
+    return svg(defs(p), o, milky, g("stars", stars), g("meteor", meteor), land, rock, phone, g("ring", ring))
 
 
 # ---------- 13. Teaser Wi-Fi: sóng toả xuyên tường ----------
@@ -412,10 +414,10 @@ MOTION = {
     "A-ANH-TOI": [_T("noise", 0.3, 0.25)],
     "A-NHIEU-TAM": [_B("photos", 4, 6, 0.7)],
     "A-XEP-KHOP": [_B("slideL", 0, 30, 1.2), _B("slideR", 0, 30, 1.2), _P("x", 0.3, 0.7)],
-    "A-NHIEU-MO": [_P("noise", 0.05, 2.0)],
+    "A-NHIEU-MO": [_P("noise", 0.05, 1.2), _B("car", 0, 60, 2.4)],
     "A-DO-RUN": [_A("wave", 70, 0.6, 9, "#FFFFFF"), _T("bars", 0.3, 0.4)],
     "A-VUNG-LAU": [_B("hand", 4, 6, 0.25), _T("stars", 0.3, 1.4), _P("bar2", 0.5, 1.2)],
-    "A-SAO-TROI": [_T("stars", 0.3, 1.6), _P("ring", 0.4, 1.4)],
+    "A-SAO-TROI": [_T("stars", 0.2, 0.9), _P("ring", 0.2, 1.0), _B("meteor", 40, 90, 1.8)],
     "A-WIFI": [_P("w0", 0.15, 0.9), _P("w1", 0.15, 1.1), _P("w2", 0.15, 1.3)],
     "A-NEN-KET": [_B("leaves", 3, 5, 2.2)],
 }

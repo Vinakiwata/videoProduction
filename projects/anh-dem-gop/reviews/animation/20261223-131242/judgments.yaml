@@ -1,0 +1,44 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 19 asset = assets.yaml 19 mục: 14 cảnh SVG (canh.py), nút
+    THEO DÕI, 4 PNG linh vật chép từ kho kênh. Ghép đủ 17 khung bằng hình thật theo
+    toạ độ storyboard (/tmp/sx_ghep.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ ghép 17 khung. Đã sửa trước khi duyệt: QC lần đầu đo đoạn gần
+    tĩnh 5,9 s (nhiễu mờ) và 4,9 s (đồi sao) nên thêm ô tô chạy và sao băng; mặt trăng
+    nằm sau tấm chữ ở mọi cảnh phố nên dời xuống (470, 300); ảnh ''tối'' trong lưới
+    15 tấm bị phủ tối quá thành khung trống, giảm lớp phủ còn 55% để vẫn thấy phố
+    mờ. Mọi cảnh tràn bốn mép: nhà và đèn đường ở hai mép, đường có xe hoặc bàn gỗ
+    ở dải dưới.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động có chu kỳ khác nhau: chồng ảnh khung đầu đung đưa 1,6 s;
+    ba cột lưới ảnh nhấp nháy lệch nhịp 0,5/0,6/0,7 s, mũi tên nảy 0,6 s; tay rung
+    6–8 px mỗi 0,25 s; tia sáng chạy dọc đường vào ống kính 0,8 s, ô cảm biến sáng
+    dần 1,2 s; ảnh nhoè trượt 10 px; hạt nhiễu nhấp nháy 0,25 s; ảnh trượt vào chồng
+    30 px 1,2 s; nhiễu mờ đi 1,2 s kèm ô tô chạy ngang 60 px 2,4 s; chấm chạy dọc
+    đường rung 0,6 s; sao 0,9–1,4 s, sao băng lướt 90 px 1,8 s; vòng tiến trình 1,0
+    s; ba vòng sóng Wi-Fi lệch nhịp.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn với lời: S01-02 lưới 15 tấm nhấp
+    nháy như đang chụp; S01-03 tay rung; S02-01 tia sáng rơi xuống cảm biến; S02-02
+    lớp ảnh nhoè trượt; S02-03 hạt nhiễu lấm tấm; S03-02 ảnh trượt vào chồng và mảnh
+    lệch bị gạch; S03-03 nhiễu nhạt dần; S04-01 đường rung chạy trên màn hình; S04-02
+    tay run trên, máy trên đá dưới; S04-03 vòng thời gian quanh máy.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: Cảnh có khối bằng gradient trong brand + scene_palette (≤ 16 màu, ANI-A03
+    đạt); nút dùng màu nhận diện; phố đêm dùng chung hàm pho_dem() (cả ảnh thu nhỏ
+    trong khung ảnh), tay cầm máy tay_dt(), khung ảnh anh(), bàn gỗ ban_go().
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox 540×960 cho cảnh toàn khung; nút 520×185
+    cho ô 40%×8%; linh vật PNG 512 px hiện ở 216 px.
+  fix: ''
