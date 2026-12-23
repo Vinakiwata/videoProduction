@@ -137,7 +137,7 @@ def sources(project: Path, params: dict) -> CheckResult:
     miss = [s["id"] for s in src if s.get("url") and s["url"] not in full]
     if miss:
         return CheckResult("fail", "nguon_tham_khao.txt thiếu link nguồn: " + ", ".join(miss) + ".")
-    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip() for s in src))
+    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip().rstrip(".") for s in src))
     lack = [o for o in orgs if o not in t]
     if lack:
         return CheckResult("fail", "youtube.txt thiếu tên nguồn: " + ", ".join(lack) + ".")

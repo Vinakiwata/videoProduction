@@ -140,7 +140,7 @@ def texts(project: Path, meta: dict) -> dict[str, str]:
     ai = ai_line(project)
     yt, tk, rl = meta["youtube"], meta["tiktok"], meta["reels"]
     tags = lambda d: " ".join(d.get("hashtags") or [])
-    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip() for s in src))      # mỗi tổ chức một lần
+    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip().rstrip(".") for s in src))      # mỗi tổ chức một lần
 
     yt_body = [yt["description"].strip()]
     if ai:

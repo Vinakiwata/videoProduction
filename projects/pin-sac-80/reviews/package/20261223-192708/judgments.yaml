@@ -1,0 +1,36 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920, 168 KB) thu về 108×192: chữ ''cố tình
+    chậm?'' đọc được, điện thoại với vạch pin xanh ''80%'' và đoạn cam ở cuối nhận
+    ra; nhãn loạt nhỏ nhưng còn đọc được. Ảnh đúng nội dung (vạch dừng 80% ở 0–3 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Điện thoại của bạn cố tình sạc chậm ở 80%'' 41 ký tự, câu khẳng
+    định nói với ''bạn'' theo luật đặt tên mới, có từ khoá ''sạc'', ''80%''; khớp
+    câu móc và ảnh bìa ''cố tình chậm?''; video trả lời ở 7–40 s và 44–50 s. TikTok
+    móc ''không phải sạc hỏng, bí mật bên trong viên pin'' (có ở 7,4 s); Reels móc
+    bằng câu hỏi vì sao. bộ hashtag cố định #khoahoc #suthatthuvi + 1 hashtag ngách,
+    YouTube thêm #shorts (4 thẻ).'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt theo góp ý tối ưu 23/12/2026: mô tả 2 dòng có câu hỏi gốc
+    "vì sao…" làm từ khoá, ý chính của video và tập sau; một dòng tên nguồn, không
+    link (link đầy đủ và ghi công ở nguon_tham_khao.txt, PKG-A06 đạt); có câu hỏi
+    để ghim bình luận gắn với đời sống người xem.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; video không nêu sản phẩm hay thương hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''
