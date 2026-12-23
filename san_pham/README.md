@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **52** video.
+Tổng cộng: **53** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="pin-sac-80/thumbnail.jpg" width="60"> | **Vì sao sạc tới 80% thì pin chậm lại?** (`pin-sac-80`) | 65,1 giây | 89/100 | 12/12 | 2026-12-23 | [pin-sac-80_goi_dang.zip](pin-sac-80/pin-sac-80_goi_dang.zip) (13,0 MB) |
 | <img src="cu-khong-dao-mat/thumbnail.jpg" width="60"> | **Mắt cú là hai cái ống, nên cú phải quay cả đầu** (`cu-khong-dao-mat`) | 72,8 giây | 88/100 | 12/12 | 2026-12-22 | [cu-khong-dao-mat_goi_dang.zip](cu-khong-dao-mat/cu-khong-dao-mat_goi_dang.zip) (14,0 MB) |
 | <img src="cay-thong-giang-sinh/thumbnail.jpg" width="60"> | **Vì sao cây thông là cây của Giáng Sinh?** (`cay-thong-giang-sinh`) | 65,3 giây | 89/100 | 12/12 | 2026-12-22 | [cay-thong-giang-sinh_goi_dang.zip](cay-thong-giang-sinh/cay-thong-giang-sinh_goi_dang.zip) (13,4 MB) |
 | <img src="kem-danh-rang-nuoc-cam/thumbnail.jpg" width="60"> | **Đánh răng xong uống nước cam thấy đắng** (`kem-danh-rang-nuoc-cam`) | 73,4 giây | 86/100 | 12/12 | 2026-12-18 | [kem-danh-rang-nuoc-cam_goi_dang.zip](kem-danh-rang-nuoc-cam/kem-danh-rang-nuoc-cam_goi_dang.zip) (13,9 MB) |
