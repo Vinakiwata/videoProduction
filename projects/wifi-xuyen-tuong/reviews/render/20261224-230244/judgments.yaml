@@ -1,0 +1,13 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Đối chiếu khung trích với contact.png của 07 ở các mốc 0; 2,9; 7,0; 13,1;
+    19,9; 27,7; 34,3; 41,9; 47,1; 56,0 s: cùng bố cục và màu. Khung 0 đủ chữ ''Wi-Fi
+    là ánh sáng?'', nhãn loạt, sóng Wi-Fi xuyên tường, chùm đèn dừng ở tường, Khỉ
+    (là ảnh bìa). RND-A04 đạt (không đứng hình > 4 s), RND-A06 PSNR độ sáng ≥ 40 dB.'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '1776 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Vùng cắt cỡ thật 540×540
+    ở 30 s (sóng cam chạy qua lưới thép bê tông, tủ sắt): nét sóng và chấm trắng sắc,
+    không vỡ khối.'
+  fix: ''

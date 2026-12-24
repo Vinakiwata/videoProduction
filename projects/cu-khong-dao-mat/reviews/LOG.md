@@ -24,3 +24,16 @@
 | 2026-12-22T22:36:45+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261222-223642/report.md](mix/20261222-223642/report.md) |
 | 2026-12-22T22:37:58+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261222-223747/report.md](final/20261222-223747/report.md) |
 | 2026-12-22T22:38:18+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261222-223817/report.md](package/20261222-223817/report.md) |
+| 2026-12-23T22:29:41+07:00 | brief | ✅ ĐẠT | 100 | — | [brief/20261223-222940/report.md](brief/20261223-222940/report.md) |
+| 2026-12-23T22:29:43+07:00 | script | ✅ ĐẠT | 100 | — | [script/20261223-222942/report.md](script/20261223-222942/report.md) |
+| 2026-12-23T22:29:49+07:00 | design | ✅ ĐẠT | 100 | — | [design/20261223-222947/report.md](design/20261223-222947/report.md) |
+| 2026-12-23T22:30:02+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-223001/report.md](animatic/20261223-223001/report.md) |
+| 2026-12-23T22:56:00+07:00 | animatic | ✅ ĐẠT | 100 | — | [animatic/20261223-225559/report.md](animatic/20261223-225559/report.md) |
+| 2026-12-23T22:56:03+07:00 | voice | ✅ ĐẠT | 100 | — | [voice/20261223-225601/report.md](voice/20261223-225601/report.md) |
+| 2026-12-23T22:56:11+07:00 | timeline | ✅ ĐẠT | 100 | — | [timeline/20261223-225610/report.md](timeline/20261223-225610/report.md) |
+| 2026-12-23T22:56:19+07:00 | animation | ✅ ĐẠT | 100 | — | [animation/20261223-225617/report.md](animation/20261223-225617/report.md) |
+| 2026-12-23T22:56:48+07:00 | presentation | ✅ ĐẠT | 100 | — | [presentation/20261223-225647/report.md](presentation/20261223-225647/report.md) |
+| 2026-12-23T22:58:56+07:00 | render | ✅ ĐẠT | 100 | — | [render/20261223-225811/report.md](render/20261223-225811/report.md) |
+| 2026-12-23T22:59:10+07:00 | mix | ✅ ĐẠT | 100 | — | [mix/20261223-225907/report.md](mix/20261223-225907/report.md) |
+| 2026-12-23T22:59:59+07:00 | final | ✅ ĐẠT | 100 | — | [final/20261223-225947/report.md](final/20261223-225947/report.md) |
+| 2026-12-23T23:00:18+07:00 | package | ✅ ĐẠT | 100 | — | [package/20261223-230016/report.md](package/20261223-230016/report.md) |

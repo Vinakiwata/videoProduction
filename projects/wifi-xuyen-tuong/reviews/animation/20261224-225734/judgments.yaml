@@ -1,0 +1,43 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 18 asset = assets.yaml 18 mục: 13 cảnh SVG (canh.py), nút
+    THEO DÕI, 4 PNG linh vật chép từ kho kênh (logo màn kết là logo mới Khỉ Hỏi Vì
+    Sao). Ghép đủ 17 khung bằng hình thật theo toạ độ storyboard (/tmp/sx_ghep.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ ghép 17 khung. Đã sửa trước khi duyệt: khung đầu Khỉ che đèn
+    bàn nên dời bộ phát lên kệ cao (y 354) và đèn lên tủ, chùm sáng dừng ở tường nằm
+    phía trên Khỉ. Mọi cảnh tràn bốn mép: kệ sách hoặc tường gạch ở hai mép, sàn gỗ
+    hoặc tủ bếp ở dải dưới.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động có chu kỳ khác nhau: 5 vòng sóng Wi-Fi sáng lần lượt 0,9–1,5
+    s; chấm chạy dọc hai con sóng 0,9 s; tia sáng nhấp nháy 0,7 s, thước kẻ sáng 1
+    s; gợn sóng trong kính lúp nhấp nháy 0,5 s; chấm chạy dọc sóng bút chì 1 s; sóng
+    dài đi qua tường và cửa 1,2 s, sóng ngắn nhấp nháy; sóng dội ở tấm kim loại 0,9
+    s; sóng nhỏ dần qua bê tông, tủ sắt, gương 1 s; sóng lò và bộ phát đập lệch nhịp;
+    sóng dội trong lò 0,8 s, hơi canh bốc; Wi-Fi điện thoại chập chờn 0,6 s, vòng
+    quay chờ quay 1 s; các khung video trượt 1,2 s.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn với lời: S01-01 sóng Wi-Fi đi qua
+    tường; S01-02 hai con sóng cùng chạy về đích; S02-01 gợn sóng ánh sáng li ti trong
+    kính lúp; S02-02 chấm chạy dọc sóng dài bằng bút chì; S02-03 sóng dài đi qua tường
+    gạch và cửa gỗ, nhỏ dần; S03-01 sóng dội ở kim loại; S03-02 sóng nhỏ dần qua ba
+    vật; S04-02 sóng dội trong vỏ lò; S04-03 Wi-Fi chập chờn và vòng quay chờ.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: Cảnh có khối bằng gradient trong brand + scene_palette (≤ 16 màu, ANI-A03
+    đạt); nút dùng màu nhận diện; sóng Wi-Fi dùng chung hàm cung() màu cam, đường
+    sin sin_d(), bộ phát bo_phat(), tường gạch tuong_gach(), bếp bep() và lò lo_vs()
+    cho cả ba cảnh bếp.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox 540×960 cho cảnh toàn khung; nút 520×185
+    cho ô 40%×8%; linh vật PNG 512 px hiện ở 216 px.
+  fix: ''

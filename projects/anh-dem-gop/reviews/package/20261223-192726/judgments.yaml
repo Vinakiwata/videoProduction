@@ -1,0 +1,35 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920) thu về 108×192: chữ ''không phải 1
+    tấm?'' đọc được, điện thoại có ảnh phố sáng trên màn hình và chồng ảnh viền trắng
+    phía sau nhận ra; nhãn loạt nhỏ nhưng còn đọc được. Ảnh đúng nội dung (0–2,3 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Ảnh đêm bạn vừa chụp không phải là một tấm ảnh'' 46 ký tự,
+    câu khẳng định nói với ''bạn'' theo luật đặt tên, có từ khoá ''ảnh đêm'', ''chụp'';
+    khớp câu móc và ảnh bìa; video trả lời ở 2,3–7 s và 22–35 s. TikTok móc bằng ''15
+    tấm gộp lại'' (có ở 2,3 s); Reels móc bằng câu hỏi vì sao. bộ hashtag cố định
+    #khoahoc #suthatthuvi + 1 hashtag ngách, YouTube thêm #shorts (4 thẻ).'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt theo góp ý tối ưu 23/12/2026: mô tả 2 dòng có câu hỏi gốc
+    "vì sao…" làm từ khoá, ý chính của video và tập sau; một dòng tên nguồn, không
+    link (link đầy đủ và ghi công ở nguon_tham_khao.txt, PKG-A06 đạt); có câu hỏi
+    để ghim bình luận gắn với đời sống người xem.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; video không nêu sản phẩm hay thương hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''

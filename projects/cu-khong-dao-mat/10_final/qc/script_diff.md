@@ -21,4 +21,4 @@ Kết quả: **KHỚP** (18/18 mục khớp)
 | S05-01 | khớp | Cú đổi đôi mắt đảo được lấy đôi mắt ống nhìn đêm, rồi bù lại bằng một cái cổ đặc biệt. | Cú đổi đôi mắt đảo được lấy đôi mắt ống nhìn đêm, rồi bù lại bằng một cái cổ đặc biệt. |
 | S05-02 | khớp | Còn cổ người thì không có mấy mẹo đó, nên đừng bao giờ vặn cổ thật mạnh nhé. | Còn cổ người thì không có mấy mẹo đó, nên đừng bao giờ vặn cổ thật mạnh nhé. |
 | S05-04 | khớp | Tập sau: vì sao khỉ đít đỏ lại có cái mông đỏ rực? | Tập sau: vì sao khỉ đít đỏ lại có cái mông đỏ rực? |
-| S05-05 | khớp | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! |
+| S05-05 | khớp | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! |

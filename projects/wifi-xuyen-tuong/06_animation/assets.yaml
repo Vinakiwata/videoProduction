@@ -1,0 +1,391 @@
+assets:
+- id: A-NHA-CAT
+  file: assets/A-NHA-CAT.svg
+  kind: scene
+  description: 'Căn nhà cắt đôi kín khung: phòng trái có đèn bàn, chùm sáng vàng dừng lại ở bức tường gạch giữa nhà; bộ phát Wi-Fi trên kệ phòng trái toả các vòng sóng cam đi xuyên tường sang phòng phải
+    nơi có điện thoại trên ghế sofa; sàn gỗ dải dưới'
+  layers:
+  - beam
+  - w0
+  - w1
+  - w2
+  - w3
+  - w4
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: w0
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.9
+  - layer: w1
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.05
+  - layer: w2
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.2
+  - layer: w3
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.35
+  - layer: w4
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.5
+  - layer: beam
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.6
+- id: A-HAI-SONG
+  file: assets/A-HAI-SONG.svg
+  kind: scene
+  description: 'Hành lang trong nhà kín khung: hai con sóng chạy song song từ trái sang phải, trên là sóng cam dài thưa từ bộ phát, dưới là sóng vàng ngắn dày từ bóng đèn, cùng chạm vạch đích ca rô bên
+    phải'
+  layers:
+  - run1
+  - run2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: run1
+    recipe: along
+    path: flow
+    spacing: 120
+    period_s: 0.9
+    shape: dot
+    r: 11
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: run2
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.9
+    shape: dot
+    r: 8
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+- id: A-TUONG
+  file: assets/A-TUONG.svg
+  kind: scene
+  description: 'Cận cảnh bức tường gạch đứng giữa khung, kín khung: chùm sáng từ trái đập vào tường và dừng, vài tia dội ngược; các vòng sóng Wi-Fi đi xuyên qua sang bên phải; thước kẻ vàng hiện phía dưới'
+  layers:
+  - beam
+  - w0
+  - w1
+  - w2
+  - w3
+  - ruler
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: w0
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.9
+  - layer: w1
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.05
+  - layer: w2
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.2
+  - layer: w3
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.35
+  - layer: beam
+    recipe: twinkle
+    lo: 0.5
+    hi: 1
+    period_s: 0.7
+  - layer: ruler
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.0
+- id: A-KINH-LUP
+  file: assets/A-KINH-LUP.svg
+  kind: scene
+  description: 'Bàn gỗ kín khung trước tường: thước kẻ mi li mét nằm ngang, kính lúp lớn soi một vạch mi li mét, trong kính là gợn sóng ánh sáng li ti dày đặc'
+  layers:
+  - wave
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.5
+- id: A-BUT-CHI
+  file: assets/A-BUT-CHI.svg
+  kind: scene
+  description: 'Bàn gỗ kín khung: cây bút chì nằm ngang, phía trên là một con sóng Wi-Fi cam dài đúng bằng cây bút, thước kẻ bên dưới'
+  layers:
+  - wave
+  - run
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wave
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.2
+  - layer: run
+    recipe: along
+    path: flow
+    spacing: 90
+    period_s: 1.0
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+- id: A-VAT-LIEU
+  file: assets/A-VAT-LIEU.svg
+  kind: scene
+  description: 'Hai phòng kín khung: bên trái tường gạch, bên phải cánh cửa gỗ; tia sáng ngắn dội lại ở cả hai, con sóng Wi-Fi dài đi qua, nhỏ đi một chút ở phía sau'
+  layers:
+  - short
+  - run
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: run
+    recipe: along
+    path: flow
+    spacing: 80
+    period_s: 1.2
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: short
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.5
+- id: A-KIM-LOAI
+  file: assets/A-KIM-LOAI.svg
+  kind: scene
+  description: 'Phòng kín khung: tấm kim loại lớn dựng giữa phòng, sóng Wi-Fi cam đập vào và dội ngược lại, phía sau tấm kim loại không còn sóng'
+  layers:
+  - w0
+  - w1
+  - w2
+  - back
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: w0
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.9
+  - layer: w1
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.05
+  - layer: w2
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.2
+  - layer: back
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 0.9
+- id: A-BE-TONG
+  file: assets/A-BE-TONG.svg
+  kind: scene
+  description: 'Mặt cắt kín khung: tường bê tông có lưới cốt thép, tủ sắt, tấm gương lớn xếp từ trên xuống; con sóng Wi-Fi nhỏ dần qua từng vật'
+  layers:
+  - run
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: run
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 1.0
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+- id: A-BEP
+  file: assets/A-BEP.svg
+  kind: scene
+  description: 'Bếp kín khung: tủ bếp, lò vi sóng trên mặt bếp, bộ phát Wi-Fi trên kệ gần đó; cả hai toả vòng sóng cùng màu cam'
+  layers:
+  - m
+  - r
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: m
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.9
+  - layer: r
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.1
+- id: A-LO-CAT
+  file: assets/A-LO-CAT.svg
+  kind: scene
+  description: 'Mặt cắt lò vi sóng kín khung trong bếp: vỏ kim loại, cửa có lưới chấm, sóng dội qua lại bên trong, bát canh bốc hơi trên đĩa xoay'
+  layers:
+  - steam
+  - run
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: run
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.8
+    shape: dot
+    r: 9
+    fade: 0.2
+    opacity: 1
+    color: '#FF7A2F'
+  - layer: steam
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+- id: A-CHAP-CHON
+  file: assets/A-CHAP-CHON.svg
+  kind: scene
+  description: 'Bếp kín khung: lò vi sóng đang chạy sáng đèn; điện thoại trên mặt bếp, biểu tượng Wi-Fi nhấp nháy, video đứng với vòng quay chờ'
+  layers:
+  - glow
+  - wifi
+  - spin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: wifi
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 0.6
+  - layer: glow
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.8
+  - layer: spin
+    recipe: rotate
+    center:
+    - 405
+    - 590
+    period_s: 1.0
+- id: A-LUOT
+  file: assets/A-LUOT.svg
+  kind: scene
+  description: 'Teaser: phòng ngủ tối kín khung, điện thoại cầm tay sáng màn hình, các khung video trượt lên như vòng quay may rủi, ngón tay lướt'
+  layers:
+  - cards
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cards
+    recipe: bob
+    amp: 40
+    ax: 0
+    period_s: 1.2
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — Wi-Fi là ánh sáng?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — lò vi sóng cùng dải
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — ánh sáng sóng dài
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''

@@ -55,7 +55,7 @@
 | 00:42.8 | S05-01 | 🎙️ giọng | Vậy ảnh đêm không phải một khoảnh khắc, mà là vài giây được gộp lại. <sub>[SRC1]</sub> | Quay lại cảnh khung đầu: chồng ảnh chập thành ảnh sáng trên màn hình; Khỉ vui |  | 3.3 |
 | 00:46.1 | S05-02 | 🔇 im lặng |  | Giữ hình ảnh sáng trên màn hình |  | 0.6 |
 | 00:46.7 | S05-03 | 🎙️ giọng | Tập sau: Wi-Fi nhà bạn là một loại ánh sáng mà mắt không nhìn thấy. | Teaser: bộ phát Wi-Fi trong phòng toả các vòng sóng xuyên qua tường | pop | 3.3 |
-| 00:50.0 | S05-04 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | pop | 2.5 |
+| 00:50.0 | S05-04 | 🎙️ giọng | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI | pop | 2.5 |
 
 **Tổng thời lượng: 52.5 giây**
 

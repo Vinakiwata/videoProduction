@@ -3,13 +3,14 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **54** video.
+Tổng cộng: **55** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
-| <img src="anh-dem-gop/thumbnail.jpg" width="60"> | **Ảnh đêm bạn vừa chụp không phải là một tấm ảnh** (`anh-dem-gop`) | 58,7 giây | 89/100 | 12/12 | 2026-12-23 | [anh-dem-gop_goi_dang.zip](anh-dem-gop/anh-dem-gop_goi_dang.zip) (16,2 MB) |
-| <img src="pin-sac-80/thumbnail.jpg" width="60"> | **Vì sao sạc tới 80% thì pin chậm lại?** (`pin-sac-80`) | 65,1 giây | 89/100 | 12/12 | 2026-12-23 | [pin-sac-80_goi_dang.zip](pin-sac-80/pin-sac-80_goi_dang.zip) (13,0 MB) |
-| <img src="cu-khong-dao-mat/thumbnail.jpg" width="60"> | **Mắt cú là hai cái ống, nên cú phải quay cả đầu** (`cu-khong-dao-mat`) | 72,8 giây | 88/100 | 12/12 | 2026-12-22 | [cu-khong-dao-mat_goi_dang.zip](cu-khong-dao-mat/cu-khong-dao-mat_goi_dang.zip) (14,0 MB) |
+| <img src="wifi-xuyen-tuong/thumbnail.jpg" width="60"> | **Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy** (`wifi-xuyen-tuong`) | 59,2 giây | 88/100 | 12/12 | 2026-12-24 | [wifi-xuyen-tuong_goi_dang.zip](wifi-xuyen-tuong/wifi-xuyen-tuong_goi_dang.zip) (10,5 MB) |
+| <img src="anh-dem-gop/thumbnail.jpg" width="60"> | **Ảnh đêm bạn vừa chụp không phải là một tấm ảnh** (`anh-dem-gop`) | 58,9 giây | 89/100 | 12/12 | 2026-12-24 | [anh-dem-gop_goi_dang.zip](anh-dem-gop/anh-dem-gop_goi_dang.zip) (16,2 MB) |
+| <img src="pin-sac-80/thumbnail.jpg" width="60"> | **Vì sao sạc tới 80% thì pin chậm lại?** (`pin-sac-80`) | 65,2 giây | 89/100 | 12/12 | 2026-12-24 | [pin-sac-80_goi_dang.zip](pin-sac-80/pin-sac-80_goi_dang.zip) (13,1 MB) |
+| <img src="cu-khong-dao-mat/thumbnail.jpg" width="60"> | **Mắt cú là hai cái ống, nên cú phải quay cả đầu** (`cu-khong-dao-mat`) | 72,8 giây | 88/100 | 12/12 | 2026-12-23 | [cu-khong-dao-mat_goi_dang.zip](cu-khong-dao-mat/cu-khong-dao-mat_goi_dang.zip) (14,0 MB) |
 | <img src="cay-thong-giang-sinh/thumbnail.jpg" width="60"> | **Vì sao cây thông là cây của Giáng Sinh?** (`cay-thong-giang-sinh`) | 65,3 giây | 89/100 | 12/12 | 2026-12-22 | [cay-thong-giang-sinh_goi_dang.zip](cay-thong-giang-sinh/cay-thong-giang-sinh_goi_dang.zip) (13,4 MB) |
 | <img src="kem-danh-rang-nuoc-cam/thumbnail.jpg" width="60"> | **Đánh răng xong uống nước cam thấy đắng** (`kem-danh-rang-nuoc-cam`) | 73,4 giây | 86/100 | 12/12 | 2026-12-18 | [kem-danh-rang-nuoc-cam_goi_dang.zip](kem-danh-rang-nuoc-cam/kem-danh-rang-nuoc-cam_goi_dang.zip) (13,9 MB) |
 | <img src="ech-nuot-bang-mat/thumbnail.jpg" width="60"> | **Ếch nuốt mồi bằng chính đôi mắt** (`ech-nuot-bang-mat`) | 71,7 giây | 86/100 | 12/12 | 2026-12-18 | [ech-nuot-bang-mat_goi_dang.zip](ech-nuot-bang-mat/ech-nuot-bang-mat_goi_dang.zip) (13,5 MB) |

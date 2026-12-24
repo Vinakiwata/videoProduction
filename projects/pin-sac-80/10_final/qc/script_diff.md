@@ -18,4 +18,4 @@ Kết quả: **KHỚP** (15/15 mục khớp)
 | S04-03 | khớp | Vì pin nằm ở mức đầy càng lâu, càng nhanh hao mòn. | Vì pin nằm ở mức đầy càng lâu, càng nhanh hao mòn. |
 | S05-01 | khớp | Vậy chậm lại ở tám mươi phần trăm không phải lỗi, mà là cách giữ pin bền lâu. | Vậy chậm lại ở tám mươi phần trăm không phải lỗi, mà là cách giữ pin bền lâu. |
 | S05-03 | khớp | Tập sau: ảnh chụp đêm sáng như ngày, thật ra là nhiều tấm ảnh gộp lại. | Tập sau: ảnh chụp đêm sáng như ngày, thật ra là nhiều tấm ảnh gộp lại. |
-| S05-04 | khớp | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! |
+| S05-04 | khớp | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! |

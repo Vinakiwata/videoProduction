@@ -1,0 +1,192 @@
+meta:
+  title: Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao Wi-Fi xuyên tường mà ánh sáng thì không (cả hai là sóng điện từ, chỉ khác độ dài sóng; vật liệu chặn hay cho qua tuỳ độ dài sóng; kim loại và bê tông cốt thép làm Wi-Fi yếu hẳn; lò vi sóng dùng sóng cùng dải nên có thể làm Wi-Fi chập chờn), và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.
+  pronunciation:
+    Wi-Fi: oai phai
+    Shorts: sót
+sources:
+- id: SRC1
+  title: NASA Imagine the Universe - The Electromagnetic Spectrum
+  url: https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum1.html
+  accessed: '2026-12-23'
+  note: Ánh sáng nhìn thấy của bóng đèn và sóng vô tuyến của đài phát đều là bức xạ điện từ; sóng vô tuyến, tia gamma và ánh sáng nhìn thấy không khác nhau về bản chất
+- id: SRC2
+  title: 'NASA Science - Basics of Space Flight, Chapter 6: Electromagnetics'
+  url: https://science.nasa.gov/learn/basics-of-space-flight/chapter6-2/
+  accessed: '2026-12-23'
+  note: Mọi sóng điện từ lan truyền với tốc độ ánh sáng; bước sóng bằng tốc độ ánh sáng chia tần số (2,4 GHz → khoảng 12,5 cm)
+- id: SRC3
+  title: NASA Science - Tour of the Electromagnetic Spectrum (Wave Behaviors, Visible Light)
+  url: https://science.nasa.gov/ems
+  accessed: '2026-12-23'
+  note: Sóng trên cả phổ điện từ có thể bị truyền qua, phản xạ hay hấp thụ tuỳ thành phần của vật gặp phải; sóng vô tuyến dài nhất phổ; mắt chỉ thấy một phần nhỏ gọi là ánh sáng nhìn thấy (bước sóng khoảng 400–700 nanomet)
+- id: SRC4
+  title: Jisc - Battling Wi-Fi Interference (Loughborough University, 2014)
+  url: https://community.jisc.ac.uk/printpdf/3801
+  accessed: '2026-12-23'
+  note: Wi-Fi dùng dải 2,4 GHz và 5 GHz; sóng Wi-Fi đi qua tường khá tốt; bật lò vi sóng có thể làm mất kết nối, lỗi truyền ở dải 2,4 GHz
+- id: SRC5
+  title: Cisco - Identifying wireless interferers (Cisco Business Wireless)
+  url: https://www.cisco.com/c/en/us/support/docs/smb/wireless/CB-Wireless-Mesh/2073-interferers.html
+  accessed: '2026-12-23'
+  note: Vật cản vật lý như tường dày, bê tông, kim loại, gương làm yếu sóng; lò vi sóng là một loại nguồn nhiễu được nhận diện
+- id: SRC6
+  title: U.S. EPA RadTown - Non-Ionizing Radiation Used in Microwave Ovens
+  url: https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens
+  accessed: '2026-12-23'
+  note: Lò vi sóng dùng sóng vi ba, một dạng bức xạ điện từ; lò được chế tạo để sóng không thoát ra ngoài
+- id: SRC7
+  title: Internetnews - Dueling with Microwave Ovens
+  url: https://internetnews.com/communications/dueling-with-microwave-ovens
+  accessed: '2026-12-23'
+  note: Phần lớn lò vi sóng phát tín hiệu nằm trong cùng dải 2,4 GHz mà Wi-Fi dùng; thử đặt máy khách gần lò đang chạy, thông lượng giảm hơn 85%
+scenes:
+- id: S01
+  title: Móc
+  purpose: Wi-Fi là ánh sáng mắt không thấy; bí mật ở độ dài sóng
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Wi-Fi nhà bạn là ánh sáng, chỉ là mắt bạn không nhìn thấy.
+    visual: 'Khung 0: căn nhà cắt đôi, đèn bàn chiếu sáng một phòng, ánh sáng dừng ở bức tường; các vòng sóng Wi-Fi từ bộ phát đi xuyên tường sang phòng bên; Khỉ thắc mắc'
+    on_screen_text: Wi-Fi là ánh sáng?
+    source_ids:
+    - SRC1
+    - SRC3
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.9
+  - id: S01-02
+    kind: voice
+    text: Sóng Wi-Fi và ánh sáng đèn là cùng một loại sóng điện từ, chạy nhanh như nhau.
+    visual: Hai con sóng chạy song song từ bộ phát và từ bóng đèn, cùng tới vạch đích
+    on_screen_text: cùng một loại sóng
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 3.8
+  - id: S01-03
+    kind: voice
+    text: Vậy sao bức tường chặn được ánh sáng, mà không chặn được Wi-Fi? Bí mật nằm ở độ dài của mỗi con sóng.
+    visual: 'Tường gạch: tia sáng đập vào dừng lại, sóng Wi-Fi đi qua; thước kẻ hiện ra'
+    on_screen_text: 'bí mật: độ dài sóng'
+    source_ids:
+    - SRC3
+    est_duration_s: 5.1
+- id: S02
+  title: Độ dài sóng
+  purpose: Sóng ánh sáng cực ngắn, sóng Wi-Fi dài cỡ cây bút chì; vật liệu chặn hay cho qua tuỳ độ dài sóng
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Sóng ánh sáng cực ngắn, chưa tới một phần nghìn mi li mét.
+    visual: Kính lúp soi sợi sóng ánh sáng li ti bên cạnh thước mi li mét
+    on_screen_text: nhỏ hơn 0,001 mm
+    source_ids:
+    - SRC3
+    est_duration_s: 2.9
+  - id: S02-02
+    kind: voice
+    text: Còn sóng Wi-Fi dài khoảng mười hai xăng ti mét, cỡ một cây bút chì.
+    visual: Một con sóng Wi-Fi dài nằm cạnh cây bút chì trên bàn, bằng nhau
+    on_screen_text: dài cỡ bút chì
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 3.3
+  - id: S02-03
+    kind: voice
+    text: 'Mỗi vật liệu chặn hay cho qua tuỳ độ dài sóng: gạch và gỗ giữ lại ánh sáng, nhưng để sóng Wi-Fi đi qua, chỉ yếu đi một chút.'
+    visual: 'Bức tường gạch và cánh cửa gỗ: sóng ngắn dội lại, sóng dài đi qua, nhỏ đi'
+    on_screen_text: tường cho Wi-Fi qua
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 6.4
+- id: S03
+  title: Thứ chặn Wi-Fi
+  purpose: Kim loại, bê tông cốt thép, gương làm Wi-Fi yếu hẳn
+  segments:
+  - id: S03-01
+    kind: voice
+    text: 'Nhưng Wi-Fi cũng có khắc tinh: kim loại.'
+    visual: Sóng Wi-Fi đập vào tấm kim loại và dội lại
+    on_screen_text: 'khắc tinh: kim loại'
+    source_ids:
+    - SRC5
+    sfx:
+    - click
+    est_duration_s: 1.8
+  - id: S03-02
+    kind: voice
+    text: Tường bê tông có cốt thép, tủ sắt hay tấm gương lớn đều làm sóng yếu hẳn.
+    visual: Mặt cắt tường bê tông có lưới thép, tủ sắt, gương; sóng nhỏ dần qua từng vật
+    on_screen_text: bê tông, sắt, gương
+    source_ids:
+    - SRC5
+    est_duration_s: 3.8
+- id: S04
+  title: Lạ hơn nữa
+  purpose: Lò vi sóng dùng sóng cùng dải Wi-Fi; lọt ra chút ít là Wi-Fi chập chờn
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: lò vi sóng nhà bạn dùng sóng cùng dải với Wi-Fi.'
+    visual: 'Bếp: lò vi sóng cạnh bộ phát Wi-Fi; Khỉ ngạc nhiên'
+    on_screen_text: cùng dải sóng
+    source_ids:
+    - SRC7
+    - SRC6
+    est_duration_s: 3.1
+  - id: S04-02
+    kind: voice
+    text: Vỏ lò bằng kim loại, cửa có lưới, để giữ sóng ở trong mà làm nóng thức ăn.
+    visual: 'Mặt cắt lò: sóng dội qua lại trong vỏ kim loại, bát canh bốc hơi'
+    on_screen_text: vỏ kim loại giữ sóng
+    source_ids:
+    - SRC6
+    est_duration_s: 4.0
+  - id: S04-03
+    kind: voice
+    text: Nhưng chỉ cần lọt ra một chút, Wi-Fi gần đó đã có thể chập chờn khi lò đang chạy.
+    visual: Vạch sóng Wi-Fi trên điện thoại nhấp nháy, video đang xem bị đứng vòng quay
+    on_screen_text: lò chạy, Wi-Fi chập chờn
+    source_ids:
+    - SRC4
+    - SRC7
+    est_duration_s: 4.2
+- id: S05
+  title: Chốt
+  purpose: Wi-Fi là ánh sáng sóng dài, đủ dài để đi qua tường; tập sau lướt Shorts
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy Wi-Fi là một thứ ánh sáng có sóng thật dài, đủ dài để đi qua bức tường nhà bạn.
+    visual: 'Quay lại cảnh khung đầu: sóng Wi-Fi xuyên tường; Khỉ vui'
+    on_screen_text: ánh sáng sóng dài
+    source_ids:
+    - SRC3
+    est_duration_s: 4.4
+  - id: S05-02
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ hình sóng xuyên tường
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: lướt Shorts mãi không dừng, vì não bạn đang chơi một trò may rủi.'
+    visual: 'Teaser: ngón tay lướt màn hình điện thoại, các video trôi như vòng quay may rủi'
+    on_screen_text: 'Tập sau: lướt mãi'
+    sfx:
+    - pop
+    est_duration_s: 3.5
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - pop
+    est_duration_s: 2.7

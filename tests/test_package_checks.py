@@ -86,10 +86,18 @@ def test_thumbnail(built):
 @NEED
 def test_sources(built):
     assert run_check("package_sources", built, {}).status == "pass"
-    t = built / "11_package" / "youtube.txt"
-    t.write_text(t.read_text(encoding="utf-8").replace(URLS[1], ""), encoding="utf-8")
+    n = built / "11_package" / "nguon_tham_khao.txt"
+    n.write_text(n.read_text(encoding="utf-8").replace(URLS[1], ""), encoding="utf-8")
     r = run_check("package_sources", built, {})
     assert r.status == "fail" and "SRC2" in r.evidence
+
+
+@NEED
+def test_sources_no_links_in_description(built):
+    t = built / "11_package" / "youtube.txt"
+    t.write_text(t.read_text(encoding="utf-8") + "\nhttps://example.com\n", encoding="utf-8")
+    r = run_check("package_sources", built, {})
+    assert r.status == "fail" and "link" in r.evidence
 
 
 @NEED

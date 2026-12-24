@@ -20,6 +20,9 @@ DIR = "11_package"
 MAX_THUMB = 2_000_000
 CREDITS = "Font Be Vietnam Pro (SIL Open Font License). Tiếng động và hình minh hoạ tự tạo."
 PLATFORMS = ("youtube", "tiktok", "reels")
+# Bộ hashtag cố định của kênh (góp ý tối ưu 23/12/2026): người viết thêm 1 hashtag ngách của video.
+TAGS = ("#khoahoc", "#suthatthuvi")
+TAGS_YT = ("#shorts",) + TAGS
 REQUIRED = {"youtube": ("title", "description"), "tiktok": ("caption",), "reels": ("caption",)}
 
 
@@ -53,9 +56,9 @@ def init(project: Path) -> Path:
         "made_for_kids_reason": f"Khán giả theo brief: {aud} — không nhắm trẻ dưới 13 tuổi.",
         "ai_disclosure": bool((b.get("brand") or {}).get("ai_disclosure")),
         "paid_promotion": bool(b.get("is_advertising", False)),
-        "youtube": {"title": "TODO", "description": "TODO", "hashtags": [], "category": "Education"},
-        "tiktok": {"caption": "TODO", "hashtags": []},
-        "reels": {"caption": "TODO", "hashtags": []},
+        "youtube": {"title": "TODO", "description": "TODO", "hashtags": list(TAGS_YT), "category": "Science & Technology"},
+        "tiktok": {"caption": "TODO", "hashtags": list(TAGS)},
+        "reels": {"caption": "TODO", "hashtags": list(TAGS)},
     }
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text("# Chữ đăng cho từng nền tảng — viết thay các TODO. Tool tự nối nhãn AI, nguồn, ghi công khi `package build`.\n"
@@ -129,22 +132,28 @@ def ai_line(project: Path) -> str | None:
 
 
 def texts(project: Path, meta: dict) -> dict[str, str]:
-    """Chữ dán thẳng khi tải lên: phần người viết + nhãn AI + nguồn + ghi công + hashtag."""
+    """Chữ dán thẳng khi tải lên: phần người viết + nhãn AI + tên nguồn (không link) + hashtag.
+    Góp ý tối ưu 23/12/2026: mô tả Shorts ngắn, không chèn link ra ngoài nền tảng; link đầy đủ và ghi công
+    nằm ở nguon_tham_khao.txt (không đăng, để đối chiếu khi cần)."""
     script = load_yaml(project, "01_script/script.yaml") or {}
     src = script.get("sources") or []
     ai = ai_line(project)
     yt, tk, rl = meta["youtube"], meta["tiktok"], meta["reels"]
     tags = lambda d: " ".join(d.get("hashtags") or [])
+    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip().rstrip(".") for s in src))      # mỗi tổ chức một lần
 
-    yt_body = [yt["description"].strip(), ""]
+    yt_body = [yt["description"].strip()]
     if ai:
-        yt_body.append(ai)
-    yt_body += ["", "Nguồn tham khảo:"] + [f"- {s['title']}: {s['url']}" for s in src] + ["", CREDITS]
+        yt_body += ["", ai]
+    if orgs:
+        yt_body += ["", "Nguồn tham khảo: " + ", ".join(orgs) + "."]
     if tags(yt):
         yt_body += ["", tags(yt)]
     out = {"youtube": f"TIÊU ĐỀ: {yt['title'].strip()}\n\nMÔ TẢ:\n" + "\n".join(yt_body).strip() + "\n"}
+    pin = str(yt.get("pinned_comment") or "").strip()
+    if pin:
+        out["youtube"] += f"\nBÌNH LUẬN GHIM (đăng xong, tự bình luận câu này rồi ghim lên đầu):\n{pin}\n"
 
-    orgs = list(dict.fromkeys(s["title"].split(" - ")[0].strip() for s in src))      # mỗi tổ chức một lần
     short_src = "Nguồn: " + ", ".join(orgs) + "." if orgs else ""
     for k, d in (("tiktok", tk), ("reels", rl)):
         body = [d["caption"].strip(), ""]
@@ -155,6 +164,8 @@ def texts(project: Path, meta: dict) -> dict[str, str]:
         if tags(d):
             body += ["", tags(d)]
         out[k] = "\n".join(body).strip() + "\n"
+    out["nguon_tham_khao"] = ("Nguồn tham khảo đầy đủ (không đăng; để đối chiếu hoặc trả lời bình luận):\n"
+                              + "\n".join(f"- {s['title']}: {s['url']}" for s in src) + f"\n\n{CREDITS}\n")
     return out
 
 
@@ -174,6 +185,7 @@ def export_thumbnail(src: Path, dst: Path) -> Path:
 UPLOAD = """# Hướng dẫn tải lên — {title}
 
 Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong youtube.txt, tiktok.txt, reels.txt.
+nguon_tham_khao.txt có link nguồn đầy đủ: không đăng, dùng để đối chiếu hoặc trả lời khi có người hỏi nguồn.
 
 ## YouTube Shorts (YouTube Studio trên máy tính)
 1. Tải video.mp4 lên (dọc 9:16, {dur} giây → tự nhận là Shorts).
@@ -184,6 +196,7 @@ Gói này dựng từ master đã qua QC tổng. Chữ dán thẳng nằm trong 
 6. Quảng cáo trả phí: {paid}.
 7. Phụ đề: Phụ đề → Thêm ngôn ngữ {lang} → Tải tệp lên → subtitles.vi.srt (có thời gian).{extra_subs}
 8. Danh mục: {cat}. Ngôn ngữ video: {lang}.
+9. Đăng xong: nếu youtube.txt có mục BÌNH LUẬN GHIM, tự bình luận câu đó dưới video rồi bấm ⋮ → Ghim.
 
 ## TikTok
 1. Tải video.mp4 lên, dán chú thích từ tiktok.txt.
@@ -280,11 +293,11 @@ def build(project: Path, check_gate: bool = True) -> Path:
         ai_toggle=("**bật**" + law) if on else "để tắt",
         ai_final=(f'- Kiểm tra nhãn AI đã bật trên cả 3 nền tảng và dòng "{ai}" có trong phần chữ.' if on and ai
                   else "- Kiểm tra lựa chọn nhãn AI đúng như trên."),
-        cat={"Education": "Giáo dục"}.get(meta["youtube"].get("category"), meta["youtube"].get("category") or "Giáo dục"),
+        cat={"Education": "Giáo dục", "Science & Technology": "Khoa học và công nghệ (Science & Technology)"}.get(meta["youtube"].get("category"), meta["youtube"].get("category") or "Giáo dục"),
         lang=LANG_NAMES.get(meta.get("language") or "vi", meta.get("language")),
         extra_subs="".join(f"\n   Thêm ngôn ngữ {LANG_NAMES.get(x, x)} → Tải tệp lên → subtitles.{x}.srt." for x in langs)),
         encoding="utf-8")
-    files = ["video.mp4", "subtitles.vi.srt", "thumbnail.jpg", "youtube.txt", "tiktok.txt", "reels.txt", "UPLOAD.md", "metadata.yaml"]
+    files = ["video.mp4", "subtitles.vi.srt", "thumbnail.jpg", "youtube.txt", "tiktok.txt", "reels.txt", "nguon_tham_khao.txt", "UPLOAD.md", "metadata.yaml"]
     files += [f"subtitles.{x}.srt" for x in langs]
     (out / "package_manifest.json").write_text(json.dumps({
         "master_sha256": sha256(master), "srt_sha256": sha256(srt), "thumbnail_src_sha256": sha256(thumb),

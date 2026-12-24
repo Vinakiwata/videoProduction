@@ -1,0 +1,47 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 22 asset = assets.yaml 22 mục: 14 cảnh SVG (canh.py), 3 vạch
+    pin (80%, đoạn 80–100%, 100%), nút THEO DÕI, 4 PNG linh vật chép từ kho kênh (logo
+    màn kết đổi sang Khỉ Hỏi Vì Sao 24/12/2026). Ghép đủ 18 khung bằng hình thật theo
+    toạ độ storyboard (/tmp/sx_ghep.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ hình và tờ ghép 18 khung. Đã sửa trước khi duyệt: vạch pin
+    khung đầu nhỏ trên điện thoại (34% bề ngang) nên phóng lên 46% và nới điện thoại
+    300 px, chữ ''80%'' trong vạch cao khoảng 75 px ở khung 1080; Khỉ chuyển sang
+    góc trái dưới để không che điện thoại. Mọi cảnh tràn bốn mép: kệ chai lọ/sách
+    ở hai mép, bàn gỗ hoặc đường phố ở dải dưới, không có mảng một màu quanh nội dung.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động có chu kỳ khác nhau: tia chớp nhấp nháy 0,8 s, màn hình sáng
+    thở 1,4 s; thỏ nảy 18 px mỗi 0,45 s, ốc bò 6 px trong 2,4 s; hạt lithium chạy
+    dọc đường cong từ cực dương sang than chì 0,9 s; xe buýt rung 4 px 0,5 s; chấm
+    trắng chạy dọc đường % ở chặng 1, dọc đường dòng điện ở chặng 2; quầng nóng đập
+    0,9 s, mũi tên ép 12 px; sao nhấp nháy 1,6 s; mặt trời nhô 8 px; dãy pin 100%
+    mờ dần 1,6 s; chồng ảnh rung 10 px. Không có chuyển động tuyến tính cứng ngoài
+    along/twinkle.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn với lời: S01-01 đoạn cam 80–100%
+    hiện dần 2,6 s đúng ''cố tình sạc chậm''; S01-02 thỏ nảy cạnh phần 0–80%, ốc bò
+    cạnh phần cuối; S02-01 hạt chạy vào các lớp than chì; S02-02 hạt ùa qua khe dưới
+    kính lúp; S03-01 chấm chạy dọc đường % đi lên nhanh; S03-02 chấm chạy dọc đường
+    dòng điện cong xuống và nước rót chậm; S03-03 dấu tích ở 100% sáng; S04-01 mũi
+    tên ép và quầng nóng; S04-03 dãy pin luôn đầy mờ đi.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: Cảnh có khối bằng gradient trong brand + scene_palette (≤ 16 màu, ANI-A03
+    đạt); vạch pin và nút dùng màu nhận diện (trắng, xanh lá, vàng, cam); hạt lithium
+    dùng chung hàm hat(), bàn gỗ ban_go(), phòng thí nghiệm phong_lab(), điện thoại
+    dien_thoai() ở mọi cảnh.
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox theo tỉ lệ ô (cảnh 540×960; vạch pin 598×250
+    cho ô 46%×10,8% → 2,39; đoạn cuối 102×250 cho ô 7,85%×10,8%); linh vật PNG 512
+    px hiện ở 216 px.
+  fix: ''
