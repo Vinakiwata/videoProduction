@@ -1,0 +1,120 @@
+SCR-F01:
+  verdict: pass
+  evidence: 'Đối chiếu: S01-01, S01-02 sạc nhanh tới 80% rồi chuyển sang sạc chậm
+    (SRC3 trang pin của hãng; SRC1 Battery University BU-409 chặng bão hoà kéo dài);
+    S02-01 khi sạc ion lithium chạy về cực âm (SRC5 Argonne), cực âm là than chì xốp
+    (SRC6 BU-204); S03-01 chặng dòng không đổi tới khoảng 70% (SRC2) đến 80% (SRC3);
+    S03-02 chặng giữ điện áp không đổi, dòng giảm dần (SRC1, SRC2); S03-03 đầy khi
+    dòng còn khoảng 3–5% (SRC1); S04-01 bão hoà ở điện áp cao gây áp lực cho pin (SRC1);
+    S04-02, S04-03 máy học thói quen sạc, hoãn sạc quá 80% để giảm thời gian pin đầy
+    và giảm hao mòn (SRC4).'
+  fix: ''
+SCR-F02:
+  verdict: pass
+  evidence: Mọi khẳng định kỹ thuật có source_ids; 6 nguồn có tiêu đề, URL, ngày tra
+    22/12/2026; nguồn chính là Battery University và Phòng thí nghiệm quốc gia Argonne.
+  fix: ''
+SCR-F03:
+  verdict: pass
+  evidence: 'Đơn giản hoá không sai: ''chỗ trống'' và xe buýt là hình so sánh cho
+    việc ion chèn vào than chì; nói ''khoảng bảy mươi, tám mươi phần trăm'' vì nguồn
+    ghi 70% và 80%; S04-02 nói ''nhiều điện thoại'' và ''giữ… gần sáng mới sạc nốt''
+    đúng với ''hoãn sạc quá 80% trong một số tình huống''; không khẳng định mọi máy
+    đều làm vậy.'
+  fix: ''
+SCR-L01:
+  verdict: pass
+  evidence: Không nội dung cấm; chủ đề công nghệ đời thường.
+  fix: ''
+SCR-L02:
+  verdict: pass
+  evidence: Không nêu tên người hay hãng; không bịa phát ngôn.
+  fix: ''
+SCR-L03:
+  verdict: pass
+  evidence: Không quảng cáo; không nêu tên hãng điện thoại trong lời và hình; is_advertising
+    false.
+  fix: ''
+SCR-L04:
+  verdict: pass
+  evidence: Không dữ liệu cá nhân, không người thật.
+  fix: ''
+SCR-L05:
+  verdict: na
+  evidence: Không thuộc y tế, pháp lý, tài chính.
+  fix: ''
+SCR-P01:
+  verdict: pass
+  evidence: Không vi phạm nguyên tắc cộng đồng; không hướng dẫn tháo pin hay việc
+    nguy hiểm.
+  fix: ''
+SCR-P02:
+  verdict: pass
+  evidence: Hình tự vẽ; không dùng giao diện hay logo điện thoại thật.
+  fix: ''
+SCR-P03:
+  verdict: pass
+  evidence: Tiêu đề 'Vì sao sạc tới 80% thì pin chậm lại?' được trả lời ở S02–S04
+    và chốt ở S05-01.
+  fix: ''
+SCR-Q01:
+  verdict: pass
+  evidence: 'Khớp mục tiêu brief: hai chặng sạc (S03), sạc ép gần đầy hại pin (S04-01),
+    giữ 80% qua đêm (S04-02, S04-03), CTA và tập sau (S05).'
+  fix: ''
+SCR-Q02:
+  verdict: pass
+  evidence: 'Mở đầu theo luật giữ chân và câu mở của chủ dự án: S01-01 nói thẳng với
+    ''bạn'' một điều nghe như sai (pin cố tình chậm); S01-02 cụ thể hoá bằng con số;
+    S01-03 gỡ hiểu lầm ''sạc hỏng'' và hứa có chỗ (''chỗ trống bên trong viên pin'')
+    trước giây 12.'
+  fix: ''
+SCR-Q03:
+  verdict: pass
+  evidence: 'Mạch: móc → bên trong pin (ion, than chì) → gần đầy như xe buýt chật
+    → hai chặng sạc → vì sao không ép → ''Lạ hơn nữa'' giữ 80% qua đêm (móc lại giữa
+    video) → chốt → tập sau. Mỗi cảnh một ý.'
+  fix: ''
+SCR-Q04:
+  verdict: pass
+  evidence: 'Thuật ngữ có hình so sánh: than chì như kệ nhiều lớp, gần đầy như xe
+    buýt giờ cao điểm, chặng hai như rót nước chậm khi ly sắp đầy; không dùng ''CC-CV''
+    hay ''anode''.'
+  fix: ''
+SCR-Q05:
+  verdict: pass
+  evidence: Chốt S05-01 trả lời câu móc ('không phải lỗi'); tập sau theo danh sách
+    loạt; CTA như các loạt khác.
+  fix: ''
+SCR-Q06:
+  verdict: pass
+  evidence: Khoảng lặng 0,6 s trước tập sau; đoạn dài nhất S04-02 khoảng 7 s có hai
+    vế, sẽ chia hai khung.
+  fix: ''
+SCR-V01:
+  verdict: pass
+  evidence: 'Đọc 14 đoạn lời: chính tả và dấu đúng; số viết bằng chữ (''tám mươi phần
+    trăm'', ''hai mươi phần trăm'', ''bảy mươi'').'
+  fix: ''
+SCR-V02:
+  verdict: pass
+  evidence: Câu ngắn, kiểu nói ('Không phải sạc hỏng đâu.', 'Lạ hơn nữa:').
+  fix: ''
+SCR-V03:
+  verdict: pass
+  evidence: 'meta.pronunciation: lithium ''li thi um''; không ký hiệu % trong lời
+    đọc.'
+  fix: ''
+SCR-V04:
+  verdict: na
+  evidence: Không dùng thẻ cảm xúc; được phép na.
+  fix: ''
+SCR-D01:
+  verdict: pass
+  evidence: 'Mô tả hình đủ để vẽ: vạch pin chạy nhanh rồi bò chậm, mặt cắt pin với
+    các lớp than chì như kệ, xe buýt chật, biểu đồ hai chặng, ly nước, phòng ngủ đêm.'
+  fix: ''
+SCR-D02:
+  verdict: pass
+  evidence: Mọi hình 2D vector phẳng; điện thoại vẽ chung chung, không logo.
+  fix: ''

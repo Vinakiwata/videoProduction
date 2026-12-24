@@ -55,7 +55,7 @@
 | 00:47.2 | S05-01 | 🎙️ giọng | Vậy chậm lại ở tám mươi phần trăm không phải lỗi, mà là cách giữ pin bền lâu. <sub>[SRC1, SRC3]</sub> | Điện thoại cắm sạc, vạch pin xanh; Khỉ vui |  | 4 |
 | 00:51.2 | S05-02 | 🔇 im lặng |  | Giữ hình |  | 0.6 |
 | 00:51.8 | S05-03 | 🎙️ giọng | Tập sau: ảnh chụp đêm sáng như ngày, thật ra là nhiều tấm ảnh gộp lại. | Thành phố đêm, nhiều khung ảnh mờ chồng lên nhau thành một ảnh sáng |  | 3.5 |
-| 00:55.3 | S05-04 | 🎙️ giọng | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Màn kết: logo, nút theo dõi | pop | 2.5 |
+| 00:55.3 | S05-04 | 🎙️ giọng | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Màn kết: logo, nút theo dõi | pop | 2.5 |
 
 **Tổng thời lượng: 57.8 giây**
 
