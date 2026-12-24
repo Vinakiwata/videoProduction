@@ -284,7 +284,11 @@ def bep(p, r):
     o += "".join(f'<rect x="{x}" y="{y}" width="58" height="58" rx="4" fill="{W}" fill-opacity="0.55"/>' for y in range(180, 640, 62) for x in range(-20, 560, 62))
     o += f'<rect x="0" y="0" width="540" height="170" fill="{BROWN}"/>' + "".join(f'<rect x="{x}" y="10" width="120" height="150" rx="8" fill="{BROWN_D}" fill-opacity="0.5"/><circle cx="{x + 100}" cy="140" r="6" fill="{SAND}"/>' for x in (10, 140, 270, 400))
     o += f'<rect x="0" y="640" width="540" height="26" fill="{SAND2}"/><rect x="0" y="666" width="540" height="294" fill="{BROWN}"/>'
-    o += "".join(f'<rect x="{x}" y="690" width="120" height="250" rx="8" fill="{BROWN_D}" fill-opacity="0.5"/><circle cx="{x + 100}" cy="720" r="6" fill="{SAND}"/>' for x in (10, 140, 270, 400))
+    o += "".join(f'<rect x="{x}" y="690" width="120" height="200" rx="8" fill="{BROWN_D}" fill-opacity="0.5"/><circle cx="{x + 100}" cy="720" r="6" fill="{SAND}"/>' for x in (10, 140, 270, 400))
+    # vân gỗ trên tủ, móc treo đồ dưới tủ trên, sàn gạch dải dưới (luật kín khung: hai dải trên/dưới không phẳng)
+    o += "".join(f'<path d="M{x} {y} q30 {r.uniform(-6, 6):.0f} 70 0" stroke="{SAND2}" stroke-opacity="0.35" stroke-width="3" fill="none"/>' for x in range(0, 540, 45) for y in (40, 95, 720, 820))
+    o += "".join(f'<path d="M{x} 170 L{x} 200" stroke="{GR3}" stroke-width="3"/><circle cx="{x}" cy="{212 + (k % 2) * 10}" r="{12 + (k % 3) * 4}" fill="{(GR1, ORG, SAND2)[k % 3]}"/>' for k, x in enumerate(range(40, 540, 90)))
+    o += f'<rect x="0" y="890" width="540" height="70" fill="{SAND2}"/>' + "".join(f'<rect x="{x}" y="{y}" width="58" height="30" fill="{SAND if (x // 60 + y // 32) % 2 else BROWN}" fill-opacity="0.55"/>' for x in range(0, 540, 60) for y in (894, 928))
     return o
 
 
@@ -339,6 +343,8 @@ def tuong_ban(p, seed):
     r = random.Random(seed)
     o = f'<rect width="540" height="960" fill="url(#{p}sky)"/>' + ke_sach(-10, 120, (330,), r) + ke_sach(420, 560, (330,), r)
     o += f'<rect x="170" y="250" width="200" height="150" rx="8" fill="{SL2}" stroke="{BROWN}" stroke-width="10"/><path d="M270 250 L270 400" stroke="{BROWN}" stroke-width="6"/>'
+    o += f'<rect x="0" y="0" width="540" height="30" fill="{W}" fill-opacity="0.5"/><path d="M270 30 L270 70" stroke="{GR3}" stroke-width="4"/><path d="M240 70 L300 70 L320 104 L220 104Z" fill="{SAND2}"/>'
+    o += "".join(f'<rect x="{x}" y="40" width="{r.choice((50, 70))}" height="{r.choice((50, 64))}" rx="4" fill="{W}" stroke="{BROWN}" stroke-width="6"/>' for x in (20, 120, 380, 470))
     return o + ban_go(p, 520)
 
 

@@ -1,0 +1,35 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920) thu về 108×192: chữ ''Wi-Fi là ánh
+    sáng?'' đọc được, tường gạch giữa khung và các vòng sóng cam đi qua nhận ra; nhãn
+    loạt nhỏ nhưng còn đọc được. Ảnh đúng nội dung (0–2,9 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy'' 44 ký tự, khẳng
+    định nghe như sai, nói với ''bạn'', có từ khoá ''Wi-Fi''; khớp câu móc và ảnh
+    bìa. TikTok móc ''Wi-Fi nhà bạn là ánh sáng'' (có ở 0 s); Reels hỏi vì sao xuyên
+    tường. Hashtag theo quy định kênh: #shorts #khoahoc #suthatthuvi #congnghe (TikTok,
+    Reels bỏ #shorts); danh mục Science & Technology.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt theo cách đóng gói mới: mô tả có câu hỏi gốc ''Vì sao Wi-Fi
+    xuyên qua tường'', ý chính đúng thứ tự video (cùng loại sóng, khác độ dài, kim
+    loại chặn, lò vi sóng) và tập sau; một dòng tên nguồn không link (link đủ ở nguon_tham_khao.txt,
+    PKG-A06 đạt); câu hỏi ghim bình luận gắn đời sống.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; video không nêu sản phẩm hay thương hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''
