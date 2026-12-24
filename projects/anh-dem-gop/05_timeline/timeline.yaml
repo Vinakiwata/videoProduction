@@ -1,6 +1,6 @@
 fps: 30.0
-total_frames: 1762
-total_s: 58.733
+total_frames: 1767
+total_s: 58.9
 params:
   breath_s: 0.35
   breath_scene_s: 1.1
@@ -114,10 +114,10 @@ segments:
   breath_s: 0.35
 - id: S05-04
   kind: voice
-  text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+  text: Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé!
   start_frame: 1671
-  speech_end_frame: 1732
-  end_frame: 1762
+  speech_end_frame: 1737
+  end_frame: 1767
   breath_s: 1.0
 voice:
 - segment: S01-01
@@ -179,7 +179,7 @@ voice:
 - segment: S05-04
   file: 04_voice/segments/S05-04.wav
   start_frame: 1671
-  end_frame: 1732
+  end_frame: 1737
 shots:
 - id: S01-01-a
   segment: S01-01
@@ -312,8 +312,8 @@ shots:
 - id: S05-04-a
   segment: S05-04
   start_frame: 1671
-  end_frame: 1762
-  content_end_frame: 1732
+  end_frame: 1767
+  content_end_frame: 1737
   transition_in: cut
   camera:
     move: static
@@ -440,14 +440,14 @@ cues:
 - shot: S05-04-a
   element: e1
   event: enter
-  frame: 1683
+  frame: 1684
   anim: pop
   dur_frames: 12
   ease: back_out
 - shot: S05-04-a
   element: e3
   event: enter
-  frame: 1683
+  frame: 1684
   anim: pop
   dur_frames: 12
   ease: back_out
@@ -471,5 +471,5 @@ sfx:
   shot: S05-04-a
   target: e3
   event: enter
-  frame: 1683
+  frame: 1684
 music: []

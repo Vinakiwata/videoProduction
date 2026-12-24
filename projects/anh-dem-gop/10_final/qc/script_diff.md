@@ -18,4 +18,4 @@ Kết quả: **KHỚP** (15/15 mục khớp)
 | S04-03 | khớp | Đặt máy lên tảng đá chụp sao trời, nó chụp mười lăm tấm, mỗi tấm mười sáu giây, tới bốn phút cho một tấm ảnh. | Đặt máy lên tảng đá chụp sao trời, nó chụp mười lăm tấm, mỗi tấm mười sáu giây, tới bốn phút cho một tấm ảnh. |
 | S05-01 | khớp | Vậy ảnh đêm không phải một khoảnh khắc, mà là vài giây được gộp lại. | Vậy ảnh đêm không phải một khoảnh khắc, mà là vài giây được gộp lại. |
 | S05-03 | khớp | Tập sau: Wi-Fi nhà bạn là một loại ánh sáng mà mắt không nhìn thấy. | Tập sau: Wi-Fi nhà bạn là một loại ánh sáng mà mắt không nhìn thấy. |
-| S05-04 | khớp | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! | Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé! |
+| S05-04 | khớp | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! | Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé! |
