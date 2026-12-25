@@ -1,0 +1,65 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (19 khung): mỗi khung một focal là cảnh toàn khung;
+    S01-01 (ảnh bìa) là khỉ ngồi trên cành nhìn từ sau với mông đỏ rực, nhãn ''mông
+    đỏ để làm gì?'' và ''Động vật kỳ lạ #22'' hiện sẵn từ khung 0, Khỉ thắc mắc góc
+    phải dưới vùng an toàn; màn kết logo ở focal e1.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời: S01-02 khỉ đực đỏ dần + lịch lật đúng ''tới mùa ghép đôi,
+    nó lại đỏ đậm hơn''; S01-03 cận mắt khỉ đúng ''đôi mắt của những con khỉ khác'';
+    S02-01 bầy khỉ trên vách Cát Bà đúng ''có cả ở Việt Nam''; S02-02/S02-03-a mặt
+    cắt da với mạch máu đúng ''mạch máu'', ''màu của máu''; S02-03-b mạch phồng đúng
+    ''máu dồn về''; S03-01/S03-02-a hai ảnh mặt đực; S03-02-b cắt ở ''Ngoài tự nhiên''
+    (span 0,4) sang bãi rừng; S03-03 khỉ cái ửng đỏ; S04-01/02 người áo đỏ, áo xanh,
+    khỉ chộp chuối; S04-03 mắt khỉ và mắt người; S05-03 hươu 7 đốt; S05-04 màn kết.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX có lý do: whoosh nhẹ khung 0 (không im lặng mở đầu); click khi
+    nhãn ''đỏ đậm hay nhạt?'' hiện (ảnh thí nghiệm); pop khi nhãn tập sau hiện; pop
+    khi nút THEO DÕI hiện. Mật độ ≤ 2 mỗi 10 s.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style kênh và luật kín khung: mọi khung là cảnh tràn bốn mép (rừng
+    núi đá vôi, vách đá bên biển, khu nghiên cứu trong rừng, lối mòn, đồng cỏ, góc
+    học tập); mặt cắt da đặt trên nền rừng chứ không trên nền phẳng. Màu cảnh đã lọc
+    chỉ còn màu trong scene_palette + palette (DSN lint SẠCH).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ là nhãn ngắn ≤ 4 từ: ''mông đỏ để làm gì?'', ''mùa ghép đôi: đỏ hơn'',
+    ''ai đang nhìn?'', ''da trần, không lông'', ''nhiều mạch máu'', ''màu của máu'',
+    ''máu dồn về'', ''đỏ đậm hay nhạt?'', ''nhìn lâu hơn'', ''đỏ hơn: được chú ý'',
+    ''khỉ cái cũng đỏ'', ''né áo đỏ'', ''lấy của áo xanh'', ''giả thuyết'', ''mắt
+    đọc màu da?'', ''màu máu để khoe'', ''Tập sau: cổ hươu''. Cỡ 64–80 px, trên tấm
+    nền; DSN-A07 đạt sau khi chỉnh span S03-02 và rút nhãn S04-03-a.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Asset vẽ được bằng SVG: cành cây, vách đá, khỉ hoạt hình (thân nâu vàng,
+    mặt và mông hồng đỏ), mặt cắt da có mạch máu, khung ảnh gỗ, khay trái cây và chuối,
+    người áo đỏ/áo xanh dạng phẳng, cận mắt, hươu cao cổ có đốt cổ sáng, góc học tập.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo hay nhân vật bản quyền; người trong cảnh là hình phẳng không
+    nhận dạng; Khỉ là linh vật của kênh; khỉ vẽ tế nhị, không cảnh nhạy cảm (mông
+    chỉ là vùng da đỏ, nhìn từ sau khi ngồi).
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung dài nhất S03-01 (4,6 s), S04-02 (4,4 s), S02-01 (4,2 s) sẽ có chuyển
+    động riêng khai ở 06 (khỉ cái quay đầu nhìn, khỉ đực chạy vòng chộp chuối, khoanh
+    sáng lần lượt trên bầy khỉ); không khung nào > 5 s; S02-03 và S04-03 đã tách hai
+    khung.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: A-KHI-CANH dùng ở móc và chốt S05 (khép vòng); A-MAT-CAT-DA
+    giữ qua S02-02 và S02-03-a rồi đổi sang A-MACH-PHONG cùng góc nhìn; A-HAI-ANH
+    giữ qua S03-01 và S03-02-a; A-AO-DO và A-GIAT-CHUOI cùng lối mòn; A-HAI-MAT qua
+    hai khung S04-03.'
+  fix: ''
