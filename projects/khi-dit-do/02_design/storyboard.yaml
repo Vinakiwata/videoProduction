@@ -1,0 +1,1007 @@
+meta:
+  title: Mông khỉ đỏ không phải vì ngồi nhiều
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn, kiểu cảnh thật như các tập Động vật kỳ lạ. Khỉ vàng lông nâu vàng, mặt và mông da trần hồng đỏ, vẽ hoạt hình dễ thương, không
+  cảnh nhạy cảm. Không gian: rừng núi đá vôi có cây, vách đá và cành lớn; mặt cắt da là khối da đặt trên nền rừng. Khung đầu đã có con khỉ nhìn từ sau với mông đỏ rực; chữ đọc được khi tắt tiếng. Chỉ màu
+  brand + scene_palette cho cảnh. Luật kín khung (22/12/2026): mọi khung là cảnh tràn bốn mép, có chi tiết ở hai mép và dải dưới; không đặt sơ đồ trên nền một màu.'
+assets:
+- id: A-KHI-CANH
+  kind: scene
+  description: 'Rừng núi đá vôi kín khung: cây hai mép, vách đá phía sau, cành lớn chạy ngang giữa khung; con khỉ vàng ngồi trên cành nhìn từ phía sau, ngoái đầu lại, mông da trần đỏ rực, đuôi ngắn'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-MUA-DO
+  kind: scene
+  description: 'Rừng kín khung: con khỉ vàng đực nhìn nghiêng, mặt và mông chuyển từ hồng nhạt sang đỏ đậm; tấm lịch treo trên cành lật trang'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-MAT-KHI
+  kind: scene
+  description: Cận cảnh đôi mắt khỉ nâu giữa lá rừng kín khung, tròng mắt phản chiếu đốm đỏ
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-BAY-KHI
+  kind: scene
+  description: 'Vách đá vôi xanh rêu bên biển kín khung (rừng Cát Bà): bầy năm con khỉ vàng ngồi trên các mỏm đá; vùng mặt và mông da trần hồng đỏ được khoanh sáng'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-MAT-CAT-DA
+  kind: scene
+  description: 'Mặt cắt khối da đặt trước nền rừng mờ kín khung: lớp da mỏng hồng trên cùng, bên dưới mạng mạch máu đỏ dày đặc, vài sợi lông nâu ở mép'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-MACH-PHONG
+  kind: scene
+  description: 'Cùng mặt cắt da: mạch máu phồng to, máu chảy dồn lên, lớp da trên chuyển đỏ đậm; mũi tên máu dồn'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-HAI-ANH
+  kind: scene
+  description: 'Khu nghiên cứu trong rừng kín khung: hai khung ảnh mặt khỉ đực treo trên tấm gỗ, trái đỏ đậm, phải hồng nhạt; khỉ cái đứng trên khúc gỗ xem; đồng hồ cát'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-RUNG-TU
+  kind: scene
+  description: 'Bãi trống trong rừng kín khung: con khỉ đực mặt đỏ đậm ngồi trên tảng đá, ba khỉ cái tiến lại; con đực mặt nhạt ngồi xa bên kia'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-KHI-CAI
+  kind: scene
+  description: 'Rừng kín khung: cận cảnh mặt khỉ cái ửng đỏ dần, vài trái tim nhỏ bay lên giữa lá'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#B4B4BC'
+  - '#FFFFFF'
+- id: A-AO-DO
+  kind: scene
+  description: 'Lối mòn trong rừng kín khung: hai người đứng cạnh hai khay trái cây, người trái áo đỏ, người phải áo xanh; con khỉ đực nhìn từ cành cây'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-GIAT-CHUOI
+  kind: scene
+  description: 'Cùng lối mòn: con khỉ đực vòng tránh người áo đỏ, chộp quả chuối ở khay người áo xanh; đường chạy vòng chấm chấm'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-MAT
+  kind: scene
+  description: 'Hai cận cảnh tràn khung chia trên dưới: trên mắt khỉ giữa lá rừng, dưới mắt người trong phòng; giữa là dải màu da từ tái sang đỏ có con trỏ chạy'
+  colors:
+  - '#2F7A3A'
+  - '#3E9B4F'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#E3BC78'
+  - '#F2D49B'
+  - '#E0362B'
+  - '#A8231B'
+  - '#FF7A2F'
+  - '#1F7FC4'
+  - '#145A9E'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-HUOU
+  kind: scene
+  description: 'Teaser: đồng cỏ châu Phi kín khung, cây keo dù, hươu cao cổ đứng cạnh cây, cổ dài có 7 đốt sáng lên'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#7CC36A'
+  - '#5AA84C'
+  - '#2F7A3A'
+  - '#FF7A2F'
+  - '#FFFFFF'
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — mông đỏ để làm gì?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — khỉ né áo đỏ
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — màu máu để khoe
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0: khỉ ngồi trên cành nhìn từ sau, mông đỏ rực'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHI-CANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mông đỏ để làm gì?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e9
+    text: 'Động vật kỳ lạ #22'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 21.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  thumbnail: true
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Ảnh bìa: mọi thứ hiện sẵn từ khung 0; khỉ ngoái đầu, đuôi đung đưa.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Tấm biển quảng cáo đỏ đậm hơn mỗi mùa ghép đôi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MUA-DO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'mùa ghép đôi: đỏ hơn'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: &id001
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Quảng cáo cho đôi mắt của những con khỉ khác
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MAT-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ai đang nhìn?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Khỉ vàng có ở Việt Nam; mặt và mông da trần
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BAY-KHI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: da trần, không lông
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Dưới da mỏng là nhiều mạch máu
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MAT-CAT-DA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nhiều mạch máu
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 0.5
+  purpose: Màu đỏ là màu của máu, không phải sắc tố
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MAT-CAT-DA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: màu của máu
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-03-b
+  segment: S02-03
+  span:
+  - 0.5
+  - 1
+  purpose: Mùa ghép đôi, hormone làm máu dồn về
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MACH-PHONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: máu dồn về
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: 'Thí nghiệm: ảnh đực đỏ đậm và hồng nhạt'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đỏ đậm hay nhạt?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 0.4
+  purpose: Khỉ cái nhìn con đỏ đậm lâu hơn
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-ANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nhìn lâu hơn
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-02-b
+  segment: S03-02
+  span:
+  - 0.4
+  - 1
+  purpose: Ngoài tự nhiên, đực càng đỏ càng được tìm đến
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-RUNG-TU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'đỏ hơn: được chú ý'
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Khỉ cái cũng đỏ mặt lúc sẵn sàng sinh con
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHI-CAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: khỉ cái cũng đỏ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lạ hơn nữa: khỉ đực né áo đỏ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-AO-DO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: né áo đỏ
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Lấy đồ ăn của người áo xanh, tránh người áo đỏ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-GIAT-CHUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lấy của áo xanh
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 0.33
+  purpose: 'Giả thuyết: mắt linh trưởng nhìn màu'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giả thuyết
+    style: label
+    font_px: 72
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-03-b
+  segment: S04-03
+  span:
+  - 0.33
+  - 1
+  purpose: Mắt nhìn màu để đọc màu da
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mắt đọc màu da?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Chốt: màu máu khoe ra cho cả bầy đọc'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHI-CANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: màu máu để khoe
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-KHI-CANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: màu máu để khoe
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: cổ hươu cao cổ'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HUOU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: cổ hươu'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter

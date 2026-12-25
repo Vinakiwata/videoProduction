@@ -1,0 +1,426 @@
+assets:
+- id: A-KHI-CANH
+  file: assets/A-KHI-CANH.svg
+  kind: scene
+  description: 'Rừng núi đá vôi kín khung: cây hai mép, vách đá phía sau, cành lớn chạy ngang giữa khung; con khỉ vàng ngồi trên cành nhìn từ phía sau, ngoái đầu lại, mông da trần đỏ rực, đuôi ngắn'
+  layers:
+  - la
+  - tail
+  - do
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tail
+    recipe: bob
+    amp: 6
+    ax: 4
+    period_s: 1.6
+  - layer: la
+    recipe: bob
+    amp: 4
+    ax: 3
+    period_s: 2.4
+  - layer: do
+    recipe: pulse_opacity
+    lo: 0.75
+    hi: 1.0
+    period_s: 1.8
+- id: A-MUA-DO
+  file: assets/A-MUA-DO.svg
+  kind: scene
+  description: 'Rừng kín khung: con khỉ vàng đực nhìn nghiêng, mặt và mông chuyển từ hồng nhạt sang đỏ đậm; tấm lịch treo trên cành lật trang'
+  layers:
+  - trang
+  - do
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: do
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 2.4
+  - layer: trang
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+- id: A-MAT-KHI
+  file: assets/A-MAT-KHI.svg
+  kind: scene
+  description: Cận cảnh đôi mắt khỉ nâu giữa lá rừng kín khung, tròng mắt phản chiếu đốm đỏ
+  layers:
+  - phan
+  - la
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: phan
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+  - layer: la
+    recipe: bob
+    amp: 5
+    ax: 4
+    period_s: 2.2
+- id: A-BAY-KHI
+  file: assets/A-BAY-KHI.svg
+  kind: scene
+  description: 'Vách đá vôi xanh rêu bên biển kín khung (rừng Cát Bà): bầy năm con khỉ vàng ngồi trên các mỏm đá; vùng mặt và mông da trần hồng đỏ được khoanh sáng'
+  layers:
+  - song
+  - halo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: halo
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 1.2
+  - layer: song
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 2.0
+- id: A-MAT-CAT-DA
+  file: assets/A-MAT-CAT-DA.svg
+  kind: scene
+  description: 'Mặt cắt khối da đặt trước nền rừng mờ kín khung: lớp da mỏng hồng trên cùng, bên dưới mạng mạch máu đỏ dày đặc, vài sợi lông nâu ở mép'
+  layers:
+  - chay
+  - chay2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chay
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 1.4
+    shape: dot
+    r: 8
+    fade: 0.2
+    opacity: 1
+    color: '#E0362B'
+  - layer: chay2
+    recipe: along
+    path: flow
+    spacing: 70
+    period_s: 1.6
+    shape: dot
+    r: 8
+    fade: 0.2
+    opacity: 1
+    color: '#E0362B'
+- id: A-MACH-PHONG
+  file: assets/A-MACH-PHONG.svg
+  kind: scene
+  description: 'Cùng mặt cắt da: mạch máu phồng to, máu chảy dồn lên, lớp da trên chuyển đỏ đậm; mũi tên máu dồn'
+  layers:
+  - mui
+  - chay
+  - chay2
+  - chay3
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chay
+    recipe: along
+    path: flow
+    spacing: 50
+    period_s: 0.8
+    shape: dot
+    r: 11
+    fade: 0.2
+    opacity: 1
+    color: '#E0362B'
+  - layer: chay2
+    recipe: along
+    path: flow
+    spacing: 50
+    period_s: 0.9
+    shape: dot
+    r: 11
+    fade: 0.2
+    opacity: 1
+    color: '#E0362B'
+  - layer: chay3
+    recipe: along
+    path: flow
+    spacing: 40
+    period_s: 0.7
+    shape: dot
+    r: 7
+    fade: 0.2
+    opacity: 1
+    color: '#E0362B'
+  - layer: mui
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.9
+- id: A-HAI-ANH
+  file: assets/A-HAI-ANH.svg
+  kind: scene
+  description: 'Khu nghiên cứu trong rừng kín khung: hai khung ảnh mặt khỉ đực treo trên tấm gỗ, trái đỏ đậm, phải hồng nhạt; khỉ cái đứng trên khúc gỗ xem; đồng hồ cát'
+  layers:
+  - cai
+  - cat
+  - nhin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cai
+    recipe: bob
+    amp: 8
+    ax: 10
+    period_s: 1.6
+  - layer: cat
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+  - layer: nhin
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 1.2
+- id: A-RUNG-TU
+  file: assets/A-RUNG-TU.svg
+  kind: scene
+  description: 'Bãi trống trong rừng kín khung: con khỉ đực mặt đỏ đậm ngồi trên tảng đá, ba khỉ cái tiến lại; con đực mặt nhạt ngồi xa bên kia'
+  layers:
+  - sang
+  - cai
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cai
+    recipe: bob
+    amp: 14
+    ax: 18
+    period_s: 1.4
+  - layer: sang
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.2
+- id: A-KHI-CAI
+  file: assets/A-KHI-CAI.svg
+  kind: scene
+  description: 'Rừng kín khung: cận cảnh mặt khỉ cái ửng đỏ dần, vài trái tim nhỏ bay lên giữa lá'
+  layers:
+  - hong
+  - tim
+  - la
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hong
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 2.0
+  - layer: tim
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.6
+  - layer: la
+    recipe: bob
+    amp: 5
+    ax: 4
+    period_s: 2.2
+- id: A-AO-DO
+  file: assets/A-AO-DO.svg
+  kind: scene
+  description: 'Lối mòn trong rừng kín khung: hai người đứng cạnh hai khay trái cây, người trái áo đỏ, người phải áo xanh; con khỉ đực nhìn từ cành cây'
+  layers:
+  - khi
+  - nhin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: khi
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.0
+  - layer: nhin
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 1.0
+- id: A-GIAT-CHUOI
+  file: assets/A-GIAT-CHUOI.svg
+  kind: scene
+  description: 'Cùng lối mòn: con khỉ đực vòng tránh người áo đỏ, chộp quả chuối ở khay người áo xanh; đường chạy vòng chấm chấm'
+  layers:
+  - khi
+  - chay
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chay
+    recipe: along
+    path: flow
+    spacing: 120
+    period_s: 1.2
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: khi
+    recipe: bob
+    amp: 10
+    ax: 12
+    period_s: 0.8
+- id: A-HAI-MAT
+  file: assets/A-HAI-MAT.svg
+  kind: scene
+  description: 'Hai cận cảnh tràn khung chia trên dưới: trên mắt khỉ giữa lá rừng, dưới mắt người trong phòng; giữa là dải màu da từ tái sang đỏ có con trỏ chạy'
+  layers:
+  - chay
+  - la
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chay
+    recipe: along
+    path: flow
+    spacing: 900
+    period_s: 2.6
+    shape: dot
+    r: 16
+    fade: 0.2
+    opacity: 1
+    color: '#FFFFFF'
+  - layer: la
+    recipe: bob
+    amp: 4
+    ax: 3
+    period_s: 2.2
+- id: A-HUOU
+  file: assets/A-HUOU.svg
+  kind: scene
+  description: 'Teaser: đồng cỏ châu Phi kín khung, cây keo dù, hươu cao cổ đứng cạnh cây, cổ dài có 7 đốt sáng lên'
+  layers:
+  - v0
+  - v1
+  - v2
+  - v3
+  - v4
+  - v5
+  - v6
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: v0
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.4
+  - layer: v1
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.5
+  - layer: v2
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.5999999999999999
+  - layer: v3
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.7
+  - layer: v4
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.7999999999999998
+  - layer: v5
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 1.9
+  - layer: v6
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 2.0
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — mông đỏ để làm gì?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — khỉ né áo đỏ
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — màu máu để khoe
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''

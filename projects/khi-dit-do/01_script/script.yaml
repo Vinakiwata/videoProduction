@@ -1,0 +1,200 @@
+meta:
+  title: Mông khỉ đỏ không phải vì ngồi nhiều
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 60 giây, người xem giải thích lại được vì sao mông và mặt khỉ vàng đỏ (da trần nhiều mạch máu, màu của máu chứ không phải sắc tố, hormone mùa giao phối làm đỏ đậm hơn) và màu đỏ ấy để làm gì (tín hiệu cho bầy: khỉ cái chú ý con đực đỏ đậm, khỉ cái cũng đỏ mặt lúc sẵn sàng sinh con; khỉ đực còn né người mặc áo đỏ), và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.'
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Waitt et al. - Evidence from rhesus macaques suggests that male coloration plays a role in female primate mate choice (Proc R Soc B, 2003)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1809959
+  accessed: '2026-12-25'
+  note: Khỉ vàng đực trưởng thành đỏ da mặt và vùng hậu môn sinh dục nhiều hơn vào mùa giao phối, do hormone điều khiển; thí nghiệm cho khỉ cái xem ảnh mặt đực đỏ và nhạt
+- id: SRC2
+  title: Dubuc et al. - Male red facial skin is salient to both sexually mature males and females in rhesus macaques (Behav Ecol, 2016)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5873218
+  accessed: '2026-12-25'
+  note: Khỉ cái và khỉ đực trưởng thành nhìn lâu hơn vào mặt đỏ đậm so với mặt hồng nhạt; màu đỏ do dòng máu trong biểu bì dưới tác động hormone sinh dục
+- id: SRC3
+  title: Dubuc et al. - Who cares? Experimental attention biases provide new insights into a mammalian sexual signal (Behav Ecol Sociobiol, 2014)
+  url: https://link.springer.com/doi/10.1007/s00265-014-1732-9
+  accessed: '2026-12-25'
+  note: Ở quần thể khỉ vàng thả tự do Cayo Santiago, con đực đỏ đậm được nhiều khỉ cái chủ động tìm đến hơn con hồng nhạt; mặt khỉ cái sẫm màu quanh thời điểm rụng trứng
+- id: SRC4
+  title: Petersen et al. - Male facial coloration in rhesus macaques may be under both inter- and intrasexual selection (Behav Ecol Sociobiol, 2018)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5872909
+  accessed: '2026-12-25'
+  note: Màu da mặt khỉ vàng liên quan dòng máu và tỉ lệ máu giàu oxy, không phải sắc tố carotenoid; khỉ đực tránh người mặc đồ đỏ, dễ giật đồ ăn của người mặc xanh dương hoặc xanh lá hơn (Khan et al.)
+- id: SRC5
+  title: Changizi et al. - Bare skin, blood and the evolution of primate colour vision (Biology Letters, 2006)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1618887
+  accessed: '2026-12-25'
+  note: 'Giả thuyết: thị giác màu của linh trưởng được chọn lọc để phân biệt thay đổi màu da do máu (cảm xúc, tín hiệu); linh trưởng nhìn ba màu thường có mặt trần (Caltech: mặt trần và mông trần)'
+- id: SRC6
+  title: A-Z Animals - Red or blue? The science behind monkeys' brightly colored bottoms
+  url: https://a-z-animals.com/animals/monkey/monkey-facts/red-or-blue-the-science-behind-monkeys-brightly-colored-bottoms/
+  accessed: '2026-12-25'
+  note: Mông màu sặc sỡ ở linh trưởng thường gắn với tín hiệu sinh sản và mạng mạch máu dưới da
+- id: SRC7
+  title: Tạp chí Khoa học và Công nghệ Lâm nghiệp - Hiện trạng quần thể khỉ vàng Macaca mulatta ở Vườn quốc gia Cát Bà (2019)
+  url: https://journal.vnuf.edu.vn/en/article/download/782/695/1389
+  accessed: '2026-12-25'
+  note: Khỉ vàng (Macaca mulatta) có phân bố ở Việt Nam, khảo sát tại Vườn quốc gia Cát Bà, Hải Phòng
+scenes:
+- id: S01
+  title: Móc
+  purpose: Mông khỉ đỏ không phải vì ngồi nhiều; đó là tín hiệu cho mắt khỉ khác
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Mông khỉ đỏ không phải vì ngồi nhiều đâu.
+    visual: 'Khung 0: con khỉ vàng ngồi trên cành, nhìn từ phía sau, mông đỏ rực giữa rừng; Khỉ thắc mắc'
+    on_screen_text: mông đỏ để làm gì?
+    source_ids:
+    - SRC1
+    - SRC6
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 2.0
+  - id: S01-02
+    kind: voice
+    text: Đó là một tấm biển quảng cáo, và cứ tới mùa ghép đôi, nó lại đỏ đậm hơn.
+    visual: Mông và mặt con khỉ đỏ đậm dần; lịch mùa lật qua
+    on_screen_text: 'mùa ghép đôi: đỏ hơn'
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S01-03
+    kind: voice
+    text: Quảng cáo cho ai xem? Câu trả lời nằm ở đôi mắt của những con khỉ khác.
+    visual: Cận cảnh một đôi mắt khỉ đang nhìn, trong tròng mắt phản chiếu màu đỏ
+    on_screen_text: ai đang nhìn?
+    source_ids:
+    - SRC2
+    est_duration_s: 3.8
+- id: S02
+  title: Vì sao đỏ
+  purpose: Da trần, nhiều mạch máu; màu đỏ là máu chứ không phải sắc tố; hormone làm đỏ hơn
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Ở loài khỉ vàng, có cả ở Việt Nam, da mặt và da mông gần như không có lông.
+    visual: Bầy khỉ vàng trên vách đá rừng Cát Bà; vùng da mặt và mông được khoanh sáng
+    on_screen_text: da trần, không lông
+    source_ids:
+    - SRC7
+    - SRC5
+    est_duration_s: 4.2
+  - id: S02-02
+    kind: voice
+    text: Ngay dưới lớp da mỏng ấy là rất nhiều mạch máu.
+    visual: 'Mặt cắt da: lớp da mỏng, bên dưới mạng mạch máu đỏ dày đặc'
+    on_screen_text: nhiều mạch máu
+    source_ids:
+    - SRC6
+    - SRC2
+    est_duration_s: 2.5
+  - id: S02-03
+    kind: voice
+    text: Màu đỏ không phải do sắc tố, mà là màu của máu. Tới mùa ghép đôi, hormone làm máu dồn về nhiều hơn.
+    visual: Mạch máu phồng ra, máu chảy dồn, da chuyển từ hồng sang đỏ đậm
+    on_screen_text: màu của máu
+    source_ids:
+    - SRC4
+    - SRC2
+    - SRC1
+    est_duration_s: 5.1
+- id: S03
+  title: Đỏ để làm gì
+  purpose: Khỉ cái chú ý con đực đỏ đậm; khỉ cái cũng đỏ mặt lúc sẵn sàng sinh con
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Các nhà khoa học cho khỉ cái xem ảnh hai con đực, một con mặt đỏ đậm, một con hồng nhạt.
+    visual: 'Hai khung ảnh mặt khỉ đực trên tường: đỏ đậm và hồng nhạt; khỉ cái đứng xem'
+    on_screen_text: đỏ đậm hay nhạt?
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - click
+    est_duration_s: 4.6
+  - id: S03-02
+    kind: voice
+    text: Khỉ cái nhìn con đỏ đậm lâu hơn. Ngoài tự nhiên, con đực càng đỏ càng được nhiều khỉ cái tìm đến.
+    visual: 'Đồng hồ đếm thời gian nhìn: ảnh đỏ dài hơn; ngoài rừng, khỉ cái tụ quanh con đực đỏ'
+    on_screen_text: đỏ hơn = được chú ý
+    source_ids:
+    - SRC2
+    - SRC3
+    est_duration_s: 4.9
+  - id: S03-03
+    kind: voice
+    text: Còn khỉ cái thì đỏ mặt hơn vào đúng lúc sẵn sàng sinh con.
+    visual: Mặt khỉ cái ửng đỏ dần; trái tim nhỏ bay lên
+    on_screen_text: khỉ cái cũng đỏ mặt
+    source_ids:
+    - SRC3
+    est_duration_s: 3.1
+- id: S04
+  title: Lạ hơn nữa
+  purpose: Khỉ đực né người mặc áo đỏ; giả thuyết mắt linh trưởng nhìn màu để đọc màu da
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: khỉ đực còn né người mặc áo đỏ.'
+    visual: Khỉ ngạc nhiên; hai người đứng cạnh khay trái cây, một áo đỏ, một áo xanh
+    on_screen_text: né áo đỏ
+    source_ids:
+    - SRC4
+    est_duration_s: 2.5
+  - id: S04-02
+    kind: voice
+    text: Trong một thí nghiệm, chúng dám lấy đồ ăn của người mặc áo xanh, nhưng tránh người mặc áo đỏ.
+    visual: Con khỉ đực vòng qua người áo đỏ, chộp quả chuối chỗ người áo xanh
+    on_screen_text: lấy của áo xanh
+    source_ids:
+    - SRC4
+    est_duration_s: 4.4
+  - id: S04-03
+    kind: voice
+    text: Có giả thuyết cho rằng mắt loài linh trưởng, cả mắt bạn, nhìn màu đỏ rõ như vậy là để đọc màu da.
+    visual: Mắt người và mắt khỉ cạnh nhau, đường quét màu da từ tái sang đỏ
+    on_screen_text: mắt để đọc màu da?
+    source_ids:
+    - SRC5
+    est_duration_s: 5.1
+- id: S05
+  title: Chốt
+  purpose: Mông đỏ là màu máu được khoe ra cho cả bầy đọc; tập sau hươu cao cổ
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Vậy mông đỏ của khỉ là màu máu được khoe ra, để cả bầy cùng đọc.
+    visual: 'Quay lại cảnh khung đầu: con khỉ trên cành, bầy khỉ xung quanh cùng nhìn; Khỉ vui'
+    on_screen_text: màu máu để khoe
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 3.5
+  - id: S05-02
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ cảnh bầy khỉ
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: cổ hươu cao cổ dài hai mét, mà số đốt chỉ bằng cổ bạn.'
+    visual: 'Teaser: hươu cao cổ trên đồng cỏ, cổ dài có 7 đốt sáng lên'
+    on_screen_text: 'Tập sau: cổ hươu'
+    sfx:
+    - pop
+    est_duration_s: 3.5
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo, Cảm ơn bạn đã xem!, nút THEO DÕI'
+    on_screen_text: Cảm ơn bạn đã xem!
+    sfx:
+    - pop
+    est_duration_s: 2.7
