@@ -1,0 +1,65 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (18 khung): mỗi khung một focal là cảnh toàn khung;
+    S01-01 (ảnh bìa) là bàn tay cầm điện thoại có ba ô quay như máy đánh bạc, nhãn
+    ''máy đánh bạc?'' và ''Đời thường kỳ lạ #4'' hiện sẵn từ khung 0, Khỉ thắc mắc
+    góc phải dưới vùng an toàn; màn kết logo ở focal e1.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời: S01-02 ô quay ra video chán rồi cực hay đúng ''có thể
+    chán, cũng có thể cực hay''; S01-03 hộp gỗ có chim nhìn ra đúng ''chiếc hộp nuôi
+    chim bồ câu''; S02-01 chim mổ nút, máng rơi hạt; S02-02 bộ đếm 10 cố định, chim
+    nghỉ; S02-03 bộ đếm nhảy số, chim mổ liên tục; S02-04 tách ở ''Máy đánh bạc''
+    (span 0,64): máng trống chim vẫn mổ → máy đánh bạc chung; S03-01 bát cơm, vùng
+    não tối; S03-02 hộp quà, vùng não loé sáng; S03-03 cột video trôi một cái lấp
+    lánh; S04-01 tách ở ''làm vùng phần thưởng'' (0,37): bảng tin chọn riêng → hai
+    phim chụp não; S04-02 sách có trang cuối cạnh bảng tin không đáy; S05 về lại khung
+    đầu; tập sau ô gợi ý chữ.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX có lý do: whoosh nhẹ khung 0; click khi chim mổ nút (nhãn ''mổ
+    nút, có hạt''); pop khi nhãn tập sau hiện; pop khi nút THEO DÕI hiện. Mật độ ≤
+    2 mỗi 10 s.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style kênh và luật kín khung: mọi khung là cảnh tràn bốn mép (phòng
+    ngủ tối, phòng thí nghiệm cũ, góc phòng đèn màu, góc lớp học có bảng, phòng đọc
+    phim, bàn học, góc học tập); không sơ đồ trên nền phẳng. Màu cảnh lọc chỉ còn
+    màu trong scene_palette + palette (lint SẠCH).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ là nhãn ngắn ≤ 5 từ: ''máy đánh bạc?'', ''chán hay cực hay?'', ''bí
+    mật: chim bồ câu'', ''mổ nút, có hạt'', ''thưởng đều: có nghỉ'', ''may rủi: mổ
+    mãi'', ''hết hạt vẫn mổ'', ''máy đánh bạc'', ''quen thuộc: im'', ''bất ngờ: bùng
+    lên'', ''lần vuốt nào?'', ''chọn riêng'', ''chọn riêng: sáng hơn'', ''không có
+    trang cuối'', ''bạn đang kéo cần'', ''Tập sau: AI chỉ đoán''. Cỡ 64–80 px trên
+    tấm nền; DSN-A07 đạt sau khi rút nhãn S04-01-a.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Asset vẽ được bằng SVG: phòng ngủ, bàn tay và điện thoại, ô quay với
+    hình thu nhỏ, hộp gỗ mặt cắt với chim bồ câu phẳng, nút, máng hạt, bộ đếm số,
+    máy đánh bạc chung, bảng xanh vẽ não, bát cơm, hộp quà, hộp đèn với phim não,
+    sách mở, bàn phím có ô gợi ý.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo nền tảng, không thương hiệu máy đánh bạc; người xem chỉ là
+    bàn tay và dáng ôm gối không nhận dạng; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung dài nhất S02-01, S02-03, S03-03 (4,4 s) sẽ có chuyển động riêng
+    ở 06 (chim mổ, số nhảy, cột video trôi); không khung nào > 5 s; S02-04 và S04-01
+    (5,3 s) đã tách hai khung.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: A-PHONG-NGU ở móc và chốt (khép vòng); hộp chim dùng cùng mặt
+    cắt qua S02-01 → S02-04-a, chỉ đổi bộ đếm và máng; A-NAO-IM → A-NAO-SANG cùng
+    góc lớp; phòng ngủ tối giữ cho các khung điện thoại.'
+  fix: ''
