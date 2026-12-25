@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **55** video.
+Tổng cộng: **56** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="khi-dit-do/thumbnail.jpg" width="60"> | **Mông khỉ đỏ không phải vì ngồi nhiều** (`khi-dit-do`) | 61,2 giây | 87/100 | 12/12 | 2026-12-25 | [khi-dit-do_goi_dang.zip](khi-dit-do/khi-dit-do_goi_dang.zip) (11,9 MB) |
 | <img src="wifi-xuyen-tuong/thumbnail.jpg" width="60"> | **Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy** (`wifi-xuyen-tuong`) | 59,2 giây | 88/100 | 12/12 | 2026-12-24 | [wifi-xuyen-tuong_goi_dang.zip](wifi-xuyen-tuong/wifi-xuyen-tuong_goi_dang.zip) (10,5 MB) |
 | <img src="anh-dem-gop/thumbnail.jpg" width="60"> | **Ảnh đêm bạn vừa chụp không phải là một tấm ảnh** (`anh-dem-gop`) | 58,9 giây | 89/100 | 12/12 | 2026-12-24 | [anh-dem-gop_goi_dang.zip](anh-dem-gop/anh-dem-gop_goi_dang.zip) (16,2 MB) |
 | <img src="pin-sac-80/thumbnail.jpg" width="60"> | **Vì sao sạc tới 80% thì pin chậm lại?** (`pin-sac-80`) | 65,2 giây | 89/100 | 12/12 | 2026-12-24 | [pin-sac-80_goi_dang.zip](pin-sac-80/pin-sac-80_goi_dang.zip) (13,1 MB) |

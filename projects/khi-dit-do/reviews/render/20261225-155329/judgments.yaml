@@ -1,0 +1,15 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Đối chiếu khung trích (0, 620, 1200) với contact.png của 07: cùng bố
+    cục và màu. Khung 0 đủ chữ ''mông đỏ để làm gì?'', nhãn loạt, khỉ trên cành với
+    mảng đỏ, Khỉ thắc mắc (là ảnh bìa); khung 620 mạch phồng, chấm máu chạy, mũi tên;
+    khung 1200 đường vòng và khỉ chộp chuối. RND-A04 đạt (không đứng hình > 4 s),
+    RND-A06 PSNR độ sáng ≥ 40 dB. Đo mảng phẳng sát mép: 0% khung có hai cạnh đối
+    diện phẳng (mép trên 13% là trời, mép dưới/trái/phải 0%).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '1836 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Vùng cắt cỡ thật 540×540
+    ở 30,5 s (bầy khỉ cái tiến lại, gradient lông và đá): nét và gradient mượt, không
+    vỡ khối, không dải màu.'
+  fix: ''

@@ -1,0 +1,36 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920) thu về 108×192: chữ ''mông đỏ để làm
+    gì?'' đọc được, con khỉ nhìn từ sau với mảng đỏ ở mông và mặt đỏ nhận ra; nhãn
+    loạt nhỏ nhưng còn đọc được. Ảnh đúng nội dung (0–2,2 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Mông khỉ đỏ không phải vì ngồi nhiều'' 37 ký tự, gỡ một hiểu
+    lầm phổ biến, có từ khoá ''mông khỉ đỏ'' người ta hay gõ; khớp câu móc và ảnh
+    bìa. TikTok móc bằng câu mở đầu và ''tấm biển quảng cáo''; Reels hỏi ''Vì sao
+    mông khỉ lại đỏ?''. Hashtag theo quy định kênh: #shorts #khoahoc #suthatthuvi
+    #dongvat (TikTok, Reels bỏ #shorts); danh mục Science & Technology.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt theo cách đóng gói mới: mô tả có câu hỏi gốc, ý chính đúng
+    thứ tự video (da trần nhiều mạch máu, màu của máu không phải sắc tố, hormone mùa
+    ghép đôi, khỉ cái nhìn lâu hơn, né áo đỏ) và tập sau; một dòng tên nguồn không
+    link (link đủ ở nguon_tham_khao.txt, PKG-A06 đạt); câu hỏi ghim bình luận gắn
+    trải nghiệm người xem.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; video không nêu sản phẩm hay thương hiệu.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''
