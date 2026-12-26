@@ -1,0 +1,17 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Đối chiếu khung trích (0 s, 27 s, 47 s) với contact.png của 07: cùng
+    bố cục và màu. Khung 0 đủ chữ ''chúc mừng… sinh nhật?'', nhãn loạt, điện thoại
+    có ô gợi ý vàng ngay trên đầu ngón cái, Khỉ thắc mắc (là ảnh bìa); 27 s đoàn tàu
+    mảnh chữ chạy, toa không lộ qua đầu máy; 47 s điện thoại nhỏ, dấu bằng, màn hình
+    lớn có dòng chữ đang hiện. RND-A04 đạt (lần đầu đứng hình 4,9 s từ 46,0 s nên
+    đã thêm dòng chữ hiện dần và dấu bằng nhún), RND-A06 PSNR độ sáng ≥ 40 dB. Đo
+    mảng phẳng sát mép: 0% khung có hai cạnh đối diện phẳng (lần đầu 60% vì tường
+    trống và bàn trơn, đã thêm kệ sách mép trên và đồ vật mép dưới).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '1855 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Xem cỡ thật 1080 px khung
+    0 (bàn phím, ô gợi ý, bàn tay) và 27 s (đoàn tàu đang chạy): nét, không vỡ khối,
+    không răng cưa ở mép bo góc.'
+  fix: ''

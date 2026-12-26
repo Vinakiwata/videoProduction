@@ -3,10 +3,12 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **60** video.
+Tổng cộng: **62** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="ai-doan-chu-reels/thumbnail.jpg" width="60"> | **AI viết câu trả lời thế nào? Nó đoán từng chữ một** (`ai-doan-chu-reels`) | 61,8 giây | 87/100 | 12/12 | 2026-12-27 | [ai-doan-chu-reels_goi_dang.zip](ai-doan-chu-reels/ai-doan-chu-reels_goi_dang.zip) (9,5 MB) |
+| <img src="ai-doan-chu/thumbnail.jpg" width="60"> | **AI viết câu trả lời thế nào? Nó đoán từng chữ một** (`ai-doan-chu`) | 61,8 giây | 87/100 | 12/12 | 2026-12-27 | [ai-doan-chu_goi_dang.zip](ai-doan-chu/ai-doan-chu_goi_dang.zip) (9,6 MB) |
 | <img src="luot-shorts-reels/thumbnail.jpg" width="60"> | **Vì sao lướt video ngắn mãi không dừng được?** (`luot-shorts-reels`) | 67,1 giây | 87/100 | 12/12 | 2026-12-27 | [luot-shorts-reels_goi_dang.zip](luot-shorts-reels/luot-shorts-reels_goi_dang.zip) (11,4 MB) |
 | <img src="luot-shorts/thumbnail.jpg" width="60"> | **Vì sao lướt video ngắn mãi không dừng được?** (`luot-shorts`) | 67,2 giây | 87/100 | 12/12 | 2026-12-26 | [luot-shorts_goi_dang.zip](luot-shorts/luot-shorts_goi_dang.zip) (11,4 MB) |
 | <img src="bac-ha-lanh-ao-reels/thumbnail.jpg" width="60"> | **Kẹo bạc hà không lạnh, nó lừa não bạn** (`bac-ha-lanh-ao-reels`) | 67,3 giây | 88/100 | 12/12 | 2026-12-26 | [bac-ha-lanh-ao-reels_goi_dang.zip](bac-ha-lanh-ao-reels/bac-ha-lanh-ao-reels_goi_dang.zip) (12,7 MB) |

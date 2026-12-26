@@ -1,0 +1,40 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920, 188 KB) thu về 108×192: chữ ''chúc
+    mừng… sinh nhật?'' đọc được, bàn tay cầm điện thoại có hàng ô gợi ý vàng nhận
+    ra; nhãn loạt nhỏ nhưng còn đọc được. Ảnh đúng nội dung (0–3,1 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''AI viết câu trả lời thế nào? Nó đoán từng chữ một'' 48 ký tự,
+    là câu hỏi người ta gõ tìm kèm câu trả lời ngắn, đúng câu hỏi video nêu ở S01-02
+    và trả lời ở S04-01; TikTok móc bằng trải nghiệm bàn phím gợi ý ''sinh nhật'';
+    Reels hỏi câu gốc và gợi điều lạ ''sai mà rất chắc chắn''. Hashtag ≤ 5 mỗi nền
+    tảng, YouTube có #shorts, thêm #congnghe vào hashtag.yaml của kênh.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc, rồi ý chính đúng thứ tự video (bàn phím học thói
+    quen gõ, chatbot học kho chữ, đoán từng mảnh nối vào, hàng trăm lần, chấm điểm
+    và chút may rủi nên câu khác nhau, đôi khi sai mà chắc chắn, kiểm lại điều quan
+    trọng) và tập sau; một dòng tên nguồn không link (Google Research, Stephen Wolfram,
+    OpenAI, OpenAI Help — ba bài OpenAI gộp một tên; link đủ ở nguon_tham_khao.txt,
+    PKG-A06 đạt); bình luận ghim hỏi trải nghiệm người xem. Đọc lại ba file: không
+    lặp câu, không sai chính tả. Phụ đề tiếng Anh subtitles.en.srt 21 cue cùng mốc
+    phụ đề tiếng Việt.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu tên hãng, sản phẩm hay mô hình
+    AI trong video và chữ đăng (tên OpenAI, Google chỉ ở dòng nguồn tham khảo).
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''

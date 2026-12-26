@@ -1,0 +1,366 @@
+assets:
+- id: A-GO-PHIM
+  file: assets/A-GO-PHIM.svg
+  kind: scene
+  description: 'Phòng ngủ buổi tối kín khung: bàn tay trái cầm điện thoại đang gõ, ô tin nhắn có vệt chữ, thanh ba ô gợi ý phía trên bàn phím, ô giữa sáng vàng nhấp nháy'
+  layers:
+  - tro
+  - goi
+  - ngon
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: goi
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.8
+  - layer: tro
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.7
+  - layer: ngon
+    recipe: swing
+    center:
+    - 100.4
+    - 651.1
+    deg: 3
+    period_s: 1.1
+- id: A-CHATBOT
+  file: assets/A-CHATBOT.svg
+  kind: scene
+  description: 'Phòng ngủ tối: điện thoại cận, màn hình trò chuyện với bóng câu hỏi bên phải và câu trả lời dài hiện dần từng dòng bên trái, con trỏ nhấp nháy'
+  layers:
+  - chay
+  - tro
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tro
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.7
+  - layer: chay
+    recipe: rise
+    dx: 0
+    dy: -22
+    period_s: 0.6
+- id: A-BA-GOI-Y
+  file: assets/A-BA-GOI-Y.svg
+  kind: scene
+  description: 'Góc lớp học kín khung: bảng xanh có một thẻ chữ bên trái và ba mũi tên tỏa sang ba thẻ bên phải, mũi tên trên to và sáng nhất'
+  layers:
+  - mui
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mui
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+- id: A-KHO-CHU
+  file: assets/A-KHO-CHU.svg
+  kind: scene
+  description: 'Thư viện lớn kín khung: kệ sách cao hai mép, chồng sách, trang giấy và cửa sổ trang web bay vào một khối não máy phát sáng ở giữa'
+  layers:
+  - bay
+  - sang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bay
+    recipe: fall
+    dx: 0
+    dy: 240
+    period_s: 1.8
+  - layer: sang
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 0.9
+- id: A-TAU-CHU
+  file: assets/A-TAU-CHU.svg
+  kind: scene
+  description: 'Bàn học kín khung: một đoàn tàu khối mảnh chữ nhiều màu chạy trên đường ray, toa cuối có dấu hỏi đang được nối vào'
+  layers:
+  - moi
+  - khoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: moi
+    recipe: bob
+    amp: 0
+    ax: 14
+    period_s: 0.9
+  - layer: khoi
+    recipe: bob
+    amp: 12
+    ax: 4
+    period_s: 1.4
+- id: A-MANH-CHU
+  file: assets/A-MANH-CHU.svg
+  kind: scene
+  description: 'Góc lớp học: một thẻ chữ dài bị kéo cắt thành hai mảnh màu khác nhau, cạnh đó một thẻ chữ ngắn chỉ một mảnh'
+  layers:
+  - manh
+  - keo
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: manh
+    recipe: bob
+    amp: 0
+    ax: 12
+    period_s: 1.2
+  - layer: keo
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 0.6
+- id: A-TAU-DAI
+  file: assets/A-TAU-DAI.svg
+  kind: scene
+  description: 'Bàn học: đoàn tàu mảnh chữ rất dài chạy nhanh ra khỏi khung, khói tàu, bộ đếm tròn nhảy số'
+  layers:
+  - tau
+  - khoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tau
+    recipe: rise
+    dx: 168
+    dy: 0.001
+    period_s: 0.5
+  - layer: khoi
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 0.8
+- id: A-BANG-DIEM
+  file: assets/A-BANG-DIEM.svg
+  kind: scene
+  description: 'Góc lớp học: bảng xếp hạng dài các khối mảnh chữ với thanh điểm, ba dòng đầu sáng, một khối được chọn bật ra'
+  layers:
+  - chon
+  - bat
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chon
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.8
+  - layer: bat
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.0
+- id: A-HAI-MAY
+  file: assets/A-HAI-MAY.svg
+  kind: scene
+  description: 'Bàn học: hai điện thoại đặt cạnh nhau cùng một câu hỏi nhưng hai câu trả lời khác nhau, xúc xắc lăn ở giữa'
+  layers:
+  - xx
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: xx
+    recipe: rotate
+    center:
+    - 270
+    - 760
+    period_s: 1.4
+- id: A-SAI-CHAC
+  file: assets/A-SAI-CHAC.svg
+  kind: scene
+  description: 'Phòng ngủ tối: điện thoại cận, câu trả lời có huy hiệu tích xanh tự tin nhưng một khối chữ gạch đỏ là sai'
+  layers:
+  - sai
+  - tich
+  - ngon
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sai
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.7
+  - layer: tich
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.2
+  - layer: ngon
+    recipe: swing
+    center:
+    - 81.2
+    - 606.6
+    deg: 3
+    period_s: 1.4
+- id: A-NHO-TO
+  file: assets/A-NHO-TO.svg
+  kind: scene
+  description: 'Bàn học: điện thoại nhỏ có thanh gợi ý chữ bên trái, màn hình lớn có cửa sổ trò chuyện bên phải, dấu bằng ở giữa'
+  layers:
+  - goi
+  - m3
+  - m4
+  - m5
+  - m6
+  - tro
+  - bang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: goi
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.8
+  - layer: tro
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.7
+  - layer: m3
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 1.6
+  - layer: m4
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 1.3
+  - layer: m5
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.0
+  - layer: m6
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.8
+  - layer: bang
+    recipe: bob
+    amp: 0
+    ax: 10
+    period_s: 1.0
+- id: A-KIEM-LAI
+  file: assets/A-KIEM-LAI.svg
+  kind: scene
+  description: 'Bàn học buổi tối: điện thoại có câu trả lời đặt cạnh cuốn sách mở và kính lúp, dấu tích xanh nhấp nháy khi hai bên khớp'
+  layers:
+  - kinh
+  - tich
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kinh
+    recipe: bob
+    amp: 10
+    ax: 12
+    period_s: 1.6
+  - layer: tich
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 0.9
+- id: A-CA-PHE
+  file: assets/A-CA-PHE.svg
+  kind: scene
+  description: 'Bàn ăn sáng: cốc cà phê bốc khói, bên cạnh cục pin trống, cửa sổ ánh sáng sớm'
+  layers:
+  - khoi
+  - pin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: khoi
+    recipe: rise
+    dx: 0
+    dy: -40
+    period_s: 1.6
+  - layer: pin
+    recipe: twinkle
+    lo: 0.2
+    hi: 1
+    period_s: 0.9
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — bàn phím đoán chữ?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — AI viết sai mà chắc chắn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — kiểm lại điều quan trọng
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
