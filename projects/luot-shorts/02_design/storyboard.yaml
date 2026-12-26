@@ -1,9 +1,12 @@
 meta:
-  title: Ngón tay bạn đang kéo một chiếc máy đánh bạc
+  title: Vì sao lướt video ngắn mãi không dừng được?
   canvas:
     width: 1080
     height: 1920
     fps: 30
+  style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn, kiểu cảnh thật như các tập Đời thường kỳ lạ. Không gian: phòng ngủ buổi tối (giường, đèn ngủ, đồng hồ treo tường), phòng thí
+    nghiệm cũ (bàn gỗ, kệ, hai hộp nuôi chim A và B xếp trên–dưới), góc lớp học có bảng vẽ não, bàn học có sách. Điện thoại và bảng tin vẽ chung, không logo hay chữ thương hiệu. Một phép so sánh xuyên suốt:
+    chim A (hạt chắc chắn) và chim B (hạt lúc có lúc không); người lướt là chim B. Chỉ màu brand + scene_palette cho cảnh. Luật kín khung (22/12/2026): mọi khung là cảnh tràn bốn mép.'
 palette:
 - '#0078E0'
 - '#FFC907'
@@ -47,67 +50,23 @@ style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duy�
   với ba ô quay như máy đánh bạc; chữ đọc được khi tắt tiếng. Chỉ màu brand + scene_palette cho cảnh. Luật kín khung (22/12/2026): mọi khung là cảnh tràn bốn mép, có chi tiết ở hai mép và dải dưới; không
   đặt sơ đồ trên nền một màu.'
 assets:
-- id: A-PHONG-NGU
+- id: A-DONG-HO
   kind: scene
-  description: 'Phòng ngủ buổi tối kín khung: giường gối chăn ở dải dưới, đèn ngủ cam, cửa sổ có trăng, kệ sách hai mép; giữa khung là bàn tay cầm điện thoại, màn hình là ba ô quay như máy đánh bạc chứa
-    hình thu nhỏ video (mèo, bóng đá, món ăn); ngón cái vuốt lên như kéo cần'
+  description: 'Phòng ngủ buổi tối kín khung: giường gối chăn ở dải dưới, đèn ngủ cam, kệ sách hai mép; đồng hồ treo tường tròn mặt trắng giữa tường, kim phút quay nhanh; bàn tay trái cầm điện thoại đang
+    lướt bảng tin'
   colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
+  - '#0B3D91'
   - '#E3BC78'
   - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
   - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
-- id: A-KET-QUA
+- id: A-HAI-HOP
   kind: scene
-  description: 'Cùng phòng ngủ, điện thoại gần hơn: ô quay dừng ở video chán (mặt buồn xám) rồi đổi sang video cực hay (sao vàng lấp lánh)'
+  description: 'Phòng thí nghiệm cũ kín khung: hai hộp gỗ mặt cắt xếp trên–dưới, hộp trên có chữ A lớn, hộp dưới chữ B lớn; mỗi hộp một chim bồ câu đứng cạnh nút tròn và máng hạt'
   colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
+  - '#0B3D91'
   - '#E3BC78'
   - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
   - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
-- id: A-HOP-CHIM
-  kind: scene
-  description: 'Phòng thí nghiệm cũ kín khung: bàn gỗ, kệ lọ hai mép, đèn bàn; trên bàn là hộp gỗ có ô kính, một con chim bồ câu xám nhìn ra'
-  colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
-  - '#E3BC78'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
-  - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
 - id: A-MO-NUT
   kind: scene
   description: 'Mặt cắt hộp gỗ trong phòng thí nghiệm: chim bồ câu mổ nút tròn trên vách, máng nhỏ bên dưới rơi ra hạt'
@@ -128,9 +87,41 @@ assets:
   - '#B4B4BC'
   - '#3E9B4F'
   - '#FFFFFF'
-- id: A-DEM-DEU
+- id: A-CHIM-A
   kind: scene
-  description: 'Cùng mặt cắt hộp: bộ đếm trên vách ghi số 10 cố định; chim ăn hạt xong ngồi nghỉ'
+  description: 'Mặt cắt hộp A: bảng chữ A lớn, dải mười chấm đã sáng đủ; máng đầy hạt; chim ăn xong ngồi nghỉ, hơi thở phập phồng'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-CHIM-B
+  kind: scene
+  description: 'Mặt cắt hộp B: bảng chữ B lớn, dấu hỏi; hạt trong máng lúc hiện lúc mất; chim mổ nút liên tục, nút loé sáng'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-HAI-HOP-HET
+  kind: scene
+  description: 'Hai hộp A, B trên–dưới, cả hai máng trống có dấu gạch: chim A nằm nghỉ quay lưng nút, chim B vẫn mổ nút'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-VUOT-MO
+  kind: scene
+  description: 'Phòng ngủ tối: bàn tay cầm điện thoại ở nửa dưới, ngón cái vuốt; phía trên một khung tròn có chim B mổ nút cùng nhịp vuốt'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-KET-QUA
+  kind: scene
+  description: 'Cùng phòng ngủ, điện thoại gần hơn: ô quay dừng ở video chán (mặt buồn xám) rồi đổi sang video cực hay (sao vàng lấp lánh)'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -148,49 +139,9 @@ assets:
   - '#B4B4BC'
   - '#3E9B4F'
   - '#FFFFFF'
-- id: A-DEM-LOAN
+- id: A-CHUOI-VIDEO
   kind: scene
-  description: 'Cùng mặt cắt hộp: bộ đếm nhảy số 3, 11, 6 không đoán được; chim mổ liên tục'
-  colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
-  - '#E3BC78'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
-  - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
-- id: A-HET-HAT
-  kind: scene
-  description: 'Cùng mặt cắt hộp: máng hạt trống, chim vẫn mổ nút'
-  colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
-  - '#E3BC78'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
-  - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
-- id: A-MAY-DANH-BAC
-  kind: scene
-  description: 'Góc phòng nhiều đèn màu kín khung: máy đánh bạc kiểu chung, ba ô quay, cần gạt bên phải, không chữ thương hiệu'
+  description: 'Phòng ngủ tối, cận điện thoại: cột hình thu nhỏ video trôi lên, chỉ một cái lấp lánh sao vàng ở vị trí bất kỳ'
   colors:
   - '#0A2A66'
   - '#145A9E'
@@ -248,66 +199,6 @@ assets:
   - '#B4B4BC'
   - '#3E9B4F'
   - '#FFFFFF'
-- id: A-CHUOI-VIDEO
-  kind: scene
-  description: 'Phòng ngủ tối, cận điện thoại: cột hình thu nhỏ video trôi lên, chỉ một cái lấp lánh sao vàng ở vị trí bất kỳ'
-  colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
-  - '#E3BC78'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
-  - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
-- id: A-CHON-RIENG
-  kind: scene
-  description: Phòng ngủ tối, điện thoại hiện bảng tin toàn thứ người xem thích (bóng đá, mèo, món ăn) có dấu tim; người xem ôm gối
-  colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
-  - '#E3BC78'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
-  - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
-- id: A-HAI-NAO
-  kind: scene
-  description: 'Phòng đọc phim kín khung: hộp đèn treo tường với hai phim chụp não cạnh nhau, phim trái (video chung) mờ, phim phải (chọn riêng) có vùng giữa sáng cam'
-  colors:
-  - '#0A2A66'
-  - '#145A9E'
-  - '#1F7FC4'
-  - '#3FA7E0'
-  - '#5B7DB1'
-  - '#8AA6CF'
-  - '#F2D49B'
-  - '#E3BC78'
-  - '#8A5A2B'
-  - '#6B4A2E'
-  - '#FF7A2F'
-  - '#FFC907'
-  - '#5E5E66'
-  - '#B4B4BC'
-  - '#3E9B4F'
-  - '#FFFFFF'
 - id: A-SACH-BANG-TIN
   kind: scene
   description: 'Bàn học buổi tối kín khung: cuốn sách mở ở trang cuối có dấu chấm hết, bên cạnh điện thoại có bảng tin chạy dài xuống quá mép bàn không đáy'
@@ -327,6 +218,42 @@ assets:
   - '#5E5E66'
   - '#B4B4BC'
   - '#3E9B4F'
+  - '#FFFFFF'
+- id: A-BAN-LA-B
+  kind: scene
+  description: 'Hai hộp A, B trên–dưới: hộp A mờ đi, hộp B sáng viền vàng nhấp nháy; cạnh chim B là bàn tay cầm điện thoại nhỏ'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-DIEM-DUNG
+  kind: scene
+  description: 'Phòng ngủ tối: bàn tay cầm điện thoại, màn hình hiện thẻ nhắc với biểu tượng hồng tâm, đồng hồ cát và nút vàng; ngón cái dừng trên nút'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-LUOT-IT
+  kind: scene
+  description: 'Phòng ngủ tối: điện thoại úp trên tủ đầu giường cạnh đèn ngủ; tường trên có khoảng trống sáng làm nền cho hai thanh so sánh'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-THANH-DAI
+  kind: diagram
+  description: 'Thanh ngang bo tròn màu trắng dài: thời gian lướt khi không có lời nhắc'
+  colors:
+  - '#FFFFFF'
+  - '#0B3D91'
+- id: A-THANH-NGAN
+  kind: diagram
+  description: 'Thanh ngang bo tròn màu xanh lá ngắn: thời gian lướt khi có lời nhắc'
+  colors:
+  - '#669F2D'
   - '#FFFFFF'
 - id: A-AI-DOAN
   kind: scene
@@ -370,7 +297,7 @@ assets:
   - '#FFC907'
 - id: A-KHI-THAM-HOI
   kind: mascot
-  description: Khỉ thắc mắc — lướt là kéo cần?
+  description: Khỉ thắc mắc — vì sao không dừng được?
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -378,7 +305,7 @@ assets:
   expression: tham-hoi
 - id: A-KHI-NGAC-NHIEN
   kind: mascot
-  description: Khỉ ngạc nhiên — video chọn riêng
+  description: Khỉ ngạc nhiên — bạn chính là chim B
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -386,7 +313,7 @@ assets:
   expression: ngac-nhien
 - id: A-KHI-VUI
   kind: mascot
-  description: Khỉ vui — bạn biết mình đang kéo cần
+  description: Khỉ vui — tự đặt điểm dừng
   colors:
   - '#FFC907'
   - '#5E270E'
@@ -407,22 +334,19 @@ shots:
   span:
   - 0
   - 1
-  purpose: 'Khung 0: điện thoại trong tay là máy đánh bạc ba ô quay'
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-PHONG-NGU
+    asset: A-DONG-HO
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: máy đánh bạc?
+    text: 1 video = 1 tiếng?
     style: label
     font_px: 72
     color: '#FFC907'
@@ -448,87 +372,57 @@ shots:
       y: 62
       w: 20
       h: 12
-  thumbnail: true
+  focal: e0
+  purpose: 'Khung 0: định xem một video, đồng hồ đã quay hết một tiếng'
+  transition_in: cut
   sfx:
-  - name: whoosh nhẹ
+  - event: enter
+    name: whoosh nhẹ
     target: e0
-    event: enter
-  notes: 'Ảnh bìa: mọi thứ hiện sẵn từ khung 0; ô quay đang chạy, ngón cái vuốt lên.'
+  notes: 'Ảnh bìa: mọi thứ hiện sẵn từ khung 0; kim phút quay nhanh, ngón cái vuốt.'
+  thumbnail: true
 - id: S01-02-a
   segment: S01-02
   span:
   - 0
   - 1
-  purpose: 'Mỗi lần vuốt: có thể chán, có thể cực hay'
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-KET-QUA
+    asset: A-HAI-HOP
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: chán hay cực hay?
+    text: vì sao không dừng được?
     style: label
-    font_px: 72
+    font_px: 60
     color: '#FFC907'
     box:
       x: 7
       y: 12
       w: 76
-      h: 8
-    enter: &id001
+      h: 13
+    enter:
       anim: fade
       at: 0
       dur_s: 0.4
       ease: ease_out
-- id: S01-03-a
-  segment: S01-03
-  span:
-  - 0
-  - 1
-  purpose: Bí mật nằm trong hộp nuôi chim bồ câu
-  background: '#0B3D91'
   focal: e0
-  camera:
-    move: static
+  purpose: 'Câu hỏi của video và lời hứa: đáp án nằm ở hai con chim A, B'
   transition_in: cut
-  elements:
-  - id: e0
-    asset: A-HOP-CHIM
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-  - id: e2
-    text: 'bí mật: chim bồ câu'
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 8
-    enter: *id001
 - id: S02-01-a
   segment: S02-01
   span:
   - 0
   - 1
-  purpose: Chim mổ nút để có hạt
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
     asset: A-MO-NUT
@@ -547,92 +441,104 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Chim mổ nút để nhận hạt
+  transition_in: cut
   sfx:
-  - name: click
+  - event: enter
+    name: click
     target: e2
-    event: enter
 - id: S02-02-a
   segment: S02-02
   span:
   - 0
   - 1
-  purpose: 'Thưởng đều: ăn xong chim nghỉ'
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-DEM-DEU
+    asset: A-CHIM-A
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'thưởng đều: có nghỉ'
+    text: 'chim A: chắc chắn có hạt'
     style: label
-    font_px: 64
+    font_px: 60
     color: '#FFC907'
     box:
       x: 7
       y: 12
       w: 76
-      h: 8
-    enter: *id001
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: 'Chim A: mổ đủ mười lần là có hạt, ăn xong nghỉ'
+  transition_in: cut
 - id: S02-03-a
   segment: S02-03
   span:
   - 0
   - 1
-  purpose: 'Thưởng may rủi: chim mổ mãi'
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-DEM-LOAN
+    asset: A-CHIM-B
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'may rủi: mổ mãi'
+    text: 'chim B: lúc có lúc không'
     style: label
-    font_px: 72
+    font_px: 60
     color: '#FFC907'
     box:
       x: 7
       y: 12
       w: 76
-      h: 8
-    enter: *id001
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: 'Chim B: hạt lúc có lúc không, mổ liên tục'
+  transition_in: cut
 - id: S02-04-a
   segment: S02-04
   span:
   - 0
-  - 0.64
-  purpose: Thôi cho hạt, chim vẫn mổ lâu nhất
+  - 1
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-HET-HAT
+    asset: A-HAI-HOP-HET
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: hết hạt vẫn mổ
+    text: 'hết hạt: B vẫn mổ'
     style: label
     font_px: 72
     color: '#FFC907'
@@ -641,58 +547,32 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
-- id: S02-04-b
-  segment: S02-04
-  span:
-  - 0.64
-  - 1
-  purpose: Máy đánh bạc dùng đúng kiểu thưởng ấy
-  background: '#0B3D91'
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
   focal: e0
-  camera:
-    move: static
+  purpose: 'Thôi cho hạt: chim A bỏ cuộc nằm nghỉ, chim B vẫn mổ'
   transition_in: cut
-  elements:
-  - id: e0
-    asset: A-MAY-DANH-BAC
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-  - id: e2
-    text: máy đánh bạc
-    style: label
-    font_px: 80
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 8
-    enter: *id001
 - id: S03-01-a
   segment: S03-01
   span:
   - 0
   - 1
-  purpose: 'Phần thưởng quen thuộc: dopamine im'
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-NAO-IM
+    asset: A-VUOT-MO
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'quen thuộc: im'
+    text: vuốt = mổ nút
     style: label
     font_px: 72
     color: '#FFC907'
@@ -701,28 +581,32 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Mỗi lần vuốt là một lần mổ nút, như chim B
+  transition_in: cut
 - id: S03-02-a
   segment: S03-02
   span:
   - 0
-  - 1
-  purpose: 'Phần thưởng bất ngờ: dopamine bùng lên'
+  - 0.48
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-NAO-SANG
+    asset: A-KET-QUA
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'bất ngờ: bùng lên'
+    text: chán = không hạt
     style: label
     font_px: 72
     color: '#FFC907'
@@ -731,18 +615,22 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
-- id: S03-03-a
-  segment: S03-03
-  span:
-  - 0
-  - 1
-  purpose: Video hay bất ngờ nằm ở lần vuốt không đoán được
-  background: '#0B3D91'
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
   focal: e0
+  purpose: Video chán là không có hạt, video hay là có hạt
+  transition_in: cut
+- id: S03-02-b
+  segment: S03-02
+  span:
+  - 0.48
+  - 1
+  background: '#0B3D91'
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
     asset: A-CHUOI-VIDEO
@@ -752,7 +640,7 @@ shots:
       w: 100
       h: 100
   - id: e2
-    text: lần vuốt nào?
+    text: video hay ở đâu?
     style: label
     font_px: 72
     color: '#FFC907'
@@ -761,90 +649,90 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
-- id: S04-01-a
-  segment: S04-01
-  span:
-  - 0
-  - 0.37
-  purpose: 'Lạ hơn nữa: video chọn riêng cho bạn'
-  background: '#0B3D91'
-  focal: e0
-  camera:
-    move: static
-  transition_in: cut
-  elements:
-  - id: e0
-    asset: A-CHON-RIENG
-    box:
-      x: 0
-      y: 0
-      w: 100
-      h: 100
-  - id: e2
-    text: chọn riêng
-    style: label
-    font_px: 64
-    color: '#FFC907'
-    box:
-      x: 7
-      y: 12
-      w: 76
-      h: 8
-    enter: *id001
-  - id: e7
-    asset: A-KHI-NGAC-NHIEN
-    box:
-      x: 62
-      y: 62
-      w: 20
-      h: 12
     enter:
-      anim: pop
-      at: 0.2
+      anim: fade
+      at: 0
       dur_s: 0.4
-      ease: back_out
-- id: S04-01-b
-  segment: S04-01
-  span:
-  - 0.37
-  - 1
-  purpose: Vùng phần thưởng sáng hơn với video chọn riêng
-  background: '#0B3D91'
+      ease: ease_out
   focal: e0
+  purpose: Không biết video hay nằm ở lần vuốt nào
+  transition_in: cut
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 0.45
+  background: '#0B3D91'
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-HAI-NAO
+    asset: A-NAO-IM
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: 'chọn riêng: sáng hơn'
+    text: thích điều bất ngờ
     style: label
-    font_px: 64
+    font_px: 72
     color: '#FFC907'
     box:
       x: 7
       y: 12
       w: 76
       h: 8
-    enter: *id001
-- id: S04-02-a
-  segment: S04-02
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Não thích nhất điều hay hơn mình đoán
+  transition_in: cut
+- id: S03-03-b
+  segment: S03-03
+  span:
+  - 0.45
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-NAO-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: dopamine bùng lên
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Dopamine bùng lên, dạy não vuốt tiếp
+  transition_in: cut
+- id: S03-04-a
+  segment: S03-04
   span:
   - 0
   - 1
-  purpose: Bảng tin không có trang cuối
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
     asset: A-SACH-BANG-TIN
@@ -856,35 +744,39 @@ shots:
   - id: e2
     text: không có trang cuối
     style: label
-    font_px: 64
+    font_px: 72
     color: '#FFC907'
     box:
       x: 7
       y: 12
       w: 76
       h: 8
-    enter: *id001
-- id: S05-01-a
-  segment: S05-01
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Bảng tin không có trang cuối, không có gì nhắc dừng
+  transition_in: cut
+- id: S04-01-a
+  segment: S04-01
   span:
   - 0
   - 1
-  purpose: 'Chốt: bạn đang kéo cần'
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-PHONG-NGU
+    asset: A-BAN-LA-B
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: bạn đang kéo cần
+    text: bạn = chim B
     style: label
     font_px: 72
     color: '#FFC907'
@@ -893,7 +785,57 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 33
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  purpose: 'Câu trả lời: không biết video sau có hay không, bạn cứ vuốt, như chim B'
+  transition_in: cut
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-DIEM-DUNG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: tự đặt điểm dừng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
   - id: e7
     asset: A-KHI-VUI
     box:
@@ -903,30 +845,30 @@ shots:
       h: 12
     enter:
       anim: pop
-      at: 0.2
+      at: 0.4
       dur_s: 0.4
       ease: back_out
-- id: S05-02-a
-  segment: S05-02
+  focal: e0
+  purpose: 'Mẹo: trước khi mở, tự nhắc mình xem để làm gì, bao lâu'
+  transition_in: cut
+- id: S04-03-a
+  segment: S04-03
   span:
   - 0
   - 1
-  purpose: Khoảng lặng
   background: '#0B3D91'
-  focal: e0
   camera:
     move: static
-  transition_in: cut
   elements:
   - id: e0
-    asset: A-PHONG-NGU
+    asset: A-LUOT-IT
     box:
       x: 0
       y: 0
       w: 100
       h: 100
   - id: e2
-    text: bạn đang kéo cần
+    text: lướt ít hơn
     style: label
     font_px: 72
     color: '#FFC907'
@@ -935,13 +877,132 @@ shots:
       y: 12
       w: 76
       h: 8
-  - id: e7
-    asset: A-KHI-VUI
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    asset: A-THANH-DAI
     box:
-      x: 62
-      y: 62
-      w: 20
-      h: 12
+      x: 12
+      y: 38
+      w: 66
+      h: 5.5
+    enter:
+      anim: wipe
+      at: 0.1
+      dur_s: 0.8
+      ease: ease_out
+  - id: e4
+    text: không nhắc
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 12
+      y: 31.5
+      w: 50
+      h: 4.5
+    enter:
+      anim: fade
+      at: 0.05
+      dur_s: 0.4
+      ease: ease_out
+  - id: e5
+    asset: A-THANH-NGAN
+    box:
+      x: 12
+      y: 53
+      w: 36
+      h: 5.5
+    enter:
+      anim: wipe
+      at: 0.45
+      dur_s: 0.6
+      ease: ease_out
+  - id: e6
+    text: có lời nhắc
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 12
+      y: 46.5
+      w: 50
+      h: 4.5
+    enter:
+      anim: fade
+      at: 0.4
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: 'Thử nghiệm: có lời nhắc mục tiêu thì thời gian lướt ngắn hơn'
+  transition_in: cut
+  notes: 'Hai thanh chạy ra lần lượt: thanh "không nhắc" dài, thanh "có lời nhắc" ngắn.'
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-LUOT-IT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: lướt ít hơn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e3
+    asset: A-THANH-DAI
+    box:
+      x: 12
+      y: 38
+      w: 66
+      h: 5.5
+  - id: e4
+    text: không nhắc
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 12
+      y: 31.5
+      w: 50
+      h: 4.5
+  - id: e5
+    asset: A-THANH-NGAN
+    box:
+      x: 12
+      y: 53
+      w: 36
+      h: 5.5
+  - id: e6
+    text: có lời nhắc
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 12
+      y: 46.5
+      w: 50
+      h: 4.5
+  focal: e0
+  purpose: Giữ khung trước tập sau
+  transition_in: cut
 - id: S05-03-a
   segment: S05-03
   span:
@@ -971,7 +1032,11 @@ shots:
       y: 12
       w: 76
       h: 8
-    enter: *id001
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
   sfx:
   - name: pop
     target: e2
@@ -1017,7 +1082,11 @@ shots:
       y: 52
       w: 76
       h: 8
-    enter: *id001
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
   - id: e3
     asset: A-NUT-THEO-DOI
     box:

@@ -1,0 +1,38 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920, 188 KB) thu về 108×192: chữ ''1 video
+    = 1 tiếng?'' đọc được, đồng hồ và bàn tay cầm điện thoại nhận ra; nhãn loạt nhỏ
+    nhưng còn đọc được. Ảnh đúng nội dung (0–2,5 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Vì sao lướt video ngắn mãi không dừng được?'' 43 ký tự, đúng
+    câu hỏi video nêu ở S01-02 và trả lời ở S04-01, có từ khoá người ta gõ tìm (''lướt
+    video ngắn'', ''không dừng được''); TikTok móc bằng trải nghiệm ''1 video, 1 tiếng''
+    và lời hứa chim bồ câu + cách dừng; Reels hỏi câu gốc và gợi ''bạn chính là chim
+    B''. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc, rồi ý chính đúng thứ tự video (chim A / chim B,
+    thôi cho hạt B vẫn mổ, vuốt = mổ, não thích điều bất ngờ, bảng tin không trang
+    cuối, mẹo tự nhắc mục tiêu có thử nghiệm) và tập sau; một dòng tên 7 nguồn không
+    link, không trùng tên (link đủ ở nguon_tham_khao.txt, PKG-A06 đạt); bình luận
+    ghim hỏi trải nghiệm của người xem. Đọc lại ba file: không lặp câu, không sai
+    chính tả. Phụ đề tiếng Anh subtitles.en.srt 26 cue cùng mốc phụ đề tiếng Việt.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu nền tảng, ứng dụng hay thương
+    hiệu trong video và chữ đăng.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''

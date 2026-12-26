@@ -1,9 +1,9 @@
 meta:
-  title: Ngón tay bạn đang kéo một chiếc máy đánh bạc
+  title: Vì sao lướt video ngắn mãi không dừng được?
   language: vi
   target_duration_s: 60
   audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
-  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao lướt video ngắn khó dừng (phần thưởng may rủi giống máy đánh bạc giữ hành vi lâu nhất, như thí nghiệm chim bồ câu; dopamine bùng lên khi phần thưởng hay hơn dự đoán; video chọn riêng làm vùng phần thưởng của não hoạt động mạnh hơn; bảng tin không có điểm dừng), và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.
+  goal: 'Sau khoảng 60 giây, người xem giải thích lại được vì sao lướt video ngắn khó dừng bằng một hình so sánh: hai con chim bồ câu (hạt chắc chắn thì ăn rồi nghỉ, hạt lúc có lúc không thì mổ mãi), người lướt video là chim thứ hai, não thích phần thưởng bất ngờ, bảng tin không có trang cuối; biết một cách tự tạo điểm dừng có bằng chứng; và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.'
   pronunciation:
     dopamine: đô pa min
     AI: ây ai
@@ -27,157 +27,157 @@ sources:
   title: Schultz (2016) - Dopamine reward prediction error coding, Dialogues in Clinical Neuroscience
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767
   accessed: '2026-12-25'
-  note: Phần lớn tế bào dopamine ở não giữa tăng hoạt động khi phần thưởng nhiều hơn dự đoán, giữ mức nền khi phần thưởng đã đoán trước hoàn toàn
+  note: Phần lớn tế bào dopamine ở não giữa tăng hoạt động khi phần thưởng nhiều hơn dự đoán, giữ mức nền khi phần thưởng đã đoán trước hoàn toàn; sai lệch dự đoán phần thưởng là tín hiệu dạy để học hành vi đem lại thưởng
 - id: SRC5
-  title: Su et al. (2021) - Viewing personalized video clips recommended by TikTok activates default mode network and ventral tegmental area, NeuroImage
-  url: https://pubmed.ncbi.nlm.nih.gov/33951514/
-  accessed: '2026-12-25'
-  note: 'Chụp cộng hưởng từ chức năng: xem video được gợi ý riêng làm vùng mái trung tâm bụng (một trung tâm dopamine) và mạng mặc định hoạt động mạnh hơn so với video không cá nhân hoá'
+  title: Lyngs và cộng sự (2020) - Evaluating Design Interventions for Self-Control on Facebook, CHI 2020
+  url: https://arxiv.org/abs/2001.04180
+  accessed: '2026-12-26'
+  note: 'Thử nghiệm thật với người dùng: lời nhắc mục tiêu khi mở mạng xã hội làm người dùng cuộn ít hơn, vào ít lần và ngắn hơn, bám đúng việc định làm; nhiều người thấy lời nhắc hơi phiền'
 - id: SRC6
   title: NPR Planet Money - Why infinite scroll's inventor wants to kill his creation (07/04/2026)
   url: https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation
   accessed: '2026-12-25'
   note: 'Kiểu cuộn vô tận ra đời năm 2006: hết bảng tin là nội dung mới tự tải, không bao giờ tới cuối; người nghĩ ra nó nói lời xin lỗi'
 - id: SRC7
-  title: Design Frictions on Social Media (arXiv 2407.18803)
-  url: https://arxiv.org/html/2407.18803v3
-  accessed: '2026-12-25'
-  note: Cuộn vô tận gắn với lướt vô thức, giữ người dùng trong phiên dài, thường kèm cảm giác hối tiếc sau đó
+  title: Rutgers University - Teens are fighting social media overuse
+  url: https://www.rutgers.edu/news/teens-are-fighting-social-media-overuse-rutgers-new-brunswick-research-finds
+  accessed: '2026-12-26'
+  note: 'Thiếu niên 13–16 tuổi tự tạo điểm dừng: ứng dụng nhắc giờ, lịch, liếc đồng hồ trên điện thoại; mạng xã hội được thiết kế bỏ đi các tín hiệu dừng'
 scenes:
 - id: S01
   title: Móc
-  purpose: Lướt video ngắn giống kéo cần máy đánh bạc; bí mật ở thí nghiệm chim bồ câu
+  purpose: 'Ai cũng từng định xem một video rồi mất cả tiếng: vì sao không dừng được?'
   segments:
   - id: S01-01
     kind: voice
-    text: Ngón tay bạn đang kéo một chiếc máy đánh bạc.
-    visual: 'Khung 0: phòng ngủ buổi tối, bàn tay cầm điện thoại, màn hình là ba ô quay như máy đánh bạc với hình thu nhỏ video; ngón tay vuốt lên như kéo cần; Khỉ thắc mắc'
-    on_screen_text: máy đánh bạc?
+    text: Bạn định xem một video thôi, ngẩng lên đã hết một tiếng.
+    visual: 'Khung 0: phòng ngủ buổi tối, bàn tay cầm điện thoại đang lướt; đồng hồ treo tường quay nhanh từ 10 giờ sang 11 giờ; Khỉ thắc mắc'
+    on_screen_text: 1 video = 1 tiếng?
     source_ids:
-    - SRC2
+    - SRC7
     sfx:
     - whoosh nhẹ
-    est_duration_s: 2.2
+    est_duration_s: 2.7
   - id: S01-02
     kind: voice
-    text: 'Mỗi lần vuốt lên là một lần kéo cần: video sau có thể chán, cũng có thể cực hay.'
-    visual: 'Màn hình quay ô: lần này ra video chán (mặt buồn), lần sau ra video cực hay (sao vàng)'
-    on_screen_text: chán hay cực hay?
-    source_ids:
-    - SRC2
-    est_duration_s: 4.2
-  - id: S01-03
-    kind: voice
-    text: Chính chữ có thể ấy giữ bạn lại. Bí mật nằm trong một chiếc hộp nuôi chim bồ câu.
-    visual: Chiếc hộp gỗ có một con chim bồ câu nhìn qua ô kính
-    on_screen_text: 'bí mật: chim bồ câu'
+    text: Vì sao lướt mãi mà không dừng được? Câu trả lời nằm ở hai con chim bồ câu.
+    visual: Hai hộp gỗ cạnh nhau, mỗi hộp một con chim bồ câu, nhãn A và B
+    on_screen_text: vì sao không dừng được?
     source_ids:
     - SRC1
-    est_duration_s: 4.2
+    est_duration_s: 4.0
 - id: S02
-  title: Thí nghiệm chim bồ câu
-  purpose: Thưởng đều thì chim nghỉ; thưởng may rủi thì chim mổ đều, bền nhất
+  title: Hai con chim
+  purpose: Hạt chắc chắn thì chim ăn rồi nghỉ; hạt lúc có lúc không thì chim mổ mãi, kể cả khi hết hạt
   segments:
   - id: S02-01
     kind: voice
-    text: Khoảng bảy mươi năm trước, các nhà tâm lý học cho chim bồ câu mổ nút để có thức ăn.
-    visual: 'Phòng thí nghiệm cũ: hộp gỗ, chim mổ nút tròn, máng thức ăn rơi hạt'
+    text: Khoảng bảy mươi năm trước, các nhà khoa học cho chim mổ nút để nhận hạt.
+    visual: 'Hộp gỗ thí nghiệm: chim mổ nút tròn, hạt rơi xuống máng'
     on_screen_text: mổ nút, có hạt
     source_ids:
     - SRC1
     sfx:
     - click
-    est_duration_s: 4.4
+    est_duration_s: 3.5
   - id: S02-02
     kind: voice
-    text: Cứ mổ đủ số lần cố định là có hạt, thì chim ăn xong lại nghỉ một chút.
-    visual: Bộ đếm cố định 10; chim ăn rồi ngồi nghỉ
-    on_screen_text: 'thưởng đều: có nghỉ'
+    text: 'Chim A: cứ mổ mười lần là chắc chắn có hạt. Ăn xong, nó nghỉ một lát.'
+    visual: Chim A mổ, mười chấm sáng lần lượt rồi hạt rơi; chim ăn rồi ngồi nghỉ
+    on_screen_text: 'chim A: chắc chắn có hạt'
     source_ids:
     - SRC1
-    est_duration_s: 4.0
+    est_duration_s: 3.8
   - id: S02-03
     kind: voice
-    text: Nhưng khi số lần cần mổ thay đổi, không đoán được, chim mổ nhanh và đều, gần như không nghỉ.
-    visual: Bộ đếm nhảy ngẫu nhiên 3, 11, 6; chim mổ liên tục
-    on_screen_text: 'thưởng may rủi: mổ mãi'
+    text: 'Chim B: hạt rơi lúc có lúc không, chẳng biết lần nào. Nó mổ liên tục, gần như không nghỉ.'
+    visual: Chim B mổ liên tục; hạt rơi lúc có lúc không (lần có, lần trống)
+    on_screen_text: 'chim B: lúc có lúc không'
     source_ids:
     - SRC1
     - SRC2
     est_duration_s: 4.4
   - id: S02-04
     kind: voice
-    text: Kể cả khi thôi cho hạt, kiểu thưởng may rủi vẫn giữ chim mổ lâu nhất. Máy đánh bạc dùng đúng kiểu thưởng ấy.
-    visual: Máng hết hạt, chim vẫn mổ; chuyển sang máy đánh bạc kiểu chung ba ô quay
-    on_screen_text: bền nhất
+    text: Thôi không cho hạt nữa, chim A sớm bỏ cuộc, còn chim B vẫn mổ rất lâu.
+    visual: Máng trống, chim B vẫn mổ, chim A đã bỏ đi nằm nghỉ
+    on_screen_text: hết hạt vẫn mổ
     source_ids:
     - SRC3
-    - SRC2
-    est_duration_s: 5.3
+    est_duration_s: 3.8
 - id: S03
-  title: Dopamine
-  purpose: Dopamine bùng lên khi phần thưởng hay hơn dự đoán; video hay bất ngờ là phần thưởng như thế
+  title: Bạn là chim B
+  purpose: 'Lướt video giống hệt chim B: vuốt là mổ, video hay là hạt, không biết lần nào có; não thích phần thưởng bất ngờ; bảng tin không có trang cuối'
   segments:
   - id: S03-01
     kind: voice
-    text: Trong não bạn, dopamine không bùng lên vì một phần thưởng quen thuộc.
-    visual: Não nhìn nghiêng, vùng phần thưởng ở giữa; phần thưởng quen thuộc (bát cơm) không làm sáng
-    on_screen_text: 'quen thuộc: im'
+    text: Lướt video cũng vậy. Mỗi lần vuốt là một lần mổ nút.
+    visual: Bàn tay cầm điện thoại, ngón cái vuốt lên; bên cạnh chim B mổ nút cùng nhịp
+    on_screen_text: vuốt = mổ nút
     source_ids:
-    - SRC4
-    est_duration_s: 2.9
+    - SRC2
+    est_duration_s: 2.7
   - id: S03-02
     kind: voice
-    text: Nó bùng lên khi phần thưởng hay hơn bạn đoán.
-    visual: Một hộp quà bất ngờ, vùng phần thưởng loé sáng
-    on_screen_text: 'bất ngờ: bùng lên'
+    text: Video chán là không có hạt, video hay là có hạt. Và bạn không biết video hay ở lần vuốt nào.
+    visual: Màn hình lần lượt hiện video chán (mặt buồn, xám) và thỉnh thoảng một video hay (sao vàng)
+    on_screen_text: video hay ở lần nào?
     source_ids:
-    - SRC4
-    est_duration_s: 2.2
+    - SRC2
+    est_duration_s: 4.6
   - id: S03-03
     kind: voice
-    text: Một video hay bất ngờ chính là phần thưởng ấy, và bạn không biết nó nằm ở lần vuốt nào.
-    visual: Chuỗi video chạy lên, chỉ một cái lấp lánh sao vàng ở vị trí không đoán được
-    on_screen_text: lần vuốt nào?
+    text: Não bạn lại thích nhất những gì hay hơn mình đoán. Lúc ấy dopamine bùng lên, dạy não rằng vuốt tiếp có thể được thưởng.
+    visual: Não nhìn nghiêng, vùng phần thưởng loé sáng khi ngôi sao bất ngờ xuất hiện
+    on_screen_text: hay bất ngờ = muốn tiếp
     source_ids:
     - SRC4
-    - SRC2
-    est_duration_s: 4.4
-- id: S04
-  title: Lạ hơn nữa
-  purpose: Video chọn riêng làm vùng phần thưởng sáng hơn; bảng tin không có điểm dừng
-  segments:
-  - id: S04-01
+    est_duration_s: 5.5
+  - id: S03-04
     kind: voice
-    text: 'Lạ hơn nữa: video được chọn riêng cho bạn làm vùng phần thưởng trong não hoạt động mạnh hơn video chung cho mọi người.'
-    visual: 'Hai ảnh chụp não cạnh nhau: video chọn riêng sáng hơn video chung; Khỉ ngạc nhiên'
-    on_screen_text: 'chọn riêng: sáng hơn'
-    source_ids:
-    - SRC5
-    est_duration_s: 5.3
-  - id: S04-02
-    kind: voice
-    text: Còn bảng tin thì không có trang cuối, nên chẳng có lúc nào nhắc bạn dừng lại.
+    text: Còn bảng tin thì không có trang cuối. Hết video này, video khác tự hiện ra, chẳng có gì nhắc bạn dừng.
     visual: Cuốn sách có trang cuối đặt cạnh điện thoại có bảng tin cuộn mãi không đáy
     on_screen_text: không có trang cuối
     source_ids:
     - SRC6
     - SRC7
-    est_duration_s: 3.8
-- id: S05
-  title: Chốt
-  purpose: Tóm ý, giới thiệu tập sau, lời mời
+    est_duration_s: 4.9
+- id: S04
+  title: Cách dừng
+  purpose: 'Trả lời câu hỏi mở bài bằng một câu, rồi đưa mẹo có bằng chứng: tự tạo điểm dừng trước khi mở'
   segments:
-  - id: S05-01
+  - id: S04-01
     kind: voice
-    text: Vậy lần tới muốn vuốt tiếp, bạn biết mình đang kéo cần rồi đấy.
-    visual: Về lại bàn tay cầm điện thoại ở khung đầu, ngón tay dừng lại; Khỉ vui
-    on_screen_text: bạn đang kéo cần
+    text: 'Tóm lại: vì không biết video sau có hay không, bạn cứ vuốt thêm một lần nữa.'
+    visual: Hai con chim A và B nhỏ ở trên, bên dưới là bàn tay cầm điện thoại đứng cạnh chim B; dấu bằng nối bàn tay với chim B
+    on_screen_text: bạn = chim B
     source_ids:
     - SRC2
-    est_duration_s: 3.1
+    est_duration_s: 3.8
+  - id: S04-02
+    kind: voice
+    text: Vậy hãy tự tạo điểm dừng. Trước khi mở, tự nhắc mình xem để làm gì, xem bao lâu.
+    visual: 'Trước khi mở ứng dụng: tấm ghi chú "xem 15 phút" cạnh điện thoại, đồng hồ đặt giờ; ngón tay dừng lại; Khỉ vui'
+    on_screen_text: tự đặt điểm dừng
+    source_ids:
+    - SRC5
+    - SRC7
+    est_duration_s: 4.2
+  - id: S04-03
+    kind: voice
+    text: Trong một thử nghiệm, lời nhắc mục tiêu mỗi lần mở mạng xã hội giúp người dùng lướt ít hơn, mỗi lần vào ngắn hơn.
+    visual: Thanh thời gian lướt ngắn lại; điện thoại úp xuống bàn
+    on_screen_text: lướt ít hơn
+    source_ids:
+    - SRC5
+    est_duration_s: 5.5
+- id: S05
+  title: Chốt
+  purpose: Tập sau và lời mời
+  segments:
   - id: S05-02
     kind: silent
+    duration_s: 0.6
     visual: Giữ khung
     est_duration_s: 0.6
   - id: S05-03
@@ -185,16 +185,14 @@ scenes:
     text: 'Tập sau: AI không hiểu bạn, nó chỉ đoán từng chữ.'
     visual: Màn hình gõ chữ với ba gợi ý chữ tiếp theo
     on_screen_text: 'Tập sau: AI chỉ đoán'
-    source_ids: []
     sfx:
     - pop
     est_duration_s: 2.5
   - id: S05-04
     kind: voice
     text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
-    visual: 'Màn kết: logo Khỉ Hỏi Vì Sao, cảm ơn, nút THEO DÕI'
-    on_screen_text: ''
-    source_ids: []
+    visual: 'Màn kết: logo Khỉ Khám Phá, cảm ơn, nút THEO DÕI'
     sfx:
     - pop
     est_duration_s: 2.5
+    on_screen_text: ''

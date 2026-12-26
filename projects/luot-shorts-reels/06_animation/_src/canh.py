@@ -1,4 +1,4 @@
-"""Cảnh (kind=scene) cho 'Ngón tay bạn đang kéo một chiếc máy đánh bạc'. Khung 540×960, chỉ màu brand + scene_colors; khối bằng gradient.
+"""Cảnh (kind=scene) cho 'Vì sao lướt video ngắn mãi không dừng được?'. Khung 540×960, chỉ màu brand + scene_colors; khối bằng gradient.
 Luật kín khung (22/12/2026): mọi cảnh tràn bốn mép, có chi tiết ở hai mép và dải dưới (kệ, giường, bàn, đèn),
 không để mảng một màu quanh nội dung (Facebook coi là video có viền).
 Vật chính trong vùng an toàn chia 2 (x 32–454, y 230–730); tấm chữ chiếm đỉnh khung (y 115–200).
@@ -113,9 +113,9 @@ def ke_sach(x0, x1, ys, r, cols):
     return o
 
 
-def phong_ngu(p, r):
+def phong_ngu(p, r, window=True):
     o = f'<rect width="540" height="960" fill="url(#{p}night)"/>'
-    o += (f'<rect x="150" y="40" width="240" height="170" rx="10" fill="{NAVY}" stroke="{BROWN}" stroke-width="12"/>'
+    o += "" if not window else (f'<rect x="150" y="40" width="240" height="170" rx="10" fill="{NAVY}" stroke="{BROWN}" stroke-width="12"/>'
           f'<path d="M270 40 L270 210 M150 125 L390 125" stroke="{BROWN}" stroke-width="8"/>'
           f'<circle cx="330" cy="90" r="26" fill="{YB}"/><circle cx="342" cy="82" r="24" fill="{NAVY}"/>'
           + "".join(f'<circle cx="{x}" cy="{y}" r="2.5" fill="{W}"/>' for x, y in ((180, 70), (220, 160), (300, 180), (360, 160), (200, 100))))
@@ -379,7 +379,7 @@ def hop_cat(p, mode):
     grains = "".join(E(380 + k * 14 + (k % 2) * 3, 618 - (k % 3) * 6, 6, 4, SAND) for k in range(6))
     counter = (f'<rect x="80" y="300" width="170" height="100" rx="12" fill="{GR3}"/><rect x="92" y="312" width="146" height="76" rx="8" fill="{NAVY}"/>')
     floor = f'<rect x="50" y="740" width="440" height="30" fill="{BROWN}"/>' + "".join(E(r.uniform(80, 460), r.uniform(745, 765), 4, 3, SAND, ' fill-opacity="0.7"') for _ in range(10))
-    parts = [defs(p), o, counter, key, hopper, floor]
+    parts = [defs(p), o, counter if mode != "mo" else "", key, hopper, floor]
     if mode == "mo":
         parts += [g("hat", grains, "".join(E(415 + k * 6, 650 + k * 30, 5, 4, SAND) for k in range(3))), chim(300, 740, 1.6, "stand", "dau"),
                   g("loe", f'<circle cx="420" cy="430" r="44" fill="none" stroke="{YB}" stroke-width="6"/>')]
@@ -608,14 +608,163 @@ def c_nen_ket(p="nk"):
     return svg(defs(p), wall, win, shelves, desk, plant, phone, books)
 
 
+
+# ================= Bản viết lại 26/12/2026: một câu hỏi, hai con chim, một mẹo =================
+def dong_ho(cx, cy, R, kim_id="kim"):
+    """Đồng hồ treo tường: mặt trắng, viền gỗ, 12 vạch; kim giờ đứng, kim phút là lớp riêng (quay quanh tâm)."""
+    import math as _m
+    o = E(cx + 4, cy + 6, R + 8, R + 8, NAVY, ' fill-opacity="0.35"') + E(cx, cy, R + 8, R + 8, BROWN) + E(cx, cy, R, R, W)
+    for k in range(12):
+        a = _m.radians(k * 30)
+        r0 = R * (0.78 if k % 3 else 0.7)
+        o += f'<path d="M{cx + r0 * _m.sin(a):.1f} {cy - r0 * _m.cos(a):.1f} L{cx + R * 0.9 * _m.sin(a):.1f} {cy - R * 0.9 * _m.cos(a):.1f}" stroke="{NAVY}" stroke-width="{5 if k % 3 == 0 else 3}"{RC}/>'
+    o += f'<path d="M{cx} {cy} L{cx - R * 0.3:.1f} {cy - R * 0.38:.1f}" stroke="{NAVY}" stroke-width="9"{RC}/>'
+    o += g(kim_id, f'<path d="M{cx} {cy + R * 0.12:.1f} L{cx} {cy - R * 0.78:.1f}" stroke="{ORG}" stroke-width="6"{RC}/>')
+    o += E(cx, cy, 8, 8, NAVY)
+    return o
+
+
+def c_dong_ho(p="dh"):
+    """Khung 0: định xem một video, kim phút quay vèo — đã hết một tiếng."""
+    r = random.Random(21)
+    o = phong_ngu(p, r, window=False)
+    o += dong_ho(270, 318, 62)
+    x, y, w, h = 110, 410, 220, 380
+    sx, sy, sw, sh = x + 12, y + 30, w - 24, h - 60
+    tw = sw - 50
+    col, D = cot_thumb(sx + 25, sy, tw, ("meo", "bong", "mon", "sao", "buon", "bong"), 18)
+    phone = dien_thoai(p, x, y, w, h, g("cot", col))
+    return svg(defs(p), o, phone), D
+
+
+def hop_mini(p, x, y, w, h, letter, bird_pose="stand", bird_id=None, grains="full", glow_id=None, extra=""):
+    """Mặt cắt hộp nuôi chim thu nhỏ (dùng cho cảnh so sánh A/B xếp trên–dưới)."""
+    o = (f'<rect x="{x + 6}" y="{y + 10}" width="{w}" height="{h}" rx="12" fill="{NAVY}" fill-opacity="0.3"/>'
+         f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{BROWN_D}"/><rect x="{x + 14}" y="{y + 14}" width="{w - 28}" height="{h - 28}" rx="6" fill="url(#{p}box)"/>')
+    o += "".join(f'<path d="M{x + 14} {yy:.0f} L{x + w - 14} {yy:.0f}" stroke="{BROWN_D}" stroke-opacity="0.3" stroke-width="3"/>' for yy in (y + h * 0.35, y + h * 0.62))
+    o += f'<rect x="{x + 28}" y="{y + 26}" width="76" height="76" rx="12" fill="{NAVY}"/>' + txt(x + 66, y + 86, letter, 60, YB)
+    bx, byy = x + w - 90, y + h * 0.42
+    o += E(bx, byy, 28, 28, GR3) + E(bx, byy, 19, 19, ORG)
+    if glow_id:
+        o += g(glow_id, f'<circle cx="{bx}" cy="{byy:.0f}" r="36" fill="none" stroke="{YB}" stroke-width="5"/>')
+    hx, hy = x + w - 140, y + h - 80
+    o += f'<rect x="{hx}" y="{hy}" width="100" height="44" rx="8" fill="{GR3}"/><rect x="{hx + 8}" y="{hy + 8}" width="84" height="28" rx="6" fill="{NAVY}" fill-opacity="0.6"/>'
+    gr = "".join(E(hx + 16 + k * 13 + (k % 2) * 2, hy + 30 - (k % 3) * 5, 5, 3.5, SAND) for k in range(6))
+    if grains == "full":
+        o += gr
+    else:
+        o += f'<path d="M{hx + 20} {hy + 14} L{hx + 80} {hy + 32} M{hx + 80} {hy + 14} L{hx + 20} {hy + 32}" stroke="{W}" stroke-opacity="0.75" stroke-width="5"{RC}/>'
+    o += f'<rect x="{x + 14}" y="{y + h - 36}" width="{w - 28}" height="22" fill="{BROWN}"/>'
+    o += chim(x + 170, y + h - 36, 1.0, bird_pose, bird_id)
+    return o + extra
+
+
+def c_hai_hop(p, mode):
+    """Hai hộp A (trên) và B (dưới) trong phòng thí nghiệm cũ.
+    mode: 'dau' (cả hai đứng), 'het' (máng trống: A nằm nghỉ, B vẫn mổ), 'ban' (A mờ, B sáng viền — bạn là chim B)."""
+    r = random.Random(31)
+    o = lab(p, r, 760)
+    X, Wd, H = 42, 456, 236
+    yA, yB = 228, 488
+    if mode == "dau":
+        A = hop_mini(p, X, yA, Wd, H, "A", "stand", "dauA")
+        B = hop_mini(p, X, yB, Wd, H, "B", "stand", "dauB")
+    elif mode == "het":
+        A = hop_mini(p, X, yA, Wd, H, "A", "rest", "nghiA", grains="empty")
+        B = hop_mini(p, X, yB, Wd, H, "B", "stand", "dauB", grains="empty", glow_id="loeB")
+    else:
+        A = hop_mini(p, X, yA, Wd, H, "A", "rest", "nghiA") + f'<rect x="{X}" y="{yA}" width="{Wd}" height="{H}" rx="12" fill="{NAVY}" fill-opacity="0.55"/>'
+        ph = (f'<rect x="{X + 290}" y="{yB + 112}" width="54" height="92" rx="10" fill="{GR3}"/><rect x="{X + 295}" y="{yB + 118}" width="44" height="80" rx="7" fill="{NAVY}"/>'
+              + star(X + 317, yB + 158, 15, YB))
+        B = hop_mini(p, X, yB, Wd, H, "B", "stand", "dauB", glow_id="loeB", extra=ph)
+        B += g("vien", f'<rect x="{X - 8}" y="{yB - 8}" width="{Wd + 16}" height="{H + 16}" rx="18" fill="none" stroke="{YB}" stroke-width="9"/>')
+    return svg(defs(p), o, A, B)
+
+
+def c_chim_ab(p, which):
+    """Cận một hộp: 'A' (đủ mười lần là có hạt, ăn xong nghỉ) hoặc 'B' (hạt lúc có lúc không, mổ mãi)."""
+    r = random.Random(4)
+    o = lab(p, r, 780)
+    o += (f'<rect x="30" y="250" width="480" height="540" rx="12" fill="{BROWN_D}"/><rect x="50" y="270" width="440" height="500" rx="6" fill="url(#{p}box)"/>'
+          + "".join(f'<path d="M50 {y} L490 {y}" stroke="{BROWN_D}" stroke-opacity="0.3" stroke-width="3"/>' for y in (370, 470, 570, 670)))
+    key = f'<circle cx="420" cy="430" r="34" fill="{GR3}"/><circle cx="420" cy="430" r="24" fill="{ORG}"/>'
+    hopper = f'<rect x="360" y="580" width="110" height="60" rx="8" fill="{GR3}"/><rect x="370" y="590" width="90" height="40" rx="6" fill="{NAVY}" fill-opacity="0.6"/>'
+    grains = "".join(E(380 + k * 14 + (k % 2) * 3, 618 - (k % 3) * 6, 6, 4, SAND) for k in range(6))
+    floor = f'<rect x="50" y="740" width="440" height="30" fill="{BROWN}"/>' + "".join(E(r.uniform(80, 460), r.uniform(745, 765), 4, 3, SAND, ' fill-opacity="0.7"') for _ in range(10))
+    badge = f'<rect x="76" y="296" width="110" height="110" rx="16" fill="{NAVY}"/>' + txt(131, 382, which, 86, YB)
+    parts = [defs(p), o, badge, key, hopper, floor]
+    if which == "A":
+        dots = "".join(E(214 + (k % 5) * 30, 330 + (k // 5) * 34, 11, 11, YB) for k in range(10))
+        parts += [g("cham", dots), grains, chim(250, 740, 1.6, "rest", "nghi"),
+                  g("thoi", f'<path d="M340 560 q10 -10 20 0 q10 10 20 0" stroke="{W}" stroke-width="5" fill="none"{RC}/><path d="M360 520 q8 -8 16 0 q8 8 16 0" stroke="{W}" stroke-width="4" fill="none"{RC}/>')]
+    else:
+        q = f'<rect x="206" y="296" width="110" height="110" rx="16" fill="{NAVY}" fill-opacity="0.85"/>' + txt(261, 382, "?", 86, W)
+        parts += [q, g("hat", grains), chim(300, 740, 1.6, "stand", "dau"),
+                  g("loe", f'<circle cx="420" cy="430" r="44" fill="none" stroke="{YB}" stroke-width="6"/>')]
+    return svg(*parts)
+
+
+def c_vuot_mo(p="vm"):
+    """Vuốt = mổ: trên là khung tròn có chim B mổ nút, dưới là bàn tay vuốt điện thoại cùng nhịp."""
+    r = random.Random(41)
+    o = phong_ngu(p, r)
+    cx, cy, R = 270, 335, 98
+    cid = f"{p}tron"
+    inset = (E(cx + 5, cy + 8, R + 10, R + 10, NAVY, ' fill-opacity="0.4"') + E(cx, cy, R + 10, R + 10, YB)
+             + clip(cid, cx - R, cy - R, 2 * R, 2 * R, R) + f'<g clip-path="url(#{cid})"><rect x="{cx - R}" y="{cy - R}" width="{2 * R}" height="{2 * R}" fill="url(#{p}box)"/>'
+             f'<rect x="{cx - R}" y="{cy + 50}" width="{2 * R}" height="60" fill="{BROWN}"/>'
+             f'<circle cx="{cx + 50}" cy="{cy - 30}" r="20" fill="{GR3}"/><circle cx="{cx + 50}" cy="{cy - 30}" r="13" fill="{ORG}"/>'
+             + chim(cx - 25, cy + 52, 0.95, "stand", "dau") + "</g>")
+    x, y, w, h = 150, 470, 220, 370
+    sx, sy, sw, sh = x + 12, y + 30, w - 24, h - 60
+    tw = sw - 50
+    col, D = cot_thumb(sx + 25, sy, tw, ("buon", "meo", "buon", "sao", "mon", "buon"), 18)
+    phone = dien_thoai(p, x, y, w, h, g("cot", col))
+    return svg(defs(p), o, inset, phone), D
+
+
+def c_diem_dung(p="dd2"):
+    """Mẹo: trước khi mở, thẻ nhắc trên màn hình — hồng tâm (xem để làm gì), đồng hồ cát (bao lâu), nút vàng."""
+    r = random.Random(51)
+    o = phong_ngu(p, r)
+    x, y, w, h = 70, 250, 270, 470
+    sx, sy, sw, sh = x + 12, y + 30, w - 24, h - 60
+    cx = sx + sw / 2
+    tx, hx, iy = cx - 52, cx + 56, sy + 112
+    card = (f'<rect x="{sx + 14}" y="{sy + 40}" width="{sw - 28}" height="{sh - 120}" rx="22" fill="{W}"/>'
+            + E(tx, iy, 44, 44, RED) + E(tx, iy, 30, 30, W) + E(tx, iy, 16, 16, RED)
+            + f'<path d="M{hx - 26} {iy - 42} L{hx + 26} {iy - 42} L{hx} {iy} L{hx + 26} {iy + 42} L{hx - 26} {iy + 42} L{hx} {iy}Z" fill="{SAND2}" stroke="{BROWN}" stroke-width="6"{RC}/>'
+            + f'<path d="M{hx - 12} {iy + 36} L{hx + 12} {iy + 36} L{hx} {iy + 18}Z" fill="{BROWN}"/>')
+    by_ = sy + 176
+    btn = g("nut", f'<rect x="{cx - 66}" y="{by_}" width="132" height="54" rx="27" fill="{YB}"/>'
+            f'<path d="M{cx + 8} {by_ + 27} l12 12 l24 -24" stroke="{NAVY}" stroke-width="7" fill="none"{RC}/>')
+    phone = dien_thoai(p, x, y, w, h, g("the", card) + btn)
+    return svg(defs(p), o, phone)
+
+
+def c_luot_it(p="li"):
+    """Phòng ngủ: bảng tối trên tường làm nền cho hai thanh so sánh; điện thoại úp trên tủ đầu giường."""
+    r = random.Random(61)
+    o = phong_ngu(p, r, window=False)
+    o += (f'<rect x="28" y="285" width="484" height="300" rx="16" fill="{BROWN}"/><rect x="40" y="297" width="460" height="276" rx="10" fill="{NAVY}"/>'
+          f'<rect x="40" y="297" width="460" height="276" rx="10" fill="{SEA2}" fill-opacity="0.35"/>')
+    o += f'<rect x="444" y="716" width="80" height="16" rx="5" fill="{GR3}"/><rect x="450" y="712" width="68" height="6" rx="3" fill="{GR2}"/>'
+    o += g("sao", "".join(f'<circle cx="{x}" cy="{y}" r="3" fill="{W}"/>' for x, y in ((80, 240), (190, 255), (350, 235), (470, 250), (130, 640), (300, 650))))
+    o += g("trang", f'<circle cx="440" cy="180" r="30" fill="{YB}"/><circle cx="454" cy="170" r="28" fill="{NAVY}"/>')
+    return svg(defs(p), o)
+
+
+_dh, D_DH = c_dong_ho()
+_vm, D_VM = c_vuot_mo()
+
 _pn, D_PN = c_phong_ngu()
 _md, D_MD = c_may_danh_bac()
 _cv, D_CV = c_chuoi_video()
 _cr, D_CR = c_chon_rieng()
 _sb, D_SB = c_sach_bang_tin()
-S = {"A-PHONG-NGU": _pn, "A-KET-QUA": c_ket_qua(), "A-HOP-CHIM": c_hop_chim(), "A-MO-NUT": hop_cat("mn", "mo"), "A-DEM-DEU": hop_cat("dd", "deu"),
-     "A-DEM-LOAN": hop_cat("dl", "loan"), "A-HET-HAT": hop_cat("hh", "het"), "A-MAY-DANH-BAC": _md, "A-NAO-IM": c_nao_im(), "A-NAO-SANG": c_nao_sang(),
-     "A-CHUOI-VIDEO": _cv, "A-CHON-RIENG": _cr, "A-HAI-NAO": c_hai_nao(), "A-SACH-BANG-TIN": _sb, "A-AI-DOAN": c_ai_doan(), "A-NEN-KET": c_nen_ket()}
+S = {"A-DONG-HO": _dh, "A-HAI-HOP": c_hai_hop("hh", "dau"), "A-MO-NUT": hop_cat("mn", "mo"), "A-CHIM-A": c_chim_ab("ca", "A"), "A-CHIM-B": c_chim_ab("cb", "B"),
+     "A-HAI-HOP-HET": c_hai_hop("hht", "het"), "A-VUOT-MO": _vm, "A-KET-QUA": c_ket_qua(), "A-CHUOI-VIDEO": _cv, "A-NAO-IM": c_nao_im(), "A-NAO-SANG": c_nao_sang(),
+     "A-SACH-BANG-TIN": _sb, "A-BAN-LA-B": c_hai_hop("bb", "ban"), "A-DIEM-DUNG": c_diem_dung(), "A-LUOT-IT": c_luot_it(), "A-AI-DOAN": c_ai_doan(), "A-NEN-KET": c_nen_ket()}
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
 _S = lambda pre, deg, p: {"layer": "ngon", "recipe": "swing", "center": list(THUMB_PIVOT[pre]), "deg": deg, "period_s": p}   # ngón cái gập quanh khớp gốc
@@ -624,20 +773,21 @@ _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.
 _R = lambda l, dy, p: {"layer": l, "recipe": "rise", "dx": 0, "dy": -round(dy, 1), "period_s": p}
 _F = lambda l, dy, p: {"layer": l, "recipe": "fall", "dx": 0, "dy": round(dy, 1), "period_s": p}
 MOTION = {
-    "A-PHONG-NGU": [_R("o1", D_PN, 1.1), _R("o2", D_PN, 0.9), _R("o3", D_PN, 1.3), _S("pn", 7, 0.9), _T("den", 0.3, 0.6)],
-    "A-KET-QUA": [_P("chan", 0.25, 2.0), _T("hay", 0.4, 0.7)],
-    "A-HOP-CHIM": [_B("dau", 6, 10, 0.9), _P("anh", 0.2, 1.4), _B("so", 4, 6, 1.8)],
+    "A-DONG-HO": [{"layer": "kim", "recipe": "rotate", "center": [270, 318], "period_s": 1.2}, _R("cot", D_DH, 1.6), _S("dh", 6, 0.8)],
+    "A-HAI-HOP": [_B("dauA", 4, 8, 1.1), _B("dauB", 5, 10, 0.45)],
     "A-MO-NUT": [_B("dau", 5, 10, 0.7), _P("loe", 0.0, 0.7), _B("hat", 8, 0, 0.7)],
-    "A-DEM-DEU": [_B("nghi", 3, 0, 2.2), _P("thoi", 0.1, 1.6)],
-    "A-DEM-LOAN": [_R("so", 480, 1.8), _B("dau", 5, 10, 0.38), _P("loe", 0.0, 0.38)],
-    "A-HET-HAT": [_B("dau", 5, 10, 0.5), _P("loe", 0.0, 0.5)],
-    "A-MAY-DANH-BAC": [_R("o1", D_MD, 0.7), _R("o2", D_MD, 0.55), _R("o3", D_MD, 0.85), _B("can", 14, 0, 1.2), _T("den", 0.3, 0.5)],
+    "A-CHIM-A": [_B("nghi", 8, 4, 1.8), _P("thoi", 0.0, 1.2), _T("cham", 0.35, 1.0)],
+    "A-CHIM-B": [_B("dau", 5, 10, 0.38), _P("loe", 0.0, 0.38), _T("hat", 0.0, 1.3)],
+    "A-HAI-HOP-HET": [_B("nghiA", 3, 0, 2.2), _B("dauB", 5, 10, 0.4), _P("loeB", 0.0, 0.4)],
+    "A-VUOT-MO": [_B("dau", 6, 10, 0.7), _R("cot", D_VM, 2.1), _S("vm", 7, 0.7)],
+    "A-KET-QUA": [_P("chan", 0.25, 2.0), _T("hay", 0.4, 0.7)],
+    "A-CHUOI-VIDEO": [_R("cot", D_CV, 3.0), _S("cv", 7, 0.75)],
     "A-NAO-IM": [_B("hoi", 6, 0, 1.8)],
     "A-NAO-SANG": [_P("sang", 0.4, 0.8), _T("lap", 0.2, 0.6)],
-    "A-CHUOI-VIDEO": [_R("cot", D_CV, 3.0), _S("cv", 7, 0.75)],
-    "A-CHON-RIENG": [_R("bang", D_CR, 3.4), _B("tim", 16, 0, 1.4), _S("cr", 6, 1.0)],
-    "A-HAI-NAO": [_P("sang", 0.35, 1.0)],
     "A-SACH-BANG-TIN": [_F("cot", D_SB, 2.4), _P("mui", 0.3, 0.8)],
+    "A-BAN-LA-B": [_B("nghiA", 3, 0, 2.2), _B("dauB", 5, 10, 0.45), _P("loeB", 0.0, 0.45), _P("vien", 0.3, 0.9)],
+    "A-DIEM-DUNG": [_B("the", 6, 0, 1.6), _P("nut", 0.45, 0.8), _S("dd2", 2.5, 1.6)],
+    "A-LUOT-IT": [_T("sao", 0.1, 1.1), _B("trang", 10, 0, 2.4)],
     "A-AI-DOAN": [_T("tro", 0.0, 0.8), _P("c0", 0.4, 1.2), _P("c1", 0.4, 1.5), _P("c2", 0.4, 1.8), _S("ai", 3.5, 1.0)],
     "A-NEN-KET": [_B("leaves", 3, 5, 2.2)],
 }

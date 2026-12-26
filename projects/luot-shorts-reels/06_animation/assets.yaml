@@ -1,95 +1,56 @@
 assets:
-- id: A-PHONG-NGU
-  file: assets/A-PHONG-NGU.svg
+- id: A-DONG-HO
+  file: assets/A-DONG-HO.svg
   kind: scene
-  description: 'Phòng ngủ buổi tối kín khung: giường gối chăn ở dải dưới, đèn ngủ cam, cửa sổ có trăng, kệ sách hai mép; giữa khung là bàn tay cầm điện thoại, màn hình là ba ô quay như máy đánh bạc chứa
-    hình thu nhỏ video (mèo, bóng đá, món ăn); ngón cái vuốt lên như kéo cần'
+  description: 'Phòng ngủ buổi tối kín khung: giường gối chăn ở dải dưới, đèn ngủ cam, kệ sách hai mép; đồng hồ treo tường tròn mặt trắng giữa tường, kim phút quay nhanh; bàn tay trái cầm điện thoại đang
+    lướt bảng tin'
   layers:
-  - o1
-  - o2
-  - o3
-  - den
+  - kim
+  - cot
   - ngon
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
-  - layer: o1
+  - layer: kim
+    recipe: rotate
+    center:
+    - 270
+    - 318
+    period_s: 1.2
+  - layer: cot
     recipe: rise
     dx: 0
-    dy: -380
-    period_s: 1.1
-  - layer: o2
-    recipe: rise
-    dx: 0
-    dy: -380
-    period_s: 0.9
-  - layer: o3
-    recipe: rise
-    dx: 0
-    dy: -380
-    period_s: 1.3
+    dy: -984
+    period_s: 1.6
   - layer: ngon
     recipe: swing
     center:
-    - 129.6
-    - 565.7
-    deg: 7
-    period_s: 0.9
-  - layer: den
-    recipe: twinkle
-    lo: 0.3
-    hi: 1
-    period_s: 0.6
-- id: A-KET-QUA
-  file: assets/A-KET-QUA.svg
+    - 127.3
+    - 689.4
+    deg: 6
+    period_s: 0.8
+- id: A-HAI-HOP
+  file: assets/A-HAI-HOP.svg
   kind: scene
-  description: 'Cùng phòng ngủ, điện thoại gần hơn: ô quay dừng ở video chán (mặt buồn xám) rồi đổi sang video cực hay (sao vàng lấp lánh)'
+  description: 'Phòng thí nghiệm cũ kín khung: hai hộp gỗ mặt cắt xếp trên–dưới, hộp trên có chữ A lớn, hộp dưới chữ B lớn; mỗi hộp một chim bồ câu đứng cạnh nút tròn và máng hạt'
   layers:
-  - chan
-  - hay
-  - ngon
+  - dauA
+  - dauB
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
-  - layer: chan
-    recipe: pulse_opacity
-    lo: 0.25
-    hi: 1.0
-    period_s: 2.0
-  - layer: hay
-    recipe: twinkle
-    lo: 0.4
-    hi: 1
-    period_s: 0.7
-- id: A-HOP-CHIM
-  file: assets/A-HOP-CHIM.svg
-  kind: scene
-  description: 'Phòng thí nghiệm cũ kín khung: bàn gỗ, kệ lọ hai mép, đèn bàn; trên bàn là hộp gỗ có ô kính, một con chim bồ câu xám nhìn ra'
-  layers:
-  - dau
-  - anh
-  - so
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: dau
-    recipe: bob
-    amp: 6
-    ax: 10
-    period_s: 0.9
-  - layer: anh
-    recipe: pulse_opacity
-    lo: 0.2
-    hi: 1.0
-    period_s: 1.4
-  - layer: so
+  - layer: dauA
     recipe: bob
     amp: 4
-    ax: 6
-    period_s: 1.8
+    ax: 8
+    period_s: 1.1
+  - layer: dauB
+    recipe: bob
+    amp: 5
+    ax: 10
+    period_s: 0.45
 - id: A-MO-NUT
   file: assets/A-MO-NUT.svg
   kind: scene
@@ -117,11 +78,12 @@ assets:
     amp: 8
     ax: 0
     period_s: 0.7
-- id: A-DEM-DEU
-  file: assets/A-DEM-DEU.svg
+- id: A-CHIM-A
+  file: assets/A-CHIM-A.svg
   kind: scene
-  description: 'Cùng mặt cắt hộp: bộ đếm trên vách ghi số 10 cố định; chim ăn hạt xong ngồi nghỉ'
+  description: 'Mặt cắt hộp A: bảng chữ A lớn, dải mười chấm đã sáng đủ; máng đầy hạt; chim ăn xong ngồi nghỉ, hơi thở phập phồng'
   layers:
+  - cham
   - nghi
   - thoi
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
@@ -130,101 +92,147 @@ assets:
   motion:
   - layer: nghi
     recipe: bob
+    amp: 8
+    ax: 4
+    period_s: 1.8
+  - layer: thoi
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.2
+  - layer: cham
+    recipe: twinkle
+    lo: 0.35
+    hi: 1
+    period_s: 1.0
+- id: A-CHIM-B
+  file: assets/A-CHIM-B.svg
+  kind: scene
+  description: 'Mặt cắt hộp B: bảng chữ B lớn, dấu hỏi; hạt trong máng lúc hiện lúc mất; chim mổ nút liên tục, nút loé sáng'
+  layers:
+  - hat
+  - dau
+  - loe
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dau
+    recipe: bob
+    amp: 5
+    ax: 10
+    period_s: 0.38
+  - layer: loe
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.38
+  - layer: hat
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 1.3
+- id: A-HAI-HOP-HET
+  file: assets/A-HAI-HOP-HET.svg
+  kind: scene
+  description: 'Hai hộp A, B trên–dưới, cả hai máng trống có dấu gạch: chim A nằm nghỉ quay lưng nút, chim B vẫn mổ nút'
+  layers:
+  - nghiA
+  - loeB
+  - dauB
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nghiA
+    recipe: bob
     amp: 3
     ax: 0
     period_s: 2.2
-  - layer: thoi
-    recipe: pulse_opacity
-    lo: 0.1
-    hi: 1.0
-    period_s: 1.6
-- id: A-DEM-LOAN
-  file: assets/A-DEM-LOAN.svg
-  kind: scene
-  description: 'Cùng mặt cắt hộp: bộ đếm nhảy số 3, 11, 6 không đoán được; chim mổ liên tục'
-  layers:
-  - so
-  - dau
-  - loe
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: so
-    recipe: rise
-    dx: 0
-    dy: -480
-    period_s: 1.8
-  - layer: dau
+  - layer: dauB
     recipe: bob
     amp: 5
     ax: 10
-    period_s: 0.38
-  - layer: loe
+    period_s: 0.4
+  - layer: loeB
     recipe: pulse_opacity
     lo: 0.0
     hi: 1.0
-    period_s: 0.38
-- id: A-HET-HAT
-  file: assets/A-HET-HAT.svg
+    period_s: 0.4
+- id: A-VUOT-MO
+  file: assets/A-VUOT-MO.svg
   kind: scene
-  description: 'Cùng mặt cắt hộp: máng hạt trống, chim vẫn mổ nút'
+  description: 'Phòng ngủ tối: bàn tay cầm điện thoại ở nửa dưới, ngón cái vuốt; phía trên một khung tròn có chim B mổ nút cùng nhịp vuốt'
   layers:
   - dau
-  - loe
+  - cot
+  - ngon
   source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
   license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
   notes: ''
   motion:
   - layer: dau
     recipe: bob
-    amp: 5
+    amp: 6
     ax: 10
-    period_s: 0.5
-  - layer: loe
-    recipe: pulse_opacity
-    lo: 0.0
-    hi: 1.0
-    period_s: 0.5
-- id: A-MAY-DANH-BAC
-  file: assets/A-MAY-DANH-BAC.svg
-  kind: scene
-  description: 'Góc phòng nhiều đèn màu kín khung: máy đánh bạc kiểu chung, ba ô quay, cần gạt bên phải, không chữ thương hiệu'
-  layers:
-  - den
-  - o1
-  - o2
-  - o3
-  - can
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: o1
-    recipe: rise
-    dx: 0
-    dy: -325.3
     period_s: 0.7
-  - layer: o2
+  - layer: cot
     recipe: rise
     dx: 0
-    dy: -325.3
-    period_s: 0.55
-  - layer: o3
-    recipe: rise
-    dx: 0
-    dy: -325.3
-    period_s: 0.85
-  - layer: can
-    recipe: bob
-    amp: 14
-    ax: 0
-    period_s: 1.2
-  - layer: den
+    dy: -984
+    period_s: 2.1
+  - layer: ngon
+    recipe: swing
+    center:
+    - 167.3
+    - 739.4
+    deg: 7
+    period_s: 0.7
+- id: A-KET-QUA
+  file: assets/A-KET-QUA.svg
+  kind: scene
+  description: 'Cùng phòng ngủ, điện thoại gần hơn: ô quay dừng ở video chán (mặt buồn xám) rồi đổi sang video cực hay (sao vàng lấp lánh)'
+  layers:
+  - chan
+  - hay
+  - ngon
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chan
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 2.0
+  - layer: hay
     recipe: twinkle
-    lo: 0.3
+    lo: 0.4
     hi: 1
-    period_s: 0.5
+    period_s: 0.7
+- id: A-CHUOI-VIDEO
+  file: assets/A-CHUOI-VIDEO.svg
+  kind: scene
+  description: 'Phòng ngủ tối, cận điện thoại: cột hình thu nhỏ video trôi lên, chỉ một cái lấp lánh sao vàng ở vị trí bất kỳ'
+  layers:
+  - cot
+  - ngon
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cot
+    recipe: rise
+    dx: 0
+    dy: -1568
+    period_s: 3.0
+  - layer: ngon
+    recipe: swing
+    center:
+    - 130.4
+    - 591.1
+    deg: 7
+    period_s: 0.75
 - id: A-NAO-IM
   file: assets/A-NAO-IM.svg
   kind: scene
@@ -261,73 +269,6 @@ assets:
     lo: 0.2
     hi: 1
     period_s: 0.6
-- id: A-CHUOI-VIDEO
-  file: assets/A-CHUOI-VIDEO.svg
-  kind: scene
-  description: 'Phòng ngủ tối, cận điện thoại: cột hình thu nhỏ video trôi lên, chỉ một cái lấp lánh sao vàng ở vị trí bất kỳ'
-  layers:
-  - cot
-  - ngon
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: cot
-    recipe: rise
-    dx: 0
-    dy: -1568
-    period_s: 3.0
-  - layer: ngon
-    recipe: swing
-    center:
-    - 130.4
-    - 591.1
-    deg: 7
-    period_s: 0.75
-- id: A-CHON-RIENG
-  file: assets/A-CHON-RIENG.svg
-  kind: scene
-  description: Phòng ngủ tối, điện thoại hiện bảng tin toàn thứ người xem thích (bóng đá, mèo, món ăn) có dấu tim; người xem ôm gối
-  layers:
-  - bang
-  - ngon
-  - tim
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: bang
-    recipe: rise
-    dx: 0
-    dy: -372.0
-    period_s: 3.4
-  - layer: tim
-    recipe: bob
-    amp: 16
-    ax: 0
-    period_s: 1.4
-  - layer: ngon
-    recipe: swing
-    center:
-    - 122.0
-    - 592.0
-    deg: 6
-    period_s: 1.0
-- id: A-HAI-NAO
-  file: assets/A-HAI-NAO.svg
-  kind: scene
-  description: 'Phòng đọc phim kín khung: hộp đèn treo tường với hai phim chụp não cạnh nhau, phim trái (video chung) mờ, phim phải (chọn riêng) có vùng giữa sáng cam'
-  layers:
-  - sang
-  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
-  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
-  notes: ''
-  motion:
-  - layer: sang
-    recipe: pulse_opacity
-    lo: 0.35
-    hi: 1.0
-    period_s: 1.0
 - id: A-SACH-BANG-TIN
   file: assets/A-SACH-BANG-TIN.svg
   kind: scene
@@ -349,6 +290,105 @@ assets:
     lo: 0.3
     hi: 1.0
     period_s: 0.8
+- id: A-BAN-LA-B
+  file: assets/A-BAN-LA-B.svg
+  kind: scene
+  description: 'Hai hộp A, B trên–dưới: hộp A mờ đi, hộp B sáng viền vàng nhấp nháy; cạnh chim B là bàn tay cầm điện thoại nhỏ'
+  layers:
+  - nghiA
+  - loeB
+  - dauB
+  - vien
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nghiA
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.2
+  - layer: dauB
+    recipe: bob
+    amp: 5
+    ax: 10
+    period_s: 0.45
+  - layer: loeB
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.45
+  - layer: vien
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 0.9
+- id: A-DIEM-DUNG
+  file: assets/A-DIEM-DUNG.svg
+  kind: scene
+  description: 'Phòng ngủ tối: bàn tay cầm điện thoại, màn hình hiện thẻ nhắc với biểu tượng hồng tâm, đồng hồ cát và nút vàng; ngón cái dừng trên nút'
+  layers:
+  - the
+  - nut
+  - ngon
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: the
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+  - layer: nut
+    recipe: pulse_opacity
+    lo: 0.45
+    hi: 1.0
+    period_s: 0.8
+  - layer: ngon
+    recipe: swing
+    center:
+    - 91.2
+    - 596.6
+    deg: 2.5
+    period_s: 1.6
+- id: A-LUOT-IT
+  file: assets/A-LUOT-IT.svg
+  kind: scene
+  description: 'Phòng ngủ tối: điện thoại úp trên tủ đầu giường cạnh đèn ngủ; tường trên có khoảng trống sáng làm nền cho hai thanh so sánh'
+  layers:
+  - sao
+  - trang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sao
+    recipe: twinkle
+    lo: 0.1
+    hi: 1
+    period_s: 1.1
+  - layer: trang
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 2.4
+- id: A-THANH-DAI
+  file: assets/A-THANH-DAI.svg
+  kind: diagram
+  description: 'Thanh ngang bo tròn màu trắng dài: thời gian lướt khi không có lời nhắc'
+  layers: []
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-THANH-NGAN
+  file: assets/A-THANH-NGAN.svg
+  kind: diagram
+  description: 'Thanh ngang bo tròn màu xanh lá ngắn: thời gian lướt khi có lời nhắc'
+  layers: []
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
 - id: A-AI-DOAN
   file: assets/A-AI-DOAN.svg
   kind: scene
@@ -418,7 +458,7 @@ assets:
 - id: A-KHI-THAM-HOI
   file: assets/A-KHI-THAM-HOI.png
   kind: mascot
-  description: Khỉ thắc mắc — lướt là kéo cần?
+  description: Khỉ thắc mắc — vì sao không dừng được?
   layers: []
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
@@ -426,7 +466,7 @@ assets:
 - id: A-KHI-NGAC-NHIEN
   file: assets/A-KHI-NGAC-NHIEN.png
   kind: mascot
-  description: Khỉ ngạc nhiên — video chọn riêng
+  description: Khỉ ngạc nhiên — bạn chính là chim B
   layers: []
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
@@ -434,7 +474,7 @@ assets:
 - id: A-KHI-VUI
   file: assets/A-KHI-VUI.png
   kind: mascot
-  description: Khỉ vui — bạn biết mình đang kéo cần
+  description: Khỉ vui — tự đặt điểm dừng
   layers: []
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
@@ -442,7 +482,7 @@ assets:
 - id: A-KHI-LOGO
   file: assets/A-KHI-LOGO.png
   kind: mascot
-  description: Logo tròn Khỉ Khám Phá — cảnh kết bản Reels
+  description: Logo Khỉ Khám Phá — cảnh kết bản Reels
   layers: []
   source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo-kkp' (chép từ brand.mascot, không sửa)
   license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)

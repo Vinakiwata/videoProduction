@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vẽ toàn bộ hình SVG cho 'Ngón tay bạn đang kéo một chiếc máy đánh bạc' — phẳng, nét tròn.
+"""Vẽ toàn bộ hình SVG cho 'Vì sao lướt video ngắn mãi không dừng được?' — phẳng, nét tròn.
 Nút: chỉ màu nhận diện. Cảnh (kind=scene): canh.py.
 Chạy: python3 projects/luot-shorts/06_animation/_src/ve_hinh.py [thư_mục_ra]
 """
@@ -27,7 +27,9 @@ A["A-NUT-THEO-DOI"] = svg("0 0 520 185",
     g("button", f'<rect x="10" y="16" width="490" height="140" rx="70" fill="{Y}"/>'),
     g("label", f'<text x="255" y="106" font-family="{FONT}" font-size="64" font-weight="800" text-anchor="middle" fill="{D}">THEO DÕI</text>'))
 
-LAYERS = {"A-NUT-THEO-DOI": ["button", "label"]}
+A["A-THANH-DAI"] = svg("0 0 675 100", f'<rect x="4" y="10" width="667" height="80" rx="40" fill="#FFFFFF"/>')
+A["A-THANH-NGAN"] = svg("0 0 368 100", f'<rect x="4" y="10" width="360" height="80" rx="40" fill="#669F2D"/>')
+LAYERS = {"A-NUT-THEO-DOI": ["button", "label"], "A-THANH-DAI": [], "A-THANH-NGAN": []}
 MOTION = {}
 
 A.update(canh.S)
