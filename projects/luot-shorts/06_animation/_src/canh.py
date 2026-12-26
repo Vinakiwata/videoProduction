@@ -132,24 +132,66 @@ def phong_ngu(p, r):
 
 
 def dien_thoai(p, x, y, w, h, screen, hand=True, thumb_id="ngon"):
-    """Điện thoại ở (x,y) cỡ w×h; screen là nội dung màn hình (đã nằm trong clip màn hình)."""
+    """Điện thoại ở (x,y) cỡ w×h; screen là nội dung màn hình (đã nằm trong clip màn hình).
+    Bàn tay trái cầm máy kiểu thật: lòng bàn tay nằm SAU máy (chỉ lộ gò cái bên trái và gót tay dưới đáy máy),
+    bốn đầu ngón ôm qua mép phải, ngón cái đặt chéo lên màn hình, có móng, nếp đốt; cổ tay đi xuống, có ống tay áo."""
     sx, sy, sw, sh = x + 12, y + 30, w - 24, h - 60
     cid = f"{p}scr{x}{y}"
-    o = f'<rect x="{x - 6}" y="{y + 10}" width="{w + 12}" height="{h}" rx="34" fill="{NAVY}" fill-opacity="0.45"/>'
+    bx, by = x + w / 2, y + h
+    SH = f' fill="{BROWN}" fill-opacity="0.22"'
+    o = ""
+    if hand:
+        # cổ tay + ống tay áo (sau cùng)
+        o += (f'<path d="M{x + 34} {by + 40} C{x + 40} {by + 130} {x + 44} 900 {x + 46} 980 L{x + w - 16} 980 C{x + w - 14} 900 {x + w - 10} {by + 130} {x + w - 4} {by + 40}Z" fill="{SAND2}"/>'
+              f'<path d="M{x + 46} {by + 70} C{x + 52} {by + 150} {x + 56} 900 {x + 58} 980" stroke="{BROWN}" stroke-opacity="0.18" stroke-width="10" fill="none"/>'
+              f'<path d="M{x + 24} 880 C{x + 90} 868 {x + w - 60} 868 {x + w + 8} 880 L{x + w + 16} 980 L{x + 16} 980Z" fill="{SEA2}"/>'
+              f'<path d="M{x + 24} 880 C{x + 90} 868 {x + w - 60} 868 {x + w + 8} 880" stroke="{NAVY}" stroke-width="8" fill="none"/>')
+        # lòng bàn tay sau máy: gò cái nhô ra bên trái, gót tay dưới đáy
+        o += (f'<path d="M{x + 10} {by - 190} C{x - 30} {by - 150} {x - 42} {by - 40} {x - 8} {by + 30} C{x + 20} {by + 80} {x + w - 30} {by + 90} {x + w + 4} {by + 30} '
+              f'C{x + w + 18} {by - 10} {x + w + 16} {by - 60} {x + w} {by - 80} L{x + 10} {by - 80}Z" fill="{SAND2}"/>'
+              f'<path d="M{x - 26} {by - 70} C{x - 22} {by - 10} {x + 6} {by + 40} {x + 40} {by + 58}"{SH.replace("fill=", "stroke=").replace("fill-opacity", "stroke-opacity")} stroke-width="8" fill="none"/>')
+    if hand:
+        fy0 = y + h * 0.42
+        o += (f'<rect x="{x + w - 16}" y="{fy0 - 4:.0f}" width="48" height="{y + h - 60 - fy0:.0f}" rx="24" fill="{SAND2}"/>'
+              f'<path d="M{x + w + 26} {fy0 + 14:.0f} L{x + w + 26} {fy0 + 4 * 44 - 14:.0f}" stroke="{BROWN}" stroke-opacity="0.22" stroke-width="8"{RC}/>')
+    o += f'<rect x="{x - 6}" y="{y + 10}" width="{w + 12}" height="{h}" rx="34" fill="{NAVY}" fill-opacity="0.45"/>'
     o += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="32" fill="{GR3}"/><rect x="{x + 4}" y="{y + 4}" width="{w - 8}" height="{h - 8}" rx="28" fill="{NAVY}"/>'
     o += clip(cid, sx, sy, sw, sh, 12) + f'<g clip-path="url(#{cid})"><rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" fill="url(#{p}scr)"/>{screen}</g>'
     o += f'<rect x="{x + w / 2 - 30:.0f}" y="{y + 12}" width="60" height="8" rx="4" fill="{GR3}"/>'
     if hand:
-        bx = x + w / 2
-        by = y + h
-        # lòng bàn tay ôm đáy máy, cổ tay đi xuống mép dưới, có ống tay áo
-        o += (f'<path d="M{x - 8} {by - 150} C{x - 30} {by - 60} {x - 20} {by + 40} {x + 30} {by + 90} L{x + 50} 980 L{x + w - 10} 980 '
-              f'L{x + w - 6} {by + 90} C{x + w + 26} {by + 30} {x + w + 30} {by - 40} {x + w + 6} {by - 90} L{x + w - 8} {by - 20} L{x + 8} {by - 20}Z" fill="{SAND2}"/>')
-        o += f'<path d="M{x + 20} {by + 40} C{x + 60} {by + 70} {x + w - 60} {by + 70} {x + w - 20} {by + 40}" stroke="{BROWN}" stroke-opacity="0.35" stroke-width="5" fill="none"{RC}/>'
-        o += f'<path d="M{x + 40} 880 L{x + w + 0} 880 L{x + w + 10} 980 L{x + 30} 980Z" fill="{SEA2}"/><path d="M{x + 40} 880 L{x + w} 880" stroke="{NAVY}" stroke-width="8"/>'
-        o += "".join(f'<path d="M{x + w - 8} {by - 210 + k * 44} C{x + w + 20} {by - 210 + k * 44} {x + w + 24} {by - 180 + k * 44} {x + w - 6} {by - 172 + k * 44}" stroke="{SAND2}" stroke-width="24" fill="none"{RC}/>' for k in range(3))
-        thumbp = (f'<path d="M{x + 4} {by + 20} C{x - 6} {by - 50} {x + 30} {by - 110} {bx - 24} {by - 140}" stroke="{SAND2}" stroke-width="34" fill="none"{RC}/>'
-                  + E(bx - 22, by - 142, 19, 19, SAND2) + E(bx - 22, by - 148, 12, 8, W, ' fill-opacity="0.55"'))
+        # bốn đầu ngón ôm qua mép phải: các ngón sát nhau (không hở), nhỏ dần xuống ngón út, nối với khối ngón phía sau máy
+        fy0 = y + h * 0.42
+        fingers = ""
+        for k in range(4):
+            fh = 54 - k * 4
+            fy = fy0 + k * 50 - k * (k - 1)
+            L = 30 - k * 3
+            fingers += (f'<rect x="{x + w - L}" y="{fy:.0f}" width="{L + 30}" height="{fh}" rx="{fh / 2:.0f}" fill="{SAND2}"/>'
+                        f'<path d="M{x + w - L + 10} {fy + fh - 3:.0f} L{x + w + 22} {fy + fh - 3:.0f}" stroke="{BROWN}" stroke-opacity="0.35" stroke-width="4"{RC}/>'
+                        f'<path d="M{x + w - L + 8} {fy + 10:.0f} q-5 {fh / 2 - 10:.0f} 0 {fh - 20:.0f}" stroke="{SAND}" stroke-width="6" fill="none"{RC}/>'
+                        f'<path d="M{x + w + 10} {fy + 9:.0f} q-4 {fh / 2 - 9:.0f} 0 {fh - 18:.0f}" stroke="{BROWN}" stroke-opacity="0.28" stroke-width="3" fill="none"{RC}/>')
+        o += fingers
+        # ngón cái theo tỉ lệ thật (máy rộng ~7 cm → ngón cái ~2 cm bề ngang): hai đốt, gập nhẹ ở khớp,
+        # đốt gốc to liền với gò cái, đốt ngọn nhỏ hơn, thấy mặt lưng ngón có móng; viền dưới tối hơn cho khối
+        import math as _m
+        b0 = (x + 2, by - 24)            # gốc ngón (gò cái)
+        k1 = (x + 66, by - 112)          # khớp
+        t1 = (x + 112, by - 168)         # đầu ngón
+        def seg(p0, p1, wd, col, op=None):
+            ex = f' stroke-opacity="{op}"' if op else ""
+            return f'<path d="M{p0[0]:.0f} {p0[1]:.0f} L{p1[0]:.0f} {p1[1]:.0f}" stroke="{col}" stroke-width="{wd}"{ex} stroke-linecap="round" fill="none"/>'
+        sh_off = lambda p: (p[0] + 5, p[1] + 6)
+        thumbp = (seg(sh_off(b0), sh_off(k1), 74, BROWN, 0.25) + seg(sh_off(k1), sh_off(t1), 58, BROWN, 0.25)
+                  + seg(b0, k1, 74, SAND2) + seg(k1, t1, 58, SAND2)
+                  + f'<path d="M{b0[0] - 30:.0f} {b0[1] - 6:.0f} C{b0[0] - 10:.0f} {b0[1] - 60:.0f} {k1[0] - 40:.0f} {k1[1] - 10:.0f} {k1[0] - 18:.0f} {k1[1] - 26:.0f}" stroke="{SAND}" stroke-width="6" stroke-opacity="0.8" fill="none"{RC}/>')
+        ang = _m.degrees(_m.atan2(t1[1] - k1[1], t1[0] - k1[0]))
+        # nếp khớp
+        thumbp += f'<g transform="rotate({ang:.1f} {k1[0]} {k1[1]})"><path d="M{k1[0] - 4} {k1[1] - 20} q-6 20 0 40" stroke="{BROWN}" stroke-opacity="0.35" stroke-width="3" fill="none"{RC}/><path d="M{k1[0] + 4} {k1[1] - 18} q-5 18 0 34" stroke="{BROWN}" stroke-opacity="0.25" stroke-width="3" fill="none"{RC}/></g>'
+        # móng: nằm trên đốt ngọn, sát đầu ngón
+        nx, ny = t1[0] - 8 * _m.cos(_m.radians(ang)), t1[1] - 8 * _m.sin(_m.radians(ang))
+        thumbp += (f'<g transform="rotate({ang:.1f} {nx:.0f} {ny:.0f})"><rect x="{nx - 20:.0f}" y="{ny - 15:.0f}" width="34" height="30" rx="13" fill="{SAND}"/>'
+                   f'<rect x="{nx - 20:.0f}" y="{ny - 15:.0f}" width="34" height="30" rx="13" fill="none" stroke="{BROWN}" stroke-opacity="0.3" stroke-width="2"/>'
+                   f'<path d="M{nx + 8:.0f} {ny - 11:.0f} q5 11 0 22" stroke="{W}" stroke-opacity="0.7" stroke-width="3" fill="none"{RC}/></g>')
         o += g(thumb_id, thumbp)
     return o
 
@@ -217,23 +259,30 @@ def lab(p, r, desk=640):
 
 
 def chim(x, y, s=1.0, pose="stand", head_id=None):
-    """Chim bồ câu xám nhìn nghiêng, quay sang phải; gốc ở chân."""
-    body = (E(-4, -50, 46, 34, GR1) + f'<path d="M-40 -58 C-70 -54 -86 -40 -96 -30 L-40 -30Z" fill="{GR2}"/>'
-            + f'<path d="M-30 -66 C0 -80 30 -64 30 -46 C10 -40 -20 -40 -34 -48Z" fill="{GR2}"/>'
-            + "".join(f'<path d="M{-26 + k * 12} -44 l8 10" stroke="{GR3}" stroke-width="3"{RC}/>' for k in range(4)))
-    legs = f'<path d="M-6 -18 L-8 0 M8 -18 L10 0" stroke="{ORG}" stroke-width="5"{RC}/><path d="M-16 0 L2 0 M2 0 L20 0" stroke="{ORG}" stroke-width="4"{RC}/>'
+    """Chim bồ câu xám nhìn nghiêng, quay sang phải; gốc ở chân.
+    Thân, cổ, đầu là MỘT khối liền (cổ phủ chồng lên cả thân và đầu), vệt óng ánh nằm trong lòng cổ;
+    chuyển động áp cho cả con chim (không tách đầu), nên cổ không bao giờ lìa."""
+    hx, hy = (50, -112) if pose != "rest" else (46, -94)
+    legs = (f'<path d="M-6 -18 L-8 0 M8 -18 L10 0" stroke="{ORG}" stroke-width="5"{RC}/><path d="M-18 0 L2 0 M2 0 L22 0" stroke="{ORG}" stroke-width="4"{RC}/>'
+            if pose != "rest" else "")
+    by = -50 if pose != "rest" else -40
+    tail = f'<path d="M-36 {by - 8} C-68 {by - 4} -86 {by + 10} -98 {by + 22} L-60 {by + 26} L-36 {by + 22}Z" fill="{GR2}"/>'
+    body = E(-4, by, 48, 34 if pose != "rest" else 38, GR1)
+    # cổ liền: từ vai (trên thân) vươn lên ôm lấy nửa dưới đầu
+    neck = (f'<path d="M6 {by - 26} C16 {by - 44} {hx - 22} {hy + 22} {hx - 18} {hy + 4} L{hx + 14} {hy + 6} '
+            f'C{hx + 12} {hy + 26} {hx + 2} {by - 24} {hx - 6} {by - 6} C26 {by + 4} 10 {by - 8} 6 {by - 26}Z" fill="{GR1}"/>')
+    sheen = (f'<path d="M14 {by - 28} C22 {by - 44} {hx - 16} {hy + 26} {hx - 12} {hy + 14} L{hx + 8} {hy + 16} '
+             f'C{hx + 6} {hy + 30} {hx - 2} {by - 26} {hx - 10} {by - 12} C26 {by - 6} 16 {by - 16} 14 {by - 28}Z" fill="{G3}" fill-opacity="0.75"/>'
+             f'<path d="M{hx - 14} {hy + 22} C{hx - 10} {hy + 34} {hx - 6} {by - 30} {hx - 8} {by - 18}" stroke="{SEA}" stroke-opacity="0.7" stroke-width="7" fill="none"{RC}/>')
+    wing = (f'<path d="M-34 {by - 14} C-6 {by - 30} 26 {by - 16} 28 {by + 2} C8 {by + 10} -18 {by + 10} -36 {by + 2}Z" fill="{GR2}"/>'
+            + "".join(f'<path d="M{-24 + k * 11} {by + 2} l7 9" stroke="{GR3}" stroke-width="3"{RC}/>' for k in range(4)))
+    head = (E(hx, hy, 21, 19, GR1) + f'<path d="M{hx + 16} {hy - 2} L{hx + 34} {hy + 4} L{hx + 16} {hy + 9}Z" fill="{GR3}"/>' + E(hx + 15, hy - 5, 5, 3, W)
+            + E(hx + 2, hy - 4, 6, 6, ORG) + E(hx + 3, hy - 4, 3, 3, NAVY))
     if pose == "rest":
-        body = E(-4, -40, 50, 38, GR1) + f'<path d="M-36 -50 C-70 -44 -84 -30 -92 -22 L-36 -22Z" fill="{GR2}"/><path d="M-30 -56 C0 -70 30 -56 30 -36 C10 -30 -20 -30 -34 -38Z" fill="{GR2}"/>'
-        legs = ""
-    neck = f'<path d="M24 -70 C30 -90 34 -104 40 -112 L58 -100 C52 -86 44 -70 36 -56Z" fill="{G3}"/><path d="M28 -78 C34 -92 38 -100 44 -108" stroke="{SEA}" stroke-width="6" fill="none"{RC}/>'
-    hy = -112 if pose != "rest" else -96
-    head = (E(50, hy, 20, 18, GR1) + f'<path d="M66 {hy - 2} L84 {hy + 4} L66 {hy + 8}Z" fill="{GR3}"/>' + E(64, hy - 6, 5, 3, W)
-            + E(52, hy - 4, 6, 6, ORG) + E(53, hy - 4, 3, 3, NAVY))
-    if pose == "rest":
-        neck = f'<path d="M20 -60 C28 -74 34 -82 40 -88 L56 -80 C50 -70 42 -60 34 -50Z" fill="{G3}"/>'
-        head += f'<path d="M50 {hy - 4} q6 -4 12 0" stroke="{NAVY}" stroke-width="3" fill="none"{RC}/>'
-    hd = neck + head
-    return f'<g transform="translate({x} {y}) scale({s})">{legs}{body}{g(head_id, hd) if head_id else hd}</g>'
+        head += f'<path d="M{hx} {hy - 4} q6 -4 12 0" stroke="{NAVY}" stroke-width="3" fill="none"{RC}/>'
+    bird = legs + tail + body + neck + sheen + wing + head
+    inner = g(head_id, bird) if head_id else bird
+    return f'<g transform="translate({x} {y}) scale({s})">{inner}</g>'
 
 
 def c_hop_chim(p="hc"):
@@ -513,11 +562,11 @@ _F = lambda l, dy, p: {"layer": l, "recipe": "fall", "dx": 0, "dy": round(dy, 1)
 MOTION = {
     "A-PHONG-NGU": [_R("o1", D_PN, 1.1), _R("o2", D_PN, 0.9), _R("o3", D_PN, 1.3), _B("ngon", 22, 0, 0.9), _T("den", 0.3, 0.6)],
     "A-KET-QUA": [_P("chan", 0.25, 2.0), _T("hay", 0.4, 0.7)],
-    "A-HOP-CHIM": [_B("dau", 10, 16, 0.9), _P("anh", 0.2, 1.4), _B("so", 4, 6, 1.8)],
-    "A-MO-NUT": [_B("dau", 10, 14, 0.7), _P("loe", 0.0, 0.7), _B("hat", 8, 0, 0.7)],
+    "A-HOP-CHIM": [_B("dau", 6, 10, 0.9), _P("anh", 0.2, 1.4), _B("so", 4, 6, 1.8)],
+    "A-MO-NUT": [_B("dau", 5, 10, 0.7), _P("loe", 0.0, 0.7), _B("hat", 8, 0, 0.7)],
     "A-DEM-DEU": [_B("nghi", 3, 0, 2.2), _P("thoi", 0.1, 1.6)],
-    "A-DEM-LOAN": [_R("so", 480, 1.8), _B("dau", 12, 16, 0.38), _P("loe", 0.0, 0.38)],
-    "A-HET-HAT": [_B("dau", 12, 16, 0.5), _P("loe", 0.0, 0.5)],
+    "A-DEM-LOAN": [_R("so", 480, 1.8), _B("dau", 5, 10, 0.38), _P("loe", 0.0, 0.38)],
+    "A-HET-HAT": [_B("dau", 5, 10, 0.5), _P("loe", 0.0, 0.5)],
     "A-MAY-DANH-BAC": [_R("o1", D_MD, 0.7), _R("o2", D_MD, 0.55), _R("o3", D_MD, 0.85), _B("can", 14, 0, 1.2), _T("den", 0.3, 0.5)],
     "A-NAO-IM": [_B("hoi", 6, 0, 1.8)],
     "A-NAO-SANG": [_P("sang", 0.4, 0.8), _T("lap", 0.2, 0.6)],

@@ -1,0 +1,38 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920) thu về 108×192: chữ ''máy đánh bạc?''
+    đọc được, điện thoại có hàng ô vàng và bàn tay nhận ra; nhãn loạt nhỏ nhưng còn
+    đọc được. Ảnh đúng nội dung (0–2,1 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Ngón tay bạn đang kéo một chiếc máy đánh bạc'' 44 ký tự, khẳng
+    định nghe như sai, có ''bạn'', khớp câu móc và ảnh bìa; câu hỏi gốc ''Vì sao lướt
+    Shorts mãi không dừng được?'' ở đầu mô tả làm từ khoá. TikTok móc bằng ''mỗi lần
+    vuốt là một lần kéo cần'' và lời hứa chim bồ câu; Reels hỏi câu gốc. Hashtag theo
+    quy định kênh: #shorts #khoahoc #suthatthuvi #cothenguoi (TikTok, Reels bỏ #shorts);
+    danh mục Science & Technology.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: mô tả có câu hỏi gốc, ý chính đúng thứ tự video (thí nghiệm
+    chim bồ câu, thưởng may rủi bền nhất như máy đánh bạc, dopamine, video chọn riêng,
+    bảng tin không trang cuối) và tập sau; một dòng tên nguồn không link (link đủ
+    ở nguon_tham_khao.txt, PKG-A06 đạt); câu ghim bình luận hỏi trải nghiệm chính
+    người xem.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu nền tảng hay thương hiệu trong
+    video; máy đánh bạc vẽ chung.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''
