@@ -1,0 +1,852 @@
+meta:
+  title: AI viết câu trả lời thế nào? Nó đoán từng chữ một
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn, kiểu cảnh thật như các tập Đời thường kỳ lạ. Không gian: phòng ngủ buổi tối (giường, đèn ngủ, kệ sách), góc lớp học có bảng,
+  thư viện lớn, bàn học. Điện thoại, bàn phím, ô gợi ý chữ, cửa sổ chatbot vẽ chung, không logo hay chữ thương hiệu. Một phép so sánh xuyên suốt: gợi ý chữ trên bàn phím và chatbot cùng chơi trò đoán chữ
+  tiếp theo; mảnh chữ vẽ thành khối bo tròn nhiều màu nối thành đoàn tàu. Chỉ màu brand + scene_palette cho cảnh. Luật kín khung (22/12/2026): mọi khung là cảnh tràn bốn mép.'
+assets:
+- id: A-GO-PHIM
+  kind: scene
+  description: 'Phòng ngủ buổi tối kín khung: bàn tay trái cầm điện thoại đang gõ, ô tin nhắn có vệt chữ, thanh ba ô gợi ý phía trên bàn phím, ô giữa sáng vàng nhấp nháy'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-CHATBOT
+  kind: scene
+  description: 'Phòng ngủ tối: điện thoại cận, màn hình trò chuyện với bóng câu hỏi bên phải và câu trả lời dài hiện dần từng dòng bên trái, con trỏ nhấp nháy'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-BA-GOI-Y
+  kind: scene
+  description: 'Góc lớp học kín khung: bảng xanh có một thẻ chữ bên trái và ba mũi tên tỏa sang ba thẻ bên phải, mũi tên trên to và sáng nhất'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-KHO-CHU
+  kind: scene
+  description: 'Thư viện lớn kín khung: kệ sách cao hai mép, chồng sách, trang giấy và cửa sổ trang web bay vào một khối não máy phát sáng ở giữa'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-TAU-CHU
+  kind: scene
+  description: 'Bàn học kín khung: một đoàn tàu khối mảnh chữ nhiều màu chạy trên đường ray, toa cuối có dấu hỏi đang được nối vào'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-MANH-CHU
+  kind: scene
+  description: 'Góc lớp học: một thẻ chữ dài bị kéo cắt thành hai mảnh màu khác nhau, cạnh đó một thẻ chữ ngắn chỉ một mảnh'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-TAU-DAI
+  kind: scene
+  description: 'Bàn học: đoàn tàu mảnh chữ rất dài chạy nhanh ra khỏi khung, khói tàu, bộ đếm tròn nhảy số'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-BANG-DIEM
+  kind: scene
+  description: 'Góc lớp học: bảng xếp hạng dài các khối mảnh chữ với thanh điểm, ba dòng đầu sáng, một khối được chọn bật ra'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-HAI-MAY
+  kind: scene
+  description: 'Bàn học: hai điện thoại đặt cạnh nhau cùng một câu hỏi nhưng hai câu trả lời khác nhau, xúc xắc lăn ở giữa'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-SAI-CHAC
+  kind: scene
+  description: 'Phòng ngủ tối: điện thoại cận, câu trả lời có huy hiệu tích xanh tự tin nhưng một khối chữ gạch đỏ là sai'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-NHO-TO
+  kind: scene
+  description: 'Bàn học: điện thoại nhỏ có thanh gợi ý chữ bên trái, màn hình lớn có cửa sổ trò chuyện bên phải, dấu bằng ở giữa'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-KIEM-LAI
+  kind: scene
+  description: 'Bàn học buổi tối: điện thoại có câu trả lời đặt cạnh cuốn sách mở và kính lúp, dấu tích xanh nhấp nháy khi hai bên khớp'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-CA-PHE
+  kind: scene
+  description: 'Bàn ăn sáng: cốc cà phê bốc khói, bên cạnh cục pin trống, cửa sổ ánh sáng sớm'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — bàn phím đoán chữ?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — AI viết sai mà chắc chắn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — kiểm lại điều quan trọng
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo Khỉ Khám Phá — cảnh kết bản Reels
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo-kkp
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-GO-PHIM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chúc mừng… sinh nhật?
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+  - id: e9
+    text: 'Đời thường kỳ lạ #5'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 26.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  focal: e0
+  purpose: 'Khung 0: gõ chúc mừng, bàn phím gợi ý ngay chữ tiếp theo'
+  transition_in: cut
+  sfx:
+  - event: enter
+    name: pop
+    target: e0
+  notes: 'Ảnh bìa: mọi thứ hiện sẵn; ô gợi ý giữa sáng nhấp nháy.'
+  thumbnail: true
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-CHATBOT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: AI cũng đang đoán?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Chatbot viết cả bài văn cũng là trò đoán chữ
+  transition_in: cut
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-BA-GOI-Y
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chữ dễ xảy ra nhất
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    text: chúc mừng
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 10
+      y: 40
+      w: 30
+      h: 4.5
+    enter:
+      anim: pop
+      at: 0.05
+      dur_s: 0.35
+      ease: back_out
+  - id: e4
+    text: sinh nhật
+    style: label
+    font_px: 48
+    color: '#FFC907'
+    box:
+      x: 53
+      y: 33
+      w: 30
+      h: 4.5
+    enter:
+      anim: pop
+      at: 0.35
+      dur_s: 0.35
+      ease: back_out
+  - id: e5
+    text: năm mới
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 53
+      y: 45.5
+      w: 30
+      h: 4.5
+    enter:
+      anim: pop
+      at: 0.5
+      dur_s: 0.35
+      ease: back_out
+  - id: e6
+    text: bạn
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 53
+      y: 58
+      w: 30
+      h: 4.5
+    enter:
+      anim: pop
+      at: 0.62
+      dur_s: 0.35
+      ease: back_out
+  focal: e0
+  purpose: Sau một chữ, bàn phím gợi ý chữ người ta hay gõ nhất
+  transition_in: cut
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-KHO-CHU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: kho chữ khổng lồ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Chatbot học từ trang web, sách, bách khoa
+  transition_in: cut
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-TAU-CHU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đoán từng mảnh
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Đoán một mảnh, nối vào, đoán mảnh tiếp
+  transition_in: cut
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-MANH-CHU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: mảnh chữ
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Mảnh chữ có khi là cả chữ, có khi chỉ một phần chữ
+  transition_in: cut
+- id: S02-05-a
+  segment: S02-05
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-TAU-DAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: hàng trăm lần đoán
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Một câu trả lời là hàng trăm lần đoán nối liền
+  transition_in: cut
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-BANG-DIEM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chấm điểm, chọn 1
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Mỗi lần đoán chấm điểm rất nhiều mảnh, chọn một mảnh điểm cao
+  transition_in: cut
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-HAI-MAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: hỏi 2 lần, 2 câu khác
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Có chút may rủi khi chọn nên câu trả lời khác nhau
+  transition_in: cut
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-SAI-CHAC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sai mà rất chắc chắn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  purpose: Đoán chữ nghe hợp lý nên đôi khi viết sai mà tự tin
+  transition_in: cut
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-NHO-TO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giống bàn phím, to hơn
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: 'Câu trả lời: AI đoán từng mảnh chữ như bàn phím, chỉ lớn hơn'
+  transition_in: cut
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-KIEM-LAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: kiểm lại điều quan trọng
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 34
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  purpose: Kiểm lại điều quan trọng ở sách hoặc nguồn đáng tin
+  transition_in: cut
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-KIEM-LAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: kiểm lại điều quan trọng
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 34
+      w: 20
+      h: 12
+  focal: e0
+  purpose: Giữ khung trước tập sau
+  transition_in: cut
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-CA-PHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: cà phê lừa não'
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: 'Tập sau: cà phê không cho năng lượng'
+  transition_in: cut
+  sfx:
+  - event: enter
+    name: pop
+    target: e2
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter

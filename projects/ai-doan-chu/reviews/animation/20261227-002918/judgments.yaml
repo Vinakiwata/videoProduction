@@ -1,0 +1,54 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 19 asset = assets.yaml 19 mục: 14 cảnh SVG (canh.py, 13 cảnh
+    mới cho tập này + màn kết), nút THEO DÕI, 4 PNG linh vật chép từ kho kênh (logo
+    màn kết là logo Khỉ Hỏi Vì Sao). Ghép đủ 15 khung bằng hình thật theo toạ độ storyboard
+    (/tmp/sx_ghep.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ ghép 15 khung và từng cảnh ở 360–540 px: bàn tay gõ điện thoại,
+    hàng ô gợi ý ngay trên đầu ngón cái và ô giữa vàng (dời bàn phím lên sau lần vẽ
+    đầu ngón cái che ô gợi ý); màn trò chuyện có câu hỏi xanh, câu trả lời trắng,
+    con trỏ; bảng xanh có ba mũi tên khớp vị trí bốn thẻ chữ của storyboard; sách,
+    trang giấy, cửa sổ web rơi trong cột giữa vào khối não máy có lõi sáng; đoàn tàu
+    đầu máy đỏ, toa mảnh chữ nhiều màu, toa dấu hỏi; thẻ dài bị kéo cắt hai mảnh cạnh
+    thẻ ngắn; bảng xếp hạng bảy dòng, ba dòng đầu sáng; hai điện thoại khác câu trả
+    lời, xúc xắc; tích xanh và chữ gạch đỏ; điện thoại nhỏ, dấu bằng, màn hình lớn;
+    sách mở, kính lúp, tích xanh; cốc cà phê và pin cạn. Khỉ vui dời lên vùng tường
+    để không che kính lúp. Bàn tay dùng chung dien_thoai() vẽ theo số đo thật.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động có chu kỳ khác nhau và mang nghĩa: ô gợi ý sáng nhịp 0,8
+    s, con trỏ 0,7 s, ngón cái gập ±3° 1,1 s; hai dòng cuối câu trả lời hiện mờ dần
+    0,8–1,1 s; mũi tên to nhất nhịp 0,9 s; đồ rơi vào khối não 1,8 s, lõi sáng 0,9
+    s; toa dấu hỏi nhích vào 0,9 s, khói 1,4 s; mảnh cắt tách ra 1,2 s, kéo nhún 0,6
+    s; đoàn tàu dài chạy liên tục 0,5 s mỗi hai toa; khung chọn nhịp 0,8 s, khối bật
+    ra nhún 1,0 s; xúc xắc lăn 1,4 s/vòng; chữ sai nhấp nháy 0,7 s, tích xanh nhún
+    1,2 s; ô gợi ý và con trỏ ở cảnh so sánh; kính lúp di 1,6 s, tích 0,9 s; hơi cà
+    phê bay lên 1,6 s, pin cạn nháy 0,9 s; lá màn kết.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn với lời: ô gợi ý sáng (''liền gợi
+    ý: sinh nhật''); dòng chữ hiện dần (''viết cả bài văn''); mũi tên to nhất (''chữ
+    dễ xảy ra nhất''); đồ rơi vào não máy (''học từ một kho chữ khổng lồ''); toa dấu
+    hỏi nối vào (''đoán một mảnh chữ, nối vào''); mảnh tách ra (''một phần của chữ'');
+    tàu chạy dài (''hàng trăm lần đoán''); khối được chọn bật ra (''chọn một mảnh
+    điểm cao''); xúc xắc (''chút may rủi''); chữ sai nháy (''viết ra điều sai'');
+    ô gợi ý và con trỏ cùng nhịp hai bên (''giống bàn phím''); kính lúp soi sách (''kiểm
+    lại'').'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Cảnh có khối bằng gradient trong brand + scene_palette (≤ 16 màu, ANI-A03
+    đạt); nút dùng màu nhận diện; dùng chung hàm: phong_ngu(), lop(), ban_go(), ke_sach(),
+    dien_thoai(), chips_kb(), dong_chu(), toa(), may_nao(), thumb().'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox 540×960 cho cảnh toàn khung; nút 520×185;
+    linh vật PNG 512 px hiện ở 216 px; dấu hỏi trên toa dùng font Be Vietnam Pro cỡ
+    38 px (nửa khung).
+  fix: ''

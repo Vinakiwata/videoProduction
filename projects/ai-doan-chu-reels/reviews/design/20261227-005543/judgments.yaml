@@ -1,0 +1,65 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (15 khung) và bản vẽ thật 13 cảnh mới cỡ 360–540
+    px: mỗi khung một focal là cảnh toàn khung. S01-01 (ảnh bìa) là bàn tay gõ điện
+    thoại, hàng ba ô gợi ý ngay trên đầu ngón cái, ô giữa sáng vàng; nhãn ''chúc mừng…
+    sinh nhật?'' và ''Đời thường kỳ lạ #5'' hiện từ khung 0; Khỉ thắc mắc góc phải
+    dưới chỉ chạm mép tay (lần vẽ đầu ngón cái che ô gợi ý nên đã dời bàn phím lên).'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời: S01-02 màn trò chuyện có câu trả lời dài và con trỏ (''AI
+    viết cả bài văn''); S02-01 thẻ ''chúc mừng'' với ba mũi tên tới ''sinh nhật''
+    (to, vàng), ''năm mới'', ''bạn'' đúng ''chữ dễ xảy ra nhất''; S02-02 sách, trang
+    giấy, cửa sổ web rơi vào khối não máy (''trang web, sách, bách khoa''); S02-03
+    toa dấu hỏi đang nối vào đoàn tàu mảnh chữ (''đoán một mảnh chữ, nối vào''); S02-04
+    thẻ dài bị kéo cắt hai mảnh cạnh thẻ ngắn một mảnh; S02-05 đoàn tàu rất dài chạy
+    qua; S03-01 bảng xếp hạng khối mảnh chữ với thanh điểm, khối đầu được chọn bật
+    ra; S03-02 hai điện thoại cùng câu hỏi khác câu trả lời, xúc xắc lăn; S03-03 câu
+    trả lời có tích xanh nhưng chữ đỏ sai; S04-01 điện thoại nhỏ có ô gợi ý, dấu bằng,
+    màn hình lớn có cửa sổ trò chuyện; S04-02 câu trả lời cạnh sách mở và kính lúp,
+    tích xanh; S05-03 cốc cà phê và pin cạn.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX có lý do: pop khung 0 (ô gợi ý), pop khi nhãn tập sau hiện, pop
+    khi nút THEO DÕI hiện; mật độ ≤ 2 mỗi 10 s.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style kênh và luật kín khung: mọi khung là cảnh tràn bốn mép (phòng
+    ngủ tối, góc lớp học có bảng, thư viện, bàn học, bàn ăn sáng, góc học tập); thẻ
+    chữ ở S02-01 đặt trên bảng xanh có tấm nền; không sơ đồ trên nền phẳng.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ là nhãn ngắn ≤ 5 từ: ''chúc mừng… sinh nhật?'', ''AI cũng đang đoán?'',
+    ''chữ dễ xảy ra nhất'', ''kho chữ khổng lồ'', ''đoán từng mảnh'', ''mảnh chữ'',
+    ''hàng trăm lần đoán'', ''chấm điểm, chọn 1'', ''hỏi 2 lần, 2 câu khác'', ''sai
+    mà rất chắc chắn'', ''giống bàn phím, to hơn'', ''kiểm lại điều quan trọng'',
+    ''Tập sau: cà phê lừa não'' + bốn thẻ chữ gợi ý; DSN-A07 đạt thời gian đọc.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Asset vẽ được bằng SVG và đã vẽ thử: điện thoại có bàn phím và ô gợi
+    ý, màn trò chuyện, mũi tên trên bảng, khối não máy, đoàn tàu toa mảnh chữ, kéo
+    cắt thẻ, bảng xếp hạng, xúc xắc, tích xanh và chữ gạch đỏ, màn hình lớn, sách
+    và kính lúp, cốc cà phê và pin.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo hãng, sản phẩm hay mô hình AI; chatbot và bàn phím vẽ chung;
+    người xem chỉ là bàn tay không nhận dạng; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Khung dài nhất (khoảng 5 s ở S02-03, S03-02) có chuyển động riêng: toa
+    dấu hỏi nhích vào, khói tàu; xúc xắc lăn. Không khung nào > 5,5 s theo ước lượng.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: điện thoại có ô gợi ý ở khung đầu quay lại ở S04-01 (khép vòng
+    ''giống bàn phím''); đoàn tàu mảnh chữ ở S02-03 và S02-05; góc lớp học cho các
+    sơ đồ (ba gợi ý, mảnh chữ, bảng điểm); phòng ngủ tối cho các khung điện thoại
+    trong tay.'
+  fix: ''

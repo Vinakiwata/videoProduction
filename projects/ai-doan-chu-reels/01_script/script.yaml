@@ -1,0 +1,184 @@
+meta:
+  title: AI viết câu trả lời thế nào? Nó đoán từng chữ một
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được AI trò chuyện viết câu trả lời bằng cách đoán từng mảnh chữ tiếp theo, giống gợi ý chữ trên bàn phím điện thoại nhưng lớn hơn rất nhiều; hiểu vì sao hỏi hai lần có thể ra hai câu khác nhau và vì sao đôi khi nó viết sai mà rất chắc chắn; biết kiểm lại điều quan trọng ở nguồn đáng tin; và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.
+  pronunciation:
+    AI: ây ai
+    chatbot: chát bót
+sources:
+- id: SRC1
+  title: Google Research - Federated Learning for Mobile Keyboard Prediction (Hard và cộng sự, 2018)
+  url: https://arxiv.org/abs/1811.03604
+  accessed: '2026-12-26'
+  note: Bàn phím điện thoại dùng mô hình ngôn ngữ để gợi ý chữ tiếp theo dễ xảy ra nhất dựa trên chữ vừa gõ (ví dụ sau "I love you" gợi ý "and", "too", "so much")
+- id: SRC2
+  title: Stephen Wolfram - What Is ChatGPT Doing and Why Does It Work (2023)
+  url: https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/
+  accessed: '2026-12-26'
+  note: Mô hình liên tục hỏi chữ tiếp theo nên là gì và thêm từng mảnh một; mỗi bước có danh sách mảnh chữ kèm xác suất; đôi khi chọn ngẫu nhiên mảnh xếp hạng thấp hơn (nhiệt độ), nên cùng một yêu cầu có thể ra bài khác nhau
+- id: SRC3
+  title: OpenAI - Language Models are Few-Shot Learners (Brown và cộng sự, 2020)
+  url: https://arxiv.org/abs/2005.14165
+  accessed: '2026-12-26'
+  note: Mô hình GPT-3 học từ hàng trăm tỉ mảnh chữ lấy từ trang web (Common Crawl), sách và Wikipedia
+- id: SRC4
+  title: OpenAI Help - What are tokens and how to count them
+  url: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them
+  accessed: '2026-12-26'
+  note: Mảnh chữ (token) có thể ngắn như một ký tự hoặc dài như cả một chữ; câu trả lời được tạo ra thành một chuỗi mảnh chữ rồi đổi lại thành chữ
+- id: SRC5
+  title: OpenAI - Language Models are Unsupervised Multitask Learners (Radford và cộng sự, 2019)
+  url: https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+  accessed: '2026-12-26'
+  note: Mô hình GPT-2 có bộ từ vựng 50.257 mảnh chữ; mô hình học đoán mỗi mảnh từ các mảnh đứng trước
+- id: SRC6
+  title: OpenAI - Why language models hallucinate (05/09/2025)
+  url: https://openai.com/index/why-language-models-hallucinate/
+  accessed: '2026-12-26'
+  note: Mô hình đôi khi tự tin đưa ra câu sai nghe hợp lý ("ảo giác"), một phần vì cách huấn luyện và chấm điểm thưởng cho việc đoán hơn là nói không biết; điều này vẫn xảy ra ở mô hình mới
+scenes:
+- id: S01
+  title: Móc
+  purpose: Ai cũng thấy bàn phím đoán chữ; chatbot AI viết cả bài văn cũng chơi đúng trò ấy
+  segments:
+  - id: S01-01
+    kind: voice
+    text: 'Gõ chữ chúc mừng, bàn phím của bạn liền gợi ý: sinh nhật.'
+    visual: 'Khung 0: bàn tay gõ điện thoại, ô tin nhắn có chữ "chúc mừng", thanh gợi ý phía trên bàn phím sáng ô giữa; Khỉ thắc mắc'
+    on_screen_text: chúc mừng… sinh nhật?
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 2.9
+  - id: S01-02
+    kind: voice
+    text: Vậy AI viết cả bài văn thì sao? Nó cũng chơi đúng trò đoán chữ ấy.
+    visual: Màn hình chatbot đang hiện dần một câu trả lời dài, con trỏ nhấp nháy ở cuối
+    on_screen_text: AI cũng đang đoán?
+    source_ids:
+    - SRC2
+    est_duration_s: 3.5
+- id: S02
+  title: Cùng một trò đoán
+  purpose: Bàn phím đoán một chữ từ thói quen gõ; chatbot học từ kho chữ khổng lồ và đoán từng mảnh chữ nối vào nhau
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Bàn phím đã học xem sau một chữ, người ta hay gõ chữ gì, rồi gợi ý chữ dễ xảy ra nhất.
+    visual: 'Chữ "chúc mừng" với ba mũi tên tới ba gợi ý: sinh nhật (to nhất), năm mới, bạn'
+    on_screen_text: chữ dễ xảy ra nhất
+    source_ids:
+    - SRC1
+    est_duration_s: 4.9
+  - id: S02-02
+    kind: voice
+    text: 'Chatbot học từ một kho chữ khổng lồ: trang web, sách, bách khoa toàn thư.'
+    visual: 'Thư viện khổng lồ: các chồng sách, trang web, cuốn bách khoa chảy vào một bộ não máy'
+    on_screen_text: kho chữ khổng lồ
+    source_ids:
+    - SRC3
+    est_duration_s: 3.3
+  - id: S02-03
+    kind: voice
+    text: Nhưng nó không nghĩ sẵn cả câu. Nó đoán một mảnh chữ, nối vào, rồi đoán mảnh tiếp theo.
+    visual: 'Một đoàn tàu chữ: từng toa mảnh chữ được nối vào đuôi, toa mới có dấu hỏi rồi lật thành chữ'
+    on_screen_text: đoán từng mảnh
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 4.2
+  - id: S02-04
+    kind: voice
+    text: Mảnh chữ có khi là cả một chữ, có khi chỉ là một phần của chữ.
+    visual: Một chữ dài bị cắt thành hai mảnh màu khác nhau, cạnh đó một chữ ngắn là một mảnh
+    on_screen_text: mảnh chữ
+    source_ids:
+    - SRC4
+    est_duration_s: 3.5
+  - id: S02-05
+    kind: voice
+    text: Một câu trả lời dài là hàng trăm lần đoán như thế, nối liền nhau rất nhanh.
+    visual: Đoàn tàu mảnh chữ chạy dài ra khỏi khung, bộ đếm lần đoán tăng vọt
+    on_screen_text: hàng trăm lần đoán
+    source_ids:
+    - SRC2
+    - SRC4
+    est_duration_s: 3.8
+- id: S03
+  title: Lạ hơn nữa
+  purpose: Mỗi bước chấm điểm hàng chục nghìn mảnh và chọn có chút may rủi, nên câu trả lời có thể khác nhau và đôi khi sai mà chắc chắn
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Mỗi lần đoán, nó chấm điểm cho hàng chục nghìn mảnh chữ, rồi chọn một mảnh điểm cao.
+    visual: Bảng xếp hạng dài các mảnh chữ với thanh điểm, ba mảnh đầu sáng, một mảnh được chọn nhảy ra
+    on_screen_text: chấm điểm, chọn một
+    source_ids:
+    - SRC2
+    - SRC5
+    est_duration_s: 4.0
+  - id: S03-02
+    kind: voice
+    text: Có chút may rủi khi chọn, nên hỏi hai lần cùng một câu, bạn có thể nhận hai câu trả lời khác nhau.
+    visual: Hai điện thoại cạnh nhau cùng một câu hỏi, hai câu trả lời khác nhau; một con xúc xắc lăn giữa
+    on_screen_text: hỏi 2 lần, 2 câu khác
+    source_ids:
+    - SRC2
+    est_duration_s: 5.1
+  - id: S03-03
+    kind: voice
+    text: Và vì chỉ đoán chữ nghe hợp lý, đôi khi nó viết ra điều sai mà giọng rất chắc chắn.
+    visual: Câu trả lời có dấu tích xanh tự tin nhưng một chữ sai đỏ; Khỉ ngạc nhiên
+    on_screen_text: sai mà rất chắc chắn
+    source_ids:
+    - SRC6
+    est_duration_s: 4.4
+- id: S04
+  title: Tóm lại và cách dùng
+  purpose: 'Trả lời câu hỏi mở bài bằng một câu; một việc làm được: kiểm lại điều quan trọng'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Tóm lại: AI viết bằng cách đoán từng mảnh chữ, giống bàn phím của bạn, chỉ lớn hơn rất nhiều.'
+    visual: Bàn phím điện thoại nhỏ cạnh chatbot rất lớn, dấu bằng giữa hai bên
+    on_screen_text: bàn phím = AI, to hơn
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.4
+  - id: S04-02
+    kind: voice
+    text: Nên với điều quan trọng như sức khoẻ hay bài tập, hãy kiểm lại ở sách hoặc nguồn đáng tin.
+    visual: Câu trả lời AI đặt cạnh cuốn sách giáo khoa và kính lúp, dấu tích xanh khi khớp; Khỉ vui
+    on_screen_text: kiểm lại điều quan trọng
+    source_ids:
+    - SRC6
+    est_duration_s: 4.4
+- id: S05
+  title: Chốt
+  purpose: Tập sau và lời mời
+  segments:
+  - id: S05-02
+    kind: silent
+    duration_s: 0.6
+    est_duration_s: 0.6
+    visual: Giữ khung
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: cà phê không cho bạn năng lượng, nó lừa não bạn.'
+    visual: Cốc cà phê bốc khói, cục pin trống bên cạnh
+    on_screen_text: 'Tập sau: cà phê lừa não'
+    sfx:
+    - pop
+    est_duration_s: 2.9
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, cảm ơn, nút THEO DÕI'
+    on_screen_text: ''
+    sfx:
+    - pop
+    est_duration_s: 2.5
