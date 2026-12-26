@@ -1,0 +1,1136 @@
+meta:
+  title: Kẹo bạc hà không lạnh, nó lừa não bạn
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt, đổ sáng), nét tròn, như các tập Vị giác kỳ lạ. Đồ thật vẽ giống thật: viên kẹo bạc hà trắng sọc xanh không nhãn hiệu, nhiệt kế, cốc nước,
+  cây bạc hà lá răng cưa. Không gian: bàn bếp ban ngày (cửa sổ, kệ, gạch ốp), bề mặt lưỡi phóng to (hồng, gai vị giác) với đầu dây thần kinh vàng có những cổng nhỏ, vườn bạc hà, công viên nắng. Cổng báo
+  lạnh màu xanh, cổng báo nóng màu đỏ (nối tập ớt). Huy chương vẽ chung, không chép mẫu huy chương thật. Khung đầu đã có viên kẹo, nhiệt kế chỉ ấm và hơi lạnh bay lên; chữ đọc được khi tắt tiếng. Luật kín
+  khung (22/12/2026): mọi khung là cảnh tràn bốn mép, có chi tiết ở hai mép và dải dưới; không đặt sơ đồ trên nền một màu.'
+assets:
+- id: A-BAN-KEO
+  kind: scene
+  description: 'Bàn bếp ban ngày kín khung: cửa sổ có nắng, kệ gia vị hai mép, mặt bàn gỗ ở dải dưới; giữa là viên kẹo bạc hà trắng sọc xanh to, cạnh đó nhiệt kế vạch đỏ dừng ở mức ấm; những làn hơi xanh
+    nhạt và bông tuyết nhỏ bay lên từ viên kẹo'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-NGAM-KEO
+  kind: scene
+  description: 'Cùng bếp: người nhìn nghiêng (hình phẳng, không nhận dạng) ngậm kẹo, quanh miệng có gió lạnh xanh và bông tuyết; nhiệt kế bên cạnh vẫn đứng yên một mức'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-HUY-CHUONG
+  kind: scene
+  description: Bề mặt lưỡi phóng to màu hồng kín khung có gai vị giác; đầu dây thần kinh vàng mọc lên, trên đỉnh là cái chuông xanh đang rung; bên cạnh huy chương vàng vòng nguyệt quế, không chữ
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-CONG-LANH
+  kind: scene
+  description: 'Mặt cắt đầu dây thần kinh trên nền lưỡi hồng: màng vàng chạy ngang có những cổng nhỏ màu xanh; luồng gió lạnh xanh nhạt thổi tới thì cổng mở'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-MENTHOL
+  kind: scene
+  description: 'Cùng mặt cắt: phân tử menthol xanh lá (hình tròn có nhánh) bám vào cổng, cổng bật mở, tia tín hiệu chạy lên dọc dây thần kinh'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-NAO-LANH
+  kind: scene
+  description: Dây thần kinh chạy từ lưỡi ở dải dưới lên bộ não hồng ở trên, não quàng khăn len xanh run rẩy, bông tuyết quanh mép khung, nền xanh đậm như trong đầu
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-HAI-CONG
+  kind: scene
+  description: 'Nền chia đôi ấm và lạnh kín khung (bên trái bếp lửa cam, bên phải băng tuyết xanh): cổng nóng đỏ với quả ớt, cổng lạnh xanh với lá bạc hà, hai cổng cùng kiểu như anh em'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-VUON
+  kind: scene
+  description: 'Vườn bạc hà ban ngày kín khung: luống bạc hà lá răng cưa, hàng rào gỗ, trời xanh có nắng; một con sâu xanh bò tới chiếc lá to ở giữa'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-LA-DAU
+  kind: scene
+  description: 'Lá bạc hà phóng to kín khung: gân lá, những túi dầu tròn trong suốt lấp lánh trên mặt lá'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-SAU-CHAY
+  kind: scene
+  description: 'Cùng lá phóng to: con sâu chạm túi dầu thì lùi lại, mặt nhăn; đàn kiến quay đầu bỏ đi theo đường chấm'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-THANG
+  kind: scene
+  description: 'Bàn bếp: nhiệt kế lớn treo tường có thang màu từ xanh nhạt (mát) tới xanh đậm (buốt đau); kim dừng ở vùng mát; viên kẹo bạc hà trên bàn'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-COC-NUOC
+  kind: scene
+  description: 'Bàn bếp: cốc nước thường cạnh vỏ kẹo bạc hà; khi uống, bông tuyết và tia lạnh bùng lên quanh cốc'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-CHAY-MAT
+  kind: scene
+  description: 'Công viên nắng gắt kín khung: mặt trời to, cây hai mép, đường chạy ở dải dưới; người chạy bộ (hình phẳng) có gel bạc hà xanh trên cánh tay, quầng mát xanh quanh người'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-THAN-NHIET
+  kind: scene
+  description: 'Cùng công viên: nhiệt kế thân nhiệt to cạnh người chạy, cột đỏ dâng lên; chỉ vài giọt mồ hôi nhỏ'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-NANG-KEO
+  kind: scene
+  description: 'Công viên nắng: viên kẹo bạc hà trên ghế đá có dấu gạch chéo, mặt trời gay gắt'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-BONG-RAM
+  kind: scene
+  description: 'Công viên: người ngồi dưới bóng cây lớn uống chai nước, gió mát; viên kẹo đặt sang bên'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-HONG-TRA
+  kind: scene
+  description: 'Bàn trà gỗ kín khung: quả hồng xanh còn cuống và chén trà đặc, ấm trà, cửa sổ sau lưng'
+  colors:
+  - '#0A2A66'
+  - '#145A9E'
+  - '#1F7FC4'
+  - '#3FA7E0'
+  - '#8AA6CF'
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#7CC36A'
+  - '#3E9B4F'
+  - '#2F7A3A'
+  - '#FFFFFF'
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — kẹo bạc hà không lạnh?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — nước buốt hơn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — hạ nhiệt thật
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0: kẹo bạc hà, nhiệt kế chỉ ấm, hơi lạnh bay lên'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BAN-KEO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: không hề lạnh?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e9
+    text: 'Vị giác kỳ lạ #9'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 21.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  thumbnail: true
+  sfx:
+  - name: whoosh nhẹ
+    target: e0
+    event: enter
+  notes: 'Ảnh bìa: mọi thứ hiện sẵn từ khung 0; hơi lạnh bay lên, bông tuyết xoay.'
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Thân nhiệt không đổi mà miệng mát rượi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGAM-KEO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nhiệt độ không đổi
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: &id001
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: Bạc hà lừa chuông báo lạnh, có giải Nô-ben
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HUY-CHUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chuông báo lạnh
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Cổng nhỏ trên dây thần kinh chỉ mở khi lạnh
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CONG-LANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: cổng báo lạnh
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Menthol bám vào cổng, cổng mở
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MENTHOL
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: menthol mở cổng
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: click
+    target: e2
+    event: enter
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Não tin là lạnh dù nhiệt độ không đổi
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NAO-LANH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: não tin là lạnh
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 0.46
+  purpose: Họ hàng cổng nóng của ớt
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-CONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: ớt nóng, bạc hà lạnh
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S02-04-b
+  segment: S02-04
+  span:
+  - 0.46
+  - 1
+  purpose: Cả hai nằm trong công trình giải Nô-ben
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HUY-CHUONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: giải Nô-ben
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Vì sao cây làm ra chất này?
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VUON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vì sao?
+    style: label
+    font_px: 80
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 0.44
+  purpose: Menthol trong túi dầu trên lá
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LA-DAU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: túi dầu trên lá
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-02-b
+  segment: S03-02
+  span:
+  - 0.44
+  - 1
+  purpose: Tinh dầu xua và diệt sâu bọ
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-SAU-CHAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: vũ khí chống sâu
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Liều trong kẹo chỉ đủ báo mát
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-THANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: chỉ đủ báo mát
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lạ hơn nữa: nước sau kẹo buốt hơn'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-COC-NUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nước buốt hơn
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 0.39
+  purpose: 'Bôi bạc hà khi nóng: thấy mát'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHAY-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: người thấy mát
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S04-02-b
+  segment: S04-02
+  span:
+  - 0.39
+  - 1
+  purpose: Nhưng thân nhiệt có thể tăng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-THAN-NHIET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: thân nhiệt lại tăng
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 0.52
+  purpose: 'Mẹo: ngày nóng đừng tin cảm giác mát'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NANG-KEO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đừng tin cảm giác mát
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+- id: S05-01-b
+  segment: S05-01
+  span:
+  - 0.52
+  - 1
+  purpose: 'Hạ nhiệt thật: nước và bóng râm'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BONG-RAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nước và bóng râm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: Khoảng lặng
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BONG-RAM
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: nước và bóng râm
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: vị chát'
+  background: '#0B3D91'
+  focal: e0
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HONG-TRA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: vị chát'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter: *id001
+  sfx:
+  - name: pop
+    target: e2
+    event: enter
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter: *id001
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter
