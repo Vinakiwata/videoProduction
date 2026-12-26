@@ -1,0 +1,58 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 23 asset = assets.yaml 23 mục: 18 cảnh SVG (canh.py), nút
+    THEO DÕI, 4 PNG linh vật chép từ kho kênh (logo màn kết là logo Khỉ Hỏi Vì Sao).
+    Ghép đủ 20 khung bằng hình thật theo toạ độ storyboard (/tmp/sx_ghep.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ ghép 20 khung và soi cỡ thật các cảnh có người (bài học 26/12/2026
+    về bàn tay xấu, chim lìa cổ). Đã sửa trước khi duyệt: đầu người nhìn nghiêng lần
+    đầu cằm dài, cổ mảnh nên vẽ lại sọ cân (cao ≈ rộng), cằm gọn, cổ ngắn, vai rộng;
+    người chạy vẽ lại đúng tỉ lệ (đầu ≈ 1/7), đùi bằng cẳng chân, chân sau đạp đất,
+    chân trước nâng gối, tay gập 90°, quần đùi theo đùi; người ngồi uống nước: hai
+    chân (một duỗi, một co), lưng ngả, tay chống sau, chai kề miệng thay vì giơ trên
+    đầu; NANG-KEO và NGAM-KEO 17 màu nên đổi bóng kẹo sang nâu, viền cổ áo sang xanh
+    đậm sẵn có. Khung đầu: bếp ban ngày, viên kẹo sọc xanh to, nhiệt kế vạch đỏ ở
+    mức ấm, hơi lạnh và bông tuyết bay lên; Khỉ thắc mắc góc phải dưới cạnh nhiệt
+    kế. Cổng xanh trên màng vàng đọc rõ đóng/mở; phân tử menthol xanh lá có nhánh
+    đỏ khác màu hẳn với cổng; huy chương chung không chữ.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động có chu kỳ khác nhau: hơi lạnh bốc 1,6 s, tuyết lấp lánh 0,9
+    s (BAN-KEO); gió lạnh trôi 1,2 s (NGAM-KEO); chuông rung 0,3 s, sóng âm 0,6 s,
+    huy chương sáng 1,4 s; gió lạnh 1,4 s và chấm tín hiệu vàng chạy xuống dây thần
+    kinh 0,9 s (CONG-LANH); phân tử bám nhún 0,9 s, phân tử trôi 1,8 s, hai dòng tín
+    hiệu 0,7/0,8 s (MENTHOL); não run 0,18 s, tín hiệu chạy lên 0,7 s; lửa 0,8 s,
+    tuyết 1,0 s, ớt và lá nhún 1,4/1,6 s; sâu bò 1,2 s; túi dầu lấp lánh 0,8 s; sâu
+    lùi 0,5 s, kiến bỏ đi 0,6 s; kim nhích 18 px 1,4 s, vùng mát sáng nhịp 1,2 s,
+    hơi lạnh trên viên kẹo 1,6 s (thêm sau khi QC đo đoạn tĩnh 4,3 s); quầng tuyết
+    quanh cốc bùng 0,9 s; người chạy nhún 0,4 s, quầng mát 1,0 s, nắng 1,2 s; cột
+    đỏ dâng nhịp 0,9 s; dấu gạch đập 0,9 s, hơi nóng bốc 1,4 s; gió mát 1,6 s; hơi
+    trà bốc 22 px và mờ tỏ 1,2/1,5 s (thêm sau khi QC đo đoạn tĩnh 4,0 s); lá màn
+    kết 2,2 s.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn với lời: S01-01 hơi lạnh bốc từ kẹo
+    trong khi nhiệt kế đứng yên; S01-02 gió lạnh từ miệng; S01-03 chuông rung; S02-01
+    gió lạnh tới, cổng giữa mở, tín hiệu chạy; S02-02 menthol bám, cổng mở cả ba;
+    S02-03 tín hiệu chạy lên não, não run; S02-04-a lửa và tuyết hai bên; S02-04-b
+    chuông và huy chương sáng; S03-01 sâu bò tới lá; S03-02-a túi dầu lấp lánh; S03-02-b
+    sâu lùi, kiến bỏ đi; S03-03 kim nhích ở vùng mát; S04-01 tuyết bùng quanh cốc;
+    S04-02-a quầng mát quanh người chạy; S04-02-b cột đỏ dâng; S05-01-a dấu gạch trên
+    kẹo; S05-01-b gió mát dưới bóng cây; S05-03 hơi trà.'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Cảnh có khối bằng gradient trong brand + scene_palette (≤ 16 màu, ANI-A03
+    đạt); nút dùng màu nhận diện; dùng chung hàm: bếp bep(), lưỡi luoi(), cổng cong(),
+    màng mang(), phân tử menthol(), kẹo keo(), nhiệt kế nhiet_ke(), lá la_bac_ha(),
+    người dau_nghieng()/nguoi_chay()/nguoi_ngoi_uong(), công viên cong_vien().'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox 540×960 cho cảnh toàn khung; nút 520×185
+    cho ô 40%×8%; linh vật PNG 512 px hiện ở 216 px.
+  fix: ''

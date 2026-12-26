@@ -1,0 +1,220 @@
+meta:
+  title: Kẹo bạc hà không lạnh, nó lừa não bạn
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: 'Sau khoảng 60 giây, người xem giải thích lại được vì sao kẹo bạc hà thấy lạnh mà không làm lạnh (menthol mở cổng báo lạnh TRPM8 trên dây thần kinh, họ hàng của cổng báo nóng mà ớt đánh lừa), vì
+    sao cây bạc hà làm ra menthol (tinh dầu xua và diệt sâu bọ), vì sao uống nước sau kẹo bạc hà buốt hơn và bạc hà không hạ thân nhiệt thật, rồi làm theo mẹo: ngày nóng không tin cảm giác mát của bạc hà;
+    và theo dõi kênh xem tập sau của loạt Vị giác kỳ lạ.'
+  pronunciation:
+    menthol: men tôn
+    Nô-ben: nô ben
+sources:
+- id: SRC1
+  title: Nobel Prize 2021 Physiology or Medicine - Advanced information
+  url: https://www.nobelprize.org/prizes/medicine/2021/advanced-information/
+  accessed: '2026-12-26'
+  note: Sau TRPV1 (thụ thể capsaicin, báo nóng), Julius và Patapoutian độc lập tìm ra TRPM8, một thụ thể họ hàng nhạy với lạnh; giải Nobel 2021
+- id: SRC2
+  title: How do you feel? A warm and touching 2021 Nobel tribute - J Clin Invest
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8670835
+  accessed: '2026-12-26'
+  note: TRPM8 là kênh mở khi lạnh, cũng mở được bằng menthol và các chất gây cảm giác mát
+- id: SRC3
+  title: The Conversation - Why does mint make water taste so cold? A scientist explains
+  url: https://theconversation.com/why-does-mint-make-water-taste-so-cold-a-scientist-explains-267550
+  accessed: '2026-12-26'
+  note: Menthol từ cây bạc hà gắn vào thụ thể TRPM8 trên đầu dây thần kinh trong miệng, đổi hình dạng, cho canxi vào và gửi tín hiệu não hiểu là lạnh; giống ớt lừa não là nóng; uống nước khi có menthol
+    làm thêm thụ thể bị kích hoạt
+- id: SRC4
+  title: 'NCBI Bookshelf - TRPM8: The Cold and Menthol Receptor'
+  url: https://www.ncbi.nlm.nih.gov/books/NBK5238/
+  accessed: '2026-12-26'
+  note: TRPM8 nhạy trong vùng lạnh dưới 30 độ C; da nguội đi chừng 1 độ đã thấy mát; gần 15 độ C thì thành lạnh buốt đau
+- id: SRC5
+  title: 'TRPM8: the cold transducer (review, PMC3119154)'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3119154
+  accessed: '2026-12-26'
+  note: Menthol dời ngưỡng bắn tín hiệu của sợi thần kinh lạnh sang nhiệt độ ấm hơn, làm chúng hoạt động mạnh hơn ở nhiệt độ cơ thể
+- id: SRC6
+  title: Kumar et al. - Insecticidal and antimicrobial activities of Mentha essential oils (review, PMC6139362)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6139362
+  accessed: '2026-12-26'
+  note: Tinh dầu các loài bạc hà, thành phần chính menthol và menthone, có tác dụng xua đuổi, chống ăn và diệt côn trùng
+- id: SRC7
+  title: Glas et al. (2012) - Plant glandular trichomes as targets for breeding resistance to herbivores, IJMS
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3546740
+  accessed: '2026-12-26'
+  note: Lông tuyến trên lá (có ở bạc hà) chứa tinh dầu; nhiều chất trong đó tiến hoá để bảo vệ cây khỏi động vật ăn cây và mầm bệnh
+- id: SRC8
+  title: Flood et al. (2017) - L-menthol mouth rinse in the heat, Eur J Appl Physiol
+  url: https://link.springer.com/doi/10.1007/s00421-017-3645-6
+  accessed: '2026-12-26'
+  note: Súc miệng menthol làm cảm giác nóng giảm, dù nhiệt độ da và thân nhiệt không đổi
+- id: SRC9
+  title: Menthol gel during exercise in the heat (2023), Eur J Appl Physiol
+  url: https://link.springer.com/content/pdf/10.1007/s00421-023-05279-0.pdf
+  accessed: '2026-12-26'
+  note: 'Bôi gel menthol 4% khi đi bộ trong nóng 38 độ: ít mồ hôi hơn, thân nhiệt lõi tăng nhiều hơn so với đối chứng'
+- id: SRC10
+  title: 'Kollias et al. - Menthol and thermal perception during exercise: meta-analysis (PMC7423903)'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7423903
+  accessed: '2026-12-26'
+  note: 'Menthol kích hoạt phản ứng chống lạnh: co mạch da, giảm đổ mồ hôi, sinh nhiệt, làm tăng thân nhiệt và có thể tăng nguy cơ kiệt sức vì nóng'
+scenes:
+- id: S01
+  title: Móc
+  purpose: Kẹo bạc hà không làm lạnh; nó lừa chuông báo lạnh, có giải Nobel
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Kẹo bạc hà không lạnh chút nào.
+    visual: 'Khung 0: viên kẹo bạc hà trắng sọc xanh trên bàn, nhiệt kế cắm cạnh vẫn chỉ ấm, hơi thở xanh lạnh bay ra từ viên kẹo; Khỉ thắc mắc'
+    on_screen_text: không hề lạnh?
+    source_ids:
+    - SRC8
+    sfx:
+    - whoosh nhẹ
+    est_duration_s: 1.6
+  - id: S01-02
+    kind: voice
+    text: Ngậm bạc hà, thân nhiệt bạn không hề đổi, vậy mà miệng thấy mát rượi.
+    visual: Người ngậm kẹo, nhiệt kế giữ nguyên số, quanh miệng có gió lạnh và bông tuyết
+    on_screen_text: nhiệt độ không đổi
+    source_ids:
+    - SRC8
+    est_duration_s: 3.3
+  - id: S01-03
+    kind: voice
+    text: Vì bạc hà lừa cái chuông báo lạnh trong miệng bạn, thứ đã góp phần mang về một giải Nô-ben.
+    visual: Cái chuông báo lạnh trên đầu dây thần kinh rung lên, cạnh đó là huy chương vàng
+    on_screen_text: chuông báo lạnh
+    source_ids:
+    - SRC1
+    - SRC3
+    est_duration_s: 4.4
+- id: S02
+  title: Cơ chế
+  purpose: Menthol mở cổng báo lạnh, não tin là lạnh; họ hàng cổng báo nóng của ớt
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Trên đầu dây thần kinh có những cái cổng nhỏ, chỉ mở ra khi gặp lạnh.
+    visual: 'Mặt cắt lưỡi phóng to: đầu dây thần kinh có những cổng nhỏ đóng; luồng gió lạnh tới thì cổng mở'
+    on_screen_text: cổng báo lạnh
+    source_ids:
+    - SRC4
+    - SRC2
+    est_duration_s: 3.5
+  - id: S02-02
+    kind: voice
+    text: Menthol trong bạc hà bám đúng vào cổng ấy, làm nó mở như khi gặp lạnh.
+    visual: Phân tử menthol xanh gắn vào cổng, cổng bật mở, tia tín hiệu chạy lên
+    on_screen_text: menthol mở cổng
+    source_ids:
+    - SRC3
+    - SRC2
+    sfx:
+    - click
+    est_duration_s: 3.5
+  - id: S02-03
+    kind: voice
+    text: Tín hiệu chạy về não, và não tin là lạnh, dù nhiệt độ chẳng đổi chút nào.
+    visual: Tín hiệu chạy dọc dây thần kinh lên não, não khoác khăn quàng lạnh run
+    on_screen_text: não tin là lạnh
+    source_ids:
+    - SRC3
+    est_duration_s: 3.8
+  - id: S02-04
+    kind: voice
+    text: Cổng này là họ hàng của cổng báo nóng mà ớt đánh lừa, cả hai nằm trong công trình đoạt giải Nô-ben năm hai không hai mốt.
+    visual: 'Hai cổng đứng cạnh nhau: cổng lạnh xanh với lá bạc hà, cổng nóng đỏ với quả ớt; huy chương ở giữa'
+    on_screen_text: ớt nóng, bạc hà lạnh
+    source_ids:
+    - SRC1
+    est_duration_s: 5.9
+- id: S03
+  title: Tiến hoá
+  purpose: Cây làm menthol để chống sâu bọ; liều trong kẹo chỉ đủ báo mát
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Nhưng sao cây bạc hà lại chế ra chất lừa đảo này?
+    visual: Vườn bạc hà xanh, một con sâu bò tới chiếc lá
+    on_screen_text: vì sao?
+    source_ids:
+    - SRC7
+    est_duration_s: 2.7
+  - id: S03-02
+    kind: voice
+    text: Menthol nằm trong những túi dầu li ti trên lá, và tinh dầu bạc hà xua đuổi, thậm chí giết nhiều loài sâu bọ.
+    visual: Lá phóng to có túi dầu tròn lấp lánh; sâu chạm vào thì lùi lại, kiến bỏ đi
+    on_screen_text: vũ khí chống sâu
+    source_ids:
+    - SRC7
+    - SRC6
+    est_duration_s: 5.3
+  - id: S03-03
+    kind: voice
+    text: Với ta, lượng menthol trong kẹo chỉ đủ báo mát, chưa tới mức lạnh buốt đau.
+    visual: 'Thang nhiệt độ: vùng mát xanh nhạt, vùng buốt xanh đậm; kim chỉ ở vùng mát'
+    on_screen_text: chỉ đủ báo mát
+    source_ids:
+    - SRC4
+    est_duration_s: 3.5
+- id: S04
+  title: Lạ hơn nữa
+  purpose: 'Menthol làm cổng nhạy hơn: nước buốt hơn; bôi khi nóng thân nhiệt còn tăng'
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: menthol còn làm cổng nhạy hơn, nên uống nước ngay sau kẹo bạc hà thấy buốt hơn hẳn.'
+    visual: Cốc nước thường, uống sau kẹo thì bông tuyết bùng lên quanh cốc; Khỉ ngạc nhiên
+    on_screen_text: nước buốt hơn
+    source_ids:
+    - SRC5
+    - SRC3
+    est_duration_s: 4.6
+  - id: S04-02
+    kind: voice
+    text: Còn bôi bạc hà khi trời nóng, người thấy mát nhưng thân nhiệt có thể tăng, vì cơ thể tưởng trời lạnh nên ít ra mồ hôi.
+    visual: Người chạy dưới nắng có gel bạc hà trên tay, cảm giác mát xanh nhưng nhiệt kế thân nhiệt đỏ lên, giọt mồ hôi ít đi
+    on_screen_text: thân nhiệt lại tăng
+    source_ids:
+    - SRC9
+    - SRC10
+    est_duration_s: 5.9
+- id: S05
+  title: Chốt và mẹo
+  purpose: Mẹo ngày nóng khép vòng; giới thiệu tập sau; lời mời
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Mẹo: ngày nắng nóng, đừng tin cảm giác mát của bạc hà. Muốn hạ nhiệt thật, hãy uống nước và vào chỗ râm.'
+    visual: Người uống nước dưới bóng cây; viên kẹo bạc hà đặt sang bên; Khỉ vui
+    on_screen_text: 'hạ nhiệt thật: nước, bóng râm'
+    source_ids:
+    - SRC10
+    est_duration_s: 5.1
+  - id: S05-02
+    kind: silent
+    est_duration_s: 0.6
+    visual: Giữ khung
+  - id: S05-03
+    kind: voice
+    text: 'Ớt lừa cổng nóng, bạc hà lừa cổng lạnh. Tập sau: vị chát không phải là một vị.'
+    visual: Quả hồng xanh và chén trà đặc trên bàn
+    on_screen_text: 'Tập sau: vị chát'
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 4.0
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo Khỉ Hỏi Vì Sao, cảm ơn, nút THEO DÕI'
+    on_screen_text: ''
+    source_ids: []
+    sfx:
+    - pop
+    est_duration_s: 2.7

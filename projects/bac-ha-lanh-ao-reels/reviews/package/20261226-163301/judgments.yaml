@@ -1,0 +1,37 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920) thu về 108×192: chữ ''không hề lạnh?''
+    đọc được, viên kẹo sọc xanh và nhiệt kế nhận ra; nhãn loạt nhỏ nhưng còn đọc được.
+    Ảnh đúng nội dung (0–1,7 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Kẹo bạc hà không lạnh, nó lừa não bạn'' 36 ký tự, khẳng định
+    nghe như sai, có ''bạn'', từ khoá ''kẹo bạc hà'' ở đầu; khớp câu móc và ảnh bìa;
+    câu hỏi gốc ''Vì sao kẹo bạc hà lại mát lạnh?'' mở đầu mô tả. TikTok móc bằng
+    ''không hề lạnh'' và ''chuông báo lạnh''; Reels hỏi câu gốc và gợi mẹo cuối video
+    (mẹo thật sự ở cuối). Hashtag theo quy định kênh: #shorts #khoahoc #suthatthuvi
+    #amthuc như các tập Vị giác kỳ lạ; danh mục Science & Technology.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: mô tả đúng thứ tự ý của video (thân nhiệt không đổi, menthol
+    mở cổng báo lạnh, họ hàng cổng nóng của ớt, Nobel 2021, cây làm menthol chống
+    sâu, nước buốt hơn, thân nhiệt tăng khi bôi lúc nóng, mẹo, tập sau); một dòng
+    tên nguồn không link (link đủ ở nguon_tham_khao.txt, PKG-A06 đạt); câu ghim bình
+    luận hỏi sở thích người xem.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu tên hãng kẹo hay gel.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''

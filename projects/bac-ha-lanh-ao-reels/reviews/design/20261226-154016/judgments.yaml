@@ -1,0 +1,66 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (20 khung): mỗi khung một focal là cảnh toàn khung;
+    S01-01 (ảnh bìa) là viên kẹo bạc hà với nhiệt kế chỉ ấm và hơi lạnh bay lên, nhãn
+    ''không hề lạnh?'' và ''Vị giác kỳ lạ #9'' hiện sẵn từ khung 0, Khỉ thắc mắc góc
+    phải dưới vùng an toàn; màn kết logo ở focal e1.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời: S01-02 người ngậm kẹo, nhiệt kế đứng yên đúng ''thân nhiệt
+    bạn không hề đổi''; S01-03 chuông trên đầu dây thần kinh cạnh huy chương; S02-01
+    cổng xanh mở khi gió lạnh; S02-02 phân tử menthol bám vào cổng; S02-03 tín hiệu
+    lên não quàng khăn; S02-04 tách ở ''cả hai nằm trong'' (0,46): hai cổng ớt/bạc
+    hà → huy chương (gọi lại khung S01-03); S03-01 vườn bạc hà có sâu; S03-02 tách
+    ở ''và tinh dầu'' (0,44): túi dầu → sâu lùi, kiến bỏ đi; S03-03 thang mát/buốt;
+    S04-01 cốc nước bùng bông tuyết; S04-02 tách ở ''nhưng thân nhiệt'' (0,39); S05-01
+    tách ở ''Muốn hạ nhiệt thật'' (0,52); tập sau quả hồng và chén trà.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '4 SFX có lý do: whoosh nhẹ khung 0; click khi menthol bám vào cổng (nhãn
+    ''menthol mở cổng''); pop khi nhãn tập sau hiện; pop khi nút THEO DÕI hiện. Mật
+    độ ≤ 2 mỗi 10 s.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style loạt và luật kín khung: mọi khung là cảnh tràn bốn mép (bếp
+    ban ngày, bề mặt lưỡi phóng to, nền ấm/lạnh chia đôi, vườn bạc hà, lá phóng to,
+    công viên nắng, bàn trà); không sơ đồ trên nền phẳng. Màu cảnh lọc chỉ còn màu
+    trong scene_palette + palette (lint SẠCH).'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ là nhãn ngắn ≤ 5 từ: ''không hề lạnh?'', ''nhiệt độ không đổi'',
+    ''chuông báo lạnh'', ''cổng báo lạnh'', ''menthol mở cổng'', ''não tin là lạnh'',
+    ''ớt nóng, bạc hà lạnh'', ''giải Nô-ben'', ''vì sao?'', ''túi dầu trên lá'', ''vũ
+    khí chống sâu'', ''chỉ đủ báo mát'', ''nước buốt hơn'', ''người thấy mát'', ''thân
+    nhiệt lại tăng'', ''đừng tin cảm giác mát'', ''nước và bóng râm'', ''Tập sau:
+    vị chát''. Cỡ 64–80 px trên tấm nền; DSN-A07 đạt; không dùng ký tự ''…''.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Asset vẽ được bằng SVG: kẹo sọc, nhiệt kế, người phẳng nhìn nghiêng,
+    bề mặt lưỡi với gai, dây thần kinh và cổng, phân tử menthol, não quàng khăn, quả
+    ớt, lá bạc hà, huy chương chung, vườn, lá phóng to với túi dầu, sâu, kiến, cốc
+    nước, bông tuyết, người chạy, nhiệt kế thân nhiệt, ghế đá, cây bóng mát, quả hồng,
+    chén trà.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo hay nhãn hiệu kẹo; huy chương vẽ chung không chép mẫu huy chương
+    Nobel; người là hình phẳng không nhận dạng; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: Khung dài nhất S04-01 (4,6 s), S01-03 (4,4 s) và S05-03 (4,0 s) sẽ có
+    chuyển động riêng ở 06 (bông tuyết bùng quanh cốc, chuông rung, hơi trà bay);
+    không khung nào > 5 s sau khi tách S02-04, S03-02, S04-02, S05-01.
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: bếp ban ngày cho các khung đồ thật (kẹo, thang, cốc); bề mặt
+    lưỡi giữ qua S01-03 → S02-02; A-HUY-CHUONG dùng lại ở S02-04-b (gọi lại lời hứa
+    giải Nô-ben); A-LA-DAU → A-SAU-CHAY cùng chiếc lá; công viên giữ qua S04-02 →
+    S05-01.'
+  fix: ''
