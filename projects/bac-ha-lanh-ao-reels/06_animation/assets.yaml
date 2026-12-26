@@ -1,0 +1,482 @@
+assets:
+- id: A-BAN-KEO
+  file: assets/A-BAN-KEO.svg
+  kind: scene
+  description: 'Bàn bếp ban ngày kín khung: cửa sổ có nắng, kệ gia vị hai mép, mặt bàn gỗ ở dải dưới; giữa là viên kẹo bạc hà trắng sọc xanh to, cạnh đó nhiệt kế vạch đỏ dừng ở mức ấm; những làn hơi xanh
+    nhạt và bông tuyết nhỏ bay lên từ viên kẹo'
+  layers:
+  - may
+  - hoi
+  - tuyet
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hoi
+    recipe: bob
+    amp: 14
+    ax: 4
+    period_s: 1.6
+  - layer: tuyet
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.9
+- id: A-NGAM-KEO
+  file: assets/A-NGAM-KEO.svg
+  kind: scene
+  description: 'Cùng bếp: người nhìn nghiêng (hình phẳng, không nhận dạng) ngậm kẹo, quanh miệng có gió lạnh xanh và bông tuyết; nhiệt kế bên cạnh vẫn đứng yên một mức'
+  layers:
+  - may
+  - gio
+  - tuyet
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gio
+    recipe: bob
+    amp: 8
+    ax: 14
+    period_s: 1.2
+  - layer: tuyet
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 0.8
+- id: A-HUY-CHUONG
+  file: assets/A-HUY-CHUONG.svg
+  kind: scene
+  description: Bề mặt lưỡi phóng to màu hồng kín khung có gai vị giác; đầu dây thần kinh vàng mọc lên, trên đỉnh là cái chuông xanh đang rung; bên cạnh huy chương vàng vòng nguyệt quế, không chữ
+  layers:
+  - chuong
+  - rung
+  - sang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chuong
+    recipe: bob
+    amp: 3
+    ax: 8
+    period_s: 0.3
+  - layer: rung
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 0.6
+  - layer: sang
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.4
+- id: A-CONG-LANH
+  file: assets/A-CONG-LANH.svg
+  kind: scene
+  description: 'Mặt cắt đầu dây thần kinh trên nền lưỡi hồng: màng vàng chạy ngang có những cổng nhỏ màu xanh; luồng gió lạnh xanh nhạt thổi tới thì cổng mở'
+  layers:
+  - gio
+  - tin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gio
+    recipe: bob
+    amp: 10
+    ax: 18
+    period_s: 1.4
+  - layer: tin
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.9
+    shape: dot
+    r: 9
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-MENTHOL
+  file: assets/A-MENTHOL.svg
+  kind: scene
+  description: 'Cùng mặt cắt: phân tử menthol xanh lá (hình tròn có nhánh) bám vào cổng, cổng bật mở, tia tín hiệu chạy lên dọc dây thần kinh'
+  layers:
+  - phan_tu
+  - troi
+  - tin
+  - tin2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: phan_tu
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 0.9
+  - layer: troi
+    recipe: bob
+    amp: 14
+    ax: 10
+    period_s: 1.8
+  - layer: tin
+    recipe: along
+    path: flow
+    spacing: 50
+    period_s: 0.7
+    shape: dot
+    r: 10
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+  - layer: tin2
+    recipe: along
+    path: flow
+    spacing: 60
+    period_s: 0.8
+    shape: dot
+    r: 9
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-NAO-LANH
+  file: assets/A-NAO-LANH.svg
+  kind: scene
+  description: Dây thần kinh chạy từ lưỡi ở dải dưới lên bộ não hồng ở trên, não quàng khăn len xanh run rẩy, bông tuyết quanh mép khung, nền xanh đậm như trong đầu
+  layers:
+  - run
+  - tin
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: run
+    recipe: bob
+    amp: 2
+    ax: 6
+    period_s: 0.18
+  - layer: tin
+    recipe: along
+    path: flow
+    spacing: 50
+    period_s: 0.7
+    shape: dot
+    r: 11
+    fade: 0.2
+    opacity: 1
+    color: '#FFC907'
+- id: A-HAI-CONG
+  file: assets/A-HAI-CONG.svg
+  kind: scene
+  description: 'Nền chia đôi ấm và lạnh kín khung (bên trái bếp lửa cam, bên phải băng tuyết xanh): cổng nóng đỏ với quả ớt, cổng lạnh xanh với lá bạc hà, hai cổng cùng kiểu như anh em'
+  layers:
+  - lua
+  - tuyet
+  - ot
+  - la
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lua
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.8
+  - layer: tuyet
+    recipe: twinkle
+    lo: 0.3
+    hi: 1
+    period_s: 1.0
+  - layer: ot
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.4
+  - layer: la
+    recipe: bob
+    amp: 6
+    ax: 0
+    period_s: 1.6
+- id: A-VUON
+  file: assets/A-VUON.svg
+  kind: scene
+  description: 'Vườn bạc hà ban ngày kín khung: luống bạc hà lá răng cưa, hàng rào gỗ, trời xanh có nắng; một con sâu xanh bò tới chiếc lá to ở giữa'
+  layers:
+  - sau
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sau
+    recipe: bob
+    amp: 4
+    ax: 16
+    period_s: 1.2
+- id: A-LA-DAU
+  file: assets/A-LA-DAU.svg
+  kind: scene
+  description: 'Lá bạc hà phóng to kín khung: gân lá, những túi dầu tròn trong suốt lấp lánh trên mặt lá'
+  layers:
+  - lap
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: lap
+    recipe: twinkle
+    lo: 0.0
+    hi: 1
+    period_s: 0.8
+- id: A-SAU-CHAY
+  file: assets/A-SAU-CHAY.svg
+  kind: scene
+  description: 'Cùng lá phóng to: con sâu chạm túi dầu thì lùi lại, mặt nhăn; đàn kiến quay đầu bỏ đi theo đường chấm'
+  layers:
+  - kien
+  - sau
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sau
+    recipe: bob
+    amp: 6
+    ax: 14
+    period_s: 0.5
+  - layer: kien
+    recipe: bob
+    amp: 10
+    ax: 8
+    period_s: 0.6
+- id: A-THANG
+  file: assets/A-THANG.svg
+  kind: scene
+  description: 'Bàn bếp: nhiệt kế lớn treo tường có thang màu từ xanh nhạt (mát) tới xanh đậm (buốt đau); kim dừng ở vùng mát; viên kẹo bạc hà trên bàn'
+  layers:
+  - may
+  - vung
+  - kim
+  - keo
+  - hoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: keo
+    recipe: rotate
+    center:
+    - 420
+    - 800
+    period_s: 3.0
+  - layer: may
+    recipe: bob
+    amp: 0
+    ax: 40
+    period_s: 2.4
+  - layer: kim
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.4
+  - layer: hoi
+    recipe: bob
+    amp: 14
+    ax: 4
+    period_s: 1.6
+  - layer: vung
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 1.2
+- id: A-COC-NUOC
+  file: assets/A-COC-NUOC.svg
+  kind: scene
+  description: 'Bàn bếp: cốc nước thường cạnh vỏ kẹo bạc hà; khi uống, bông tuyết và tia lạnh bùng lên quanh cốc'
+  layers:
+  - may
+  - bung
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: bung
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+- id: A-CHAY-MAT
+  file: assets/A-CHAY-MAT.svg
+  kind: scene
+  description: 'Công viên nắng gắt kín khung: mặt trời to, cây hai mép, đường chạy ở dải dưới; người chạy bộ (hình phẳng) có gel bạc hà xanh trên cánh tay, quầng mát xanh quanh người'
+  layers:
+  - nang
+  - mat
+  - nguoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nguoi
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.4
+  - layer: mat
+    recipe: pulse_opacity
+    lo: 0.4
+    hi: 1.0
+    period_s: 1.0
+  - layer: nang
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.2
+- id: A-THAN-NHIET
+  file: assets/A-THAN-NHIET.svg
+  kind: scene
+  description: 'Cùng công viên: nhiệt kế thân nhiệt to cạnh người chạy, cột đỏ dâng lên; chỉ vài giọt mồ hôi nhỏ'
+  layers:
+  - nguoi
+  - dang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nguoi
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 0.4
+  - layer: dang
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+- id: A-NANG-KEO
+  file: assets/A-NANG-KEO.svg
+  kind: scene
+  description: 'Công viên nắng: viên kẹo bạc hà trên ghế đá có dấu gạch chéo, mặt trời gay gắt'
+  layers:
+  - nang
+  - gach
+  - hoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: nang
+    recipe: twinkle
+    lo: 0.4
+    hi: 1
+    period_s: 1.2
+  - layer: gach
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 0.9
+  - layer: hoi
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.4
+- id: A-BONG-RAM
+  file: assets/A-BONG-RAM.svg
+  kind: scene
+  description: 'Công viên: người ngồi dưới bóng cây lớn uống chai nước, gió mát; viên kẹo đặt sang bên'
+  layers:
+  - gio
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gio
+    recipe: bob
+    amp: 6
+    ax: 18
+    period_s: 1.6
+- id: A-HONG-TRA
+  file: assets/A-HONG-TRA.svg
+  kind: scene
+  description: 'Bàn trà gỗ kín khung: quả hồng xanh còn cuống và chén trà đặc, ấm trà, cửa sổ sau lưng'
+  layers:
+  - may
+  - qua
+  - hoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hoi
+    recipe: bob
+    amp: 22
+    ax: 6
+    period_s: 1.2
+  - layer: may
+    recipe: bob
+    amp: 0
+    ax: 40
+    period_s: 2.4
+  - layer: qua
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.6
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — kẹo bạc hà không lạnh?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — nước buốt hơn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — hạ nhiệt thật
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết bản Reels
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo-kkp' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
