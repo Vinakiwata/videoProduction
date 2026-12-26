@@ -11,7 +11,7 @@ Thiết kế: `docs/superpowers/specs/2026-11-28-tool-trinh-chieu-design.md`.
 1. `python -m vp gate projects/<dự án> animation` phải báo MỞ.
 2. **Font nhận diện** nằm ở `channels/<kênh>/brand/fonts/` (file .ttf theo độ đậm + `OFL.txt`). Thiếu font thì PRS-A03 chặn. Máy dựng không có mạng: nhờ chủ dự án tải và đặt vào `~/Documents/DEV_WORK_SUB/VieNeu-TTS/fonts/`, rồi chép sang (chỉ dùng đúng thư mục này trên máy họ).
 3. **Chuyển động lớp** khai trong `06_animation/assets.yaml` → `motion: [{layer, recipe, ...}]`. Công thức:
-   - `bob` (amp, ax, period_s), `rotate` (center, period_s), `twinkle`/`pulse_opacity` (lo, hi, period_s), `dashflow` (speed: nét đứt trôi).
+   - `bob` (amp, ax, period_s), `rotate` (center, period_s), `swing` (center bắt buộc, deg, period_s: lắc qua lại quanh khớp, vd. ngón cái gập quanh gốc), `twinkle`/`pulse_opacity` (lo, hi, period_s), `dashflow` (speed: nét đứt trôi).
    - `rise`/`fall` (dx, dy, period_s): nhân đôi lớp, trôi lặp liền mạch. Nội dung lớp phải phủ rộng hơn khung một chu kỳ, kẻo lộ chỗ nối.
    - `along`: hạt chạy dọc đường. Nguồn đường: `path` (đường ẩn `data-flow` trong lớp, sinh bằng `flow_path()` ở `canh.py`), `paths_from` (lớp khác, ví dụ `rivers`) hoặc `paths` (chuỗi d). Tham số: `spacing` px hoặc `count`, `period_s` (thời gian đi một khoảng cách), `stagger`, `shape` ripple|dot, `fade`.
    - **Cảnh (`kind: scene`) có loop trong storyboard bắt buộc có `motion`.** Không trôi hay đập cả khối cảnh; PRS-A07 chặn.

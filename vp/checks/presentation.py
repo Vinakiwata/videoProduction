@@ -151,6 +151,8 @@ def motion_known(project: Path, params: dict) -> CheckResult:
             for lay in (m.get("layer"), m.get("paths_from")):
                 if lay and lay not in ids:
                     bad.append(f"{aid}: không có lớp '{lay}' trong SVG")
+            if m.get("recipe") == "swing" and not m.get("center"):
+                bad.append(f"{aid}: swing thiếu center (khớp quay)")
             if m.get("recipe") == "along" and not (m.get("path") or m.get("paths_from") or m.get("paths")):
                 bad.append(f"{aid}: along thiếu đường (path/paths_from/paths)")
     for s in comp["shots"]:

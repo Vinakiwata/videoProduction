@@ -131,68 +131,131 @@ def phong_ngu(p, r):
     return o
 
 
+THUMB_PIVOT = {}   # p -> (cx, cy): khớp gốc ngón cái, dùng cho motion swing trong assets.yaml
+
+
+def _curve(pts):
+    """Đường cong mượt (Catmull-Rom → Bézier bậc 3) đi qua các điểm; trả về chuỗi lệnh C (không có M)."""
+    o = ""
+    P = [pts[0]] + list(pts) + [pts[-1]]
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        o += f" C{c1[0]:.1f} {c1[1]:.1f} {c2[0]:.1f} {c2[1]:.1f} {p2[0]:.1f} {p2[1]:.1f}"
+    return o
+
+
 def dien_thoai(p, x, y, w, h, screen, hand=True, thumb_id="ngon"):
     """Điện thoại ở (x,y) cỡ w×h; screen là nội dung màn hình (đã nằm trong clip màn hình).
-    Bàn tay trái cầm máy kiểu thật: lòng bàn tay nằm SAU máy (chỉ lộ gò cái bên trái và gót tay dưới đáy máy),
-    bốn đầu ngón ôm qua mép phải, ngón cái đặt chéo lên màn hình, có móng, nếp đốt; cổ tay đi xuống, có ống tay áo."""
+    Bàn tay TRÁI cầm máy nhìn từ mắt người cầm, tỉ lệ theo số đo thật (u = 1 cm, máy rộng 7 cm):
+    - lòng bàn tay nằm sau máy; lộ gót tay dưới đáy máy, cổ tay rộng 5,8 cm (hẹp hơn bàn tay 8,4 cm);
+    - gò ngón cái phủ góc dưới-trái của máy, ngón cái hai đốt 3,0 + 2,5 cm, rộng 2,2 → 1,8 cm, có móng và nếp khớp;
+    - bốn ngón ôm sau máy, chỉ lộ đầu ngón nhô 0,5 cm qua mép phải (ngón trỏ, giữa, áp út, út nhỏ dần).
+    Ngón cái là lớp riêng (thumb_id), quay quanh khớp gốc THUMB_PIVOT[p] để gập/lướt mà không rời bàn tay."""
+    import math as _m
+    u = w / 7.0
     sx, sy, sw, sh = x + 12, y + 30, w - 24, h - 60
     cid = f"{p}scr{x}{y}"
-    bx, by = x + w / 2, y + h
-    SH = f' fill="{BROWN}" fill-opacity="0.22"'
+    X0, X1, Y1 = x, x + w, y + h
+    SK, SKL = SAND2, SAND
+    shade = lambda op: f' fill="{BROWN}" fill-opacity="{op}"'
+    line = lambda op, wd: f' stroke="{BROWN}" stroke-opacity="{op}" stroke-width="{wd:.1f}" fill="none"{RC}'
     o = ""
+    # khớp gốc ngón cái (MCP) và đường tâm ngón
+    M = (X0 + 0.55 * u, Y1 - 3.2 * u)
+    a1, a2 = _m.radians(54), _m.radians(43)
+    J = (M[0] + 3.0 * u * _m.cos(a1), M[1] - 3.0 * u * _m.sin(a1))
+    T = (J[0] + 2.5 * u * _m.cos(a2), J[1] - 2.5 * u * _m.sin(a2))
+    THUMB_PIVOT[p] = (round(M[0], 1), round(M[1], 1))
+    fing = [1.65, 1.75, 1.6, 1.35]
+    fy_bot = Y1 - 0.9 * u
+    fy_top = fy_bot - sum(fing) * u - 0.15 * u
     if hand:
-        # cổ tay + ống tay áo (sau cùng)
-        o += (f'<path d="M{x + 34} {by + 40} C{x + 40} {by + 130} {x + 44} 900 {x + 46} 980 L{x + w - 16} 980 C{x + w - 14} 900 {x + w - 10} {by + 130} {x + w - 4} {by + 40}Z" fill="{SAND2}"/>'
-              f'<path d="M{x + 46} {by + 70} C{x + 52} {by + 150} {x + 56} 900 {x + 58} 980" stroke="{BROWN}" stroke-opacity="0.18" stroke-width="10" fill="none"/>'
-              f'<path d="M{x + 24} 880 C{x + 90} 868 {x + w - 60} 868 {x + w + 8} 880 L{x + w + 16} 980 L{x + 16} 980Z" fill="{SEA2}"/>'
-              f'<path d="M{x + 24} 880 C{x + 90} 868 {x + w - 60} 868 {x + w + 8} 880" stroke="{NAVY}" stroke-width="8" fill="none"/>')
-        # lòng bàn tay sau máy: gò cái nhô ra bên trái, gót tay dưới đáy
-        o += (f'<path d="M{x + 10} {by - 190} C{x - 30} {by - 150} {x - 42} {by - 40} {x - 8} {by + 30} C{x + 20} {by + 80} {x + w - 30} {by + 90} {x + w + 4} {by + 30} '
-              f'C{x + w + 18} {by - 10} {x + w + 16} {by - 60} {x + w} {by - 80} L{x + 10} {by - 80}Z" fill="{SAND2}"/>'
-              f'<path d="M{x - 26} {by - 70} C{x - 22} {by - 10} {x + 6} {by + 40} {x + 40} {by + 58}"{SH.replace("fill=", "stroke=").replace("fill-opacity", "stroke-opacity")} stroke-width="8" fill="none"/>')
-    if hand:
-        fy0 = y + h * 0.42
-        o += (f'<rect x="{x + w - 16}" y="{fy0 - 4:.0f}" width="48" height="{y + h - 60 - fy0:.0f}" rx="24" fill="{SAND2}"/>'
-              f'<path d="M{x + w + 26} {fy0 + 14:.0f} L{x + w + 26} {fy0 + 4 * 44 - 14:.0f}" stroke="{BROWN}" stroke-opacity="0.22" stroke-width="8"{RC}/>')
+        cw = X0 + 0.45 * w
+        wy = Y1 + 2.7 * u
+        # cẳng tay + cổ tay (hẹp hơn bàn tay), rồi tay áo
+        o += (f'<path d="M{cw - 2.9 * u:.1f} {wy - 1.0 * u:.1f} L{cw - 2.9 * u:.1f} {wy:.1f} C{cw - 3.0 * u:.1f} {wy + 2 * u:.1f} {cw - 3.2 * u:.1f} 900 {cw - 3.3 * u:.1f} 990 '
+              f'L{cw + 3.3 * u:.1f} 990 C{cw + 3.2 * u:.1f} 900 {cw + 3.0 * u:.1f} {wy + 2 * u:.1f} {cw + 2.9 * u:.1f} {wy:.1f} L{cw + 2.9 * u:.1f} {wy - 1.0 * u:.1f}Z" fill="{SK}"/>')
+        # lòng bàn tay sau máy: gót tay dưới đáy, cạnh ngón út bên phải
+        o += (f'<path d="M{X0 - 0.3 * u:.1f} {Y1 - 1.5 * u:.1f}' + _curve([(X0 - 0.3 * u, Y1 - 1.5 * u), (X0 - 0.4 * u, Y1 + 1.0 * u), (cw - 2.9 * u, wy)])
+              + f' L{cw + 2.9 * u:.1f} {wy:.1f}' + _curve([(cw + 2.9 * u, wy), (X1 + 0.25 * u, Y1 + 0.9 * u), (X1 + 0.38 * u, Y1 - 0.4 * u), (X1 + 0.3 * u, fy_bot)])
+              + f' L{X0:.1f} {fy_bot:.1f}Z" fill="{SK}"/>')
+        o += f'<path d="M{cw + 2.4 * u:.1f} {wy - 0.2 * u:.1f} C{cw + 2.6 * u:.1f} {wy - 1.2 * u:.1f} {X1:.1f} {Y1 + 1.2 * u:.1f} {X1 + 0.1 * u:.1f} {Y1 + 0.3 * u:.1f}"{line(0.18, 0.12 * u)}/>'
+        o += (f'<path d="M{cw - 3.3 * u - 8:.1f} 880 C{cw - 1.5 * u:.1f} 866 {cw + 1.5 * u:.1f} 866 {cw + 3.3 * u + 8:.1f} 880 L{cw + 3.4 * u + 10:.1f} 990 L{cw - 3.4 * u - 10:.1f} 990Z" fill="{SEA2}"/>'
+              f'<path d="M{cw - 3.3 * u - 8:.1f} 880 C{cw - 1.5 * u:.1f} 866 {cw + 1.5 * u:.1f} 866 {cw + 3.3 * u + 8:.1f} 880" stroke="{NAVY}" stroke-width="8" fill="none"{RC}/>')
+        # bốn ngón ôm sau máy, lộ một dải nhô 0,3 cm qua mép phải: mép gợn nhẹ theo từng ngón, ngón út nhỏ nhất
+        d = f"M{X1 - 2:.1f} {fy_top - 0.1 * u:.1f}"
+        yy = fy_top
+        seps = ""
+        for k, fh in enumerate(fing):
+            fh *= u
+            bulge = (0.46 - 0.04 * k) * u
+            d += (f" C{X1 + bulge * 0.7:.1f} {yy:.1f} {X1 + bulge:.1f} {yy + fh * 0.2:.1f} {X1 + bulge:.1f} {yy + fh * 0.5:.1f}"
+                  f" C{X1 + bulge:.1f} {yy + fh * 0.82:.1f} {X1 + bulge * 0.75:.1f} {yy + fh:.1f} {X1 + 0.2 * u:.1f} {yy + fh + 0.05 * u:.1f}")
+            if k < 3:
+                seps += f'<path d="M{X1 + 0.14 * u:.1f} {yy + fh + 0.03 * u:.1f} l{0.22 * u:.1f} {-0.02 * u:.1f}"{line(0.38, 0.07 * u)}/>'
+            seps += f'<path d="M{X1 + bulge * 0.55:.1f} {yy + fh * 0.22:.1f} q{bulge * 0.35:.1f} {fh * 0.2:.1f} {bulge * 0.3:.1f} {fh * 0.45:.1f}" stroke="{SKL}" stroke-width="{0.07 * u:.1f}" fill="none"{RC}/>'
+            yy += fh + 0.05 * u
+        d += f" L{X1 - 2:.1f} {yy + 0.2 * u:.1f}Z"
+        o += f'<path d="{d}" fill="{SK}"/>' + seps
+        # bóng máy đổ lên gót tay
+        o += f'<rect x="{X0 + 0.3 * u:.1f}" y="{Y1 - 4:.1f}" width="{w - 0.3 * u:.1f}" height="{0.45 * u:.1f}" rx="{0.2 * u:.1f}"{shade(0.22)}/>'
     o += f'<rect x="{x - 6}" y="{y + 10}" width="{w + 12}" height="{h}" rx="34" fill="{NAVY}" fill-opacity="0.45"/>'
     o += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="32" fill="{GR3}"/><rect x="{x + 4}" y="{y + 4}" width="{w - 8}" height="{h - 8}" rx="28" fill="{NAVY}"/>'
     o += clip(cid, sx, sy, sw, sh, 12) + f'<g clip-path="url(#{cid})"><rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" fill="url(#{p}scr)"/>{screen}</g>'
     o += f'<rect x="{x + w / 2 - 30:.0f}" y="{y + 12}" width="60" height="8" rx="4" fill="{GR3}"/>'
-    if hand:
-        # bốn đầu ngón ôm qua mép phải: các ngón sát nhau (không hở), nhỏ dần xuống ngón út, nối với khối ngón phía sau máy
-        fy0 = y + h * 0.42
-        fingers = ""
-        for k in range(4):
-            fh = 54 - k * 4
-            fy = fy0 + k * 50 - k * (k - 1)
-            L = 30 - k * 3
-            fingers += (f'<rect x="{x + w - L}" y="{fy:.0f}" width="{L + 30}" height="{fh}" rx="{fh / 2:.0f}" fill="{SAND2}"/>'
-                        f'<path d="M{x + w - L + 10} {fy + fh - 3:.0f} L{x + w + 22} {fy + fh - 3:.0f}" stroke="{BROWN}" stroke-opacity="0.35" stroke-width="4"{RC}/>'
-                        f'<path d="M{x + w - L + 8} {fy + 10:.0f} q-5 {fh / 2 - 10:.0f} 0 {fh - 20:.0f}" stroke="{SAND}" stroke-width="6" fill="none"{RC}/>'
-                        f'<path d="M{x + w + 10} {fy + 9:.0f} q-4 {fh / 2 - 9:.0f} 0 {fh - 18:.0f}" stroke="{BROWN}" stroke-opacity="0.28" stroke-width="3" fill="none"{RC}/>')
-        o += fingers
-        # ngón cái theo tỉ lệ thật (máy rộng ~7 cm → ngón cái ~2 cm bề ngang): hai đốt, gập nhẹ ở khớp,
-        # đốt gốc to liền với gò cái, đốt ngọn nhỏ hơn, thấy mặt lưng ngón có móng; viền dưới tối hơn cho khối
-        import math as _m
-        b0 = (x + 2, by - 24)            # gốc ngón (gò cái)
-        k1 = (x + 66, by - 112)          # khớp
-        t1 = (x + 112, by - 168)         # đầu ngón
-        def seg(p0, p1, wd, col, op=None):
-            ex = f' stroke-opacity="{op}"' if op else ""
-            return f'<path d="M{p0[0]:.0f} {p0[1]:.0f} L{p1[0]:.0f} {p1[1]:.0f}" stroke="{col}" stroke-width="{wd}"{ex} stroke-linecap="round" fill="none"/>'
-        sh_off = lambda p: (p[0] + 5, p[1] + 6)
-        thumbp = (seg(sh_off(b0), sh_off(k1), 74, BROWN, 0.25) + seg(sh_off(k1), sh_off(t1), 58, BROWN, 0.25)
-                  + seg(b0, k1, 74, SAND2) + seg(k1, t1, 58, SAND2)
-                  + f'<path d="M{b0[0] - 30:.0f} {b0[1] - 6:.0f} C{b0[0] - 10:.0f} {b0[1] - 60:.0f} {k1[0] - 40:.0f} {k1[1] - 10:.0f} {k1[0] - 18:.0f} {k1[1] - 26:.0f}" stroke="{SAND}" stroke-width="6" stroke-opacity="0.8" fill="none"{RC}/>')
-        ang = _m.degrees(_m.atan2(t1[1] - k1[1], t1[0] - k1[0]))
-        # nếp khớp
-        thumbp += f'<g transform="rotate({ang:.1f} {k1[0]} {k1[1]})"><path d="M{k1[0] - 4} {k1[1] - 20} q-6 20 0 40" stroke="{BROWN}" stroke-opacity="0.35" stroke-width="3" fill="none"{RC}/><path d="M{k1[0] + 4} {k1[1] - 18} q-5 18 0 34" stroke="{BROWN}" stroke-opacity="0.25" stroke-width="3" fill="none"{RC}/></g>'
-        # móng: nằm trên đốt ngọn, sát đầu ngón
-        nx, ny = t1[0] - 8 * _m.cos(_m.radians(ang)), t1[1] - 8 * _m.sin(_m.radians(ang))
-        thumbp += (f'<g transform="rotate({ang:.1f} {nx:.0f} {ny:.0f})"><rect x="{nx - 20:.0f}" y="{ny - 15:.0f}" width="34" height="30" rx="13" fill="{SAND}"/>'
-                   f'<rect x="{nx - 20:.0f}" y="{ny - 15:.0f}" width="34" height="30" rx="13" fill="none" stroke="{BROWN}" stroke-opacity="0.3" stroke-width="2"/>'
-                   f'<path d="M{nx + 8:.0f} {ny - 11:.0f} q5 11 0 22" stroke="{W}" stroke-opacity="0.7" stroke-width="3" fill="none"{RC}/></g>')
-        o += g(thumb_id, thumbp)
+    if not hand:
+        return o
+    # gò ngón cái (phía trước, phủ góc dưới-trái máy), nối liền gót tay dưới đáy máy
+    d1 = (_m.cos(a1), -_m.sin(a1))
+    n1 = (d1[1], -d1[0])          # pháp tuyến hướng ra mép ngoài (trên-trái)
+    rM = 1.12 * u
+    Mo = (M[0] + n1[0] * rM, M[1] + n1[1] * rM)
+    Mi = (M[0] - n1[0] * rM, M[1] - n1[1] * rM)
+    then = (f'<path d="M{X0 + 1.6 * u:.1f} {Y1 + 1.4 * u:.1f} L{X0 - 0.35 * u:.1f} {Y1 + 1.4 * u:.1f}'
+            + _curve([(X0 - 0.35 * u, Y1 + 1.4 * u), (X0 - 0.8 * u, Y1 - 0.7 * u), (Mo[0] - d1[0] * 0.75 * u, Mo[1] - d1[1] * 0.75 * u), Mo])
+            + f' A{rM:.1f} {rM:.1f} 0 0 1 {Mi[0]:.1f} {Mi[1]:.1f}'
+            + _curve([Mi, (X0 + 1.75 * u, Y1 - 1.5 * u), (X0 + 1.6 * u, Y1 + 1.4 * u)]) + 'Z" fill="' + SK + '"/>')
+    then += f'<path d="M{X0 + 1.35 * u:.1f} {Y1 - 1.3 * u:.1f} C{X0 + 1.0 * u:.1f} {Y1 - 0.4 * u:.1f} {X0 + 1.1 * u:.1f} {Y1 + 0.5 * u:.1f} {X0 + 1.5 * u:.1f} {Y1 + 1.2 * u:.1f}"{line(0.18, 0.09 * u)}/>'
+    o += then
+    # ngón cái: hai đốt thuôn dần, đầu ngón hơi dẹt, mặt lưng có móng
+    def off(P, n, r):
+        return (P[0] + n[0] * r, P[1] + n[1] * r)
+    d2 = (_m.cos(a2), -_m.sin(a2))
+    n2 = (d2[1], -d2[0])
+    dj = (_m.cos((a1 + a2) / 2), -_m.sin((a1 + a2) / 2))
+    nj = (dj[1], -dj[0])
+    rT = 0.86 * u
+    C = (T[0] - d2[0] * rT, T[1] - d2[1] * rT)            # tâm cung đầu ngón
+    mid1 = ((M[0] + J[0]) / 2, (M[1] + J[1]) / 2)
+    mid2 = ((J[0] + C[0]) / 2, (J[1] + C[1]) / 2)
+    outer = [Mo, off(mid1, n1, 1.02 * u), off(J, nj, 0.98 * u), off(mid2, n2, 0.9 * u), off(C, n2, rT)]
+    inner = [off(C, n2, -rT), off(mid2, n2, -0.98 * u), off(J, nj, -0.95 * u), off(mid1, n1, -1.06 * u), Mi]
+    tp = (f'M{outer[0][0]:.1f} {outer[0][1]:.1f}' + _curve(outer)
+          + f' A{rT:.1f} {rT * 0.95:.1f} {_m.degrees(-a2):.1f} 0 1 {inner[0][0]:.1f} {inner[0][1]:.1f}' + _curve(inner)
+          + f' A{rM:.1f} {rM:.1f} 0 0 1 {Mo[0]:.1f} {Mo[1]:.1f}Z')
+    sp = (f'M{outer[1][0]:.1f} {outer[1][1]:.1f}' + _curve(outer[1:]) + f' A{rT:.1f} {rT * 0.95:.1f} {_m.degrees(-a2):.1f} 0 1 {inner[0][0]:.1f} {inner[0][1]:.1f}' + _curve(inner[:4]) + 'Z')
+    thumb = f'<path d="{sp}" transform="translate({0.12 * u:.1f} {0.2 * u:.1f})"{shade(0.28)}/>'      # bóng ngón đổ lên màn hình
+    thumb += f'<path d="{tp}" fill="{SK}"/>'
+    thumb += f'<path d="M{outer[0][0]:.1f} {outer[0][1]:.1f}' + _curve(outer[:4]) + f'" stroke="{SKL}" stroke-width="{0.12 * u:.1f}" fill="none"{RC}/>'
+    thumb += f'<path d="M{inner[1][0]:.1f} {inner[1][1]:.1f}' + _curve(inner[1:]) + f'"{line(0.22, 0.1 * u)}/>'
+    ang = _m.degrees(_m.atan2(J[1] - M[1], J[0] - M[0])) + 90
+    # nếp khớp ngón cái (mặt lưng): hai vạch ngắn cong ngang thân ngón
+    for k, (ln, op) in enumerate(((0.62, 0.3), (0.45, 0.22))):
+        cx_, cy_ = J[0] + (k * 0.22 - 0.05) * u * dj[0] + 0.1 * u * nj[0], J[1] + (k * 0.22 - 0.05) * u * dj[1] + 0.1 * u * nj[1]
+        thumb += (f'<g transform="rotate({ang - 4:.1f} {cx_:.1f} {cy_:.1f})"><path d="M{cx_ - ln * u / 2:.1f} {cy_:.1f} q{ln * u / 2:.1f} {0.12 * u:.1f} {ln * u:.1f} 0"'
+                  f'{line(op, 0.07 * u)}/></g>')
+    # móng: dài 1,15 cm, rộng 0,95 cm, cách đầu ngón 0,22 cm, lệch nhẹ về mép ngoài
+    nc = (T[0] - d2[0] * (0.22 * u + 0.58 * u) + n2[0] * 0.08 * u, T[1] - d2[1] * (0.22 * u + 0.58 * u) + n2[1] * 0.08 * u)
+    nang = _m.degrees(_m.atan2(d2[1], d2[0]))
+    thumb += (f'<g transform="rotate({nang:.1f} {nc[0]:.1f} {nc[1]:.1f})">'
+              f'<path d="M{nc[0] - 0.58 * u:.1f} {nc[1] - 0.44 * u:.1f} L{nc[0] + 0.3 * u:.1f} {nc[1] - 0.47 * u:.1f} Q{nc[0] + 0.6 * u:.1f} {nc[1]:.1f} {nc[0] + 0.3 * u:.1f} {nc[1] + 0.47 * u:.1f} '
+              f'L{nc[0] - 0.58 * u:.1f} {nc[1] + 0.44 * u:.1f} Q{nc[0] - 0.68 * u:.1f} {nc[1]:.1f} {nc[0] - 0.58 * u:.1f} {nc[1] - 0.44 * u:.1f}Z" fill="{SKL}"/>'
+              f'<path d="M{nc[0] - 0.58 * u:.1f} {nc[1] - 0.44 * u:.1f} L{nc[0] + 0.3 * u:.1f} {nc[1] - 0.47 * u:.1f} Q{nc[0] + 0.6 * u:.1f} {nc[1]:.1f} {nc[0] + 0.3 * u:.1f} {nc[1] + 0.47 * u:.1f} '
+              f'L{nc[0] - 0.58 * u:.1f} {nc[1] + 0.44 * u:.1f}"{line(0.3, 0.05 * u)}/>'
+              f'<path d="M{nc[0] + 0.05 * u:.1f} {nc[1] - 0.3 * u:.1f} q{0.2 * u:.1f} {0.3 * u:.1f} 0 {0.6 * u:.1f}" stroke="{W}" stroke-opacity="0.6" stroke-width="{0.08 * u:.1f}" fill="none"{RC}/></g>')
+    o += g(thumb_id, thumb)
     return o
 
 
@@ -555,12 +618,13 @@ S = {"A-PHONG-NGU": _pn, "A-KET-QUA": c_ket_qua(), "A-HOP-CHIM": c_hop_chim(), "
      "A-CHUOI-VIDEO": _cv, "A-CHON-RIENG": _cr, "A-HAI-NAO": c_hai_nao(), "A-SACH-BANG-TIN": _sb, "A-AI-DOAN": c_ai_doan(), "A-NEN-KET": c_nen_ket()}
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
+_S = lambda pre, deg, p: {"layer": "ngon", "recipe": "swing", "center": list(THUMB_PIVOT[pre]), "deg": deg, "period_s": p}   # ngón cái gập quanh khớp gốc
 _T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "period_s": p}
 _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.0, "period_s": p}
 _R = lambda l, dy, p: {"layer": l, "recipe": "rise", "dx": 0, "dy": -round(dy, 1), "period_s": p}
 _F = lambda l, dy, p: {"layer": l, "recipe": "fall", "dx": 0, "dy": round(dy, 1), "period_s": p}
 MOTION = {
-    "A-PHONG-NGU": [_R("o1", D_PN, 1.1), _R("o2", D_PN, 0.9), _R("o3", D_PN, 1.3), _B("ngon", 22, 0, 0.9), _T("den", 0.3, 0.6)],
+    "A-PHONG-NGU": [_R("o1", D_PN, 1.1), _R("o2", D_PN, 0.9), _R("o3", D_PN, 1.3), _S("pn", 7, 0.9), _T("den", 0.3, 0.6)],
     "A-KET-QUA": [_P("chan", 0.25, 2.0), _T("hay", 0.4, 0.7)],
     "A-HOP-CHIM": [_B("dau", 6, 10, 0.9), _P("anh", 0.2, 1.4), _B("so", 4, 6, 1.8)],
     "A-MO-NUT": [_B("dau", 5, 10, 0.7), _P("loe", 0.0, 0.7), _B("hat", 8, 0, 0.7)],
@@ -570,10 +634,10 @@ MOTION = {
     "A-MAY-DANH-BAC": [_R("o1", D_MD, 0.7), _R("o2", D_MD, 0.55), _R("o3", D_MD, 0.85), _B("can", 14, 0, 1.2), _T("den", 0.3, 0.5)],
     "A-NAO-IM": [_B("hoi", 6, 0, 1.8)],
     "A-NAO-SANG": [_P("sang", 0.4, 0.8), _T("lap", 0.2, 0.6)],
-    "A-CHUOI-VIDEO": [_R("cot", D_CV, 3.0), _B("ngon", 22, 0, 0.75)],
-    "A-CHON-RIENG": [_R("bang", D_CR, 3.4), _B("tim", 16, 0, 1.4), _B("ngon", 18, 0, 1.0)],
+    "A-CHUOI-VIDEO": [_R("cot", D_CV, 3.0), _S("cv", 7, 0.75)],
+    "A-CHON-RIENG": [_R("bang", D_CR, 3.4), _B("tim", 16, 0, 1.4), _S("cr", 6, 1.0)],
     "A-HAI-NAO": [_P("sang", 0.35, 1.0)],
     "A-SACH-BANG-TIN": [_F("cot", D_SB, 2.4), _P("mui", 0.3, 0.8)],
-    "A-AI-DOAN": [_T("tro", 0.0, 0.8), _P("c0", 0.4, 1.2), _P("c1", 0.4, 1.5), _P("c2", 0.4, 1.8), _B("ngon", 10, 0, 1.0)],
+    "A-AI-DOAN": [_T("tro", 0.0, 0.8), _P("c0", 0.4, 1.2), _P("c1", 0.4, 1.5), _P("c2", 0.4, 1.8), _S("ai", 3.5, 1.0)],
     "A-NEN-KET": [_B("leaves", 3, 5, 2.2)],
 }

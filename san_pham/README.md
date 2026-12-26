@@ -7,10 +7,10 @@ Tổng cộng: **60** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="luot-shorts-reels/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts-reels`) | 60,8 giây | 88/100 | 12/12 | 2026-12-26 | [luot-shorts-reels_goi_dang.zip](luot-shorts-reels/luot-shorts-reels_goi_dang.zip) (11,9 MB) |
+| <img src="luot-shorts/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts`) | 60,9 giây | 88/100 | 12/12 | 2026-12-26 | [luot-shorts_goi_dang.zip](luot-shorts/luot-shorts_goi_dang.zip) (11,9 MB) |
 | <img src="bac-ha-lanh-ao-reels/thumbnail.jpg" width="60"> | **Kẹo bạc hà không lạnh, nó lừa não bạn** (`bac-ha-lanh-ao-reels`) | 67,3 giây | 88/100 | 12/12 | 2026-12-26 | [bac-ha-lanh-ao-reels_goi_dang.zip](bac-ha-lanh-ao-reels/bac-ha-lanh-ao-reels_goi_dang.zip) (12,7 MB) |
 | <img src="bac-ha-lanh-ao/thumbnail.jpg" width="60"> | **Kẹo bạc hà không lạnh, nó lừa não bạn** (`bac-ha-lanh-ao`) | 67,4 giây | 88/100 | 12/12 | 2026-12-26 | [bac-ha-lanh-ao_goi_dang.zip](bac-ha-lanh-ao/bac-ha-lanh-ao_goi_dang.zip) (12,7 MB) |
-| <img src="luot-shorts-reels/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts-reels`) | 60,8 giây | 88/100 | 12/12 | 2026-12-26 | [luot-shorts-reels_goi_dang.zip](luot-shorts-reels/luot-shorts-reels_goi_dang.zip) (12,0 MB) |
-| <img src="luot-shorts/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts`) | 60,9 giây | 88/100 | 12/12 | 2026-12-26 | [luot-shorts_goi_dang.zip](luot-shorts/luot-shorts_goi_dang.zip) (12,0 MB) |
 | <img src="khi-dit-do/thumbnail.jpg" width="60"> | **Mông khỉ đỏ không phải vì ngồi nhiều** (`khi-dit-do`) | 61,2 giây | 87/100 | 12/12 | 2026-12-25 | [khi-dit-do_goi_dang.zip](khi-dit-do/khi-dit-do_goi_dang.zip) (11,9 MB) |
 | <img src="wifi-xuyen-tuong/thumbnail.jpg" width="60"> | **Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy** (`wifi-xuyen-tuong`) | 59,2 giây | 88/100 | 12/12 | 2026-12-24 | [wifi-xuyen-tuong_goi_dang.zip](wifi-xuyen-tuong/wifi-xuyen-tuong_goi_dang.zip) (10,5 MB) |
 | <img src="anh-dem-gop/thumbnail.jpg" width="60"> | **Ảnh đêm bạn vừa chụp không phải là một tấm ảnh** (`anh-dem-gop`) | 58,9 giây | 89/100 | 12/12 | 2026-12-24 | [anh-dem-gop_goi_dang.zip](anh-dem-gop/anh-dem-gop_goi_dang.zip) (16,2 MB) |

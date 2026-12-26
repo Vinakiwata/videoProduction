@@ -30,9 +30,11 @@ assets:
     dy: -380
     period_s: 1.3
   - layer: ngon
-    recipe: bob
-    amp: 22
-    ax: 0
+    recipe: swing
+    center:
+    - 129.6
+    - 565.7
+    deg: 7
     period_s: 0.9
   - layer: den
     recipe: twinkle
@@ -276,9 +278,11 @@ assets:
     dy: -1568
     period_s: 3.0
   - layer: ngon
-    recipe: bob
-    amp: 22
-    ax: 0
+    recipe: swing
+    center:
+    - 130.4
+    - 591.1
+    deg: 7
     period_s: 0.75
 - id: A-CHON-RIENG
   file: assets/A-CHON-RIENG.svg
@@ -303,9 +307,11 @@ assets:
     ax: 0
     period_s: 1.4
   - layer: ngon
-    recipe: bob
-    amp: 18
-    ax: 0
+    recipe: swing
+    center:
+    - 122.0
+    - 592.0
+    deg: 6
     period_s: 1.0
 - id: A-HAI-NAO
   file: assets/A-HAI-NAO.svg
@@ -378,9 +384,11 @@ assets:
     hi: 1.0
     period_s: 1.8
   - layer: ngon
-    recipe: bob
-    amp: 10
-    ax: 0
+    recipe: swing
+    center:
+    - 130.4
+    - 601.1
+    deg: 3.5
     period_s: 1.0
 - id: A-NEN-KET
   file: assets/A-NEN-KET.svg

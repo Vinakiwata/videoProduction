@@ -199,7 +199,7 @@ def build(project: Path) -> Path:
 
 # ---------------- kiểm tự động bằng Chrome chạy ngầm ----------------
 CAPTURE = Path(__file__).resolve().parent / "js" / "capture.mjs"
-RECIPES = {"bob", "rotate", "twinkle", "pulse_opacity", "dashflow", "rise", "fall", "along"}
+RECIPES = {"bob", "rotate", "swing", "twinkle", "pulse_opacity", "dashflow", "rise", "fall", "along"}
 CHECK_DIR = "check"
 
 

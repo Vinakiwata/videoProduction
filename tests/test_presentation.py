@@ -236,3 +236,27 @@ def test_player_honours_newline_in_text(pproj):
     man = json.loads(pt.check(pproj).read_text(encoding="utf-8"))
     issues = [i for r in man["frames"] for i in r["issues"]]
     assert any("e2: chữ tràn hộp" in i for i in issues), issues        # 2 dòng không vừa hộp 1 dòng → phải bị đo ra
+
+
+def _set_motion(pproj, motion):
+    a = yaml.safe_load((pproj / "06_animation" / "assets.yaml").read_text(encoding="utf-8"))
+    a["assets"][0]["motion"] = motion
+    write_yaml(pproj / "06_animation" / "assets.yaml", a)
+    pt.build(pproj)
+
+
+def test_swing_needs_center(pproj):
+    """swing: lắc qua lại quanh một khớp cố định (ngón cái gập quanh gốc) — phải khai tâm."""
+    _set_motion(pproj, [{"layer": "waves", "recipe": "swing", "deg": 8, "center": [100, 200], "period_s": 1}])
+    assert _fake_manifest(pproj)("presentation_motion").status == "pass"
+    _set_motion(pproj, [{"layer": "waves", "recipe": "swing", "deg": 8, "period_s": 1}])
+    r = _fake_manifest(pproj)("presentation_motion")
+    assert r.status == "fail" and "swing thiếu center" in r.evidence
+
+
+@pytest.mark.skipif(not (__import__("shutil").which("google-chrome") and __import__("shutil").which("node")),
+                    reason="cần Chrome + Node")
+def test_swing_runs_in_chrome(pproj):
+    _set_motion(pproj, [{"layer": "waves", "recipe": "swing", "deg": 8, "center": [100, 200], "period_s": 1}])
+    man = json.loads(pt.check(pproj).read_text(encoding="utf-8"))
+    assert man["errors"] == [] and man["determinism"]["mismatch"] == []

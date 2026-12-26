@@ -91,6 +91,7 @@
       switch (m.recipe) {
         case 'bob': it.g.setAttribute('transform', `translate(${(m.ax || 0) * wave(t, per)} ${(m.amp || 6) * wave(t, per)})`); break;
         case 'rotate': { const [cx, cy] = m.center || [it.cx, it.cy]; it.g.setAttribute('transform', `rotate(${(360 * t / per) % 360} ${cx} ${cy})`); break; }
+        case 'swing': { const [cx, cy] = m.center; it.g.setAttribute('transform', `rotate(${(m.deg || 8) * wave(t, per)} ${cx} ${cy})`); break; }
         case 'twinkle': case 'pulse_opacity': { const lo = m.lo ?? .35, hi = m.hi ?? 1; it.g.style.opacity = lo + (hi - lo) * (.5 + .5 * wave(t, per)); break; }
         case 'dashflow': it.g.querySelectorAll('path,line,polyline').forEach(p => p.style.strokeDashoffset = String(-(m.speed || 40) * t)); break;
         case 'rise': case 'fall': { const u = (t / per) % 1; it.g.setAttribute('transform', `translate(${it.dx * u} ${it.dy * u})`); break; }
