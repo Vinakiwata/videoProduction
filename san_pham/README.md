@@ -3,11 +3,12 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **57** video.
+Tổng cộng: **58** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
-| <img src="luot-shorts/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts`) | 60,9 giây | 88/100 | 12/12 | 2026-12-25 | [luot-shorts_goi_dang.zip](luot-shorts/luot-shorts_goi_dang.zip) (11,7 MB) |
+| <img src="luot-shorts-reels/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts-reels`) | 60,8 giây | 88/100 | 12/12 | 2026-12-26 | [luot-shorts-reels_goi_dang.zip](luot-shorts-reels/luot-shorts-reels_goi_dang.zip) (12,0 MB) |
+| <img src="luot-shorts/thumbnail.jpg" width="60"> | **Ngón tay bạn đang kéo một chiếc máy đánh bạc** (`luot-shorts`) | 60,9 giây | 88/100 | 12/12 | 2026-12-26 | [luot-shorts_goi_dang.zip](luot-shorts/luot-shorts_goi_dang.zip) (12,0 MB) |
 | <img src="khi-dit-do/thumbnail.jpg" width="60"> | **Mông khỉ đỏ không phải vì ngồi nhiều** (`khi-dit-do`) | 61,2 giây | 87/100 | 12/12 | 2026-12-25 | [khi-dit-do_goi_dang.zip](khi-dit-do/khi-dit-do_goi_dang.zip) (11,9 MB) |
 | <img src="wifi-xuyen-tuong/thumbnail.jpg" width="60"> | **Wi-Fi là ánh sáng mà mắt bạn không nhìn thấy** (`wifi-xuyen-tuong`) | 59,2 giây | 88/100 | 12/12 | 2026-12-24 | [wifi-xuyen-tuong_goi_dang.zip](wifi-xuyen-tuong/wifi-xuyen-tuong_goi_dang.zip) (10,5 MB) |
 | <img src="anh-dem-gop/thumbnail.jpg" width="60"> | **Ảnh đêm bạn vừa chụp không phải là một tấm ảnh** (`anh-dem-gop`) | 58,9 giây | 89/100 | 12/12 | 2026-12-24 | [anh-dem-gop_goi_dang.zip](anh-dem-gop/anh-dem-gop_goi_dang.zip) (16,2 MB) |
