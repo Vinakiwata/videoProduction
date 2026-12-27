@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **62** video.
+Tổng cộng: **63** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="huou-cao-co-7-dot/thumbnail.jpg" width="60"> | **Cổ hươu cao cổ dài hai mét mà chỉ có 7 đốt, bằng cổ bạn** (`huou-cao-co-7-dot`) | 60,6 giây | 87/100 | 12/12 | 2026-12-27 | [huou-cao-co-7-dot_goi_dang.zip](huou-cao-co-7-dot/huou-cao-co-7-dot_goi_dang.zip) (11,1 MB) |
 | <img src="ai-doan-chu-reels/thumbnail.jpg" width="60"> | **AI viết câu trả lời thế nào? Nó đoán từng chữ một** (`ai-doan-chu-reels`) | 61,8 giây | 87/100 | 12/12 | 2026-12-27 | [ai-doan-chu-reels_goi_dang.zip](ai-doan-chu-reels/ai-doan-chu-reels_goi_dang.zip) (9,5 MB) |
 | <img src="ai-doan-chu/thumbnail.jpg" width="60"> | **AI viết câu trả lời thế nào? Nó đoán từng chữ một** (`ai-doan-chu`) | 61,8 giây | 87/100 | 12/12 | 2026-12-27 | [ai-doan-chu_goi_dang.zip](ai-doan-chu/ai-doan-chu_goi_dang.zip) (9,6 MB) |
 | <img src="luot-shorts-reels/thumbnail.jpg" width="60"> | **Vì sao lướt video ngắn mãi không dừng được?** (`luot-shorts-reels`) | 67,1 giây | 87/100 | 12/12 | 2026-12-27 | [luot-shorts-reels_goi_dang.zip](luot-shorts-reels/luot-shorts-reels_goi_dang.zip) (11,4 MB) |

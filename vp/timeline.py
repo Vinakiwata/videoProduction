@@ -11,7 +11,7 @@ from vp.checks.script import syllables
 from vp.project import dump_yaml
 
 DIR = "05_timeline"
-BREAK_BEFORE = {"và", "thì", "là", "như", "khi", "nếu", "để", "của", "cho", "bị", "sẽ", "rồi", "nhưng", "với",
+BREAK_BEFORE = {"và", "thường", "chỉ", "thì", "là", "như", "khi", "nếu", "để", "của", "cho", "bị", "sẽ", "rồi", "nhưng", "với",
                 "mà", "vì", "nên", "đang", "vẫn", "đã", "các", "những", "một", "trong", "trên", "dưới", "còn", "khoảng", "ở", "cũng", "dọc"}
 # Đơn vị đọc rời âm tiết: không bao giờ ngắt dòng giữa chúng ('ki / lô mét' đọc ra vô nghĩa)
 NO_BREAK = {("ngay", "sau"), ("chưa", "từng"), ("con", "mắt"), ("kem", "chống"), ("nắng", "gắt"), ("chống", "nắng"), ("gây", "bệnh"), ("ít", "khi"), ("không", "bị"), ("vi", "khuẩn"), ("kháng", "sinh"), ("cực", "tím"), ("song", "song"), ("vân", "tay"), ("riêng", "biệt"), ("không", "hề"), ("nhiều", "nhất"), ("có", "lời"), ("đại", "dương"), ("thế", "giới"), ("động", "vật"), ("loài", "nào"), ("lặp", "lại"), ("toàn", "bộ"), ("hệt", "nhau"), ("giống", "hệt"), ("bảo", "vệ"), ("sửa", "chữa"), ("lão", "hoá"), ("con", "mồi"), ("kính", "bể"), ("bể", "cá"), ("vỏ", "ốc"), ("vỏ", "cua"), ("ki", "lô"), ("lô", "mét"), ("lô", "gam"), ("mét", "vuông"), ("phần", "trăm"), ("mét", "khối"),
@@ -30,7 +30,7 @@ NO_BREAK = {("ngay", "sau"), ("chưa", "từng"), ("con", "mắt"), ("kem", "ch�
             ("mỗi", "giây"), ("theo", "dõi"), ("uốn", "cong"), ("gần", "ba"), ("từ", "con"),
             ("phát", "thanh"), ("con", "đường"), ("ghi", "âm"), ("chấm", "điểm"),
             ("phẩy", "năm"), ("đường", "nét"), ("chín", "mặt"),
-            ("hiệu", "ứng"), ("đứng", "yên"), ("có", "thể"), ("khoa", "học"), ("đeo", "kính"), ("giấu", "đi"), ("quan", "trọng"), ("ngọn", "núi"), ("ba", "lớp"), ("đối", "xứng"), ("quen", "thuộc"), ("xem", "trước"), ("tính", "được"), ("người", "khác"), ("nhớ", "bài")}
+            ("hiệu", "ứng"), ("đứng", "yên"), ("có", "thể"), ("khoa", "học"), ("đeo", "kính"), ("giấu", "đi"), ("quan", "trọng"), ("ngọn", "núi"), ("ba", "lớp"), ("đối", "xứng"), ("quen", "thuộc"), ("kêu", "meo"), ("xem", "trước"), ("tính", "được"), ("người", "khác"), ("nhớ", "bài")}
 NUM_WORDS = {"một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "tỷ", "tỉ", "mốt", "lăm", "tư", "linh", "lẻ"}
 NO_BREAK |= {("âm", n) for n in NUM_WORDS} | {(n, "tháng") for n in NUM_WORDS}   # "âm / bốn mươi", "bảy / tháng" (ech-dong-bang)
 UNIT_START = {"ki", "mét", "tấn", "giây", "phút", "giờ", "độ", "phần", "lần", "xen", "mi", "lít", "gam",
@@ -46,11 +46,22 @@ class TimelineError(RuntimeError):
 # ---------- phụ đề ----------
 
 PUNCT_END = (",", ".", "!", "?", ";", ":", "…")
+# Từ không nên đứng cuối dòng: còn chờ phần sau mới đủ nghĩa
+WEAK_END = {"như", "thứ", "của", "chỉ", "mà", "nhiều", "những", "các", "là", "và", "với", "để", "cho", "rất", "đều"}
 
 
 def split_lines(text: str, max_chars: int = 42) -> list[str]:
     """Tách thành dòng ≤ max_chars: ưu tiên dấu câu, rồi trước từ nối, cuối cùng theo độ dài."""
-    phrases = [p.strip() for p in re.split(r"(?<=[,.!?;:…])\s+", text.strip()) if p.strip()]
+    raw = [p.strip() for p in re.split(r"(?<=[,.!?;:…])\s+", text.strip()) if p.strip()]
+    # Vế mở đầu ngắn ('Ở người,', 'Nhờ vậy,') đứng trước vế dài không vừa một dòng: gộp vào vế sau rồi
+    # mới ngắt, kẻo vế mở chiếm cả dòng và vế dài bị cắt giữa cụm ('kéo theo nhiều / bệnh nặng khác').
+    phrases = []
+    for ph in raw:
+        if len(phrases) == 1 and len(phrases[0]) == len(raw[0]) and len(phrases[-1]) <= 14 and not phrases[-1].endswith((".", "!", "?")) \
+                and len(ph) > max_chars and len(phrases[-1]) + 1 + len(ph) <= 2 * max_chars:
+            phrases[-1] = f"{phrases[-1]} {ph}"
+        else:
+            phrases.append(ph)
     out = []
     for ph in phrases:
         words = ph.split()
@@ -59,11 +70,19 @@ def split_lines(text: str, max_chars: int = 42) -> list[str]:
             if len(line) <= max_chars:
                 out.append(line); break
             best, score = 1, 1e9
+            two = len(line) <= 2 * max_chars       # vừa hai dòng: ưu tiên hai dòng cân nhau
             for i in range(1, len(words)):
                 left = " ".join(words[:i])
                 if len(left) > max_chars:
                     break
-                sc = (max_chars - len(left)) + (0 if words[i].lower() in BREAK_BEFORE else 8)
+                rest = " ".join(words[i:])
+                over = two and len(rest) > max_chars   # phải sang dòng thứ ba: chấp nhận nếu tránh được cắt giữa cụm
+                base = (abs(len(left) - len(rest)) / 2 if not over else 40 + max_chars - len(left)) if two else (max_chars - len(left))
+                sc = base + (0 if words[i].lower() in BREAK_BEFORE else 8)
+                if left.endswith((",", ":", ";")):
+                    sc -= 8
+                if words[i - 1].lower() in WEAK_END:   # 'cử động như / một đốt', 'thứ / bảy'
+                    sc += 25
                 if len(" ".join(words[i:])) < 12:      # đuôi mồ côi ('li / ti,') — cắt giữa cụm, khó đọc
                     sc += 30
                 if i == 1 and len(left) < 8:            # dòng chỉ một từ ngắn ('Cuối / những năm…')

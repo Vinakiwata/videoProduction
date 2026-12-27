@@ -205,12 +205,26 @@ def test_subtitle_boundary_after_comma_snaps_to_farther_pause():
     (S05-02 video máy bay: ước 50,10 s, lặng thật 50,57 s — phụ đề tắt trước khi đọc xong 'bay đủ nhanh,')."""
     seg = {"text": "Tóm lại, cánh bẻ dòng khí xuống; bay đủ nhanh, cánh đủ rộng là nhấc bổng được bốn trăm tấn!",
            "start_frame": 1427, "speech_end_frame": 1579, "end_frame": 1600}
-    cues = tl._subtitle_cues(seg, 30, 42, 2, 30, pauses=[1447, 1487, 1517])
-    assert len(cues) == 2 and cues[0]["lines"][-1] == "bay đủ nhanh,", [c["lines"] for c in cues]
-    assert cues[0]["end"] == 1517 and cues[1]["start"] == 1517, [(c["start"], c["end"]) for c in cues]
+    # (từ 27/12/2026 vế dài được ngắt hai dòng cân nhau, nên ranh giới cue rơi sau 'xuống;', ước ~1480)
+    cues = tl._subtitle_cues(seg, 30, 42, 2, 30, pauses=[1447, 1500])
+    assert len(cues) == 2 and cues[0]["lines"][-1].endswith("xuống;"), [c["lines"] for c in cues]
+    assert cues[0]["end"] == 1500 and cues[1]["start"] == 1500, [(c["start"], c["end"]) for c in cues]
     # không có khoảng lặng gần → giữ ước tính (không nhảy xa hơn 0,8 giây)
     far = tl._subtitle_cues(seg, 30, 42, 2, 30, pauses=[1447, 1540])
-    assert far[0]["end"] == 1503
+    assert far[0]["end"] == 1480
+
+
+def test_split_lines_short_opener_and_weak_line_end():
+    """Vế mở ngắn ('Ở người,') không chiếm cả dòng để vế dài bị cắt 'kéo theo nhiều / bệnh nặng';
+    không để 'như', 'thứ' đứng cuối dòng (video hươu cao cổ)."""
+    f = tl.split_lines
+    assert f("Ở người, số đốt cổ mà lệch đi thường kéo theo nhiều bệnh nặng khác.") == \
+        ["Ở người, số đốt cổ mà lệch đi", "thường kéo theo nhiều bệnh nặng khác."]
+    for t in ("Lạ hơn nữa: đốt lưng đầu tiên của hươu lại cử động như một đốt cổ thứ tám.",
+              "Thử cúi đầu rồi sờ gáy: cục xương lồi to nhất chính là đốt cổ thứ bảy của bạn.",
+              "Tập sau: con mèo nhà bạn kêu meo chỉ để nói chuyện với bạn."):
+        for ln in f(t)[:-1]:
+            assert ln.split()[-1] not in ("như", "thứ", "kêu"), f(t)
 
 
 def test_split_lines_keeps_common_two_syllable_words():

@@ -605,7 +605,13 @@ def c_nen_ket(p="nk"):
     phone = (f'<rect x="60" y="820" width="56" height="110" rx="10" fill="{GR3}"/><rect x="66" y="828" width="44" height="94" rx="6" fill="{G1}"/>'
              f'<path d="M86 850 L78 874 L88 874 L82 898 L98 868 L88 868 L94 850Z" fill="{W}"/>')
     books = f'<rect x="200" y="840" width="150" height="26" rx="4" fill="{SAND2}"/><rect x="214" y="814" width="130" height="26" rx="4" fill="{G2}"/>'
-    return svg(defs(p), wall, win, shelves, desk, plant, phone, books)
+    # dây cờ sát mép trên, bút chì + tẩy sát mép dưới: hai mép không còn là mảng một màu (luật kín khung)
+    cols = (ORG, YB, SKY1, G2)
+    flags = f'<path d="M-10 6 Q270 40 550 6" stroke="{BROWN_D}" stroke-width="3" fill="none"/>' + "".join(
+        f'<path d="M{x} {6 + 17 * (1 - ((x + 15 - 270) / 280) ** 2):.1f} l30 0 l-15 30Z" fill="{cols[i % 4]}"/>' for i, x in enumerate(range(0, 540, 45)))
+    edge = (f'<rect x="150" y="930" width="160" height="14" rx="7" fill="{YB}" transform="rotate(-4 230 937)"/><path d="M150 932 l-16 7 l16 6Z" fill="{BROWN_D}"/>'
+            f'<rect x="380" y="922" width="60" height="30" rx="6" fill="{W}"/><rect x="380" y="922" width="22" height="30" rx="6" fill="{SKY1}"/>')
+    return svg(defs(p), wall, win, shelves, desk, plant, phone, books, flags, edge)
 
 
 
@@ -1100,7 +1106,7 @@ def dong_co(p, r, horizon=600, trees=((90, 1.0), (470, 0.8)), extra_top=True):
     """Đồng cỏ châu Phi kín khung: trời nắng, mây và chim sát mép trên, đồi xa, cây keo, cỏ khô, đá và khóm cỏ sát mép dưới."""
     o = f'<rect width="540" height="{horizon + 10}" fill="url(#{p}sky)"/>'
     if extra_top:
-        o += "".join(E(x, y, w, 16, W, ' fill-opacity="0.85"') + E(x + w * 0.4, y - 10, w * 0.5, 16, W, ' fill-opacity="0.85"') for x, y, w in ((70, 40, 70), (300, 70, 90), (500, 30, 60)))
+        o += g("may", "".join(E(x, y, w, 16, W, ' fill-opacity="0.85"') + E(x + w * 0.4, y - 10, w * 0.5, 16, W, ' fill-opacity="0.85"') for x, y, w in ((70, 40, 70), (300, 70, 90), (500, 30, 60), (-40, 90, 60))))
         o += "".join(f'<path d="M{x - 10} {y} q5 -6 10 0 q5 -6 10 0" stroke="{NAVY}" stroke-width="3" fill="none"{RC}/>' for x, y in ((200, 40), (226, 52), (420, 100)))
     o += E(440, 210, 46, 46, YB, ' fill-opacity="0.9"')
     o += f'<path d="M0 {horizon - 40} C120 {horizon - 90} 220 {horizon - 60} 330 {horizon - 80} C420 {horizon - 96} 500 {horizon - 60} 540 {horizon - 70} L540 {horizon + 10} L0 {horizon + 10}Z" fill="{SL2}" fill-opacity="0.8"/>'
@@ -1111,7 +1117,7 @@ def dong_co(p, r, horizon=600, trees=((90, 1.0), (470, 0.8)), extra_top=True):
     for _ in range(26):
         x, y = r.uniform(0, 540), r.uniform(horizon + 30, 950)
         o += f'<path d="M{x:.0f} {y:.0f} l-6 -16 M{x:.0f} {y:.0f} l0 -20 M{x:.0f} {y:.0f} l6 -16" stroke="{BROWN}" stroke-opacity="0.6" stroke-width="3"{RC}/>'
-    o += "".join(E(x, y, w, w * 0.6, GR2) + E(x - 4, y - 4, w * 0.6, w * 0.35, GR1) for x, y, w in ((60, 920, 26), (300, 940, 18), (470, 905, 30)))
+    o += "".join(E(x, y, w, w * 0.6, GR2) + E(x - 4, y - 4, w * 0.6, w * 0.35, W, ' fill-opacity="0.35"') for x, y, w in ((60, 920, 26), (300, 940, 18), (470, 905, 30)))
     o += "".join(f'<path d="M{x} 960 l-10 -40 M{x} 960 l0 -50 M{x} 960 l10 -40" stroke="{G4}" stroke-width="5"{RC}/>' for x in (150, 380, 520))
     return o
 
@@ -1138,7 +1144,8 @@ def nguoi_nghieng(x, yg, h, cui=0, tay_gay=False, glow_id=None):
             + f'<path d="M{nb[0] + u * 0.45:.1f} {nb[1] - u * 1.35:.1f} l{u * 0.14:.1f} {u * 0.22:.1f} l{-u * 0.14:.1f} {u * 0.05:.1f}" fill="{SAND2}"/>'
             + f'<path d="M{nb[0] - u * 0.45:.1f} {nb[1] - u * 1.35:.1f} C{nb[0] - u * 0.5:.1f} {nb[1] - u * 1.95:.1f} {nb[0] + u * 0.5:.1f} {nb[1] - u * 2.05:.1f} {nb[0] + u * 0.52:.1f} {nb[1] - u * 1.5:.1f} C{nb[0] + u * 0.2:.1f} {nb[1] - u * 1.6:.1f} {nb[0] - u * 0.1:.1f} {nb[1] - u * 1.4:.1f} {nb[0] - u * 0.2:.1f} {nb[1] - u * 1.05:.1f}Z" fill="{BROWN_D}"/>'
             + E(nb[0] + u * 0.3, nb[1] - u * 1.3, u * 0.06, u * 0.07, NAVY) + E(nb[0] - u * 0.12, nb[1] - u * 1.2, u * 0.11, u * 0.15, SAND))
-    o += f'<g transform="rotate({cui} {nb[0]:.1f} {nb[1]:.1f})">{head}</g>'
+    hd = f'<g transform="rotate({cui} {nb[0]:.1f} {nb[1]:.1f})">{head}</g>'
+    o += g("dau", hd) if tay_gay else hd          # sờ gáy: đầu gật nhẹ để thấy cục xương nhô
     bump = (nb[0] - u * 0.26, nb[1] - u * 0.05)
     if glow_id:
         o += g(glow_id, E(bump[0], bump[1], u * 0.22, u * 0.22, YB, ' fill-opacity="0.9"') + E(bump[0], bump[1], u * 0.4, u * 0.4, YB, ' fill-opacity="0.35"'))
@@ -1301,10 +1308,10 @@ def c_tam_voi(p="tv"):
 
 def c_uong_nuoc(p="un"):
     r = random.Random(20)
-    o = dong_co(p, r, 600, ((60, 0.7), (500, 0.6)))
-    o += E(436, 836, 100, 26, SEA) + E(436, 829, 76, 15, CYAN, ' fill-opacity="0.8"')
-    gir = huou(p, 180, 860, 1.05, legs="dang", tail_id="duoi")
-    rip = g("song", E(428, 829, 40, 8, W, ' fill-opacity="0"  stroke="#FFFFFF" stroke-width="3"') + E(428, 829, 22, 4, W, ' fill-opacity="0" stroke="#FFFFFF" stroke-width="3"'))
+    o = dong_co(p, r, 470, ((60, 0.7), (500, 0.6)))
+    o += E(446, 706, 100, 26, SEA) + E(446, 699, 76, 15, CYAN, ' fill-opacity="0.8"')
+    gir = huou(p, 190, 730, 1.05, legs="dang", tail_id="duoi")
+    rip = g("song", E(438, 699, 40, 8, W, ' fill-opacity="0"  stroke="#FFFFFF" stroke-width="3"') + E(438, 699, 22, 4, W, ' fill-opacity="0" stroke="#FFFFFF" stroke-width="3"'))
     return svg(defs(p), o, gir, rip)
 
 
@@ -1343,18 +1350,18 @@ _T = lambda l, lo, p: {"layer": l, "recipe": "twinkle", "lo": lo, "hi": 1, "peri
 _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.0, "period_s": p}
 _W = lambda l, key, deg, p: {"layer": l, "recipe": "swing", "center": list(THUMB_PIVOT[key]), "deg": deg, "period_s": p}
 MOTION = {
-    "A-DONG-CO": [_P("dot", 0.35, 0.9), {"layer": "duoi", "recipe": "swing", "center": [46.0, 592.5], "deg": 12, "period_s": 1.4}],
-    "A-NGUOI-HUOU": [_P("dotH", 0.3, 0.9), _P("dotN", 0.3, 0.9), {"layer": "duoi", "recipe": "swing", "center": [130.0, 610.0], "deg": 12, "period_s": 1.5}],
+    "A-DONG-CO": [{"layer": "may", "recipe": "bob", "amp": 0, "ax": 22, "period_s": 3.0}, _P("dot", 0.35, 0.9), {"layer": "duoi", "recipe": "swing", "center": [46.0, 592.5], "deg": 12, "period_s": 1.4}],
+    "A-NGUOI-HUOU": [{"layer": "may", "recipe": "bob", "amp": 0, "ax": 22, "period_s": 3.4}, _P("dotH", 0.3, 0.9), _P("dotN", 0.3, 0.9), {"layer": "duoi", "recipe": "swing", "center": [130.0, 610.0], "deg": 12, "period_s": 1.5}],
     "A-CO-NGUOI": [_P("dot", 0.3, 0.8)],
     "A-THUOC-KE": [_B("thuoc", 0, 12, 1.6), _B("xuong", 5, 0, 1.2)],
     "A-HAI-HANG": [_P("ngan", 0.4, 1.0), _B("dai", 0, 10, 1.2)],
     "A-HANG-THU": [_B("the", 6, 0, 1.4), _P("ngoai", 0.45, 1.0)],
     "A-GEN": [_B("xoan", 8, 0, 1.6), {"layer": "day", "recipe": "dashflow", "speed": 60}],
     "A-KHOA": [_B("khoa", 8, 0, 1.0)],
-    "A-DOT-8": [_P("t1", 0.3, 0.8)],
-    "A-TAM-VOI": [_P("cung", 0.2, 1.0), {"layer": "duoi", "recipe": "swing", "center": [32.0, 617.5], "deg": 12, "period_s": 1.3}, _B("la", 6, 4, 1.8)],
-    "A-UONG-NUOC": [_P("song", 0.0, 0.9), {"layer": "duoi", "recipe": "swing", "center": [12.0, 597.5], "deg": 12, "period_s": 1.4}],
-    "A-SO-GAY": [_P("bump", 0.3, 0.8)],
+    "A-DOT-8": [{"layer": "may", "recipe": "bob", "amp": 0, "ax": 22, "period_s": 3.1}, _P("t1", 0.3, 0.8)],
+    "A-TAM-VOI": [{"layer": "may", "recipe": "bob", "amp": 0, "ax": 22, "period_s": 3.6}, _P("cung", 0.2, 1.0), {"layer": "duoi", "recipe": "swing", "center": [32.0, 617.5], "deg": 12, "period_s": 1.3}, _B("la", 6, 4, 1.8)],
+    "A-UONG-NUOC": [{"layer": "may", "recipe": "bob", "amp": 0, "ax": 22, "period_s": 3.2}, _P("song", 0.0, 0.9), {"layer": "duoi", "recipe": "swing", "center": [22.0, 467.5], "deg": 12, "period_s": 1.4}],
+    "A-SO-GAY": [{"layer": "dau", "recipe": "swing", "center": [254.4, 408.4], "deg": 7, "period_s": 1.6}, _P("bump", 0.3, 0.8)],
     "A-MEO": [_B("bong", 8, 0, 1.2)],
     "A-NEN-KET": [_B("leaves", 3, 5, 2.2)],
 }
