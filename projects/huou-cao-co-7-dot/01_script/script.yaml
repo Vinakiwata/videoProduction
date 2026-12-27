@@ -1,0 +1,191 @@
+meta:
+  title: Cổ hươu cao cổ dài hai mét mà chỉ có 7 đốt, bằng cổ bạn
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được cổ hươu cao cổ dài nhờ mỗi đốt dài ra chứ không thêm đốt (bảy đốt như cổ người, mỗi đốt dài tới khoảng 25 cm); biết gần như mọi loài thú đều có bảy đốt cổ và vì sao con số này hầu như không đổi; biết điều lạ là hươu có đốt lưng đầu tiên cử động như đốt cổ thứ tám; tự sờ được đốt cổ thứ bảy của mình; và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.
+sources:
+- id: SRC1
+  title: Giraffe Conservation Foundation - Why do giraffe have such a long neck?
+  url: https://giraffeconservation.org/facts-about-giraffe/why-do-giraffe-have-such-a-long-neck/
+  accessed: '2026-12-27'
+  note: 'Cổ hươu cao cổ chỉ có bảy đốt sống, bằng cổ người; khác ở kích thước: mỗi đốt có thể dài khoảng 25 cm'
+- id: SRC2
+  title: Snopes - Do giraffes have the same number of neck bones as humans? (trích Cleveland Zoological Society)
+  url: https://www.snopes.com/fact-check/giraffes-neck-bones-humans/
+  accessed: '2026-12-27'
+  note: Người và hươu đều có bảy đốt cổ; đốt cổ người cao khoảng nửa inch (khoảng 1,3 cm), đốt cổ hươu khoảng 10 inch; cổ hươu có thể dài tới 2,4 m
+- id: SRC3
+  title: Galis và cộng sự - Extreme selection in humans against homeotic transformations of cervical vertebrae (Evolution, 2006)
+  url: https://bioone.org/journals/Evolution/volume-60/issue-12/06-064.1/EXTREME-SELECTION-IN-HUMANS-AGAINST-HOMEOTIC-TRANSFORMATIONS-OF-CERVICAL-VERTEBRAE/10.1554/06-064.1.full
+  accessed: '2026-12-27'
+  note: 'Mọi loài thú trừ con lười và lợn biển đều có đúng bảy đốt cổ; ở người, thay đổi làm lệch số đốt cổ khá thường gặp nhưng bị chọn lọc rất mạnh: hầu hết không sống tới tuổi sinh sản'
+- id: SRC4
+  title: Galis - Why do almost all mammals have seven cervical vertebrae? Developmental constraints, Hox genes, and cancer (J Exp Zool, 1999)
+  url: https://pubmed.ncbi.nlm.nih.gov/10327647/
+  accessed: '2026-12-27'
+  note: Số đốt cổ của thú hầu như không đổi; gen quyết định số đốt gắn với nhiều chức năng khác trong phôi, nên lệch số đốt kéo theo nguy cơ bệnh nặng, thai chết lưu
+- id: SRC5
+  title: Springer - Cervical ribs (ten Broek và cộng sự, 2020)
+  url: https://link.springer.com/10.1007/978-3-030-55073-8_4
+  accessed: '2026-12-27'
+  note: Xương sườn ở đốt cổ thứ bảy (làm số đốt cổ thành sáu) hiếm ở người nói chung nhưng thường gặp ở thai và trẻ sơ sinh tử vong; là dấu hiệu phôi phát triển bất thường, đi kèm nhiều dị tật khác
+- id: SRC6
+  title: 'Đại học Tokyo - Giraffe neck is longer than thought: anatomical evidence for giraffe’s eighth neck vertebra (10/02/2016); Gunji & Endo, Royal Society Open Science 2016'
+  url: https://www.u-tokyo.ac.jp/focus/en/articles/a_00458.html
+  accessed: '2026-12-27'
+  note: Đốt sống ngực đầu tiên của hươu cử động như một đốt cổ, làm vùng đầu với tới rộng thêm khoảng 50 cm, giúp vừa ăn lá ngọn cây vừa uống nước dưới đất
+- id: SRC7
+  title: Galis và cộng sự - Evolutionary constraint on cervical vertebrae (PMC9788262, 2022)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9788262
+  accessed: '2026-12-27'
+  note: Cổ hươu khá cứng, cần nhiều sức để nâng, và quá ngắn để chạm đất nếu không dạng rộng hai chân trước
+- id: SRC8
+  title: Radiopaedia - C7 vertebra (vertebra prominens)
+  url: https://radiopaedia.org/articles/c7-vertebra
+  accessed: '2026-12-27'
+  note: Đốt cổ thứ bảy có mỏm gai dài, sờ được dễ dàng ở chân cổ (gọi là đốt lồi)
+scenes:
+- id: S01
+  title: Móc
+  purpose: 'Cổ hươu dài gần hai mét mà số đốt chỉ bằng cổ bạn: vậy dài nhờ đâu?'
+  segments:
+  - id: S01-01
+    kind: voice
+    text: 'Cổ hươu cao cổ dài gần hai mét, mà số đốt xương chỉ bằng cổ bạn: bảy đốt.'
+    visual: 'Khung 0: hươu cao cổ trên đồng cỏ châu Phi, cổ có bảy đốt sáng lên; Khỉ thắc mắc'
+    on_screen_text: 7 đốt, bằng cổ bạn?
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 4.0
+  - id: S01-02
+    kind: voice
+    text: Vậy cổ dài nhờ đâu? Và vì sao gần như loài thú nào cũng đúng bảy đốt?
+    visual: Bên cạnh hươu, một bóng người nhỏ đứng ngang chân hươu, cổ cả hai có vạch đốt
+    on_screen_text: cổ dài nhờ đâu?
+    source_ids:
+    - SRC3
+    est_duration_s: 3.8
+- id: S02
+  title: Cổ bạn và cổ hươu
+  purpose: Cùng bảy đốt; đốt cổ người hơn một phân, đốt cổ hươu dài tới hai mươi lăm phân
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Cổ bạn có bảy đốt xương, mỗi đốt chỉ cao hơn một phân.
+    visual: Cổ người nhìn nghiêng, bảy đốt xương nhỏ xếp chồng sáng lần lượt
+    on_screen_text: 'cổ bạn: 7 đốt nhỏ'
+    source_ids:
+    - SRC2
+    est_duration_s: 2.9
+  - id: S02-02
+    kind: voice
+    text: Cổ hươu cũng bảy đốt, nhưng mỗi đốt dài tới hai mươi lăm phân, gần bằng cây thước kẻ của bạn.
+    visual: Một đốt cổ hươu dài đặt cạnh cây thước kẻ ba mươi phân trên bàn học
+    on_screen_text: 1 đốt dài như thước kẻ
+    source_ids:
+    - SRC1
+    - SRC2
+    est_duration_s: 4.6
+  - id: S02-03
+    kind: voice
+    text: Không thêm đốt nào, chỉ là mỗi đốt dài ra.
+    visual: Bảy đốt người và bảy đốt hươu xếp thành hai hàng song song, cùng số đốt nhưng khác độ dài
+    on_screen_text: không thêm đốt
+    source_ids:
+    - SRC1
+    est_duration_s: 2.2
+- id: S03
+  title: Vì sao luôn là bảy
+  purpose: Từ chuột tới cá voi đều bảy đốt; gen số đốt cổ gắn với nhiều việc khác trong phôi nên con số gần như không đổi
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Từ con chuột tới cá voi, gần như loài thú nào cũng có bảy đốt cổ. Chỉ con lười và lợn biển là ngoại lệ.
+    visual: 'Hàng thú: chuột, người, hươu, cá voi, mỗi con có số 7 trên cổ; con lười và lợn biển đứng riêng có dấu hỏi'
+    on_screen_text: gần như đều 7
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 5.5
+  - id: S03-02
+    kind: voice
+    text: Vì những gen quyết định số đốt cổ cũng lo nhiều việc khác khi cơ thể đang hình thành.
+    visual: Một chuỗi gen nối dây tới cổ, tim, chân tay của một phôi đang lớn
+    on_screen_text: 1 gen, nhiều việc
+    source_ids:
+    - SRC4
+    est_duration_s: 4.2
+  - id: S03-03
+    kind: voice
+    text: Ở người, số đốt cổ mà lệch đi thường kéo theo nhiều bệnh nặng khác. Nên con số bảy gần như không bao giờ đổi.
+    visual: Ổ khoá số 7 đóng chặt trên cột sống cổ
+    on_screen_text: số 7 bị khoá
+    source_ids:
+    - SRC3
+    - SRC5
+    est_duration_s: 5.5
+- id: S04
+  title: Lạ hơn nữa
+  purpose: Hươu có đốt lưng đầu tiên cử động như đốt cổ thứ tám; dù vậy uống nước vẫn phải dạng chân
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: đốt lưng đầu tiên của hươu lại cử động như một đốt cổ thứ tám.'
+    visual: Bộ xương cổ hươu, đốt lưng đầu tiên sáng vàng và gập theo cổ; Khỉ ngạc nhiên
+    on_screen_text: đốt cổ thứ 8?
+    source_ids:
+    - SRC6
+    est_duration_s: 4.0
+  - id: S04-02
+    kind: voice
+    text: Nhờ vậy, đầu hươu với xa thêm khoảng năm mươi phân, vừa ăn lá ngọn cây, vừa cúi xuống uống nước.
+    visual: Hươu vươn tới lá ngọn cây keo rồi cúi xuống vũng nước; vòng cung tầm với rộng thêm
+    on_screen_text: với xa thêm 50 phân
+    source_ids:
+    - SRC6
+    est_duration_s: 4.6
+  - id: S04-03
+    kind: voice
+    text: Dù vậy, cổ vẫn không chạm đất, nên lúc uống nước hươu phải dạng rộng hai chân trước.
+    visual: Hươu dạng hai chân trước thật rộng, cúi đầu uống nước ở vũng
+    on_screen_text: dạng chân uống nước
+    source_ids:
+    - SRC7
+    est_duration_s: 4.0
+- id: S05
+  title: Chốt
+  purpose: 'Việc làm được: tự sờ đốt cổ thứ bảy; tập sau mèo kêu meo'
+  segments:
+  - id: S05-01
+    kind: voice
+    text: 'Thử cúi đầu rồi sờ gáy: cục xương lồi to nhất chính là đốt cổ thứ bảy của bạn.'
+    visual: Người nhìn nghiêng cúi đầu, ngón tay chạm cục xương lồi ở chân cổ đang sáng; Khỉ vui
+    on_screen_text: sờ đốt cổ thứ 7
+    source_ids:
+    - SRC8
+    est_duration_s: 4.2
+  - id: S05-02
+    kind: silent
+    duration_s: 0.6
+    est_duration_s: 0.6
+    visual: Giữ khung
+  - id: S05-03
+    kind: voice
+    text: 'Tập sau: con mèo nhà bạn kêu meo chỉ để nói chuyện với bạn.'
+    visual: Con mèo ngồi nhìn lên, bong bóng lời nói nhỏ
+    on_screen_text: 'Tập sau: mèo kêu meo'
+    sfx:
+    - pop
+    est_duration_s: 3.1
+  - id: S05-04
+    kind: voice
+    text: Theo dõi Khỉ Hỏi Vì Sao để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo Khỉ Hỏi Vì Sao, cảm ơn, nút THEO DÕI'
+    on_screen_text: ''
+    sfx:
+    - pop
+    est_duration_s: 2.7

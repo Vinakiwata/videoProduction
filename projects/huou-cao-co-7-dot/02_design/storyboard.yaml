@@ -1,0 +1,792 @@
+meta:
+  title: Cổ hươu cao cổ dài hai mét mà chỉ có 7 đốt, bằng cổ bạn
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối, nét tròn, kiểu cảnh thật như các tập Động vật kỳ lạ. Không gian: đồng cỏ châu Phi nắng (cây keo tán dẹt, đồi xa, cỏ khô, vũng nước), góc lớp học có bảng xanh, bàn học, phòng
+  ngủ tối. Hươu cao cổ vẽ theo tỉ lệ thật: thân–cổ–đầu là một khối liền, lưng dốc từ vai xuống mông, chân dài mảnh có gối, bộ lông lưới mảng nâu ngăn bởi đường kem mảnh. Một phép so sánh xuyên suốt: cổ
+  bạn và cổ hươu cùng bảy đốt (đốt vàng nổi trên cổ). Chỉ màu brand + scene_palette. Luật kín khung: mọi khung là cảnh tràn bốn mép, có chi tiết sát mép trên và dưới.'
+assets:
+- id: A-DONG-CO
+  kind: scene
+  description: 'Đồng cỏ châu Phi nắng kín khung: mây và chim sát mép trên, đồi xa, cây keo, cỏ khô, đá; hươu cao cổ đứng nghiêng, bảy đốt cổ vàng sáng dọc cổ, đuôi vẫy'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-NGUOI-HUOU
+  kind: scene
+  description: 'Đồng cỏ: người cao khoảng 1,65 m đứng cạnh chân trước của hươu cao cổ 5 m; cổ người có một đốt vàng nhỏ, cổ hươu có bảy đốt vàng'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-CO-NGUOI
+  kind: scene
+  description: 'Góc lớp học: bảng xanh vẽ phấn đầu và cổ người nhìn nghiêng, bảy đốt cổ nhỏ màu vàng xếp chồng'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-THUOC-KE
+  kind: scene
+  description: 'Bàn học kín khung: một đốt sống cổ hươu dài đặt trên bàn, cây thước kẻ vàng ngay dưới, tranh hươu cao cổ trên tường'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-HAI-HANG
+  kind: scene
+  description: 'Góc lớp học: bảng có hàng bảy ô nhỏ cạnh hình người và hàng bảy thanh dài cạnh hình hươu'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-HANG-THU
+  kind: scene
+  description: 'Góc lớp học: bốn thẻ chuột, người, hươu, cá voi, mỗi thẻ có số 7; bên dưới con lười và lợn biển có dấu hỏi'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-GEN
+  kind: scene
+  description: 'Góc lớp học: chuỗi xoắn gen hai màu, dây nét đứt nối tới ba biểu tượng cột sống cổ, tim, bàn tay'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-KHOA
+  kind: scene
+  description: 'Góc lớp học: cột bảy đốt sống cổ trắng trên bảng, ổ khoá vàng số 7 khoá ngang'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-DOT-8
+  kind: scene
+  description: 'Đồng cỏ: hươu cao cổ mờ, bảy đốt cổ trắng hiện dọc cổ, đốt lưng đầu tiên sáng vàng nhấp nháy'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-TAM-VOI
+  kind: scene
+  description: 'Đồng cỏ: hươu ngẩng vươn tới tán cây keo cao, vòng cung nét đứt vàng chỉ tầm với, vũng nước dưới đất'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-UONG-NUOC
+  kind: scene
+  description: 'Đồng cỏ: hươu dạng rộng hai chân trước, cổ chúi xuống uống nước ở vũng, gợn sóng lan ra'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-SO-GAY
+  kind: scene
+  description: 'Phòng ngủ tối: người nhìn nghiêng cúi đầu, tay đưa ra sau sờ gáy, cục xương lồi ở chân cổ sáng vàng'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-MEO
+  kind: scene
+  description: 'Phòng ngủ tối: con mèo cam ngồi ngẩng nhìn lên, bong bóng lời nói ba chấm'
+  colors:
+  - '#0B3D91'
+  - '#E3BC78'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-NEN-KET
+  kind: scene
+  description: 'Góc học tập của Khỉ kín khung: cửa sổ trời xanh, kệ sách hai mép, chậu cây, dải dưới là bàn gỗ có điện thoại; để trống vùng giữa cho logo và chữ'
+  colors:
+  - '#4A98D6'
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#8A5A2B'
+  - '#E3BC78'
+  - '#5AA84C'
+  - '#7CC36A'
+  - '#5E5E66'
+  - '#FFFFFF'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — cổ hươu chỉ bảy đốt?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — đốt cổ thứ tám
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — tự sờ đốt cổ thứ bảy
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-DONG-CO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 7 đốt, bằng cổ bạn?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e9
+    text: 'Động vật kỳ lạ #23'
+    style: label
+    font_px: 48
+    color: '#FFFFFF'
+    box:
+      x: 7
+      y: 21.5
+      w: 76
+      h: 4.2
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  focal: e0
+  purpose: 'Khung 0: hươu cao cổ có bảy đốt cổ sáng lên, bằng cổ bạn'
+  transition_in: cut
+  sfx:
+  - event: enter
+    name: pop
+    target: e0
+  notes: 'Ảnh bìa: mọi thứ hiện sẵn; bảy đốt nhấp nháy, đuôi vẫy.'
+  thumbnail: true
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-NGUOI-HUOU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: cổ dài nhờ đâu?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Người đứng cạnh chân hươu, cả hai cổ cùng có đốt sáng
+  transition_in: cut
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-CO-NGUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'cổ bạn: 7 đốt nhỏ'
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Cổ người có bảy đốt nhỏ
+  transition_in: cut
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-THUOC-KE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 1 đốt dài như thước kẻ
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Một đốt cổ hươu dài gần bằng thước kẻ
+  transition_in: cut
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-HAI-HANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: không thêm đốt
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Cùng bảy đốt, chỉ mỗi đốt dài ra
+  transition_in: cut
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-HANG-THU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: gần như đều 7
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Từ chuột tới cá voi đều bảy đốt; con lười, lợn biển là ngoại lệ
+  transition_in: cut
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-GEN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 1 gen, nhiều việc
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Gen quyết định số đốt cổ cũng lo nhiều việc khác
+  transition_in: cut
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-KHOA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: số 7 bị khoá
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Lệch số đốt kéo theo bệnh nặng nên số bảy gần như không đổi
+  transition_in: cut
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-DOT-8
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: đốt cổ thứ 8?
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.3
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  purpose: Đốt lưng đầu tiên của hươu cử động như đốt cổ thứ tám
+  transition_in: cut
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-TAM-VOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: với xa thêm 50 phân
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Nhờ vậy đầu hươu với xa thêm khoảng năm mươi phân
+  transition_in: cut
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-UONG-NUOC
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: dạng chân uống nước
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: Cổ vẫn không chạm đất nên phải dạng chân uống nước
+  transition_in: cut
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-SO-GAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sờ đốt cổ thứ 7
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  purpose: Tự sờ đốt cổ thứ bảy của mình
+  transition_in: cut
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-SO-GAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: sờ đốt cổ thứ 7
+    style: label
+    font_px: 72
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+  focal: e0
+  purpose: Giữ khung trước tập sau
+  transition_in: cut
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  background: '#0B3D91'
+  camera:
+    move: static
+  elements:
+  - id: e0
+    asset: A-MEO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    text: 'Tập sau: mèo kêu meo'
+    style: label
+    font_px: 60
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  purpose: 'Tập sau: mèo kêu meo để nói chuyện với người'
+  transition_in: cut
+  sfx:
+  - event: enter
+    name: pop
+    target: e2
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter

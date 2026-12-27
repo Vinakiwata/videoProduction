@@ -1,0 +1,41 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920, 246 KB) thu về 108×192: chữ ''7 đốt,
+    bằng cổ bạn?'' đọc được, hươu cả thân với đốt cổ vàng nhận ra, Khỉ thắc mắc; nhãn
+    loạt nhỏ nhưng còn đọc được. Ảnh đúng nội dung (0–4,4 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Cổ hươu cao cổ dài 2 mét mà chỉ có 7 đốt, bằng cổ bạn'' 54
+    ký tự, nghịch lý có từ khoá ''cổ hươu cao cổ'', ''đốt'', trùng câu ảnh bìa và
+    câu mở S01-01; TikTok móc bằng nghịch lý và hứa bí mật độ dài từng đốt (S02-02);
+    Reels nối với việc sờ gáy (S05-01). Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts,
+    #dongvat đã ghi vào hashtag.yaml của kênh.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc, rồi ý chính đúng thứ tự video (7 đốt người cao
+    hơn một phân, hươu mỗi đốt khoảng 25 phân như thước kẻ, gần mọi loài thú 7 đốt
+    trừ lười và lợn biển, gen lo nhiều việc, người lệch số đốt kéo theo bệnh nặng,
+    đốt lưng thứ nhất như đốt cổ thứ tám với xa thêm 50 phân, dạng chân uống nước,
+    sờ đốt C7) và tập sau; một dòng tên nguồn không link (Giraffe Conservation Foundation,
+    Snopes, Galis và cộng sự, Galis, Springer, Đại học Tokyo, Radiopaedia — hai bài
+    Galis và cộng sự gộp một tên, bài Galis 1999 một tác giả nên ghi riêng; link đủ
+    8 nguồn ở nguon_tham_khao.txt, PKG-A06 đạt). Đọc lại không thấy lỗi chính tả hay
+    câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu tên hãng hay sản phẩm trong video
+    và chữ đăng.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''
