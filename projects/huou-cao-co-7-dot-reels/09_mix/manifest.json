@@ -1,0 +1,77 @@
+{
+ "video_sha256": "f3a8f015cdfdab2366dc4cf1674163031a26edf65259504cc99d157152f3d3c4",
+ "timeline_sha256": "c2cf6ed214bf33e861376ae6adc16e91085b310ff3751326800d54cdfb45052f",
+ "inputs": {
+  "04_voice/segments/S01-01.wav": "683c7e218ce8c249b666ce75dbf18dd92f8a45bfca6749063abc9050d5396c3f",
+  "04_voice/segments/S01-02.wav": "5e61feccb97fb4101bef1fc5c73b2fea7064ced66a079da27a537bf361615252",
+  "04_voice/segments/S02-01.wav": "77b5df1f1ddc88be6856d69f486170ed3164f7dc50b6acf0caf67396879e5843",
+  "04_voice/segments/S02-02.wav": "2eef06947671ffcd25f25886df2da84ea60c4f9a9608b2c374f9272e00573ec6",
+  "04_voice/segments/S02-03.wav": "df01115139d0b9c7818734ecfb912328c43cb8fa4b62fae8fd667c9592657519",
+  "04_voice/segments/S03-01.wav": "dbda8cd3c1d229a34bd6fbd73755514296de2358266e45cff5ff2f6fe8a95761",
+  "04_voice/segments/S03-02.wav": "a5f5cd13d272f24f7c191d223f13cb4689baa65a3e234f6205cb7d54bffd62d1",
+  "04_voice/segments/S03-03.wav": "7efeb2e78fc255e8e65c30a674e08ca7d6fc67dc37d8a8af392417d99d16393d",
+  "04_voice/segments/S04-01.wav": "f74e553b1743b04277c1af8daa8f1f03060be290cef6c204df84428fcb0de64e",
+  "04_voice/segments/S04-02.wav": "14fa9adf7b5609a989ccbadc09bf4d59a2bef4515a3d883e9c1375368abd8c2e",
+  "04_voice/segments/S04-03.wav": "9fe8c189d73aae485ed60ee229b5fa8256904afa8c6fe757f8799effb1b689de",
+  "04_voice/segments/S05-01.wav": "7a4d7101584c66fade45ccc2d9d83868e20d8af036ff791d68dbf695c1e05d2d",
+  "04_voice/segments/S05-03.wav": "2ca1366796c579e74d974eb1732082956f57693dcc3ae47cf9b1ae9824abf72f",
+  "04_voice/segments/S05-04.wav": "19da8ae038ae197acf848c9d61b818fb8ee33dcbb10b7c5fbb2c0eb7c56c15ff",
+  "@channels/khi-kham-pha/sfx.yaml": "b5e01e1c83167f7a624283afadee3945dd1e234ad64c335c86709d982aee20c7"
+ },
+ "channel": "khi-kham-pha",
+ "voice_lufs": -16.4,
+ "sfx": [
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S01-01-a",
+   "event": "enter",
+   "frame": 0,
+   "sample": 0,
+   "target_lufs": -28.4,
+   "gain_db": -10.782,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S05-03-a",
+   "event": "enter",
+   "frame": 1627,
+   "sample": 2603200,
+   "target_lufs": -28.4,
+   "gain_db": -10.782,
+   "ducked": true,
+   "truncated": false
+  },
+  {
+   "name": "pop",
+   "recipe": "pop",
+   "shot": "S05-04-a",
+   "event": "enter",
+   "frame": 1731,
+   "sample": 2769600,
+   "target_lufs": -28.4,
+   "gain_db": -10.782,
+   "ducked": true,
+   "truncated": false
+  }
+ ],
+ "loudnorm": {
+  "target_i": -14.0,
+  "target_tp": -1.5,
+  "input_i": -13.45,
+  "input_tp": -1.7,
+  "output_i": -13.96,
+  "output_tp": -2.25,
+  "normalization_type": "linear"
+ },
+ "audio": {
+  "codec": "aac",
+  "bitrate": "192k",
+  "sample_rate": 48000,
+  "channels": 2
+ },
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+}
