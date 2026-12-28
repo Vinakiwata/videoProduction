@@ -1,0 +1,488 @@
+assets:
+- id: A-ROT-CA-PHE
+  file: assets/A-ROT-CA-PHE.svg
+  kind: scene
+  description: 'Khung 0: góc bàn buổi sáng kín khung, kệ sách sát mép trên, cửa sổ nắng; cận cảnh ly thuỷ tinh cà phê đen có phin nhôm, giọt cà phê rơi liên tục trong lòng ly, khói bốc xoắn trên nắp phin'
+  layers:
+  - giot
+  - giot_gon
+  - khoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: giot
+    recipe: fall
+    dx: 0
+    dy: 55.0
+    period_s: 0.45
+  - layer: khoi
+    recipe: rise
+    dx: 0
+    dy: -130.0
+    period_s: 1.6
+  - layer: giot_gon
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.45
+- id: A-CAN-CHUOI
+  file: assets/A-CAN-CHUOI.svg
+  kind: scene
+  description: 'Bàn gỗ: cân đĩa, đĩa trái ly cà phê đen nhỏ, đĩa phải quả chuối vàng; đòn cân nghiêng hẳn về phía chuối, lắc nhẹ'
+  layers:
+  - can
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: can
+    recipe: swing
+    center:
+    - 270
+    - 440
+    deg: 3
+    period_s: 1.6
+- id: A-HAI-NGUOI
+  file: assets/A-HAI-NGUOI.svg
+  kind: scene
+  description: 'Hai bạn ngồi bàn học: bạn trái áo xanh dương mắt mở to, tia vàng quanh đầu, trước mặt ly cà phê; bạn phải áo xanh lá mắt lim dim, há miệng ngáp, đầu nghiêng, trước mặt quả chuối'
+  layers:
+  - mat
+  - dau2
+  - tia
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: tia
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.8
+  - layer: dau2
+    recipe: swing
+    center:
+    - 390
+    - 520
+    deg: 7
+    period_s: 2.0
+  - layer: mat
+    recipe: bob
+    amp: 2
+    ax: 0
+    period_s: 1.2
+- id: A-DAU-HOI
+  file: assets/A-DAU-HOI.svg
+  kind: scene
+  description: Phin cà phê nhỏ giọt ở giữa, khói bốc; dấu hỏi vàng lớn nảy bên phải
+  layers:
+  - giot
+  - giot_gon
+  - khoi
+  - hoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: giot
+    recipe: fall
+    dx: 0
+    dy: 46.2
+    period_s: 0.45
+  - layer: khoi
+    recipe: rise
+    dx: 0
+    dy: -109.2
+    period_s: 1.6
+  - layer: hoi
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-LOI-NHAN
+  file: assets/A-LOI-NHAN.svg
+  kind: scene
+  description: 'Phòng ngủ buổi tối: đầu người nhìn nghiêng, bên trong đầu là cục pin còn đầy xanh lá; một phong bì có chấm đỏ chữ z bay tới'
+  layers:
+  - thu
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: thu
+    recipe: bob
+    amp: 10
+    ax: 18
+    period_s: 1.6
+- id: A-NAO-CHIA
+  file: assets/A-NAO-CHIA.svg
+  kind: scene
+  description: 'Bên trong não (nền xanh đêm): hình bộ não viền trắng, đồng hồ kim phút quay nhanh, chìa khoá vàng nhỏ hiện ngày càng nhiều'
+  layers:
+  - kim
+  - chia1
+  - chia2
+  - chia3
+  - nhan
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kim
+    recipe: rotate
+    center:
+    - 400
+    - 300
+    period_s: 2.4
+  - layer: chia1
+    recipe: pulse_opacity
+    lo: 0.5
+    hi: 1.0
+    period_s: 1.4
+  - layer: chia2
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 1.8
+  - layer: chia3
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 2.2
+  - layer: nhan
+    recipe: pulse_opacity
+    lo: 0.6
+    hi: 1.0
+    period_s: 1.6
+- id: A-O-KHOA
+  file: assets/A-O-KHOA.svg
+  kind: scene
+  description: Cận cảnh mép trên một tế bào lớn có bốn ổ khoá xám; một chìa vàng cắm vào ổ thứ hai và ổ sáng vàng; một chìa vàng khác đang lại gần
+  layers:
+  - vao
+  - sang
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: vao
+    recipe: bob
+    amp: 12
+    ax: -12
+    period_s: 1.2
+  - layer: sang
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 0.9
+- id: A-O-SANG
+  file: assets/A-O-SANG.svg
+  kind: scene
+  description: Cả bốn ổ khoá đều có chìa vàng cắm, sáng rực; chữ z bay lên
+  layers:
+  - sang
+  - zz
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: sang
+    recipe: pulse_opacity
+    lo: 0.25
+    hi: 1.0
+    period_s: 0.8
+  - layer: zz
+    recipe: bob
+    amp: 16
+    ax: 6
+    period_s: 1.6
+- id: A-HAI-CHIA
+  file: assets/A-HAI-CHIA.svg
+  kind: scene
+  description: 'Hai chiếc chìa lớn đặt trên dưới: chìa vàng (adenosine) và chìa nâu (caffeine), răng chìa gần giống nhau'
+  layers:
+  - that
+  - gia
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: that
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.4
+  - layer: gia
+    recipe: bob
+    amp: -8
+    ax: 0
+    period_s: 1.4
+- id: A-CHIA-GIA
+  file: assets/A-CHIA-GIA.svg
+  kind: scene
+  description: Bốn ổ khoá xám đều bị chìa nâu cắm, không sáng; chìa vàng lơ lửng chờ bên trên; một chìa nâu nữa đang lao vào
+  layers:
+  - cho
+  - vao
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cho
+    recipe: bob
+    amp: 12
+    ax: 6
+    period_s: 1.5
+  - layer: vao
+    recipe: bob
+    amp: 16
+    ax: 0
+    period_s: 0.9
+- id: A-TOM-LAI
+  file: assets/A-TOM-LAI.svg
+  kind: scene
+  description: 'Bàn buổi sáng: phin cà phê, cục pin vẫn nửa vạch (không thêm), biển cấm đỏ chặn phong bì báo mệt'
+  layers:
+  - khoi
+  - thu
+  - bien
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: khoi
+    recipe: rise
+    dx: 0
+    dy: -88.4
+    period_s: 1.6
+  - layer: thu
+    recipe: bob
+    amp: 6
+    ax: 12
+    period_s: 1.0
+  - layer: bien
+    recipe: swing
+    center:
+    - 282
+    - 460
+    deg: 4
+    period_s: 1.3
+- id: A-NGU-15
+  file: assets/A-NGU-15.svg
+  kind: scene
+  description: 'Phòng buổi tối: người gục ngủ trên bàn, ly cà phê đã cạn, đồng hồ kim phút quay, chữ z bay lên'
+  layers:
+  - kim
+  - dau
+  - zz
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kim
+    recipe: rotate
+    center:
+    - 270
+    - 300
+    period_s: 1.6
+  - layer: zz
+    recipe: bob
+    amp: 16
+    ax: 6
+    period_s: 1.8
+  - layer: dau
+    recipe: bob
+    amp: 3
+    ax: 0
+    period_s: 2.4
+- id: A-DON-CHIA
+  file: assets/A-DON-CHIA.svg
+  kind: scene
+  description: 'Bên trong não: cây chổi vàng quét đống chìa vàng cũ; ba chìa nâu từ trên rơi xuống các ổ vừa trống'
+  layers:
+  - choi
+  - den
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: choi
+    recipe: swing
+    center:
+    - 216
+    - 319
+    deg: 16
+    period_s: 0.9
+  - layer: den
+    recipe: bob
+    amp: 18
+    ax: 0
+    period_s: 1.1
+- id: A-HANG-CHO
+  file: assets/A-HANG-CHO.svg
+  kind: scene
+  description: Hàng dài chìa vàng xếp chờ phía trên; chìa nâu mờ dần rơi khỏi ổ, chìa vàng cắm vào ổ vừa trống và ổ sáng lên
+  layers:
+  - gia0
+  - gia2
+  - hang
+  - roi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: hang
+    recipe: bob
+    amp: 6
+    ax: 10
+    period_s: 1.2
+  - layer: roi
+    recipe: bob
+    amp: 22
+    ax: 0
+    period_s: 1.0
+  - layer: gia0
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.2
+  - layer: gia2
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.2
+- id: A-NUA-NGAY
+  file: assets/A-NUA-NGAY.svg
+  kind: scene
+  description: 'Phòng lúc chiều tối: đồng hồ lớn kim quay, cửa sổ hoàng hôn cam, ly cà phê trong vơi còn một nửa với vạch vàng nhấp nháy'
+  layers:
+  - kim
+  - muc
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kim
+    recipe: rotate
+    center:
+    - 170
+    - 330
+    period_s: 3.0
+  - layer: muc
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.0
+- id: A-LICH
+  file: assets/A-LICH.svg
+  kind: scene
+  description: Nửa trái ban ngày có mặt trời và ly cà phê, nửa phải ban đêm có trăng và giường; mũi tên nét đứt vàng chạy từ ly tới giường
+  layers:
+  - muiten
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: muiten
+    recipe: dashflow
+    speed: 70
+- id: A-TRA-SUA
+  file: assets/A-TRA-SUA.svg
+  kind: scene
+  description: 'Bàn: ly trà sữa trân châu nâu (hạt nảy nhẹ) và một củ to màu nâu, dấu hỏi vàng'
+  layers:
+  - chau
+  - hoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: chau
+    recipe: bob
+    amp: 5
+    ax: 0
+    period_s: 1.0
+  - layer: hoi
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Màn kết kín khung: tường xanh, cửa sổ mây, kệ sách, dây cờ sát mép trên, bàn gỗ có sách, chậu cây, điện thoại, bút chì và tẩy sát mép dưới'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — cà phê lấy gì làm tỉnh?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — uống cà phê rồi ngủ lại tỉnh hơn
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — ly cuối trước giờ ngủ 6 tiếng
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo-kkp' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

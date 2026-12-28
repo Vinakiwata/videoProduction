@@ -1,0 +1,146 @@
+SCR-F01:
+  verdict: pass
+  evidence: 'Đối chiếu nguồn tra 28/12/2026: S01-01 cà phê đen khoảng 2 calo một ly
+    (SRC1 USDA FDC 171890: khoảng 1 kcal/100 g, ly 240 ml khoảng 2 kcal); S01-02 chuối
+    vừa 105 kcal (SRC2 USDA FDC 173944), lời ''hơn một trăm calo'' đúng; S02-01, S02-02,
+    S02-04 adenosine dồn lên khi thức và làm tăng buồn ngủ (SRC3 Reichert 2022, SRC4
+    Sleep Foundation); S02-03, S03-02 caffeine là chất đối kháng thụ thể adenosine,
+    gắn vào thụ thể mà không kích hoạt (SRC3); S03-01 caffeine giống họ purin của
+    adenosine (SRC5 NBK223808); S04-01 cà phê + ngủ dưới 15 phút giảm lỗi lái còn
+    9% so với 34% khi chỉ uống caffeine (SRC6 Reyner & Horne 1997); S04-02 nêu ''có
+    thể vì'' cho giả thích cơ chế, có căn cứ: đỉnh caffeine 15–120 phút (SRC5), ngủ
+    giúp giảm adenosine (SRC4); S04-03 adenosine vẫn tích tụ (SRC4); S05-01 bán thải
+    trung bình khoảng 5 giờ (SRC5); S05-02 6 giờ trước giờ ngủ vẫn giảm hơn 1 giờ
+    ngủ (SRC7 Drake 2013).'
+  fix: ''
+SCR-F02:
+  verdict: pass
+  evidence: 'Mọi khẳng định có source_ids; 7 nguồn có tiêu đề, URL, ngày tra 28/12/2026:
+    hai bản ghi USDA FoodData Central, bài tổng quan bình duyệt J Sleep Res 2022,
+    Sleep Foundation, sách NCBI của Institute of Medicine, hai bài nghiên cứu bình
+    duyệt (Psychophysiology 1997, J Clin Sleep Med 2013).'
+  fix: ''
+SCR-F03:
+  verdict: pass
+  evidence: 'Đơn giản hoá không sai: ''gần như không có năng lượng: chỉ khoảng hai
+    calo'' đúng với ly cà phê đen (giả định brief chỉ nói cà phê đen); ''chìa khoá
+    – ổ khoá'' là hình ảnh cho chất gắn thụ thể; ''chen vào cắm trước, không xoay
+    được ổ'' đúng nghĩa chất đối kháng; S04-01 nói ''người ta'' theo nghiên cứu 12
+    người, không hứa cho mọi người; S04-02 dùng ''có thể vì''; S05-01 ''khoảng năm
+    tiếng'' là trung bình, nguồn ghi 1,5–9,5 giờ tuỳ người.'
+  fix: ''
+SCR-L01:
+  verdict: pass
+  evidence: Không nội dung cấm; giáo dục sinh học về giấc ngủ.
+  fix: ''
+SCR-L02:
+  verdict: pass
+  evidence: Không nêu tên người trong lời đọc; không bịa phát ngôn.
+  fix: ''
+SCR-L03:
+  verdict: pass
+  evidence: Không quảng cáo; is_advertising false; không nêu hãng cà phê.
+  fix: ''
+SCR-L04:
+  verdict: pass
+  evidence: Không dữ liệu cá nhân.
+  fix: ''
+SCR-L05:
+  verdict: pass
+  evidence: 'Có lời khuyên sức khoẻ chung ở S05-02: viết dạng gợi ý ''nếu hay khó
+    ngủ, thử uống ly cuối trước giờ ngủ ít nhất sáu tiếng'', không hứa kết quả, không
+    nêu liều; kèm câu ''Mất ngủ kéo dài thì nên hỏi bác sĩ.'' Mốc 6 tiếng theo nghiên
+    cứu và khuyến nghị vệ sinh giấc ngủ (SRC7).'
+  fix: ''
+SCR-P01:
+  verdict: pass
+  evidence: Không vi phạm nguyên tắc cộng đồng; không cổ xuý dùng chất kích thích,
+    không thử thách nguy hiểm.
+  fix: ''
+SCR-P02:
+  verdict: pass
+  evidence: Hình tự vẽ; ly cà phê, chuối, chìa khoá vẽ chung, không logo.
+  fix: ''
+SCR-P03:
+  verdict: pass
+  evidence: Tiêu đề 'Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn' khớp S01-01 (2
+    calo) và S01-03 (tỉnh hẳn), được giải thích ở S03; không hứa điều video không
+    có.
+  fix: ''
+SCR-Q01:
+  verdict: pass
+  evidence: 'Khớp mục tiêu brief: nghịch lý 2 calo mà tỉnh (S01), adenosine là lời
+    nhắn mệt (S02), caffeine là chìa giả chặn lời nhắn, không thêm năng lượng (S03),
+    cơn buồn ngủ chỉ bị hoãn (S04-03), ly cuối trước 6 tiếng (S05-02), tập sau + CTA
+    (S05-04, S05-05); giọng thân thiện, không chê người uống cà phê.'
+  fix: ''
+SCR-Q02:
+  verdict: pass
+  evidence: 'Câu vấn đề S01-01 ''Ly cà phê đen này gần như không có năng lượng: chỉ
+    khoảng hai calo'', dính tới chính người xem (ly cà phê họ uống), tiếp ngay S01-02
+    chuối hơn 100 calo và S01-03 ''uống cà phê xong bạn tỉnh hẳn, ăn chuối thì không
+    thấy vậy'' làm nghịch lý căng thêm, chốt bằng S01-04 ''Không có năng lượng, cà
+    phê lấy gì làm bạn tỉnh?'' ở khoảng 8,4 s. Ba câu đầu không nói cơ chế. Vòng hỏi
+    nối tiếp: S02-01 ''buồn ngủ là một lời nhắn'' (mở: nhắn gì?) ở 10,9 s, S02-02
+    đến S02-04 adenosine, đáp án về cà phê (S03-01 ''chìa giả'') bắt đầu ở khoảng
+    22,9 s theo ước tính, sau giây 15; S04-01 ''Lạ hơn nữa'' ở khoảng 34,6 s; S03-04
+    ''Tóm lại'' trả trọn vấn đề ban đầu. Không có câu ''Câu trả lời nằm ở…''.'
+  fix: ''
+SCR-Q03:
+  verdict: pass
+  evidence: 'Một mạch: 2 calo mà tỉnh → chuối 105 calo mà không tỉnh → lấy gì làm
+    tỉnh? → buồn ngủ là lời nhắn → adenosine dồn lên cả ngày → chìa cắm ổ báo mệt
+    → caffeine là chìa giả cắm trước mà không xoay → lời nhắn bị chặn → tóm lại không
+    thêm năng lượng → lạ hơn: cà phê + ngủ ngắn → lời nhắn chỉ bị hoãn → caffeine
+    ở lâu → ly cuối trước 6 tiếng.'
+  fix: ''
+SCR-Q04:
+  verdict: pass
+  evidence: '''adenosine'' và ''caffeine'' được giải thích ngay bằng hình chìa khoá
+    vàng/nâu; không dùng ''thụ thể'', ''chất đối kháng'', ''thời gian bán thải'' (''sau
+    khoảng năm tiếng vẫn còn một nửa'').'
+  fix: ''
+SCR-Q05:
+  verdict: pass
+  evidence: 'S03-04 ''Tóm lại: cà phê không cho thêm năng lượng, nó chỉ chặn lời nhắn
+    mệt'' trả lời câu hỏi đầu; S05-02 cho một việc làm được; tập sau trân châu theo
+    danh sách loạt, không lộ đáp án; CTA theo tên kênh.'
+  fix: ''
+SCR-Q06:
+  verdict: pass
+  evidence: Khoảng lặng 0,6 s trước tập sau; các đoạn dài S04-01 (5,1 s), S04-03 (4,2
+    s), S05-02 có hình chuyển động riêng (đồng hồ đếm, hàng chìa chờ, mũi tên 6 tiếng).
+  fix: ''
+SCR-V01:
+  verdict: pass
+  evidence: 'Đọc 19 đoạn lời: chính tả, dấu đúng; số viết chữ (''hai calo'', ''một
+    trăm calo'', ''mười lăm phút'', ''năm tiếng'', ''sáu tiếng''); không ký hiệu trong
+    lời.'
+  fix: ''
+SCR-V02:
+  verdict: pass
+  evidence: Câu ngắn, kiểu nói ('Ăn chuối thì không thấy vậy.', 'Nó là một lời nhắn.',
+    'Lạ hơn nữa:', 'Tóm lại:'); mỗi câu một ý; S04-01 dài nhất 24 âm tiết.
+  fix: ''
+SCR-V03:
+  verdict: pass
+  evidence: 'Từ nước ngoài có cách đọc trong meta.pronunciation: adenosine → ''a đê
+    nô xin'', caffeine → ''ca phê in'' (viết rời, SCR-A09 đạt); ''calo'' là từ đã
+    Việt hoá; số viết thành chữ.'
+  fix: ''
+SCR-V04:
+  verdict: na
+  evidence: Không dùng thẻ cảm xúc; được phép na.
+  fix: ''
+SCR-D01:
+  verdict: pass
+  evidence: 'Mô tả hình đủ để vẽ: cận cảnh ly cà phê đang rót, khói xoắn từ khung
+    0; chuối và cán cân; hai người ở bàn học (tỉnh/ngáp); dấu hỏi và Khỉ; pin đầy
+    và phong bì ''mệt rồi''; đồng hồ trong não với chìa vàng tăng dần; tế bào não
+    với ổ khoá; chìa nâu cắm không xoay; hàng chìa chờ; đồng hồ 15 phút; lịch 4 giờ
+    chiều – 10 giờ tối; trà sữa và củ có dấu hỏi.'
+  fix: ''
+SCR-D02:
+  verdict: pass
+  evidence: Mọi hình 2D vector phẳng, không logo, không người thật.
+  fix: ''

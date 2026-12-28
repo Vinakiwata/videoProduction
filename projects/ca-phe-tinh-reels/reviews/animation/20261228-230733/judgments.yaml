@@ -1,0 +1,53 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 24 asset = assets.yaml 24 mục: 18 cảnh SVG (canh.py, 17 cảnh
+    mới cho tập này + màn kết), nút THEO DÕI, 4 PNG linh vật chép từ kho kênh. Ghép
+    đủ 20 khung bằng hình thật theo toạ độ storyboard (ca_phe_khung.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ ghép 20 khung ở 540 px: ly thuỷ tinh cà phê đen có phin nhôm,
+    giọt rơi trong lòng ly và khói trên nắp; cân đĩa nghiêng về chuối; hai bạn tỉnh/ngáp;
+    đầu nghiêng có pin đầy; não với đồng hồ và chìa vàng; hàng 4 ổ khoá trên màng
+    tế bào (nâng lên khỏi mép dưới vùng an toàn sau lần ghép đầu); chìa cắm vẽ trước
+    ổ nên răng khuất trong ổ, trông như đang cắm; chìa vàng/nâu gần giống; chổi quét;
+    hàng chìa chờ; đồng hồ và ly vơi một nửa; ngày–đêm với mũi tên tới giường; trà
+    sữa và củ. Mọi cảnh kín khung (kệ sách hoặc sợi thần kinh sát mép trên, bàn gỗ
+    có sổ, bút, tẩy hoặc tế bào sát mép dưới).'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động có chu kỳ khác nhau và mang nghĩa: giọt cà phê rơi 0,45 s,
+    khói bốc 1,6 s, vòng gợn mặt nước 0,45 s; đòn cân lắc ±3° 1,6 s; tia tỉnh nhấp
+    nháy 0,8 s, đầu bạn ngáp lắc ±7° 2,0 s; dấu hỏi nảy 1,2 s; phong bì bay 1,6 s;
+    kim đồng hồ quay 2,4 s, ba nhóm chìa hiện dần 1,4/1,8/2,2 s; chìa lao vào ổ 1,2
+    s, ổ sáng 0,9 s; chữ z nhún 1,6 s (lần dựng trang đầu thấy z trôi lên bị vùng
+    cắt cắt ngang thành vạch, đã đổi sang nhún); hai chìa nhún so le 1,4 s; chìa nâu
+    lao vào 0,9 s, chìa vàng lơ lửng 1,5 s; biển cấm rung 1,3 s; kim quay 1,6 s và
+    z nhún 1,8 s khi ngủ; chổi quét ±16° 0,9 s, chìa nâu rơi 1,1 s; chìa nâu rơi ra
+    1,0 s, hàng chờ nhún 1,2 s; kim quay 3,0 s, vạch nửa ly nhấp nháy; mũi tên nét
+    đứt chạy; hạt trân châu nảy.'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn với lời: giọt cà phê (''ly cà phê
+    đen này''); đòn cân (''hơn một trăm calo''); đầu ngáp (''ăn chuối thì không thấy
+    vậy''); phong bì bay (''một lời nhắn''); chìa hiện dần theo kim đồng hồ (''cả
+    ngày bạn thức''); chìa cắm làm ổ sáng (''cắm vào ổ khoá''); chìa nâu lao vào ổ
+    tối (''chen vào cắm trước, nhưng không xoay được''); biển cấm (''chặn lời nhắn
+    mệt''); kim 15 phút (''chợp mắt''); chổi quét (''dọn bớt chìa cũ''); chìa nâu
+    rơi ra (''chờ caffeine hết''); kim và vạch nửa ly (''năm tiếng còn một nửa'');
+    mũi tên ly → giường (''trước giờ ngủ sáu tiếng'').'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: 'Cảnh dùng brand + scene_palette (≤ 16 màu, ANI-A03 đạt); nút dùng màu
+    nhận diện; dùng chung hàm: phin_ly(), chia(), o_khoa(), khoa_hang(), te_bao(),
+    nguoi(), quan(), dong_ho(), ban_go(), vien_tren()/vien_duoi().'
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox 540×960 cho cảnh toàn khung; nút 520×185;
+    linh vật PNG 512 px hiện ở ≤ 216 px; dấu '?' và chữ 'z' trong cảnh dùng font Be
+    Vietnam Pro.
+  fix: ''

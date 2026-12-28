@@ -1,0 +1,986 @@
+meta:
+  title: Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối (chuyển màu giữa các màu đã duyệt), nét tròn, kiểu cảnh thật như các tập Đời thường kỳ lạ. Không gian: góc bàn học/quán buổi sáng (tường xanh nhạt, kệ sách, bàn gỗ), phòng ngủ buổi tối, và bên trong não (nền xanh đêm, tế bào lớn có ổ khoá trên màng). Ly thuỷ tinh cà phê đen có phin nhôm kiểu Việt Nam, vẽ chung không logo. Một phép so sánh xuyên suốt: adenosine là chìa khoá vàng cắm vào ổ báo mệt, caffeine là chìa nâu gần giống, cắm vừa mà không xoay. Chỉ màu brand + scene_palette cho cảnh. Luật kín khung (22/12/2026): mọi khung là cảnh tràn bốn mép. Luật mở bằng vấn đề (28/12/2026): khung 0 chuyển động ngay, chữ móc ≥ 96 px.'
+assets:
+- id: A-ROT-CA-PHE
+  kind: scene
+  description: 'Khung 0: góc bàn buổi sáng kín khung, kệ sách sát mép trên, cửa sổ nắng; cận cảnh ly thuỷ tinh cà phê đen có phin nhôm, giọt cà phê rơi liên tục trong lòng ly, khói bốc xoắn trên nắp phin'
+  colors:
+  - '#4A98D6'
+  - '#8C8C94'
+  - '#6B4A2E'
+  - '#FFFFFF'
+- id: A-CAN-CHUOI
+  kind: scene
+  description: 'Bàn gỗ: cân đĩa, đĩa trái ly cà phê đen nhỏ, đĩa phải quả chuối vàng; đòn cân nghiêng hẳn về phía chuối, lắc nhẹ'
+  colors:
+  - '#4A98D6'
+  - '#5E5E66'
+  - '#FFC907'
+  - '#6B4A2E'
+- id: A-HAI-NGUOI
+  kind: scene
+  description: 'Hai bạn ngồi bàn học: bạn trái áo xanh dương mắt mở to, tia vàng quanh đầu, trước mặt ly cà phê; bạn phải áo xanh lá mắt lim dim, há miệng ngáp, đầu nghiêng, trước mặt quả chuối'
+  colors:
+  - '#4A98D6'
+  - '#1F7FC4'
+  - '#5AA84C'
+  - '#F2D49B'
+- id: A-DAU-HOI
+  kind: scene
+  description: Phin cà phê nhỏ giọt ở giữa, khói bốc; dấu hỏi vàng lớn nảy bên phải
+  colors:
+  - '#4A98D6'
+  - '#8C8C94'
+  - '#6B4A2E'
+  - '#FFC907'
+- id: A-LOI-NHAN
+  kind: scene
+  description: 'Phòng ngủ buổi tối: đầu người nhìn nghiêng, bên trong đầu là cục pin còn đầy xanh lá; một phong bì có chấm đỏ chữ z bay tới'
+  colors:
+  - '#0A2A66'
+  - '#F2D49B'
+  - '#5AA84C'
+  - '#FFFFFF'
+- id: A-NAO-CHIA
+  kind: scene
+  description: 'Bên trong não (nền xanh đêm): hình bộ não viền trắng, đồng hồ kim phút quay nhanh, chìa khoá vàng nhỏ hiện ngày càng nhiều'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-O-KHOA
+  kind: scene
+  description: Cận cảnh mép trên một tế bào lớn có bốn ổ khoá xám; một chìa vàng cắm vào ổ thứ hai và ổ sáng vàng; một chìa vàng khác đang lại gần
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#FFC907'
+- id: A-O-SANG
+  kind: scene
+  description: Cả bốn ổ khoá đều có chìa vàng cắm, sáng rực; chữ z bay lên
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#FFC907'
+  - '#FFFFFF'
+- id: A-HAI-CHIA
+  kind: scene
+  description: 'Hai chiếc chìa lớn đặt trên dưới: chìa vàng (adenosine) và chìa nâu (caffeine), răng chìa gần giống nhau'
+  colors:
+  - '#0A2A66'
+  - '#FFC907'
+  - '#8A5A2B'
+  - '#6B4A2E'
+- id: A-CHIA-GIA
+  kind: scene
+  description: Bốn ổ khoá xám đều bị chìa nâu cắm, không sáng; chìa vàng lơ lửng chờ bên trên; một chìa nâu nữa đang lao vào
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#8A5A2B'
+  - '#FFC907'
+- id: A-TOM-LAI
+  kind: scene
+  description: 'Bàn buổi sáng: phin cà phê, cục pin vẫn nửa vạch (không thêm), biển cấm đỏ chặn phong bì báo mệt'
+  colors:
+  - '#4A98D6'
+  - '#E0362B'
+  - '#5AA84C'
+  - '#6B4A2E'
+- id: A-NGU-15
+  kind: scene
+  description: 'Phòng buổi tối: người gục ngủ trên bàn, ly cà phê đã cạn, đồng hồ kim phút quay, chữ z bay lên'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#FFFFFF'
+  - '#8A5A2B'
+- id: A-DON-CHIA
+  kind: scene
+  description: 'Bên trong não: cây chổi vàng quét đống chìa vàng cũ; ba chìa nâu từ trên rơi xuống các ổ vừa trống'
+  colors:
+  - '#0A2A66'
+  - '#FFC907'
+  - '#8A5A2B'
+  - '#1F7FC4'
+- id: A-HANG-CHO
+  kind: scene
+  description: Hàng dài chìa vàng xếp chờ phía trên; chìa nâu mờ dần rơi khỏi ổ, chìa vàng cắm vào ổ vừa trống và ổ sáng lên
+  colors:
+  - '#0A2A66'
+  - '#FFC907'
+  - '#8A5A2B'
+  - '#1F7FC4'
+- id: A-NUA-NGAY
+  kind: scene
+  description: 'Phòng lúc chiều tối: đồng hồ lớn kim quay, cửa sổ hoàng hôn cam, ly cà phê trong vơi còn một nửa với vạch vàng nhấp nháy'
+  colors:
+  - '#8AA6CF'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#6B4A2E'
+- id: A-LICH
+  kind: scene
+  description: Nửa trái ban ngày có mặt trời và ly cà phê, nửa phải ban đêm có trăng và giường; mũi tên nét đứt vàng chạy từ ly tới giường
+  colors:
+  - '#4A98D6'
+  - '#0A2A66'
+  - '#FFC907'
+  - '#1F7FC4'
+- id: A-TRA-SUA
+  kind: scene
+  description: 'Bàn: ly trà sữa trân châu nâu (hạt nảy nhẹ) và một củ to màu nâu, dấu hỏi vàng'
+  colors:
+  - '#4A98D6'
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#FFC907'
+- id: A-NEN-KET
+  kind: scene
+  description: 'Màn kết kín khung: tường xanh, cửa sổ mây, kệ sách, dây cờ sát mép trên, bàn gỗ có sách, chậu cây, điện thoại, bút chì và tẩy sát mép dưới'
+  colors:
+  - '#4A98D6'
+  - '#8A5A2B'
+  - '#5AA84C'
+  - '#FFC907'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — cà phê lấy gì làm tỉnh?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — uống cà phê rồi ngủ lại tỉnh hơn
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — ly cuối trước giờ ngủ 6 tiếng
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Khám Phá — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo-kkp
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0: ly cà phê đen đang nhỏ giọt gần như không có năng lượng'
+  background: '#0B3D91'
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ROT-CA-PHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 2 calo
+    color: '#FFC907'
+    font_px: 120
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 9.5
+  focal: e0
+  notes: 'Ảnh bìa và khung 0: mọi thứ hiện sẵn; giọt cà phê rơi, khói bốc và camera tiến chậm ngay từ khung 0 (DSN-C11). Không nhãn loạt.'
+  sfx:
+  - event: enter
+    name: pop
+    target: e0
+  thumbnail: true
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: 'So sánh: một quả chuối nặng năng lượng hơn hẳn'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CAN-CHUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 105 calo
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Nghịch lý: người uống cà phê tỉnh, người ăn chuối vẫn ngáp'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-NGUOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: tỉnh hẳn?
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: Chốt câu hỏi của video
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-DAU-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: lấy gì làm bạn tỉnh?
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e9
+    style: label
+    text: 'Đời thường kỳ lạ #6'
+    color: '#FFC907'
+    font_px: 48
+    box:
+      x: 7
+      y: 21
+      w: 76
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 62
+      y: 62
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  notes: Nhãn loạt lần đầu ở khoảng giây 8 (sau giây 5, DSN-C11).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: Buồn ngủ không phải cạn năng lượng mà là một lời nhắn
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-LOI-NHAN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: một lời nhắn
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Thức càng lâu, adenosine càng nhiều
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-NAO-CHIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: adenosine
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Adenosine như chìa khoá cắm vào ổ trên tế bào não
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-O-KHOA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: chìa và ổ khoá
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S02-04-a
+  segment: S02-04
+  span:
+  - 0
+  - 1
+  purpose: Chìa cắm càng nhiều, não càng nhận tin mệt
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-O-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: mệt rồi!
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Caffeine có hình gần giống chìa adenosine
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HAI-CHIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: chìa giả
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Chìa giả cắm trước nhưng không xoay được ổ
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHIA-GIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  focal: e0
+  notes: 'Không nhãn: để người xem nhìn ổ khoá tối và chìa nâu lao vào.'
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: Ổ bị chiếm, lời nhắn mệt không tới được não
+  background: '#0B3D91'
+  camera:
+    move: zoom_out
+    amount: 0.1
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHIA-GIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: lời nhắn bị chặn
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  notes: Cùng cảnh với S03-02 (cùng nhân quả), đổi bằng camera lùi ra và nhãn mới để thấy cả hàng chìa vàng đứng chờ.
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: 'Tóm lại: không thêm năng lượng, chỉ chặn lời nhắn mệt'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TOM-LAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: chặn lời nhắn mệt
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lạ hơn: cà phê rồi ngủ ngắn còn tỉnh hơn'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGU-15
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: cà phê + ngủ 15 phút
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 8
+      y: 50
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: Có thể vì giấc ngủ ngắn dọn bớt adenosine trước khi caffeine ngấm
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: zoom_through
+  elements:
+  - id: e0
+    asset: A-DON-CHIA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: dọn bớt chìa cũ
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Adenosine vẫn dồn lên, caffeine hết là buồn ngủ quay lại
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HANG-CHO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: chỉ bị hoãn
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: 'Caffeine ở lâu: 5 tiếng còn một nửa'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-NUA-NGAY
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 5 tiếng còn một nửa
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Việc làm được: ly cuối trước giờ ngủ 6 tiếng'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LICH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: ly cuối trước 6 tiếng
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 36
+      y: 60
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Giữ khung trước tập sau
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-LICH
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: ly cuối trước 6 tiếng
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 36
+      y: 60
+      w: 20
+      h: 12
+  focal: e0
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: trân châu làm từ một loại củ'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TRA-SUA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 'Tập sau: trân châu từ củ gì?'
+    color: '#FFC907'
+    font_px: 60
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  sfx:
+  - event: enter
+    name: pop
+    target: e2
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter

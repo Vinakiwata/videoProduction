@@ -47,7 +47,7 @@ class TimelineError(RuntimeError):
 
 PUNCT_END = (",", ".", "!", "?", ";", ":", "…")
 # Từ không nên đứng cuối dòng: còn chờ phần sau mới đủ nghĩa
-WEAK_END = {"như", "thứ", "của", "chỉ", "mà", "nhiều", "những", "các", "là", "và", "với", "để", "cho", "rất", "đều"}
+WEAK_END = {"như", "thứ", "gần", "hình", "một", "của", "chỉ", "mà", "nhiều", "những", "các", "là", "và", "với", "để", "cho", "rất", "đều"}
 
 
 def split_lines(text: str, max_chars: int = 42) -> list[str]:

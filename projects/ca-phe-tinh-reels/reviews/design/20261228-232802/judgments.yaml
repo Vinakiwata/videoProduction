@@ -1,0 +1,84 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (20 khung) và tờ ghép bằng hình thật (18 cảnh SVG
+    đã vẽ, ở 540 px): mỗi khung một focal là cảnh toàn khung. S01-01 ly phin cà phê
+    chiếm khoảng 45% chiều cao khung ở giữa; S01-02 cân nghiêng về chuối; S01-03 hai
+    bạn trái tỉnh/phải ngáp; S02-03 ổ khoá sáng có chìa; S03-01 hai chìa lớn trên
+    dưới; S04-01 người gục ngủ và đồng hồ; S05-02 mũi tên vàng từ ly tới giường. Không
+    khung nào có hơn 2 thứ tranh chú ý.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời và đúng khoa học: S01-01 ly cà phê đen không sữa (''cà
+    phê đen… hai calo''); S01-02 cân nghiêng về chuối 105 calo; S01-03 người uống
+    cà phê mở mắt, người ăn chuối ngáp; S02-01 pin trong đầu vẫn đầy khi phong bì
+    báo mệt bay tới (''không phải cạn năng lượng, là một lời nhắn''); S02-02 chìa
+    vàng nhiều dần theo đồng hồ (''cả ngày bạn thức''); S02-03, S02-04 chìa cắm làm
+    ổ sáng (chất gắn thụ thể); S03-02, S03-03 chìa nâu cắm vừa nhưng ổ không sáng,
+    chìa vàng đứng chờ (chất đối kháng); S04-02 chổi dọn bớt chìa vàng khi ngủ, chìa
+    nâu rơi vào ổ trống; S04-03 chìa nâu rơi ra, chìa vàng cắm lại, ổ sáng (''chờ
+    caffeine hết''); S05-01 ly vơi còn nửa theo đồng hồ; S05-02 ly buổi chiều → giường
+    buổi tối, 6 tiếng.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '3 SFX có lý do: pop khung 0 cùng ly cà phê và chữ ''2 calo'', pop khi
+    nhãn tập sau hiện, pop khi nút THEO DÕI hiện; mật độ ≤ 2 mỗi 10 s; không đè từ
+    khoá (pop khung 0 trước khi lời bắt đầu).'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style kênh và luật kín khung: mọi khung tràn bốn mép (góc bàn có
+    kệ sách sát mép trên, bàn gỗ với sổ, bút, tẩy sát mép dưới; bên trong não có sợi
+    thần kinh sát mép trên và tế bào, hạt sát mép dưới; phòng tối có kệ, đèn, giường);
+    chữ trên tấm nền xanh đậm; Khỉ 3 lần; màn kết có logo + nút.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ là nhãn ngắn ≤ 5 từ, không chép câu lời: ''2 calo'', ''105 calo'',
+    ''tỉnh hẳn?'', ''lấy gì làm bạn tỉnh?'', ''một lời nhắn'', ''adenosine'', ''chìa
+    và ổ khoá'', ''mệt rồi!'', ''chìa giả'', ''lời nhắn bị chặn'', ''chặn lời nhắn
+    mệt'', ''cà phê + ngủ 15 phút'', ''dọn bớt chìa cũ'', ''chỉ bị hoãn'', ''5 tiếng
+    còn một nửa'', ''ly cuối trước 6 tiếng'', ''Tập sau: trân châu từ củ gì?''; DSN-A07
+    đạt.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG (canh.py): phin ly dùng chung một hàm ở
+    7 cảnh (có lớp giọt rơi và khói bốc), chìa khoá vàng/nâu và ổ khoá dùng chung,
+    người ngồi bàn ba dáng (tỉnh, ngáp, gục ngủ), đầu nghiêng có pin, đồng hồ, cân,
+    chuối, chổi, giường, trà sữa và củ.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo, không thương hiệu; phin nhôm và ly thuỷ tinh vẽ chung kiểu
+    Việt Nam; người vẽ đơn giản không nhận dạng; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Mỗi khung có chuyển động riêng: giọt cà phê rơi và khói bốc (S01-01,
+    S01-04), đòn cân lắc (S01-02), tia tỉnh nhấp nháy và đầu bạn ngáp lắc (S01-03),
+    phong bì bay (S02-01), kim đồng hồ quay và chìa hiện dần (S02-02), chìa lao vào
+    ổ (S02-03), z bay lên (S02-04), hai chìa nhún so le (S03-01), chìa nâu lao vào
+    và chìa vàng lơ lửng (S03-02/03), biển cấm rung (S03-04), kim đồng hồ quay và
+    z bay (S04-01, khung dài nhất 5,1 s), chổi quét (S04-02), chìa nâu rơi (S04-03),
+    kim quay (S05-01), mũi tên chạy (S05-02, khoảng 5,5 s + 0,6 s giữ).'
+  fix: ''
+DSN-C11:
+  verdict: pass
+  evidence: 'Khung 0 (S01-01-a, ảnh bìa) là cận cảnh vấn đề: ly cà phê đen có phin
+    chiếm khoảng 45% chiều cao khung và 40% chiều rộng, giọt cà phê rơi liên tục,
+    khói bốc và camera tiến 8% ngay từ khung 0 (không chỉ chấm nhấp nháy). Chữ móc
+    ''2 calo'' 2 từ cỡ 120 px, ở y 12–21,5% (1/3 trên vùng an toàn), không lộ đáp
+    án. Nhãn loạt ''Đời thường kỳ lạ #6'' chỉ hiện ở S01-04 (khoảng 8,4 s). 10 giây
+    đầu đổi hình 4 lần: 0 s ly phin, 3,3 s cân chuối, 5,1 s hai người, 8,4 s dấu hỏi;
+    chưa có sơ đồ trừu tượng nào trước 10,9 s.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: cùng một ly phin cà phê ở S01-01, S01-04, S03-04 (cùng hàm,
+    cùng tỉ lệ); chìa vàng = adenosine, chìa nâu = caffeine giữ nguyên màu và hình
+    ở mọi cảnh não S02-02 → S04-03; hàng 4 ổ khoá cùng vị trí; S03-02 → S03-03 cùng
+    cảnh nhưng đổi bằng camera lùi và nhãn mới vì cùng một nhân quả; khoảng thời gian
+    đi trái → phải ở S05-02 (ngày → đêm).'
+  fix: ''
