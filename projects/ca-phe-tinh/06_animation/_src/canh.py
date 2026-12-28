@@ -785,13 +785,32 @@ SKIN, SKIN_D, HAIR = SAND, SAND2, BROWN_D
 COFFEE = BROWN_D
 
 
+def mep_tren(cols=(ORG, YB, SKY1, G2)):
+    """Dây cờ sát mép trên (y 0–36): mép trên không còn là mảng một màu (luật kín khung)."""
+    return f'<path d="M-10 4 Q270 34 550 4" stroke="{BROWN_D}" stroke-width="3" fill="none"/>' + "".join(
+        f'<path d="M{x} {4 + 15 * (1 - ((x + 15 - 270) / 280) ** 2):.1f} l30 0 l-15 28Z" fill="{cols[i % 4]}"/>' for i, x in enumerate(range(0, 540, 45)))
+
+
+def mep_duoi():
+    """Thước kẻ nằm sát mép dưới (y 934–960), có vạch chia: mép dưới có chi tiết."""
+    return (f'<rect x="-10" y="934" width="560" height="30" fill="{SAND2}"/><rect x="-10" y="934" width="560" height="5" fill="{W}" fill-opacity="0.5"/>'
+            + "".join(f'<path d="M{x} 934 L{x} {946 if x % 50 else 954}" stroke="{BROWN_D}" stroke-width="2"/>' for x in range(0, 541, 10)))
+
+
+def mep_dem(bot=True):
+    """Phòng tối: rèm và thanh treo sát mép trên, chăn kẻ ô tới mép dưới."""
+    top = f'<rect x="-10" y="0" width="560" height="14" fill="{BROWN}"/>' + "".join(E(x, 22, 16, 14, BROWN_D) for x in range(10, 541, 44))
+    ch = "".join(f'<path d="M{x} 920 l30 30 M{x + 30} 920 l-30 30" stroke="{SKY1}" stroke-width="5" stroke-opacity="0.6"/>' for x in range(0, 560, 70))
+    return top + (ch if bot else "")
+
+
 def quan(p, r, desk=640, window=True):
     """Góc quán / bàn học buổi sáng kín khung: tường xanh nhạt, kệ sát mép trên, cửa sổ nắng, bàn gỗ, đồ vật sát mép dưới."""
     o = f'<rect width="540" height="960" fill="url(#{p}sky)"/>' + vien_tren(r)
     if window:
         o += (f'<rect x="300" y="230" width="200" height="230" rx="10" fill="{SKY1}" stroke="{W}" stroke-width="12"/>'
               f'<path d="M400 230 L400 460 M300 345 L500 345" stroke="{W}" stroke-width="8"/><circle cx="455" cy="285" r="26" fill="{YB}"/>')
-    o += ban_go(p, desk) + vien_duoi(880)
+    o += ban_go(p, desk) + vien_duoi(880) + mep_tren() + mep_duoi()
     return o
 
 
@@ -950,6 +969,7 @@ def c_hai_nguoi(p="hn"):
     # tia tỉnh táo quanh người uống cà phê
     o += g("tia", "".join(f'<path d="M{140 + 100 * _m.cos(a):.0f} {440 + 100 * _m.sin(a):.0f} l{26 * _m.cos(a):.0f} {26 * _m.sin(a):.0f}" stroke="{YB}" stroke-width="8"{RC}/>'
                           for a in (_m.radians(d) for d in (-150, -120, -90, -60, -30))))
+    o += mep_duoi()
     return svg(defs(p), o)
 
 
@@ -991,6 +1011,7 @@ def c_loi_nhan(p="ln"):
     o += dau_nghieng(230, 470, 1.25)
     o += pin(150, 360, 120, 210, 0.92)
     o += g("thu", phong_bi(420, 300, 0.95) + f'<path d="M340 330 q-40 30 -70 40" stroke="{W}" stroke-width="5" stroke-dasharray="10 10" fill="none"{RC}/>')
+    o += mep_dem()
     return svg(defs(p), o)
 
 
@@ -1033,7 +1054,7 @@ def c_o_sang(p="os"):
     o += g("sang", "".join(f'<circle cx="{x}" cy="{mem_y(x) + 10:.0f}" r="88" fill="url(#{p}glow)"/>' for x in LOCK_X))
     o += khoa_hang(p, lit=(0, 1, 2, 3), keys=(0, 1, 2, 3))
     zz = "".join(txt(x, y, "z", sz, W) for x, y, sz in ((120, 330, 64), (180, 280, 80), (250, 220, 96)))
-    o += f'<defs><clipPath id="{p}zc"><rect x="60" y="120" width="300" height="260"/></clipPath></defs><g clip-path="url(#{p}zc)">' + g("zz", zz) + "</g>"
+    o += g("zz", zz)
     return svg(defs(p), o)
 
 
@@ -1070,7 +1091,8 @@ def c_ngu_15(p="n15"):
     o += nguoi(250, 600, "ngu", 1.15, head_id="dau")
     o += phin_ly(450, 560, 0.42, p, phin=False, level=0.08)
     zz = "".join(txt(x, y, "z", sz, W) for x, y, sz in ((330, 560, 56), (370, 500, 72), (420, 430, 88)))
-    o += f'<defs><clipPath id="{p}zc"><rect x="300" y="380" width="200" height="220"/></clipPath></defs><g clip-path="url(#{p}zc)">' + g("zz", zz) + "</g>"
+    o += g("zz", zz)
+    o += mep_dem(False) + mep_duoi()
     return svg(defs(p), o)
 
 
@@ -1107,6 +1129,7 @@ def c_nua_ngay(p="nn"):
     o += ban_go(p, 700) + vien_duoi(880)
     o += phin_ly(270, 470, 0.85, p, phin=False, level=0.5)
     o += g("muc", E(270, 470 + 300 * 0.85 * 0.5 + 6, 72, 8, YB, ' fill-opacity="0.9"'))
+    o += mep_tren() + mep_duoi()
     return svg(defs(p), o)
 
 
@@ -1127,6 +1150,7 @@ def c_lich(p="li2"):
     o += giuong(330, 600, 190)
     o += g("muiten", f'<path d="M150 360 C230 300 320 300 380 380" stroke="{YB}" stroke-width="10" stroke-dasharray="22 16" fill="none"{RC}/>')
     o += f'<path d="M392 398 l-34 -6 l22 -26Z" fill="{YB}"/>'
+    o += mep_tren() + mep_duoi()
     return svg(defs(p), o)
 
 
@@ -1161,11 +1185,11 @@ MOTION = {
     "A-LOI-NHAN": [_B("thu", 10, 18, 1.6)],
     "A-NAO-CHIA": [_R("kim", (400, 300), 2.4), _P("chia1", 0.5, 1.4), _P("chia2", 0.15, 1.8), _P("chia3", 0.0, 2.2), _P("nhan", 0.6, 1.6)],
     "A-O-KHOA": [_B("vao", 12, -12, 1.2), _P("sang", 0.2, 0.9)],
-    "A-O-SANG": [_P("sang", 0.25, 0.8), {"layer": "zz", "recipe": "rise", "dx": 0, "dy": -130, "period_s": 2.0}],
+    "A-O-SANG": [_P("sang", 0.25, 0.8), _B("zz", 16, 6, 1.6)],
     "A-HAI-CHIA": [_B("that", 8, 0, 1.4), _B("gia", -8, 0, 1.4)],
     "A-CHIA-GIA": [_B("cho", 12, 6, 1.5), _B("vao", 16, 0, 0.9)],
     "A-TOM-LAI": [STEAM(0.85), _B("thu", 6, 12, 1.0), _SW("bien", (282, 460), 4, 1.3)],
-    "A-NGU-15": [_R("kim", (270, 300), 1.6), {"layer": "zz", "recipe": "rise", "dx": 0, "dy": -140, "period_s": 2.2}, _B("dau", 3, 0, 2.4)],
+    "A-NGU-15": [_R("kim", (270, 300), 1.6), _B("zz", 16, 6, 1.8), _B("dau", 3, 0, 2.4)],
     "A-DON-CHIA": [_SW("choi", (216, 319), 16, 0.9), _B("den", 18, 0, 1.1)],
     "A-HANG-CHO": [_B("hang", 6, 10, 1.2), _B("roi", 22, 0, 1.0), _P("gia0", 0.3, 1.2), _P("gia2", 0.3, 1.2)],
     "A-NUA-NGAY": [_R("kim", (170, 330), 3.0), _P("muc", 0.3, 1.0)],

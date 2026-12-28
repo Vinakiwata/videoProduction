@@ -225,6 +225,9 @@ def test_split_lines_short_opener_and_weak_line_end():
               "Tập sau: con mèo nhà bạn kêu meo chỉ để nói chuyện với bạn."):
         for ln in f(t)[:-1]:
             assert ln.split()[-1] not in ("như", "thứ", "kêu"), f(t)
+    # video cà phê: không cắt 'gần / như', 'hình / dạng'
+    assert f("Ly cà phê đen này gần như không có năng lượng:") == ["Ly cà phê đen này", "gần như không có năng lượng:"]
+    assert all(ln.split()[-1] != "hình" for ln in f("Caffeine trong cà phê có hình dạng gần giống chiếc chìa ấy."))
 
 
 def test_split_lines_keeps_common_two_syllable_words():
