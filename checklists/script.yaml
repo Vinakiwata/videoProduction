@@ -182,12 +182,18 @@ items:
       So từng trường của 00_brief/brief.yaml với kịch bản. TRƯỢT nếu lệch mục tiêu, sai khán giả, sai giọng điệu, hoặc thiếu CTA đã yêu cầu.
   - id: SCR-Q02
     group: Chất lượng
-    title: Mở đầu giữ chân người xem trong 5 giây đầu
+    title: Mở bằng một vấn đề gây tò mò, giữ kín đáp án tới sau giây 15
     severity: nghiem_trong
     method: ai
     guidance: |
-      Trong 5 giây đầu phải có câu hỏi, mâu thuẫn, hình ảnh bất ngờ hoặc lời hứa giá trị. Không chào hỏi dài, không giới thiệu kênh trước.
-      Ghi đoạn mở đầu và cơ chế giữ chân đang dùng.
+      (Chủ dự án duyệt 28/12/2026 sau số liệu 4 video có người ở lại xem 34–42%: cả 4 đều lộ đáp án ở câu thứ hai.)
+      Câu đầu nêu một VẤN ĐỀ người xem không tự giải được (điều tưởng vô lý, không thể, hoặc có cái giá thật),
+      dính tới chính người xem. Nghe xong phải bật ra "Ơ, sao lại thế?", không phải "À, ra thế".
+      Trong 3 câu đầu và trước khoảng giây 15 KHÔNG được nói cơ chế hay đáp án, kể cả nửa đáp án.
+      10 giây đầu chỉ làm vấn đề căng thêm (thêm 1–2 điều lạ hoặc hậu quả) rồi chốt bằng một câu hỏi.
+      Không dùng câu "Câu trả lời nằm ở…". Không chào hỏi, không giới thiệu kênh.
+      Phần thân: mỗi 10–15 giây trả một phần rồi mở câu hỏi mới; có một điều "lạ hơn nữa"; câu cuối trả trọn vấn đề ban đầu.
+      Ghi: câu vấn đề, mốc giây đáp án bắt đầu (theo ước tính), các câu hỏi được mở nối tiếp.
   - id: SCR-Q03
     group: Chất lượng
     title: Mạch logic rõ — mỗi cảnh một ý, chuyển ý có cầu nối

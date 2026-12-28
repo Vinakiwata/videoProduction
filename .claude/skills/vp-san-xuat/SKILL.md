@@ -62,6 +62,14 @@ Mỗi công đoạn:
 - **Nhận về:** `vp voice nhap`. Thiếu câu hay kịch bản đã đổi thì gửi bộ mới. Đoạn nào lỗi thì gửi `tao_giong.py --only <mã>`.
 - **Chỉ ghi vào máy chủ dự án** trong `~/Documents/DEV_WORK_SUB/VieNeu-TTS/`, và chỉ khi phiên có nối máy. Không nối máy thì trao đổi bằng file trong cuộc trò chuyện.
 
+## 2b. Luật mở bằng vấn đề (chủ dự án duyệt 28/12/2026, ưu tiên hơn các bài học cũ bên dưới)
+Số liệu 4 video (ảnh đêm, Wi-Fi, khỉ, bạc hà) chỉ 34–42% ở lại xem: cả 4 lộ đáp án ở câu thứ hai, và giây 0–2 là poster đứng yên. Tập sầu riêng (88 s) giữ 57,9% vì giữ kín đáp án. **Không rút ngắn video để làm đẹp chỉ số** — chất lượng nội dung là quan trọng nhất.
+1. Câu đầu nêu một **vấn đề** (tưởng vô lý/không thể/có cái giá thật) dính tới người xem; đáp án và cơ chế không xuất hiện trong 3 câu đầu, trước khoảng giây 15 (SCR-Q02).
+2. 10 giây đầu: thêm 1–2 điều lạ hoặc hậu quả, chốt bằng một câu hỏi. Bỏ câu 'Câu trả lời nằm ở…'.
+3. Thân bài: mỗi 10–15 giây trả một phần rồi mở câu hỏi mới; một điều 'lạ hơn nữa'; câu cuối trả trọn vấn đề.
+4. Khung 0 (vẫn `thumbnail: true`, phần tử có sẵn ở khung 0): cận cảnh vấn đề, vật chính ≥ 40% khung, **chuyển động lớn từ khung 0**; chữ móc 2–4 từ ≥ 96 px ở 1/3 trên vùng an toàn; nhãn loạt sau giây 5; khung đầu ngắn (≤ 2 s), đổi hình mỗi 2–3 giây trong 10 giây đầu, chưa dùng sơ đồ (DSN-C11).
+5. Tên video và chữ bìa nêu vấn đề, không nêu đáp án (không 'nó lừa não bạn').
+
 ## 3. Bài học từ video đầu (áp dụng ngay, đừng đợi QC bắt)
 - **Móc 2 giây (thay luật ảnh bìa cũ, 04/12/2026):** Shorts của kênh chỉ 40,5% người ở lại xem (28 ngày) — chỉ số này đo vài giây đầu. **Không mở bằng ảnh bìa tĩnh im lặng.** Lời vào từ 0 s; câu đầu ≤ 12 âm tiết và chính là điều bất ngờ (vd. "Gương mặt bạn thấy mỗi ngày, người khác chưa từng thấy."); câu hai trả lời/hứa trước giây 5. Khung 0 là cảnh nhận ra ngay, đang chuyển động, chữ móc ≥ 80 px và Khỉ hiện sẵn (không enter) — khung này kiêm ảnh đại diện (`thumb: true`). Có thay đổi hình lớn trong 3 giây đầu. Kiểm bằng `run_check("script_hook", …)` (vp/checks/script.py) cho tới khi chủ dự án duyệt đưa vào checklist.
 - **Chọn chủ đề và tiêu đề theo số liệu kênh** (`channels/khi-kham-pha/analytics.yaml`, cập nhật mỗi khi chủ dự án gửi số mới): tiêu đề **khẳng định** (sự thật lạ về "bạn", hoặc con số lớn + nghịch lý) giữ 46,7% người xem, tiêu đề "Vì sao …?" chỉ 34,5%; câu hỏi sách giáo khoa quen thuộc (trời xanh 24,9%, biển mặn 32,8%) thấp nhất. Luật: tiêu đề = chữ móc khung 0 = câu đầu (cùng một điều bất ngờ); không mở đầu tiêu đề bằng "Vì sao"; không đặt yêu cầu làm theo vào tiêu đề ("Nhìn 20 giây…", "Đạp xe 20 phút…": 37,4% so với 46,0% của tiêu đề khẳng định) — thử thách để ở câu 2; chủ đề quen thì đổi góc thành điều người xem chưa biết ("Bầu trời lẽ ra phải màu tím"). Câu đầu nên là một hình ảnh cụ thể hoặc một con số.
