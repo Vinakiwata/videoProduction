@@ -1,0 +1,40 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920, 157 KB) thu về 108×192: chữ ''2 calo''
+    đọc được, ly cà phê phin có khói nhận ra ngay. Ảnh đúng nội dung (0–3,3 s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn'' 46 ký tự, nêu
+    vấn đề không nêu đáp án (theo luật 28/12/2026), từ khoá ''cà phê'', ''tỉnh'',
+    trùng chữ bìa ''2 calo'' và câu mở S01-01; TikTok móc bằng nghịch lý chuối/cà
+    phê rồi hỏi, không lộ đáp án; Reels gợi ''chặn một lời nhắn'' (đúng S03-04); bản
+    này đăng Reels trang Khỉ Khám Phá, video có câu cuối và logo Khỉ Khám Phá, phụ
+    đề tiếng Anh đổi theo. Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts, #amthuc ghi
+    vào hashtag.yaml.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc nghịch lý, rồi ý chính đúng thứ tự video (buồn ngủ
+    là lời nhắn, adenosine như chìa khoá, caffeine chìa giả chặn lời nhắn, tóm lại;
+    cà phê + ngủ dưới 15 phút ghi rõ ''trong một nghiên cứu''; buồn ngủ quay lại;
+    5 tiếng còn một nửa; ly cuối trước 6 tiếng và hỏi bác sĩ nếu mất ngủ kéo dài),
+    câu hỏi gốc ''Vì sao cà phê làm bạn tỉnh?'' làm từ khoá, tập sau; một dòng nguồn
+    (USDA FoodData Central gộp 2 bản ghi; link đủ 7 nguồn ở nguon_tham_khao.txt, PKG-A06
+    đạt). Đọc lại không thấy lỗi chính tả hay câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu tên hãng cà phê hay sản phẩm nào
+    trong video và chữ đăng.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''

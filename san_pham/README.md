@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **65** video.
+Tổng cộng: **66** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="ca-phe-tinh-reels/thumbnail.jpg" width="60"> | **Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn** (`ca-phe-tinh-reels`) | 73,0 giây | 87/100 | 12/12 | 2026-12-28 | [ca-phe-tinh-reels_goi_dang.zip](ca-phe-tinh-reels/ca-phe-tinh-reels_goi_dang.zip) (14,8 MB) |
 | <img src="ca-phe-tinh/thumbnail.jpg" width="60"> | **Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn** (`ca-phe-tinh`) | 73,1 giây | 87/100 | 12/12 | 2026-12-28 | [ca-phe-tinh_goi_dang.zip](ca-phe-tinh/ca-phe-tinh_goi_dang.zip) (14,8 MB) |
 | <img src="huou-cao-co-7-dot-reels/thumbnail.jpg" width="60"> | **Cổ hươu cao cổ dài hai mét mà chỉ có 7 đốt, bằng cổ bạn** (`huou-cao-co-7-dot-reels`) | 60,3 giây | 87/100 | 12/12 | 2026-12-27 | [huou-cao-co-7-dot-reels_goi_dang.zip](huou-cao-co-7-dot-reels/huou-cao-co-7-dot-reels_goi_dang.zip) (11,0 MB) |
 | <img src="huou-cao-co-7-dot/thumbnail.jpg" width="60"> | **Cổ hươu cao cổ dài hai mét mà chỉ có 7 đốt, bằng cổ bạn** (`huou-cao-co-7-dot`) | 60,6 giây | 87/100 | 12/12 | 2026-12-27 | [huou-cao-co-7-dot_goi_dang.zip](huou-cao-co-7-dot/huou-cao-co-7-dot_goi_dang.zip) (11,1 MB) |

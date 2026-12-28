@@ -1,0 +1,218 @@
+meta:
+  title: Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao ly cà phê đen gần như không có năng lượng mà vẫn làm họ tỉnh; caffeine chặn tín hiệu buồn ngủ của adenosine chứ không nạp thêm năng lượng; biết cơn buồn ngủ chỉ bị hoãn, biết uống ly cuối trước giờ ngủ ít nhất sáu tiếng; và theo dõi kênh xem tập sau của loạt Đời thường kỳ lạ.
+  pronunciation:
+    adenosine: a đê nô xin
+    caffeine: ca phê in
+sources:
+- id: SRC1
+  title: USDA FoodData Central - Beverages, coffee, brewed, prepared with tap water (SR Legacy 171890)
+  url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171890/nutrients
+  accessed: '2026-12-28'
+  note: Cà phê pha (đen, không đường) khoảng 1 kcal mỗi 100 g, tức khoảng 2 kcal một ly 240 ml
+- id: SRC2
+  title: USDA FoodData Central - Bananas, raw (SR Legacy 173944)
+  url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients
+  accessed: '2026-12-28'
+  note: Một quả chuối cỡ vừa (118 g) khoảng 105 kcal
+- id: SRC3
+  title: Reichert, Deboer & Landolt - Adenosine, caffeine, and sleep-wake regulation (J Sleep Res 2022)
+  url: https://pubmed.ncbi.nlm.nih.gov/35575450/
+  accessed: '2026-12-28'
+  note: Adenosine được chấp nhận rộng rãi là chất điều hoà giấc ngủ nội sinh; caffeine ở liều thường dùng là chất đối kháng thụ thể adenosine, gắn vào thụ thể để giảm buồn ngủ
+- id: SRC4
+  title: Sleep Foundation - Adenosine and Sleep
+  url: https://www.sleepfoundation.org/how-sleep-works/adenosine-and-sleep
+  accessed: '2026-12-28'
+  note: Khi não hoạt động và phân giải ATP, adenosine dồn lên giữa các tế bào; thức lâu thì adenosine tích tụ làm tăng cơn buồn ngủ; khi ngủ, não chuyển adenosine ngược về ATP; caffeine chặn thụ thể adenosine nên não không nhận ra tín hiệu này
+- id: SRC5
+  title: Institute of Medicine - Caffeine for the Sustainment of Mental Task Performance (NCBI Bookshelf NBK223808)
+  url: https://www.ncbi.nlm.nih.gov/books/NBK223808/
+  accessed: '2026-12-28'
+  note: Về cấu trúc, caffeine giống các purin (họ của adenosine); nồng độ đỉnh trong máu 15–120 phút sau khi uống; thời gian bán thải trung bình khoảng 5 giờ (1,5–9,5 giờ tuỳ người)
+- id: SRC6
+  title: Reyner & Horne - Suppression of sleepiness in drivers, combination of caffeine with a short nap (Psychophysiology 1997)
+  url: https://pubmed.ncbi.nlm.nih.gov/9401427/
+  accessed: '2026-12-28'
+  note: 12 người buồn ngủ; uống caffeine rồi ngủ ngắn dưới 15 phút giảm lỗi lái xe còn 9% so với giả dược, trong khi chỉ uống caffeine còn 34%; ngủ lơ mơ chưa sâu vẫn có tác dụng
+- id: SRC7
+  title: Drake, Roehrs, Shambroom & Roth - Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (J Clin Sleep Med 2013)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807
+  accessed: '2026-12-28'
+  note: 400 mg caffeine uống 6 giờ trước giờ ngủ vẫn làm tổng thời gian ngủ đo được giảm hơn 1 giờ, dù người uống không nhận ra; ủng hộ khuyến nghị tránh caffeine đáng kể ít nhất 6 giờ trước khi ngủ
+scenes:
+- id: S01
+  title: Vấn đề
+  purpose: Đặt nghịch lý gần như không năng lượng mà làm tỉnh hẳn, chưa hé đáp án
+  segments:
+  - id: S01-01
+    kind: voice
+    text: 'Ly cà phê đen này gần như không có năng lượng: chỉ khoảng hai calo.'
+    visual: 'Khung 0 (ảnh bìa): cận cảnh ly cà phê đen chiếm gần nửa khung, dòng cà phê đang rót xuống, khói bốc xoắn lên ngay từ khung 0; nhãn lớn "2 calo"'
+    on_screen_text: 2 calo
+    source_ids:
+    - SRC1
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S01-02
+    kind: voice
+    text: Một quả chuối có hơn một trăm calo.
+    visual: Quả chuối trượt vào cạnh ly cà phê, nhãn "105 calo" bật lên; cán cân nghiêng hẳn về phía chuối
+    on_screen_text: chuối 105 calo
+    source_ids:
+    - SRC2
+    est_duration_s: 1.8
+  - id: S01-03
+    kind: voice
+    text: Vậy mà uống cà phê xong, bạn tỉnh hẳn. Ăn chuối thì không thấy vậy.
+    visual: Hai người ngồi bàn học; người uống cà phê mở to mắt, ngồi thẳng; người ăn chuối vẫn ngáp, đầu gục xuống
+    on_screen_text: tỉnh hẳn?
+    est_duration_s: 3.3
+  - id: S01-04
+    kind: voice
+    text: Không có năng lượng, cà phê lấy gì làm bạn tỉnh?
+    visual: Ly cà phê ở giữa, dấu hỏi lớn; Khỉ thắc mắc ở góc
+    on_screen_text: lấy gì làm bạn tỉnh?
+    est_duration_s: 2.5
+- id: S02
+  title: Buồn ngủ là một lời nhắn
+  purpose: Cho thấy buồn ngủ là tín hiệu adenosine dồn lên, mở câu hỏi cà phê làm gì với tín hiệu ấy
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Buồn ngủ không phải là cạn năng lượng. Nó là một lời nhắn.
+    visual: Cục pin trong đầu người vẫn đầy, nhưng một phong bì "mệt rồi" bay tới
+    on_screen_text: một lời nhắn
+    source_ids:
+    - SRC4
+    est_duration_s: 2.9
+  - id: S02-02
+    kind: voice
+    text: Cả ngày bạn thức, não thải ra một chất tên là adenosine.
+    visual: Bên trong não, đồng hồ quay từ sáng tới tối, những chiếc chìa khoá vàng nhỏ (adenosine) xuất hiện ngày càng nhiều
+    on_screen_text: adenosine
+    source_ids:
+    - SRC3
+    - SRC4
+    est_duration_s: 2.7
+  - id: S02-03
+    kind: voice
+    text: Mỗi phân tử như một chiếc chìa khoá, cắm vào ổ khoá trên tế bào não.
+    visual: Cận cảnh tế bào não có những ổ khoá; chìa vàng cắm vào và xoay, ổ sáng lên
+    on_screen_text: chìa và ổ khoá
+    source_ids:
+    - SRC3
+    est_duration_s: 3.5
+  - id: S02-04
+    kind: voice
+    text: 'Chìa cắm càng nhiều, não càng nhận tin: mệt rồi, đi ngủ thôi.'
+    visual: Nhiều ổ sáng cùng lúc, mí mắt người sụp dần
+    on_screen_text: mệt rồi!
+    source_ids:
+    - SRC4
+    est_duration_s: 2.9
+- id: S03
+  title: Chìa giả
+  purpose: Trả lời câu hỏi đầu - caffeine là chìa giả chiếm ổ, chặn lời nhắn, không thêm năng lượng
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Caffeine trong cà phê có hình dạng gần giống chiếc chìa ấy.
+    visual: Chìa nâu (caffeine) đặt cạnh chìa vàng (adenosine), hai răng chìa gần giống nhau
+    on_screen_text: chìa giả
+    source_ids:
+    - SRC5
+    est_duration_s: 2.7
+  - id: S03-02
+    kind: voice
+    text: Nó chen vào cắm trước, nhưng không xoay được ổ.
+    visual: Chìa nâu lao vào ổ trống, cắm vừa nhưng không xoay; ổ vẫn tối
+    source_ids:
+    - SRC3
+    est_duration_s: 2.2
+  - id: S03-03
+    kind: voice
+    text: Ổ bị chiếm chỗ, lời nhắn mệt rồi không tới được não, nên bạn thấy tỉnh.
+    visual: Chìa vàng đứng chờ bên ngoài, không còn ổ trống; người mở to mắt
+    on_screen_text: lời nhắn bị chặn
+    source_ids:
+    - SRC4
+    est_duration_s: 3.5
+  - id: S03-04
+    kind: voice
+    text: 'Tóm lại: cà phê không cho thêm năng lượng, nó chỉ chặn lời nhắn mệt.'
+    visual: Ly cà phê cạnh cục pin không đổi, phong bì "mệt rồi" bị chặn bởi tấm biển
+    on_screen_text: chặn lời nhắn mệt
+    est_duration_s: 3.3
+- id: S04
+  title: Lạ hơn nữa
+  purpose: Điều lạ hơn - cà phê rồi chợp mắt ngắn còn tỉnh hơn; và cái giá - lời nhắn chỉ bị hoãn
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: uống cà phê rồi chợp mắt chưa tới mười lăm phút, người ta còn tỉnh hơn chỉ uống cà phê.'
+    visual: Người uống cạn ly rồi gục xuống bàn, đồng hồ đếm 15 phút; tỉnh dậy, mắt sáng; nhãn "cà phê + ngủ 15 phút"
+    on_screen_text: cà phê + ngủ 15 phút
+    source_ids:
+    - SRC6
+    est_duration_s: 5.1
+  - id: S04-02
+    kind: voice
+    text: Có thể vì caffeine cần một lúc mới ngấm, còn giấc ngủ ngắn kịp dọn bớt chìa cũ.
+    visual: Trong não, khi người ngủ, chổi quét bớt chìa vàng; chìa nâu vừa tới cắm vào các ổ vừa trống
+    source_ids:
+    - SRC4
+    - SRC5
+    est_duration_s: 4.0
+  - id: S04-03
+    kind: voice
+    text: Nhưng chìa adenosine không biến mất. Chúng vẫn dồn lên, chờ caffeine hết là cơn buồn ngủ quay lại.
+    visual: Hàng chìa vàng xếp dài chờ ngoài ổ; chìa nâu mờ dần rơi ra, chìa vàng ùa vào, người ngáp
+    on_screen_text: chỉ bị hoãn
+    source_ids:
+    - SRC4
+    est_duration_s: 4.2
+- id: S05
+  title: Việc bạn làm được
+  purpose: Cho người xem một việc làm được - ly cuối trước giờ ngủ 6 tiếng; giới thiệu tập sau và CTA
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Caffeine ở trong người khá lâu. Sau khoảng năm tiếng, vẫn còn một nửa.
+    visual: Đồng hồ từ 3 giờ chiều tới 8 giờ tối, ly cà phê trong suốt vơi dần còn một nửa
+    on_screen_text: 5 tiếng còn một nửa
+    source_ids:
+    - SRC5
+    est_duration_s: 3.1
+  - id: S05-02
+    kind: voice
+    text: Nên nếu hay khó ngủ, thử uống ly cuối trước giờ ngủ ít nhất sáu tiếng. Mất ngủ kéo dài thì nên hỏi bác sĩ.
+    visual: Lịch một ngày, ly cà phê lúc 4 giờ chiều, giường lúc 10 giờ tối, mũi tên "6 tiếng" nối hai mốc; Khỉ vui
+    on_screen_text: ly cuối trước 6 tiếng
+    source_ids:
+    - SRC7
+    est_duration_s: 5.5
+  - id: S05-03
+    kind: silent
+    duration_s: 0.6
+    est_duration_s: 0.6
+    visual: Giữ khung
+  - id: S05-04
+    kind: voice
+    text: 'Tập sau: hạt trân châu dai trong ly trà sữa được làm từ một loại củ.'
+    visual: Ly trà sữa trân châu, một củ to có dấu hỏi bên cạnh
+    on_screen_text: 'Tập sau: trân châu từ củ gì?'
+    sfx:
+    - pop
+    est_duration_s: 3.5
+  - id: S05-05
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, cảm ơn, nút THEO DÕI'
+    sfx:
+    - pop
+    est_duration_s: 2.7

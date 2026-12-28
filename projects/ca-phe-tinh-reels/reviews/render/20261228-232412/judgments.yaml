@@ -1,0 +1,16 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Đối chiếu khung trích (0 s, 1,5 s, 30 s, 41 s) với contact.png của 07:
+    cùng bố cục và màu. Khung 0 đủ chữ ''2 calo'' 120 px, ly phin nhỏ giọt, khói (là
+    ảnh bìa); 1,5 s camera đã tiến gần và giọt đã rơi (khung 0 có chuyển động); 30
+    s bốn ổ khoá xám có chìa nâu cắm, chìa vàng lơ lửng; 41 s người gục ngủ, đồng
+    hồ, z. RND-A04 đạt, RND-A06 PSNR độ sáng ≥ 40 dB. Đo mảng phẳng sát mép (dải 1/40
+    cạnh, độ lệch chuẩn < 2): 0/73 khung có hai cạnh đối diện phẳng (lần đầu 31/73
+    khung, đã thêm dây cờ và thước kẻ ở cảnh bàn, rèm và chăn ở phòng tối).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '2193 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Xem cỡ thật khung 0 (giọt
+    cà phê, phin, kính ly), 30 s (chìa và ổ trên nền nhiều chấm nhỏ) và 41 s: nét,
+    không vỡ khối ở nền chấm, không răng cưa.'
+  fix: ''
