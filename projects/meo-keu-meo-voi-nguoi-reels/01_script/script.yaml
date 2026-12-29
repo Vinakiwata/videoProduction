@@ -1,0 +1,218 @@
+meta:
+  title: Mèo lớn gần như không kêu meo với nhau, chỉ kêu với bạn
+  language: vi
+  target_duration_s: 60
+  audience: Học sinh trung học và người lớn tò mò, xem trên điện thoại và máy tính
+  goal: Sau khoảng 60 giây, người xem giải thích lại được vì sao mèo trưởng thành hiếm khi kêu meo với mèo khác mà lại kêu với người; tiếng meo vốn là tiếng mèo con gọi mẹ, mèo nhà giữ lại để gọi người chăm nó và học rằng kêu thì được đáp; biết mèo còn giấu tiếng khóc trong tiếng gừ gừ khi đói; thử chớp mắt chậm để đáp lời mèo; và theo dõi kênh xem tập sau của loạt Động vật kỳ lạ.
+  pronunciation: {}
+sources:
+- id: SRC1
+  title: Live Science - Why do cats meow?
+  url: https://livescience.com/why-cats-meow.html
+  accessed: '2026-12-29'
+  note: Mèo nhà hiếm khi kêu meo với nhau; mèo con kêu meo để gọi mẹ khi đau, lạnh hoặc khi bị mẹ nằm đè; kêu meo với người một phần là hành vi học được; nghiên cứu trên Behavioural Processes thấy mèo hoang hay gầm gừ, phì hơn mèo nhà
+- id: SRC2
+  title: The Conversation (phys.org 3/7/2024) - Why cats meow at humans more than each other (Grace Carroll)
+  url: https://phys.org/news/2024-07-cats-meow-humans.pdf
+  accessed: '2026-12-29'
+  note: Mèo lớn hiếm khi kêu meo với nhau; khi mèo kêu meo với ta, như thể nó xem ta là người chăm sóc, giống mèo mẹ
+- id: SRC3
+  title: Stanford The Dish on Science - Feline vocalization, it's the cat's meow
+  url: https://thedishonscience.stanford.edu/articles/feline-vocalization-its-the-cats-meow
+  accessed: '2026-12-29'
+  note: Mèo hoang gần như không kêu meo; giữa mèo với nhau chủ yếu dùng mắt, mùi, chạm; mèo con dưới 4 tuần kêu 'mew' cao để gọi mẹ
+- id: SRC4
+  title: McComb, Taylor, Wilson & Charlton - The cry embedded within the purr (Current Biology 2009)
+  url: https://sro.sussex.ac.uk/id/eprint/13476/
+  accessed: '2026-12-29'
+  note: Tiếng gừ gừ đòi ăn có một thành phần cao như tiếng khóc; người nghe, kể cả chưa từng nuôi mèo, thấy tiếng gừ này gấp gáp hơn; khi lọc bỏ riêng thành phần ấy, tiếng gừ bị đánh giá bớt gấp hẳn
+- id: SRC5
+  title: Nicastro & Owren - Classification of domestic cat vocalizations by naive and experienced human listeners (J Comp Psychol 2003)
+  url: https://pubmed.ncbi.nlm.nih.gov/12735363/
+  accessed: '2026-12-29'
+  note: Người nghe tiếng meo của 12 con mèo ở 5 tình huống chỉ đoán đúng hơn may rủi một chút; người từng sống với mèo đoán giỏi hơn
+- id: SRC6
+  title: Humphrey et al. - The role of cat eye narrowing movements in cat-human communication (Scientific Reports 2020)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/
+  accessed: '2026-12-29'
+  note: Mèo chớp mắt chậm đáp lại nhiều hơn khi chủ chớp chậm với nó; mèo thích lại gần người lạ vừa chớp chậm với nó hơn người giữ mặt bình thường
+- id: SRC7
+  title: Stanford Medicine 2007 - African elephants communicate by ground vibration
+  url: https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds
+  accessed: '2026-12-29'
+  note: Cả đàn voi đứng im, nhón chân, nghe rung động truyền qua mặt đất (cho câu giới thiệu tập sau)
+scenes:
+- id: S01
+  title: Vấn đề
+  purpose: Đặt nghịch lý mèo lớn không meo với nhau mà meo với bạn, chưa hé đáp án
+  segments:
+  - id: S01-01
+    kind: voice
+    text: Hai con mèo lớn gặp nhau gần như không bao giờ kêu meo với nhau.
+    visual: 'Khung 0 (ảnh bìa): cận cảnh hai con mèo lớn ngồi đối mặt trên bậu tường, đuôi vẫy, tai giật, mắt nhìn nhau nhưng miệng ngậm; nhãn lớn "0 tiếng meo"'
+    on_screen_text: 0 tiếng meo
+    source_ids:
+    - SRC1
+    - SRC2
+    sfx:
+    - pop
+    est_duration_s: 3.3
+  - id: S01-02
+    kind: voice
+    text: Mèo hoang ngoài đường cũng gần như im lặng.
+    visual: Con mèo hoang gầy lặng lẽ đi dọc mái nhà buổi tối, đèn đường, không bong bóng lời
+    on_screen_text: mèo hoang im lặng
+    source_ids:
+    - SRC3
+    est_duration_s: 2.0
+  - id: S01-03
+    kind: voice
+    text: Vậy mà con mèo nhà bạn kêu meo với bạn cả ngày.
+    visual: Trong bếp, con mèo nhà quấn quanh chân người, ngửa mặt kêu, bong bóng "meo" bật liên tục
+    on_screen_text: meo! meo! meo!
+    est_duration_s: 2.7
+  - id: S01-04
+    kind: voice
+    text: Mèo không dùng tiếng meo với nhau, vậy nó học kêu meo từ đâu?
+    visual: Con mèo nhà nhìn thẳng ra, dấu hỏi lớn; Khỉ thắc mắc ở góc
+    on_screen_text: học kêu meo từ đâu?
+    est_duration_s: 3.1
+- id: S02
+  title: Manh mối từ mèo con
+  purpose: Cho thấy tiếng meo là tiếng mèo con gọi mẹ và mất dần khi lớn
+  segments:
+  - id: S02-01
+    kind: voice
+    text: Mèo con mới vài tuần tuổi thì kêu suốt ngày.
+    visual: Ổ mèo con, ba chú mèo con nhỏ há miệng kêu, bong bóng "mi" nhỏ cao
+    on_screen_text: mèo con kêu suốt
+    source_ids:
+    - SRC3
+    est_duration_s: 2.2
+  - id: S02-02
+    kind: voice
+    text: Nó kêu khi lạnh, khi đau, khi bị mẹ lỡ nằm đè. Và mèo mẹ quay lại ngay.
+    visual: Mèo mẹ nằm đè một bé, bé kêu, mèo mẹ nhổm dậy quay đầu lại liếm bé
+    on_screen_text: gọi mẹ
+    source_ids:
+    - SRC1
+    est_duration_s: 4.0
+  - id: S02-03
+    kind: voice
+    text: Lớn lên, mèo thôi kêu với mẹ, với bạn mèo. Chúng nói chuyện bằng mùi, bằng dáng đứng, bằng cú chạm mũi.
+    visual: Hai con mèo lớn chạm mũi, đuôi dựng; đường mùi uốn lượn giữa chúng
+    on_screen_text: mùi, dáng, chạm mũi
+    source_ids:
+    - SRC3
+    est_duration_s: 4.9
+- id: S03
+  title: Bạn là mèo mẹ
+  purpose: Trả lời câu hỏi đầu - mèo nhà giữ lại tiếng mèo con để gọi người, và học rằng kêu thì được đáp
+  segments:
+  - id: S03-01
+    kind: voice
+    text: Trừ khi con mèo sống với người.
+    visual: Con mèo lớn bước vào nhà, cánh cửa mở, người ngồi trên ghế
+    source_ids:
+    - SRC2
+    est_duration_s: 1.6
+  - id: S03-02
+    kind: voice
+    text: Các nhà khoa học cho rằng mèo nhà giữ lại tiếng kêu của mèo con, vì với nó, bạn giống như mèo mẹ.
+    visual: Bóng người cúi xuống bát ăn, bóng mờ mèo mẹ chồng lên bóng người
+    on_screen_text: bạn là mèo mẹ
+    source_ids:
+    - SRC2
+    est_duration_s: 5.1
+  - id: S03-03
+    kind: voice
+    text: 'Mỗi lần nó kêu mà bạn mở tủ lấy đồ ăn, nó lại học thêm: kêu là được đáp.'
+    visual: Mèo kêu, tay mở tủ, bát đầy hạt; mũi tên vòng nối tiếng kêu với bát ăn
+    on_screen_text: kêu là được đáp
+    source_ids:
+    - SRC1
+    est_duration_s: 4.2
+  - id: S03-04
+    kind: voice
+    text: 'Tóm lại: tiếng meo là tiếng gọi mẹ của mèo con, mà mèo lớn chỉ giữ lại để gọi bạn.'
+    visual: Mèo con kêu với mèo mẹ bên trái, mèo lớn kêu với người bên phải, cùng một bong bóng meo
+    on_screen_text: tiếng gọi mẹ, giữ lại cho bạn
+    est_duration_s: 4.4
+- id: S04
+  title: Lạ hơn nữa
+  purpose: Điều lạ hơn - mèo giấu tiếng khóc vào tiếng gừ gừ khi đói, có thí nghiệm chứng minh
+  segments:
+  - id: S04-01
+    kind: voice
+    text: 'Lạ hơn nữa: khi đói, nhiều con mèo giấu một tiếng khóc vào trong tiếng gừ gừ.'
+    visual: Mèo nằm cạnh gối người đang ngủ lúc sáng sớm, sóng âm gừ gừ thấp đều, giữa có một vệt cao nhọn
+    on_screen_text: tiếng khóc trong tiếng gừ
+    source_ids:
+    - SRC4
+    est_duration_s: 3.8
+  - id: S04-02
+    kind: voice
+    text: Người ta cho năm mươi người nghe thử. Ai cũng thấy tiếng gừ ấy gấp gáp, kể cả người chưa từng nuôi mèo.
+    visual: Hàng người đeo tai nghe, mặt nhăn lại, đồng hồ đo 'gấp' vọt lên
+    on_screen_text: 50 người nghe thử
+    source_ids:
+    - SRC4
+    est_duration_s: 5.1
+  - id: S04-03
+    kind: voice
+    text: Lọc riêng tiếng khóc ấy ra, tiếng gừ nghe bớt gấp hẳn.
+    visual: Kéo cắt vệt cao nhọn khỏi sóng âm; đồng hồ đo 'gấp' tụt xuống
+    on_screen_text: bỏ tiếng khóc, bớt gấp
+    source_ids:
+    - SRC4
+    est_duration_s: 2.7
+- id: S05
+  title: Việc bạn làm được
+  purpose: Cho người xem một việc làm được - chớp mắt chậm để đáp lời mèo; giới thiệu tập sau và CTA
+  segments:
+  - id: S05-01
+    kind: voice
+    text: Mỗi nhà một kiểu meo. Người lạ khó đoán con mèo muốn gì, người sống cùng mèo thì đoán giỏi hơn.
+    visual: Hai ngôi nhà nhỏ, mỗi nhà một bong bóng meo khác màu; người lạ gãi đầu, chủ gật đầu
+    on_screen_text: mỗi nhà một kiểu meo
+    source_ids:
+    - SRC5
+    est_duration_s: 4.6
+  - id: S05-02
+    kind: voice
+    text: Muốn đáp lời mèo? Hãy nhìn nó, nheo mắt rồi chớp thật chậm.
+    visual: Cận cảnh mắt người nheo lại, mí mắt khép chậm; con mèo đối diện cũng nheo mắt
+    on_screen_text: chớp mắt thật chậm
+    source_ids:
+    - SRC6
+    est_duration_s: 2.9
+  - id: S05-03
+    kind: voice
+    text: Mèo hay chớp chậm đáp lại, và thích lại gần người vừa chớp mắt với nó.
+    visual: Con mèo chớp chậm rồi bước lại dụi đầu vào tay người; Khỉ vui
+    on_screen_text: mèo chớp lại
+    source_ids:
+    - SRC6
+    est_duration_s: 3.5
+  - id: S05-04
+    kind: silent
+    duration_s: 0.6
+    est_duration_s: 0.6
+    visual: Giữ khung
+  - id: S05-05
+    kind: voice
+    text: 'Tập sau: cả đàn voi đứng im, nhón chân, để nghe một tiếng gọi truyền qua mặt đất.'
+    visual: Đàn voi trên đồng cỏ đứng im, một con nhấc một chân, vòng sóng lan trên mặt đất
+    on_screen_text: 'Tập sau: voi nghe bằng gì?'
+    source_ids:
+    - SRC7
+    sfx:
+    - pop
+    est_duration_s: 4.0
+  - id: S05-06
+    kind: voice
+    text: Theo dõi Khỉ Khám Phá để không lỡ tập sau nhé!
+    visual: 'Màn kết: logo Khỉ Khám Phá, cảm ơn, nút THEO DÕI'
+    sfx:
+    - pop
+    est_duration_s: 2.5

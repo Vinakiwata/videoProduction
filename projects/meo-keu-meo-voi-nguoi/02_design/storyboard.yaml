@@ -1,0 +1,992 @@
+meta:
+  title: Mèo lớn gần như không kêu meo với nhau, chỉ kêu với bạn
+  canvas:
+    width: 1080
+    height: 1920
+    fps: 30
+palette:
+- '#0078E0'
+- '#FFC907'
+- '#FFFFFF'
+- '#5E270E'
+- '#FD8305'
+- '#669F2D'
+- '#0B3D91'
+fonts:
+  title: Be Vietnam Pro
+  body: Be Vietnam Pro
+scene_palette:
+- '#4A98D6'
+- '#6F879E'
+- '#8AA6CF'
+- '#5B7DB1'
+- '#7CC36A'
+- '#5AA84C'
+- '#3E9B4F'
+- '#2F7A3A'
+- '#8A5A2B'
+- '#6B4A2E'
+- '#3FA7E0'
+- '#1F7FC4'
+- '#145A9E'
+- '#0A2A66'
+- '#F2D49B'
+- '#E3BC78'
+- '#B4B4BC'
+- '#8C8C94'
+- '#5E5E66'
+- '#FF7A2F'
+- '#E0362B'
+- '#A8231B'
+text_plate:
+  color: '#0B3D91'
+  opacity: 0.9
+  always: true
+style: 'Minh hoạ phẳng có khối như các tập Động vật kỳ lạ: mèo nhà vẽ bằng một hàm chung (meo.py) — thân, đầu, đuôi là đường cong liền, mướp cam / mướp xám / trắng đốm nâu, mắt xanh lá, tai hồng nhạt, ria trắng; dáng ngồi, kêu (ngửa đầu há miệng), nằm khoanh, mèo con. Không gian thật kín khung: sân có bờ tường gạch, mái nhà ban đêm, bếp, phòng khách, phòng ngủ, phòng thí nghiệm. Một phép so sánh xuyên suốt: tiếng meo là tiếng mèo con gọi mẹ, và bạn đóng vai mèo mẹ. Chỉ màu brand + scene_palette. Luật kín khung (22/12/2026) và luật mở bằng vấn đề (28/12/2026): khung 0 chuyển động ngay, chữ móc ≥ 96 px.'
+assets:
+- id: A-HAI-MEO
+  kind: scene
+  description: 'Khung 0: sân sau ban ngày, hai con mèo lớn (mướp cam và mướp xám) ngồi đối mặt trên bờ tường gạch, miệng ngậm, đuôi vẫy, đầu nghiêng nhẹ; cây, mây, dây cờ sát mép trên, sỏi sát mép dưới'
+  colors:
+  - '#4A98D6'
+  - '#FF7A2F'
+  - '#B4B4BC'
+  - '#A8231B'
+- id: A-MEO-HOANG
+  kind: scene
+  description: 'Mái nhà ban đêm: trời sao, trăng, đèn đường vàng; con mèo mướp xám ngồi lặng trên mái ngói, đuôi vẫy chậm'
+  colors:
+  - '#0A2A66'
+  - '#1F7FC4'
+  - '#B4B4BC'
+  - '#FFC907'
+- id: A-MEO-KEU
+  kind: scene
+  description: 'Bếp: mèo mướp cam ngồi cạnh ống chân người, ngửa đầu há miệng kêu; ba bong bóng "meo!" bật lần lượt'
+  colors:
+  - '#FFFFFF'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#1F7FC4'
+- id: A-MEO-HOI
+  kind: scene
+  description: 'Bếp: mèo mướp cam ngồi lớn ở giữa, đầu nghiêng; dấu hỏi vàng lớn nảy'
+  colors:
+  - '#FFFFFF'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#FFC907'
+- id: A-MEO-CON
+  kind: scene
+  description: 'Phòng khách: giỏ mây có ba mèo con (cam, xám, trắng) ngửa đầu kêu; bong bóng "mi!" nhỏ bật lần lượt'
+  colors:
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#FF7A2F'
+  - '#B4B4BC'
+- id: A-ME-NAM-DE
+  kind: scene
+  description: 'Giỏ mây: mèo mẹ mướp xám nằm khoanh lỡ đè lên mèo con cam, mèo con ló đầu kêu "mi!", mèo mẹ nhổm đầu quay lại'
+  colors:
+  - '#F2D49B'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#FF7A2F'
+- id: A-CHAM-MUI
+  kind: scene
+  description: 'Sân sau: hai mèo lớn (cam và trắng đốm) chụm mũi vào nhau trên bờ tường; ba đường mùi nét đứt trắng chạy giữa hai mũi'
+  colors:
+  - '#4A98D6'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#A8231B'
+- id: A-VAO-NHA
+  kind: scene
+  description: 'Phòng khách: cửa mở ra vườn, mèo mướp cam ngồi ở ngưỡng cửa; người áo xanh lá ngồi ghế bành xanh'
+  colors:
+  - '#F2D49B'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#1F7FC4'
+- id: A-BONG-ME
+  kind: scene
+  description: 'Bếp: ống chân người, bóng mờ một con mèo mẹ lớn chồng lên người; mèo cam ngồi ngửa đầu kêu'
+  colors:
+  - '#FFFFFF'
+  - '#B4B4BC'
+  - '#FF7A2F'
+  - '#1F7FC4'
+- id: A-TU-AN
+  kind: scene
+  description: 'Bếp: cánh tủ trên mở, hộp hạt đỏ; mèo cam kêu "meo!", mũi tên nét đứt vàng chạy từ tiếng kêu tới bát hạt đầy'
+  colors:
+  - '#FFFFFF'
+  - '#8A5A2B'
+  - '#FF7A2F'
+  - '#FFC907'
+- id: A-TOM-LAI
+  kind: scene
+  description: 'Hai nửa: trái mèo con kêu với mèo mẹ; phải mèo lớn kêu với ống chân người; cùng một bong bóng "meo!"'
+  colors:
+  - '#F2D49B'
+  - '#FFFFFF'
+  - '#FF7A2F'
+  - '#B4B4BC'
+- id: A-GOI-SANG
+  kind: scene
+  description: 'Phòng ngủ sáng sớm: người ngủ trên gối, mèo cam ngồi cạnh gối nheo mắt; khung sóng âm gừ gừ trắng với một vệt nhọn đỏ nhấp nháy'
+  colors:
+  - '#0A2A66'
+  - '#FF7A2F'
+  - '#FFFFFF'
+  - '#E0362B'
+- id: A-NGUOI-NGHE
+  kind: scene
+  description: 'Phòng thí nghiệm: bốn người đeo tai nghe nhăn mặt; đồng hồ đo "gấp" xanh → đỏ, kim rung ở vùng đỏ'
+  colors:
+  - '#8AA6CF'
+  - '#F2D49B'
+  - '#0A2A66'
+  - '#E0362B'
+- id: A-CAT-SONG
+  kind: scene
+  description: 'Phòng thí nghiệm: khung sóng âm, chiếc kéo cắt vệt nhọn đỏ, đồng hồ đo kim tụt về vùng xanh'
+  colors:
+  - '#8AA6CF'
+  - '#0A2A66'
+  - '#E0362B'
+  - '#5AA84C'
+- id: A-HAI-NHA
+  kind: scene
+  description: Hai ngôi nhà nhỏ trên bờ tường, mỗi nhà một con mèo và một bong bóng meo khác màu (vàng, xanh lá) nhún so le
+  colors:
+  - '#4A98D6'
+  - '#E0362B'
+  - '#1F7FC4'
+  - '#FFC907'
+- id: A-CHOP-MAT
+  kind: scene
+  description: Cận cảnh khuôn mặt người nheo mắt, mí mắt khép chậm; bên dưới mèo cam cũng nheo mắt
+  colors:
+  - '#F2D49B'
+  - '#6B4A2E'
+  - '#FF7A2F'
+  - '#8A5A2B'
+- id: A-MEO-DUI
+  kind: scene
+  description: 'Phòng khách: mèo cam nhắm mắt dụi đầu vào bàn tay người từ bên phải đưa vào; tim đỏ bay lên'
+  colors:
+  - '#F2D49B'
+  - '#FF7A2F'
+  - '#E0362B'
+  - '#1F7FC4'
+- id: A-DAN-VOI
+  kind: scene
+  description: 'Đồng cỏ khô: ba con voi đứng im, con trước nhấc một chân trước; các vòng sóng lan trên mặt đất'
+  colors:
+  - '#4A98D6'
+  - '#E3BC78'
+  - '#B4B4BC'
+  - '#8A5A2B'
+- id: A-NEN-KET
+  kind: scene
+  description: 'Màn kết kín khung: tường xanh, cửa sổ mây, kệ sách, dây cờ sát mép trên, bàn gỗ có sách, chậu cây, điện thoại, bút chì và tẩy sát mép dưới'
+  colors:
+  - '#4A98D6'
+  - '#8A5A2B'
+  - '#5AA84C'
+  - '#FFC907'
+- id: A-NUT-THEO-DOI
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  colors:
+  - '#5E270E'
+  - '#FFC907'
+- id: A-KHI-THAM-HOI
+  kind: mascot
+  description: Khỉ thắc mắc — mèo học kêu meo từ đâu?
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: tham-hoi
+- id: A-KHI-NGAC-NHIEN
+  kind: mascot
+  description: Khỉ ngạc nhiên — tiếng khóc giấu trong tiếng gừ gừ
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: ngac-nhien
+- id: A-KHI-VUI
+  kind: mascot
+  description: Khỉ vui — chớp mắt chậm với mèo
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#FD8305'
+  expression: vui-mung
+- id: A-KHI-LOGO
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  colors:
+  - '#FFC907'
+  - '#5E270E'
+  - '#0078E0'
+  - '#669F2D'
+  expression: logo
+shots:
+- id: S01-01-a
+  segment: S01-01
+  span:
+  - 0
+  - 1
+  purpose: 'Khung 0: hai mèo lớn đối mặt mà không kêu meo'
+  background: '#0B3D91'
+  camera:
+    move: zoom_in
+    amount: 0.08
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-HAI-MEO
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 0 tiếng meo
+    color: '#FFC907'
+    font_px: 100
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8.2
+  focal: e0
+  notes: 'Ảnh bìa và khung 0: mọi thứ hiện sẵn; đuôi vẫy, đầu nghiêng và camera tiến chậm ngay từ khung 0 (DSN-C11). Không nhãn loạt.'
+  sfx:
+  - event: enter
+    name: pop
+    target: e0
+  thumbnail: true
+- id: S01-02-a
+  segment: S01-02
+  span:
+  - 0
+  - 1
+  purpose: Mèo hoang cũng gần như im lặng
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MEO-HOANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: im lặng
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S01-03-a
+  segment: S01-03
+  span:
+  - 0
+  - 1
+  purpose: 'Đối lập: mèo nhà kêu với bạn cả ngày'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MEO-KEU
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: meo! meo! meo!
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S01-04-a
+  segment: S01-04
+  span:
+  - 0
+  - 1
+  purpose: Chốt câu hỏi của video
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MEO-HOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: học kêu meo từ đâu?
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e9
+    style: label
+    text: 'Động vật kỳ lạ #24'
+    color: '#FFC907'
+    font_px: 48
+    box:
+      x: 7
+      y: 21
+      w: 76
+      h: 4.2
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-THAM-HOI
+    box:
+      x: 6
+      y: 58
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+  notes: Nhãn loạt lần đầu ở khoảng giây 8 (sau giây 5, DSN-C11).
+- id: S02-01-a
+  segment: S02-01
+  span:
+  - 0
+  - 1
+  purpose: 'Manh mối: mèo con kêu suốt ngày'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-MEO-CON
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: mèo con kêu suốt
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S02-02-a
+  segment: S02-02
+  span:
+  - 0
+  - 1
+  purpose: Mèo con kêu để gọi mẹ, mẹ quay lại
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-ME-NAM-DE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: gọi mẹ
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S02-03-a
+  segment: S02-03
+  span:
+  - 0
+  - 1
+  purpose: Mèo lớn nói chuyện với nhau bằng mùi, dáng, chạm mũi
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-CHAM-MUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: mùi, dáng, chạm mũi
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S03-01-a
+  segment: S03-01
+  span:
+  - 0
+  - 1
+  purpose: Trừ khi mèo sống với người
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-VAO-NHA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  focal: e0
+  notes: 'Không nhãn: câu ngắn, để người xem nhìn con mèo bước vào nhà.'
+- id: S03-02-a
+  segment: S03-02
+  span:
+  - 0
+  - 1
+  purpose: Với mèo nhà, bạn giống như mèo mẹ
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-BONG-ME
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: bạn là mèo mẹ
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S03-03-a
+  segment: S03-03
+  span:
+  - 0
+  - 1
+  purpose: 'Mỗi lần được cho ăn, mèo học thêm: kêu là được đáp'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-TU-AN
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: kêu là được đáp
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S03-04-a
+  segment: S03-04
+  span:
+  - 0
+  - 1
+  purpose: 'Tóm lại: tiếng gọi mẹ của mèo con, giữ lại để gọi bạn'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-TOM-LAI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: gọi mẹ, giữ lại gọi bạn
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S04-01-a
+  segment: S04-01
+  span:
+  - 0
+  - 1
+  purpose: 'Lạ hơn nữa: tiếng khóc giấu trong tiếng gừ gừ'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-GOI-SANG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: tiếng khóc trong tiếng gừ
+    color: '#FFC907'
+    font_px: 60
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-NGAC-NHIEN
+    box:
+      x: 6
+      y: 40
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+- id: S04-02-a
+  segment: S04-02
+  span:
+  - 0
+  - 1
+  purpose: 'Thí nghiệm: ai cũng thấy gấp, kể cả người chưa nuôi mèo'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NGUOI-NGHE
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 50 người nghe thử
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S04-03-a
+  segment: S04-03
+  span:
+  - 0
+  - 1
+  purpose: Lọc riêng tiếng khóc ra thì bớt gấp hẳn
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CAT-SONG
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 'bỏ tiếng khóc: bớt gấp'
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S05-01-a
+  segment: S05-01
+  span:
+  - 0
+  - 1
+  purpose: Mỗi nhà một kiểu meo, người sống cùng đoán giỏi hơn
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-HAI-NHA
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: mỗi nhà một kiểu meo
+    color: '#FFC907'
+    font_px: 64
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 7.5
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S05-02-a
+  segment: S05-02
+  span:
+  - 0
+  - 1
+  purpose: 'Việc làm được: nheo mắt, chớp thật chậm'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-CHOP-MAT
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: chớp mắt thật chậm
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+- id: S05-03-a
+  segment: S05-03
+  span:
+  - 0
+  - 1
+  purpose: Mèo chớp lại và lại gần
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MEO-DUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: mèo chớp lại
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 6
+      y: 46
+      w: 20
+      h: 12
+    enter:
+      anim: pop
+      at: 0.4
+      dur_s: 0.4
+      ease: back_out
+  focal: e0
+- id: S05-04-a
+  segment: S05-04
+  span:
+  - 0
+  - 1
+  purpose: Giữ khung trước tập sau
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-MEO-DUI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: mèo chớp lại
+    color: '#FFC907'
+    font_px: 72
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 8
+  - id: e7
+    asset: A-KHI-VUI
+    box:
+      x: 6
+      y: 46
+      w: 20
+      h: 12
+  focal: e0
+- id: S05-05-a
+  segment: S05-05
+  span:
+  - 0
+  - 1
+  purpose: 'Tập sau: đàn voi nhón chân nghe mặt đất'
+  background: '#0B3D91'
+  camera:
+    move: static
+  transition_in: crossfade
+  elements:
+  - id: e0
+    asset: A-DAN-VOI
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e2
+    style: label
+    text: 'Tập sau: voi nghe bằng gì?'
+    color: '#FFC907'
+    font_px: 60
+    box:
+      x: 7
+      y: 12
+      w: 76
+      h: 13
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  focal: e0
+  sfx:
+  - event: enter
+    name: pop
+    target: e2
+- id: S05-06-a
+  segment: S05-06
+  span:
+  - 0
+  - 1
+  purpose: 'Màn kết: logo, lời cảm ơn, nút theo dõi'
+  background: '#0B3D91'
+  focal: e1
+  camera:
+    move: static
+  transition_in: cut
+  elements:
+  - id: e0
+    asset: A-NEN-KET
+    box:
+      x: 0
+      y: 0
+      w: 100
+      h: 100
+  - id: e1
+    asset: A-KHI-LOGO
+    box:
+      x: 17
+      y: 20
+      w: 50
+      h: 28
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  - id: e2
+    text: Cảm ơn bạn đã xem!
+    style: label
+    font_px: 64
+    color: '#FFC907'
+    box:
+      x: 7
+      y: 52
+      w: 76
+      h: 8
+    enter:
+      anim: fade
+      at: 0
+      dur_s: 0.4
+      ease: ease_out
+  - id: e3
+    asset: A-NUT-THEO-DOI
+    box:
+      x: 30
+      y: 64
+      w: 40
+      h: 8
+    enter:
+      anim: pop
+      at: 0.2
+      dur_s: 0.4
+      ease: back_out
+  sfx:
+  - name: pop
+    target: e3
+    event: enter

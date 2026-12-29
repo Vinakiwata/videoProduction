@@ -228,6 +228,11 @@ def test_split_lines_short_opener_and_weak_line_end():
     # video cà phê: không cắt 'gần / như', 'hình / dạng'
     assert f("Ly cà phê đen này gần như không có năng lượng:") == ["Ly cà phê đen này", "gần như không có năng lượng:"]
     assert all(ln.split()[-1] != "hình" for ln in f("Caffeine trong cà phê có hình dạng gần giống chiếc chìa ấy."))
+    # video mèo: không cắt 'không / bao giờ', 'tiếng / khóc'
+    for t in ("Hai con mèo lớn gặp nhau gần như không bao giờ kêu meo với nhau.",
+              "Lạ hơn nữa: khi đói, nhiều con mèo giấu một tiếng khóc vào trong tiếng gừ gừ."):
+        for ln in f(t)[:-1]:
+            assert ln.split()[-1] not in ("không", "tiếng"), f(t)
 
 
 def test_split_lines_keeps_common_two_syllable_words():

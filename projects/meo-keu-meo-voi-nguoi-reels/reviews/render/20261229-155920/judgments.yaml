@@ -1,0 +1,17 @@
+RND-C02:
+  verdict: pass
+  evidence: 'Đối chiếu khung trích (0; 1,5; 26; 42,5; 68 s) với contact.png của 07:
+    cùng bố cục và màu. Khung 0 đủ chữ ''0 tiếng meo'', hai mèo đối mặt (là ảnh bìa);
+    1,5 s camera đã tiến gần, đuôi đổi góc (khung 0 có chuyển động); 26 s mèo ở cửa,
+    người ngồi ghế; 42,5 s sóng gừ có gai khóc, rèm sát mép trên, chăn kẻ ô sát mép
+    dưới; 68 s đàn voi, tai quạt, voi nhỏ đung đưa; 73 s màn kết logo Khỉ Khám Phá.
+    RND-A04 đạt (lần đầu khung voi đứng 4,1 s, đã cho tai voi quạt), RND-A06 PSNR
+    độ sáng ≥ 40 dB. Đo mảng phẳng sát mép: 0/74 khung có hai cạnh đối diện phẳng
+    (lần đầu 4/74 ở phòng ngủ, đã thêm rèm và chăn).'
+  fix: ''
+RND-C03:
+  verdict: pass
+  evidence: '2220 khung, CRF 18, yuv420p, 1080×1920, 30 fps. Xem khung 0 (lông vằn,
+    ria mèo, gạch), 42,5 s (sóng gừ trắng trên nền tối, chấm sao) và 68 s (vòng sóng
+    trên cát): nét, không vỡ khối, không răng cưa.'
+  fix: ''

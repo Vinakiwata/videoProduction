@@ -1,0 +1,83 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (20 khung) và tờ ghép bằng hình thật (19 cảnh SVG
+    đã vẽ, meo_khung.png ở 540 px): mỗi khung một focal là cảnh toàn khung. S01-01
+    hai mèo lớn ngồi trên bờ tường chiếm gần hết bề ngang; S01-03 mèo cam ngửa đầu
+    kêu cạnh chân người; S02-02 mèo mẹ nằm đè mèo con trong giỏ; S03-02 bóng mèo mẹ
+    mờ chồng lên người; S04-02 đồng hồ đo ''gấp''; S05-02 khuôn mặt người nheo mắt
+    và mèo nheo mắt. Không khung nào có hơn 2 thứ tranh chú ý.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời và đúng nguồn: S01-01 hai mèo lớn miệng ngậm (''gần như
+    không bao giờ kêu meo với nhau''); S01-02 mèo hoang ngồi lặng trên mái; S01-03
+    mèo nhà kêu với người, ba bong bóng meo; S02-01 mèo con ngửa đầu kêu ''mi!'';
+    S02-02 mèo mẹ lỡ nằm đè con, quay lại (''khi bị mẹ lỡ nằm đè''); S02-03 hai mèo
+    chạm mũi, đường mùi (''mùi, dáng đứng, cú chạm mũi''); S03-02 bóng mèo mẹ chồng
+    lên người (''bạn giống như mèo mẹ''); S03-03 tiếng kêu → mũi tên → bát hạt (''kêu
+    là được đáp''); S04-01 sóng gừ gừ đều có một vệt nhọn đỏ (tiếng khóc cao giấu
+    trong tiếng gừ); S04-02 bốn người đeo tai nghe, kim đồng hồ ở vùng đỏ; S04-03
+    kéo cắt vệt nhọn, kim tụt về xanh (''lọc riêng tiếng khóc ra, bớt gấp''); S05-02
+    người nheo mắt, mèo nheo lại; S05-05 voi đứng im, nhấc một chân, vòng sóng mặt
+    đất.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '3 SFX có lý do: pop khung 0 cùng hai mèo và chữ ''0 tiếng meo'', pop
+    khi nhãn tập sau hiện, pop khi nút THEO DÕI hiện; ≤ 2 mỗi 10 s; không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style kênh và luật kín khung: mọi khung tràn bốn mép (dây cờ hoặc
+    kệ sách hoặc tủ bếp sát mép trên; sỏi, thước kẻ, gạch sàn hoặc cỏ sát mép dưới);
+    chữ trên tấm nền xanh đậm; Khỉ 3 lần; màn kết có logo + nút.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: 'Chữ là nhãn ngắn ≤ 5 từ: ''0 tiếng meo'', ''im lặng'', ''meo! meo! meo!'',
+    ''học kêu meo từ đâu?'', ''mèo con kêu suốt'', ''gọi mẹ'', ''mùi, dáng, chạm mũi'',
+    ''bạn là mèo mẹ'', ''kêu là được đáp'', ''gọi mẹ, giữ lại gọi bạn'', ''tiếng khóc
+    trong tiếng gừ'', ''50 người nghe thử'', ''bỏ tiếng khóc: bớt gấp'', ''mỗi nhà
+    một kiểu meo'', ''chớp mắt thật chậm'', ''mèo chớp lại'', ''Tập sau: voi nghe
+    bằng gì?''; DSN-A07 đạt.'
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG: một hàm mèo chung (meo.py: ngồi, kêu, nằm
+    khoanh, mèo con; 3 bộ lông) dùng ở 16 cảnh; bong bóng lời, giỏ mây, ống chân người,
+    bát hạt, đồng hồ đo, sóng âm, kéo, nhà nhỏ, voi đều là hàm dùng chung; đã kiểm
+    hình mèo ở 1080 px trước khi vẽ cảnh.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo, không thương hiệu (hộp hạt ghi 'hạt', không tên hãng); mèo,
+    người, voi vẽ chung không nhận dạng; Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Mỗi khung có chuyển động riêng: đuôi hai mèo vẫy so le và đầu nghiêng
+    (S01-01), đuôi vẫy và đèn đường nhấp nháy (S01-02), ba bong bóng meo bật lần lượt
+    (S01-03), dấu hỏi nảy và đầu nghiêng (S01-04), bong bóng ''mi!'' (S02-01), mèo
+    mẹ quay đầu (S02-02), đường mùi chạy (S02-03), cánh cửa lắc và đuôi (S03-01),
+    bóng mèo mẹ hiện mờ (S03-02), mũi tên chạy và cánh tủ (S03-03), hai bong bóng
+    (S03-04), vệt nhọn nhấp nháy và đầu mèo (S04-01), kim đồng hồ rung (S04-02), kéo
+    cắt và kim tụt (S04-03), hai bong bóng nhún (S05-01), mí mắt khép (S05-02), đầu
+    dụi và tim bay (S05-03, giữ 0,6 s), vòng sóng (S05-05).'
+  fix: ''
+DSN-C11:
+  verdict: pass
+  evidence: 'Khung 0 (S01-01-a, ảnh bìa) là đúng vấn đề: hai mèo lớn ngồi đối mặt
+    trên bờ tường, mỗi con cao khoảng 30% khung, cả cặp chiếm khoảng 90% bề ngang;
+    đuôi vẫy ±16°, đầu nghiêng và camera tiến 8% ngay từ khung 0. Chữ móc ''0 tiếng
+    meo'' 3 từ cỡ 100 px, y 12–20,2% (1/3 trên vùng an toàn), không lộ đáp án. Nhãn
+    loạt ''Động vật kỳ lạ #24'' chỉ hiện ở S01-04 (khoảng 8 s). 10 giây đầu đổi hình
+    4 lần: 0 s hai mèo, 3,3 s mèo hoang trên mái, 5,3 s mèo nhà kêu, 8 s dấu hỏi;
+    không sơ đồ trừu tượng.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: con mèo nhà là cùng một mướp cam ở mọi khung có người (S01-03
+    → S05-03); mèo con cam ở giỏ là bản nhỏ của nó; bếp dùng chung một nền ở S01-03,
+    S01-04, S03-02, S03-03; đồng hồ đo ''gấp'' cùng hình ở S04-02 (đỏ) và S04-03 (xanh);
+    S05-03 → S05-04 giữ khung.'
+  fix: ''
