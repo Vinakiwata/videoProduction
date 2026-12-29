@@ -1,0 +1,40 @@
+PKG-C01:
+  verdict: pass
+  evidence: 'thumbnail.jpg (khung 0, 1080×1920, 189 KB) thu về 108×192: chữ ''0 tiếng
+    meo'' đọc được, hai mèo cam và xám đối mặt nhận ra ngay. Ảnh đúng nội dung (0–3,07
+    s).'
+  fix: ''
+PKG-C02:
+  verdict: pass
+  evidence: 'Tiêu đề ''Mèo lớn gần như không kêu meo với nhau, chỉ kêu với bạn'' 55
+    ký tự, nêu vấn đề không nêu lý do (đáp án ''bạn giống như mèo mẹ'' giữ kín theo
+    luật 28/12/2026), từ khoá ''mèo'', ''kêu meo'', trùng chữ bìa ''0 tiếng meo''
+    và câu mở S01-01; TikTok hỏi đúng câu móc, không lộ đáp án; Reels gợi việc làm
+    được (chớp mắt chậm, đúng S05-02). Hashtag ≤ 5 mỗi nền tảng, YouTube có #shorts,
+    #dongvat ghi vào hashtag.yaml.'
+  fix: ''
+PKG-C03:
+  verdict: pass
+  evidence: 'youtube.txt: câu móc nghịch lý, rồi ý chính đúng thứ tự video (mèo con
+    kêu gọi mẹ, mèo lớn nói bằng mùi/dáng/chạm mũi, mèo nhà coi bạn như mèo mẹ, kêu
+    là được đáp, tóm lại; tiếng khóc giấu trong tiếng gừ với thí nghiệm 50 người nghe;
+    mỗi nhà một kiểu meo; chớp mắt chậm), câu hỏi gốc ''Vì sao mèo kêu meo với người?''
+    làm từ khoá, tập sau đàn voi; dòng nguồn rút gọn 7 nguồn không trùng tên, link
+    đủ ở nguon_tham_khao.txt (PKG-A06 đạt). Có subtitles.en.srt 26 cue cùng mốc phụ
+    đề Việt. Đọc lại không thấy lỗi chính tả hay câu lặp.'
+  fix: ''
+PKG-C04:
+  verdict: pass
+  evidence: 'Theo quyết định 08/12/2026 của chủ dự án: không đóng nhãn trong video;
+    chủ dự án tự bật khai báo AI trên từng nền tảng.'
+  fix: ''
+PKG-C05:
+  verdict: na
+  evidence: brief.is_advertising = false; không nêu tên hãng thức ăn hay sản phẩm
+    nào trong video và chữ đăng.
+  fix: ''
+PKG-C07:
+  verdict: pass
+  evidence: made_for_kids = false theo khán giả brief (học sinh trung học và người
+    lớn), có lý do trong metadata.yaml.
+  fix: ''

@@ -3,10 +3,11 @@
 Mỗi video đã qua cổng `package` được xuất bằng `python -m vp xuat projects/<dự án>`.
 Giải nén file zip rồi mở `UPLOAD.md` để tải lên YouTube Shorts / TikTok / Reels.
 
-Tổng cộng: **67** video.
+Tổng cộng: **68** video.
 
 | Ảnh bìa | Video | Thời lượng | Điểm QC | Cổng | Ngày xuất | Gói đăng |
 |---|---|---|---|---|---|---|
+| <img src="meo-keu-meo-voi-nguoi-reels/thumbnail.jpg" width="60"> | **Mèo lớn gần như không kêu meo với nhau, chỉ kêu với bạn** (`meo-keu-meo-voi-nguoi-reels`) | 74,0 giây | 87/100 | 12/12 | 2026-12-29 | [meo-keu-meo-voi-nguoi-reels_goi_dang.zip](meo-keu-meo-voi-nguoi-reels/meo-keu-meo-voi-nguoi-reels_goi_dang.zip) (15,7 MB) |
 | <img src="meo-keu-meo-voi-nguoi/thumbnail.jpg" width="60"> | **Mèo lớn gần như không kêu meo với nhau, chỉ kêu với bạn** (`meo-keu-meo-voi-nguoi`) | 74,3 giây | 87/100 | 12/12 | 2026-12-29 | [meo-keu-meo-voi-nguoi_goi_dang.zip](meo-keu-meo-voi-nguoi/meo-keu-meo-voi-nguoi_goi_dang.zip) (15,7 MB) |
 | <img src="ca-phe-tinh-reels/thumbnail.jpg" width="60"> | **Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn** (`ca-phe-tinh-reels`) | 73,0 giây | 87/100 | 12/12 | 2026-12-28 | [ca-phe-tinh-reels_goi_dang.zip](ca-phe-tinh-reels/ca-phe-tinh-reels_goi_dang.zip) (14,8 MB) |
 | <img src="ca-phe-tinh/thumbnail.jpg" width="60"> | **Cà phê gần như 0 calo mà vẫn làm bạn tỉnh hẳn** (`ca-phe-tinh`) | 73,1 giây | 87/100 | 12/12 | 2026-12-28 | [ca-phe-tinh_goi_dang.zip](ca-phe-tinh/ca-phe-tinh_goi_dang.zip) (14,8 MB) |

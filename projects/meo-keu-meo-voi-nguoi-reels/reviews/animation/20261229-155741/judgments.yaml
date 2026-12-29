@@ -1,0 +1,58 @@
+ANI-C01:
+  verdict: pass
+  evidence: 'Storyboard 24 asset = assets.yaml 24 mục: 19 cảnh SVG (canh.py, mèo vẽ
+    bằng hàm chung meo.py), nút THEO DÕI, 4 PNG linh vật chép từ kho kênh (màn kết
+    dùng logo Khỉ Khám Phá cho bản Reels) (ANI-A07 đạt). Ghép đủ 20 khung bằng hình
+    thật theo toạ độ storyboard (/tmp/meo_ghep.png).'
+  fix: ''
+ANI-C02:
+  verdict: pass
+  evidence: 'Đã xem tờ ghép 20 khung: hai mèo mướp cam và xám đối mặt trên bờ tường
+    gạch dưới dây cờ (khung 0, chữ ''0 tiếng meo''); mèo hoang xám ngồi bờ kè đêm
+    trăng, đèn đường; mèo cam há miệng kêu cạnh chân người với ba bóng ''meo!''; mèo
+    cam ngồi to, dấu hỏi vàng, Khỉ thắc mắc góc trái; ba mèo con trong ổ mây kêu ''mi!'';
+    mèo mẹ xám nằm, mèo con kêu; hai mèo lớn chạm mũi, nét đứt mùi; mèo vào cửa nhà
+    có người ngồi ghế; bóng mèo mẹ mờ sau chân người; mèo kêu → mũi tên tới bát ăn;
+    hai khung so sánh mẹ/người; tiếng gừ có gai tiếng khóc đỏ; 4 người đeo tai nghe
+    với đồng hồ đo lệch đỏ; kéo cắt gai, kim lùi về xanh; hai nhà hai kiểu meo; mặt
+    người nheo mắt; mèo chớp lại với tim; đàn voi trên đất có vòng sóng; màn kết logo,
+    nút. Vật chính trong vùng an toàn; mép trên có dây cờ/kệ sách/tủ, mép dưới có
+    gạch/sàn/thảm/thước, không mép phẳng đối diện (lần render đầu đo 4/74 khung phẳng
+    ở phòng ngủ tiếng gừ: đã thêm rèm sát mép trên và chăn kẻ ô sát mép dưới). Ma
+    mèo mẹ dùng nhóm opacity 0,3, không trùng thuộc tính.'
+  fix: ''
+ANI-C03:
+  verdict: pass
+  evidence: 'Chuyển động chu kỳ khác nhau, mang nghĩa: đuôi hai mèo vẫy 1,1/1,4 s
+    và đầu nghiêng 1,8/2,1 s ở khung 0 (khung 0 chuyển động ngay); đuôi mèo hoang
+    1,6 s, đèn đường nhấp nháy 1,2 s; ba bóng ''meo!'' hiện so le 0,9/1,1/1,3 s; dấu
+    hỏi nảy 1,2 s, đầu mèo nghiêng 1,6 s; ''mi!'' so le 0,7/0,9/1,1 s; nét mùi trôi
+    (dashflow) khi chạm mũi, đuôi 1,2/1,5 s; cửa khép mở 2,0 s; bóng mèo mẹ mờ đậm
+    1,6 s; vòng đường tới bát (dashflow); tiếng gừ trôi, gai khóc nhấp nháy; kim đồng
+    hồ dao động; mắt chớp chậm; tim bay lên; vòng sóng dưới chân voi lan ra, tai voi
+    lớn quạt ±14° 1,3 s, hai voi nhỏ đung đưa 1,7/2,1 s (lần render đầu khung voi
+    đứng 4,1 s, QC sau đó đo 4,5 s).'
+  fix: ''
+ANI-C04:
+  verdict: pass
+  evidence: 'Mỗi khung một chuyển động chính gắn lời: đuôi vẫy im lặng (''gần như
+    không bao giờ kêu meo''); bóng meo hiện (''kêu meo với bạn cả ngày''); dấu hỏi
+    nảy (''học kêu meo từ đâu?''); ''mi!'' (''kêu suốt ngày''); nét mùi (''bằng mùi…
+    cú chạm mũi''); cửa mở (''sống với người''); bóng mèo mẹ hiện (''bạn giống như
+    mèo mẹ''); đường tới bát (''kêu là được đáp''); gai khóc trong sóng gừ (''giấu
+    một tiếng khóc''); kim lệch đỏ (''gấp gáp''); kéo cắt, kim về xanh (''bớt gấp
+    hẳn''); mắt chớp (''chớp thật chậm''); vòng sóng mặt đất (''truyền qua mặt đất'').'
+  fix: ''
+ANI-C05:
+  verdict: pass
+  evidence: Cảnh dùng brand + scene_palette, ≤ 16 màu (ANI-A03 đạt; ve_hinh.py tự
+    gộp màu ít dùng nhất vào màu gần nhất khi một cảnh vượt 16, áp cho 5 cảnh 17–18
+    màu); hồng = đỏ có fill-opacity; nút dùng màu nhận diện; dùng chung hàm meo(),
+    meo_nam(), head(), voi(), mep_tren()/mep_duoi().
+  fix: ''
+ANI-C06:
+  verdict: pass
+  evidence: Mọi hình là SVG vector, viewBox 540×960 cho cảnh toàn khung; nút 520×185;
+    linh vật PNG 512 px hiện ≤ 216 px; chữ 'meo!', 'mi!', '?' trong cảnh dùng font
+    Be Vietnam Pro.
+  fix: ''
