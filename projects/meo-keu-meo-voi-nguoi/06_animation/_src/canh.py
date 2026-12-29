@@ -1388,6 +1388,7 @@ def c_goi_sang(p="gs"):
     o += f'<path d="M84 700 q10 6 20 0 M124 700 q10 6 20 0" stroke="{BROWN_D}" stroke-width="4" fill="none"{RC}/>'
     o += M.meo(330, 740, 0.9, "ngoi", "cam", flip=True, mood="nheo", tail_id="duoi", head_id="dau")
     o += f'<rect x="40" y="300" width="460" height="200" rx="26" fill="{NAVY}" fill-opacity="0.55"/>' + song_am(70, 470, 400, 26, True, p=p)
+    o += mep_dem(True)
     return svg(defs(p), o)
 
 
@@ -1470,7 +1471,7 @@ def c_meo_dui(p="mdu"):
     return svg(defs(p), o)
 
 
-def voi(x, y, s=1.0, flip=False, raise_foot=False):
+def voi(x, y, s=1.0, flip=False, raise_foot=False, ear_id=None):
     """Voi châu Phi nhìn nghiêng: thân, đầu, tai lớn, vòi buông, ngà, 4 chân (một chân trước nhấc lên)."""
     sg = -1 if flip else 1
     T = lambda px, py: (x + sg * px * s, y - py * s)
@@ -1493,7 +1494,8 @@ def voi(x, y, s=1.0, flip=False, raise_foot=False):
     tk = [T(*q) for q in ((178, 130), (212, 96), (236, 104))]
     o += f'<path d="{M._cr(tk, False)}" stroke="{W}" stroke-width="{10 * s:.1f}" fill="none"{RC}/>'
     ear = [T(*q) for q in ((100, 250), (60, 240), (40, 180), (60, 120), (110, 120), (130, 180))]
-    o += f'<path d="{M._cr(ear)}" fill="{GR2}" stroke="{GR3}" stroke-width="{3.5 * s:.1f}"/>'
+    _ear = f'<path d="{M._cr(ear)}" fill="{GR2}" stroke="{GR3}" stroke-width="{3.5 * s:.1f}"/>'
+    o += g(ear_id, _ear) if ear_id else _ear
     e = T(170, 200); o += f'<circle cx="{e[0]:.1f}" cy="{e[1]:.1f}" r="{6 * s:.1f}" fill="{NAVY}"/>'
     tl = [T(*q) for q in ((-140, 190), (-162, 140), (-160, 100))]
     o += f'<path d="{M._cr(tl, False)}" stroke="{GR3}" stroke-width="{6 * s:.1f}" fill="none"{RC}/>'
@@ -1506,7 +1508,7 @@ def c_dan_voi(p="dv"):
     o += f'<circle cx="430" cy="240" r="60" fill="{YB}"/>'
     o += f'<rect x="-10" y="560" width="560" height="410" fill="{SAND2}"/>' + E(270, 560, 400, 40, G1, ' fill-opacity="0.6"')
     o += g("song", "".join(E(270, 760, rx, rx * 0.22, "none", f' stroke="{BROWN}" stroke-width="5" stroke-opacity="{0.8 - k * 0.18:.2f}"') for k, rx in enumerate((90, 160, 230, 300))))
-    o += voi(150, 660, 0.5, True) + voi(390, 670, 0.5, False) + voi(240, 830, 0.85, False, raise_foot=True)
+    o += g("voi1", voi(150, 660, 0.5, True)) + g("voi2", voi(390, 670, 0.5, False)) + voi(240, 830, 0.85, False, raise_foot=True, ear_id="tai")
     o += "".join(f'<path d="M{x} 960 l8 -40 l8 40Z" fill="{G3}"/>' for x in range(0, 540, 24))
     return svg(defs(p), o)
 
@@ -1549,6 +1551,6 @@ MOTION = {
     "A-HAI-NHA": [_B("b1", 8, 0, 1.1), _B("b2", -8, 0, 1.3)],
     "A-CHOP-MAT": [_P("mi180", 0.0, 1.6), _P("mi360", 0.0, 1.6), _SW("duoi", tail_c(270, 880, 0.95), 12, 1.4)],
     "A-MEO-DUI": [_SW("dau", head_c(200, 820, 1.15), 9, 1.1), _B("tim", 14, 0, 1.4), _SW("duoi", tail_c(200, 820, 1.15), 12, 1.3)],
-    "A-DAN-VOI": [_P("song", 0.2, 1.0)],
+    "A-DAN-VOI": [_P("song", 0.2, 1.0), _SW("tai", (240 + 110 * 0.85, 830 - 185 * 0.85), 14, 1.3), _B("voi1", 6, 6, 1.7), _B("voi2", 6, -6, 2.1)],
     "A-NEN-KET": [_B("leaves", 3, 5, 2.2)],
 }

@@ -1,0 +1,593 @@
+assets:
+- id: A-HAI-MEO
+  file: assets/A-HAI-MEO.svg
+  kind: scene
+  description: 'Khung 0: sân sau ban ngày, hai con mèo lớn (mướp cam và mướp xám) ngồi đối mặt trên bờ tường gạch, miệng ngậm, đuôi vẫy, đầu nghiêng nhẹ; cây, mây, dây cờ sát mép trên, sỏi sát mép dưới'
+  layers:
+  - duoi1
+  - dau1
+  - duoi2
+  - dau2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: duoi1
+    recipe: swing
+    center:
+    - 47.6
+    - 557.7
+    deg: 16
+    period_s: 1.1
+  - layer: duoi2
+    recipe: swing
+    center:
+    - 492.4
+    - 557.7
+    deg: 16
+    period_s: 1.4
+  - layer: dau1
+    recipe: swing
+    center:
+    - 173.0
+    - 409.5
+    deg: 5
+    period_s: 1.8
+  - layer: dau2
+    recipe: swing
+    center:
+    - 367.0
+    - 409.5
+    deg: 5
+    period_s: 2.1
+- id: A-MEO-HOANG
+  file: assets/A-MEO-HOANG.svg
+  kind: scene
+  description: 'Mái nhà ban đêm: trời sao, trăng, đèn đường vàng; con mèo mướp xám ngồi lặng trên mái ngói, đuôi vẫy chậm'
+  layers:
+  - den
+  - duoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: duoi
+    recipe: swing
+    center:
+    - 302.8
+    - 541.4
+    deg: 14
+    period_s: 1.6
+  - layer: den
+    recipe: pulse_opacity
+    lo: 0.35
+    hi: 1.0
+    period_s: 1.2
+- id: A-MEO-KEU
+  file: assets/A-MEO-KEU.svg
+  kind: scene
+  description: 'Bếp: mèo mướp cam ngồi cạnh ống chân người, ngửa đầu há miệng kêu; ba bong bóng "meo!" bật lần lượt'
+  layers:
+  - duoi
+  - meo1
+  - meo2
+  - meo3
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: duoi
+    recipe: swing
+    center:
+    - 103.4
+    - 754.3
+    deg: 14
+    period_s: 0.9
+  - layer: meo1
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.9
+  - layer: meo2
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.1
+  - layer: meo3
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.3
+- id: A-MEO-HOI
+  file: assets/A-MEO-HOI.svg
+  kind: scene
+  description: 'Bếp: mèo mướp cam ngồi lớn ở giữa, đầu nghiêng; dấu hỏi vàng lớn nảy'
+  layers:
+  - duoi
+  - dau
+  - hoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: duoi
+    recipe: swing
+    center:
+    - 135.0
+    - 747.5
+    deg: 12
+    period_s: 1.3
+  - layer: hoi
+    recipe: bob
+    amp: 10
+    ax: 0
+    period_s: 1.2
+  - layer: dau
+    recipe: swing
+    center:
+    - 300.0
+    - 552.5
+    deg: 7
+    period_s: 1.6
+- id: A-MEO-CON
+  file: assets/A-MEO-CON.svg
+  kind: scene
+  description: 'Phòng khách: giỏ mây có ba mèo con (cam, xám, trắng) ngửa đầu kêu; bong bóng "mi!" nhỏ bật lần lượt'
+  layers:
+  - mi1
+  - mi2
+  - mi3
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mi1
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.7
+  - layer: mi2
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.9
+  - layer: mi3
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.1
+- id: A-ME-NAM-DE
+  file: assets/A-ME-NAM-DE.svg
+  kind: scene
+  description: 'Giỏ mây: mèo mẹ mướp xám nằm khoanh lỡ đè lên mèo con cam, mèo con ló đầu kêu "mi!", mèo mẹ nhổm đầu quay lại'
+  layers:
+  - dau
+  - mi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mi
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.8
+  - layer: dau
+    recipe: swing
+    center:
+    - 390.2
+    - 679.8
+    deg: 10
+    period_s: 1.4
+- id: A-CHAM-MUI
+  file: assets/A-CHAM-MUI.svg
+  kind: scene
+  description: 'Sân sau: hai mèo lớn (cam và trắng đốm) chụm mũi vào nhau trên bờ tường; ba đường mùi nét đứt trắng chạy giữa hai mũi'
+  layers:
+  - duoi1
+  - duoi2
+  - mui
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mui
+    recipe: dashflow
+    speed: 60
+  - layer: duoi1
+    recipe: swing
+    center:
+    - 62.6
+    - 577.7
+    deg: 14
+    period_s: 1.2
+  - layer: duoi2
+    recipe: swing
+    center:
+    - 477.4
+    - 577.7
+    deg: 14
+    period_s: 1.5
+- id: A-VAO-NHA
+  file: assets/A-VAO-NHA.svg
+  kind: scene
+  description: 'Phòng khách: cửa mở ra vườn, mèo mướp cam ngồi ở ngưỡng cửa; người áo xanh lá ngồi ghế bành xanh'
+  layers:
+  - cua
+  - duoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: cua
+    recipe: swing
+    center:
+    - 210
+    - 510
+    deg: 6
+    period_s: 2.0
+  - layer: duoi
+    recipe: swing
+    center:
+    - 51.0
+    - 704.5
+    deg: 16
+    period_s: 1.1
+- id: A-BONG-ME
+  file: assets/A-BONG-ME.svg
+  kind: scene
+  description: 'Bếp: ống chân người, bóng mờ một con mèo mẹ lớn chồng lên người; mèo cam ngồi ngửa đầu kêu'
+  layers:
+  - me
+  - duoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: me
+    recipe: pulse_opacity
+    lo: 0.3
+    hi: 1.0
+    period_s: 1.6
+  - layer: duoi
+    recipe: swing
+    center:
+    - 68.0
+    - 756.0
+    deg: 14
+    period_s: 1.0
+- id: A-TU-AN
+  file: assets/A-TU-AN.svg
+  kind: scene
+  description: 'Bếp: cánh tủ trên mở, hộp hạt đỏ; mèo cam kêu "meo!", mũi tên nét đứt vàng chạy từ tiếng kêu tới bát hạt đầy'
+  layers:
+  - cua
+  - duoi
+  - vong
+  - meo1
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: vong
+    recipe: dashflow
+    speed: 80
+  - layer: meo1
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.9
+  - layer: duoi
+    recipe: swing
+    center:
+    - 58.0
+    - 756.0
+    deg: 14
+    period_s: 1.0
+  - layer: cua
+    recipe: swing
+    center:
+    - 190
+    - 120
+    deg: 5
+    period_s: 1.6
+- id: A-TOM-LAI
+  file: assets/A-TOM-LAI.svg
+  kind: scene
+  description: 'Hai nửa: trái mèo con kêu với mèo mẹ; phải mèo lớn kêu với ống chân người; cùng một bong bóng "meo!"'
+  layers:
+  - duoi
+  - b1
+  - b2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: b1
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 1.0
+  - layer: b2
+    recipe: pulse_opacity
+    lo: 0.1
+    hi: 1.0
+    period_s: 1.0
+  - layer: duoi
+    recipe: swing
+    center:
+    - 293.8
+    - 745.5
+    deg: 14
+    period_s: 1.1
+- id: A-GOI-SANG
+  file: assets/A-GOI-SANG.svg
+  kind: scene
+  description: 'Phòng ngủ sáng sớm: người ngủ trên gối, mèo cam ngồi cạnh gối nheo mắt; khung sóng âm gừ gừ trắng với một vệt nhọn đỏ nhấp nháy'
+  layers:
+  - duoi
+  - dau
+  - gs_gai
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: gs_gai
+    recipe: pulse_opacity
+    lo: 0.15
+    hi: 1.0
+    period_s: 0.7
+  - layer: duoi
+    recipe: swing
+    center:
+    - 412.8
+    - 709.4
+    deg: 12
+    period_s: 1.3
+  - layer: dau
+    recipe: swing
+    center:
+    - 294.0
+    - 569.0
+    deg: 6
+    period_s: 1.5
+- id: A-NGUOI-NGHE
+  file: assets/A-NGUOI-NGHE.svg
+  kind: scene
+  description: 'Phòng thí nghiệm: bốn người đeo tai nghe nhăn mặt; đồng hồ đo "gấp" xanh → đỏ, kim rung ở vùng đỏ'
+  layers:
+  - kim
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: kim
+    recipe: swing
+    center:
+    - 270
+    - 470
+    deg: 8
+    period_s: 0.6
+- id: A-CAT-SONG
+  file: assets/A-CAT-SONG.svg
+  kind: scene
+  description: 'Phòng thí nghiệm: khung sóng âm, chiếc kéo cắt vệt nhọn đỏ, đồng hồ đo kim tụt về vùng xanh'
+  layers:
+  - cs_gai
+  - keo
+  - kim
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: keo
+    recipe: bob
+    amp: 14
+    ax: -10
+    period_s: 0.8
+  - layer: cs_gai
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 0.8
+  - layer: kim
+    recipe: swing
+    center:
+    - 270
+    - 700
+    deg: 6
+    period_s: 1.2
+- id: A-HAI-NHA
+  file: assets/A-HAI-NHA.svg
+  kind: scene
+  description: Hai ngôi nhà nhỏ trên bờ tường, mỗi nhà một con mèo và một bong bóng meo khác màu (vàng, xanh lá) nhún so le
+  layers:
+  - b1
+  - b2
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: b1
+    recipe: bob
+    amp: 8
+    ax: 0
+    period_s: 1.1
+  - layer: b2
+    recipe: bob
+    amp: -8
+    ax: 0
+    period_s: 1.3
+- id: A-CHOP-MAT
+  file: assets/A-CHOP-MAT.svg
+  kind: scene
+  description: Cận cảnh khuôn mặt người nheo mắt, mí mắt khép chậm; bên dưới mèo cam cũng nheo mắt
+  layers:
+  - mi180
+  - mi360
+  - duoi
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: mi180
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.6
+  - layer: mi360
+    recipe: pulse_opacity
+    lo: 0.0
+    hi: 1.0
+    period_s: 1.6
+  - layer: duoi
+    recipe: swing
+    center:
+    - 182.6
+    - 847.7
+    deg: 12
+    period_s: 1.4
+- id: A-MEO-DUI
+  file: assets/A-MEO-DUI.svg
+  kind: scene
+  description: 'Phòng khách: mèo cam nhắm mắt dụi đầu vào bàn tay người từ bên phải đưa vào; tim đỏ bay lên'
+  layers:
+  - duoi
+  - dau
+  - tim
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: dau
+    recipe: swing
+    center:
+    - 246.0
+    - 601.5
+    deg: 9
+    period_s: 1.1
+  - layer: tim
+    recipe: bob
+    amp: 14
+    ax: 0
+    period_s: 1.4
+  - layer: duoi
+    recipe: swing
+    center:
+    - 94.2
+    - 780.9
+    deg: 12
+    period_s: 1.3
+- id: A-DAN-VOI
+  file: assets/A-DAN-VOI.svg
+  kind: scene
+  description: 'Đồng cỏ khô: ba con voi đứng im, con trước nhấc một chân trước; các vòng sóng lan trên mặt đất'
+  layers:
+  - song
+  - voi1
+  - voi2
+  - tai
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: song
+    recipe: pulse_opacity
+    lo: 0.2
+    hi: 1.0
+    period_s: 1.0
+  - layer: tai
+    recipe: swing
+    center:
+    - 333.5
+    - 672.8
+    deg: 14
+    period_s: 1.3
+  - layer: voi1
+    recipe: bob
+    amp: 6
+    ax: 6
+    period_s: 1.7
+  - layer: voi2
+    recipe: bob
+    amp: 6
+    ax: -6
+    period_s: 2.1
+- id: A-NEN-KET
+  file: assets/A-NEN-KET.svg
+  kind: scene
+  description: 'Màn kết kín khung: tường xanh, cửa sổ mây, kệ sách, dây cờ sát mép trên, bàn gỗ có sách, chậu cây, điện thoại, bút chì và tẩy sát mép dưới'
+  layers:
+  - leaves
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+  motion:
+  - layer: leaves
+    recipe: bob
+    amp: 3
+    ax: 5
+    period_s: 2.2
+- id: A-NUT-THEO-DOI
+  file: assets/A-NUT-THEO-DOI.svg
+  kind: ui
+  description: Nút bo tròn vàng chữ "THEO DÕI" màu tối, tự thiết kế
+  layers:
+  - button
+  - label
+  source: Thiết kế gốc — SVG viết bằng code trong dây chuyền videoProduction
+  license: Thuộc chủ dự án (không dùng tài nguyên bên thứ ba)
+  notes: ''
+- id: A-KHI-THAM-HOI
+  file: assets/A-KHI-THAM-HOI.png
+  kind: mascot
+  description: Khỉ thắc mắc — mèo học kêu meo từ đâu?
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'tham-hoi' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-NGAC-NHIEN
+  file: assets/A-KHI-NGAC-NHIEN.png
+  kind: mascot
+  description: Khỉ ngạc nhiên — tiếng khóc giấu trong tiếng gừ gừ
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'ngac-nhien' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-VUI
+  file: assets/A-KHI-VUI.png
+  kind: mascot
+  description: Khỉ vui — chớp mắt chậm với mèo
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'vui-mung' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+- id: A-KHI-LOGO
+  file: assets/A-KHI-LOGO.png
+  kind: mascot
+  description: Logo tròn Khỉ Hỏi Vì Sao — cảnh kết
+  layers: []
+  source: Bộ nhận diện kênh — linh vật, biểu cảm 'logo' (chép từ brand.mascot, không sửa)
+  license: Thuộc chủ dự án (bộ nhận diện do chủ dự án cung cấp)
+  notes: ''
+motion_defaults:
+  note: Áp dụng khi storyboard không ghi ease. Tool 07 bắt buộc dùng; không có chuyển động tuyến tính trừ typewriter (bản chất là gõ từng ký tự).
+  enter:
+    fade: ease_out
+    draw: ease_in_out
+    pop: back_out
+    drop: ease_in
+    scale_in: ease_out
+    slide: ease_out
+    typewriter: steps
+  exit:
+    fade: ease_in
+    scale_out: back_in
+    slide: ease_in
+  loop:
+    bob: sine_in_out
+    wiggle: sine_in_out
+    pulse: sine_in_out
+    shimmer: sine_in_out
+    flow: linear_seamless
+    rotate: linear_seamless

@@ -51,8 +51,19 @@ if __name__ == "__main__":
         cid = "clip-" + k.lower()
         A[k] = (m.group(1) + f'<defs><clipPath id="{cid}"><rect x="{x0}" y="{y0}" width="{w0}" height="{h0}"/></clipPath></defs>'
                 f'<g clip-path="url(#{cid})">\n' + v[m.end():].replace("\n</svg>", "\n</g>\n</svg>"))
+    def _gom_mau(v, toi_da=16):
+        """Cảnh quá 16 màu: đổi màu ít dùng nhất sang màu còn lại gần nhất (RGB) cho tới khi đủ luật."""
+        import collections
+        while True:
+            c = collections.Counter(x.upper() for x in _re.findall(r"#[0-9A-Fa-f]{6}", v))
+            if len(c) <= toi_da:
+                return v
+            hiem = min(c, key=lambda x: (c[x], x))
+            rgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+            gan = min((x for x in c if x != hiem), key=lambda x: sum((a - b) ** 2 for a, b in zip(rgb(x), rgb(hiem))))
+            v = _re.sub(hiem, gan, v, flags=_re.I)
     for k, v in A.items():
-        (out / f"{k}.svg").write_text(v, encoding="utf-8")
+        (out / f"{k}.svg").write_text(_gom_mau(v), encoding="utf-8")
     man_f = out.parent / "assets.yaml"
     if man_f.is_file() and out == OUT:
         man = yaml.safe_load(man_f.read_text(encoding="utf-8"))
