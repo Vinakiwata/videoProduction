@@ -1,0 +1,78 @@
+DSN-C02:
+  verdict: pass
+  evidence: 'Đã xem storyboard.png (21 khung) và tờ ghép bằng hình thật (20 cảnh SVG,
+    meo_khung.png ở 540 px): mỗi khung một focal là cảnh toàn khung. S01-01 hai mèo
+    lớn trên bờ tường chiếm gần hết bề ngang; S01-03 mèo cam dựng đuôi ngửa đầu kêu
+    trước cửa có chân người; S03-02 ba dải nhịp xếp trên–dưới; S04-03 hai cánh cửa
+    chủ nam/nữ; S05-03 ba vòng sáng ở bát, cửa, chân người. Không khung nào có hơn
+    2 thứ tranh chú ý.'
+  fix: ''
+DSN-C03:
+  verdict: pass
+  evidence: 'Hình khớp lời và nguồn: S01-01 hai mèo miệng ngậm (''gần như không kêu
+    meo với nhau''); S01-02 trái hai mèo dựng đuôi, phải mèo trắng lông dựng khè (''dựng
+    đuôi chào… gừ, khè''); S01-03 cửa mở, chân người, mèo chạy ra kêu; S01-04 mèo
+    hoang lặng trên mái; S02-01 bốn mèo con kêu; S02-02 mèo con lạc ngoài giỏ kêu,
+    mẹ quay đầu lại; S02-03 ba dáng lớn dần, bong bóng nhỏ dần rồi chỉ còn vòng trống;
+    S03-01 tay người đưa vào; S03-02 ba nhịp cơm, cửa, vuốt ve; S03-03 mèo con–mẹ
+    và mèo lớn–người cùng dáng; S04-01 nét sóng cao màu cam trong sóng gừ trầm; S04-02
+    sóng mèo cạnh sóng em bé khóc gần trùng, ba người nhíu mày; S04-03 bốn bong bóng
+    quanh chủ nam, hai quanh chủ nữ (nam 4,3 · nữ 1,8); S04-04 chủ mải điện thoại,
+    mèo che màn hình; S05-01 dấu tích ở mèo nhà, dấu hỏi ở mèo lạ; S05-03 bát, cửa,
+    chân người lần lượt sáng; S05-05 quạ nhìn người đội mũ.'
+  fix: ''
+DSN-C04:
+  verdict: pass
+  evidence: '5 SFX có lý do: pop khung 0 cùng hai mèo và chữ móc; pop khi mèo kêu
+    ''meo!'' ở cửa (S01-03); pop ở nhịp ''kêu là được việc'' (S03-02); pop khi nhãn
+    tập sau hiện; pop khi nút THEO DÕI hiện; ≤ 2 mỗi 10 s; không đè từ khoá.'
+  fix: ''
+DSN-C05:
+  verdict: pass
+  evidence: 'Theo style kênh và luật kín khung: mọi khung tràn bốn mép (dây cờ, kệ
+    sách hoặc tủ bếp sát mép trên; sỏi, thước kẻ, gạch sàn hoặc thảm sát mép dưới);
+    chữ trên tấm nền xanh đậm; Khỉ 3 lần; màn kết có logo + nút.'
+  fix: ''
+DSN-C06:
+  verdict: pass
+  evidence: Chữ là nhãn ngắn ≤ 5 từ lấy từ on_screen_text của kịch bản (đổi 'trừ khi
+    có người' thành 'khi có người' cho đủ thời gian đọc 2,0 s); DSN-A07 đạt.
+  fix: ''
+DSN-C07:
+  verdict: pass
+  evidence: 'Mọi asset đã vẽ thử bằng SVG: một hàm mèo chung (meo.py: ngồi, kêu, nằm,
+    mèo con; đuôi cuộn hoặc dựng; lông dựng khi khè; 3 bộ lông) dùng ở 18 cảnh; bong
+    bóng, giỏ mây, ống chân người, tay người, người đứng nam/nữ, bát, sóng âm, đầu
+    đeo tai nghe, quạ là hàm dùng chung.'
+  fix: ''
+DSN-C08:
+  verdict: pass
+  evidence: Không logo, không thương hiệu; mèo, người, quạ vẽ chung không nhận dạng;
+    Khỉ là linh vật kênh.
+  fix: ''
+DSN-C09:
+  verdict: pass
+  evidence: 'Mỗi khung có chuyển động riêng: đuôi vẫy và đầu nghiêng (S01-01), đuôi
+    dựng rung và đầu khè giật (S01-02), cửa lắc và bong bóng (S01-03), đuôi và đèn
+    (S01-04), dấu hỏi nảy (S01-05), bong bóng ''mi!'' lần lượt (S02-01), mẹ quay đầu
+    (S02-02), bong bóng nhỏ dần (S02-03), tay đưa vào (S03-01), ba nhịp sáng lần lượt
+    (S03-02), hai bong bóng (S03-03), nét cam nhấp nháy (S04-01), hai nét sóng (S04-02),
+    bong bóng bật theo nhịp nhanh ở chủ nam, chậm ở chủ nữ (S04-03), ba bong bóng
+    to dần (S04-04), dấu tích và dấu hỏi (S05-01), mèo con mờ dần (S05-02), ba vòng
+    sáng lần lượt (S05-03, giữ 1 s), mắt quạ và đường nhìn chạy (S05-05).'
+  fix: ''
+DSN-C11:
+  verdict: pass
+  evidence: 'Khung 0 (S01-01-a, ảnh bìa) là đúng vấn đề: hai mèo lớn đối mặt trên
+    bờ tường, mỗi con cao khoảng 30% khung, cả cặp chiếm khoảng 90% bề ngang; đuôi
+    vẫy ±16°, đầu nghiêng và camera tiến 8% ngay từ khung 0. Chữ móc ''không kêu meo?''
+    cỡ 96 px ở y 12–26% (1/3 trên vùng an toàn), không lộ đáp án. Nhãn loạt ''Động
+    vật kỳ lạ #24'' chỉ hiện ở S01-05 (khoảng 11 s). 10 giây đầu đổi hình 4 lần: 0
+    s hai mèo, 3,1 s đuôi/khè, 5,6 s mở cửa, 8,3 s mèo hoang; không sơ đồ trừu tượng.'
+  fix: ''
+DSN-C10:
+  verdict: pass
+  evidence: 'Liên tục: con mèo nhà là cùng một mướp cam ở mọi khung có người (S01-03
+    → S05-03); mèo con cam là bản nhỏ của nó; bếp dùng chung một nền; sóng gừ có nét
+    cam ở S04-01 và S04-02 cùng kiểu; S05-03 → S05-04 giữ khung.'
+  fix: ''
