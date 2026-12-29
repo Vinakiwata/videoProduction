@@ -1387,7 +1387,7 @@ def c_goi_sang(p="gs"):
     o += f'<rect x="-30" y="690" width="260" height="90" rx="40" fill="{W}"/>' + E(110, 690, 70, 56, SAND) + f'<path d="M50 670 C60 610 170 610 176 670Z" fill="{BROWN_D}"/>'
     o += f'<path d="M84 700 q10 6 20 0 M124 700 q10 6 20 0" stroke="{BROWN_D}" stroke-width="4" fill="none"{RC}/>'
     o += M.meo(330, 740, 0.9, "ngoi", "cam", flip=True, mood="nheo", tail_id="duoi", head_id="dau")
-    o += f'<rect x="40" y="300" width="460" height="200" rx="26" fill="{NAVY}" fill-opacity="0.55"/>' + song_am(70, 470, 400, 26, True, p=p).replace(RED, ORG)
+    o += f'<rect x="40" y="300" width="460" height="200" rx="26" fill="{NAVY}" fill-opacity="0.55"/>' + song_am(70, 470, 400, 26, True, p=p)
     return svg(defs(p), o)
 
 
@@ -1511,198 +1511,19 @@ def c_dan_voi(p="dv"):
     return svg(defs(p), o)
 
 
-def tay(x_tip, y, s=1.0, from_right=True, sleeve=SEA):
-    """Cánh tay người đưa vào khung từ mép phải (hoặc trái): bàn tay viền nâu, tay áo xanh."""
-    k = 1 if from_right else -1
-    hx = lambda dx: x_tip + k * dx * s
-    return (f'<path d="M{hx(140):.0f} {y - 40 * s:.0f} L{hx(50):.0f} {y - 22 * s:.0f} C{hx(4):.0f} {y - 14 * s:.0f} {hx(0):.0f} {y + 40 * s:.0f} {hx(42):.0f} {y + 46 * s:.0f} L{hx(140):.0f} {y + 40 * s:.0f}Z" fill="{SAND2}" stroke="{BROWN_D}" stroke-width="5" stroke-linejoin="round"/>'
-            f'<path d="M{hx(132):.0f} {y - 58 * s:.0f} L{hx(400):.0f} {y - 70 * s:.0f} L{hx(400):.0f} {y + 70 * s:.0f} L{hx(132):.0f} {y + 60 * s:.0f}Z" fill="{sleeve}"/>')
-
-
-def c_duoi_khe(p="dk"):
-    r = random.Random(101)
-    o = san_vuon(p, r, 640)
-    o += f'<rect x="268" y="120" width="6" height="520" fill="{W}" fill-opacity="0.8"/>'
-    o += M.meo(70, 640, 0.55, "ngoi", "cam", tail="up", tail_id="duoi1", shadow=False) + M.meo(210, 640, 0.55, "ngoi", "xam", flip=True, tail="up", tail_id="duoi2", shadow=False)
-    o += M.meo(400, 640, 0.8, "keu", "trang", flip=True, hiss=True, head_id="khe", tilt=-4)
-    return svg(defs(p), o)
-
-
-def c_mo_cua(p="mc2"):
-    r = random.Random(102)
-    o = phong_khach(p, r)
-    o += f'<rect x="300" y="260" width="210" height="450" fill="{SKY1}"/>' + E(380, 420, 70, 50, G2) + f'<rect x="300" y="260" width="210" height="450" fill="none" stroke="{BROWN_D}" stroke-width="14"/>'
-    o += g("cua", f'<path d="M300 260 L230 290 L230 690 L300 710Z" fill="{BROWN}" stroke="{BROWN_D}" stroke-width="6"/><circle cx="244" cy="500" r="8" fill="{YB}"/>')
-    o += chan_nguoi(355, 712, 1.0)
-    o += M.meo(150, 760, 0.95, "keu", "cam", tail="up", tail_id="duoi", tilt=20)
-    o += g("meo1", bong(170, 370, "meo!", 1.0))
-    return svg(defs(p), o)
-
-
-def c_meo_con4(p="mc4"):
-    r = random.Random(103)
-    o = phong_khach(p, r)
-    o += o_meo(270, 860)
-    for x, coat, fl in ((110, "cam", False), (215, "xam", False), (325, "trang", True), (430, "cam", True)):
-        o += M.meo(x, 760, 0.55, "keu", coat, flip=fl, shadow=False, tilt=18)
-    o += g("mi1", bong(110, 480, "mi!", 0.75)) + g("mi2", bong(260, 430, "mi!", 0.75)) + g("mi3", bong(420, 490, "mi!", 0.75, tail="right"))
-    return svg(defs(p), o)
-
-
-def c_me_tha_con(p="mt"):
-    r = random.Random(104)
-    o = phong_khach(p, r)
-    o += o_meo(380, 860)
-    o += M.meo(380, 760, 0.9, "ngoi", "xam", flip=True, head_id="dau", tail_id="duoi")
-    o += M.meo(110, 830, 0.5, "keu", "cam", shadow=False, tilt=20)
-    o += g("mi", bong(120, 560, "mi!", 0.8))
-    return svg(defs(p), o)
-
-
-def c_lon_dan(p="ld"):
-    r = random.Random(105)
-    o = phong_khach(p, r)
-    o += M.meo(90, 800, 0.42, "keu", "cam", tilt=16) + M.meo(240, 800, 0.66, "keu", "cam", tilt=10) + M.meo(410, 800, 0.92, "ngoi", "cam")
-    o += g("b1", bong(90, 560, "meo!", 0.9)) + g("b2", bong(250, 460, "meo", 0.65)) + g("b3", f'<circle cx="420" cy="360" r="26" fill="none" stroke="{NAVY}" stroke-width="4" stroke-dasharray="8 8"/>')
-    return svg(defs(p), o)
-
-
-def c_bep_tay(p="bt"):
-    r = random.Random(106)
-    o = bep(p, r)
-    o += M.meo(220, 790, 1.15, "ngoi", "cam", tail_id="duoi", head_id="dau", tilt=8)
-    o += g("tay", tay(380, 440, 1.0))
-    return svg(defs(p), o)
-
-
-def c_ba_nhip(p="bn"):
-    r = random.Random(107)
-    o = f'<rect width="540" height="960" fill="{W}"/>' + vien_tren(r) + mep_duoi()
-    bands = ((130, SAND), (400, SKY1), (670, G1))
-    for i, (y0, col) in enumerate(bands):
-        o += f'<rect x="0" y="{y0}" width="540" height="262" fill="{col}" fill-opacity="0.45"/><rect x="0" y="{y0 + 222}" width="540" height="40" fill="url(#{p}wood)"/>'
-        o += M.meo(120, y0 + 236, 0.5, "keu", "cam", shadow=False, tilt=16)
-    o += g("n1", bat(330, 366, True) + tay(300, 250, 0.7))
-    o += g("n2", f'<rect x="300" y="420" width="140" height="215" fill="{BROWN}" stroke="{BROWN_D}" stroke-width="6"/><circle cx="318" cy="530" r="7" fill="{YB}"/>' + tay(420, 520, 0.6))
-    o += g("n3", tay(190, 770, 0.6))
-    return svg(defs(p), o)
-
-
-def c_song_be(p="sb"):
-    r = random.Random(108)
-    o = phong_lab(p, r)
-    o += f'<rect x="130" y="230" width="380" height="150" rx="22" fill="{NAVY}"/>' + song_am(150, 490, 305, 18, True, p=p + "m").replace(RED, ORG)
-    o += f'<rect x="130" y="400" width="380" height="150" rx="22" fill="{NAVY}"/>' + song_am(150, 490, 475, 18, True, p=p + "b").replace(RED, ORG)
-    # biểu tượng: đầu mèo cạnh dải trên, mặt em bé cạnh dải dưới
-    o += (E(70, 305, 44, 38, ORG) + f'<path d="M34 285 L40 250 L62 272Z M106 285 L100 250 L78 272Z" fill="{ORG}"/>' + E(56, 300, 6, 7, NAVY) + E(84, 300, 6, 7, NAVY)
-          + f'<path d="M64 318 q6 5 12 0" stroke="{BROWN_D}" stroke-width="3" fill="none"/>')
-    o += (E(70, 475, 42, 44, SAND) + f'<path d="M50 440 q20 -18 40 0" stroke="{BROWN_D}" stroke-width="5" fill="none"{RC}/>' + E(56, 470, 5, 3, NAVY) + E(84, 470, 5, 3, NAVY)
-          + E(70, 496, 12, 10, RED_D))
-    o += "".join(dau_nghe(x, 680, c) for x, c in ((130, SEA), (270, G2), (410, ORG)))
-    return svg(defs(p), o)
-
-
-def ong_chu(cx, y_floor, nu=False, s=1.0, shirt=SEA):
-    """Người đứng cả thân (đơn giản): chủ nam tóc ngắn, chủ nữ tóc dài."""
-    o = (f'<rect x="{cx - 22 * s:.0f}" y="{y_floor - 170 * s:.0f}" width="{18 * s:.0f}" height="{170 * s:.0f}" fill="{NAVY}"/><rect x="{cx + 4 * s:.0f}" y="{y_floor - 170 * s:.0f}" width="{18 * s:.0f}" height="{170 * s:.0f}" fill="{NAVY}"/>'
-         f'<path d="M{cx - 46 * s:.0f} {y_floor - 160 * s:.0f} L{cx - 38 * s:.0f} {y_floor - 330 * s:.0f} L{cx + 38 * s:.0f} {y_floor - 330 * s:.0f} L{cx + 46 * s:.0f} {y_floor - 160 * s:.0f}Z" fill="{shirt}"/>')
-    hy = y_floor - 380 * s
-    if nu:
-        o += f'<path d="M{cx - 44 * s:.0f} {hy - 10 * s:.0f} C{cx - 50 * s:.0f} {hy - 70 * s:.0f} {cx + 50 * s:.0f} {hy - 70 * s:.0f} {cx + 44 * s:.0f} {hy - 10 * s:.0f} L{cx + 50 * s:.0f} {hy + 80 * s:.0f} L{cx - 50 * s:.0f} {hy + 80 * s:.0f}Z" fill="{BROWN_D}"/>'
-    o += E(cx, hy, 40 * s, 46 * s, SAND)
-    o += f'<path d="M{cx - 42 * s:.0f} {hy - 6 * s:.0f} C{cx - 44 * s:.0f} {hy - 60 * s:.0f} {cx + 44 * s:.0f} {hy - 60 * s:.0f} {cx + 42 * s:.0f} {hy - 6 * s:.0f} C{cx + 20 * s:.0f} {hy - 30 * s:.0f} {cx - 20 * s:.0f} {hy - 30 * s:.0f} {cx - 42 * s:.0f} {hy - 6 * s:.0f}Z" fill="{BROWN_D}"/>'
-    o += E(cx - 14 * s, hy + 2 * s, 5 * s, 6 * s, NAVY) + E(cx + 14 * s, hy + 2 * s, 5 * s, 6 * s, NAVY) + f'<path d="M{cx - 10 * s:.0f} {hy + 20 * s:.0f} q{10 * s:.0f} {8 * s:.0f} {20 * s:.0f} 0" stroke="{RED_D}" stroke-width="{4 * s:.0f}" fill="none"{RC}/>'
-    return o
-
-
-def c_hai_cua(p="hc3"):
-    r = random.Random(109)
-    o = phong_khach(p, r)
-    o += f'<rect x="266" y="120" width="8" height="640" fill="{BROWN_D}"/>'
-    for cx in (135, 405):
-        o += f'<rect x="{cx - 95}" y="250" width="190" height="450" fill="{SKY1}" stroke="{BROWN_D}" stroke-width="12"/>'
-    o += ong_chu(135, 700, False, 0.95, SEA) + ong_chu(405, 700, True, 0.95, RED)
-    o += M.meo(60, 790, 0.45, "keu", "cam", shadow=False, tilt=16) + M.meo(330, 790, 0.45, "keu", "xam", shadow=False, tilt=16)
-    for i, (x, y) in enumerate(((70, 430), (210, 380), (70, 330), (210, 280))):
-        o += g(f"nam{i}", bong(x, y, "meo", 0.6))
-    for i, (x, y) in enumerate(((340, 430), (470, 380))):
-        o += g(f"nu{i}", bong(x, y, "meo", 0.6))
-    return svg(defs(p), o)
-
-
-def c_dien_thoai(p="dt"):
-    r = random.Random(110)
-    o = phong_khach(p, r)
-    o += f'<rect x="120" y="470" width="420" height="250" rx="40" fill="{SEA2}"/>' + nguoi(380, 600, "tinh", 0.85, shirt=SEA)
-    o += f'<rect x="300" y="590" width="70" height="110" rx="12" fill="{NAVY}"/><rect x="308" y="600" width="54" height="86" rx="6" fill="{CYAN}"/>'
-    o += f'<rect x="20" y="700" width="300" height="24" fill="{BROWN_D}"/><rect x="40" y="724" width="18" height="90" fill="{BROWN_D}"/><rect x="282" y="724" width="18" height="90" fill="{BROWN_D}"/>'
-    o += M.meo(230, 700, 0.75, "keu", "cam", tilt=22, tail_id="duoi")
-    o += g("b1", bong(110, 380, "meo!", 0.8)) + g("b2", bong(170, 300, "meo!", 0.8)) + g("b3", bong(90, 220, "MEO!", 0.9))
-    return svg(defs(p), o)
-
-
-def c_tai_nghe(p="tn"):
-    r = random.Random(111)
-    o = phong_lab(p, r)
-    o += dau_nghe(270, 560, G2).replace('rx="38" ry="42"', 'rx="38" ry="42"')
-    o += f'<g transform="translate(0 0)">' + M.meo(110, 430, 0.45, "keu", "cam", shadow=False, tilt=14) + M.meo(430, 430, 0.45, "keu", "xam", flip=True, shadow=False, tilt=14) + "</g>"
-    o += g("dung", f'<circle cx="110" cy="260" r="40" fill="{G2}"/><path d="M90 260 l14 14 l28 -30" stroke="{W}" stroke-width="9" fill="none"{RC}/>')
-    o += g("hoi", f'<circle cx="430" cy="260" r="40" fill="{YB}"/>' + txt(430, 280, "?", 56, BROWN_D))
-    return svg(defs(p), o)
-
-
-def c_goi_rieng(p="gr"):
-    r = random.Random(112)
-    o = phong_khach(p, r)
-    o += g("ma", '<g opacity="0.35">' + o_meo(140, 860) + M.meo(140, 760, 0.55, "keu", "cam", shadow=False, tilt=18) + "</g>")
-    o += chan_nguoi(400, 770, 0.85) + M.meo(330, 770, 0.8, "keu", "cam", tail_id="duoi", tilt=18)
-    o += g("b1", bong(300, 430, "meo!", 0.9))
-    return svg(defs(p), o)
-
-
-def c_dung_canh(p="dc3"):
-    r = random.Random(113)
-    o = bep(p, r)
-    o += bat(90, 790, False) + f'<rect x="200" y="420" width="130" height="370" fill="{BROWN}" stroke="{BROWN_D}" stroke-width="6"/><circle cx="314" cy="610" r="8" fill="{YB}"/>'
-    o += chan_nguoi(400, 790, 0.85)
-    for i, (x, y, rr) in enumerate(((90, 760, 80), (265, 700, 110), (440, 700, 110))):
-        o += g(f"vong{i}", E(x, y, rr, rr * 0.5, "none", f' stroke="{YB}" stroke-width="8"'))
-    o += M.meo(360, 790, 0.75, "ngoi", "cam", mood="nham", tilt=-14, tail_id="duoi")
-    return svg(defs(p), o)
-
-
-def qua(x, y, s=1.0):
-    """Quạ đen đậu trên dây: thân, đầu, mỏ xám, mắt sáng, đuôi."""
-    return (f'<path d="M{x - 60 * s:.0f} {y - 10 * s:.0f} C{x - 40 * s:.0f} {y - 80 * s:.0f} {x + 40 * s:.0f} {y - 90 * s:.0f} {x + 56 * s:.0f} {y - 40 * s:.0f} C{x + 60 * s:.0f} {y} {x + 20 * s:.0f} {y + 20 * s:.0f} {x - 20 * s:.0f} {y + 10 * s:.0f} L{x - 110 * s:.0f} {y + 40 * s:.0f}Z" fill="{NAVY}"/>'
-            + E(x + 50 * s, y - 70 * s, 32 * s, 30 * s, NAVY)
-            + f'<path d="M{x + 76 * s:.0f} {y - 78 * s:.0f} L{x + 122 * s:.0f} {y - 66 * s:.0f} L{x + 76 * s:.0f} {y - 58 * s:.0f}Z" fill="{GR3}"/>'
-            + f'<path d="M{x - 10 * s:.0f} {y + 14 * s:.0f} l-6 {24 * s:.0f} M{x + 14 * s:.0f} {y + 10 * s:.0f} l4 {26 * s:.0f}" stroke="{GR3}" stroke-width="{5 * s:.0f}"{RC}/>')
-
-
-def c_qua(p="qu"):
-    r = random.Random(114)
-    o = f'<rect width="540" height="960" fill="url(#{p}sky)"/>' + mep_tren()
-    o += f'<rect x="-10" y="640" width="560" height="330" fill="{GR1}"/>' + mep_duoi()
-    o += f'<rect x="40" y="150" width="20" height="500" fill="{BROWN_D}"/><path d="M-10 330 Q270 380 560 320" stroke="{GR3}" stroke-width="5" fill="none"/>'
-    o += qua(250, 350, 1.3)
-    o += g("mat", f'<circle cx="{250 + 58 * 1.3:.0f}" cy="{350 - 74 * 1.3:.0f}" r="9" fill="{YB}"/>')
-    o += ong_chu(380, 900, False, 0.9, G2) + f'<path d="M330 {900 - 380 * 0.9 - 20} L430 {900 - 380 * 0.9 - 20} L410 {900 - 380 * 0.9 - 60} L350 {900 - 380 * 0.9 - 60}Z" fill="{RED}"/><rect x="316" y="{900 - 380 * 0.9 - 26}" width="128" height="12" rx="6" fill="{RED_D}"/>'
-    o += g("nhin", f'<path d="M330 330 L370 520" stroke="{YB}" stroke-width="6" stroke-dasharray="14 12" fill="none"{RC}/>')
-    return svg(defs(p), o)
-
-
-S = {"A-HAI-MEO": c_hai_meo(), "A-DUOI-KHE": c_duoi_khe(), "A-MO-CUA": c_mo_cua(), "A-MEO-HOANG": c_meo_hoang(), "A-MEO-HOI": c_meo_hoi(),
-     "A-MEO-CON": c_meo_con4(), "A-ME-THA-CON": c_me_tha_con(), "A-LON-DAN": c_lon_dan(), "A-BEP-TAY": c_bep_tay(), "A-BA-NHIP": c_ba_nhip(),
-     "A-HAI-BONG": c_tom_lai(), "A-GOI-SANG": c_goi_sang(), "A-SONG-BE": c_song_be(), "A-HAI-CUA": c_hai_cua(), "A-DIEN-THOAI": c_dien_thoai(),
-     "A-TAI-NGHE": c_tai_nghe(), "A-GOI-RIENG": c_goi_rieng(), "A-DUNG-CANH": c_dung_canh(), "A-QUA": c_qua(), "A-NEN-KET": c_nen_ket()}
+S = {"A-HAI-MEO": c_hai_meo(), "A-MEO-HOANG": c_meo_hoang(), "A-MEO-KEU": c_meo_keu(), "A-MEO-HOI": c_meo_hoi(),
+     "A-MEO-CON": c_meo_con(), "A-ME-NAM-DE": c_me_nam_de(), "A-CHAM-MUI": c_cham_mui(), "A-VAO-NHA": c_vao_nha(),
+     "A-BONG-ME": c_bong_me(), "A-TU-AN": c_tu_an(), "A-TOM-LAI": c_tom_lai(), "A-GOI-SANG": c_goi_sang(),
+     "A-NGUOI-NGHE": c_nguoi_nghe(), "A-CAT-SONG": c_cat_song(), "A-HAI-NHA": c_hai_nha(), "A-CHOP-MAT": c_chop_mat(),
+     "A-MEO-DUI": c_meo_dui(), "A-DAN-VOI": c_dan_voi(), "A-NEN-KET": c_nen_ket()}
 LAYERS = {k: _re.findall(r'<g id="([^"]+)"', v) for k, v in S.items()}
 _B = lambda l, a, ax, p: {"layer": l, "recipe": "bob", "amp": a, "ax": ax, "period_s": p}
 _P = lambda l, lo, p: {"layer": l, "recipe": "pulse_opacity", "lo": lo, "hi": 1.0, "period_s": p}
 _SW = lambda l, c, deg, p: {"layer": l, "recipe": "swing", "center": [round(c[0], 1), round(c[1], 1)], "deg": deg, "period_s": p}
 
 
-def tail_c(x0, y0, s, flip=False, up=False):
-    return (x0 + (96 if flip else -96) * s, y0 - 40 * s) if up else (x0 + (92 if flip else -92) * s, y0 - 34 * s)
+def tail_c(x0, y0, s, flip=False):
+    return (x0 + (92 if flip else -92) * s, y0 - 34 * s)
 
 
 def head_c(x0, y0, s, flip=False):
@@ -1712,23 +1533,22 @@ def head_c(x0, y0, s, flip=False):
 MOTION = {
     "A-HAI-MEO": [_SW("duoi1", tail_c(135, 590, 0.95), 16, 1.1), _SW("duoi2", tail_c(405, 590, 0.95, True), 16, 1.4),
                   _SW("dau1", head_c(135, 590, 0.95), 5, 1.8), _SW("dau2", head_c(405, 590, 0.95, True), 5, 2.1)],
-    "A-DUOI-KHE": [_SW("duoi1", tail_c(70, 640, 0.55, up=True), 10, 0.9), _SW("duoi2", tail_c(210, 640, 0.55, True, up=True), 10, 1.1), _B("khe", 4, 3, 0.35)],
-    "A-MO-CUA": [_SW("cua", (300, 485), 8, 1.6), _P("meo1", 0.0, 0.8), _SW("duoi", tail_c(150, 760, 0.95, up=True), 10, 0.8)],
     "A-MEO-HOANG": [_SW("duoi", tail_c(220, 572, 0.9, True), 14, 1.6), _P("den", 0.35, 1.2)],
+    "A-MEO-KEU": [_SW("duoi", tail_c(200, 790, 1.05), 14, 0.9), _P("meo1", 0.0, 0.9), _P("meo2", 0.0, 1.1), _P("meo3", 0.0, 1.3)],
     "A-MEO-HOI": [_SW("duoi", tail_c(250, 790, 1.25), 12, 1.3), _B("hoi", 10, 0, 1.2), _SW("dau", head_c(250, 790, 1.25), 7, 1.6)],
     "A-MEO-CON": [_P("mi1", 0.0, 0.7), _P("mi2", 0.0, 0.9), _P("mi3", 0.0, 1.1)],
-    "A-ME-THA-CON": [_P("mi", 0.0, 0.8), _SW("dau", head_c(380, 760, 0.9, True), 9, 1.2), _SW("duoi", tail_c(380, 760, 0.9, True), 14, 1.0)],
-    "A-LON-DAN": [_P("b1", 0.2, 0.9), _P("b2", 0.0, 1.2), _P("b3", 0.0, 1.6)],
-    "A-BEP-TAY": [_B("tay", 10, -16, 1.4), _SW("duoi", tail_c(220, 790, 1.15), 12, 1.2), _SW("dau", head_c(220, 790, 1.15), 6, 1.5)],
-    "A-BA-NHIP": [_P("n1", 0.0, 1.2), _P("n2", 0.0, 1.5), _P("n3", 0.0, 1.8)],
-    "A-HAI-BONG": [_P("b1", 0.1, 1.0), _P("b2", 0.1, 1.0), _SW("duoi", tail_c(360, 770, 0.72), 14, 1.1)],
+    "A-ME-NAM-DE": [_P("mi", 0.0, 0.8), _SW("dau", (300 + 95 * 0.95, 790 - 116 * 0.95), 10, 1.4)],
+    "A-CHAM-MUI": [{"layer": "mui", "recipe": "dashflow", "speed": 60}, _SW("duoi1", tail_c(150, 610, 0.95), 14, 1.2), _SW("duoi2", tail_c(390, 610, 0.95, True), 14, 1.5)],
+    "A-VAO-NHA": [_SW("cua", (210, 510), 6, 2.0), _SW("duoi", tail_c(120, 730, 0.75), 16, 1.1)],
+    "A-BONG-ME": [_P("me", 0.3, 1.6), _SW("duoi", tail_c(160, 790, 1.0), 14, 1.0)],
+    "A-TU-AN": [{"layer": "vong", "recipe": "dashflow", "speed": 80}, _P("meo1", 0.0, 0.9), _SW("duoi", tail_c(150, 790, 1.0), 14, 1.0), _SW("cua", (190, 120), 5, 1.6)],
+    "A-TOM-LAI": [_P("b1", 0.1, 1.0), _P("b2", 0.1, 1.0), _SW("duoi", tail_c(360, 770, 0.72), 14, 1.1)],
     "A-GOI-SANG": [_P("gs_gai", 0.15, 0.7), _SW("duoi", tail_c(330, 740, 0.9, True), 12, 1.3), _SW("dau", head_c(330, 740, 0.9, True), 6, 1.5)],
-    "A-SONG-BE": [_P("sbm_gai", 0.15, 0.7), _P("sbb_gai", 0.15, 0.9)],
-    "A-HAI-CUA": [_P("nam0", 0.0, 0.6), _P("nam1", 0.0, 0.8), _P("nam2", 0.0, 1.0), _P("nam3", 0.0, 1.2), _P("nu0", 0.0, 1.6), _P("nu1", 0.0, 2.2)],
-    "A-DIEN-THOAI": [_P("b1", 0.0, 0.8), _P("b2", 0.0, 1.0), _P("b3", 0.0, 1.3), _SW("duoi", tail_c(230, 700, 0.75), 16, 0.8)],
-    "A-TAI-NGHE": [_P("dung", 0.2, 1.0), _B("hoi", 10, 0, 1.2)],
-    "A-GOI-RIENG": [_P("ma", 0.2, 1.6), _P("b1", 0.2, 1.0), _SW("duoi", tail_c(330, 770, 0.8), 14, 1.1)],
-    "A-DUNG-CANH": [_P("vong0", 0.0, 1.5), _P("vong1", 0.0, 1.8), _P("vong2", 0.2, 1.0), _SW("duoi", tail_c(360, 790, 0.75), 14, 1.2)],
-    "A-QUA": [_P("mat", 0.2, 0.8), {"layer": "nhin", "recipe": "dashflow", "speed": 60}],
+    "A-NGUOI-NGHE": [_SW("kim", (270, 470), 8, 0.6)],
+    "A-CAT-SONG": [_B("keo", 14, -10, 0.8), _P("cs_gai", 0.0, 0.8), _SW("kim", (270, 700), 6, 1.2)],
+    "A-HAI-NHA": [_B("b1", 8, 0, 1.1), _B("b2", -8, 0, 1.3)],
+    "A-CHOP-MAT": [_P("mi180", 0.0, 1.6), _P("mi360", 0.0, 1.6), _SW("duoi", tail_c(270, 880, 0.95), 12, 1.4)],
+    "A-MEO-DUI": [_SW("dau", head_c(200, 820, 1.15), 9, 1.1), _B("tim", 14, 0, 1.4), _SW("duoi", tail_c(200, 820, 1.15), 12, 1.3)],
+    "A-DAN-VOI": [_P("song", 0.2, 1.0)],
     "A-NEN-KET": [_B("leaves", 3, 5, 2.2)],
 }

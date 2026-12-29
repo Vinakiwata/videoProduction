@@ -85,7 +85,7 @@ def head(T, s, coat, mood="tinh", tilt=0, flip=False, cxy=(45, 238)):
     return o
 
 
-def meo(x0, y0, s=1.0, pose="ngoi", coat="cam", flip=False, mood=None, tail_id=None, head_id=None, tilt=None, shadow=True, tail="cuon", hiss=False):
+def meo(x0, y0, s=1.0, pose="ngoi", coat="cam", flip=False, mood=None, tail_id=None, head_id=None, tilt=None, shadow=True):
     """Mèo ngồi nghiêng (mặt về phải; flip=True quay trái). Đuôi ở lớp tail_id (xoay quanh gốc đuôi), đầu ở lớp head_id."""
     c, cd, cl = COAT[coat]
     T = _T(x0, y0, s, flip)
@@ -98,12 +98,12 @@ def meo(x0, y0, s=1.0, pose="ngoi", coat="cam", flip=False, mood=None, tail_id=N
     o = ""
     if shadow:
         o += f'<ellipse cx="{x0 + (-20 if flip else 20) * s:.1f}" cy="{y0 + 2 * s:.1f}" rx="{120 * s:.1f}" ry="{14 * s:.1f}" fill="{NAVY}" fill-opacity="0.22"/>'
-    tail_pts = [(-92, 34), (-150, 26), (-162, -4), (-110, -6), (-40, -2), (20, 4), (64, 12)] if tail == "cuon" else [(-96, 40), (-124, 110), (-126, 200), (-112, 262), (-96, 276)]
+    tail_pts = [(-92, 34), (-150, 26), (-162, -4), (-110, -6), (-40, -2), (20, 4), (64, 12)]
     tp = [T(p) for p in tail_pts]
     tail = (f'<path d="{_cr(tp, False)}" stroke="{cd}" stroke-width="{26 * s:.1f}" fill="none"{RC}/>'
             f'<path d="{_cr(tp, False)}" stroke="{c}" stroke-width="{20 * s:.1f}" fill="none"{RC}/>')
     if coat != "trang":
-        for k in range(1, len(tp), 2):
+        for k in (1, 3, 5):
             p = tp[k]; tail += f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="{8 * s:.1f}" fill="{cd}" fill-opacity="0.7"/>'
     o += _g(tail_id, tail)
     body = [(30, 196), (56, 160), (66, 110), (64, 40), (70, 6), (56, -1), (34, 2), (24, 30), (6, 26), (-30, 0), (-80, 0),
@@ -123,10 +123,6 @@ def meo(x0, y0, s=1.0, pose="ngoi", coat="cam", flip=False, mood=None, tail_id=N
     o += f'<path d="M{l1[0]:.1f} {l1[1]:.1f} L{l2[0]:.1f} {l2[1]:.1f}" stroke="{cd}" stroke-width="{3 * s:.1f}" stroke-opacity="0.8"{RC}/>'
     for px in (34, 60):
         p = T((px, 3)); o += f'<ellipse cx="{p[0]:.1f}" cy="{p[1] - 4 * s:.1f}" rx="{13 * s:.1f}" ry="{8 * s:.1f}" fill="{cl}" stroke="{cd}" stroke-width="{2.5 * s:.1f}"/>'
-    if hiss:   # lông dựng dọc sống lưng
-        for k in range(9):
-            a = T((-104 + k * 14, 150 + k * 6)); b = T((-110 + k * 14, 176 + k * 6))
-            o += f'<path d="M{a[0]:.1f} {a[1]:.1f} L{b[0]:.1f} {b[1]:.1f}" stroke="{cd}" stroke-width="{5 * s:.1f}"{RC}/>'
     o += _g(head_id, head(T, s, coat, mood, tilt, flip))
     return o
 
